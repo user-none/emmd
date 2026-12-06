@@ -68,8 +68,8 @@ func TestVDP_ActiveHeight240(t *testing.T) {
 func TestVDP_ActiveWidthH32(t *testing.T) {
 	vdp := makeTestVDP()
 	// Default is H32 mode (reg 12 bit 0 = 0)
-	if vdp.ActiveWidth() != 256 {
-		t.Errorf("expected 256, got %d", vdp.ActiveWidth())
+	if vdp.activeWidth() != 256 {
+		t.Errorf("expected 256, got %d", vdp.activeWidth())
 	}
 }
 
@@ -77,8 +77,8 @@ func TestVDP_ActiveWidthH40(t *testing.T) {
 	vdp := makeTestVDP()
 	// Set H40 mode: reg 12 bit 0
 	vdp.WriteControl(0, 0x8C81)
-	if vdp.ActiveWidth() != 320 {
-		t.Errorf("expected 320, got %d", vdp.ActiveWidth())
+	if vdp.activeWidth() != 320 {
+		t.Errorf("expected 320, got %d", vdp.activeWidth())
 	}
 }
 

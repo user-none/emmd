@@ -115,7 +115,7 @@ func (y *YM2612) evaluateChannelFull(chIdx int) (int16, int16, int16) {
 	} else {
 		for i := range ch.op {
 			op := &ch.op[i]
-			op.phaseCounter = (op.phaseCounter + op.phaseInc) & 0xFFFFF
+			stepPhase(op)
 		}
 	}
 

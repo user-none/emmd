@@ -3,9 +3,8 @@ package core
 import "image"
 
 const (
-	ScreenWidth         = 320
-	DefaultScreenHeight = 224
-	MaxScreenHeight     = 480
+	ScreenWidth     = 320
+	MaxScreenHeight = 480
 )
 
 // BusReader provides word-level read access to the 68K bus for DMA transfers.
@@ -169,11 +168,6 @@ func (v *VDP) ActiveHeight() int {
 		return 240
 	}
 	return 224
-}
-
-// ActiveWidth returns the current active display width based on H40/H32 mode.
-func (v *VDP) ActiveWidth() int {
-	return v.activeWidth()
 }
 
 func (v *VDP) leftColumnBlank() bool {
