@@ -1,3 +1,6 @@
+// Copyright 2026 The emmd Authors
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 package core
 
 // Z80Memory implements z80.Bus for the Genesis Z80 address space.

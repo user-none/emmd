@@ -1,3 +1,6 @@
+// Copyright 2026 The emmd Authors
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 //go:build !ios
 
 // Command desktop runs the emmd Mega Drive core under the eblitui desktop

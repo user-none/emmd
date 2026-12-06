@@ -1,3 +1,6 @@
+// Copyright 2026 The emmd Authors
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 package core
 
 // windowBounds returns the X range [startX, endX) that is window for a given scanline.

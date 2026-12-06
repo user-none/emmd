@@ -1,3 +1,6 @@
+// Copyright 2026 The emmd Authors
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 package core
 
 // renderSprites renders all sprites that intersect the given scanline into lineBufSpr.

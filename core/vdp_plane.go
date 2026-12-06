@@ -1,3 +1,6 @@
+// Copyright 2026 The emmd Authors
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 package core
 
 // decodeTilePixel returns the color index (0-15) for a pixel within a tile.

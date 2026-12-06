@@ -1,3 +1,6 @@
+// Copyright 2026 The emmd Authors
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 // Command dev_runner runs the emmd core in a minimal window for
 // development, printing frame rate and frame time statistics to the
 // console.

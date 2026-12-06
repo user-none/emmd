@@ -1,3 +1,6 @@
+// Copyright 2026 The emmd Authors
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 package core
 
 // lfoPeriodTable maps the 3-bit LFO frequency setting to the period

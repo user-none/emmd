@@ -1,3 +1,6 @@
+// Copyright 2026 The emmd Authors
+// SPDX-License-Identifier: GPL-3.0-or-later
+
 package core
 
 // detuneTable is a 32x4 table of phase increment deltas indexed by [keyCode][DT&3].
