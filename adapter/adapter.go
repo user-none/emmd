@@ -52,6 +52,7 @@ func (f *Factory) SystemInfo() coreif.SystemInfo {
 				Type:        coreif.CoreOptionBool,
 				Default:     "false",
 				Category:    coreif.CoreOptionCategoryInput,
+				PerGame:     true,
 			},
 		},
 		CoreName:        emmd.CoreName,

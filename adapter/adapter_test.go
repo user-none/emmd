@@ -64,6 +64,12 @@ func TestSystemInfoSixButtonOption(t *testing.T) {
 			if o.Type != coreif.CoreOptionBool || o.Category != coreif.CoreOptionCategoryInput {
 				t.Errorf("six_button option = %+v", o)
 			}
+			if o.Default != "false" {
+				t.Errorf("six_button Default = %q, want false (most owners had the 3-button pad)", o.Default)
+			}
+			if !o.PerGame {
+				t.Error("six_button PerGame = false, want true")
+			}
 			return
 		}
 	}

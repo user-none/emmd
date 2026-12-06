@@ -31,7 +31,7 @@ Flags:
 | `-rom` | (required) | ROM file, raw or in a zip/7z/rar/gz archive |
 | `-save` | (none) | SRAM save file. A directory uses `<product number>.srm` inside it, the ROM header serial the desktop UI uses as the game ID; a ROM without a usable product number needs a file path. Loaded on start if it exists and written on close. Ignored for ROMs without SRAM. |
 | `-load-state` | (none) | Save state to load at startup; it must come from the same ROM |
-| `-six-button` | `true` | Enable 6-button controllers |
+| `-six-button` | `false` | Enable 6-button controllers |
 | `-p1-pad` | `0` | Gamepad index for player 1, or `none`. The keyboard is always player 1. |
 | `-p2-pad` | `1` | Gamepad index for player 2, or `none` |
 | `-cpuprofile` | (none) | Write a CPU profile to the file |
