@@ -84,3 +84,22 @@ func TestCreateEmulatorInterfaces(t *testing.T) {
 		t.Error("emulator does not implement coreif.BatterySaver")
 	}
 }
+
+func TestCartridgeInfo(t *testing.T) {
+	var f coreif.CoreFactory = &Factory{}
+	id, ok := f.(coreif.CartridgeIdentifier)
+	if !ok {
+		t.Fatal("Factory does not implement coreif.CartridgeIdentifier")
+	}
+
+	rom := make([]byte, 0x200)
+	copy(rom[0x180:], "GM G-4098  -00")
+	info, ok := id.CartridgeInfo(rom)
+	if !ok || info.ProductNumber != "G-4098-00" {
+		t.Errorf("got %+v, %v; want G-4098-00, true", info, ok)
+	}
+
+	if info, ok := id.CartridgeInfo(make([]byte, 0x100)); ok {
+		t.Errorf("short ROM: got %+v, true; want false", info)
+	}
+}

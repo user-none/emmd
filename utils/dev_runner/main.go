@@ -50,7 +50,7 @@ func main() {
 	romPath := flag.String("rom", "", "Path to ROM file (raw or zip/7z/rar/gz archive).")
 	cpuProfile := flag.String("cpuprofile", "", "Write CPU profile to file.")
 	memProfile := flag.String("memprofile", "", "Write an allocation profile to file on exit (go tool pprof -sample_index=alloc_space).")
-	savePath := flag.String("save", "", "Path to SRAM save file. If a directory, uses <crc32>.srm inside it. Loaded on start (if it exists) and written on close. Ignored for ROMs without SRAM.")
+	savePath := flag.String("save", "", "Path to SRAM save file. If a directory, uses <product number>.srm inside it (the ROM header serial). Loaded on start (if it exists) and written on close. Ignored for ROMs without SRAM.")
 	loadState := flag.String("load-state", "", "Path to a save state file to load at startup. Requires the same ROM the state was captured with.")
 	sixButton := flag.Bool("six-button", true, "Enable 6-button controllers.")
 	p1Pad := flag.String("p1-pad", "0", "Gamepad index for player 1, or \"none\". Keyboard is always player 1.")
@@ -100,7 +100,11 @@ func main() {
 	if err != nil {
 		log.Fatalf("failed to load ROM: %v", err)
 	}
-	fmt.Printf("[ROM] %s (%d bytes)\n", name, len(rom))
+	if productNumber, ok := core.ProductNumber(rom); ok {
+		fmt.Printf("[ROM] %s | %s | %d bytes\n", name, productNumber, len(rom))
+	} else {
+		fmt.Printf("[ROM] %s | %d bytes\n", name, len(rom))
+	}
 
 	emu := core.NewEmulator()
 	emu.SetRom(rom)

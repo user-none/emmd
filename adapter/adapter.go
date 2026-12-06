@@ -67,3 +67,13 @@ func (f *Factory) CreateEmulator() coreif.Emulator {
 	e := core.NewEmulator()
 	return &e
 }
+
+// CartridgeInfo returns the cartridge's product number from the ROM
+// header, and false when the header holds no usable product number.
+func (f *Factory) CartridgeInfo(rom []byte) (coreif.CartridgeInfo, bool) {
+	pn, ok := core.ProductNumber(rom)
+	if !ok {
+		return coreif.CartridgeInfo{}, false
+	}
+	return coreif.CartridgeInfo{ProductNumber: pn}, true
+}

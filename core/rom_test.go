@@ -108,3 +108,91 @@ func TestValidateChecksum_OddLength(t *testing.T) {
 		t.Errorf("expected nil for odd-length ROM, got %v", err)
 	}
 }
+
+// productCodeROM builds a ROM of the given size with field copied to the
+// product code at $180.
+func productCodeROM(size int, field string) []byte {
+	rom := make([]byte, size)
+	copy(rom[productCodeStart:], field)
+	return rom
+}
+
+func TestProductNumber_KnownSerials(t *testing.T) {
+	tests := []struct {
+		field string
+		want  string
+	}{
+		{"GM MK-1354 -00", "MK-1354-00"},
+		{"GM T-239056-00", "T-239056-00"},
+		{"GM T-25103 -00", "T-25103-00"},
+		{"GM T-12046 -00", "T-12046-00"},
+		{"GM G-4098  -00", "G-4098-00"},
+		{"GM 00001009-00", "00001009-00"},
+		{"GM T-95166-00 ", "T-95166-00"},
+		{"GM T-25046 -00", "T-25046-00"},
+		{"GM MK-1070 -50", "MK-1070-50"},
+		{"GM G-5523  -00", "G-5523-00"},
+		{"MK-1136       ", "MK-1136"},
+	}
+	for _, tt := range tests {
+		got, ok := ProductNumber(productCodeROM(0x200, tt.field))
+		if !ok || got != tt.want {
+			t.Errorf("%q: got %q, %v; want %q, true", tt.field, got, ok, tt.want)
+		}
+	}
+}
+
+func TestProductNumber_ShortROM(t *testing.T) {
+	for _, size := range []int{0, 0x17F, 0x180, 0x18D} {
+		if got, ok := ProductNumber(make([]byte, size)); ok {
+			t.Errorf("size 0x%X: got %q, true; want false", size, got)
+		}
+	}
+}
+
+func TestProductNumber_ExactLength(t *testing.T) {
+	rom := productCodeROM(productCodeEnd, "GM T-25046 -00")
+	if got, ok := ProductNumber(rom); !ok || got != "T-25046-00" {
+		t.Errorf("got %q, %v; want T-25046-00, true", got, ok)
+	}
+}
+
+func TestProductNumber_Type(t *testing.T) {
+	tests := []struct {
+		field string
+		want  string
+	}{
+		{"AI T-12345 -00", "T-12345-00"},
+		{"gm T-12345 -00", "T-12345-00"},
+		{"G-4100        ", "G-4100"},
+		{"T-15083       ", "T-15083"},
+		{"00001009-00   ", "00001009-00"},
+		{"GMT-12345-00  ", "GMT-12345-00"},
+	}
+	for _, tt := range tests {
+		got, ok := ProductNumber(productCodeROM(0x200, tt.field))
+		if !ok || got != tt.want {
+			t.Errorf("%q: got %q, %v; want %q, true", tt.field, got, ok, tt.want)
+		}
+	}
+}
+
+func TestProductNumber_NoSerial(t *testing.T) {
+	for _, field := range []string{"              ", "GM            "} {
+		if got, ok := ProductNumber(productCodeROM(0x200, field)); ok {
+			t.Errorf("%q: got %q, true; want false", field, got)
+		}
+	}
+}
+
+func TestProductNumber_InvalidBytes(t *testing.T) {
+	for _, c := range []byte{0x00, 0x1F, 0x7F, 0x80, 0xFF} {
+		for _, pos := range []int{0, 5, 13} {
+			rom := productCodeROM(0x200, "GM T-25046 -00")
+			rom[productCodeStart+pos] = c
+			if got, ok := ProductNumber(rom); ok {
+				t.Errorf("byte 0x%02X at %d: got %q, true; want false", c, pos, got)
+			}
+		}
+	}
+}

@@ -4,11 +4,10 @@
 package main
 
 import (
-	"fmt"
-	"hash/crc32"
 	"log"
 	"os"
 	"path/filepath"
+	"strings"
 
 	"github.com/user-none/emmd/core"
 )
@@ -17,15 +16,21 @@ import (
 // path the emulator should read from on start and write to on close.
 // If the argument is empty, returns "" (save handling disabled). If
 // the argument names an existing directory, the file inside it is
-// <crc32>.srm, the whole-ROM CRC32 the desktop UI uses as the game ID.
-// If the argument names anything else (an existing file or a path that
-// doesn't yet exist), it is used verbatim.
+// <product number>.srm, the ROM header serial the desktop UI uses as the
+// game ID; a ROM without a product number usable as a file name gets ""
+// (save handling disabled). If the argument names anything else (an
+// existing file or a path that doesn't yet exist), it is used verbatim.
 func resolveSavePath(arg string, rom []byte) string {
 	if arg == "" {
 		return ""
 	}
 	if info, err := os.Stat(arg); err == nil && info.IsDir() {
-		return filepath.Join(arg, fmt.Sprintf("%08x.srm", crc32.ChecksumIEEE(rom)))
+		pn, ok := core.ProductNumber(rom)
+		if !ok || strings.ContainsAny(pn, `/\`) || pn == "." || pn == ".." {
+			log.Printf("Warning: ROM has no usable product number; pass a save file path instead of a directory")
+			return ""
+		}
+		return filepath.Join(arg, pn+".srm")
 	}
 	return arg
 }

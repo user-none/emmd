@@ -25,6 +25,54 @@ func ValidateSystemType(rom []byte) error {
 	}
 }
 
+// Header product code field ($180-$18D): usually a 2-letter type ("GM"
+// for games) and a space, then the serial and its -VV version suffix,
+// padded with spaces. Some carts omit the type and start the field with
+// the serial ("MK-1136       ").
+const (
+	productCodeStart = 0x180
+	productCodeEnd   = 0x18E
+	productTypeLen   = 3 // type letters and the space after them
+)
+
+// ProductNumber returns the cartridge serial from the ROM header product
+// code at $180-$18D, with the type (when present) removed and padding
+// spaces dropped ("GM G-4098  -00" gives "G-4098-00", "MK-1136       "
+// gives "MK-1136"). It returns false when the ROM is too short to hold the
+// field, the field holds a byte that is not printable ASCII, or no serial
+// remains.
+func ProductNumber(rom []byte) (string, bool) {
+	if len(rom) < productCodeEnd {
+		return "", false
+	}
+	field := rom[productCodeStart:productCodeEnd]
+	for _, c := range field {
+		if c < 0x20 || c > 0x7E {
+			return "", false
+		}
+	}
+	if hasProductType(field) {
+		field = field[productTypeLen:]
+	}
+	var b strings.Builder
+	for _, c := range field {
+		if c != ' ' {
+			b.WriteByte(c)
+		}
+	}
+	if b.Len() == 0 {
+		return "", false
+	}
+	return b.String(), true
+}
+
+// hasProductType reports whether the product code field starts with a
+// type: two letters followed by a space.
+func hasProductType(field []byte) bool {
+	isLetter := func(c byte) bool { return c >= 'A' && c <= 'Z' || c >= 'a' && c <= 'z' }
+	return isLetter(field[0]) && isLetter(field[1]) && field[2] == ' '
+}
+
 // ValidateChecksum verifies the ROM header checksum at offset $18E-$18F.
 // The checksum is the 16-bit sum of all big-endian words from $200 to end of ROM.
 func ValidateChecksum(rom []byte) error {
