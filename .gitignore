@@ -1,14 +1,11 @@
 # If you prefer the allow list template instead of the deny list, see community template:
 # https://github.com/github/gitignore/blob/main/community/Golang/Go.AllowList.gitignore
 #
-# macOS
-.DS_Store
-
 # Claude Code
 .claude/
 
-# Build output
-/build/
+# build dirs
+build
 
 # Binaries for programs and plugins
 *.exe
@@ -36,9 +33,14 @@ go.work.sum
 # env file
 .env
 
-# Editor/IDE
-# .idea/
-# .vscode/
+# System
+.DS_Store
+*.swp
+*.swn
+*.swo
+
+*.log
+*.prof
 
 # iOS
 ios/Frameworks/
