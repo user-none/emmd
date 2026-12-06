@@ -9,13 +9,13 @@ import (
 	"github.com/user-none/emmd/core"
 )
 
-// Factory implements CoreFactory for the Genesis emulator.
+// Factory implements CoreFactory for the Mega Drive / Genesis emulator.
 type Factory struct{}
 
 // SystemInfo returns system metadata for UI configuration.
 func (f *Factory) SystemInfo() coreif.SystemInfo {
 	return coreif.SystemInfo{
-		ConsoleName:  "Sega Genesis",
+		ConsoleName:  "Sega Mega Drive / Genesis",
 		Extensions:   []string{".md", ".bin", ".gen"},
 		ScreenWidth:  core.ScreenWidth,
 		ScreenHeight: core.MaxScreenHeight,

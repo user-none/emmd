@@ -14,7 +14,7 @@ import (
 func TestSystemInfo(t *testing.T) {
 	info := (&Factory{}).SystemInfo()
 
-	if info.ConsoleName != "Sega Genesis" {
+	if info.ConsoleName != "Sega Mega Drive / Genesis" {
 		t.Errorf("ConsoleName = %q", info.ConsoleName)
 	}
 	if info.ScreenWidth != core.ScreenWidth || info.ScreenHeight != core.MaxScreenHeight {
