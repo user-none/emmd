@@ -226,12 +226,6 @@ func (e *Emulator) SetInput(player int, buttons uint32) {
 	}
 }
 
-// SetP2Connected sets whether a Player 2 controller is connected.
-// When disconnected, port 2 reads as an empty port (all pins high).
-func (e *Emulator) SetP2Connected(connected bool) {
-	e.io.InputP2.Connected = connected
-}
-
 // SetSixButton enables or disables 6-button controllers on both ports.
 // When disabled, controllers behave as 3-button pads and games
 // will not detect 6-button support.

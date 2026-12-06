@@ -3,6 +3,7 @@ package core
 import (
 	"testing"
 
+	"github.com/user-none/eblitui/coreif"
 	"github.com/user-none/go-chip-sn76489"
 )
 
@@ -206,8 +207,9 @@ func TestIO_Port2_NoController(t *testing.T) {
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
 	ym := NewYM2612(7670454, 48000)
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
+	io.InputP2.Connected = false
 
-	// Default: P2 disconnected, ctrl=0, all input, peripheral=0xFF -> 0xFF
+	// No controller, ctrl=0, all input, peripheral=0xFF -> 0xFF
 	val := io.ReadRegister(0, 0xA10005)
 	if val != 0xFF {
 		t.Errorf("port 2 default: expected 0xFF, got 0x%02X", val)
@@ -678,7 +680,6 @@ func thCycleP2(io *IO, cycle uint64, thHigh bool) byte {
 
 func TestIO_Port2_TH1_NoButtons(t *testing.T) {
 	io := newTestIO()
-	io.InputP2.Connected = true
 	io.WriteRegister(0, 0xA1000B, 0x40) // ctrl: TH is output
 	io.WriteRegister(0, 0xA10005, 0x40) // data: TH=1
 
@@ -690,7 +691,6 @@ func TestIO_Port2_TH1_NoButtons(t *testing.T) {
 
 func TestIO_Port2_TH0_NoButtons(t *testing.T) {
 	io := newTestIO()
-	io.InputP2.Connected = true
 	io.WriteRegister(0, 0xA1000B, 0x40) // ctrl: TH is output
 	io.WriteRegister(0, 0xA10005, 0x00) // data: TH=0
 
@@ -705,7 +705,6 @@ func TestIO_Port2_TH0_NoButtons(t *testing.T) {
 
 func TestIO_Port2_TH1_ButtonsPressed(t *testing.T) {
 	io := newTestIO()
-	io.InputP2.Connected = true
 	io.WriteRegister(0, 0xA1000B, 0x40) // ctrl: TH is output
 	io.WriteRegister(0, 0xA10005, 0x40) // data: TH=1
 	io.InputP2.Set(true, false, false, false, false, false, false, false, false, false, false, false)
@@ -718,7 +717,6 @@ func TestIO_Port2_TH1_ButtonsPressed(t *testing.T) {
 
 func TestIO_Port2_TH0_ButtonsPressed(t *testing.T) {
 	io := newTestIO()
-	io.InputP2.Connected = true
 	io.WriteRegister(0, 0xA1000B, 0x40) // ctrl: TH is output
 	io.WriteRegister(0, 0xA10005, 0x00) // data: TH=0
 	io.InputP2.Set(false, false, false, false, true, false, false, true, false, false, false, false)
@@ -733,7 +731,6 @@ func TestIO_Port2_TH0_ButtonsPressed(t *testing.T) {
 
 func TestIO_Port2_SixButton_State6(t *testing.T) {
 	io := newTestIO()
-	io.InputP2.Connected = true
 	io.InputP2.SixButton = true
 	io.WriteRegister(0, 0xA1000B, 0x40) // ctrl: TH is output
 	// Press X and Z only
@@ -767,7 +764,6 @@ func TestIO_Port2_SixButton_State6(t *testing.T) {
 
 func TestIO_Port2_SixButton_Detection(t *testing.T) {
 	io := newTestIO()
-	io.InputP2.Connected = true
 	io.InputP2.SixButton = true
 	io.WriteRegister(0, 0xA1000B, 0x40) // ctrl: TH is output
 
@@ -796,7 +792,6 @@ func TestIO_Port2_SixButton_Detection(t *testing.T) {
 
 func TestIO_Port2_ThreeButton(t *testing.T) {
 	io := newTestIO()
-	io.InputP2.Connected = true
 	io.InputP2.SixButton = false
 	io.WriteRegister(0, 0xA1000B, 0x40) // ctrl: TH is output
 	io.InputP2.Set(true, false, false, false, true, false, false, true, true, true, true, true)
@@ -842,5 +837,40 @@ func TestIO_Port2_ThreeButton(t *testing.T) {
 	val := thCycleP2(io, cycle, false)
 	if val != 0x82 {
 		t.Errorf("extra toggles TH=0: expected 0x82 (3-button), got 0x%02X", val)
+	}
+}
+
+func TestIO_NewIO_BothPortsConnected(t *testing.T) {
+	io := newTestIO()
+	if !io.InputP1.Connected {
+		t.Error("port 1: expected a controller connected by default")
+	}
+	if !io.InputP2.Connected {
+		t.Error("port 2: expected a controller connected by default")
+	}
+}
+
+func TestEmulator_SetInput_Port2(t *testing.T) {
+	e := createTestEmulator()
+
+	// TH as output, TH=1: port 2 reports Up/Down/Left/Right/B/C
+	e.bus.Write8(0xA1000B, 0x40)
+	e.bus.Write8(0xA10005, 0x40)
+
+	if val := e.bus.Read8(0xA10005); val != 0xFF {
+		t.Errorf("no buttons: expected 0xFF, got 0x%02X", val)
+	}
+
+	e.SetInput(1, 1<<coreif.ButtonUp|1<<5)
+	// Up (bit 0) and B (bit 4) pressed, active low
+	if val := e.bus.Read8(0xA10005); val != 0xEE {
+		t.Errorf("player 2 Up+B: expected 0xEE, got 0x%02X", val)
+	}
+
+	// Player 1 input must not appear on port 2
+	e.SetInput(1, 0)
+	e.SetInput(0, 1<<coreif.ButtonUp)
+	if val := e.bus.Read8(0xA10005); val != 0xFF {
+		t.Errorf("player 1 input on port 2: expected 0xFF, got 0x%02X", val)
 	}
 }
