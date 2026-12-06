@@ -7,14 +7,6 @@ import (
 	"github.com/user-none/go-chip-z80"
 )
 
-// Flat address boundaries for ReadMemory.
-const (
-	mainRAMStart = 0x000000
-	mainRAMEnd   = 0x00FFFF
-	z80RAMStart  = 0x010000
-	z80RAMEnd    = 0x011FFF
-)
-
 // Emulator contains fields shared by all platform implementations
 type Emulator struct {
 	m68k   *m68k.CPU
@@ -287,37 +279,6 @@ func (e *Emulator) SetSRAM(data []byte) {
 	e.bus.SetSRAM(data)
 }
 
-// ReadMainRAM reads a single byte from 68K main RAM.
-func (e *Emulator) ReadMainRAM(addr uint16) byte {
-	return e.bus.ram[addr]
-}
-
-// ReadZ80RAM reads a single byte from Z80 RAM.
-// Returns 0 for addresses beyond the 8KB Z80 RAM range.
-func (e *Emulator) ReadZ80RAM(addr uint16) byte {
-	if addr >= z80RAMSize {
-		return 0
-	}
-	return e.bus.z80RAM[addr]
-}
-
-// GetMainRAM returns a copy of the 68K main RAM.
-func (e *Emulator) GetMainRAM() []byte {
-	out := make([]byte, mainRAMSize)
-	copy(out, e.bus.ram[:])
-	return out
-}
-
-// SetMainRAM writes data into the 68K main RAM.
-func (e *Emulator) SetMainRAM(data []byte) {
-	copy(e.bus.ram[:], data)
-}
-
-// GetSRAMSize returns the size of the SRAM in bytes, or 0 if none.
-func (e *Emulator) GetSRAMSize() int {
-	return len(e.bus.sram)
-}
-
 // Close releases any resources held by the emulator.
 func (e *Emulator) Close() {}
 
@@ -334,60 +295,3 @@ func (e *Emulator) SetOption(key string, value string) {
 
 // SetBIOS is a no-op; the Mega Drive does not use an external BIOS.
 func (e *Emulator) SetBIOS(key string, data []byte) error { return nil }
-
-// ReadMemory reads from a flat address into buf and returns the number
-// of bytes read.
-func (e *Emulator) ReadMemory(addr uint32, buf []byte) uint32 {
-	var count uint32
-	for i := range buf {
-		cur := addr + uint32(i)
-		var b byte
-		switch {
-		case cur >= mainRAMStart && cur <= mainRAMEnd:
-			b = e.ReadMainRAM(uint16(cur - mainRAMStart))
-		case cur >= z80RAMStart && cur <= z80RAMEnd:
-			b = e.ReadZ80RAM(uint16(cur - z80RAMStart))
-		default:
-			return count
-		}
-		buf[i] = b
-		count++
-	}
-	return count
-}
-
-// MemoryMap returns a list of available memory regions with sizes.
-func (e *Emulator) MemoryMap() []coreif.MemoryRegion {
-	regions := []coreif.MemoryRegion{
-		{Type: coreif.MemorySystemRAM, Size: mainRAMSize},
-	}
-	if sramSize := e.GetSRAMSize(); sramSize > 0 {
-		regions = append(regions, coreif.MemoryRegion{
-			Type: coreif.MemorySaveRAM,
-			Size: sramSize,
-		})
-	}
-	return regions
-}
-
-// ReadRegion returns a copy of the specified memory region.
-func (e *Emulator) ReadRegion(regionType int) []byte {
-	switch regionType {
-	case coreif.MemorySystemRAM:
-		return e.GetMainRAM()
-	case coreif.MemorySaveRAM:
-		return e.GetSRAM()
-	default:
-		return nil
-	}
-}
-
-// WriteRegion writes data to the specified memory region.
-func (e *Emulator) WriteRegion(regionType int, data []byte) {
-	switch regionType {
-	case coreif.MemorySystemRAM:
-		e.SetMainRAM(data)
-	case coreif.MemorySaveRAM:
-		e.SetSRAM(data)
-	}
-}

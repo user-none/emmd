@@ -12,11 +12,10 @@ type Factory struct{}
 // SystemInfo returns system metadata for UI configuration.
 func (f *Factory) SystemInfo() coreif.SystemInfo {
 	return coreif.SystemInfo{
-		Name:            "emmd",
-		ConsoleName:     "Sega Genesis",
-		Extensions:      []string{".md", ".bin", ".gen"},
-		ScreenWidth:     core.ScreenWidth,
-		MaxScreenHeight: core.MaxScreenHeight,
+		ConsoleName:  "Sega Genesis",
+		Extensions:   []string{".md", ".bin", ".gen"},
+		ScreenWidth:  core.ScreenWidth,
+		ScreenHeight: core.MaxScreenHeight,
 		// NTSC pixel aspect ratio for H40 mode (32:35).
 		// The Genesis master clock is 53.693175 MHz. In H40, the pixel
 		// clock is master/8 and 320 active pixels span 2560 master clocks
@@ -52,12 +51,7 @@ func (f *Factory) SystemInfo() coreif.SystemInfo {
 				Category:    coreif.CoreOptionCategoryInput,
 			},
 		},
-		MetadataVariants: []coreif.MetadataVariant{
-			{Name: "Mega Drive", RDBName: "Sega - Mega Drive - Genesis", ThumbnailRepo: "Sega_-_Mega_Drive_-_Genesis"},
-		},
-		DataDirName:     "emmd",
-		ConsoleID:       1,
-		CoreName:        emmd.Name,
+		CoreName:        emmd.CoreName,
 		CoreVersion:     emmd.Version,
 		SerializeSize:   core.SerializeSize(),
 		BigEndianMemory: true,

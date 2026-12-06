@@ -44,7 +44,7 @@ characteristics most associated with the Genesis sound.
 
 ## Building
 
-Requires Go 1.25+.
+Requires Go 1.26+.
 
 ### Desktop Application
 
@@ -70,6 +70,17 @@ make all
 
 Builds desktop target
 
+### Version
+
+The version is stamped at link time with `VERSION`:
+
+```
+make desktop VERSION=1.2.0
+```
+
+Without `VERSION` a release source archive reports its tag, and any other
+build reports `0.0.0`.
+
 ## Running
 
 ### Launch the full UI
@@ -78,27 +89,10 @@ Builds desktop target
 emmd
 ```
 
-### Direct (no UI)
+### Development runner
 
-Launch with a ROM file:
-
-```
-emmd -rom <path-to-rom> [-region auto|ntsc|pal] [-six-button=true|false]
-```
-
-
-**Flags:**
-
-| Flag          | Default | Description                              |
-|--------|-----|---------------------|
-| `-rom`        |         | Path to ROM file (opens UI if omitted)   |
-| `-region`     | `auto`  | Region: `auto`, `ntsc`, or `pal`         |
-| `-six-button` | `true`  | Enable 6-button controller               |
-
-Region defaults to `auto` which reads the ROM header region field and
-prefers NTSC for multi-region ROMs. The 6-button controller is enabled by
-default; use `-six-button=false` to force 3-button mode for games that have
-compatibility issues with 6-button detection.
+`utils/dev_runner` runs a ROM directly without the library UI. See
+`utils/README.md`.
 
 ### Controls
 
@@ -244,12 +238,16 @@ Multi-region ROMs default to NTSC. Manual override is available via the
 ## Architecture
 
 ```
+version.go             Application name and version
 cmd/
-  desktop/             Desktop entry point (Ebiten UI)
+  desktop/             Desktop entry point (eblitui desktop UI)
+    icon.png             Application icon
+  ios/                 iOS entry point (built only with the ios tag)
 adapter/
-  adapter.go           CoreFactory: system info, emulator creation, region detection
-emu/                   Core emulator (platform-independent)
+  adapter.go           CoreFactory: system info and emulator creation
+core/                  Core emulator (platform-independent)
   emulator.go            Main loop: per-scanline CPU sync, interrupt dispatch, audio mix
+  memory.go              Native bus and flat memory access for the UI
   audio.go               FM+PSG mixing and Model 1 VA3 low-pass filter
   ym2612.go              YM2612 FM synthesizer (channels, operators, algorithms)
   ym2612_operator.go     Operator phase/amplitude computation, ladder effect
@@ -269,23 +267,24 @@ emu/                   Core emulator (platform-independent)
   region.go              NTSC/PAL timing constants and ROM region detection
   rom.go                 ROM header parsing and checksum validation
   serialize.go           Save state serialization and deserialization
-  version.go             Application name and version constants
+utils/
+  dev_runner/          Development runner
 assets/
-  icon.png               Application icon
   macos_info.plist       macOS app bundle metadata
 docs/                    Technical reference documentation
 ```
 
-The core `emu/` package is fully platform-independent. It implements the
-`eblitui/api` interfaces:
+The `core/` package is platform-independent. It implements the
+`eblitui/coreif` interfaces:
 
 - **Emulator** - frame execution, framebuffer, audio, input
 - **SaveStater** - save and load state with CRC verification
 - **BatterySaver** - SRAM get/set for persistent saves
-- **MemoryInspector** - read individual bytes from RAM regions
-- **MemoryMapper** - enumerate and access memory regions
+- **Memory** - RAM access by native 68000 bus address (main RAM at
+  `$FF0000`, Z80 RAM at `$A00000`) and by the flat RetroAchievements
+  layout (main RAM at `$000000`, cartridge RAM at `$010000`)
 
-The `adapter/` package bridges between the core and the UI frameworks by
+The `adapter/` package bridges between the core and the UI by
 implementing `CoreFactory`. The `cmd/` packages are thin entry points that
 wire the adapter to a specific frontend.
 
@@ -308,7 +307,7 @@ loading states from different ROMs.
 ## Testing
 
 ```
-go test ./emu/ -count=1
+go test ./... -count=1
 ```
 
 The test suite covers:

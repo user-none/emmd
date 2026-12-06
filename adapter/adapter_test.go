@@ -1,0 +1,83 @@
+package adapter
+
+import (
+	"testing"
+
+	"github.com/user-none/eblitui/coreif"
+	"github.com/user-none/emmd"
+	"github.com/user-none/emmd/core"
+)
+
+func TestSystemInfo(t *testing.T) {
+	info := (&Factory{}).SystemInfo()
+
+	if info.ConsoleName != "Sega Genesis" {
+		t.Errorf("ConsoleName = %q", info.ConsoleName)
+	}
+	if info.ScreenWidth != core.ScreenWidth || info.ScreenHeight != core.MaxScreenHeight {
+		t.Errorf("screen = %dx%d, want %dx%d", info.ScreenWidth, info.ScreenHeight, core.ScreenWidth, core.MaxScreenHeight)
+	}
+	if info.SampleRate != 48000 {
+		t.Errorf("SampleRate = %d, want 48000", info.SampleRate)
+	}
+	if info.Players != 2 {
+		t.Errorf("Players = %d, want 2", info.Players)
+	}
+	if !info.BigEndianMemory {
+		t.Error("BigEndianMemory = false, want true")
+	}
+	if info.Disc {
+		t.Error("Disc = true, want false")
+	}
+	if info.CoreName != emmd.CoreName || info.CoreVersion != emmd.Version {
+		t.Errorf("core = %q %q, want %q %q", info.CoreName, info.CoreVersion, emmd.CoreName, emmd.Version)
+	}
+	if info.SerializeSize != core.SerializeSize() {
+		t.Errorf("SerializeSize = %d, want %d", info.SerializeSize, core.SerializeSize())
+	}
+	if len(info.Extensions) == 0 {
+		t.Error("Extensions is empty")
+	}
+}
+
+func TestSystemInfoButtonsUnique(t *testing.T) {
+	info := (&Factory{}).SystemInfo()
+	seen := make(map[int]string)
+	for _, b := range info.Buttons {
+		if b.ID < 4 {
+			t.Errorf("button %s uses d-pad bit %d", b.Name, b.ID)
+		}
+		if prev, ok := seen[b.ID]; ok {
+			t.Errorf("buttons %s and %s share bit %d", prev, b.Name, b.ID)
+		}
+		seen[b.ID] = b.Name
+	}
+}
+
+func TestSystemInfoSixButtonOption(t *testing.T) {
+	info := (&Factory{}).SystemInfo()
+	for _, o := range info.CoreOptions {
+		if o.Key == "six_button" {
+			if o.Type != coreif.CoreOptionBool || o.Category != coreif.CoreOptionCategoryInput {
+				t.Errorf("six_button option = %+v", o)
+			}
+			return
+		}
+	}
+	t.Error("six_button option missing")
+}
+
+func TestCreateEmulatorInterfaces(t *testing.T) {
+	emu := (&Factory{}).CreateEmulator()
+	defer emu.Close()
+
+	if _, ok := emu.(coreif.Memory); !ok {
+		t.Error("emulator does not implement coreif.Memory")
+	}
+	if _, ok := emu.(coreif.SaveStater); !ok {
+		t.Error("emulator does not implement coreif.SaveStater")
+	}
+	if _, ok := emu.(coreif.BatterySaver); !ok {
+		t.Error("emulator does not implement coreif.BatterySaver")
+	}
+}

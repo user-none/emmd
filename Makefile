@@ -7,16 +7,25 @@ APP_NAME := emmd
 APP_BUNDLE := $(BUILD_DIR)/$(APP_NAME).app
 
 # Source files
-ICON_MASTER := assets/icon.png
+ICON_MASTER := cmd/desktop/icon.png
 ICON_ICNS := $(BUILD_DIR)/icon.icns
 IOS_ICON := ios/Sources/Resources/Assets.xcassets/AppIcon.appiconset/icon.png
+
+# Version stamped into the binary with -ldflags. Supplied on the command line
+# (make ... VERSION=...). When empty (a plain local build or a source tarball)
+# no version is injected and the binary resolves its version at runtime from
+# the archive substitution.
+VERSION ?=
+ifneq ($(VERSION),)
+VERSION_LDFLAGS := -X github.com/user-none/emmd.Version=$(VERSION)
+endif
 
 # Build all targets
 all: desktop
 
 # Build the desktop binary
 desktop:
-	go build -o $(BUILD_DIR)/emmd ./cmd/desktop/
+	go build -ldflags "$(VERSION_LDFLAGS)" -o $(BUILD_DIR)/emmd ./cmd/desktop/
 
 # Build macOS .app bundle
 macos: desktop icons

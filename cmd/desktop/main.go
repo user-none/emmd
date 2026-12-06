@@ -1,36 +1,33 @@
 //go:build !ios
 
+// Command desktop runs the emmd Mega Drive core under the eblitui desktop
+// UI.
 package main
 
 import (
-	"flag"
+	_ "embed"
 	"log"
 
 	"github.com/user-none/eblitui/desktop"
+	"github.com/user-none/emmd"
 	"github.com/user-none/emmd/adapter"
 )
 
-func main() {
-	romPath := flag.String("rom", "", "path to ROM file (opens UI if not provided)")
-	sixButton := flag.Bool("six-button", true, "enable 6-button controller")
-	flag.Parse()
+//go:embed icon.png
+var icon []byte
 
+func main() {
 	factory := &adapter.Factory{}
 
-	if *romPath != "" {
-		options := map[string]string{}
-		if *sixButton {
-			options["six_button"] = "true"
-		} else {
-			options["six_button"] = "false"
-		}
-		if err := desktop.RunDirect(factory, *romPath, options, nil); err != nil {
-			log.Fatal(err)
-		}
-		return
+	emu := desktop.Emulator{
+		Name:                       emmd.Name,
+		Version:                    emmd.Version,
+		DataDirName:                "emmd",
+		Icon:                       icon,
+		RetroAchievementsConsoleID: 1,
 	}
 
-	if err := desktop.Run(factory); err != nil {
+	if err := desktop.Run(factory, emu); err != nil {
 		log.Fatal(err)
 	}
 }
