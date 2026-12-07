@@ -241,7 +241,7 @@ Multi-region ROMs default to NTSC. Manual override is available via the
 version.go             Application name and version
 cmd/
   desktop/             Desktop entry point (eblitui desktop UI)
-    icon.png             Application icon
+    icon.webp            Application icon
   ios/                 iOS entry point (built only with the ios tag)
 adapter/
   adapter.go           CoreFactory: system info and emulator creation

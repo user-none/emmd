@@ -16,7 +16,7 @@ import (
 	"github.com/user-none/emmd/adapter"
 )
 
-//go:embed icon.png
+//go:embed icon.webp
 var icon []byte
 
 func main() {
