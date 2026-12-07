@@ -1,41 +1,105 @@
-.PHONY: all clean desktop macos icons
+.PHONY: all clean desktop windows macos appimage icons
 
 # Output directories
 BUILD_DIR := build
 ICONSET_DIR := $(BUILD_DIR)/icon.iconset
 APP_NAME := emmd
 APP_BUNDLE := $(BUILD_DIR)/$(APP_NAME).app
+APPDIR := $(BUILD_DIR)/AppDir
+
+# AppImage architecture. Defaults to the host machine's architecture so a local
+# build produces a matching AppImage. CI overrides this (make ... APPIMAGE_ARCH=)
+# to label cross-runner artifacts. The value follows the AppImage/linuxdeploy
+# naming convention (x86_64, aarch64). The variables built from it below are
+# recursively expanded, so uname runs only when the appimage target expands
+# them and never on another platform's build.
+APPIMAGE_ARCH ?= $(shell uname -m)
 
 # Source files
 ICON_MASTER := cmd/desktop/icon.webp
+ICON_PNG := packaging/icon-512.png
 ICON_ICNS := $(BUILD_DIR)/icon.icns
 ICON_GRID := $(BUILD_DIR)/icon_grid.png
+DESKTOP_FILE := packaging/emmd.desktop
 IOS_ICON := ios/Sources/Resources/Assets.xcassets/AppIcon.appiconset/icon.png
 
+# AppImage tooling. linuxdeploy and its appimage plugin must be on PATH.
+LINUXDEPLOY ?= linuxdeploy
+
 # Version stamped into the binary with -ldflags. Supplied on the command line
-# (make ... VERSION=...). When empty (a plain local build or a source tarball)
-# no version is injected and the binary resolves its version at runtime from
-# the archive substitution.
+# (make ... VERSION=...) so CI can stamp the same value it uses for artifact
+# filenames. When empty (a plain local build or a source tarball) no version
+# is injected and the binary resolves its version at runtime from the archive
+# substitution or embedded build info.
 VERSION ?=
 ifneq ($(VERSION),)
 VERSION_LDFLAGS := -X github.com/user-none/emmd.Version=$(VERSION)
 endif
+
+# Update signing public keys stamped into the binary with -ldflags. Only the
+# release workflow supplies them (make ... UPDATE_KEYS=...). When empty no keys
+# are injected and the update system is off. The value only holds base64
+# characters, ':' and ',' so it needs no quoting.
+UPDATE_KEYS ?=
+ifneq ($(UPDATE_KEYS),)
+UPDATE_KEYS_LDFLAGS := -X main.updateKeys=$(UPDATE_KEYS)
+endif
+
+# The macOS bundle's versions, stamped into its Info.plist from VERSION.
+# CFBundleShortVersionString must be dotted integers, so it is VERSION when
+# that is a release version (MAJOR.MINOR.PATCH), or 0.0.0 for a commit hash
+# or no VERSION (the binary's own default). A commit hash can start with a
+# digit, so the whole value is matched. It is recursively expanded, so the
+# shell check runs only when the macos target uses it. CFBundleVersion
+# carries VERSION as given.
+BUNDLE_SHORT_VERSION = $(if $(shell echo '$(VERSION)' | grep -Ex '[0-9]+\.[0-9]+\.[0-9]+'),$(VERSION),0.0.0)
+BUNDLE_VERSION := $(if $(VERSION),$(VERSION),0.0.0)
+
+# The version segment is dropped when no VERSION is supplied (plain local builds).
+ifneq ($(VERSION),)
+APPIMAGE_NAME = $(APP_NAME)-$(VERSION)-$(APPIMAGE_ARCH).AppImage
+else
+APPIMAGE_NAME = $(APP_NAME)-$(APPIMAGE_ARCH).AppImage
+endif
+APPIMAGE = $(BUILD_DIR)/$(APPIMAGE_NAME)
 
 # Build all targets
 all: desktop
 
 # Build the desktop binary
 desktop:
-	go build -ldflags "$(VERSION_LDFLAGS)" -o $(BUILD_DIR)/emmd ./cmd/desktop/
+	go build -ldflags "$(VERSION_LDFLAGS) $(UPDATE_KEYS_LDFLAGS)" -o $(BUILD_DIR)/emmd ./cmd/desktop/
 
-# Build macOS .app bundle
-macos: desktop icons
+# Build the Windows desktop binary as a GUI subsystem app so no console
+# window is opened when it runs.
+windows:
+	go build -ldflags '-H=windowsgui -s -w -extldflags "-static -lpthread" $(VERSION_LDFLAGS) $(UPDATE_KEYS_LDFLAGS)' -o $(BUILD_DIR)/emmd.exe ./cmd/desktop/
+
+# Build a Linux AppImage.
+appimage:
+	go build -ldflags "-s -w $(VERSION_LDFLAGS) $(UPDATE_KEYS_LDFLAGS)" -o $(BUILD_DIR)/emmd ./cmd/desktop/
+	@rm -rf $(APPDIR)
+	APPIMAGE_EXTRACT_AND_RUN=1 ARCH=$(APPIMAGE_ARCH) OUTPUT=$(APPIMAGE_NAME) $(LINUXDEPLOY) \
+		--appdir $(APPDIR) \
+		--executable $(BUILD_DIR)/emmd \
+		--desktop-file $(DESKTOP_FILE) \
+		--icon-file $(ICON_PNG) \
+		--icon-filename $(APP_NAME) \
+		--output appimage
+	@mv $(APPIMAGE_NAME) $(APPIMAGE)
+	@echo "Created $(APPIMAGE)"
+
+# Build macOS .app bundle.
+macos: icons
+	go build -ldflags "-s -w $(VERSION_LDFLAGS) $(UPDATE_KEYS_LDFLAGS)" -o $(BUILD_DIR)/emmd ./cmd/desktop/
 	@echo "Creating $(APP_NAME).app bundle..."
 	@mkdir -p "$(APP_BUNDLE)/Contents/MacOS"
 	@mkdir -p "$(APP_BUNDLE)/Contents/Resources"
 	@cp $(BUILD_DIR)/emmd "$(APP_BUNDLE)/Contents/MacOS/"
 	@cp $(ICON_ICNS) "$(APP_BUNDLE)/Contents/Resources/icon.icns"
-	@cp assets/macos_info.plist "$(APP_BUNDLE)/Contents/Info.plist"
+	@cp packaging/macos_info.plist "$(APP_BUNDLE)/Contents/Info.plist"
+	@plutil -replace CFBundleShortVersionString -string "$(BUNDLE_SHORT_VERSION)" "$(APP_BUNDLE)/Contents/Info.plist"
+	@plutil -replace CFBundleVersion -string "$(BUNDLE_VERSION)" "$(APP_BUNDLE)/Contents/Info.plist"
 	@echo "APPL????" > "$(APP_BUNDLE)/Contents/PkgInfo"
 	@echo "Signing app bundle..."
 	@codesign --force --sign - --deep "$(APP_BUNDLE)"

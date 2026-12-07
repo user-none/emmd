@@ -60,7 +60,24 @@ Produces `build/emmd`.
 make macos
 ```
 
-Creates `build/emmd.app` with proper icon and code signing.
+Creates `build/emmd.app` with its icon, ad hoc signed.
+
+### Windows
+
+```
+make windows
+```
+
+Produces `build/emmd.exe` as a GUI application (no console window).
+
+### Linux AppImage
+
+```
+make appimage
+```
+
+Produces `build/emmd-<arch>.AppImage`. Requires `linuxdeploy` and its
+AppImage plugin on `PATH`.
 
 ### All Targets
 
@@ -269,8 +286,10 @@ core/                  Core emulator (platform-independent)
   serialize.go           Save state serialization and deserialization
 utils/
   dev_runner/          Development runner
-assets/
+packaging/
   macos_info.plist       macOS app bundle metadata
+  emmd.desktop           Linux desktop entry for the AppImage
+  icon-512.png           Linux AppImage icon
 docs/                    Technical reference documentation
 ```
 
