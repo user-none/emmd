@@ -36,11 +36,15 @@ const (
 )
 
 // ProductNumber returns the cartridge serial from the ROM header product
-// code at $180-$18D, with the type (when present) removed and padding
-// spaces dropped ("GM G-4098  -00" gives "G-4098-00", "MK-1136       "
-// gives "MK-1136"). It returns false when the ROM is too short to hold the
-// field, the field holds a byte that is not printable ASCII, or no serial
-// remains.
+// code at $180-$18D, with the type (when present) removed, padding
+// spaces dropped and leading dashes trimmed ("GM G-4098  -00" gives
+// "G-4098-00", "MK-1136       " gives "MK-1136", "GM -T-69046-00" gives
+// "T-69046-00"). It returns false when the ROM is too short to hold the
+// field, the field holds a byte that is not printable ASCII, no serial
+// remains, or the serial is not a valid product number: a character
+// other than a letter, digit or one of - . , _ (the only characters
+// found in real headers), or a trailing dot. Prototypes often carry
+// such placeholders ("??-????-00").
 func ProductNumber(rom []byte) (string, bool) {
 	if len(rom) < productCodeEnd {
 		return "", false
@@ -60,10 +64,25 @@ func ProductNumber(rom []byte) (string, bool) {
 			b.WriteByte(c)
 		}
 	}
-	if b.Len() == 0 {
+	pn := strings.TrimLeft(b.String(), "-")
+	if pn == "" || pn[len(pn)-1] == '.' {
 		return "", false
 	}
-	return b.String(), true
+	for i := 0; i < len(pn); i++ {
+		if !isProductNumberChar(pn[i]) {
+			return "", false
+		}
+	}
+	return pn, true
+}
+
+// isProductNumberChar reports whether c may appear in a product number.
+func isProductNumberChar(c byte) bool {
+	switch {
+	case c >= 'A' && c <= 'Z', c >= 'a' && c <= 'z', c >= '0' && c <= '9':
+		return true
+	}
+	return c == '-' || c == '.' || c == ',' || c == '_'
 }
 
 // hasProductType reports whether the product code field starts with a

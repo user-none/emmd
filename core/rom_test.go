@@ -177,6 +177,70 @@ func TestProductNumber_Type(t *testing.T) {
 	}
 }
 
+func TestProductNumber_LeadingDash(t *testing.T) {
+	tests := []struct {
+		field string
+		want  string
+	}{
+		{"GM -T-69046-00", "T-69046-00"},
+		{"GM -T-69046-50", "T-69046-50"},
+		{"GM --T-1234-00", "T-1234-00"},
+		{"-T-1234-00    ", "T-1234-00"},
+		{"GM - T-1234-00", "T-1234-00"},
+		{"GM -0         ", "0"},
+	}
+	for _, tt := range tests {
+		got, ok := ProductNumber(productCodeROM(0x200, tt.field))
+		if !ok || got != tt.want {
+			t.Errorf("%q: got %q, %v; want %q, true", tt.field, got, ok, tt.want)
+		}
+	}
+}
+
+func TestProductNumber_AllowedPunctuation(t *testing.T) {
+	tests := []struct {
+		field string
+		want  string
+	}{
+		{"GM T-12016,0.0", "T-12016,0.0"},
+		{"GM_T-08105600 ", "GM_T-08105600"},
+		{"BIOSver2.11   ", "BIOSver2.11"},
+		{"GM G-40861.00 ", "G-40861.00"},
+		{"GM T-40___-00 ", "T-40___-00"},
+	}
+	for _, tt := range tests {
+		got, ok := ProductNumber(productCodeROM(0x200, tt.field))
+		if !ok || got != tt.want {
+			t.Errorf("%q: got %q, %v; want %q, true", tt.field, got, ok, tt.want)
+		}
+	}
+}
+
+func TestProductNumber_Rejected(t *testing.T) {
+	fields := []string{
+		"GM ??-????-00 ",
+		"GM ACLD???-00 ",
+		"******???-00  ",
+		"PROGRAMERBy:  ",
+		"GM T-.oOOo.   ",
+		"GM .          ",
+		"GM ..         ",
+		"GM -          ",
+		"GM - - -      ",
+	}
+	for _, field := range fields {
+		if got, ok := ProductNumber(productCodeROM(0x200, field)); ok {
+			t.Errorf("%q: got %q, true; want false", field, got)
+		}
+	}
+	for _, c := range "\"'*<>?|/\\:;`!#$%&()+=@[]^{}~" {
+		field := "GM T-12" + string(c) + "46 -00"
+		if got, ok := ProductNumber(productCodeROM(0x200, field)); ok {
+			t.Errorf("%q: got %q, true; want false", field, got)
+		}
+	}
+}
+
 func TestProductNumber_NoSerial(t *testing.T) {
 	for _, field := range []string{"              ", "GM            "} {
 		if got, ok := ProductNumber(productCodeROM(0x200, field)); ok {
