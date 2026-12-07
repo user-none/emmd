@@ -167,7 +167,11 @@ to 68K addresses $000000-$007FFF (beginning of cartridge ROM).
 When the Z80 reads or writes to $8000-$FFFF, the bus arbiter pauses the 68K,
 performs the access on the 68K bus, then resumes the 68K. This introduces delays
 of approximately 2-5 Z80 cycles for the Z80 and 1-6 68K cycles for the 68K per
-access.
+access. Bus conflicts between the two CPUs are resolved first come, first
+served.
+
+Sega's Mega Drive Sound Development Manual states that the 68K work RAM
+($FF0000-$FFFFFF) can only be written, not read, through the bank window.
 
 ---
 
@@ -201,24 +205,31 @@ the bus. The 68K must poll the register until bit 0 reads 0.
 | Assert reset | $0000 | $00 | Hold Z80 in reset state |
 | Deassert reset | $0100 | $01 | Release Z80 from reset |
 
+Asserting reset clears the Z80's program counter and registers and stops it.
+Releasing reset starts it running from $0000.
+
 The Z80 /RESET line must be held low for a minimum of 3 Z80 clock cycles
-(~838 ns) for the reset to take effect. In practice, software waits
-approximately 192 68K cycles.
+(~838 ns) for the reset to take effect.
 
 **IMPORTANT**: The YM2612 shares the Z80 reset line. Resetting the Z80 also
-resets the YM2612.
+resets the YM2612, which needs its reset held for 192 of its master clock
+cycles. The YM2612 master clock is the 68K clock, so software waits at least
+192 68K cycles (about 25 us). Sega's Mega Drive Sound Development Manual
+prints the required reset time as "26ms".
 
 ### 4.3 Standard Z80 Initialization Sequence
 
-1. Assert Z80 reset: write $0000 to $A11200
-2. Request Z80 bus: write $0100 to $A11100
-3. Deassert Z80 reset: write $0100 to $A11200
-4. Poll $A11100 until bit 0 reads 0 (bus granted)
-5. Load Z80 program to $A00000-$A01FFF using byte writes
-6. Assert Z80 reset: write $0000 to $A11200
-7. Wait at least 192 68K cycles
+This follows the order in Sega's Mega Drive Sound Development Manual, with
+the bus grant poll and the reset hold time added:
+
+1. Request Z80 bus: write $0100 to $A11100
+2. Deassert Z80 reset: write $0100 to $A11200
+3. Poll $A11100 until bit 0 reads 0 (bus granted)
+4. Load Z80 program to $A00000-$A01FFF using byte writes
+5. Assert Z80 reset: write $0000 to $A11200
+6. Release bus: write $0000 to $A11100
+7. Wait at least 192 68K cycles from step 5
 8. Deassert reset: write $0100 to $A11200
-9. Release bus: write $0000 to $A11100
 
 The Z80 now executes from address $0000 in its RAM.
 
@@ -234,10 +245,11 @@ operation:
 
 ### 4.5 Access Constraints
 
-- Z80 address space can only be accessed by the 68K when the 68K holds the bus
-  (BUSREQ granted) and the Z80 is not in reset
-- Only byte-wide (8-bit) writes to Z80 RAM are reliable; the Z80 bus is 8 bits
-  wide
+- Z80 address space ($A00000-$A07FFF, including the YM2612 ports) can only be
+  accessed by the 68K when the 68K holds the bus (BUSREQ granted) and the Z80
+  is not in reset
+- The Z80 data bus is 8 bits wide: only byte accesses (reads and writes) to
+  the Z80 area transfer correct data
 - Halting the Z80 during VDP DMA transfers is recommended on early board
   revisions to avoid bus conflicts
 
@@ -307,6 +319,9 @@ delay loops to avoid this.
 
 If interrupts are disabled (DI) when /INT is asserted, the interrupt is lost for
 that frame. The Z80 has no NMI connection in normal Genesis operation.
+
+The VBlank interrupt is the only Z80 interrupt source. The YM2612 timer
+interrupts are not connected.
 
 ---
 
@@ -968,6 +983,9 @@ to Model 2 with FC1004.
 
 ## Sources
 
+- Mega Drive Sound Development Manual (Sega), English translation in
+  `manuals/Mega Drive Sound Development Manual.md` - Z80 map, bus request and
+  reset, byte access rule, Z80 interrupt
 - [Sega Genesis Technical Overview v1.00 (Sega, 1991)](https://segaretro.org/images/1/18/GenesisTechnicalOverview.pdf) - Official Sega hardware documentation
 - [Charles MacDonald - Genesis Hardware Notes (gen-hw.txt)](https://gendev.spritesmind.net/mirrors/cmd/gen-hw.txt) - Comprehensive hardware reference including controller protocol
 - [Plutiedev - Controllers](https://plutiedev.com/controllers) - Controller reading protocol and 6-button state machine

@@ -19,7 +19,7 @@ YM2608 (OPNA).
 - 2 software timers (Timer A: 10-bit, Timer B: 8-bit)
 - Stereo output (per-channel L/R panning)
 - 9-bit internal DAC
-- SSG-EG envelope modes (undocumented/advanced)
+- SSG-type envelope modes (SSG-EG)
 
 ### Clock and Timing
 
@@ -46,27 +46,53 @@ The YM2612 is accessed through 4 ports:
 
 - Z80 addresses mirror throughout $4000-$5FFF
 - To write: set address port first, then write data to data port
+- The address written is retained until the next address write, so repeated
+  writes to the same register need only one address write
 - The Z80 accesses the YM2612 directly; the 68000 must assert BUSREQ first
 
 ### Read Port ($4000)
 
 | Bit | Function |
 |-----|----------|
-| 7 | Busy flag (processing a write, ~32 internal cycles) |
+| 7 | Busy flag (set while a write is processed; see Write Wait Times) |
 | 1 | Timer B overflow flag |
 | 0 | Timer A overflow flag |
+
+Note: the YM2612 Application Manual and the Genesis Sound Software Manual both
+draw the two flags as "A B" in D1-D0 without labeling each bit, which read by
+position would place Timer A in bit 1. The bit 0 = Timer A assignment above
+needs validation against hardware.
 
 **Hardware variant differences:**
 - Discrete YM2612: reads from $4001-$4003 return decaying last-read value (~250ms decay)
 - YM3438: reads from $4001-$4003 mirror $4000 (always current status)
 
+### Write Wait Times
+
+After each write the chip is busy for a number of master clock cycles that
+depends on the register written:
+
+| Write | Registers | Wait (master clock cycles) |
+|-------|-----------|----------------------------|
+| Address | $21-$B6 | 17 |
+| Data | $21-$9E | 83 |
+| Data | $A0-$B6 | 47 |
+
 ### Register Address Ranges
 
 | Range | Type |
 |-------|------|
-| $20-$2F | Global registers |
+| $20-$2F | Global registers (part I only; part II has none) |
 | $30-$9F | Per-operator registers |
 | $A0-$BF | Per-channel registers |
+
+$21 and $2C are LSI test registers and are not used by software. Within each
+per-operator group, addresses with the low two bits equal to 3 ($33, $37, $3B
+and so on) do not exist.
+
+### Reset
+
+The /IC reset pulse must be held low for 192 master clock cycles.
 
 ---
 
@@ -100,13 +126,20 @@ Disabling the LFO resets the 7-bit LFO counter to 0 and holds it there.
 - $24: bits 7-0 = TMRA bits 9-2
 - $25: bits 1-0 = TMRA bits 1-0
 
-Timer A overflow period: `(0x400 - TMRA) * 18.77 us`
+Timer A overflow period: `tA = 144 * (1024 - TMRA) / masterClock`, which is
+`(0x400 - TMRA) * 18.77 us` at the NTSC master clock.
 
 ### $26 - Timer B Frequency (8-bit)
 
 - Bits 7-0 = TMRB
 
-Timer B overflow period: `(0x100 - TMRB) * 300.34 us`
+Timer B overflow period: `tB = 2304 * (256 - TMRB) / masterClock`, which is
+`(0x100 - TMRB) * 300.34 us` at the NTSC master clock.
+
+The YM2612 Application Manual prints these formulas with constants 72 and 1152.
+The Sega sound tool material bound with it states that the manual's constants
+are wrong and twice that constant is correct (for example Timer B $CB for
+16 ms), which gives the 144 and 2304 above.
 
 ### $27 - Channel 3 Mode / Timer Control
 
@@ -128,15 +161,23 @@ Timer B overflow period: `(0x100 - TMRB) * 300.34 us`
 | 01 | Special (per-operator frequencies) |
 | 10 | CSM (composite sine mode / speech synthesis) |
 
+In CSM mode the operators also have individual frequencies, and Timer A
+overflow keys channel 3's operators on and off.
+
+Note: the sources disagree on the values. The Genesis Sound Software Manual
+lists 00 Normal, 01 Special, 10 Illegal. The YM2612 Application Manual
+(preliminary) lists 00 Normal, 01 CSM, 10 effect sound mode (per-slot
+frequencies). The values above follow the Sega manual for 01.
+
 ### $28 - Key On/Off
 
 | Bits | Field | Description |
 |------|-------|-------------|
-| 7 | OP4 | Operator 4 key state (1=on, 0=off) |
-| 6 | OP3 | Operator 3 key state |
-| 5 | OP2 | Operator 2 key state |
-| 4 | OP1 | Operator 1 key state |
-| 3-1 | - | Reserved (0) |
+| 7 | S4 | Slot 4 (OP4) key state (1=on, 0=off) |
+| 6 | S3 | Slot 3 (OP2) key state |
+| 5 | S2 | Slot 2 (OP3) key state |
+| 4 | S1 | Slot 1 (OP1) key state |
+| 3 | - | Unused |
 | 2-0 | CH | Channel selection |
 
 **Channel encoding:** Ch 1-3 = 000-010, Ch 4-6 = 100-110
@@ -164,13 +205,17 @@ output. Converted to signed by subtracting 128 (i.e., 0x80 is silence).
 
 Operator registers use a specific offset pattern within each register group.
 The lowest 2 bits select the channel (0-2), and bits 2-3 select the operator
-in a **swapped** order:
+in a **swapped** order.
+
+Naming used in this document: S1-S4 are the slot numbers used by the YM2612
+Application Manual (and by the $28 key bits and the algorithms). OP1-OP4
+number the operators in register order. S2 is OP3 and S3 is OP2.
 
 | Offset | Operator |
 |--------|----------|
 | +$00 | Slot 1 (OP1) |
-| +$08 | Slot 3 (OP3) |
-| +$04 | Slot 2 (OP2) |
+| +$04 | Slot 3 (OP2) |
+| +$08 | Slot 2 (OP3) |
 | +$0C | Slot 4 (OP4) |
 
 **IMPORTANT: Register slot order is S1, S3, S2, S4 - NOT sequential S1, S2, S3, S4.**
@@ -197,14 +242,15 @@ Channels 1-3 use Part I (address port $4000), channels 4-6 use Part II ($4002).
 - 0: multiplies base frequency by 0.5 (right shift by 1)
 - 1-15: multiplies by that value directly
 
-**DT values:**
+**DT values:** (bit 6 is the sign)
 - 000: no detune
 - 001-011: positive detune (+1 to +3 units, tone-dependent)
 - 100: no detune
 - 101-111: negative detune (-1 to -3 units, tone-dependent)
 
 Detune uses a 32-entry lookup table indexed by 5-bit key code derived from F-number
-and block. Maximum delta is 22 phase increment units.
+and block. Maximum delta is 22 phase increment units. The YM2612 Application Manual
+(Table 2.4) lists the detune amounts per block and note for a master clock of 8 MHz.
 
 **Detune overflow:** Subtractive detune can underflow from 0 to 0x1FFFF. This is
 intentional and important for GEMS sound driver compatibility.
@@ -259,7 +305,8 @@ controls modulation depth.
 **SL values:** Each step = 3 dB (32 attenuation units). SL=15 is special-cased
 to 0x3E0 (992) instead of 480.
 
-**RR:** Only 4 bits (vs 5 for other rates). Effective rate = 2*RR + 1.
+**RR:** Only 4 bits (vs 5 for other rates). 2*RR + 1 is used as the 5-bit rate
+value R in the rate calculation (Section 7).
 
 ### $90+ - SSG-EG (Envelope Generator Type)
 
@@ -312,6 +359,12 @@ The frequency only takes effect on the low byte write.
 phase_increment = Fnum * 2^(Block-1) / 2^20
 ```
 
+F-number for a note frequency:
+
+```
+Fnum = (144 * fnote * 2^20 / masterClock) / 2^(Block-1)
+```
+
 If Block=0, F-number is right-shifted by 1. Otherwise, left-shifted by (Block-1).
 
 **Approximate semitone F-numbers (for any block):**
@@ -338,12 +391,12 @@ When $27 bits 7-6 enable special mode, channel 3 operators get individual freque
 | Operator | Slot | High Register | Low Register |
 |----------|------|--------------|--------------|
 | OP1 | S1 | $AD | $A9 |
-| OP2 | S3 | $AE | $AA |
-| OP3 | S2 | $AC | $A8 |
+| OP2 | S3 | $AC | $A8 |
+| OP3 | S2 | $AE | $AA |
 | OP4 | S4 | $A6 | $A2 |
 
-Note: The register address order ($A8, $A9, $AA) does NOT match the operator
-functional order. $A8/$AC is S2 (OP3), $A9/$AD is S1 (OP1), $AA/$AE is S3 (OP2).
+Note: The register address order ($A8, $A9, $AA) does NOT match the slot
+order. $A8/$AC is S3 (OP2), $A9/$AD is S1 (OP1), $AA/$AE is S2 (OP3).
 
 OP4 uses the standard channel 3 frequency registers.
 
@@ -354,6 +407,12 @@ OP4 uses the standard channel 3 frequency registers.
 | 7-6 | - | Reserved (0) |
 | 5-3 | FB | OP1 self-modulation feedback level (0-7) |
 | 2-0 | ALGO | Algorithm selection (0-7) |
+
+**Feedback depth:**
+
+| FB | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
+|----|---|---|---|---|---|---|---|---|
+| Modulation depth | Off | pi/16 | pi/8 | pi/4 | pi/2 | pi | 2pi | 4pi |
 
 ### $B4-$B6 - Panning and LFO Sensitivity
 
@@ -414,13 +473,17 @@ The 10-bit phase output is the top 10 bits of the 20-bit counter.
 
 ### Key Code (for detune and rate scaling)
 
-5-bit key code derived from F-number and block:
+5-bit key code derived from the block and the top 4 bits of the 11-bit
+F-number (F11 is the most significant bit, F8 the fourth):
 
 ```
-key_code = (block << 1) | f_number_bit_10  // simplified
+N4 = F11
+N3 = (F11 AND (F10 OR F9 OR F8)) OR (NOT F11 AND F10 AND F9 AND F8)
+key_code = (block << 2) | (N4 << 1) | N3
 ```
 
-The exact derivation also considers F-number bits 8-9 for finer resolution.
+N4 and N3 divide each octave into 4 parts; with the 3-bit block this gives
+32 key codes over 8 octaves.
 
 ### Vibrato (LFO FM)
 
@@ -476,7 +539,7 @@ Key Off (any phase) --> Release
 ### Rate Calculation
 
 ```
-rate = 2 * R + Rks
+rate = 2 * R + Rks    (rate = 0 when R = 0)
 clamped to range [0, 63]
 ```
 
@@ -484,7 +547,7 @@ Where R is the register value for the current phase:
 - Attack: AR (5-bit, 0-31)
 - Decay: DR (5-bit, 0-31)
 - Sustain: SR (5-bit, 0-31)
-- Release: 2*RR + 1 (RR is 4-bit, so effective rate is always odd, minimum 1)
+- Release: 2*RR + 1 (RR is 4-bit, so R is always odd, minimum 1)
 
 ### Rate Scaling (Rks)
 
@@ -679,7 +742,7 @@ quantized before summing.
 
 ---
 
-## 9. SSG-EG Mode (Undocumented)
+## 9. SSG-EG Mode
 
 SSG-EG modifies the envelope generator behavior to create looping/alternating
 envelope shapes, similar to the SSG (PSG) envelope modes on the AY-3-8910.
@@ -691,11 +754,18 @@ envelope shapes, similar to the SSG (PSG) envelope modes on the AY-3-8910.
 | 0 | 0 | 0 | Repeating sawtooth (down) |
 | 0 | 0 | 1 | Single sawtooth then silence |
 | 0 | 1 | 0 | Triangle wave (repeating) |
-| 0 | 1 | 1 | Triangle, hold at 0 attenuation |
+| 0 | 1 | 1 | Single falling ramp, then jump to maximum level and hold |
 | 1 | 0 | 0 | Inverted repeating sawtooth (up) |
 | 1 | 0 | 1 | Inverted sawtooth then hold |
 | 1 | 1 | 0 | Inverted triangle (repeating) |
-| 1 | 1 | 1 | Inverted triangle, hold at max |
+| 1 | 1 | 1 | Single rising ramp, then jump to silence and hold |
+
+Bit 3 (SSGEG:EN) must be 1 for any of these shapes. With SSG-EG enabled the
+EG parameters are used as follows:
+
+1. AR is set to $1F.
+2. While keyed on, the envelope is shaped by DR, SR and SL.
+3. RR works as in normal mode and sets the decay after key off.
 
 ### Attenuation Range
 
@@ -712,7 +782,7 @@ else:
 ```
 
 The 4x multiplier is confirmed by Nemesis hardware research on SpritesMind.
-Earlier documentation incorrectly stated 6x. MAME also uses 4x.
+Earlier documentation incorrectly stated 6x.
 
 ### Output Inversion
 
@@ -737,7 +807,7 @@ Inversion only applies when SSG-EG is enabled AND operator is NOT in Release pha
 
 ### Attack Rate Requirement
 
-The YM2608 manual states SSG-EG should only be used with AR=31 (maximum).
+The YM2612 Application Manual states AR is set to $1F (31) when SSG-EG is used.
 With AR=31, Attack phase is always skipped. Lower attack rates create
 unpredictable behavior (some games like Olympic Gold depend on this).
 
@@ -789,7 +859,12 @@ PMS is set per-channel in register $B4+ bits 2-0.
 ### 9-Bit DAC Quantization
 
 The YM2612 internally produces signed 14-bit samples but uses a 9-bit DAC.
-The lowest 5 bits are truncated during output.
+The lowest 5 bits are truncated during output. Because the DAC is 9 bits the
+analog output covers 54 dB, so parameters that suit the OPN can overflow or
+underflow on the YM2612.
+
+With $2B enabled, data written to $2A is converted at the FM sample rate
+(master clock / 144, 55.5 kHz for an 8 MHz clock).
 
 **Hardware output method:** The chip uses time-division multiplexing (TDM) to
 output channels through the DAC sequentially - it does NOT mix them internally.
@@ -852,11 +927,12 @@ This is the source of the 16x factor in the period formula.
 
 ### Timer Control ($27)
 
-- LOAD bits: start timer counting
+- LOAD bits: 1 starts the timer, 0 stops it
 - ENBL bits: allow overflow to set status flags
-- RST bits: clear overflow flags (write 1 to clear)
+- RST bits: clear overflow flags (write 1 to clear); the bit clears itself
 
 Timer overflow flags are readable from the status register ($4000 bit 0/1).
+A set flag also drives the chip's /IRQ output.
 
 ---
 
@@ -880,7 +956,9 @@ Timer overflow flags are readable from the status register ($4000 bit 0/1).
 7. **The ladder effect** is most pronounced on the original YM2612; reduced on
    YM3438; largely eliminated on ASIC versions. See Appendix B.
 
-8. **Busy flag** duration is approximately 32 internal cycles after a write.
+8. **Busy flag** duration after a write is 17 master clock cycles for an
+   address write, 83 for a data write to $21-$9E and 47 for a data write to
+   $A0-$B6.
 
 ## Appendix B: Hardware Revisions
 
@@ -1185,6 +1263,9 @@ The recommended reference target for emulation is the **Model 1 VA3-VA6.8**:
 
 ## Sources
 
+- YM2612 Application Manual (Yamaha, preliminary), English translation in
+  `manuals/YM2612 Application Manual.md`
+- Genesis Sound Software Manual (Sega, 1992), `manuals/`
 - [SMS Power - YM2612 Sega Genesis Technical Manual](https://www.smspower.org/maxim/Documents/YM2612)
 - [Plutiedev - YM2612 Register Reference](https://www.plutiedev.com/ym2612-registers)
 - [jsgroth - Emulating the YM2612 (Parts 1-7)](https://jsgroth.dev/blog/posts/emulating-ym2612-part-1/)

@@ -62,14 +62,20 @@ of labor is:
 ### 2.2 Z80 as Sound Processor
 
 The Z80 is the designated sound CPU. It has its own 8KB of RAM for sound
-driver code and data. A typical boot sequence is:
+driver code and data. The boot sequence given in Sega's Mega Drive Sound
+Development Manual is:
 
-1. 68000 asserts Z80 reset (`$A11200` = `$0000`)
-2. 68000 requests Z80 bus (`$A11100` = `$0100`)
-3. 68000 uploads sound driver code to Z80 RAM (`$A00000`-`$A01FFF`)
-4. 68000 releases Z80 bus (`$A11100` = `$0000`)
-5. 68000 deasserts Z80 reset (`$A11200` = `$0100`)
-6. Z80 begins executing from address `$0000`
+1. 68000 requests Z80 bus (`$A11100` = `$0100`)
+2. 68000 releases Z80 reset (`$A11200` = `$0100`)
+3. 68000 uploads sound driver code to Z80 RAM (`$A00000`-`$A01FFF`) with
+   byte writes
+4. 68000 asserts Z80 reset (`$A11200` = `$0000`)
+5. 68000 releases Z80 bus (`$A11100` = `$0000`)
+6. 68000 releases Z80 reset (`$A11200` = `$0100`)
+7. Z80 begins executing from address `$0000`
+
+See `genesis_system_reference.md` section 4.3 for the bus grant polling and
+reset hold time.
 
 Once running, the Z80 typically:
 - Reads command bytes from a shared mailbox region in Z80 RAM
@@ -94,7 +100,8 @@ window. The Z80 cannot execute while the bus is held.
 The Z80 can also access 68000 address space through a bank window
 (`$8000`-`$FFFF` in Z80 space), configured via the bank register at `$6000`.
 This allows the Z80 to read ROM data (instrument definitions, sample data)
-without 68000 intervention.
+without 68000 intervention. Sega's manual states that the 68000 work RAM
+(`$FF0000`-`$FFFFFF`) can only be written, not read, through this window.
 
 ### 2.4 Z80 Interrupt
 
@@ -102,8 +109,13 @@ The Z80 receives a single maskable interrupt (INT) tied to the VDP's vertical
 blank output. This fires once per frame (60 Hz NTSC, 50 Hz PAL) and is
 commonly used by sound drivers as a timing reference for music tempo.
 
-The interrupt is active-low and stays asserted until the Z80 acknowledges it
-(IFF1 transitions from enabled to disabled during the interrupt handler entry).
+The interrupt is active-low and is asserted at the start of vertical blank
+for one scanline (about 64 us). It is not held until acknowledged; if the Z80
+has interrupts disabled for the whole pulse, the interrupt is missed. See
+`genesis_system_reference.md` section 5.5.
+
+The YM2612 timer interrupts are not connected to the Z80. Drivers that use
+the FM timers poll the YM2612 status register.
 
 ---
 
@@ -113,7 +125,7 @@ The interrupt is active-low and stays asserted until the Z80 acknowledges it
 
 | Address Range | Function |
 |---------------|----------|
-| `$A00000`-`$A01FFF` | Z80 RAM (8KB, requires bus grant) |
+| `$A00000`-`$A01FFF` | Z80 RAM (8KB, requires bus grant, byte access only) |
 | `$A02000`-`$A03FFF` | Z80 RAM mirror |
 | `$A04000`-`$A04003` | YM2612 ports (requires bus grant) |
 | `$A04004`-`$A05FFF` | YM2612 port mirrors |
@@ -136,7 +148,7 @@ at `$C00011`. This does not require Z80 bus arbitration.
 | `$2000`-`$3FFF` | Z80 RAM mirror |
 | `$4000`-`$5FFF` | YM2612 ports (directly mapped) |
 | `$6000` | Bank register (bit-serial, sets `$8000`-`$FFFF` window) |
-| `$7F00`-`$7FFF` | VDP ports (PSG write at `$7F11`) |
+| `$7F00`-`$7F1F` | VDP ports (PSG write at `$7F11`) |
 | `$8000`-`$FFFF` | 68000 bank window (32KB, configured by bank register) |
 
 The Z80 has direct, low-latency access to the YM2612 without any bus
@@ -156,9 +168,9 @@ To program a YM2612 register:
 1. Write the register address to port 0 (Part I) or port 2 (Part II)
 2. Write the data value to port 1 or port 3
 
-Word writes from the 68000 can combine both steps: the high byte is written
-to the address port and the low byte to the data port in a single bus
-operation.
+The Z80 data bus is 8 bits wide. The 68000 must use byte accesses for the
+YM2612 ports, as for the rest of the Z80 area; word accesses do not transfer
+correct data.
 
 ### 3.4 PSG Write Protocol
 
@@ -167,10 +179,28 @@ latch/data command or a data-only command:
 
 | Bit 7 | Type | Bits 6-4 | Bits 3-0 |
 |-------|------|----------|----------|
-| 1 | Latch + data | `RR C` (register, channel) | Data (low 4 bits) |
-| 0 | Data only | - | Data (6 bits, to last latched register) |
+| 1 | Latch + data | `R2 R1 R0` (channel, type) | Data (low 4 bits) |
+| 0 | Data only | Bit 6 unused, bits 5-4 data | Data (6 bits in bits 5-0, to last latched register) |
 
-Where `RR` selects tone/volume and `C` selects which of the 4 channels.
+`R2 R1` select the channel (00-10 tone 1-3, 11 noise) and `R0` selects the
+register type (0 = tone period or noise control, 1 = attenuation). Writes are
+latched immediately, so no wait is needed between writes.
+
+| First byte | Register |
+|------------|----------|
+| `$8x` / `$9x` | Tone 1 period / attenuation |
+| `$Ax` / `$Bx` | Tone 2 period / attenuation |
+| `$Cx` / `$Dx` | Tone 3 period / attenuation |
+| `$Ex` / `$Fx` | Noise control / attenuation |
+
+Noise control byte: `1110 x FB NF1 NF0`. FB = 0 selects periodic noise, FB = 1
+white noise. NF1/NF0 select the shift clock N / (32 x K) with K = 512, 1024
+or 2048, or 11 to follow tone 3. Writing the noise control register clears
+the shift register. Periodic noise is a pulse with a 6.25% duty cycle (high
+for 1 shift clock of 16).
+
+Attenuation is 2 dB per step from 0 (0 dB) to 14 (28 dB); 15 turns the
+channel off.
 
 ---
 
@@ -185,7 +215,7 @@ oscillator:
 |---|------|-----|
 | Master oscillator | 53.693175 MHz | 53.203424 MHz |
 | 68000 clock (master / 7) | 7,670,454 Hz | 7,600,489 Hz |
-| Z80 clock (master / 15) | 3,579,545 Hz | 3,546,893 Hz |
+| Z80 clock (master / 15) | 3,579,545 Hz | 3,546,895 Hz |
 
 ### 4.2 YM2612 Timing
 
@@ -214,8 +244,9 @@ Z80 clock (3.58 MHz) --> /16 internal divider --> tone counter input
                           (~223,721 Hz)
 ```
 
-The tone counter divides further by the programmed period value to produce
-the square wave output. The noise channel uses a similar mechanism with an
+The tone counter divides further by the programmed period value n, and the
+output toggles each time the counter expires, so the square wave frequency is
+`f = clock / (32 x n)`. The noise channel uses a similar mechanism with an
 LFSR (linear feedback shift register) for pseudo-random output.
 
 ### 4.4 Samples Per Frame
@@ -254,7 +285,7 @@ digitally instead.
 
 - **Format:** Mono (single output pin)
 - **Channels:** 3 square-wave tone generators + 1 noise generator
-- **Volume:** 4-bit per channel (16 levels, roughly 2 dB per step)
+- **Volume:** 4-bit attenuation per channel (2 dB per step, 15 = off)
 - **Output polarity:** Unipolar on real hardware (0 or +volume, not +/- volume)
 
 The PSG is embedded in the VDP, not the YM2612. Its output pin is separate
@@ -325,6 +356,9 @@ leaving less for FM and PSG music processing.
 The DAC sample is an unsigned 8-bit value where `$80` (128) represents
 silence. The YM2612 converts this to signed by subtracting 128 and then
 scales it to match the FM output range.
+
+Writing `$00` to register `$2B` when playback is finished returns channel 6
+to FM output.
 
 ---
 
@@ -466,9 +500,9 @@ enabled state.
 ### 10.2 Typical Game Boot Sequence
 
 1. 68000 initializes hardware (VDP, controllers, etc.)
-2. 68000 asserts Z80 reset and requests Z80 bus
+2. 68000 requests the Z80 bus and releases Z80 reset
 3. 68000 uploads sound driver to Z80 RAM
-4. 68000 releases Z80 bus and deasserts reset
+4. 68000 asserts Z80 reset, releases the Z80 bus, then releases reset
 5. Z80 boots, initializes YM2612 registers (silence all channels, reset timers)
 6. 68000 sends "play music" command to Z80 via shared RAM
 7. Z80 begins sequencing music and programming both chips each frame
@@ -477,6 +511,10 @@ enabled state.
 
 ## Sources
 
+- Mega Drive Sound Development Manual (Sega), English translation in
+  `manuals/Mega Drive Sound Development Manual.md`
+- Mega Drive PSG Manual (Sega, 1989), English translation in
+  `manuals/Mega Drive PSG Manual.md`
 - [Sega Genesis Technical Manual (Sega, 1989)](https://segaretro.org/Sega_Mega_Drive/Technical_specifications) - Official hardware specifications
 - [Sega2 Doc v1.1 (Charles MacDonald)](https://segaretro.org/Sega_Mega_Drive/Technical_specifications) - Comprehensive Genesis hardware documentation
 - [SMS Power - YM2612 Technical Manual](https://www.smspower.org/maxim/Documents/YM2612) - Detailed FM chip register reference
