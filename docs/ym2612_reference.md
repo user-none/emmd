@@ -23,7 +23,7 @@ YM2608 (OPNA).
 
 ### Clock and Timing
 
-- Master clock: ~7.67 MHz (NTSC) or ~7.61 MHz (PAL)
+- Master clock: ~7.67 MHz (NTSC) or ~7.60 MHz (PAL)
   - Note: Sega documentation incorrectly states 8 MHz
 - Internal divider: /6 (~1.28 MHz effective)
 - FM sample output: every 24 internal cycles (~53,267 Hz NTSC)
@@ -59,9 +59,14 @@ The YM2612 is accessed through 4 ports:
 | 0 | Timer A overflow flag |
 
 Note: the YM2612 Application Manual and the Genesis Sound Software Manual both
-draw the two flags as "A B" in D1-D0 without labeling each bit, which read by
-position would place Timer A in bit 1. The bit 0 = Timer A assignment above
-needs validation against hardware.
+draw the timer flags as "A B" across D1-D0, which places Timer A in bit 1 and
+Timer B in bit 0. The bit 0 = Timer A assignment above needs validation against
+hardware.
+
+Sega's Technical Bulletin #11 requires the busy flag to be read only at $4000
+(A1,A0 = 0,0); reads at other addresses do not return a valid busy flag. The
+Genesis Sound Software Manual says status can be read at any of the four
+addresses, which the bulletin corrects.
 
 **Hardware variant differences:**
 - Discrete YM2612: reads from $4001-$4003 return decaying last-read value (~250ms decay)
@@ -106,7 +111,9 @@ The /IC reset pulse must be held low for 192 master clock cycles.
 | 3 | LFOEN | LFO enable (1=on, 0=off and reset counter) |
 | 2-0 | LFOFREQ | LFO frequency selection |
 
-**LFO Frequencies:**
+**LFO Frequencies:** (at the console's master clock; the Genesis Sound
+Software Manual lists 3.98, 5.56, 6.02, 6.37, 6.88, 9.63, 48.1 and 72.2 Hz,
+which are the same settings at an 8 MHz clock)
 
 | Value | Frequency | Divider (samples between increments) |
 |-------|-----------|---------------------------------------|
@@ -125,6 +132,8 @@ Disabling the LFO resets the 7-bit LFO counter to 0 and holds it there.
 
 - $24: bits 7-0 = TMRA bits 9-2
 - $25: bits 1-0 = TMRA bits 1-0
+- Write $24 first, then $25 (high register first, as for the frequency
+  registers)
 
 Timer A overflow period: `tA = 144 * (1024 - TMRA) / masterClock`, which is
 `(0x400 - TMRA) * 18.77 us` at the NTSC master clock.
@@ -165,9 +174,9 @@ In CSM mode the operators also have individual frequencies, and Timer A
 overflow keys channel 3's operators on and off.
 
 Note: the sources disagree on the values. The Genesis Sound Software Manual
-lists 00 Normal, 01 Special, 10 Illegal. The YM2612 Application Manual
-(preliminary) lists 00 Normal, 01 CSM, 10 effect sound mode (per-slot
-frequencies). The values above follow the Sega manual for 01.
+lists 00 Normal, 01 Special, 1x Illegal, and does not mention CSM. The YM2612
+Application Manual (preliminary) lists 00 Normal, 01 CSM, 10 effect sound mode
+(per-slot frequencies). The values above follow the Sega manual for 01.
 
 ### $28 - Key On/Off
 
@@ -190,6 +199,9 @@ Key off starts Release phase.
 8-bit unsigned PCM sample value. When DAC is enabled, this replaces channel 6 FM
 output. Converted to signed by subtracting 128 (i.e., 0x80 is silence).
 
+The only channel 6 setting that affects the DAC output is the L/R panning in
+$B6 (Part II).
+
 ### $2B - DAC Enable
 
 | Bits | Field | Description |
@@ -209,7 +221,10 @@ in a **swapped** order.
 
 Naming used in this document: S1-S4 are the slot numbers used by the YM2612
 Application Manual (and by the $28 key bits and the algorithms). OP1-OP4
-number the operators in register order. S2 is OP3 and S3 is OP2.
+number the operators in register order. S2 is OP3 and S3 is OP2. The Genesis
+Sound Software Manual uses both without saying so: its register map numbers
+operators in register order, while its algorithm diagrams and $28 key-on
+labels use slot numbers.
 
 | Offset | Operator |
 |--------|----------|
@@ -367,7 +382,9 @@ Fnum = (144 * fnote * 2^20 / masterClock) / 2^(Block-1)
 
 If Block=0, F-number is right-shifted by 1. Otherwise, left-shifted by (Block-1).
 
-**Approximate semitone F-numbers (for any block):**
+**Approximate semitone F-numbers (for any block):** (at the console's master
+clock; the official manuals list F-numbers computed for an 8 MHz clock, such as
+617-1164 in the Genesis Sound Software Manual)
 
 | Note | F-number |
 |------|----------|
@@ -397,6 +414,12 @@ When $27 bits 7-6 enable special mode, channel 3 operators get individual freque
 
 Note: The register address order ($A8, $A9, $AA) does NOT match the slot
 order. $A8/$AC is S3 (OP2), $A9/$AD is S1 (OP1), $AA/$AE is S2 (OP3).
+
+This mapping follows the YM2612 Application Manual (Table 2.1). The Genesis
+Sound Software Manual instead gives operator 1 = $A2/$A6, operator 2 =
+$A8/$AC, operator 3 = $A9/$AD and operator 4 = $AA/$AE, and states that
+channel 6 also has the special mode. The YM2612 Application Manual describes
+the special mode for channel 3 only.
 
 OP4 uses the standard channel 3 frequency registers.
 
@@ -432,9 +455,9 @@ OP4 uses the standard channel 3 frequency registers.
 | Value | Depth |
 |-------|-------|
 | 00 | Disabled |
-| 01 | +/- 1.4 dB |
-| 10 | +/- 5.9 dB |
-| 11 | +/- 11.8 dB |
+| 01 | up to 1.4 dB |
+| 10 | up to 5.9 dB |
+| 11 | up to 11.8 dB |
 
 **PMS values (vibrato depth, in cents):**
 
@@ -689,32 +712,34 @@ Maximum operator output causes phase shift of roughly +/-8*pi.
 
 ### The 8 Algorithms
 
-Operator evaluation order is: OP1 -> OP3 -> OP2 -> OP4 (slot order, NOT
-functional order).
+Operators are evaluated in register order: S1, S3, S2, S4 (OP1, OP2, OP3,
+OP4).
 
-In these diagrams, S1=OP1, S2=OP3(slot), S3=OP2(slot), S4=OP4:
+The diagrams use slot numbers, as the YM2612 Application Manual and the
+Genesis Sound Software Manual draw them (S2 is OP3 and S3 is OP2 in register
+order):
 
 ```
-Algorithm 0: S1 -> S3 -> S2 -> S4     Output: S4
-             (OP1 -> OP2 -> OP3 -> OP4 in functional terms)
+Algorithm 0: S1 -> S2 -> S3 -> S4     Output: S4
+             (serial chain)
 
-Algorithm 1: (S1+S3) -> S2 -> S4      Output: S4
-             (OP1+OP3 -> OP2 -> OP4 mixed)
+Algorithm 1: (S1+S2) -> S3 -> S4      Output: S4
+             (S1 and S2 both modulate S3)
 
 Algorithm 2: S1 -> S4                  Output: S4
-             S3 -> S2 -> S4
-             (Two paths merge at OP4)
+             S2 -> S3 -> S4
+             (Two paths merge at S4)
 
-Algorithm 3: S1 -> S3 -> S4           Output: S4
-             S2 -> S4
-             (OP1->OP3 chain + OP2 merge at OP4)
+Algorithm 3: S1 -> S2 -> S4           Output: S4
+             S3 -> S4
+             (S1->S2 chain and S3 merge at S4)
 
 Algorithm 4: S1 -> S2                  Output: S2 + S4
              S3 -> S4
              (Two independent pairs)
 
 Algorithm 5: S1 -> S2+S3+S4           Output: S2 + S3 + S4
-             (OP1 feeds all three)
+             (S1 feeds all three)
 
 Algorithm 6: S1 -> S2                  Output: S2 + S3 + S4
              S3 and S4 independent
@@ -727,11 +752,11 @@ Algorithm 7: S1, S2, S3, S4           Output: S1 + S2 + S3 + S4
 **Delayed modulation:** Some algorithm paths use the previous sample's output
 (because the modulator hasn't been computed yet in the current cycle):
 
-- Algorithm 0: OP2->OP3 uses previous sample
-- Algorithm 1: OP1->OP3, OP2->OP3 use previous sample
-- Algorithm 2: OP2->OP3 uses previous sample
-- Algorithm 3: OP2->OP4 uses previous sample
-- Algorithm 5: OP1->OP3 uses previous sample
+- Algorithm 0: S2->S3 uses previous sample
+- Algorithm 1: S1->S3, S2->S3 use previous sample
+- Algorithm 2: S2->S3 uses previous sample
+- Algorithm 3: S2->S4 uses previous sample
+- Algorithm 5: S1->S3 uses previous sample
 - Algorithms 4, 6, 7: no delays needed
 
 ### Multi-Carrier Output Clamping
@@ -932,7 +957,8 @@ This is the source of the 16x factor in the period formula.
 - RST bits: clear overflow flags (write 1 to clear); the bit clears itself
 
 Timer overflow flags are readable from the status register ($4000 bit 0/1).
-A set flag also drives the chip's /IRQ output.
+A set flag also drives the chip's /IRQ output, which is not connected on the
+Genesis: the timers do not cause interrupts and software polls the flags.
 
 ---
 
@@ -1266,6 +1292,7 @@ The recommended reference target for emulation is the **Model 1 VA3-VA6.8**:
 - YM2612 Application Manual (Yamaha, preliminary), English translation in
   `manuals/YM2612 Application Manual.md`
 - Genesis Sound Software Manual (Sega, 1992), `manuals/`
+- Genesis Technical Bulletins (Sega), `manuals/` - busy flag read address
 - [SMS Power - YM2612 Sega Genesis Technical Manual](https://www.smspower.org/maxim/Documents/YM2612)
 - [Plutiedev - YM2612 Register Reference](https://www.plutiedev.com/ym2612-registers)
 - [jsgroth - Emulating the YM2612 (Parts 1-7)](https://jsgroth.dev/blog/posts/emulating-ym2612-part-1/)

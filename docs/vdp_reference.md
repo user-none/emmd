@@ -42,7 +42,7 @@ In later Genesis models, the VDP was integrated into larger ASICs:
 |---------|-------|
 | VRAM | 64 KB |
 | CRAM | 128 bytes (64 entries x 2 bytes, 9-bit color) |
-| VSRAM | 80 bytes (40 entries x 2 bytes, 10-bit scroll values) |
+| VSRAM | 80 bytes (40 entries x 2 bytes, 11-bit scroll values; 10 bits used outside double-resolution interlace) |
 | Registers | 24 programmable registers (0-23) |
 | FIFO | 4-level, 16-bit write buffer |
 | Scroll planes | 2 (Plane A, Plane B) + Window plane |
@@ -107,8 +107,11 @@ Every scanline takes exactly 3420 master clocks, regardless of H32 or H40 mode.
 |-----------|------|-----|
 | Total scanlines | 262 | 313 |
 | Frame rate | ~60 Hz | ~50 Hz |
-| M68K cycles/frame | ~127,841 | ~152,010 |
-| M68K cycles/scanline | ~488 | ~486 |
+| M68K cycles/frame | ~128,006 | ~152,923 |
+| M68K cycles/scanline | ~488.57 | ~488.57 |
+
+See `genesis_system_reference.md` section 10.3 for the PAL line count printed in
+Sega's manual (312) and why 313 is used here.
 
 ---
 
@@ -130,8 +133,26 @@ this 2 MB region.
 | $C00011 | PSG | W | SN76489 PSG write port |
 | $C0001C | Debug | R/W | Undocumented test/debug register |
 
+Sega's port table documents only $C00000, $C00004, $C00008 and $C00011, and
+lists $C0000A-$C0000E as prohibited.
+
 **68000 byte reads:** Even address returns high byte; odd address returns low byte
 of the 16-bit port value.
+
+**Sega's access rules (Genesis Software Manual, Corrections, Complement,
+Technical Bulletins #13 and #15):**
+- Data port access to VRAM, CRAM and VSRAM must be word or long word; Sega
+  states byte access is not possible.
+- Reading the data port while set up for a write leaves the 68000 waiting:
+  the VDP does not return DTACK. Writing while set up for a read only
+  increments the address. Read-modify-write instructions (such as CLR, NOT,
+  BSET, ADDI) cannot be used on the VDP ports, and TAS is not supported.
+- VRAM is always read in words; A0 is ignored and no byte swap occurs on a
+  read from an odd address.
+- In CRAM, A0 is used in the increment but not in the address decode.
+- After the last VRAM read, wait more than 116 CPU clocks (display and
+  H-blank) or more than 12 CPU clocks (V-blank) before the next address set,
+  or the data may be read incorrectly. Continuous reads are not affected.
 
 **68000 long word access:** Two sequential 16-bit operations. For the control port,
 a long word write sends both halves of a two-word command in one instruction.
@@ -149,7 +170,7 @@ Detected when bits 15:14 = `10`:
 
 ```
   15  14  13  12  11  10   9   8   7   6   5   4   3   2   1   0
-[  1   0  R4  R3  R2  R1  R0   .  D7  D6  D5  D4  D3  D2  D1  D0 ]
+[  1   0   0  R4  R3  R2  R1  R0  D7  D6  D5  D4  D3  D2  D1  D0 ]
 ```
 
 - R4-R0: Register number (0-23; values 24+ ignored)
@@ -201,6 +222,9 @@ Clears `writePending`. Updates:
 | 0 | 1100 | 8-bit VRAM read (undocumented) |
 | 1 | xxxx | DMA operation (requires DMA enabled in reg $01) |
 
+For DMA, Sega gives VRAM fill as CD1:0 = 01 (first word) and CD5:2 = 1000
+(second word), and VRAM copy as CD1:0 = 00 and CD5:2 = 1100 (CD4 = 1).
+
 ### Write-Pending Flag
 
 The `writePending` flag is cleared by:
@@ -225,7 +249,7 @@ Reading the control port ($C00004) returns a 16-bit status value:
 
 | Bit | Name | Description |
 |-----|------|-------------|
-| 15-10 | -- | Fixed bits (typically read as `011101`) |
+| 15-10 | - | Fixed bits (typically read as `011101`) |
 | 9 | FE | FIFO empty: 1 = write FIFO has no pending entries |
 | 8 | FF | FIFO full: 1 = FIFO full (4 entries), 68K stalled |
 | 7 | VIP | V-interrupt pending: set at VBlank start |
@@ -246,7 +270,7 @@ Reading the control port ($C00004) returns a 16-bit status value:
 
 ## 5. VDP Register Set
 
-### Register $00 -- Mode Set 1
+### Register $00 - Mode Set 1
 
 | Bit | Name | Function |
 |-----|------|----------|
@@ -256,7 +280,10 @@ Reading the control port ($C00004) returns a 16-bit status value:
 
 When bit 1 transitions from 1 to 0, the HV latch is released.
 
-### Register $01 -- Mode Set 2
+Sega's register map gives register $00 as `0 0 0 IE1 0 1 M3 0`: bit 2 is set
+to 1, and bit 5 (LCB) is not documented (shown as 0).
+
+### Register $01 - Mode Set 2
 
 | Bit | Name | Function |
 |-----|------|----------|
@@ -265,7 +292,11 @@ When bit 1 transitions from 1 to 0, the HV latch is released.
 | 5 | IE0 | Vertical interrupt enable (Level 6 V-int) |
 | 4 | M1 | DMA enable |
 | 3 | M2 | V30 cell mode: 1 = 240 lines (PAL only) |
-| 2 | -- | Must be 1 (Mode 5 select) |
+| 2 | - | Must be 1 (Mode 5 select) |
+
+Sega's register map gives register $01 as `0 DE IE0 M1 M2 1 0 0`; bit 7 (VR) is
+not documented (shown as 0). Registers $0B-$17 cannot be written unless bit 2
+is 1 (Addendum #4). All registers are 0 at power-on.
 
 **V-int enable and pending interaction:** Disabling IE0 does not clear the V-int
 pending flag (VIP). If IE0 is re-enabled while VIP is still set, the V-int fires
@@ -273,7 +304,7 @@ immediately. On real hardware, the interrupt output is effectively
 `VIP AND IE0`, so any transition of IE0 from 0 to 1 with VIP set causes immediate
 interrupt assertion.
 
-### Register $02 -- Plane A Nametable Base Address
+### Register $02 - Plane A Nametable Base Address
 
 | Bits | Function |
 |------|----------|
@@ -283,17 +314,17 @@ interrupt assertion.
 
 Valid addresses: $0000, $2000, $4000, $6000, $8000, $A000, $C000, $E000.
 
-### Register $03 -- Window Nametable Base Address
+### Register $03 - Window Nametable Base Address
 
 | Bits | Function |
 |------|----------|
 | 5:1 | Address bits 15-11 |
 
-**H32 formula:** `(reg[3] & 0x3E) << 10` -- $800 aligned
+**H32 formula:** `(reg[3] & 0x3E) << 10` - $800 aligned
 
-**H40 formula:** `(reg[3] & 0x3C) << 10` -- $1000 aligned (bit 1 must be 0)
+**H40 formula:** `(reg[3] & 0x3C) << 10` - $1000 aligned (bit 1 must be 0)
 
-### Register $04 -- Plane B Nametable Base Address
+### Register $04 - Plane B Nametable Base Address
 
 | Bits | Function |
 |------|----------|
@@ -301,7 +332,7 @@ Valid addresses: $0000, $2000, $4000, $6000, $8000, $A000, $C000, $E000.
 
 **Formula:** `(reg[4] & 0x07) << 13`
 
-### Register $05 -- Sprite Attribute Table Base Address
+### Register $05 - Sprite Attribute Table Base Address
 
 | Bits | Function |
 |------|----------|
@@ -311,11 +342,12 @@ Valid addresses: $0000, $2000, $4000, $6000, $8000, $A000, $C000, $E000.
 
 H32: $200 aligned. H40: $400 aligned (bit 0 must be 0).
 
-### Register $06 -- Sprite Pattern Generator Base (128 KB mode only)
+### Register $06 - Sprite Pattern Generator Base (128 KB mode only)
 
-Only relevant in 128 KB VRAM mode. No effect in standard 64 KB mode.
+Only relevant in 128 KB VRAM mode. No effect in standard 64 KB mode. Sega's
+manual documents this register as all 0.
 
-### Register $07 -- Background Color
+### Register $07 - Background Color
 
 | Bits | Function |
 |------|----------|
@@ -324,7 +356,7 @@ Only relevant in 128 KB VRAM mode. No effect in standard 64 KB mode.
 
 The backdrop fills any pixel not covered by a non-transparent plane or sprite.
 
-### Register $0A -- Horizontal Interrupt Counter
+### Register $0A - Horizontal Interrupt Counter
 
 | Bits | Function |
 |------|----------|
@@ -334,7 +366,7 @@ Loaded at line 0 and each time H-int fires. Decremented each active scanline.
 When it underflows below 0, H-int fires (if enabled) and counter reloads.
 Value 0 = fire every line; value 1 = every 2 lines.
 
-### Register $0B -- Mode Set 3
+### Register $0B - Mode Set 3
 
 | Bit | Name | Function |
 |-----|------|----------|
@@ -351,7 +383,7 @@ Value 0 = fire every line; value 1 = every 2 lines.
 | 10 | Per-cell (every 8 lines) |
 | 11 | Per-line |
 
-### Register $0C -- Mode Set 4
+### Register $0C - Mode Set 4
 
 | Bit | Name | Function |
 |-----|------|----------|
@@ -366,19 +398,24 @@ the serial clock (SC) to use the EDCLK signal generated by the bus arbiter. Game
 should set both to the same value for correct display, but the cell count is
 determined solely by RS1.
 
-### Register $0D -- H-Scroll Data Table Base Address
+Sega's manual describes both RS0 and RS1 as the 32/40 cell select and says to
+set them to the same value (32 cells: `0000_XXX0`, 40 cells: `1000_XXX1`); it
+does not describe the EDCLK function.
+
+### Register $0D - H-Scroll Data Table Base Address
 
 | Bits | Function |
 |------|----------|
 | 5:0 | Address bits 15-10 |
 
-**Formula:** `(reg[13] & 0x3F) << 10` -- $400 aligned.
+**Formula:** `(reg[13] & 0x3F) << 10` - $400 aligned.
 
-### Register $0E -- Nametable Pattern Generator Base (128 KB mode only)
+### Register $0E - Nametable Pattern Generator Base (128 KB mode only)
 
-Only relevant in 128 KB VRAM mode.
+Only relevant in 128 KB VRAM mode. Sega's manual documents this register as
+all 0.
 
-### Register $0F -- Auto-Increment Value
+### Register $0F - Auto-Increment Value
 
 | Bits | Function |
 |------|----------|
@@ -386,7 +423,7 @@ Only relevant in 128 KB VRAM mode.
 
 Commonly set to 2 for sequential word access. Value 0 = no increment.
 
-### Register $10 -- Scroll Plane Size
+### Register $10 - Scroll Plane Size
 
 | Bits | Function |
 |------|----------|
@@ -405,21 +442,21 @@ Commonly set to 2 for sequential word access. Value 0 = no increment.
 Both planes share this size setting. The nametable cannot exceed 8192 bytes,
 limiting valid combinations (e.g., 128x128 is invalid).
 
-### Register $11 -- Window Horizontal Position
+### Register $11 - Window Horizontal Position
 
 | Bit | Name | Function |
 |-----|------|----------|
 | 7 | RGHT | 0 = left edge to boundary, 1 = boundary to right edge |
 | 4:0 | WHP | Boundary in 2-cell (16-pixel) units |
 
-### Register $12 -- Window Vertical Position
+### Register $12 - Window Vertical Position
 
 | Bit | Name | Function |
 |-----|------|----------|
 | 7 | DOWN | 0 = top to boundary, 1 = boundary to bottom |
 | 4:0 | WVP | Boundary in 1-cell (8-pixel) units |
 
-### Registers $13-$14 -- DMA Length
+### Registers $13-$14 - DMA Length
 
 | Register | Content |
 |----------|---------|
@@ -429,7 +466,7 @@ limiting valid combinations (e.g., 128x128 is invalid).
 16-bit value. **Length of 0 means $10000 (65536).** For 68K transfers, the unit is
 words. For VRAM fill and copy, the unit is bytes.
 
-### Registers $15-$17 -- DMA Source Address
+### Registers $15-$17 - DMA Source Address
 
 | Register | Content |
 |----------|---------|
@@ -554,6 +591,17 @@ V-scroll mode is controlled by register $0B bit 2.
 V-scroll is added to the screen Y coordinate:
 `vramY = (screenY + vScroll) mod planeHeight`.
 
+The scroll value is 11 bits (VS10-VS0, $000-$7FF); 10 bits are used in
+non-interlace and standard interlace, and all 11 in double-resolution
+interlace. Bits 15-11 are undefined.
+
+With per-2-cell vertical scroll and a horizontal scroll that is not a multiple
+of 16, the partly visible column at the left edge needs a 21st entry. Sega
+states its vertical scroll is unknown.
+
+The H-scroll table entries use bits 9-0; Sega allows software to use bits
+15-10 freely.
+
 ---
 
 ## 8. Window Plane
@@ -572,7 +620,14 @@ Defined by registers $11 (horizontal) and $12 (vertical):
 
 - If only one boundary is active, it solely determines the window region
 - If both are active, the window covers the **union** of both regions
-- A boundary value of 0 means that constraint is inactive
+- A boundary value of 0 means that constraint is inactive when RIGT/DOWN is 0.
+  Sega defines RIGT = 1 as "window from the H dividing position to the right
+  end" (DOWN the same), so a value of 0 with RIGT/DOWN = 1 covers the full
+  width or height.
+
+Sega notes that when the window is on the left and Plane A is scrolled
+horizontally, the two cells of Plane A to the right of the boundary are
+displayed incorrectly. The window nametable is at most 4 KB.
 
 ---
 
@@ -584,7 +639,8 @@ Base address set by register $05. Each sprite is **8 bytes**:
 
 ```
 Bytes 0-1 (Word 0): ------YY YYYYYYYY
-  Bits 9:0 = Y position (offset by +128; screen Y = raw - 128)
+  Bits 8:0 = Y position (offset by +128; screen Y = raw - 128)
+  Bits 9:0 in double-resolution interlace (offset by +256)
 
 Byte 2 (Word 1 high): ----HHVV
   Bits 3:2 = Horizontal size in cells - 1 (0-3 = 1-4 cells)
@@ -604,11 +660,19 @@ Bytes 6-7 (Word 3): -------X XXXXXXXX
   Bits 8:0 = X position (offset by +128; screen X = raw - 128)
 ```
 
+Sega's ranges: V position $000-$1FF with the display at $080-$15F (V28) or
+$080-$16F (V30); in double-resolution interlace $000-$3FF with the display at
+$100-$2BF (V28) or $100-$2DF (V30). H position $001-$1FF with the display at
+$080-$17F (H32) or $080-$1BF (H40); H position 0 is a special mode (see X=0
+Masking).
+
 ### Link List Traversal
 
 Sprites are NOT rendered in linear SAT order. The VDP starts at sprite 0 and
 follows the link field chain. A link value of 0 terminates the list. This allows
-reordering sprite priority without moving SAT data.
+reordering sprite priority without moving SAT data. Sega states link values
+must be from 0 to the maximum sprite count - 1; other values are not
+guaranteed.
 
 ### Sprite Sizes
 
@@ -627,7 +691,9 @@ tileIndex = baseTile + cellCol * vSizeCells + cellRow
 | H40 | 20 | 320 | 80 |
 
 When the sprite-per-line limit is exceeded, the sprite overflow flag (status bit 6)
-is set and remaining sprites on that line are not rendered.
+is set and remaining sprites on that line are not rendered. When the pixel limit
+is reached part way through a sprite, that sprite is cut off: Sega's example
+shows the 11th 32-pixel-wide sprite in H32 displayed for only 16 pixels.
 
 ### X=0 Masking
 
@@ -715,7 +781,11 @@ effectively tripling the visible color palette from 512 to ~1,536 colors.
 |-------|-------------|
 | Shadow | R/G/B halved (`value >> 1`) |
 | Normal | Standard color |
-| Highlight | R/G/B + 128, clamped to 255 |
+| Highlight | R/G/B halved plus half of full scale (`(value >> 1) + 128` for 8-bit output) |
+
+Sega's level graphs (Genesis Software Manual page 68) show shadow running
+linearly from minimum to mid level and highlight from mid level to maximum
+across the 8 intensity values.
 
 ### Rules
 
@@ -738,6 +808,13 @@ it acts as a brightness modifier instead of displaying its own color:
 
 These operators only apply to low-priority sprites. High-priority palette 3 sprites
 with index 14 or 15 render normally (not as operators).
+
+Note: Sega's diagrams (Genesis Software Manual pages 63-65) differ from the
+rules above and need validation against hardware:
+- They show palette 3 index 14 and 15 acting as operators (sprite not
+  displayed) for high-priority sprites as well.
+- They state shadow applies where the priority bits of both Plane A and
+  Plane B are 0, rather than deciding by the visible pixel's priority.
 
 The underlying pixel for an operator is found by checking Plane A, then Plane B,
 then backdrop.
@@ -780,6 +857,18 @@ source address after completion. Mode bits (reg $17 bit 7) are preserved.
 **128KB boundary:** Transfers must not cross a 128KB boundary. The source address
 wraps within the bank.
 
+**Sega's rules for 68K to VDP DMA:**
+- Sources are $000000-$3FFFFF and $FF0000-$FFFFFF.
+- For ROM to VRAM transfers, DMA can occasionally fail unless the
+  destination address write to $C00004 is a word write and the final write
+  is made from work RAM.
+- For every 68K source, Addendum #4 requires a Z80 bus request, the
+  destination address write from work RAM, and, for work RAM sources,
+  rewriting the first word of data after the DMA.
+- The Z80 keeps running during the DMA unless it accesses the 68K bus.
+- For CRAM and VSRAM destinations the per-line throughput figures count words,
+  not bytes; one V-blank line can transfer all of CRAM and VSRAM.
+
 ### VRAM Fill
 
 Uses a two-step "fill pending" mechanism:
@@ -798,6 +887,13 @@ Uses a two-step "fill pending" mechanism:
 
 The 68K CPU is **not** halted during VRAM fill.
 
+Sega's description of a word fill with auto-increment 1 differs from the rule
+above: at an even address the low byte is written to the address, the high
+byte to address + 1, and the high byte at each following step; at an odd
+address the high byte goes to address - 1 and the low byte to the address.
+Sega's own examples are inconsistent (Example 2 labels the following steps
+"lower"), so this needs validation against hardware.
+
 ### VRAM Copy
 
 Byte-by-byte copy within VRAM:
@@ -811,6 +907,10 @@ Byte-by-byte copy within VRAM:
 Source uses registers $15-$16 as a 16-bit VRAM byte address (not shifted).
 
 The 68K CPU is **not** halted during VRAM copy.
+
+During fill and copy the CPU can access only the PSG, the HV counter and the
+status register. Sega states that a copy with overlapping source and
+destination may not transfer correctly.
 
 ### DMA Throughput
 
@@ -858,10 +958,14 @@ The H counter is internally 9 bits; the upper 8 bits are externally readable.
 
 **Ranges (external 8-bit values):**
 
-| Mode | Active | Gap | HBlank |
+| Mode | Count before jump | Gap | HBlank |
 |------|--------|-----|--------|
 | H32 | $00-$93 | $94-$E8 skipped | $E9-$FF |
 | H40 | $00-$B6 | $B7-$E3 skipped | $E4-$FF |
+
+Sega gives the counter range for the displayed area as $00-$7F (H32) and
+$00-$9F (H40), and $00-$DF (V28) or $00-$EF (V30) for the V counter. Sega
+states the HV counter value is not valid during vertical blanking.
 
 ### V Counter
 
@@ -893,6 +997,10 @@ Controlled by register $00 bit 1 (M3):
 
 The TH pin on controller ports also triggers latching (used by light guns).
 
+Sega's manual describes M3 as "H, V counter stop" and states that when M3 is set
+the HV counter freezes when the external trigger HL goes high, which also
+raises a level 2 interrupt.
+
 ---
 
 ## 16. V-Blank and H-Blank Timing
@@ -906,6 +1014,22 @@ The TH pin on controller ports also triggers latching (used by light guns).
 | VBlank duration | 38 lines | 89 lines | 73 lines |
 
 V-interrupt pending flag is set simultaneously with VBlank start.
+
+In PAL V28 mode one cell row at the top and the bottom of the 30-row screen is
+not displayed; V30 displays the full screen.
+
+### Interrupt Timing (Sega)
+
+- V-int occurs just after vertical retrace starts. H-int occurs just before
+  horizontal retrace.
+- The VDP loads the next line's display settings, including register values,
+  about 36 CPU clocks after H-int, so an H-int handler can change the next
+  line but not the line on which the interrupt occurred.
+- With register $0A = 0, an H-int occurs on line 224 (V counter $E0) and V-int
+  follows it by 14.7 us (a line is 63.7 us). If the line 224 H-int is still
+  being accepted when V-int is due, V-int is cancelled and an H-int occurs on
+  line 225 instead (Addendum #3). An H-int that is not acknowledged stays
+  pending and is processed later.
 
 ### H-Blank
 
@@ -1026,7 +1150,7 @@ hardware pin (cartridge pin B30 active low).
 
 **What does NOT work:**
 
-- No TMS9918A modes (0-3) -- SG-1000 games will not display correctly
+- No TMS9918A modes (0-3) - SG-1000 games will not display correctly
 - No 224-line or 240-line extended modes
 - No sprite zoom/magnification
 - Genesis 3 and Nomad have pin B30 disconnected (no Mode 4 without hardware mod)
@@ -1061,6 +1185,8 @@ hardware pin (cartridge pin B30 active low).
 
 ## Sources
 
+- Genesis Software Manual (Sega, 1992), Addendum, Corrections, Software
+  Development Manual Complement and Technical Bulletins, in `manuals/`
 - [SMS Power - YM2612 / VDP Technical Manual](https://www.smspower.org/maxim/Documents/YM2612)
 - [Plutiedev - VDP Registers](https://www.plutiedev.com/vdp-registers)
 - [Plutiedev - SEGA Mega Drive / Genesis Hardware Notes (Kabuto)](https://plutiedev.com/mirror/kabuto-hardware-notes)

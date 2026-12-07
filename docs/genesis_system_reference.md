@@ -80,6 +80,18 @@ The 68000 has a 24-bit address bus, providing a 16 MB address space. The upper
 | $C00000-$DFFFFF | 2 MB | VDP ports (mirrored every 32 bytes; see `vdp_reference.md`) |
 | $E00000-$FFFFFF | 2 MB | 68K work RAM (64 KB physical, mirrored every $10000) |
 
+The table describes how the hardware decodes addresses. Sega's memory maps
+(Genesis Software Manual pages 1-4) document less and mark the rest as
+"SEGA RESERVED" or "ACCESS PROHIBITED" for software: $400000-$7FFFFF,
+$900000-$9FFFFF, $A12000 onward within $A10000-$AFFFFF, $B00000-$BFFFFF,
+$C00012-$DFFFFF and $E00000-$FEFFFF (work RAM is documented only at
+$FF0000-$FFFFFF). Technical Bulletin #15 warns that an access to an illegal
+area may not return DTACK and can hang the console. The official maps also do
+not show $A130F0 or $A14000.
+
+$A11000 is the memory mode register: only D8 is used, write-only, 0 = ROM mode,
+1 = D-RAM mode (development hardware). Byte access is allowed.
+
 ### 2.1 VDP Port Mirroring ($C00000-$DFFFFF)
 
 The VDP address decode uses bits A1-A4 for port selection. Higher address bits
@@ -94,6 +106,9 @@ within the $C00000-$DFFFFF range are ignored, creating extensive mirroring.
 | $C00008-$C0000E | HV counter (mirrored) | 8/16-bit read-only |
 | $C00011 | SN76489 PSG write | 8-bit write-only (odd byte) |
 | $C00013-$C00017 | PSG (mirrors) | 8-bit write-only |
+
+Sega's port table documents only $C00000, $C00004, $C00008 and $C00011, and
+lists $C0000A-$C0000E and the upper byte of $C00010 as prohibited.
 
 ### 2.2 Bank-Switching / SRAM Registers ($A130F0-$A130FF)
 
@@ -133,6 +148,16 @@ port space is unused on the Genesis.
 | $7F20-$7FFF | | Reserved (accessing can lock the system) |
 | $8000-$FFFF | 32 KB | 68K address space bank window |
 
+Sega's Z80 map documents only Z80 RAM ($0000-$1FFF), the YM2612 at
+$4000-$4003, the bank register at $6000, the PSG at $7F11 and the bank window.
+It marks $2000-$3FFF as reserved and $4004-$5FFF and the rest of $6000-$7FFF
+as access prohibited. The VDP ports at $7F00-$7F1F other than the PSG are not
+documented by Sega.
+
+From the 68K side, Sega marks $A02000-$A03FFF, $A04004-$A05FFF,
+$A06002-$A07FFF and $A08000-$A0FFFF as prohibited, and states that the 68K
+must not access the Z80 bank area.
+
 ### 3.1 YM2612 Ports
 
 Only 2 address lines (A0, A1) are decoded; the remaining bits mirror:
@@ -153,7 +178,10 @@ at Z80 addresses $8000-$FFFF. The lower 15 bits of the 68K address come from the
 Z80 address lines. The upper 9 bits (bits 15-23) are set via the bank register.
 
 **Programming**: Write 9 times to bit 0 of address $6000, LSB first (bit 15
-first, bit 23 last). Each write shifts in one bit:
+first, bit 23 last). The bank register must be written by the Z80 (Genesis
+Software Manual Corrections and Technical Bulletin #13 withdraw the manual's
+statement that the 68K can set it). The value cannot be read back. Each write
+shifts in one bit:
 
 ```
 bank_register = (bank_register >> 1) | ((written_value & 1) << 8)
@@ -250,8 +278,17 @@ operation:
   is not in reset
 - The Z80 data bus is 8 bits wide: only byte accesses (reads and writes) to
   the Z80 area transfer correct data
-- Halting the Z80 during VDP DMA transfers is recommended on early board
-  revisions to avoid bus conflicts
+- For every DMA from 68K memory (all DMA except fill and copy), Sega's
+  Addendum #4 requires a Z80 bus request first, the DMA destination address
+  write to be done from work RAM, and, for work RAM sources, the first word
+  of data to be rewritten after the DMA. The 68K is stopped during a memory to
+  VRAM/CRAM/VSRAM DMA; the Z80 keeps running unless it accesses the 68K bus.
+- If the 68K accesses $A100xx just before a Z80 bus cycle on the 68K bus, the
+  Z80 cycle is shortened and the Z80 cannot read or write correct data
+  (Addendum #3). Reading $A10000-$A100FF without a Z80 bus request changes the
+  Z80's wait state from 250 ns to 110 ns (Technical Bulletin #4).
+- At power-on reset the Z80 is reset automatically and the 68K has access to
+  the Z80 bus.
 
 ---
 
@@ -348,7 +385,7 @@ The Genesis controller port uses a standard male DB-9 connector on the console.
 | 5 | VCC | Console to Controller | +5V power |
 | 6 | TL | Controller to Console | Button B (TH=1) / Button A (TH=0) |
 | 7 | TH | Console to Controller | Select line (active output) |
-| 8 | GND | -- | Ground |
+| 8 | GND | - | Ground |
 | 9 | TR | Controller to Console | Button C (TH=1) / Start (TH=0) |
 
 All button signals use **active-low** signaling: 0 = pressed, 1 = released.
@@ -367,8 +404,8 @@ All I/O registers are byte-wide at odd addresses.
 |-----|------|-------------|
 | 7 | MODE | 0 = Domestic (Japan), 1 = Overseas (US/Europe) |
 | 6 | VMOD | 0 = NTSC (60 Hz), 1 = PAL (50 Hz) |
-| 5 | DISK | 0 = Expansion unit (Mega CD) connected, 1 = not connected |
-| 4 | -- | Reserved |
+| 5 | DISK | 0 = Expansion unit connected, 1 = not connected (Sega's manual names it the FDD unit; the Mega CD uses it) |
+| 4 | - | Reserved |
 | 3-0 | VER | Hardware version ($0 = no TMSS, $1+ = TMSS present) |
 
 Common composite values (no expansion unit):
@@ -376,8 +413,12 @@ Common composite values (no expansion unit):
 | Value | Region |
 |-------|--------|
 | $20 | Japan NTSC (Mega Drive) |
+| $60 | Japan PAL |
 | $A0 | USA NTSC (Genesis) |
 | $E0 | Europe PAL (Mega Drive) |
+
+The I/O registers accept byte and word access; on a word access only the lower
+byte is meaningful.
 
 #### 6.2.2 Data Registers ($A10003, $A10005, $A10007)
 
@@ -393,7 +434,7 @@ Bit layout:
 
 | Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |
 |-------|-------|-------|-------|-------|-------|-------|-------|
-| -- | TH | TL | TR | D3 (Right) | D2 (Left) | D1 (Down) | D0 (Up) |
+| - | TH | TL | TR | D3 (Right) | D2 (Left) | D1 (Down) | D0 (Up) |
 
 - **Bit 7**: Not connected to the connector; latches any value written to it
 - **Bit 6 (TH)**: DB-9 pin 7, select line for controllers
@@ -435,13 +476,13 @@ Each port has three serial registers:
 
 | Address | Register | Port | Access |
 |---------|----------|------|--------|
-| $A1000F | TxData1 | 1 | Write |
+| $A1000F | TxData1 | 1 | R/W |
 | $A10011 | RxData1 | 1 | Read |
 | $A10013 | S-Ctrl1 | 1 | R/W |
-| $A10015 | TxData2 | 2 | Write |
+| $A10015 | TxData2 | 2 | R/W |
 | $A10017 | RxData2 | 2 | Read |
 | $A10019 | S-Ctrl2 | 2 | R/W |
-| $A1001B | TxData3 | 3 | Write |
+| $A1001B | TxData3 | 3 | R/W |
 | $A1001D | RxData3 | 3 | Read |
 | $A1001F | S-Ctrl3 | 3 | R/W |
 
@@ -452,6 +493,9 @@ Each port has three serial registers:
 | BPS (baud rate) | SIN | SOUT | RINT | RERR | RRDY | TFUL |
 
 Baud rate select (bits 7-6): 00 = 4800, 01 = 2400, 10 = 1200, 11 = 300 bps.
+
+BPS, SIN, SOUT and RINT are read/write; RERR, RRDY and TFUL are read-only.
+RINT = 1 allows an interrupt when receive data is ready.
 
 SIN/SOUT enable serial mode on the TR/TL pins respectively. In serial mode, TL
 becomes serial data out and TR becomes serial data in.
@@ -566,9 +610,26 @@ by the controller). If these float high, nothing is connected.
 **6-button controller**: At state 5 (TH=0), all four lower bits (D0-D3) read 0.
 A 3-button controller would still show Up and Down state in D0-D1 at this point.
 
-**Peripheral ID**: Sega's peripheral ID scheme (Genesis Software Manual
-Addendum #1) reports $0D for both the 3-button and 6-button pads; the TH
-sequence above distinguishes them.
+**Peripheral ID**: Sega's peripheral ID (Genesis Software Manual Addendum #1)
+is built from two reads of the data port:
+
+```
+ID3 = (TH=1) and (D3 or D2)    ID2 = (TH=1) and (D1 or D0)
+ID1 = (TH=0) and (D3 or D2)    ID0 = (TH=0) and (D1 or D0)
+```
+
+| ID | Device |
+|----|--------|
+| $D | 3-button pad (Addendum #1); also the 6-button pad (Technical Bulletin #27) |
+| $F | Master System pad, or nothing connected |
+| $3 | Mouse (Technical Bulletin #27) |
+| $7 | Team Player (Technical Bulletin #27) |
+| $0 | Modem (Technical Bulletin #4) |
+| $E | RAM disk (Technical Bulletin #4) |
+
+Addendum #1 lists $0, $3, $7 and $E as reserved or undefined; the later
+bulletins assign them. The TH sequence above distinguishes the 3-button and
+6-button pads.
 
 ---
 
@@ -643,8 +704,8 @@ All text fields are ASCII, space-padded to their full length.
 
 16-byte ASCII string identifying the platform:
 
-- `"SEGA MEGA DRIVE "` -- Standard for Japanese and European releases
-- `"SEGA GENESIS    "` -- Used by some North American releases
+- `"SEGA MEGA DRIVE "` - Standard for Japanese and European releases
+- `"SEGA GENESIS    "` - Used by some North American releases
 
 The TMSS firmware validates only that the first 4 bytes are `"SEGA"`.
 
@@ -668,18 +729,20 @@ Format: `"TT SSSSSSSS-VV"` where:
 
 #### 7.3.5 Checksum ($18E-$18F)
 
-16-bit big-endian checksum. Calculated as the sum of all big-endian 16-bit words
-from $200 to end of ROM, allowing natural 16-bit overflow:
+16-bit big-endian checksum. Sega's checksum program (Genesis Software Manual)
+sums the big-endian 16-bit words from $200 through the ROM end address in the
+header ($1A4-$1A7), allowing natural 16-bit overflow:
 
 ```
 checksum = 0
-for offset = $200 to (ROM_end - 1), step 2:
+for offset = $200 to header_rom_end, step 2:
     word = (ROM[offset] << 8) | ROM[offset + 1]
     checksum = (checksum + word) & $FFFF
 ```
 
-If the ROM has an odd trailing byte, it is treated as the high byte of a word
-with low byte = 0.
+Sega requires unused ROM space to be filled with $FF before the checksum is
+computed. When the image is shorter than the header range or has an odd
+trailing byte, the missing bytes are not defined by Sega.
 
 #### 7.3.6 I/O Device Support ($190-$19F)
 
@@ -700,9 +763,13 @@ with low byte = 0.
 | V | Paddle controller |
 | K | Keyboard / keypad |
 | R | RS-232 serial / modem |
+| P | Printer |
+| F | Floppy disk drive |
 | C | CD-ROM (Mega CD) |
 
-Most cartridge games specify `"J"` or `"J6"`.
+Most cartridge games specify `"J"` or `"J6"`. Sega's lists do not include `G`
+or `L`. Technical Bulletin #28 says to use `6` only when the X, Y and Z buttons
+are used, otherwise `J`.
 
 #### 7.3.7 ROM and RAM Address Ranges ($1A0-$1AF)
 
@@ -731,8 +798,11 @@ Type byte ($1B2) bit layout:
 | 7 | Always 1 |
 | 6 | 1 = non-volatile (battery-backed), 0 = volatile |
 | 5 | Always 1 |
-| 4-3 | Address mode: 00 = word-wide, 10 = even addresses, 11 = odd addresses |
+| 4-3 | Address mode: 00 = word-wide, 10 = even addresses, 11 = odd addresses, 01 = other (serially accessed EEPROM, RAM with a 4-bit data bus, etc.) |
 | 2-0 | Always 0 |
+
+Second byte ($1B3): bits 7-5 are the device type (001 = SRAM, 010 = EEPROM),
+bits 4-0 are 0.
 
 Common type byte values: $F8 = non-volatile, odd byte access (most common for
 battery-backed SRAM).
@@ -752,9 +822,11 @@ battery-backed SRAM).
 Multi-region ROMs combine codes: `"JUE"` for worldwide, `"JU "` for Japan +
 Americas.
 
-**Hex digit format** (some later games): A single hex character where each bit
-represents a region (bit 0 = Japan NTSC, bit 2 = Americas NTSC, bit 3 = Europe
-PAL). Example: `"F"` = all regions.
+**Hex digit format** (Technical Bulletin #31, later games): a single ASCII hex
+character at $1F0, with $1F1-$1FF filled with spaces. Each bit enables one
+hardware type: bit 0 = Japan NTSC, bit 1 = Japan PAL, bit 2 = Overseas NTSC
+(North America, Brazil), bit 3 = Overseas PAL (Europe, Hong Kong). Example:
+`"F"` = all regions.
 
 ---
 
@@ -764,8 +836,8 @@ PAL). Example: `"F"` = all regions.
 
 | Bit | Name | Description |
 |-----|------|-------------|
-| 7-2 | -- | Reserved |
-| 1 | W | Write enable: 1 = SRAM is writable, 0 = read-only |
+| 7-2 | - | Reserved |
+| 1 | W | Write protect: 0 = SRAM is writable, 1 = write-protected |
 | 0 | E | SRAM enable: 1 = SRAM visible, 0 = ROM visible |
 
 Combined states:
@@ -773,8 +845,17 @@ Combined states:
 | Value | Effect |
 |-------|--------|
 | $00 | SRAM hidden; ROM visible at $200000-$3FFFFF |
-| $01 | SRAM visible, read-only |
-| $03 | SRAM visible, read-write |
+| $01 | SRAM visible, writable |
+| $03 | SRAM visible, write-protected |
+
+Bit 1 is "0: WRITE, 1: PROTECT" in Technical Bulletin #20, which matches the
+Genesis Software Manual's RAM card procedure (write 1 for read/write, 3 for
+write protect). At reset the write protect is off and the cartridge area is ROM.
+
+The register is needed only on cartridges whose ROM extends past $200000. On a
+cartridge of up to 16 Mbit (2 MB) ROM, backup RAM sits at $200000-$20FFFF and
+is accessed the same way as work RAM, without writing $A130F1 (Genesis Software
+Development Manual Complement; Technical Bulletin #20).
 
 ### 8.2 Address Mapping
 
@@ -787,9 +868,15 @@ $200001-$20FFFF (32 KB effective, appearing at odd addresses only).
 
 ### 8.3 Typical Access Pattern
 
-1. Write $01 to $A130F1 (enable SRAM, read-only) or $03 (read-write)
+For a cartridge with more than 2 MB of ROM:
+
+1. Write $01 to $A130F1 (enable SRAM, writable) or $03 (write-protected)
 2. Read/write SRAM at header-specified address range
 3. Write $00 to $A130F1 (disable SRAM, restore ROM visibility)
+
+Backup RAM contents are not formatted at shipment; they are usually $FF but
+this is not guaranteed. Sega notes that the first and last words are the most
+prone to corruption.
 
 ---
 
@@ -867,8 +954,8 @@ stays under that limit.
 | Parameter | NTSC | PAL |
 |-----------|------|-----|
 | Total scanlines per frame | 262 | 313 |
-| Active display lines | 224 (or 240 in V30 mode) | 224 (or 240 in V30 mode) |
-| VBlank lines | 38 | 89 |
+| Active display lines | 224 | 224 (or 240 in V30 mode) |
+| VBlank lines | 38 | 89 (73 in V30 mode) |
 | Frame rate | ~59.923 Hz | ~49.701 Hz |
 | Master clocks per scanline | 3420 | 3420 |
 | 68K cycles per scanline | ~488.57 (3420 / 7) | ~488.57 (3420 / 7) |
@@ -876,6 +963,12 @@ stays under that limit.
 
 Each scanline is exactly 3420 master clock cycles in both regions. The frame
 rate difference comes solely from the different number of scanlines per frame.
+
+V30 mode is for PAL only; Sega's manual states the V30 bit is always 0 in NTSC
+mode. The Genesis Software Manual prints 312 PAL lines per frame with 98 or 82
+retrace lines, which do not sum to 312; its DMA section gives 87 (V28) and 71
+(V30) PAL blanking lines and the Complement gives V-blank periods of about
+5.6 ms and 4.6 ms. The 313-line total above matches the PAL frame rate.
 
 ### 10.4 Region Detection
 
@@ -897,23 +990,26 @@ regions are specified.
 2. 68000 reads initial PC from ROM $004-$007
 3. Execution begins at the initial PC address
 
+The reset button resets the CPU but not the VDP (Technical Bulletin #12). A DMA
+in progress continues after reset, and VDP accesses made while it runs have no
+effect, so software checks the DMA busy flag in the VDP status register before
+accessing the VDP after reset. The Corrections add that a reset between the
+CPU setting the DMA parameters and the DMA starting also causes trouble. VDP
+registers are 0 at power-on (Addendum #4).
+
 ### 11.2 Typical Software Initialization
 
 1. Set status register to $2700 (supervisor mode, all interrupts masked)
 2. Read version register at $A10001, check bits 3-0
 3. If TMSS present (version != 0): write $53454741 to $A14000
-4. Request Z80 bus: write $0100 to $A11100
-5. Assert Z80 reset: write $0000 to $A11200
-6. Wait for Z80 bus grant (poll $A11100)
-7. Load Z80 sound driver to $A00000-$A01FFF (if applicable)
-8. Initialize VDP registers via control port $C00004
-9. Clear 68K work RAM ($FF0000-$FFFFFF)
-10. Clear VRAM, CRAM, VSRAM via VDP writes
-11. Configure controller ports: write $40 to $A10009 and $A1000B
-12. Deassert Z80 reset: write $0100 to $A11200
-13. Release Z80 bus: write $0000 to $A11100
-14. Enable interrupts by lowering SR mask
-15. Enter game main loop
+4. Initialize VDP registers via control port $C00004
+5. Clear 68K work RAM ($FF0000-$FFFFFF)
+6. Clear VRAM, CRAM, VSRAM via VDP writes
+7. Configure controller ports: write $40 to $A10009 and $A1000B
+8. Load and start the Z80 sound driver (if applicable) with the sequence in
+   section 4.3
+9. Enable interrupts by lowering SR mask
+10. Enter game main loop
 
 ---
 
@@ -1000,9 +1096,14 @@ to Model 2 with FC1004.
 ## Sources
 
 - Product Specification - 6 Button Control Pad (MK-1653-50), 2nd edition
-  (Sega) - 6-button read sequence, timing limits, 3-button mode selection
-- Genesis Technical Bulletins (Sega) - pad read timing and frequency,
-  peripheral ID, 6-button data table
+  (Sega), `manuals/` - 6-button read sequence, timing limits, 3-button mode
+  selection
+- Genesis Software Manual (Sega, 1992), Addendum, Corrections and Software
+  Development Manual Complement, `manuals/` - memory maps, I/O registers,
+  cartridge header, checksum, backup RAM, DMA and reset rules
+- Genesis Technical Bulletins (Sega), `manuals/` - pad read timing and
+  frequency, peripheral ID, region code, bank-switching and SRAM register,
+  reset behavior
 - Mega Drive Sound Development Manual (Sega), English translation in
   `manuals/Mega Drive Sound Development Manual.md` - Z80 map, bus request and
   reset, byte access rule, Z80 interrupt

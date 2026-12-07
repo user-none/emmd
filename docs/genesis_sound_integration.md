@@ -102,6 +102,8 @@ The Z80 can also access 68000 address space through a bank window
 This allows the Z80 to read ROM data (instrument definitions, sample data)
 without 68000 intervention. Sega's manual states that the 68000 work RAM
 (`$FF0000`-`$FFFFFF`) can only be written, not read, through this window.
+The English Genesis Sound Software Manual says only that the Z80 can access
+all of 68000 memory by bank switching.
 
 ### 2.4 Z80 Interrupt
 
@@ -138,7 +140,9 @@ the 68000 must hold the Z80 bus (`$A11100` bit 8 = 1) before writing to YM2612
 registers at `$A04000`-`$A04003`.
 
 The PSG, being embedded in the VDP, is accessed through the VDP address space
-at `$C00011`. This does not require Z80 bus arbitration.
+at `$C00011`. This does not require Z80 bus arbitration. The PSG accepts writes
+from either CPU at any time, so software must coordinate 68000 and Z80 writes
+to it.
 
 ### 3.2 Z80 Address Map (Sound-Related)
 
@@ -269,7 +273,9 @@ scanline, and the PSG is advanced by the number of Z80 cycles.
 
 ### 5.1 YM2612 Output
 
-- **Format:** Stereo (independent left/right per channel)
+- **Format:** Stereo (independent left/right per channel). On the console,
+  the Sega manual states stereo is available only at the headphone jack
+  (Model 1).
 - **Internal precision:** 14-bit signed per operator
 - **DAC resolution:** 9-bit (lowest 5 bits truncated before analog output)
 - **Panning:** Per-channel, binary on/off for left and right (register `$B4+`)
@@ -511,6 +517,7 @@ enabled state.
 
 ## Sources
 
+- Genesis Sound Software Manual (Sega, 1992), `manuals/`
 - Mega Drive Sound Development Manual (Sega), English translation in
   `manuals/Mega Drive Sound Development Manual.md`
 - Mega Drive PSG Manual (Sega, 1989), English translation in
