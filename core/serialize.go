@@ -4,8 +4,10 @@
 package core
 
 import (
+	"bytes"
 	"encoding/binary"
 	"errors"
+	"fmt"
 	"hash/crc32"
 	"math"
 
@@ -14,312 +16,713 @@ import (
 	"github.com/user-none/go-chip-z80"
 )
 
-// Save state format constants
+// Save state container. Two-level tagged, length-prefixed, all values
+// big-endian:
+//
+//	header: magic[8] | version u32 | gameIDLen u8 | gameID | dataCRC u32 | body
+//	chunk:  tag[16, zero-filled ASCII] | length u32 | payload[length]
+//	field:  nameLen u8 | name | size u32 | data[size]
+//
+// A chunk payload is a sequence of field records; field names are scoped
+// by their chunk. Signed integers are two's complement at the stated
+// width; Go int fields are written as i64. dataCRC is the CRC32 (IEEE)
+// of the body. The body is not compressed.
+//
+// State that emmd owns is stored as named fields. Components from
+// external modules (the M68K, Z80 and PSG) are stored as one opaque
+// "blob" field each, holding whatever that module's Serialize returns.
+// The container does not interpret a blob or fix its length, so a module
+// can change its own format without changing this one.
 const (
-	stateVersion    = 2
-	stateMagic      = "eMMDSState\x00\x00"
-	stateHeaderSize = 22 // magic(12) + version(2) + romCRC(4) + dataCRC(4)
+	stateMagic = "EMMDSTAT"
+
+	// stateVersion is written into every state header. Deserialize
+	// rejects a file whose version is greater (written by a newer emmd).
+	// Raised when fields are added; older files lack the new fields,
+	// which read as zero values on load.
+	stateVersion = uint32(3)
+
+	// stateMinVersion is the oldest version Deserialize accepts. Raised
+	// only when a format change drops compatibility with older files.
+	stateMinVersion = uint32(3)
+
+	// stateLegacyMagic starts the fixed-offset format used before
+	// version 3, which is no longer supported.
+	stateLegacyMagic = "eMMDSState"
+
+	stateTagLen = 16
+
+	// stateMaxFields bounds the field records in one chunk. The largest
+	// chunk has well under 100; the bound keeps the duplicate check cheap
+	// for a crafted file.
+	stateMaxFields = 256
+
+	// stateSRAMAllowance is the SRAM size included in SerializeSize.
+	// Most carts have 8-32 KB; larger SRAM makes the state larger than
+	// the estimate.
+	stateSRAMAllowance = 64 * 1024
 )
 
-// Fixed serialization sizes for inline components
+// Chunk tags. Must be 1-15 ASCII characters (the 16-byte tag field is
+// zero-filled past the name).
 const (
-	maxSRAMSize           = 0x8000                           // 32KB max SRAM per Sega specs
-	busSerializeFixedSize = mainRAMSize + z80RAMSize + 4 + 5 // ram + z80RAM + sramLen + flags
-	z80MemSerializeSize   = 2                                // bankRegister
-	// z80IntPending(1) + filterPrevL(8) + filterPrevR(8) + m68kDisp.accum(4) + z80Disp.accum(4)
-	emulatorSerializeSize = 25
+	tagM68K   = "M68K"
+	tagZ80    = "Z80"
+	tagPSG    = "PSG"
+	tagWRAM   = "WRAM"
+	tagZ80RAM = "Z80_RAM"
+	tagSRAM   = "SRAM"
+	tagBus    = "BUS"
+	tagVDP    = "VDP"
+	tagYM2612 = "YM2612"
+	tagIO     = "IO"
+	tagEmu    = "EMU"
 )
 
-// boolByte converts a bool to a uint8 (0 or 1).
-func boolByte(b bool) uint8 {
+// errNoGameID is returned when the loaded cartridge has no serial to
+// identify its save states.
+var errNoGameID = errors.New("savestate: the cartridge has no serial; save states are not supported for it")
+
+// SerializeSize returns the per-state size figure front ends use to
+// budget rewind buffers. It is an estimate: the real size depends on the
+// cartridge's SRAM size. It covers the fixed state plus
+// stateSRAMAllowance bytes of SRAM.
+func SerializeSize() int {
+	fixed := mainRAMSize + z80RAMSize +
+		len(VDP{}.vram) + len(VDP{}.cram) + len(VDP{}.vsram) + len(VDP{}.regs) +
+		m68k.SerializeSize + z80.SerializeSize + sn76489.SerializeSize
+	// Headers, field records and the small component fields.
+	const overhead = 8 * 1024
+	return fixed + overhead + stateSRAMAllowance
+}
+
+// b2u8 serializes a bool as 1 (true) or 0 (false).
+func b2u8(b bool) byte {
 	if b {
 		return 1
 	}
 	return 0
 }
 
-// SerializeSize returns the total size in bytes needed for a save state.
-func SerializeSize() int {
-	return stateHeaderSize +
-		m68k.SerializeSize +
-		z80.SerializeSize +
-		busSerializeFixedSize + maxSRAMSize +
-		z80MemSerializeSize +
-		VDPSerializeSize +
-		YM2612SerializeSize +
-		sn76489.SerializeSize +
-		IOSerializeSize +
-		emulatorSerializeSize
+// fieldWriter accumulates tagged field records for one chunk payload.
+type fieldWriter struct {
+	b []byte
 }
 
-// Serialize creates a save state and returns it as a byte slice.
+// hdr writes a field header (name length, name, data size). Field names
+// are compile-time constants, each under 256 bytes.
+func (w *fieldWriter) hdr(name string, size int) {
+	w.b = append(w.b, uint8(len(name)))
+	w.b = append(w.b, name...)
+	w.b = binary.BigEndian.AppendUint32(w.b, uint32(size))
+}
+
+func (w *fieldWriter) raw(name string, data []byte) {
+	w.hdr(name, len(data))
+	w.b = append(w.b, data...)
+}
+
+// blob writes an external module's state. fill receives a slice of
+// exactly size bytes to write into.
+func (w *fieldWriter) blob(name string, size int, fill func([]byte) error) error {
+	w.hdr(name, size)
+	start := len(w.b)
+	w.b = append(w.b, make([]byte, size)...)
+	return fill(w.b[start:])
+}
+
+func (w *fieldWriter) u8(name string, v uint8) {
+	w.hdr(name, 1)
+	w.b = append(w.b, v)
+}
+
+func (w *fieldWriter) flag(name string, v bool) {
+	w.u8(name, b2u8(v))
+}
+
+func (w *fieldWriter) u16(name string, v uint16) {
+	w.hdr(name, 2)
+	w.b = binary.BigEndian.AppendUint16(w.b, v)
+}
+
+func (w *fieldWriter) u64(name string, v uint64) {
+	w.hdr(name, 8)
+	w.b = binary.BigEndian.AppendUint64(w.b, v)
+}
+
+func (w *fieldWriter) i64(name string, v int64) { w.u64(name, uint64(v)) }
+
+func (w *fieldWriter) f64(name string, v float64) { w.u64(name, math.Float64bits(v)) }
+
+func (w *fieldWriter) u16s(name string, vs []uint16) {
+	w.hdr(name, len(vs)*2)
+	for _, v := range vs {
+		w.b = binary.BigEndian.AppendUint16(w.b, v)
+	}
+}
+
+func (w *fieldWriter) u32s(name string, vs []uint32) {
+	w.hdr(name, len(vs)*4)
+	for _, v := range vs {
+		w.b = binary.BigEndian.AppendUint32(w.b, v)
+	}
+}
+
+func (w *fieldWriter) i16s(name string, vs []int16) {
+	w.hdr(name, len(vs)*2)
+	for _, v := range vs {
+		w.b = binary.BigEndian.AppendUint16(w.b, uint16(v))
+	}
+}
+
+func (w *fieldWriter) flags(name string, vs []bool) {
+	w.hdr(name, len(vs))
+	for _, v := range vs {
+		w.b = append(w.b, b2u8(v))
+	}
+}
+
+// chunkAssembler frames chunks into one shared buffer: a 16-byte
+// zero-filled ASCII tag, a length placeholder backfilled after the
+// builder runs, then the builder's field records.
+type chunkAssembler struct {
+	b   []byte
+	err error
+}
+
+func (a *chunkAssembler) chunk(tag string, build func(*fieldWriter) error) {
+	if a.err != nil {
+		return
+	}
+	var t [stateTagLen]byte
+	copy(t[:], tag)
+	a.b = append(a.b, t[:]...)
+	lenOff := len(a.b)
+	a.b = append(a.b, 0, 0, 0, 0)
+	w := fieldWriter{b: a.b}
+	if err := build(&w); err != nil {
+		a.err = fmt.Errorf("savestate: chunk %s: %w", tag, err)
+	}
+	a.b = w.b
+	binary.BigEndian.PutUint32(a.b[lenOff:], uint32(len(a.b)-lenOff-4))
+}
+
+// stateField is one parsed field record.
+type stateField struct {
+	name string
+	data []byte
+}
+
+// fieldReader reads tagged field records out of one parsed chunk. A size
+// mismatch, an invalid value, or a leftover unread field is an error; a
+// missing field is not - it reads as the zero value, so a file from an
+// older version that predates the field loads cleanly. The first error
+// wins; all getters return zero values after it so decoders can read
+// straight through.
+type fieldReader struct {
+	chunk  string
+	fields []stateField
+	read   []bool
+	err    error
+}
+
+func newFieldReader(chunk string, fields []stateField) *fieldReader {
+	return &fieldReader{chunk: chunk, fields: fields, read: make([]bool, len(fields))}
+}
+
+func (r *fieldReader) fail(format string, args ...any) {
+	if r.err == nil {
+		r.err = fmt.Errorf("savestate: chunk %s: "+format, append([]any{r.chunk}, args...)...)
+	}
+}
+
+// take returns a field's data, requiring exactly want bytes (want < 0
+// accepts any size). A missing field returns nil.
+func (r *fieldReader) take(name string, want int) []byte {
+	if r.err != nil {
+		return nil
+	}
+	for i := range r.fields {
+		if r.fields[i].name != name {
+			continue
+		}
+		r.read[i] = true
+		d := r.fields[i].data
+		if want >= 0 && len(d) != want {
+			r.fail("field %s is %d bytes, want %d", name, len(d), want)
+			return nil
+		}
+		return d
+	}
+	return nil
+}
+
+func (r *fieldReader) u8(name string) uint8 {
+	if d := r.take(name, 1); d != nil {
+		return d[0]
+	}
+	return 0
+}
+
+// u8max reads a u8 and fails when it is greater than max.
+func (r *fieldReader) u8max(name string, max uint8) uint8 {
+	v := r.u8(name)
+	if v > max {
+		r.fail("field %s is %d, max %d", name, v, max)
+		return 0
+	}
+	return v
+}
+
+func (r *fieldReader) flag(name string) bool {
+	return r.u8max(name, 1) != 0
+}
+
+func (r *fieldReader) u16(name string) uint16 {
+	if d := r.take(name, 2); d != nil {
+		return binary.BigEndian.Uint16(d)
+	}
+	return 0
+}
+
+// u16max reads a u16 and fails when it is greater than max.
+func (r *fieldReader) u16max(name string, max uint16) uint16 {
+	v := r.u16(name)
+	if v > max {
+		r.fail("field %s is %d, max %d", name, v, max)
+		return 0
+	}
+	return v
+}
+
+func (r *fieldReader) u64(name string) uint64 {
+	if d := r.take(name, 8); d != nil {
+		return binary.BigEndian.Uint64(d)
+	}
+	return 0
+}
+
+// i64range reads an i64 and fails unless min <= v <= max. The result is
+// returned as an int.
+func (r *fieldReader) i64range(name string, min, max int64) int {
+	v := int64(r.u64(name))
+	if v < min || v > max {
+		r.fail("field %s is %d, want %d to %d", name, v, min, max)
+		return 0
+	}
+	return int(v)
+}
+
+// f64 reads a float64 and fails when it is not finite.
+func (r *fieldReader) f64(name string) float64 {
+	v := math.Float64frombits(r.u64(name))
+	if math.IsNaN(v) || math.IsInf(v, 0) {
+		r.fail("field %s is not a finite number", name)
+		return 0
+	}
+	return v
+}
+
+// u8s reads n bytes, each at most max, into a new slice.
+func (r *fieldReader) u8s(name string, n int, max uint8) []uint8 {
+	out := make([]uint8, n)
+	d := r.take(name, n)
+	for i := range d {
+		if d[i] > max {
+			r.fail("field %s[%d] is %d, max %d", name, i, d[i], max)
+			return out
+		}
+		out[i] = d[i]
+	}
+	return out
+}
+
+func (r *fieldReader) flagsN(name string, n int) []bool {
+	out := make([]bool, n)
+	for i, v := range r.u8s(name, n, 1) {
+		out[i] = v != 0
+	}
+	return out
+}
+
+// u16s reads n u16 values, each at most max.
+func (r *fieldReader) u16s(name string, n int, max uint16) []uint16 {
+	out := make([]uint16, n)
+	d := r.take(name, n*2)
+	for i := 0; i < len(d)/2; i++ {
+		v := binary.BigEndian.Uint16(d[i*2:])
+		if v > max {
+			r.fail("field %s[%d] is %d, max %d", name, i, v, max)
+			return out
+		}
+		out[i] = v
+	}
+	return out
+}
+
+// u32s reads n u32 values, each at most max.
+func (r *fieldReader) u32s(name string, n int, max uint32) []uint32 {
+	out := make([]uint32, n)
+	d := r.take(name, n*4)
+	for i := 0; i < len(d)/4; i++ {
+		v := binary.BigEndian.Uint32(d[i*4:])
+		if v > max {
+			r.fail("field %s[%d] is %d, max %d", name, i, v, max)
+			return out
+		}
+		out[i] = v
+	}
+	return out
+}
+
+func (r *fieldReader) i16s(name string, n int) []int16 {
+	out := make([]int16, n)
+	d := r.take(name, n*2)
+	for i := 0; i < len(d)/2; i++ {
+		out[i] = int16(binary.BigEndian.Uint16(d[i*2:]))
+	}
+	return out
+}
+
+// finish reports the first decode error, or an error for any field the
+// decoder did not read (written by a newer emmd or corrupt).
+func (r *fieldReader) finish() error {
+	if r.err != nil {
+		return r.err
+	}
+	for i, ok := range r.read {
+		if !ok {
+			return fmt.Errorf("savestate: chunk %s: unknown field %s", r.chunk, r.fields[i].name)
+		}
+	}
+	return nil
+}
+
+// copyOrZero copies src into dst, or zeroes dst when src is nil (the
+// field was missing).
+func copyOrZero(dst, src []byte) {
+	if src == nil {
+		clear(dst)
+		return
+	}
+	copy(dst, src)
+}
+
+// parseStateChunks splits a body into chunks and their field records.
+// Every length is checked against the remaining data, and duplicate
+// chunks or fields are rejected.
+func parseStateChunks(body []byte) (map[string][]stateField, error) {
+	chunks := make(map[string][]stateField)
+	pos := 0
+	for pos < len(body) {
+		if len(body)-pos < stateTagLen+4 {
+			return nil, errors.New("savestate: truncated chunk header")
+		}
+		tag, err := parseTag(body[pos : pos+stateTagLen])
+		if err != nil {
+			return nil, err
+		}
+		pos += stateTagLen
+		n := int(binary.BigEndian.Uint32(body[pos:]))
+		pos += 4
+		if n > len(body)-pos {
+			return nil, fmt.Errorf("savestate: chunk %s length %d exceeds the file", tag, n)
+		}
+		if _, dup := chunks[tag]; dup {
+			return nil, fmt.Errorf("savestate: duplicate chunk %s", tag)
+		}
+		fields, err := parseStateFields(tag, body[pos:pos+n])
+		if err != nil {
+			return nil, err
+		}
+		chunks[tag] = fields
+		pos += n
+	}
+	return chunks, nil
+}
+
+// parseTag decodes a 16-byte zero-filled ASCII tag.
+func parseTag(b []byte) (string, error) {
+	end := 0
+	for end < len(b) && b[end] != 0 {
+		c := b[end]
+		if c < 0x21 || c > 0x7E {
+			return "", errors.New("savestate: invalid chunk tag")
+		}
+		end++
+	}
+	if end == 0 || end == len(b) {
+		return "", errors.New("savestate: invalid chunk tag")
+	}
+	for _, c := range b[end:] {
+		if c != 0 {
+			return "", errors.New("savestate: invalid chunk tag")
+		}
+	}
+	return string(b[:end]), nil
+}
+
+// parseStateFields splits one chunk payload into field records.
+func parseStateFields(tag string, p []byte) ([]stateField, error) {
+	var fields []stateField
+	pos := 0
+	for pos < len(p) {
+		nameLen := int(p[pos])
+		pos++
+		if nameLen == 0 || nameLen+4 > len(p)-pos {
+			return nil, fmt.Errorf("savestate: chunk %s: truncated field header", tag)
+		}
+		name := string(p[pos : pos+nameLen])
+		pos += nameLen
+		size := int(binary.BigEndian.Uint32(p[pos:]))
+		pos += 4
+		if size > len(p)-pos {
+			return nil, fmt.Errorf("savestate: chunk %s: field %s size %d exceeds the chunk", tag, name, size)
+		}
+		if len(fields) == stateMaxFields {
+			return nil, fmt.Errorf("savestate: chunk %s: more than %d fields", tag, stateMaxFields)
+		}
+		for _, f := range fields {
+			if f.name == name {
+				return nil, fmt.Errorf("savestate: chunk %s: duplicate field %s", tag, name)
+			}
+		}
+		fields = append(fields, stateField{name: name, data: p[pos : pos+size]})
+		pos += size
+	}
+	return fields, nil
+}
+
+// buildStateBody assembles every chunk into e.stateBuf, reusing its
+// storage across calls.
+func (e *Emulator) buildStateBody() ([]byte, error) {
+	a := chunkAssembler{b: e.stateBuf[:0]}
+	a.chunk(tagM68K, func(w *fieldWriter) error {
+		return w.blob("blob", m68k.SerializeSize, e.m68k.Serialize)
+	})
+	a.chunk(tagZ80, func(w *fieldWriter) error {
+		return w.blob("blob", z80.SerializeSize, e.z80.Serialize)
+	})
+	a.chunk(tagPSG, func(w *fieldWriter) error {
+		return w.blob("blob", sn76489.SerializeSize, e.psg.Serialize)
+	})
+	a.chunk(tagWRAM, func(w *fieldWriter) error { w.raw("data", e.bus.ram[:]); return nil })
+	a.chunk(tagZ80RAM, func(w *fieldWriter) error { w.raw("data", e.bus.z80RAM[:]); return nil })
+	a.chunk(tagSRAM, func(w *fieldWriter) error { w.raw("data", e.bus.sram); return nil })
+	a.chunk(tagBus, func(w *fieldWriter) error { e.buildBusState(w); return nil })
+	a.chunk(tagVDP, func(w *fieldWriter) error { e.vdp.buildState(w); return nil })
+	a.chunk(tagYM2612, func(w *fieldWriter) error { e.ym2612.buildState(w); return nil })
+	a.chunk(tagIO, func(w *fieldWriter) error { e.io.buildState(w); return nil })
+	a.chunk(tagEmu, func(w *fieldWriter) error { e.buildEmuState(w); return nil })
+	e.stateBuf = a.b
+	return a.b, a.err
+}
+
+// Serialize captures the emulator state and returns it in the save state
+// file format. Must be called between RunFrame calls. The returned slice
+// is newly allocated; the caller may keep it.
 func (e *Emulator) Serialize() ([]byte, error) {
-	size := SerializeSize()
-	data := make([]byte, size)
-
-	// Write header
-	copy(data[0:12], stateMagic)
-	binary.LittleEndian.PutUint16(data[12:14], stateVersion)
-	binary.LittleEndian.PutUint32(data[14:18], e.bus.romCRC)
-
-	offset := stateHeaderSize
-
-	// M68K CPU
-	if err := e.m68k.Serialize(data[offset:]); err != nil {
+	if e.gameID == "" {
+		return nil, errNoGameID
+	}
+	body, err := e.buildStateBody()
+	if err != nil {
 		return nil, err
 	}
-	offset += m68k.SerializeSize
-
-	// Z80 CPU
-	if err := e.z80.Serialize(data[offset:]); err != nil {
-		return nil, err
-	}
-	offset += z80.SerializeSize
-
-	// GenesisBus
-	offset = e.serializeBus(data, offset)
-
-	// Z80Memory
-	offset = e.serializeZ80Mem(data, offset)
-
-	// VDP
-	if err := e.vdp.Serialize(data[offset:]); err != nil {
-		return nil, err
-	}
-	offset += VDPSerializeSize
-
-	// YM2612
-	if err := e.ym2612.Serialize(data[offset:]); err != nil {
-		return nil, err
-	}
-	offset += YM2612SerializeSize
-
-	// PSG
-	if err := e.psg.Serialize(data[offset:]); err != nil {
-		return nil, err
-	}
-	offset += sn76489.SerializeSize
-
-	// IO
-	if err := e.io.Serialize(data[offset:]); err != nil {
-		return nil, err
-	}
-	offset += IOSerializeSize
-
-	// Emulator inline state
-	e.serializeBase(data, offset)
-
-	// Calculate and write data CRC32 (over everything after header)
-	dataCRC := crc32.ChecksumIEEE(data[stateHeaderSize:])
-	binary.LittleEndian.PutUint32(data[18:22], dataCRC)
-
-	return data, nil
+	out := make([]byte, 0, len(stateMagic)+4+1+len(e.gameID)+4+len(body))
+	out = append(out, stateMagic...)
+	out = binary.BigEndian.AppendUint32(out, stateVersion)
+	out = append(out, uint8(len(e.gameID)))
+	out = append(out, e.gameID...)
+	out = binary.BigEndian.AppendUint32(out, crc32.ChecksumIEEE(body))
+	return append(out, body...), nil
 }
 
-// Deserialize restores emulator state from a save state byte slice.
-// Video standard is NOT restored - the current setting is preserved.
+// Deserialize restores emulator state from data produced by Serialize.
+// Must be called between RunFrame calls, with the same cartridge loaded
+// (checked through the game ID in the header).
+//
+// The whole file is decoded and checked before any state changes: the
+// header, framing, the exact chunk set, unknown fields and the range of
+// every value. The external module blobs are applied first; if one is
+// rejected, the modules already applied are restored and nothing else
+// has changed. On error the emulator is left as it was.
+//
+// The video standard, the console region, the controller type and
+// connection, and the ROM are not part of a state; the current settings
+// stay in effect.
 func (e *Emulator) Deserialize(data []byte) error {
-	if err := e.VerifyState(data); err != nil {
-		return err
+	if e.gameID == "" {
+		return errNoGameID
 	}
-
-	offset := stateHeaderSize
-
-	// M68K CPU
-	if err := e.m68k.Deserialize(data[offset:]); err != nil {
-		return err
+	if bytes.HasPrefix(data, []byte(stateLegacyMagic)) {
+		return errors.New("savestate: the state is from an older emmd format that is no longer supported")
 	}
-	offset += m68k.SerializeSize
-
-	// Z80 CPU
-	if err := e.z80.Deserialize(data[offset:]); err != nil {
-		return err
+	if len(data) < len(stateMagic)+4+1 {
+		return errors.New("savestate: file too short")
 	}
-	offset += z80.SerializeSize
-
-	// GenesisBus
-	offset = e.deserializeBus(data, offset)
-
-	// Z80Memory
-	offset = e.deserializeZ80Mem(data, offset)
-
-	// VDP
-	if err := e.vdp.Deserialize(data[offset:]); err != nil {
-		return err
+	if string(data[:len(stateMagic)]) != stateMagic {
+		return errors.New("savestate: not an emmd save state")
 	}
-	offset += VDPSerializeSize
-
-	// YM2612
-	if err := e.ym2612.Deserialize(data[offset:]); err != nil {
-		return err
-	}
-	offset += YM2612SerializeSize
-
-	// PSG
-	if err := e.psg.Deserialize(data[offset:]); err != nil {
-		return err
-	}
-	offset += sn76489.SerializeSize
-
-	// IO
-	if err := e.io.Deserialize(data[offset:]); err != nil {
-		return err
-	}
-	offset += IOSerializeSize
-
-	// Emulator inline state
-	e.deserializeBase(data, offset)
-
-	return nil
-}
-
-// VerifyState checks if a save state is valid without loading it.
-func (e *Emulator) VerifyState(data []byte) error {
-	expectedSize := SerializeSize()
-	if len(data) < expectedSize {
-		return errors.New("save state too short")
-	}
-
-	if string(data[0:12]) != stateMagic {
-		return errors.New("invalid save state magic")
-	}
-
-	version := binary.LittleEndian.Uint16(data[12:14])
+	pos := len(stateMagic)
+	version := binary.BigEndian.Uint32(data[pos:])
+	pos += 4
 	if version > stateVersion {
-		return errors.New("unsupported save state version")
+		return fmt.Errorf("savestate: state version %d is from a newer emmd (max supported %d)", version, stateVersion)
+	}
+	if version < stateMinVersion {
+		return fmt.Errorf("savestate: state version %d is too old (minimum supported %d)", version, stateMinVersion)
+	}
+	idLen := int(data[pos])
+	pos++
+	if idLen+4 > len(data)-pos {
+		return errors.New("savestate: header truncated")
+	}
+	gameID := string(data[pos : pos+idLen])
+	pos += idLen
+	dataCRC := binary.BigEndian.Uint32(data[pos:])
+	pos += 4
+
+	if gameID != e.gameID {
+		return fmt.Errorf("savestate: state is for %q, loaded cartridge is %q", gameID, e.gameID)
+	}
+	body := data[pos:]
+	if crc32.ChecksumIEEE(body) != dataCRC {
+		return errors.New("savestate: data CRC mismatch (file corrupt)")
+	}
+	chunks, err := parseStateChunks(body)
+	if err != nil {
+		return err
 	}
 
-	romCRC := binary.LittleEndian.Uint32(data[14:18])
-	if romCRC != e.bus.romCRC {
-		return errors.New("save state is for a different ROM")
+	var m68kBlob, z80Blob, psgBlob []byte
+	decoders := []struct {
+		tag string
+		dec func(*fieldReader) func()
+	}{
+		{tagM68K, func(r *fieldReader) func() { m68kBlob = r.take("blob", -1); return nil }},
+		{tagZ80, func(r *fieldReader) func() { z80Blob = r.take("blob", -1); return nil }},
+		{tagPSG, func(r *fieldReader) func() { psgBlob = r.take("blob", -1); return nil }},
+		{tagWRAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.ram[:]) }},
+		{tagZ80RAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.z80RAM[:]) }},
+		{tagSRAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.sram) }},
+		{tagBus, e.decodeBusState},
+		{tagVDP, e.vdp.decodeState},
+		{tagYM2612, e.ym2612.decodeState},
+		{tagIO, e.io.decodeState},
+		{tagEmu, e.decodeEmuState},
 	}
 
-	expectedCRC := binary.LittleEndian.Uint32(data[18:22])
-	actualCRC := crc32.ChecksumIEEE(data[stateHeaderSize:])
-	if expectedCRC != actualCRC {
-		return errors.New("save state data is corrupted")
+	appliers := make([]func(), 0, len(decoders))
+	for _, d := range decoders {
+		fields, ok := chunks[d.tag]
+		if !ok {
+			return fmt.Errorf("savestate: missing chunk %s", d.tag)
+		}
+		r := newFieldReader(d.tag, fields)
+		apply := d.dec(r)
+		if err := r.finish(); err != nil {
+			return err
+		}
+		if apply != nil {
+			appliers = append(appliers, apply)
+		}
+		delete(chunks, d.tag)
+	}
+	for tag := range chunks {
+		return fmt.Errorf("savestate: unknown chunk %s", tag)
 	}
 
+	if err := e.applyModuleBlobs(m68kBlob, z80Blob, psgBlob); err != nil {
+		return err
+	}
+	for _, apply := range appliers {
+		apply()
+	}
 	return nil
 }
 
-// serializeBus writes GenesisBus state to the data buffer.
-func (e *Emulator) serializeBus(data []byte, offset int) int {
-	// Main RAM (64KB)
-	copy(data[offset:], e.bus.ram[:])
-	offset += mainRAMSize
-
-	// Z80 RAM (8KB)
-	copy(data[offset:], e.bus.z80RAM[:])
-	offset += z80RAMSize
-
-	// SRAM length (4 bytes) + SRAM data
-	sramLen := uint32(len(e.bus.sram))
-	binary.LittleEndian.PutUint32(data[offset:], sramLen)
-	offset += 4
-	if sramLen > 0 {
-		copy(data[offset:], e.bus.sram)
-		offset += int(sramLen)
+// applyModuleBlobs restores the external modules. A module checks its
+// blob before changing its state, so a rejected blob leaves that module
+// unchanged; the modules restored before it are put back from a copy
+// taken first.
+func (e *Emulator) applyModuleBlobs(m68kBlob, z80Blob, psgBlob []byte) error {
+	var m68kPrev [m68k.SerializeSize]byte
+	var z80Prev [z80.SerializeSize]byte
+	if err := e.m68k.Serialize(m68kPrev[:]); err != nil {
+		return err
 	}
-
-	// Flags
-	data[offset] = boolByte(e.bus.sramEnabled)
-	offset++
-	data[offset] = boolByte(e.bus.sramWritable)
-	offset++
-	data[offset] = boolByte(e.bus.z80BusRequested)
-	offset++
-	data[offset] = boolByte(e.bus.z80Reset)
-	offset++
-	data[offset] = boolByte(e.bus.z80PendingReset)
-	offset++
-
-	return offset
-}
-
-// deserializeBus reads GenesisBus state from the data buffer.
-func (e *Emulator) deserializeBus(data []byte, offset int) int {
-	// Main RAM (64KB)
-	copy(e.bus.ram[:], data[offset:offset+mainRAMSize])
-	offset += mainRAMSize
-
-	// Z80 RAM (8KB)
-	copy(e.bus.z80RAM[:], data[offset:offset+z80RAMSize])
-	offset += z80RAMSize
-
-	// SRAM length + SRAM data
-	sramLen := binary.LittleEndian.Uint32(data[offset:])
-	offset += 4
-	if sramLen > 0 && e.bus.sram != nil {
-		copy(e.bus.sram, data[offset:offset+int(sramLen)])
+	if err := e.z80.Serialize(z80Prev[:]); err != nil {
+		return err
 	}
-	offset += int(sramLen)
-
-	// Flags
-	e.bus.sramEnabled = data[offset] != 0
-	offset++
-	e.bus.sramWritable = data[offset] != 0
-	offset++
-	e.bus.z80BusRequested = data[offset] != 0
-	offset++
-	e.bus.z80Reset = data[offset] != 0
-	offset++
-	e.bus.z80PendingReset = data[offset] != 0
-	offset++
-
-	return offset
+	if err := e.m68k.Deserialize(m68kBlob); err != nil {
+		return fmt.Errorf("savestate: chunk %s: %w", tagM68K, err)
+	}
+	if err := e.z80.Deserialize(z80Blob); err != nil {
+		_ = e.m68k.Deserialize(m68kPrev[:])
+		return fmt.Errorf("savestate: chunk %s: %w", tagZ80, err)
+	}
+	if err := e.psg.Deserialize(psgBlob); err != nil {
+		_ = e.m68k.Deserialize(m68kPrev[:])
+		_ = e.z80.Deserialize(z80Prev[:])
+		return fmt.Errorf("savestate: chunk %s: %w", tagPSG, err)
+	}
+	return nil
 }
 
-// serializeZ80Mem writes Z80Memory state to the data buffer.
-func (e *Emulator) serializeZ80Mem(data []byte, offset int) int {
-	binary.LittleEndian.PutUint16(data[offset:], e.z80Mem.bankRegister)
-	offset += 2
-	return offset
+// decodeMem reads a memory chunk's single "data" field, which must match
+// the size of dst.
+func decodeMem(r *fieldReader, dst []byte) func() {
+	src := r.take("data", len(dst))
+	return func() { copyOrZero(dst, src) }
 }
 
-// deserializeZ80Mem reads Z80Memory state from the data buffer.
-func (e *Emulator) deserializeZ80Mem(data []byte, offset int) int {
-	e.z80Mem.bankRegister = binary.LittleEndian.Uint16(data[offset:])
-	offset += 2
-	return offset
+// buildBusState writes the bus and Z80 bank state. The SRAM control
+// register is stored as the value the game wrote, not the flags derived
+// from it.
+func (e *Emulator) buildBusState(w *fieldWriter) {
+	w.u8("sramCtrl", e.bus.sramControl())
+	w.flag("z80BusRequested", e.bus.z80BusRequested)
+	w.flag("z80Reset", e.bus.z80Reset)
+	w.flag("z80PendingReset", e.bus.z80PendingReset)
+	w.u16("z80Bank", e.z80Mem.bankRegister)
 }
 
-// serializeBase writes Emulator inline state to the data buffer.
-func (e *Emulator) serializeBase(data []byte, offset int) int {
-	data[offset] = boolByte(e.z80IntPending)
-	offset++
-
-	binary.LittleEndian.PutUint64(data[offset:], math.Float64bits(e.filterPrevL))
-	offset += 8
-
-	binary.LittleEndian.PutUint64(data[offset:], math.Float64bits(e.filterPrevR))
-	offset += 8
-
-	binary.LittleEndian.PutUint32(data[offset:], uint32(e.m68kDisp.accum))
-	offset += 4
-
-	binary.LittleEndian.PutUint32(data[offset:], uint32(e.z80Disp.accum))
-	offset += 4
-
-	return offset
+func (e *Emulator) decodeBusState(r *fieldReader) func() {
+	sramCtrl := r.u8max("sramCtrl", 0x03)
+	busReq := r.flag("z80BusRequested")
+	reset := r.flag("z80Reset")
+	pendingReset := r.flag("z80PendingReset")
+	bank := r.u16max("z80Bank", 0x1FF)
+	return func() {
+		e.bus.setSRAMControl(sramCtrl)
+		e.bus.z80BusRequested = busReq
+		e.bus.z80Reset = reset
+		e.bus.z80PendingReset = pendingReset
+		e.z80Mem.bankRegister = bank
+	}
 }
 
-// deserializeBase reads Emulator inline state from the data buffer.
-func (e *Emulator) deserializeBase(data []byte, offset int) int {
-	e.z80IntPending = data[offset] != 0
-	offset++
+// buildEmuState writes the emulator loop state.
+func (e *Emulator) buildEmuState(w *fieldWriter) {
+	w.flag("z80IntPending", e.z80IntPending)
+	w.f64("filterPrevL", e.filterPrevL)
+	w.f64("filterPrevR", e.filterPrevR)
+	w.i64("m68kAccum", int64(e.m68kDisp.accum))
+	w.i64("z80Accum", int64(e.z80Disp.accum))
+}
 
-	e.filterPrevL = math.Float64frombits(binary.LittleEndian.Uint64(data[offset:]))
-	offset += 8
-
-	e.filterPrevR = math.Float64frombits(binary.LittleEndian.Uint64(data[offset:]))
-	offset += 8
-
-	e.m68kDisp.accum = int(binary.LittleEndian.Uint32(data[offset:]))
-	offset += 4
-
-	e.z80Disp.accum = int(binary.LittleEndian.Uint32(data[offset:]))
-	offset += 4
-
-	return offset
+func (e *Emulator) decodeEmuState(r *fieldReader) func() {
+	intPending := r.flag("z80IntPending")
+	prevL := r.f64("filterPrevL")
+	prevR := r.f64("filterPrevR")
+	m68kAccum := r.i64range("m68kAccum", 0, int64(e.m68kDisp.divisor)-1)
+	z80Accum := r.i64range("z80Accum", 0, int64(e.z80Disp.divisor)-1)
+	return func() {
+		e.z80IntPending = intPending
+		e.filterPrevL = prevL
+		e.filterPrevR = prevR
+		e.m68kDisp.accum = m68kAccum
+		e.z80Disp.accum = z80Accum
+	}
 }

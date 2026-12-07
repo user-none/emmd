@@ -4,8 +4,6 @@
 package core
 
 import (
-	"hash/crc32"
-
 	"github.com/user-none/go-chip-m68k"
 	"github.com/user-none/go-chip-sn76489"
 )
@@ -36,7 +34,6 @@ type GenesisBus struct {
 	rom    []byte
 	ram    [mainRAMSize]byte
 	z80RAM [z80RAMSize]byte
-	romCRC uint32
 	vdp    *VDP
 	io     *IO
 	psg    *sn76489.SN76489
@@ -65,7 +62,6 @@ func NewGenesisBus(rom []byte, vdp *VDP, io *IO, psg *sn76489.SN76489, ym2612 *Y
 
 	bus := &GenesisBus{
 		rom:    rom,
-		romCRC: crc32.ChecksumIEEE(rom),
 		vdp:    vdp,
 		io:     io,
 		psg:    psg,
@@ -175,14 +171,7 @@ func (b *GenesisBus) Read8(addr uint32) uint8 {
 		}
 	case addr >= 0xA130F0 && addr <= 0xA130FF:
 		if addr == 0xA130F1 {
-			var val uint8
-			if b.sramEnabled {
-				val |= 0x01
-			}
-			if b.sramWritable {
-				val |= 0x02
-			}
-			return val
+			return b.sramControl()
 		}
 		return 0
 	case addr >= 0xE00000:
@@ -227,14 +216,7 @@ func (b *GenesisBus) Read16(addr uint32) uint16 {
 		}
 	case addr >= 0xA130F0 && addr <= 0xA130FF:
 		if addr == 0xA130F1 {
-			var val uint8
-			if b.sramEnabled {
-				val |= 0x01
-			}
-			if b.sramWritable {
-				val |= 0x02
-			}
-			return uint16(val)
+			return uint16(b.sramControl())
 		}
 		return 0
 	case addr >= 0xE00000:
@@ -287,14 +269,7 @@ func (b *GenesisBus) Read32(addr uint32) uint32 {
 		}
 	case addr >= 0xA130F0 && addr <= 0xA130FF:
 		if addr == 0xA130F1 {
-			var val uint8
-			if b.sramEnabled {
-				val |= 0x01
-			}
-			if b.sramWritable {
-				val |= 0x02
-			}
-			return uint32(val)
+			return uint32(b.sramControl())
 		}
 		return 0
 	case addr >= 0xE00000:
@@ -355,8 +330,7 @@ func (b *GenesisBus) Write8(addr uint32, val uint8) {
 		}
 	case addr >= 0xA130F0 && addr <= 0xA130FF:
 		if addr == 0xA130F1 {
-			b.sramEnabled = val&0x01 != 0
-			b.sramWritable = val&0x02 != 0
+			b.setSRAMControl(val)
 		}
 	case addr >= 0xE00000:
 		b.ram[addr&0xFFFF] = val
@@ -405,9 +379,7 @@ func (b *GenesisBus) Write16(addr uint32, val uint16) {
 		}
 	case addr >= 0xA130F0 && addr <= 0xA130FF:
 		if addr == 0xA130F1 {
-			v := uint8(val)
-			b.sramEnabled = v&0x01 != 0
-			b.sramWritable = v&0x02 != 0
+			b.setSRAMControl(uint8(val))
 		}
 	case addr >= 0xE00000:
 		idx := addr & 0xFFFF
@@ -461,9 +433,7 @@ func (b *GenesisBus) Write32(addr uint32, val uint32) {
 		}
 	case addr >= 0xA130F0 && addr <= 0xA130FF:
 		if addr == 0xA130F1 {
-			v := uint8(val)
-			b.sramEnabled = v&0x01 != 0
-			b.sramWritable = v&0x02 != 0
+			b.setSRAMControl(uint8(val))
 		}
 	case addr >= 0xE00000:
 		idx := addr & 0xFFFF
@@ -480,9 +450,23 @@ func (b *GenesisBus) Reset() {
 	b.z80RAM = [z80RAMSize]byte{}
 }
 
-// GetROMCRC32 returns the CRC32 of the loaded ROM.
-func (b *GenesisBus) GetROMCRC32() uint32 {
-	return b.romCRC
+// sramControl returns the SRAM control register ($A130F1) value implied
+// by the current SRAM flags.
+func (b *GenesisBus) sramControl() uint8 {
+	var val uint8
+	if b.sramEnabled {
+		val |= 0x01
+	}
+	if b.sramWritable {
+		val |= 0x02
+	}
+	return val
+}
+
+// setSRAMControl applies a write to the SRAM control register ($A130F1).
+func (b *GenesisBus) setSRAMControl(val uint8) {
+	b.sramEnabled = val&0x01 != 0
+	b.sramWritable = val&0x02 != 0
 }
 
 // readROM8 reads a byte from ROM.

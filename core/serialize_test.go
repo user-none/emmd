@@ -4,282 +4,649 @@
 package core
 
 import (
+	"bytes"
 	"encoding/binary"
 	"hash/crc32"
+	"strings"
 	"testing"
 )
 
-// createTestEmulator creates an Emulator with a minimal valid Genesis
-// ROM for testing serialization. The ROM contains a valid vector table (SSP
-// at address 0, PC at address 4) and a NOP at the entry point.
+const testSerial = "T-12345-00"
+
+// testROM returns a minimal ROM with a valid vector table (SSP at
+// address 0, PC at address 4), the cartridge serial testSerial, and a
+// program at $200 that counts in RAM, enables the display and V-int, and
+// counts V-ints in D1.
+func testROM() []byte {
+	rom := make([]byte, 0x1000)
+	binary.BigEndian.PutUint32(rom[0:], 0x00FF0000)
+	binary.BigEndian.PutUint32(rom[4:], 0x00000200)
+	binary.BigEndian.PutUint32(rom[0x78:], 0x00000300) // level 6 vector
+	copy(rom[0x180:], "GM T-12345 -00")
+	prog := []uint16{
+		0x33FC, 0x8164, 0x00C0, 0x0004, // move.w #$8164,$C00004 (DE, IE0)
+		0x46FC, 0x2000, // move #$2000,SR
+		0x5240,                 // loop: addq.w #1,d0
+		0x33C0, 0x00FF, 0x0000, // move.w d0,$FF0000
+		0x60F6, // bra.s loop
+	}
+	for i, w := range prog {
+		binary.BigEndian.PutUint16(rom[0x200+i*2:], w)
+	}
+	binary.BigEndian.PutUint16(rom[0x300:], 0x5241) // addq.w #1,d1
+	binary.BigEndian.PutUint16(rom[0x302:], 0x4E73) // rte
+	return rom
+}
+
+// testROMWithSRAM returns testROM with an "RA" header declaring SRAM
+// from $200001 to end.
+func testROMWithSRAM(end uint32) []byte {
+	rom := testROM()
+	copy(rom[0x1B0:], "RA")
+	rom[0x1B2] = 0xF8
+	rom[0x1B3] = 0x20
+	binary.BigEndian.PutUint32(rom[0x1B4:], 0x00200001)
+	binary.BigEndian.PutUint32(rom[0x1B8:], end)
+	return rom
+}
+
+func newTestEmulatorFromROM(rom []byte) *Emulator {
+	e := NewEmulator()
+	e.SetRom(rom)
+	return &e
+}
+
+// createTestEmulator creates an Emulator from testROM.
 func createTestEmulator() *Emulator {
-	rom := make([]byte, 1024)
-	// SSP = 0x00FF0000 (big-endian at address 0)
-	rom[0] = 0x00
-	rom[1] = 0xFF
-	rom[2] = 0x00
-	rom[3] = 0x00
-	// PC = 0x00000200 (big-endian at address 4)
-	rom[4] = 0x00
-	rom[5] = 0x00
-	rom[6] = 0x02
-	rom[7] = 0x00
-	// NOP (0x4E71) at entry point 0x200
-	rom[0x200] = 0x4E
-	rom[0x201] = 0x71
-	// Another NOP so stepping twice doesn't run off
-	rom[0x202] = 0x4E
-	rom[0x203] = 0x71
-
-	base := NewEmulator()
-	base.SetRom(rom)
-	return &base
+	return newTestEmulatorFromROM(testROM())
 }
 
-func TestSerializeSize(t *testing.T) {
-	size1 := SerializeSize()
-	size2 := SerializeSize()
-
-	if size1 != size2 {
-		t.Errorf("SerializeSize not consistent: %d vs %d", size1, size2)
-	}
-
-	if size1 < stateHeaderSize {
-		t.Errorf("SerializeSize too small: %d < %d (header)", size1, stateHeaderSize)
-	}
+// stateChunk is one decoded chunk, used to build modified states.
+type stateChunk struct {
+	tag    string
+	fields []stateField
 }
 
-func TestSerializeDeserializeRoundTrip(t *testing.T) {
-	base := createTestEmulator()
-
-	// Run a few M68K steps to change CPU state
-	for i := 0; i < 10; i++ {
-		base.m68k.Step()
+// splitState decodes a state into its header and chunks, in file order.
+func splitState(t *testing.T, state []byte) ([]byte, []stateChunk) {
+	t.Helper()
+	idLen := int(state[len(stateMagic)+4])
+	hdrLen := len(stateMagic) + 4 + 1 + idLen + 4
+	body := state[hdrLen:]
+	var chunks []stateChunk
+	pos := 0
+	for pos < len(body) {
+		tag, err := parseTag(body[pos : pos+stateTagLen])
+		if err != nil {
+			t.Fatal(err)
+		}
+		pos += stateTagLen
+		n := int(binary.BigEndian.Uint32(body[pos:]))
+		pos += 4
+		fields, err := parseStateFields(tag, body[pos:pos+n])
+		if err != nil {
+			t.Fatal(err)
+		}
+		chunks = append(chunks, stateChunk{tag: tag, fields: fields})
+		pos += n
 	}
+	return append([]byte(nil), state[:hdrLen]...), chunks
+}
 
-	// Write recognizable values to main RAM via bus
-	base.bus.Write8(0xFF0000, 0xAB)
-	base.bus.Write8(0xFF0001, 0xCD)
+// joinState encodes a header and chunks back into a state with a valid
+// data CRC.
+func joinState(hdr []byte, chunks []stateChunk) []byte {
+	var body []byte
+	for _, c := range chunks {
+		var tag [stateTagLen]byte
+		copy(tag[:], c.tag)
+		var payload []byte
+		for _, f := range c.fields {
+			payload = append(payload, uint8(len(f.name)))
+			payload = append(payload, f.name...)
+			payload = binary.BigEndian.AppendUint32(payload, uint32(len(f.data)))
+			payload = append(payload, f.data...)
+		}
+		body = append(body, tag[:]...)
+		body = binary.BigEndian.AppendUint32(body, uint32(len(payload)))
+		body = append(body, payload...)
+	}
+	out := append([]byte(nil), hdr...)
+	binary.BigEndian.PutUint32(out[len(out)-4:], crc32.ChecksumIEEE(body))
+	return append(out, body...)
+}
 
-	// Write to VDP registers (register 0 = 0x14)
-	base.vdp.WriteControl(0, 0x8014)
+// modifyState applies fn to a state's chunks and re-encodes it.
+func modifyState(t *testing.T, state []byte, fn func([]stateChunk) []stateChunk) []byte {
+	t.Helper()
+	hdr, chunks := splitState(t, state)
+	return joinState(hdr, fn(chunks))
+}
 
-	// Serialize
-	state, err := base.Serialize()
+// setField replaces one field's data in a chunk.
+func setField(chunks []stateChunk, tag, name string, data []byte) []stateChunk {
+	for i := range chunks {
+		if chunks[i].tag != tag {
+			continue
+		}
+		for j := range chunks[i].fields {
+			if chunks[i].fields[j].name == name {
+				chunks[i].fields[j].data = data
+			}
+		}
+	}
+	return chunks
+}
+
+func mustSerialize(t *testing.T, e *Emulator) []byte {
+	t.Helper()
+	state, err := e.Serialize()
 	if err != nil {
 		t.Fatalf("Serialize failed: %v", err)
 	}
+	return state
+}
 
-	// Corrupt emulator state
-	base.bus.Write8(0xFF0000, 0xFF)
-	base.bus.Write8(0xFF0001, 0xFF)
-	base.vdp.WriteControl(0, 0x8000) // register 0 = 0x00
+func TestSerialize_RoundTrip(t *testing.T) {
+	e := newTestEmulatorFromROM(testROMWithSRAM(0x00203FFF))
+	for i := 0; i < 3; i++ {
+		e.RunFrame()
+	}
 
-	// Deserialize
-	err = base.Deserialize(state)
-	if err != nil {
+	e.bus.Write8(0xFF1234, 0xAB)
+	e.bus.z80RAM[0x10] = 0x5A
+	e.bus.sram[0x20] = 0xC3
+	e.bus.setSRAMControl(0x03)
+	e.vdp.vram[0x8000] = 0x77
+	e.vdp.cram[5] = 0x0E
+	e.vdp.vsram[3] = 0x21
+	e.ym2612.ch[2].op[1].tl = 0x42
+	e.ym2612.ch[5].fNum = 0x3A5
+	e.ym2612.lfoFreq = 5
+	e.io.p1Ctrl = 0x40
+	e.io.p2THState = 4
+	e.z80Mem.bankRegister = 0x1A3
+	e.filterPrevL = 0.25
+
+	state := mustSerialize(t, e)
+	want := e.m68k.Registers()
+
+	for i := 0; i < 2; i++ {
+		e.RunFrame()
+	}
+	e.bus.ram[0x1234] = 0
+	e.bus.z80RAM[0x10] = 0
+	e.bus.sram[0x20] = 0
+	e.bus.setSRAMControl(0)
+	e.vdp.vram[0x8000] = 0
+	e.vdp.cram[5] = 0
+	e.vdp.vsram[3] = 0
+	e.ym2612.ch[2].op[1].tl = 0
+	e.ym2612.ch[5].fNum = 0
+	e.ym2612.lfoFreq = 0
+	e.io.p1Ctrl = 0
+	e.io.p2THState = 0
+	e.z80Mem.bankRegister = 0
+	e.filterPrevL = 0
+
+	if err := e.Deserialize(state); err != nil {
 		t.Fatalf("Deserialize failed: %v", err)
 	}
 
-	// Verify RAM was restored
-	val := base.bus.Read8(0xFF0000)
-	if val != 0xAB {
-		t.Errorf("RAM[0xFF0000]: expected 0xAB, got 0x%02X", val)
+	checks := []struct {
+		name      string
+		got, want int
+	}{
+		{"ram", int(e.bus.ram[0x1234]), 0xAB},
+		{"z80RAM", int(e.bus.z80RAM[0x10]), 0x5A},
+		{"sram", int(e.bus.sram[0x20]), 0xC3},
+		{"sramCtrl", int(e.bus.sramControl()), 0x03},
+		{"vram", int(e.vdp.vram[0x8000]), 0x77},
+		{"cram", int(e.vdp.cram[5]), 0x0E},
+		{"vsram", int(e.vdp.vsram[3]), 0x21},
+		{"ym tl", int(e.ym2612.ch[2].op[1].tl), 0x42},
+		{"ym fNum", int(e.ym2612.ch[5].fNum), 0x3A5},
+		{"ym lfoFreq", int(e.ym2612.lfoFreq), 5},
+		{"io p1Ctrl", int(e.io.p1Ctrl), 0x40},
+		{"io p2THState", int(e.io.p2THState), 4},
+		{"z80 bank", int(e.z80Mem.bankRegister), 0x1A3},
 	}
-	val = base.bus.Read8(0xFF0001)
-	if val != 0xCD {
-		t.Errorf("RAM[0xFF0001]: expected 0xCD, got 0x%02X", val)
+	for _, c := range checks {
+		if c.got != c.want {
+			t.Errorf("%s = %#x, want %#x", c.name, c.got, c.want)
+		}
 	}
-
-	// Verify VDP register was restored
-	if base.vdp.regs[0] != 0x14 {
-		t.Errorf("VDP Register 0: expected 0x14, got 0x%02X", base.vdp.regs[0])
+	if e.filterPrevL != 0.25 {
+		t.Errorf("filterPrevL = %v, want 0.25", e.filterPrevL)
+	}
+	if got := e.m68k.Registers(); got != want {
+		t.Errorf("M68K registers not restored: got %+v, want %+v", got, want)
 	}
 }
 
-func TestVerifyState_ValidState(t *testing.T) {
-	base := createTestEmulator()
+func TestSerialize_Header(t *testing.T) {
+	e := createTestEmulator()
+	state := mustSerialize(t, e)
 
-	state, err := base.Serialize()
-	if err != nil {
-		t.Fatalf("Serialize failed: %v", err)
+	if string(state[:len(stateMagic)]) != stateMagic {
+		t.Errorf("magic = %q, want %q", state[:len(stateMagic)], stateMagic)
 	}
-
-	err = base.VerifyState(state)
-	if err != nil {
-		t.Errorf("VerifyState should pass for valid state: %v", err)
+	pos := len(stateMagic)
+	if v := binary.BigEndian.Uint32(state[pos:]); v != stateVersion {
+		t.Errorf("version = %d, want %d", v, stateVersion)
+	}
+	pos += 4
+	idLen := int(state[pos])
+	pos++
+	if id := string(state[pos : pos+idLen]); id != testSerial {
+		t.Errorf("game ID = %q, want %q", id, testSerial)
+	}
+	pos += idLen
+	crc := binary.BigEndian.Uint32(state[pos:])
+	if crc != crc32.ChecksumIEEE(state[pos+4:]) {
+		t.Error("data CRC does not match the body")
 	}
 }
 
-func TestVerifyState_InvalidMagic(t *testing.T) {
-	base := createTestEmulator()
-
-	state, err := base.Serialize()
-	if err != nil {
-		t.Fatalf("Serialize failed: %v", err)
+func TestSerialize_ReturnsNewSlice(t *testing.T) {
+	e := createTestEmulator()
+	a := mustSerialize(t, e)
+	keep := append([]byte(nil), a...)
+	e.RunFrame()
+	_ = mustSerialize(t, e)
+	if !bytes.Equal(a, keep) {
+		t.Error("a later Serialize changed a previously returned state")
 	}
+}
 
-	// Corrupt magic bytes
+func TestSerialize_NoSerial(t *testing.T) {
+	rom := testROM()
+	copy(rom[0x180:], "              ")
+	e := newTestEmulatorFromROM(rom)
+	if _, err := e.Serialize(); err == nil {
+		t.Error("Serialize should fail for a cartridge with no serial")
+	}
+	if err := e.Deserialize(mustSerialize(t, createTestEmulator())); err == nil {
+		t.Error("Deserialize should fail for a cartridge with no serial")
+	}
+}
+
+func TestDeserialize_WrongGameID(t *testing.T) {
+	state := mustSerialize(t, createTestEmulator())
+	rom := testROM()
+	copy(rom[0x180:], "GM T-54321 -00")
+	other := newTestEmulatorFromROM(rom)
+	err := other.Deserialize(state)
+	if err == nil || !strings.Contains(err.Error(), `state is for "T-12345-00", loaded cartridge is "T-54321-00"`) {
+		t.Errorf("Deserialize error = %v, want a game ID mismatch", err)
+	}
+}
+
+func TestDeserialize_Versions(t *testing.T) {
+	e := createTestEmulator()
+	state := mustSerialize(t, e)
+	for _, v := range []uint32{stateMinVersion - 1, stateVersion + 1} {
+		s := append([]byte(nil), state...)
+		binary.BigEndian.PutUint32(s[len(stateMagic):], v)
+		if err := e.Deserialize(s); err == nil {
+			t.Errorf("version %d should be rejected", v)
+		}
+	}
+}
+
+func TestDeserialize_LegacyFormat(t *testing.T) {
+	e := createTestEmulator()
+	old := make([]byte, 200)
+	copy(old, "eMMDSState\x00\x00")
+	err := e.Deserialize(old)
+	if err == nil || !strings.Contains(err.Error(), "older emmd format") {
+		t.Errorf("Deserialize error = %v, want the older format error", err)
+	}
+}
+
+func TestDeserialize_BadMagic(t *testing.T) {
+	e := createTestEmulator()
+	state := mustSerialize(t, e)
 	state[0] = 'X'
-
-	err = base.VerifyState(state)
-	if err == nil {
-		t.Error("VerifyState should reject invalid magic bytes")
+	if err := e.Deserialize(state); err == nil {
+		t.Error("bad magic should be rejected")
 	}
 }
 
-func TestVerifyState_UnsupportedVersion(t *testing.T) {
-	base := createTestEmulator()
-
-	state, err := base.Serialize()
-	if err != nil {
-		t.Fatalf("Serialize failed: %v", err)
-	}
-
-	// Set a future version number
-	binary.LittleEndian.PutUint16(state[12:14], 9999)
-
-	err = base.VerifyState(state)
-	if err == nil {
-		t.Error("VerifyState should reject unsupported version")
+func TestDeserialize_BadCRC(t *testing.T) {
+	e := createTestEmulator()
+	state := mustSerialize(t, e)
+	state[len(state)-1] ^= 0xFF
+	if err := e.Deserialize(state); err == nil {
+		t.Error("corrupt body should be rejected")
 	}
 }
 
-func TestVerifyState_CorruptData(t *testing.T) {
-	base := createTestEmulator()
-
-	state, err := base.Serialize()
-	if err != nil {
-		t.Fatalf("Serialize failed: %v", err)
+func TestDeserialize_Truncated(t *testing.T) {
+	e := createTestEmulator()
+	state := mustSerialize(t, e)
+	for n := 0; n < len(state); n++ {
+		if n > 64 && n%997 != 0 {
+			continue
+		}
+		if err := e.Deserialize(state[:n]); err == nil {
+			t.Fatalf("state truncated to %d bytes should be rejected", n)
+		}
 	}
-
-	// Corrupt state data (after header)
-	if len(state) > stateHeaderSize+10 {
-		state[stateHeaderSize+5] ^= 0xFF
-	}
-
-	err = base.VerifyState(state)
-	if err == nil {
-		t.Error("VerifyState should reject corrupted data")
-	}
-}
-
-func TestVerifyState_WrongROM(t *testing.T) {
-	base1 := createTestEmulator()
-
-	state, err := base1.Serialize()
-	if err != nil {
-		t.Fatalf("Serialize failed: %v", err)
-	}
-
-	// Create a different ROM
-	differentROM := make([]byte, 2048)
-	for i := range differentROM {
-		differentROM[i] = byte(i & 0xFF)
-	}
-	// Needs valid vector table
-	differentROM[0] = 0x00
-	differentROM[1] = 0xFF
-	differentROM[2] = 0x00
-	differentROM[3] = 0x00
-	differentROM[4] = 0x00
-	differentROM[5] = 0x00
-	differentROM[6] = 0x02
-	differentROM[7] = 0x00
-	differentROM[0x200] = 0x4E
-	differentROM[0x201] = 0x71
-
-	init2 := NewEmulator()
-	init2.SetRom(differentROM)
-	base2 := &init2
-
-	err = base2.VerifyState(state)
-	if err == nil {
-		t.Error("VerifyState should reject state from different ROM")
+	// Truncated with a recomputed CRC reaches the chunk parser.
+	hdr, chunks := splitState(t, state)
+	full := joinState(hdr, chunks)
+	body := full[len(hdr):]
+	for _, n := range []int{1, stateTagLen, stateTagLen + 3, stateTagLen + 10, len(body) - 1} {
+		cut := append([]byte(nil), hdr...)
+		binary.BigEndian.PutUint32(cut[len(cut)-4:], crc32.ChecksumIEEE(body[:n]))
+		cut = append(cut, body[:n]...)
+		if err := e.Deserialize(cut); err == nil {
+			t.Errorf("body truncated to %d bytes should be rejected", n)
+		}
 	}
 }
 
-func TestVerifyState_TooShort(t *testing.T) {
-	base := createTestEmulator()
+func TestDeserialize_OversizedLengths(t *testing.T) {
+	e := createTestEmulator()
+	state := mustSerialize(t, e)
+	hdr, chunks := splitState(t, state)
+	good := joinState(hdr, chunks)
+	body := good[len(hdr):]
 
-	// Create data smaller than header
-	state := make([]byte, stateHeaderSize-1)
+	fix := func(b []byte) []byte {
+		out := append([]byte(nil), hdr...)
+		binary.BigEndian.PutUint32(out[len(out)-4:], crc32.ChecksumIEEE(b))
+		return append(out, b...)
+	}
 
-	err := base.VerifyState(state)
-	if err == nil {
-		t.Error("VerifyState should reject data smaller than header")
+	chunkLen := append([]byte(nil), body...)
+	binary.BigEndian.PutUint32(chunkLen[stateTagLen:], 0xFFFFFFF0)
+	if err := e.Deserialize(fix(chunkLen)); err == nil {
+		t.Error("oversized chunk length should be rejected")
+	}
+
+	fieldLen := append([]byte(nil), body...)
+	off := stateTagLen + 4 + 1 + len("blob")
+	binary.BigEndian.PutUint32(fieldLen[off:], 0xFFFFFFF0)
+	if err := e.Deserialize(fix(fieldLen)); err == nil {
+		t.Error("oversized field size should be rejected")
+	}
+}
+
+func TestDeserialize_UnknownChunk(t *testing.T) {
+	e := createTestEmulator()
+	state := modifyState(t, mustSerialize(t, e), func(c []stateChunk) []stateChunk {
+		return append(c, stateChunk{tag: "EXTRA", fields: []stateField{{name: "x", data: []byte{1}}}})
+	})
+	if err := e.Deserialize(state); err == nil || !strings.Contains(err.Error(), "unknown chunk") {
+		t.Errorf("Deserialize error = %v, want unknown chunk", err)
+	}
+}
+
+func TestDeserialize_MissingChunk(t *testing.T) {
+	e := createTestEmulator()
+	state := modifyState(t, mustSerialize(t, e), func(c []stateChunk) []stateChunk {
+		var out []stateChunk
+		for _, ch := range c {
+			if ch.tag != tagYM2612 {
+				out = append(out, ch)
+			}
+		}
+		return out
+	})
+	if err := e.Deserialize(state); err == nil || !strings.Contains(err.Error(), "missing chunk") {
+		t.Errorf("Deserialize error = %v, want missing chunk", err)
+	}
+}
+
+func TestDeserialize_DuplicateChunk(t *testing.T) {
+	e := createTestEmulator()
+	state := modifyState(t, mustSerialize(t, e), func(c []stateChunk) []stateChunk {
+		return append(c, c[len(c)-1])
+	})
+	if err := e.Deserialize(state); err == nil || !strings.Contains(err.Error(), "duplicate chunk") {
+		t.Errorf("Deserialize error = %v, want duplicate chunk", err)
+	}
+}
+
+func TestDeserialize_UnknownField(t *testing.T) {
+	e := createTestEmulator()
+	state := modifyState(t, mustSerialize(t, e), func(c []stateChunk) []stateChunk {
+		for i := range c {
+			if c[i].tag == tagIO {
+				c[i].fields = append(c[i].fields, stateField{name: "newField", data: []byte{0}})
+			}
+		}
+		return c
+	})
+	if err := e.Deserialize(state); err == nil || !strings.Contains(err.Error(), "unknown field") {
+		t.Errorf("Deserialize error = %v, want unknown field", err)
+	}
+}
+
+func TestDeserialize_TooManyFields(t *testing.T) {
+	e := createTestEmulator()
+	state := modifyState(t, mustSerialize(t, e), func(c []stateChunk) []stateChunk {
+		for i := range c {
+			if c[i].tag == tagIO {
+				for j := 0; j < stateMaxFields; j++ {
+					c[i].fields = append(c[i].fields, stateField{name: "f" + string(rune('A'+j%26)) + string(rune('A'+j/26)), data: nil})
+				}
+			}
+		}
+		return c
+	})
+	if err := e.Deserialize(state); err == nil || !strings.Contains(err.Error(), "more than") {
+		t.Errorf("Deserialize error = %v, want a field count error", err)
+	}
+}
+
+func TestDeserialize_MissingFieldReadsZero(t *testing.T) {
+	e := createTestEmulator()
+	e.ym2612.lastStatus = 0x83
+	state := modifyState(t, mustSerialize(t, e), func(c []stateChunk) []stateChunk {
+		for i := range c {
+			if c[i].tag != tagYM2612 {
+				continue
+			}
+			var keep []stateField
+			for _, f := range c[i].fields {
+				if f.name != "lastStatus" {
+					keep = append(keep, f)
+				}
+			}
+			c[i].fields = keep
+		}
+		return c
+	})
+	if err := e.Deserialize(state); err != nil {
+		t.Fatalf("Deserialize failed: %v", err)
+	}
+	if e.ym2612.lastStatus != 0 {
+		t.Errorf("lastStatus = %#x, want 0 for a missing field", e.ym2612.lastStatus)
+	}
+}
+
+func TestDeserialize_InvalidValues(t *testing.T) {
+	i64 := func(v int64) []byte { return binary.BigEndian.AppendUint64(nil, uint64(v)) }
+	cases := []struct {
+		tag, name string
+		data      []byte
+	}{
+		{tagYM2612, "lfoFreq", []byte{8}},
+		{tagYM2612, "op.dt", bytes.Repeat([]byte{8}, ymOperators)},
+		{tagYM2612, "ch.ams", []byte{0, 0, 0, 0, 0, 4}},
+		{tagYM2612, "cycleAccum", i64(144)},
+		{tagYM2612, "dacEnable", []byte{2}},
+		{tagVDP, "code", []byte{0x40}},
+		{tagVDP, "currentLine", i64(-1)},
+		{tagVDP, "vram", []byte{1, 2, 3}},
+		{tagIO, "p1.thState", []byte{8}},
+		{tagBus, "z80Bank", []byte{0x02, 0x00}},
+		{tagBus, "sramCtrl", []byte{4}},
+		{tagEmu, "m68kAccum", i64(-5)},
+		{tagEmu, "filterPrevL", binary.BigEndian.AppendUint64(nil, 0x7FF8000000000001)},
+		{tagSRAM, "data", []byte{1}},
+	}
+	for _, c := range cases {
+		t.Run(c.tag+"/"+c.name, func(t *testing.T) {
+			e := createTestEmulator()
+			state := modifyState(t, mustSerialize(t, e), func(ch []stateChunk) []stateChunk {
+				return setField(ch, c.tag, c.name, c.data)
+			})
+			if err := e.Deserialize(state); err == nil {
+				t.Error("invalid value should be rejected")
+			}
+		})
+	}
+}
+
+func TestDeserialize_FailureLeavesStateUnchanged(t *testing.T) {
+	e := createTestEmulator()
+	e.RunFrame()
+	state := mustSerialize(t, e)
+
+	e.RunFrame()
+	e.bus.ram[0x100] = 0x99
+	before := mustSerialize(t, e)
+
+	// An invalid emmd field is caught before anything is applied.
+	bad := modifyState(t, state, func(c []stateChunk) []stateChunk {
+		return setField(c, tagIO, "p2.thState", []byte{9})
+	})
+	if err := e.Deserialize(bad); err == nil {
+		t.Fatal("invalid state should be rejected")
+	}
+	if after := mustSerialize(t, e); !bytes.Equal(before, after) {
+		t.Error("a rejected field changed the emulator state")
+	}
+
+	// A module blob rejected after the M68K and Z80 blobs were applied:
+	// those are rolled back.
+	badPSG := modifyState(t, state, func(c []stateChunk) []stateChunk {
+		for i := range c {
+			if c[i].tag == tagPSG {
+				blob := append([]byte(nil), c[i].fields[0].data...)
+				blob[0] = 0xEE // version byte
+				c[i].fields[0].data = blob
+			}
+		}
+		return c
+	})
+	if err := e.Deserialize(badPSG); err == nil {
+		t.Fatal("bad PSG blob should be rejected")
+	}
+	if after := mustSerialize(t, e); !bytes.Equal(before, after) {
+		t.Error("a rejected module blob changed the emulator state")
+	}
+}
+
+func TestSerialize_LargeSRAM(t *testing.T) {
+	e := newTestEmulatorFromROM(testROMWithSRAM(0x003FFFFF))
+	if n := len(e.bus.sram); n < 0x1FFFFF {
+		t.Fatalf("SRAM size = %d, want about 2 MB", n)
+	}
+	e.bus.sram[len(e.bus.sram)-1] = 0x5C
+	state := mustSerialize(t, e)
+	e.bus.sram[len(e.bus.sram)-1] = 0
+	if err := e.Deserialize(state); err != nil {
+		t.Fatalf("Deserialize failed: %v", err)
+	}
+	if e.bus.sram[len(e.bus.sram)-1] != 0x5C {
+		t.Error("last SRAM byte not restored")
+	}
+}
+
+func TestSerializeSize(t *testing.T) {
+	noSRAM := len(mustSerialize(t, createTestEmulator()))
+	withSRAM := len(mustSerialize(t, newTestEmulatorFromROM(testROMWithSRAM(0x00200000+stateSRAMAllowance))))
+	if SerializeSize() < noSRAM {
+		t.Errorf("SerializeSize %d is below a state without SRAM (%d)", SerializeSize(), noSRAM)
+	}
+	if SerializeSize() < withSRAM {
+		t.Errorf("SerializeSize %d is below a state with %d bytes of SRAM (%d)", SerializeSize(), stateSRAMAllowance, withSRAM)
+	}
+	if SerializeSize() > withSRAM+16*1024 {
+		t.Errorf("SerializeSize %d is far above a state with %d bytes of SRAM (%d)", SerializeSize(), stateSRAMAllowance, withSRAM)
 	}
 }
 
 func TestDeserialize_PreservesRegion(t *testing.T) {
-	// Create NTSC ROM (region "U" at $1F0)
-	ntscROM := make([]byte, 1024)
-	ntscROM[0] = 0x00
-	ntscROM[1] = 0xFF
-	ntscROM[2] = 0x00
-	ntscROM[3] = 0x00
-	ntscROM[4] = 0x00
-	ntscROM[5] = 0x00
-	ntscROM[6] = 0x02
-	ntscROM[7] = 0x00
-	ntscROM[0x200] = 0x4E
-	ntscROM[0x201] = 0x71
-	ntscROM[0x1F0] = 'U'
-
-	ntscInit := NewEmulator()
-	ntscInit.SetRom(ntscROM)
-	baseNTSC := &ntscInit
-
-	state, err := baseNTSC.Serialize()
-	if err != nil {
-		t.Fatalf("Serialize failed: %v", err)
+	e := createTestEmulator()
+	state := mustSerialize(t, e)
+	if e.videoStd != VideoNTSC {
+		t.Fatal("initial video standard should be NTSC")
 	}
-
-	// Deserialize into same emulator - region should be preserved
-	if baseNTSC.videoStd != VideoNTSC {
-		t.Fatal("Initial region should be NTSC")
-	}
-
-	err = baseNTSC.Deserialize(state)
-	if err != nil {
+	e.vdp.isPAL = false
+	if err := e.Deserialize(state); err != nil {
 		t.Fatalf("Deserialize failed: %v", err)
 	}
-
-	if baseNTSC.videoStd != VideoNTSC {
-		t.Errorf("Video standard should be preserved as NTSC, got %d", baseNTSC.videoStd)
+	if e.videoStd != VideoNTSC || e.vdp.isPAL {
+		t.Error("video standard should be preserved as NTSC")
 	}
 }
 
-func TestSerialize_StateIntegrity(t *testing.T) {
-	base := createTestEmulator()
+func TestDeserialize_InputConfigNotRestored(t *testing.T) {
+	e := createTestEmulator()
+	e.io.InputP1.SixButton = true
+	state := mustSerialize(t, e)
+	e.io.InputP1.SixButton = false
+	e.io.InputP2.Connected = false
+	if err := e.Deserialize(state); err != nil {
+		t.Fatalf("Deserialize failed: %v", err)
+	}
+	if e.io.InputP1.SixButton {
+		t.Error("SixButton should keep the current setting after a load")
+	}
+	if e.io.InputP2.Connected {
+		t.Error("Connected should keep the current setting after a load")
+	}
+}
 
-	state, err := base.Serialize()
-	if err != nil {
-		t.Fatalf("Serialize failed: %v", err)
+// TestSerialize_Determinism checks that a loaded state runs the same as
+// a straight run: the state, framebuffer and audio after N more frames
+// match.
+func TestSerialize_Determinism(t *testing.T) {
+	e := createTestEmulator()
+	e.ym2612.WritePort(0, 0x28)
+	e.ym2612.WritePort(1, 0xF0) // key on channel 1
+	for i := 0; i < 20; i++ {
+		e.RunFrame()
+	}
+	state := mustSerialize(t, e)
+
+	run := func() ([]byte, []byte, []int16) {
+		var audio []int16
+		for i := 0; i < 30; i++ {
+			e.RunFrame()
+			audio = append(audio, e.GetAudioSamples()...)
+		}
+		fb := append([]byte(nil), e.GetFramebuffer()...)
+		return mustSerialize(t, e), fb, audio
 	}
 
-	// Check magic bytes
-	if string(state[0:12]) != stateMagic {
-		t.Errorf("Magic bytes: expected %q, got %q", stateMagic, string(state[0:12]))
+	wantState, wantFB, wantAudio := run()
+	if err := e.Deserialize(state); err != nil {
+		t.Fatalf("Deserialize failed: %v", err)
 	}
+	gotState, gotFB, gotAudio := run()
 
-	// Check version
-	version := binary.LittleEndian.Uint16(state[12:14])
-	if version != stateVersion {
-		t.Errorf("Version: expected %d, got %d", stateVersion, version)
+	if !bytes.Equal(gotState, wantState) {
+		t.Error("state after a load and 30 frames differs from a straight run")
 	}
-
-	// Verify ROM CRC32 matches
-	romCRC := binary.LittleEndian.Uint32(state[14:18])
-	expectedROMCRC := base.bus.GetROMCRC32()
-	if romCRC != expectedROMCRC {
-		t.Errorf("ROM CRC32: expected 0x%08X, got 0x%08X", expectedROMCRC, romCRC)
+	if !bytes.Equal(gotFB, wantFB) {
+		t.Error("framebuffer after a load and 30 frames differs from a straight run")
 	}
-
-	// Verify data CRC32
-	dataCRC := binary.LittleEndian.Uint32(state[18:22])
-	calculatedCRC := crc32.ChecksumIEEE(state[stateHeaderSize:])
-	if dataCRC != calculatedCRC {
-		t.Errorf("Data CRC32: expected 0x%08X, got 0x%08X", calculatedCRC, dataCRC)
+	if len(gotAudio) != len(wantAudio) {
+		t.Fatalf("audio length %d, want %d", len(gotAudio), len(wantAudio))
+	}
+	for i := range gotAudio {
+		if gotAudio[i] != wantAudio[i] {
+			t.Fatalf("audio differs at sample %d", i)
+		}
+	}
+	if e.m68k.Registers().D[1] == 0 {
+		t.Error("test program took no V-ints; the determinism run is not exercising interrupts")
 	}
 }

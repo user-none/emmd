@@ -45,6 +45,13 @@ type Emulator struct {
 	// Low-pass filter state (Model 1 RC filter, persists across frames)
 	filterPrevL float64
 	filterPrevR float64
+
+	// gameID is the cartridge serial from the ROM header, stored in save
+	// state headers. Empty when the ROM has none.
+	gameID string
+
+	// stateBuf is reused by Serialize to assemble the state body.
+	stateBuf []byte
 }
 
 // NewEmulator creates an empty emulator. Cartridge content is provided
@@ -92,6 +99,7 @@ func (e *Emulator) SetRom(rom []byte) {
 	e.timing = timing
 	e.scanlines = timing.Scanlines
 	e.audioBuffer = make([]int16, 0, 2048)
+	e.gameID, _ = ProductNumber(rom)
 }
 
 // SetDisc is a no-op; the Mega Drive is cartridge-based.

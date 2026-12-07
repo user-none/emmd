@@ -3,410 +3,270 @@
 
 package core
 
-import (
-	"encoding/binary"
-	"errors"
-)
+// ymOperators is the number of operators (6 channels x 4 slots).
+const ymOperators = 6 * 4
 
-const (
-	ym2612SerializeVersion = 1
-	// Per-operator serialization size:
-	// dt(1) + mul(1) + tl(1) + rs(1) + ar(1) + d1r(1) + d2r(1) + d1l(1) + rr(1) + am(1) +
-	// ssgEG(1) + ssgInverted(1) + phaseCounter(4) + phaseInc(4) +
-	// egState(1) + egLevel(2) + keyOn(1) + prevOut(4) + keyCode(1) = 29
-	ymOperatorSerializeSize = 29
-	// Per-channel (non-operator fields):
-	// fNum(2) + block(1) + algorithm(1) + feedback(1) + panL(1) + panR(1) + ams(1) + fms(1) = 9
-	ymChannelSerializeSize = 9
-	// Global state:
-	// addrLatch(2) + dacEnable(1) + dacSample(1) + lfoEnable(1) + lfoFreq(1) +
-	// timerA.period(2) + timerA.counter(2) + timerB.period(2) + timerB.counter(2) +
-	// timerALoad(1) + timerBLoad(1) + timerAEnable(1) + timerBEnable(1) + timerAOver(1) + timerBOver(1) +
-	// ch3Mode(1) + csmKeyOn(1) + ch3Freq(8) + ch3Block(4) +
-	// egCounter(2) + egClock(1) + lfoCnt(2) + lfoStep(1) + lfoAMOut(1) +
-	// timerBSubCount(1) + cycleAccum(4) + resampAccum(4) +
-	// nativeSampleCount(8) + busyUntil(8) + lastStatus(1) + lastStatusSample(8) = 75
-	ymGlobalSerializeSize = 75
-	// YM2612SerializeSize is the total bytes needed for YM2612 serialization.
-	// version(1) + 24 operators * 29 + 6 channels * 9 + global(75) = 826
-	YM2612SerializeSize = 1 + 24*ymOperatorSerializeSize + 6*ymChannelSerializeSize + ymGlobalSerializeSize
-)
+// buildState writes the YM2612 state as tagged fields. Operator fields
+// are arrays of 24 values indexed by channel*4 + slot; channel fields are
+// arrays of 6. The sample rate, clock and output buffer are configuration
+// or per-frame output and are not stored.
+func (y *YM2612) buildState(w *fieldWriter) {
+	var u8 [ymOperators]uint8
+	var fl [ymOperators]bool
+	var u16 [ymOperators]uint16
+	var u32 [ymOperators]uint32
 
-// Serialize writes YM2612 state to buf. buf must be at least YM2612SerializeSize bytes.
-func (y *YM2612) Serialize(buf []byte) error {
-	if len(buf) < YM2612SerializeSize {
-		return errors.New("YM2612 serialize buffer too small")
-	}
-
-	offset := 0
-
-	// Version
-	buf[offset] = ym2612SerializeVersion
-	offset++
-
-	// Operators (6 channels x 4 operators = 24)
-	for ch := 0; ch < 6; ch++ {
-		for op := 0; op < 4; op++ {
-			offset = serializeOperator(&y.ch[ch].op[op], buf, offset)
+	opU8 := func(name string, get func(*ymOperator) uint8) {
+		for i := range u8 {
+			u8[i] = get(&y.ch[i/4].op[i%4])
 		}
+		w.raw(name, u8[:])
 	}
-
-	// Channel fields (non-operator)
-	for ch := 0; ch < 6; ch++ {
-		offset = serializeChannel(&y.ch[ch], buf, offset)
-	}
-
-	// Global state
-	buf[offset] = y.addrLatch[0]
-	offset++
-	buf[offset] = y.addrLatch[1]
-	offset++
-	buf[offset] = boolByte(y.dacEnable)
-	offset++
-	buf[offset] = y.dacSample
-	offset++
-	buf[offset] = boolByte(y.lfoEnable)
-	offset++
-	buf[offset] = y.lfoFreq
-	offset++
-
-	// Timers
-	binary.LittleEndian.PutUint16(buf[offset:], y.timerA.period)
-	offset += 2
-	binary.LittleEndian.PutUint16(buf[offset:], y.timerA.counter)
-	offset += 2
-	binary.LittleEndian.PutUint16(buf[offset:], y.timerB.period)
-	offset += 2
-	binary.LittleEndian.PutUint16(buf[offset:], y.timerB.counter)
-	offset += 2
-
-	// Timer flags
-	buf[offset] = boolByte(y.timerALoad)
-	offset++
-	buf[offset] = boolByte(y.timerBLoad)
-	offset++
-	buf[offset] = boolByte(y.timerAEnable)
-	offset++
-	buf[offset] = boolByte(y.timerBEnable)
-	offset++
-	buf[offset] = boolByte(y.timerAOver)
-	offset++
-	buf[offset] = boolByte(y.timerBOver)
-	offset++
-
-	// Channel 3 mode
-	buf[offset] = y.ch3Mode
-	offset++
-	buf[offset] = boolByte(y.csmKeyOn)
-	offset++
-
-	// Channel 3 per-operator frequencies
-	for i := 0; i < 4; i++ {
-		binary.LittleEndian.PutUint16(buf[offset:], y.ch3Freq[i])
-		offset += 2
-	}
-	for i := 0; i < 4; i++ {
-		buf[offset] = y.ch3Block[i]
-		offset++
-	}
-
-	// Envelope generator
-	binary.LittleEndian.PutUint16(buf[offset:], y.egCounter)
-	offset += 2
-	buf[offset] = y.egClock
-	offset++
-
-	// LFO
-	binary.LittleEndian.PutUint16(buf[offset:], y.lfoCnt)
-	offset += 2
-	buf[offset] = y.lfoStep
-	offset++
-	buf[offset] = y.lfoAMOut
-	offset++
-
-	// Timer B sub-counter
-	buf[offset] = y.timerBSubCount
-	offset++
-
-	// Timing accumulators
-	binary.LittleEndian.PutUint32(buf[offset:], uint32(int32(y.cycleAccum)))
-	offset += 4
-	binary.LittleEndian.PutUint32(buf[offset:], uint32(int32(y.resampAccum)))
-	offset += 4
-
-	// Counters
-	binary.LittleEndian.PutUint64(buf[offset:], y.nativeSampleCount)
-	offset += 8
-	binary.LittleEndian.PutUint64(buf[offset:], y.busyUntil)
-	offset += 8
-
-	// Status
-	buf[offset] = y.lastStatus
-	offset++
-	binary.LittleEndian.PutUint64(buf[offset:], y.lastStatusSample)
-	offset += 8
-
-	return nil
-}
-
-// Deserialize reads YM2612 state from buf. buf must be at least YM2612SerializeSize bytes.
-func (y *YM2612) Deserialize(buf []byte) error {
-	if len(buf) < YM2612SerializeSize {
-		return errors.New("YM2612 deserialize buffer too small")
-	}
-
-	offset := 0
-
-	// Version
-	version := buf[offset]
-	offset++
-	if version > ym2612SerializeVersion {
-		return errors.New("unsupported YM2612 state version")
-	}
-
-	// Operators (6 channels x 4 operators = 24)
-	for ch := 0; ch < 6; ch++ {
-		for op := 0; op < 4; op++ {
-			offset = deserializeOperator(&y.ch[ch].op[op], buf, offset)
+	opFlag := func(name string, get func(*ymOperator) bool) {
+		for i := range fl {
+			fl[i] = get(&y.ch[i/4].op[i%4])
 		}
+		w.flags(name, fl[:])
 	}
 
-	// Channel fields (non-operator)
-	for ch := 0; ch < 6; ch++ {
-		offset = deserializeChannel(&y.ch[ch], buf, offset)
+	opU8("op.dt", func(o *ymOperator) uint8 { return o.dt })
+	opU8("op.mul", func(o *ymOperator) uint8 { return o.mul })
+	opU8("op.tl", func(o *ymOperator) uint8 { return o.tl })
+	opU8("op.rs", func(o *ymOperator) uint8 { return o.rs })
+	opU8("op.ar", func(o *ymOperator) uint8 { return o.ar })
+	opU8("op.d1r", func(o *ymOperator) uint8 { return o.d1r })
+	opU8("op.d2r", func(o *ymOperator) uint8 { return o.d2r })
+	opU8("op.d1l", func(o *ymOperator) uint8 { return o.d1l })
+	opU8("op.rr", func(o *ymOperator) uint8 { return o.rr })
+	opFlag("op.am", func(o *ymOperator) bool { return o.am })
+	opU8("op.ssgEG", func(o *ymOperator) uint8 { return o.ssgEG })
+	opFlag("op.ssgInverted", func(o *ymOperator) bool { return o.ssgInverted })
+	for i := range u32 {
+		u32[i] = y.ch[i/4].op[i%4].phaseCounter
 	}
-
-	// Global state
-	y.addrLatch[0] = buf[offset]
-	offset++
-	y.addrLatch[1] = buf[offset]
-	offset++
-	y.dacEnable = buf[offset] != 0
-	offset++
-	y.dacSample = buf[offset]
-	offset++
-	y.lfoEnable = buf[offset] != 0
-	offset++
-	y.lfoFreq = buf[offset]
-	offset++
-
-	// Timers
-	y.timerA.period = binary.LittleEndian.Uint16(buf[offset:])
-	offset += 2
-	y.timerA.counter = binary.LittleEndian.Uint16(buf[offset:])
-	offset += 2
-	y.timerB.period = binary.LittleEndian.Uint16(buf[offset:])
-	offset += 2
-	y.timerB.counter = binary.LittleEndian.Uint16(buf[offset:])
-	offset += 2
-
-	// Timer flags
-	y.timerALoad = buf[offset] != 0
-	offset++
-	y.timerBLoad = buf[offset] != 0
-	offset++
-	y.timerAEnable = buf[offset] != 0
-	offset++
-	y.timerBEnable = buf[offset] != 0
-	offset++
-	y.timerAOver = buf[offset] != 0
-	offset++
-	y.timerBOver = buf[offset] != 0
-	offset++
-
-	// Channel 3 mode
-	y.ch3Mode = buf[offset]
-	offset++
-	y.csmKeyOn = buf[offset] != 0
-	offset++
-
-	// Channel 3 per-operator frequencies
-	for i := 0; i < 4; i++ {
-		y.ch3Freq[i] = binary.LittleEndian.Uint16(buf[offset:])
-		offset += 2
+	w.u32s("op.phaseCounter", u32[:])
+	for i := range u32 {
+		u32[i] = y.ch[i/4].op[i%4].phaseInc
 	}
-	for i := 0; i < 4; i++ {
-		y.ch3Block[i] = buf[offset]
-		offset++
+	w.u32s("op.phaseInc", u32[:])
+	opU8("op.egState", func(o *ymOperator) uint8 { return o.egState })
+	for i := range u16 {
+		u16[i] = y.ch[i/4].op[i%4].egLevel
 	}
+	w.u16s("op.egLevel", u16[:])
+	opFlag("op.keyOn", func(o *ymOperator) bool { return o.keyOn })
+	var prev [ymOperators * 2]int16
+	for i := 0; i < ymOperators; i++ {
+		prev[i*2] = y.ch[i/4].op[i%4].prevOut[0]
+		prev[i*2+1] = y.ch[i/4].op[i%4].prevOut[1]
+	}
+	w.i16s("op.prevOut", prev[:])
+	opU8("op.keyCode", func(o *ymOperator) uint8 { return o.keyCode })
 
-	// Envelope generator
-	y.egCounter = binary.LittleEndian.Uint16(buf[offset:])
-	offset += 2
-	y.egClock = buf[offset]
-	offset++
+	var chU8 [6]uint8
+	var chFl [6]bool
+	var chU16 [6]uint16
+	chByte := func(name string, get func(*ymChannel) uint8) {
+		for i := range chU8 {
+			chU8[i] = get(&y.ch[i])
+		}
+		w.raw(name, chU8[:])
+	}
+	chFlag := func(name string, get func(*ymChannel) bool) {
+		for i := range chFl {
+			chFl[i] = get(&y.ch[i])
+		}
+		w.flags(name, chFl[:])
+	}
+	for i := range chU16 {
+		chU16[i] = y.ch[i].fNum
+	}
+	w.u16s("ch.fNum", chU16[:])
+	chByte("ch.block", func(c *ymChannel) uint8 { return c.block })
+	chByte("ch.algorithm", func(c *ymChannel) uint8 { return c.algorithm })
+	chByte("ch.feedback", func(c *ymChannel) uint8 { return c.feedback })
+	chFlag("ch.panL", func(c *ymChannel) bool { return c.panL })
+	chFlag("ch.panR", func(c *ymChannel) bool { return c.panR })
+	chByte("ch.ams", func(c *ymChannel) uint8 { return c.ams })
+	chByte("ch.fms", func(c *ymChannel) uint8 { return c.fms })
 
-	// LFO
-	y.lfoCnt = binary.LittleEndian.Uint16(buf[offset:])
-	offset += 2
-	y.lfoStep = buf[offset]
-	offset++
-	y.lfoAMOut = buf[offset]
-	offset++
+	w.raw("addrLatch", y.addrLatch[:])
+	w.flag("dacEnable", y.dacEnable)
+	w.u8("dacSample", y.dacSample)
+	w.flag("lfoEnable", y.lfoEnable)
+	w.u8("lfoFreq", y.lfoFreq)
 
-	// Timer B sub-counter
-	y.timerBSubCount = buf[offset]
-	offset++
+	w.u16("timerA.period", y.timerA.period)
+	w.u16("timerA.counter", y.timerA.counter)
+	w.u16("timerB.period", y.timerB.period)
+	w.u16("timerB.counter", y.timerB.counter)
+	w.flag("timerALoad", y.timerALoad)
+	w.flag("timerBLoad", y.timerBLoad)
+	w.flag("timerAEnable", y.timerAEnable)
+	w.flag("timerBEnable", y.timerBEnable)
+	w.flag("timerAOver", y.timerAOver)
+	w.flag("timerBOver", y.timerBOver)
+	w.u8("timerBSubCount", y.timerBSubCount)
 
-	// Timing accumulators
-	y.cycleAccum = int(int32(binary.LittleEndian.Uint32(buf[offset:])))
-	offset += 4
-	y.resampAccum = int(int32(binary.LittleEndian.Uint32(buf[offset:])))
-	offset += 4
+	w.u8("ch3Mode", y.ch3Mode)
+	w.flag("csmKeyOn", y.csmKeyOn)
+	w.u16s("ch3Freq", y.ch3Freq[:])
+	w.raw("ch3Block", y.ch3Block[:])
 
-	// Counters
-	y.nativeSampleCount = binary.LittleEndian.Uint64(buf[offset:])
-	offset += 8
-	y.busyUntil = binary.LittleEndian.Uint64(buf[offset:])
-	offset += 8
+	w.u16("egCounter", y.egCounter)
+	w.u8("egClock", y.egClock)
+	w.u16("lfoCnt", y.lfoCnt)
+	w.u8("lfoStep", y.lfoStep)
+	w.u8("lfoAMOut", y.lfoAMOut)
 
-	// Status
-	y.lastStatus = buf[offset]
-	offset++
-	y.lastStatusSample = binary.LittleEndian.Uint64(buf[offset:])
-	offset += 8
-
-	return nil
+	w.i64("cycleAccum", int64(y.cycleAccum))
+	w.i64("resampAccum", int64(y.resampAccum))
+	w.u64("nativeSampleCount", y.nativeSampleCount)
+	w.u64("busyUntil", y.busyUntil)
+	w.u8("lastStatus", y.lastStatus)
+	w.u64("lastStatusSample", y.lastStatusSample)
 }
 
-// serializeOperator writes a single ymOperator to buf at the given offset.
-func serializeOperator(op *ymOperator, buf []byte, offset int) int {
-	buf[offset] = op.dt
-	offset++
-	buf[offset] = op.mul
-	offset++
-	buf[offset] = op.tl
-	offset++
-	buf[offset] = op.rs
-	offset++
-	buf[offset] = op.ar
-	offset++
-	buf[offset] = op.d1r
-	offset++
-	buf[offset] = op.d2r
-	offset++
-	buf[offset] = op.d1l
-	offset++
-	buf[offset] = op.rr
-	offset++
-	buf[offset] = boolByte(op.am)
-	offset++
+// decodeState reads the YM2612 fields and returns a function that
+// applies them. Every value that indexes a table or is limited by its
+// register width is range checked. Nothing is changed until the returned
+// function runs.
+func (y *YM2612) decodeState(r *fieldReader) func() {
+	dt := r.u8s("op.dt", ymOperators, 0x07)
+	mul := r.u8s("op.mul", ymOperators, 0x0F)
+	tl := r.u8s("op.tl", ymOperators, 0x7F)
+	rs := r.u8s("op.rs", ymOperators, 0x03)
+	ar := r.u8s("op.ar", ymOperators, 0x1F)
+	d1r := r.u8s("op.d1r", ymOperators, 0x1F)
+	d2r := r.u8s("op.d2r", ymOperators, 0x1F)
+	d1l := r.u8s("op.d1l", ymOperators, 0x0F)
+	rr := r.u8s("op.rr", ymOperators, 0x0F)
+	am := r.flagsN("op.am", ymOperators)
+	ssgEG := r.u8s("op.ssgEG", ymOperators, 0x0F)
+	ssgInverted := r.flagsN("op.ssgInverted", ymOperators)
+	phaseCounter := r.u32s("op.phaseCounter", ymOperators, 0xFFFFF)
+	phaseInc := r.u32s("op.phaseInc", ymOperators, 0xFFFFF)
+	egState := r.u8s("op.egState", ymOperators, egRelease)
+	egLevel := r.u16s("op.egLevel", ymOperators, 0x3FF)
+	keyOn := r.flagsN("op.keyOn", ymOperators)
+	prevOut := r.i16s("op.prevOut", ymOperators*2)
+	keyCode := r.u8s("op.keyCode", ymOperators, 0x1F)
 
-	buf[offset] = op.ssgEG
-	offset++
-	buf[offset] = boolByte(op.ssgInverted)
-	offset++
+	fNum := r.u16s("ch.fNum", 6, 0x7FF)
+	block := r.u8s("ch.block", 6, 0x07)
+	algorithm := r.u8s("ch.algorithm", 6, 0x07)
+	feedback := r.u8s("ch.feedback", 6, 0x07)
+	panL := r.flagsN("ch.panL", 6)
+	panR := r.flagsN("ch.panR", 6)
+	ams := r.u8s("ch.ams", 6, 0x03)
+	fms := r.u8s("ch.fms", 6, 0x07)
 
-	binary.LittleEndian.PutUint32(buf[offset:], op.phaseCounter)
-	offset += 4
-	binary.LittleEndian.PutUint32(buf[offset:], op.phaseInc)
-	offset += 4
+	addrLatch := r.take("addrLatch", len(y.addrLatch))
+	dacEnable := r.flag("dacEnable")
+	dacSample := r.u8("dacSample")
+	lfoEnable := r.flag("lfoEnable")
+	lfoFreq := r.u8max("lfoFreq", 0x07)
 
-	buf[offset] = op.egState
-	offset++
-	binary.LittleEndian.PutUint16(buf[offset:], op.egLevel)
-	offset += 2
-	buf[offset] = boolByte(op.keyOn)
-	offset++
+	timerAPeriod := r.u16max("timerA.period", 0x3FF)
+	timerACounter := r.u16("timerA.counter")
+	timerBPeriod := r.u16max("timerB.period", 0xFF)
+	timerBCounter := r.u16("timerB.counter")
+	timerALoad := r.flag("timerALoad")
+	timerBLoad := r.flag("timerBLoad")
+	timerAEnable := r.flag("timerAEnable")
+	timerBEnable := r.flag("timerBEnable")
+	timerAOver := r.flag("timerAOver")
+	timerBOver := r.flag("timerBOver")
+	timerBSubCount := r.u8max("timerBSubCount", 15)
 
-	binary.LittleEndian.PutUint16(buf[offset:], uint16(op.prevOut[0]))
-	offset += 2
-	binary.LittleEndian.PutUint16(buf[offset:], uint16(op.prevOut[1]))
-	offset += 2
-	buf[offset] = op.keyCode
-	offset++
+	ch3Mode := r.u8max("ch3Mode", 0x03)
+	csmKeyOn := r.flag("csmKeyOn")
+	ch3Freq := r.u16s("ch3Freq", len(y.ch3Freq), 0x7FF)
+	ch3Block := r.u8s("ch3Block", len(y.ch3Block), 0x07)
 
-	return offset
-}
+	egCounter := r.u16max("egCounter", 0xFFF)
+	egClock := r.u8max("egClock", 2)
+	lfoCnt := r.u16("lfoCnt")
+	lfoStep := r.u8max("lfoStep", 0x7F)
+	lfoAMOut := r.u8("lfoAMOut")
 
-// deserializeOperator reads a single ymOperator from buf at the given offset.
-func deserializeOperator(op *ymOperator, buf []byte, offset int) int {
-	op.dt = buf[offset]
-	offset++
-	op.mul = buf[offset]
-	offset++
-	op.tl = buf[offset]
-	offset++
-	op.rs = buf[offset]
-	offset++
-	op.ar = buf[offset]
-	offset++
-	op.d1r = buf[offset]
-	offset++
-	op.d2r = buf[offset]
-	offset++
-	op.d1l = buf[offset]
-	offset++
-	op.rr = buf[offset]
-	offset++
-	op.am = buf[offset] != 0
-	offset++
+	cycleAccum := r.i64range("cycleAccum", 0, 143)
+	resampAccum := r.i64range("resampAccum", 0, int64(y.nativeClock)-1)
+	nativeSampleCount := r.u64("nativeSampleCount")
+	busyUntil := r.u64("busyUntil")
+	lastStatus := r.u8("lastStatus")
+	lastStatusSample := r.u64("lastStatusSample")
 
-	op.ssgEG = buf[offset]
-	offset++
-	op.ssgInverted = buf[offset] != 0
-	offset++
+	return func() {
+		for i := 0; i < ymOperators; i++ {
+			o := &y.ch[i/4].op[i%4]
+			o.dt = dt[i]
+			o.mul = mul[i]
+			o.tl = tl[i]
+			o.rs = rs[i]
+			o.ar = ar[i]
+			o.d1r = d1r[i]
+			o.d2r = d2r[i]
+			o.d1l = d1l[i]
+			o.rr = rr[i]
+			o.am = am[i]
+			o.ssgEG = ssgEG[i]
+			o.ssgInverted = ssgInverted[i]
+			o.phaseCounter = phaseCounter[i]
+			o.phaseInc = phaseInc[i]
+			o.egState = egState[i]
+			o.egLevel = egLevel[i]
+			o.keyOn = keyOn[i]
+			o.prevOut[0] = prevOut[i*2]
+			o.prevOut[1] = prevOut[i*2+1]
+			o.keyCode = keyCode[i]
+		}
+		for i := 0; i < 6; i++ {
+			c := &y.ch[i]
+			c.fNum = fNum[i]
+			c.block = block[i]
+			c.algorithm = algorithm[i]
+			c.feedback = feedback[i]
+			c.panL = panL[i]
+			c.panR = panR[i]
+			c.ams = ams[i]
+			c.fms = fms[i]
+		}
 
-	op.phaseCounter = binary.LittleEndian.Uint32(buf[offset:])
-	offset += 4
-	op.phaseInc = binary.LittleEndian.Uint32(buf[offset:])
-	offset += 4
+		copyOrZero(y.addrLatch[:], addrLatch)
+		y.dacEnable = dacEnable
+		y.dacSample = dacSample
+		y.lfoEnable = lfoEnable
+		y.lfoFreq = lfoFreq
 
-	op.egState = buf[offset]
-	offset++
-	op.egLevel = binary.LittleEndian.Uint16(buf[offset:])
-	offset += 2
-	op.keyOn = buf[offset] != 0
-	offset++
+		y.timerA.period = timerAPeriod
+		y.timerA.counter = timerACounter
+		y.timerB.period = timerBPeriod
+		y.timerB.counter = timerBCounter
+		y.timerALoad = timerALoad
+		y.timerBLoad = timerBLoad
+		y.timerAEnable = timerAEnable
+		y.timerBEnable = timerBEnable
+		y.timerAOver = timerAOver
+		y.timerBOver = timerBOver
+		y.timerBSubCount = timerBSubCount
 
-	op.prevOut[0] = int16(binary.LittleEndian.Uint16(buf[offset:]))
-	offset += 2
-	op.prevOut[1] = int16(binary.LittleEndian.Uint16(buf[offset:]))
-	offset += 2
-	op.keyCode = buf[offset]
-	offset++
+		y.ch3Mode = ch3Mode
+		y.csmKeyOn = csmKeyOn
+		copy(y.ch3Freq[:], ch3Freq)
+		copy(y.ch3Block[:], ch3Block)
 
-	return offset
-}
+		y.egCounter = egCounter
+		y.egClock = egClock
+		y.lfoCnt = lfoCnt
+		y.lfoStep = lfoStep
+		y.lfoAMOut = lfoAMOut
 
-// serializeChannel writes the non-operator fields of a ymChannel to buf.
-func serializeChannel(ch *ymChannel, buf []byte, offset int) int {
-	binary.LittleEndian.PutUint16(buf[offset:], ch.fNum)
-	offset += 2
-	buf[offset] = ch.block
-	offset++
-	buf[offset] = ch.algorithm
-	offset++
-	buf[offset] = ch.feedback
-	offset++
-	buf[offset] = boolByte(ch.panL)
-	offset++
-	buf[offset] = boolByte(ch.panR)
-	offset++
-	buf[offset] = ch.ams
-	offset++
-	buf[offset] = ch.fms
-	offset++
-	return offset
-}
-
-// deserializeChannel reads the non-operator fields of a ymChannel from buf.
-func deserializeChannel(ch *ymChannel, buf []byte, offset int) int {
-	ch.fNum = binary.LittleEndian.Uint16(buf[offset:])
-	offset += 2
-	ch.block = buf[offset]
-	offset++
-	ch.algorithm = buf[offset]
-	offset++
-	ch.feedback = buf[offset]
-	offset++
-	ch.panL = buf[offset] != 0
-	offset++
-	ch.panR = buf[offset] != 0
-	offset++
-	ch.ams = buf[offset]
-	offset++
-	ch.fms = buf[offset]
-	offset++
-	return offset
+		y.cycleAccum = cycleAccum
+		y.resampAccum = resampAccum
+		y.nativeSampleCount = nativeSampleCount
+		y.busyUntil = busyUntil
+		y.lastStatus = lastStatus
+		y.lastStatusSample = lastStatusSample
+	}
 }

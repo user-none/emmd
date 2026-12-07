@@ -247,14 +247,6 @@ func TestGenesisBus_Reset(t *testing.T) {
 	}
 }
 
-func TestGenesisBus_GetROMCRC32(t *testing.T) {
-	bus := makeTestBus()
-	crc := bus.GetROMCRC32()
-	if crc == 0 {
-		t.Error("expected non-zero CRC32")
-	}
-}
-
 // makeTestBusWithSRAM creates a bus with a ROM that has valid SRAM header.
 // SRAM range: $200000-$203FFF (16KB).
 func makeTestBusWithSRAM() *GenesisBus {

@@ -3,190 +3,105 @@
 
 package core
 
-import (
-	"encoding/binary"
-	"errors"
-)
+// vdpMaxStallCycles bounds a restored 68K DMA stall. A stall covers at
+// most the remainder of one DMA, far below this.
+const vdpMaxStallCycles = 1 << 24
 
-const (
-	vdpSerializeVersion = 1
-	// VDPSerializeSize is the total bytes needed for VDP serialization.
-	// version(1) + vram(65536) + cram(128) + vsram(80) + regs(24) +
-	// writePending(1) + code(1) + address(2) + readBuffer(2) +
-	// vIntPending(1) + spriteOverflow(1) + spriteCollision(1) + vBlank(1) + hBlank(1) +
-	// dmaEndCycle(8) + dmaStallCycles(4) + assertedIntLevel(1) +
-	// vCounter(2) + hCounter(1) + currentLine(4) +
-	// hvLatched(1) + hvLatchValue(2) +
-	// hIntCounter(4) + dmaFillPending(1) +
-	// oddField(1) + isPAL(1)
-	VDPSerializeSize = 65810
-)
+// buildState writes the VDP state as tagged fields. The video standard
+// (isPAL) is configuration from the cartridge and is not stored. The
+// per-scanline CRAM/VSRAM change tracking and the framebuffer are rebuilt
+// during the next frame.
+func (v *VDP) buildState(w *fieldWriter) {
+	w.raw("vram", v.vram[:])
+	w.raw("cram", v.cram[:])
+	w.raw("vsram", v.vsram[:])
+	w.raw("regs", v.regs[:])
 
-// Serialize writes VDP state to buf. buf must be at least VDPSerializeSize bytes.
-func (v *VDP) Serialize(buf []byte) error {
-	if len(buf) < VDPSerializeSize {
-		return errors.New("VDP serialize buffer too small")
-	}
+	w.flag("writePending", v.writePending)
+	w.u8("code", v.code)
+	w.u16("address", v.address)
+	w.u16("readBuffer", v.readBuffer)
 
-	offset := 0
+	w.flag("vIntPending", v.vIntPending)
+	w.flag("spriteOverflow", v.spriteOverflow)
+	w.flag("spriteCollision", v.spriteCollision)
+	w.flag("vBlank", v.vBlank)
+	w.flag("hBlank", v.hBlank)
+	w.u64("dmaEndCycle", v.dmaEndCycle)
+	w.i64("dmaStallCycles", int64(v.dmaStallCycles))
+	w.u8("assertedIntLevel", v.assertedIntLevel)
 
-	// Version
-	buf[offset] = vdpSerializeVersion
-	offset++
+	w.u16("vCounter", v.vCounter)
+	w.u8("hCounter", v.hCounter)
+	w.i64("currentLine", int64(v.currentLine))
+	w.flag("hvLatched", v.hvLatched)
+	w.u16("hvLatchValue", v.hvLatchValue)
 
-	// VRAM (64KB)
-	copy(buf[offset:], v.vram[:])
-	offset += len(v.vram)
-
-	// CRAM (128 bytes)
-	copy(buf[offset:], v.cram[:])
-	offset += len(v.cram)
-
-	// VSRAM (80 bytes)
-	copy(buf[offset:], v.vsram[:])
-	offset += len(v.vsram)
-
-	// Registers (24 bytes)
-	copy(buf[offset:], v.regs[:])
-	offset += len(v.regs)
-
-	// Control port state
-	buf[offset] = boolByte(v.writePending)
-	offset++
-	buf[offset] = v.code
-	offset++
-	binary.LittleEndian.PutUint16(buf[offset:], v.address)
-	offset += 2
-	binary.LittleEndian.PutUint16(buf[offset:], v.readBuffer)
-	offset += 2
-
-	// Status
-	buf[offset] = boolByte(v.vIntPending)
-	offset++
-	buf[offset] = boolByte(v.spriteOverflow)
-	offset++
-	buf[offset] = boolByte(v.spriteCollision)
-	offset++
-	buf[offset] = boolByte(v.vBlank)
-	offset++
-	buf[offset] = boolByte(v.hBlank)
-	offset++
-	binary.LittleEndian.PutUint64(buf[offset:], v.dmaEndCycle)
-	offset += 8
-	binary.LittleEndian.PutUint32(buf[offset:], uint32(int32(v.dmaStallCycles)))
-	offset += 4
-	buf[offset] = v.assertedIntLevel
-	offset++
-
-	// Counters
-	binary.LittleEndian.PutUint16(buf[offset:], v.vCounter)
-	offset += 2
-	buf[offset] = v.hCounter
-	offset++
-	binary.LittleEndian.PutUint32(buf[offset:], uint32(int32(v.currentLine)))
-	offset += 4
-	buf[offset] = boolByte(v.hvLatched)
-	offset++
-	binary.LittleEndian.PutUint16(buf[offset:], v.hvLatchValue)
-	offset += 2
-
-	// Interrupt tracking
-	binary.LittleEndian.PutUint32(buf[offset:], uint32(int32(v.hIntCounter)))
-	offset += 4
-	buf[offset] = boolByte(v.dmaFillPending)
-	offset++
-
-	// Interlace / Video standard
-	buf[offset] = boolByte(v.oddField)
-	offset++
-	buf[offset] = boolByte(v.isPAL)
-	offset++
-
-	return nil
+	w.i64("hIntCounter", int64(v.hIntCounter))
+	w.flag("dmaFillPending", v.dmaFillPending)
+	w.flag("oddField", v.oddField)
 }
 
-// Deserialize reads VDP state from buf. buf must be at least VDPSerializeSize bytes.
-func (v *VDP) Deserialize(buf []byte) error {
-	if len(buf) < VDPSerializeSize {
-		return errors.New("VDP deserialize buffer too small")
+// decodeState reads the VDP fields and returns a function that applies
+// them. Nothing is changed until the returned function runs.
+func (v *VDP) decodeState(r *fieldReader) func() {
+	vram := r.take("vram", len(v.vram))
+	cram := r.take("cram", len(v.cram))
+	vsram := r.take("vsram", len(v.vsram))
+	regs := r.take("regs", len(v.regs))
+
+	writePending := r.flag("writePending")
+	code := r.u8max("code", 0x3F)
+	address := r.u16("address")
+	readBuffer := r.u16("readBuffer")
+
+	vIntPending := r.flag("vIntPending")
+	spriteOverflow := r.flag("spriteOverflow")
+	spriteCollision := r.flag("spriteCollision")
+	vBlank := r.flag("vBlank")
+	hBlank := r.flag("hBlank")
+	dmaEndCycle := r.u64("dmaEndCycle")
+	dmaStallCycles := r.i64range("dmaStallCycles", 0, vdpMaxStallCycles)
+	assertedIntLevel := r.u8max("assertedIntLevel", 7)
+
+	vCounter := r.u16max("vCounter", 0x1FF)
+	hCounter := r.u8("hCounter")
+	currentLine := r.i64range("currentLine", 0, int64(PALTiming.Scanlines)-1)
+	hvLatched := r.flag("hvLatched")
+	hvLatchValue := r.u16("hvLatchValue")
+
+	hIntCounter := r.i64range("hIntCounter", 0, 0xFF)
+	dmaFillPending := r.flag("dmaFillPending")
+	oddField := r.flag("oddField")
+
+	return func() {
+		copyOrZero(v.vram[:], vram)
+		copyOrZero(v.cram[:], cram)
+		copyOrZero(v.vsram[:], vsram)
+		copyOrZero(v.regs[:], regs)
+
+		v.writePending = writePending
+		v.code = code
+		v.address = address
+		v.readBuffer = readBuffer
+
+		v.vIntPending = vIntPending
+		v.spriteOverflow = spriteOverflow
+		v.spriteCollision = spriteCollision
+		v.vBlank = vBlank
+		v.hBlank = hBlank
+		v.dmaEndCycle = dmaEndCycle
+		v.dmaStallCycles = dmaStallCycles
+		v.assertedIntLevel = assertedIntLevel
+
+		v.vCounter = vCounter
+		v.hCounter = hCounter
+		v.currentLine = currentLine
+		v.hvLatched = hvLatched
+		v.hvLatchValue = hvLatchValue
+
+		v.hIntCounter = hIntCounter
+		v.dmaFillPending = dmaFillPending
+		v.oddField = oddField
 	}
-
-	offset := 0
-
-	// Version
-	version := buf[offset]
-	offset++
-	if version > vdpSerializeVersion {
-		return errors.New("unsupported VDP state version")
-	}
-
-	// VRAM (64KB)
-	copy(v.vram[:], buf[offset:offset+len(v.vram)])
-	offset += len(v.vram)
-
-	// CRAM (128 bytes)
-	copy(v.cram[:], buf[offset:offset+len(v.cram)])
-	offset += len(v.cram)
-
-	// VSRAM (80 bytes)
-	copy(v.vsram[:], buf[offset:offset+len(v.vsram)])
-	offset += len(v.vsram)
-
-	// Registers (24 bytes)
-	copy(v.regs[:], buf[offset:offset+len(v.regs)])
-	offset += len(v.regs)
-
-	// Control port state
-	v.writePending = buf[offset] != 0
-	offset++
-	v.code = buf[offset]
-	offset++
-	v.address = binary.LittleEndian.Uint16(buf[offset:])
-	offset += 2
-	v.readBuffer = binary.LittleEndian.Uint16(buf[offset:])
-	offset += 2
-
-	// Status
-	v.vIntPending = buf[offset] != 0
-	offset++
-	v.spriteOverflow = buf[offset] != 0
-	offset++
-	v.spriteCollision = buf[offset] != 0
-	offset++
-	v.vBlank = buf[offset] != 0
-	offset++
-	v.hBlank = buf[offset] != 0
-	offset++
-	v.dmaEndCycle = binary.LittleEndian.Uint64(buf[offset:])
-	offset += 8
-	v.dmaStallCycles = int(int32(binary.LittleEndian.Uint32(buf[offset:])))
-	offset += 4
-	v.assertedIntLevel = buf[offset]
-	offset++
-
-	// Counters
-	v.vCounter = binary.LittleEndian.Uint16(buf[offset:])
-	offset += 2
-	v.hCounter = buf[offset]
-	offset++
-	v.currentLine = int(int32(binary.LittleEndian.Uint32(buf[offset:])))
-	offset += 4
-	v.hvLatched = buf[offset] != 0
-	offset++
-	v.hvLatchValue = binary.LittleEndian.Uint16(buf[offset:])
-	offset += 2
-
-	// Interrupt tracking
-	v.hIntCounter = int(int32(binary.LittleEndian.Uint32(buf[offset:])))
-	offset += 4
-	v.dmaFillPending = buf[offset] != 0
-	offset++
-
-	// Interlace / Video standard
-	v.oddField = buf[offset] != 0
-	offset++
-	v.isPAL = buf[offset] != 0
-	offset++
-
-	return nil
 }
