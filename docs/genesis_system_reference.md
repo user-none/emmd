@@ -499,11 +499,19 @@ that tracks TH transitions.
 #### 6.4.2 State Machine and Timeout
 
 The controller maintains an internal counter (states 0-7). Each TH transition
-increments the counter by 1. If approximately 1.5 ms elapses with no TH
-transition, the counter resets to 0 (implemented via an internal RC circuit).
+increments the counter by 1. The counter resets to 0 when TH stops changing
+(implemented via an internal RC circuit); the measured idle time is
+approximately 1.5 ms.
 
-This timeout means games must not read controllers more than once per frame.
-At 60 fps (NTSC), the ~16.6 ms between frames provides sufficient reset time.
+Sega's product specification sets the limits software must follow:
+
+- A full read sequence finishes within 2 ms of its first TH change
+- The next read sequence starts more than 10 ms later
+- TH is left high (1) when a read sequence ends
+
+Sega's technical bulletins require the pad to be read once per V-INT, from
+within the V-INT routine (about 16 ms apart on NTSC, 20 ms on PAL). Reading the
+pad more than once in V-INT can cause malfunctions.
 
 #### 6.4.3 TH Cycle State Table
 
@@ -524,6 +532,7 @@ At 60 fps (NTSC), the ~16.6 ms between frames provides sufficient reset time.
   and the sequence should stop.
 - **State 6**: Bits 3-0 contain Mode (3), X (2), Y (1), Z (0). All active-low.
 - **State 7**: Bits 3-0 all one, distinguishing end of sequence.
+- Data after state 7 (the 9th TH step onward) is not guaranteed.
 
 #### 6.4.4 Recommended Read Sequence
 
@@ -535,8 +544,10 @@ At 60 fps (NTSC), the ~16.6 ms between frames provides sufficient reset time.
 6. Write $00 (TH=0) -> Read: Start, A, 0, 0, 0, 0 (check bits 3-0)
 7. Write $40 (TH=1) -> Read: C, B, Mode, X, Y, Z (extra buttons)
 
-Insert a brief delay (2 NOP instructions) after each write before reading to
-allow the controller hardware to respond.
+Pad data is valid 2 us after TH changes, for both the 3-button and 6-button
+pads. Wait at least 4 NOP instructions (2 us at the 68000 clock, including
+prefetch) after each write before reading; data read earlier is not
+guaranteed.
 
 #### 6.4.5 Backward Compatibility
 
@@ -544,7 +555,8 @@ Games that only toggle TH twice per frame interact with states 0-1, which
 behave identically to a 3-button controller. However, some games toggle TH
 more frequently, causing the state counter to advance past state 3 and
 producing unexpected values. The 6-button controller's Mode button forces
-3-button compatibility mode when held during power-on.
+3-button compatibility mode when held during power-on. Software cannot select
+this mode, and holding Mode while pressing the reset button does not select it.
 
 ### 6.5 Controller Detection
 
@@ -553,6 +565,10 @@ by the controller). If these float high, nothing is connected.
 
 **6-button controller**: At state 5 (TH=0), all four lower bits (D0-D3) read 0.
 A 3-button controller would still show Up and Down state in D0-D1 at this point.
+
+**Peripheral ID**: Sega's peripheral ID scheme (Genesis Software Manual
+Addendum #1) reports $0D for both the 3-button and 6-button pads; the TH
+sequence above distinguishes them.
 
 ---
 
@@ -983,6 +999,10 @@ to Model 2 with FC1004.
 
 ## Sources
 
+- Product Specification - 6 Button Control Pad (MK-1653-50), 2nd edition
+  (Sega) - 6-button read sequence, timing limits, 3-button mode selection
+- Genesis Technical Bulletins (Sega) - pad read timing and frequency,
+  peripheral ID, 6-button data table
 - Mega Drive Sound Development Manual (Sega), English translation in
   `manuals/Mega Drive Sound Development Manual.md` - Z80 map, bus request and
   reset, byte access rule, Z80 interrupt
