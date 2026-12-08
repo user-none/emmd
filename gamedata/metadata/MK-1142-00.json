@@ -1,0 +1,38 @@
+{
+  "serial": "MK-1142-00",
+  "title": "Super Fantasy Zone",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "Sunsoft",
+  "publisher": [
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    }
+  ],
+  "overview": "The Fantasy Zone is once again under siege! Dark Menon is back, and his forces are stronger than ever! Guide Opa-Opa through hosts of creepy creatures and stop the Menons for good!"
+}

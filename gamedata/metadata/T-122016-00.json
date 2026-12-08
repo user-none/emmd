@@ -1,0 +1,27 @@
+{
+  "serial": "T-122016-00",
+  "title": "NHLPA Hockey (Proto)",
+  "category": "Prototypes",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "developer": "HeartBeat Corporation",
+  "publisher": [
+    {
+      "name": "HeartBeat Corporation",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "HeartBeat Catalyst"
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "serial": "G-4046-01",
+  "title": "Bonanza Bros.",
+  "native_title": "ボナンザブラザーズ",
+  "category": "Games",
+  "regions": [
+    "Japan",
+    "Europe"
+  ],
+  "languages": [
+    "English",
+    "Japanese"
+  ],
+  "release_date": "1991-05-17",
+  "developer": "Sega R&D 9",
+  "publisher": [
+    {
+      "name": "Sega Enterprises",
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.6381
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 58
+        }
+      ]
+    }
+  ],
+  "overview": "Robo and Mobo, the Bonanza Bros., are the clumsiest thieves around. They're in deep trouble now, and they need your help to avoid becoming jailbirds!"
+}

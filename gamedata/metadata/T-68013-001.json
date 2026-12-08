@@ -1,0 +1,72 @@
+{
+  "serial": "T-68013-001",
+  "title": "Galaxy Force II",
+  "native_title": "ギャラクシーフォースII",
+  "category": "Games",
+  "regions": [
+    "Japan"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1991-09-13",
+  "developer": "CRI",
+  "publisher": [
+    {
+      "name": "CRI",
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "XE-1 AP"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Sega Pro",
+      "region": "Japan",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 47
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.8423
+        }
+      ]
+    }
+  ],
+  "overview": "Terror races across the galaxy\n\n戦慄が銀河を走る"
+}

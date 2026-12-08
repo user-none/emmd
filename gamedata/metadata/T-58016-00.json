@@ -1,0 +1,86 @@
+{
+  "serial": "T-58016-00",
+  "title": "Wardner",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1991",
+  "developer": "Dragnet",
+  "publisher": [
+    {
+      "name": "Mentrix Software",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 43
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 54
+        }
+      ]
+    }
+  ],
+  "overview": "Get Ready for the Adventure of Your Lifetime!"
+}

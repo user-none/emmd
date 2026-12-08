@@ -1,0 +1,110 @@
+{
+  "serial": "T-132036-00",
+  "title": "Earthworm Jim",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1994",
+  "developer": "Shiny Entertainment",
+  "publisher": [
+    {
+      "name": "Playmates Interactive Entertainment",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Ballistic",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 100
+        },
+        {
+          "score": 99
+        },
+        {
+          "score": 99
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.25
+        }
+      ]
+    }
+  ],
+  "overview": "Eat Dirt!"
+}

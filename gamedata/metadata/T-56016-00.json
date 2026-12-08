@@ -1,0 +1,59 @@
+{
+  "serial": "T-56016-00",
+  "title": "Technocop",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1990",
+  "developer": "Punk Development",
+  "publisher": [
+    {
+      "name": "RazorSoft",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Racing",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 49
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 29
+        }
+      ]
+    }
+  ],
+  "overview": "\"I operate alone... the D.O.A. Punks are out to stop me, but I've got orders to bring them in or drop 'em dead.\n\nTo entice their cooperation, my VMAX Twin-Turbo Interceptor is equipped with Apache Side-Mounted cannons and Pulse long-range nuclear torpedoes.\n\nPacking a .95 AutoMag, designed for internal explosion of human targets and a Tonari snare gun... I play to win.\""
+}

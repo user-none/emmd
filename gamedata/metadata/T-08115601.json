@@ -1,0 +1,87 @@
+{
+  "serial": "T-08115601",
+  "title": "T2: The Arcade Game",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1992-12-17",
+  "developer": "Probe Software",
+  "publisher": [
+    {
+      "name": "Arena Entertainment",
+      "regions": [
+        "USA",
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "peripherals": [
+    "Menacer"
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    }
+  ],
+  "overview": "The #1 arcade shooting game of all time explodes onto Genesis. You're a T-800 terminator with an awesome array of weapons: rapid fire machine gun, shotgun, rockets and an M-79 grenade launcher. Blast endoskeletons and HKs... terminate the liquid metal T-1000 or be terminated!"
+}

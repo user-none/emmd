@@ -1,0 +1,160 @@
+{
+  "serial": "MK-1535-00",
+  "title": "The Adventures of Batman & Robin",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "barcodes": [
+    "0 10086 01535 5"
+  ],
+  "release_date": "1995",
+  "developer": "Clockwork Tortoise",
+  "publisher": [
+    {
+      "name": "Sega of America",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Beat 'em Up",
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 6.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        },
+        {
+          "score": 79
+        },
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    }
+  ],
+  "overview": "From the award winning animated TV series comes the most action-packed Batman adventure yet! The Dark Knight returns with Robin to battle the forces of evil. But wait... the iceman cometh!!! Mr. Freeze is about to unleash his super-powered ice cannon and has teamed up with the most notorious criminals to help him turn Gotham City into a diabolical winter wonderland!\n\n- Revolutionary animation and special effects including incredible scaling and rotation using Sega's new 3-D sprite driver!\n- Nerve-shattering action leaves you begging for more as the Dynamic Duo battle The Joker, Mad Hatter, Two-Face and Mr. Freeze.\n- Two Games in one!!! Fight hand to hand on the streets of Gotham City or take to the skies in the Bat-Glider and Jet-Pack to foil the plans of Mr. Freeze.\n- Go it alone, or bring along a 2nd player and turn up the heat in this non-stop Batman adventure!!!"
+}

@@ -1,0 +1,100 @@
+{
+  "serial": "MK-1067-00",
+  "title": "McDonald's Treasure Land Adventure",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "Treasure",
+  "publisher": [
+    {
+      "name": "Sega of America",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        },
+        {
+          "score": 92
+        },
+        {
+          "score": 89
+        },
+        {
+          "score": 88
+        }
+      ]
+    }
+  ],
+  "overview": "Ronald McDonald finds an old map and decides to take on the adventure. But he's only got one piece. A trio of villains are holding the other pieces. And just waiting for Ronald to show up!\n\n- Ronald tosses sparkling Magic to win against the Baddies. A special Scarf helps him swing on hooks and climb to higher ledges.\n- Mounds of exciting rounds! Ronald tangles with the Baddies who drop gold and power-ups!\n- Two games in one! Collect enough gold and play a matching game to win balloons, gems and goodies!"
+}

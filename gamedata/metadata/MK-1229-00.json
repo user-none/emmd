@@ -1,0 +1,143 @@
+{
+  "serial": "MK-1229-00",
+  "title": "Virtua Racing",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1994-05-27",
+  "developer": "Sega AM2",
+  "publisher": [
+    {
+      "name": "Sega of America",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    }
+  ],
+  "overview": "The #1 Arcade Racing Game Now Comes to Genesis!\n\n- New Sega SVP Micro chip technology creates Spectacular 3D polygon graphics and provides incredible speed!\n- 4 Playable Views You Can Change On-The-Fly!\n- 3 Exciting Courses: Beginner, Medium and Expert. Race against the clock, 15 other cars, or previous best times.\n- 2-Player Split Screen Option - race head-to-head against a friend.\n- Select Automatic or a 7 Speed Manual Transmission."
+}

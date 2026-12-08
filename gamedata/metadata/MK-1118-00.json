@@ -1,0 +1,100 @@
+{
+  "serial": "MK-1118-00",
+  "title": "OutRun 2019",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "Hertz",
+  "publisher": [
+    {
+      "name": "Sega of America",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2
+        },
+        {
+          "category": "Sound",
+          "score": 2
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        },
+        {
+          "score": 80
+        },
+        {
+          "score": 70
+        },
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    }
+  ],
+  "overview": "Road Racing in the 21st Century\n\nIn the 21st Century, if you're doing 200mph, you're holding up traffic.\n\nWelcome to Outrun 2019 - a worldwide racing tour where gutsy drivers compete over death-defying tracks in a survival of the fastest.\n\n- Hazardous Gameplay - Turbo boosts, swerving tunnels, 360° spins, end-over-end flips, speed ramps & more.\n- Multiple Tracks - 25 different routes across 5 levels of road racing action.\n- Stunning Graphics - Compete across futuristic cities, icy roads, snow-capped mountains, desert sands... even ancient ruins."
+}

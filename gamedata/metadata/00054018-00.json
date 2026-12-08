@@ -1,0 +1,124 @@
+{
+  "serial": "00054018-00",
+  "title": "Golden Axe",
+  "native_title": "ゴールデンアックス",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Japan",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1989-12-23",
+  "developer": "Team Shinobi",
+  "publisher": [
+    {
+      "name": "Sega of America",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Sega Enterprises",
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.6532
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    }
+  ],
+  "overview": "Includes two more levels than the arcade game\n\nIn Turtle Village the children are fleeing for their lives! The invaders are brutal, ugly, and 12 feet tall, with huge arms and bellowing laughs. They love pounding you into the dirt!\n\nIt's a spellbinding age of magic, fire-spewing dragons, and skeletons in armor! Fight on the back of a giant turtle! Battle on the wings of an enchanted eagle! Vanquish and ride flame-breathing monsters to victory!\n\nAs the Warrior, swing a mighty sword and shatter your enemies with clouds of mushroom magic. As the Amazon, kick, smash, and blast your enemies with curtains of fire. As the Dwarf, strike with the Golden Axe, somersault, and scorch the invaders with lightning!\n\nFind the prison of the King and Princess, save them, and return peace to the world. So far, the score is Death Adder - thousands, You - zero. It's time to change the score!"
+}

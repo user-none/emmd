@@ -1,0 +1,75 @@
+{
+  "serial": "MK1219-00",
+  "title": "Ultimate Soccer",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Italian"
+  ],
+  "release_date": "1993",
+  "developer": "Rage Software",
+  "publisher": [
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 8,
+  "peripherals": [
+    "Team Player"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    }
+  ],
+  "overview": "Take on the world's best in single-player competition! Go head-to-head with a friend or use Sega's 4-Player Adaptor to blow away the opposition with up to 7 teammates playing at the same time! So - do you think you have the talent it takes to become the Ultimate world soccer champion?"
+}

@@ -1,0 +1,111 @@
+{
+  "serial": "T-11143-00",
+  "title": "Mystical Fighter",
+  "native_title": "魔王連獅子",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Japan"
+  ],
+  "languages": [
+    "English",
+    "Japanese"
+  ],
+  "release_date": "1991-10-25",
+  "developer": "KID",
+  "publisher": [
+    {
+      "name": "DreamWorks",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Taito",
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Japan",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2362
+        }
+      ]
+    }
+  ],
+  "overview": "You're standing at The Gate of Time. Step through and you'll find yourself transported back in time to the Shogun Dynasty. Here you will take up the cause of the Mystical Fighters in a destination known as The Underworld, in their struggle to defeat the Evil Lord Kabuki and save their kingdom. If you're up to the challenge, use your magic and martial arts powers to kick, punch, spin and throw Kabuki's henchmen all over the screen. And if the action of The Underworld streets is too much, double your odds and ask a friend to join you in two-player simultaneous action. But hurry. The key to breaking the Sacred Seal of Kentari separates you from the ultimate showdown with the Evil Lord Kabuki."
+}

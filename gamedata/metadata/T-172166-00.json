@@ -1,0 +1,88 @@
+{
+  "serial": "T-172166-00",
+  "title": "NBA Live 97",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1996-11-20",
+  "developer": "NuFX",
+  "publisher": [
+    {
+      "name": "Electronic Arts",
+      "regions": [
+        "USA",
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play",
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 51
+        }
+      ]
+    }
+  ],
+  "overview": "NBA Live is where players come to play. Real NBA competition. Real NBA skills and strategy. Real players. Like you. Right?\n\nNew Games\n2-on-2 and 3-on-3 halfcourt games. 3-Point and Shoot Out competitions.\n\nIt's All Here\n\nAction\n- New: Reverse layups 'n' dunks\n- Plus crossover dribbles, alley-oops, tip slams, and behind-the-back passes\n- Unrivaled multiplayer competition with up to 4 players\n- New: manual steal controls\n\nStrategy\n- New: Player Lock feature lets you play as the player of your choice - all the time\n- On-the-fly playcalling, including Quick Plays, intentional fouls, and double-teams\n- Over 60 offensive plays and 10 defensive sets\n\nRealism\n- New: 1996-97 updated rosters including rookies and over 300 NBA stars\n- All 29 NBA teams plus 2 NBA All-Star and 4 Custom teams\n- Complete stats and ratings for all players, plus stat tracking during series play\n- Create, Edit, Trade, and Release players\n- Exhibition, Playoffs, and full 1996-97 NBA Schedule Season play"
+}

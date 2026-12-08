@@ -15,6 +15,7 @@ import (
 	"github.com/user-none/eblitui/desktop"
 	"github.com/user-none/emmd"
 	"github.com/user-none/emmd/adapter"
+	"github.com/user-none/emmd/gamedata"
 )
 
 //go:embed icon.webp
@@ -51,6 +52,7 @@ func main() {
 			ReleasePageURL: "https://github.com/user-none/emmd/releases/tag/v{version}",
 			Keys:           splitKeys(updateKeys),
 		},
+		Metadata: gamedata.MetadataSource{},
 	}
 
 	if err := desktop.Run(factory, emu); err != nil {

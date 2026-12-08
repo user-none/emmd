@@ -1,0 +1,48 @@
+{
+  "serial": "T-11086-00",
+  "title": "Cadash",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Korea"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1992",
+  "developer": "Cyclone System",
+  "publisher": [
+    {
+      "name": "Taito America",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Samsung",
+      "regions": [
+        "Korea"
+      ]
+    }
+  ],
+  "genres": [
+    "Action",
+    "Platform",
+    "Role-Playing"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "Sega Pro",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 65
+        }
+      ]
+    }
+  ],
+  "overview": "The human world was happy, but the demons never forgot that they once shared the light. Then one rose among them - the Balrog. He promised his followers a human kingdom if he could mingle his blood with that of a human king, and kidnapped the Princess Salassa taking her to the dreaded Castle Cadash.\n\nThe wise king of Dirzar loved his Salassa. He vowed to give his entire kingdom to the one who would save his princess. Many brave heroes have disappeared into the depths on this quest. You have volunteered to bring the Princess Salassa back to the light. But time is growing short!"
+}

@@ -1,0 +1,48 @@
+{
+  "serial": "T-93246-50",
+  "title": "Mega Turrican",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1994",
+  "developer": "Factor 5",
+  "publisher": [
+    {
+      "name": "Sony Electronic Publishing",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    }
+  ],
+  "overview": "Relentlessly destructive, remorselessly evil \"The Machine\" once again casts a shadow of fear over the galaxy. Cocooned in a Turrican assault suit, bristling with hi-tech military hardware, you stand alone. It's going to be a blast."
+}

@@ -1,0 +1,32 @@
+{
+  "serial": "T-148166-00",
+  "title": "Klondike",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1996-09-01",
+  "developer": "Skyworks Studios",
+  "publisher": [
+    {
+      "name": "Sega of America",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "overview": "Klondike is a version of the solitaire card game of the same name. The goal is to build all the cards up into four foundation piles by suit, from Ace to King, as quickly as possible, with a timer tracking each game.\n\nSeven stacks are dealt across the table, and cards are arranged on them in descending order with alternating red and black. The draw deck turns over four cards at a time and can be cycled without limit, only a King may fill an empty space, and the foundations finish automatically once every card is face up. Cards are dragged with an arrow cursor, and the menu offers a new deal, undo and a music toggle. One player."
+}

@@ -1,0 +1,58 @@
+{
+  "serial": "MK-1086-50",
+  "title": "King of the Monsters",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "SPS",
+  "publisher": [
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 55
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 44
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 57
+        }
+      ]
+    }
+  ],
+  "overview": "News Flash! Building-sized monsters are duking it out in the middle of the city! Seaports are being totally obliterated! Major cities have been completely demolished! The population is fleeing! There's destruction on a massive scale! And there's still two minutes left in the round!"
+}

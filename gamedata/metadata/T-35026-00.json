@@ -1,0 +1,78 @@
+{
+  "serial": "T-35026-00",
+  "title": "Air Diver",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1990",
+  "developer": "Copya System",
+  "publisher": [
+    {
+      "name": "Seismic Software",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    }
+  ],
+  "overview": "You Have Been Selected for a Mission of the Utmost Secrecy...\n\nYour mission is to find and eliminate the enemy terrorists. They are extremely well armed, and central intelligence informs us that they may have the backing of several unfriendly extraterrestrial nations..."
+}

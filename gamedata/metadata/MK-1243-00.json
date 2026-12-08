@@ -1,0 +1,62 @@
+{
+  "serial": "MK-1243-00",
+  "title": "NFL 98",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1997-10-21",
+  "developer": "Spectacular Games",
+  "publisher": [
+    {
+      "name": "Sega of America",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2
+        },
+        {
+          "category": "Sound",
+          "score": 2
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 2
+        }
+      ]
+    }
+  ],
+  "overview": "Feel the Power\n\nNew Features\n- Fully-Customizable Game Options: Choose from 15 categories\n- New Rosters, Schedules, Logos: From the current 1997 NFL Season\n- Updated Statistics: From the 1996 NFL Season\n- Stat Tracking in Over 40 Categories\n- Modes of Play: 5 Gameplay, Cart Roster Management & Game Tips\n\nOriginal Features\n- All 30 NFL Teams\n- Trade & Create Players\n- Team Playbooks\n- Record Book Feature Stores Team & Individual Bests\n- MVP Awards (Game & Season)"
+}

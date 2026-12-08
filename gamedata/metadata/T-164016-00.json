@@ -1,0 +1,64 @@
+{
+  "serial": "T-164016-00",
+  "title": "Mr. Nutz",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1994",
+  "developer": "Ocean Software",
+  "publisher": [
+    {
+      "name": "Ocean Software",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    }
+  ],
+  "overview": "Mr. Nutz - Only he can prevent a new and permanent ice age. To help him on his way he's got a lotta Nutz, a lotta gutz and one enormous tail."
+}

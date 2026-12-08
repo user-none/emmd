@@ -1,0 +1,110 @@
+{
+  "serial": "T-48196-00",
+  "title": "R.B.I. Baseball '93",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "Tengen",
+  "publisher": [
+    {
+      "name": "Tengen",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        },
+        {
+          "score": 86
+        },
+        {
+          "score": 79
+        },
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    }
+  ],
+  "overview": "R.B.I. '93 puts you into the big leagues with nearly 700 REAL Major League Baseball Players from all 28 professional rosters, including Colorado and Florida.\n\nPlus you'll face them on their own turf - from Chicago's friendly confines to the Big Green Monster in Boston.\n\n- Biggest-selling baseball series in video-game history\n- Improved and upgraded gameplay features, including Home Run Derby, Fielding Practice and Individual Player Performance Stats\n- Full player rosters for all 28 professional teams - including new Colorado and Florida franchises\n- Real, fully detailed home stadiums for all 28 teams"
+}

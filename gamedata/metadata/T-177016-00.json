@@ -1,0 +1,78 @@
+{
+  "serial": "T-177016-00",
+  "title": "Street Racer",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1995",
+  "developer": "Vivid Image",
+  "publisher": [
+    {
+      "name": "Ubi Soft",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 4,
+  "peripherals": [
+    "4 Way Play",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    }
+  ],
+  "overview": "It's fast, it's frantic, it's furious, it's the first racing and fighting game for four players... It's Street Racer!"
+}

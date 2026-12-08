@@ -1,0 +1,76 @@
+{
+  "serial": "T-11153-00",
+  "title": "Runark",
+  "native_title": "ルナーク",
+  "category": "Games",
+  "regions": [
+    "Japan",
+    "Korea"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1991-11-15",
+  "developer": "I.T.L",
+  "publisher": [
+    {
+      "name": "Taito",
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "name": "Samsung",
+      "regions": [
+        "Korea"
+      ]
+    }
+  ],
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Sega Pro",
+      "region": "Japan",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.4086
+        }
+      ]
+    }
+  ],
+  "overview": "To protect the peace of the animals, crush the mysterious poaching organization \"Belser Animal Protection Corporation\"!\n\nBut no one yet knows Belser's true identity.........\n\n動物達の平和を守るため謎の密猟組織\"ベルサー動物保護法人\"を粉砕せよ!\n\n――しかし、ベルサーの真の正体をまだ誰も知らない………"
+}

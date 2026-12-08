@@ -1,0 +1,103 @@
+{
+  "serial": "00005514-00",
+  "title": "Ayrton Senna's Super Monaco GP II",
+  "native_title": "アイルトン・セナ スーパーモナコＧＰ II",
+  "category": "Games",
+  "regions": [
+    "Japan",
+    "Europe"
+  ],
+  "languages": [
+    "English",
+    "Japanese"
+  ],
+  "release_date": "1992-07-17",
+  "developer": "Sega CS3",
+  "publisher": [
+    {
+      "name": "Sega Enterprises",
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "XE-1 AP"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.7961
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        },
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 41
+        }
+      ]
+    }
+  ],
+  "overview": "Strap yourself into the cockpit and get ready for video racing action like you've never experienced! Ayrton Senna's Super Monaco GP II brings you the fearsome speeds, demanding courses and hot competition of real Formula 1 racing!"
+}

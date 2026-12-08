@@ -1,0 +1,58 @@
+{
+  "serial": "MK-1030-00",
+  "title": "Gynoug",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1992",
+  "developer": "NCS",
+  "publisher": [
+    {
+      "name": "Masaya",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    }
+  ],
+  "overview": "You are Wor, a winged battle master with the power to hurl bolts of energy and control the magical forces of nature. Your planet has been taken over by some of the most hideous creatures ever known. Crush these dangerous creatures and free the planet!"
+}

@@ -1,0 +1,83 @@
+{
+  "serial": "T-79196-50",
+  "title": "Fever Pitch Soccer",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Italian"
+  ],
+  "release_date": "1995-06-30",
+  "developer": "Silicon Dreams",
+  "publisher": [
+    {
+      "name": "U.S. Gold",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 8,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "overview": "Mario Basler - Here We Go!\n\nFootball in a class of its own. Fever Pitch Soccer, the football game presented by Mario Basler. Realistic 3D graphics, fascinating movement; up to 8 players experience exciting and fast action. You have the chance to match your great role model. Choose your favorites from 28 teams and different player characters. Play the top football game of the season like Mario Basler!"
+}

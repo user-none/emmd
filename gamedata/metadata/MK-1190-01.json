@@ -1,0 +1,36 @@
+{
+  "serial": "MK-1190-01",
+  "title": "Sonic Compilation",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe",
+    "Korea"
+  ],
+  "languages": [
+    "English"
+  ],
+  "developer": "Sega",
+  "publisher": [
+    {
+      "name": "Majesco Sales",
+      "regions": [
+        "USA",
+        "Europe",
+        "Korea"
+      ]
+    }
+  ],
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "E"
+    }
+  ],
+  "overview": "3 Great Sonic Titles on 1 Cart!\n\n- Sonic the Hedgehog\n- Dr. Robotnik's Mean Bean Machine\n- Sonic the Hedgehog 2"
+}

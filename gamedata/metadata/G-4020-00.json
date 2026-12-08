@@ -1,0 +1,71 @@
+{
+  "serial": "G-4020-00",
+  "title": "Truxton",
+  "category": "Games",
+  "regions": [
+    "Japan"
+  ],
+  "languages": [
+    "English"
+  ],
+  "barcodes": [
+    "8 49172 01293 6"
+  ],
+  "release_date": "1989-12-09",
+  "developer": "Toaplan",
+  "publisher": [
+    {
+      "name": "Sega Enterprises",
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Sega Pro",
+      "region": "Japan",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 46
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.6241
+        }
+      ]
+    }
+  ],
+  "overview": "Lasers flying everywhere, and powerful bombs!\nThis is the ultimate shooting game!!\n\n飛び交うレーザー、迫力の爆弾!\nこれが究極のシューティングだ!!"
+}

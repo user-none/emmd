@@ -1,0 +1,108 @@
+{
+  "serial": "T-22066-00",
+  "title": "BattleTech: A Game of Armored Combat",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1994",
+  "developer": "Malibu Interactive",
+  "publisher": [
+    {
+      "name": "Extreme Entertainment Group",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    }
+  ],
+  "overview": "'Mech War!!\n\nThe 31st century is a brutal and violent place. The galaxy is racked by a devastating war waged with gigantic 75-ton BattleMechs teeming with the most ruinous weapons that science can create. MechWarriors like you are needed to pilot the \"Madcat\" Heavy OmniMech on desperate missions against enemy installations. This is the world of BattleTech!\n\nAlone against the relentless onslaught of hordes of enemy defenders, you'll need skill and cunning to knockout your objectives! Steer your lumbering 'Mech into the savage fury of a hornet's nest of attackers, and cut loose with the Madcat's incredible firepower to lay waste to all before you! Fight to the last for a victory that will bring you honor and glory! And if honor isn't motivation enough, it helps to remember that the enemy doesn't take prisoners...\n\n- Use 9 futuristic and devastating weapons systems to obliterate enemy resistance!\n- Battle the ground defenses of the Inner Sphere on five different planets!\n- 2-Player Cooperative Mode lets one player steer while the other controls the Madcat's weapons systems!"
+}

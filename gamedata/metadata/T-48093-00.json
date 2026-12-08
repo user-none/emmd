@@ -1,0 +1,69 @@
+{
+  "serial": "T-48093-00",
+  "title": "Slap Fight MD",
+  "native_title": "スラップファイト",
+  "category": "Games",
+  "regions": [
+    "Japan"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993-06-11",
+  "developer": "Toaplan",
+  "publisher": [
+    {
+      "name": "Tengen",
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "Japan",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5648
+        }
+      ]
+    }
+  ],
+  "overview": "Attack the mechanical planet! The endless battle begins once again...\n\nA port from the giant of shooting games, \"Toaplan\"!\n\n機械惑星を攻撃せよ！終わりなき戦いが、いま再び始まる…\n\nシューティング・ゲームの雄、“東亜プラン”の移植作！"
+}

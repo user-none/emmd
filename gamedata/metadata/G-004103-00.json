@@ -1,0 +1,61 @@
+{
+  "serial": "G-004103-00",
+  "title": "Gunstar Heroes",
+  "native_title": "ガンスターヒーローズ",
+  "category": "Games",
+  "regions": [
+    "Japan"
+  ],
+  "languages": [
+    "Japanese"
+  ],
+  "release_date": "1993-09-10",
+  "developer": "Treasure",
+  "publisher": [
+    {
+      "name": "Sega Enterprises",
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.8045
+        }
+      ]
+    }
+  ],
+  "overview": "Heroes who transcend time have arrived!\n\n時を超えたヒーロー見参!"
+}

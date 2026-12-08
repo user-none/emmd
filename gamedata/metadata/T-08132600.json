@@ -1,0 +1,146 @@
+{
+  "serial": "T-08132600",
+  "title": "NBA Jam",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1994-03-04",
+  "developer": "Iguana Entertainment",
+  "publisher": [
+    {
+      "name": "Arena Entertainment",
+      "regions": [
+        "USA",
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Mega Net 2",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 97
+        },
+        {
+          "score": 96
+        },
+        {
+          "score": 93
+        },
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "overview": "Boomshakalaka!\n\nThe ultimate arcade jam comes home! You control the super moves, amazing blocks and awesome slam dunks of the NBA's hottest stars!\n\n- Sky-walking slams - Cannonball, Tomahawk, Helicopter and more\n- Turbo boost for lightning-fast steals and intense rejections\n- 4-Player adaptable for true arcade competition\n- AutoStat saves your records and stats as you drive to the Championship\n\nNBA Jam puts you on the court and above-the-rim!\n\nFeaturing 54 NBA Stars from All 27 Teams"
+}

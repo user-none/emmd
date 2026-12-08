@@ -1,0 +1,81 @@
+{
+  "serial": "MK-1185-00",
+  "title": "Striker",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Italian"
+  ],
+  "release_date": "1995",
+  "developer": "Rage Software",
+  "publisher": [
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 27
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    }
+  ],
+  "overview": "Introducing Striker, a football game with over 40 options and features ensuring your match is just how you like it!\n\n- Over 340 local and international teams\n- Team customization\n- 1 or 2 player\n- League tournament, World Cup or friendly matches\n- 6 or 11-a-side\n- Penalty shoot-out\n- Action replays\n- 8 formations\n- 3 angles of view\n- Controllable weather and terrain... and more!"
+}

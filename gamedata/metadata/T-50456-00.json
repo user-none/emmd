@@ -1,0 +1,84 @@
+{
+  "serial": "T-50456-00",
+  "title": "Shadow of the Beast II",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1992",
+  "developer": "Reflections Interactive",
+  "publisher": [
+    {
+      "name": "Electronic Arts",
+      "regions": [
+        "USA",
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 58
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 51
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    }
+  ],
+  "overview": "Out of the Shadow... and into the Fire.\n\nThe Beast Lord's minions are out to avenge their fallen master's destruction at your hands. This time, revenge is on their side.\n\n- 8 megs of ultra compression memory\n- Adrenaline-pumping arcade challenge\n- Multi-screen action with parallax scrolling\n- Countless mind-numbing puzzles\n- Graphics you'd expect from Psygnosis"
+}

@@ -1,0 +1,50 @@
+{
+  "serial": "T-70106-000",
+  "title": "Another World",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "Interplay",
+  "publisher": [
+    {
+      "name": "Virgin Games",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Action",
+    "Platform",
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    }
+  ],
+  "overview": "Following a freak accident, scientist Lester Chaykin materialises, dazed and confused in unfamiliar surroundings. This is not Earth. This is Another World. The fight for survival has begun."
+}

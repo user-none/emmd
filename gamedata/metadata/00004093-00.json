@@ -1,0 +1,87 @@
+{
+  "serial": "00004093-00",
+  "title": "Golden Axe III",
+  "native_title": "ゴールデンアックスIII",
+  "category": "Games",
+  "regions": [
+    "Japan",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993-06-25",
+  "developer": "Sega CS1",
+  "publisher": [
+    {
+      "name": "Sega Enterprises",
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "Sega Power",
+      "region": "Japan",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 34
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Japan",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 57
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.1387
+        }
+      ]
+    }
+  ],
+  "overview": "Is what the gods left behind on Earth a destiny of endless battle!?\n\n神が地上に残したものは、\n果てなき闘いの運命なのか！？"
+}

@@ -1,0 +1,89 @@
+{
+  "serial": "T-164056-00",
+  "title": "The Adventures of Mighty Max",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1994",
+  "developer": "WJS Design",
+  "publisher": [
+    {
+      "name": "Ocean of America",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Ocean Software",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 40
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 58
+        }
+      ]
+    }
+  ],
+  "overview": "Wear The Cap. Be The Max. Save The Planet.\n\nYou've seen every episode. You know all his moves. The question is... are you ready to wear the magic cap???\n\nDust off your traveling shoes - it's time to play Mighty Max! SkullMaster has scattered pieces of the mighty doom weapon all over the planet. Go solo or double the action in 2-Player Split Screen mode, and embark on an earth-saving scavenger hunt through time.\n\nTime travel to 50 different worlds. Crush SkullMaster's evil minions. Save the planet. Have more fun than watching the cartoon!"
+}

@@ -1,0 +1,59 @@
+{
+  "serial": "T-67013-00",
+  "title": "Shougi no Hoshi",
+  "native_title": "将棋の星",
+  "category": "Games",
+  "regions": [
+    "Japan"
+  ],
+  "languages": [
+    "Japanese"
+  ],
+  "release_date": "1991-10-31",
+  "developer": "Home Data",
+  "publisher": [
+    {
+      "name": "Home Data",
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5254
+        }
+      ]
+    }
+  ],
+  "overview": "Full of shogi strength! A hot-blooded new shogi game arrives!!\n\n棋力充実！熱血将棋新登場！！"
+}

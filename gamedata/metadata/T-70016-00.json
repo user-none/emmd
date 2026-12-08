@@ -1,0 +1,103 @@
+{
+  "serial": "T-70016-00",
+  "title": "Cyber-Cop",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1992",
+  "developer": "Core Design",
+  "publisher": [
+    {
+      "name": "Virgin Games",
+      "regions": [
+        "USA",
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    }
+  ],
+  "overview": "The Universal Cybernetics Corporation's got a huge PR problem. Seems some morbid folks are calling the new domestic robot they've designed \"The Ripper\" due to a nasty little technical defect - this robot likes to kill.\n\nOr is it an accident that the UCC happened to create a genetically engineered killing machine who also happens to have an insatiable appetite for human beings?\n\nTranslated from the number one European hit Corporation, you're the Cyber Cop who's been chosen by the government to crack the complex security system of the UCC. Your mission: Confiscate the mutant robot they've designed as the ultimate weapon.\n\nJust remember Cyber Cop - you're completely on your own. Of course, you'll arm yourself with a whole arsenal of fire power - everything from hologram projectors to infra-red image intensifiers.\n\nIf all goes well, you'll be a national hero. But if the droid guards, sleeping gas and autolock doors get the best of you - even your own mom will deny that she ever knew you!"
+}

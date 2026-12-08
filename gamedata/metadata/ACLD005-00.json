@@ -1,0 +1,107 @@
+{
+  "serial": "ACLD005-00",
+  "title": "Mike Ditka Power Football",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1991-10-23",
+  "developer": "Accolade",
+  "publisher": [
+    {
+      "name": "Ballistic",
+      "regions": [
+        "USA",
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    }
+  ],
+  "overview": "\"8 Megs of Power. That's How I Beat Up the Competition.\"\n\n\"Superior graphics. Super-realistic gameplay. Total control. That's how Mike Ditka Power Football kicks butt and takes names. It's the ultimate balance of action and strategy. But hey, don't take my word for it. Compare the stats for yourself.\"\n\n- The Power of a real NFL referee: 31 year veteran Jim Tunney makes all the calls\n- The Power of 4 passing modes: real time or stop action, with user or computer assisted receivers\n- The Power of total control: The only football game that lets you make substitutions\n- The Power of choice: 28 pro teams from all the NFL cities\n- The Power of Single Games, Final Drive & Championship Playoffs\n- The Power of fully-digitized sound effects & music"
+}

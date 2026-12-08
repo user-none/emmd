@@ -1,0 +1,49 @@
+{
+  "serial": "MK1140-00",
+  "title": "Atomic Runner",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1992",
+  "developer": "Data East",
+  "publisher": [
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    }
+  ],
+  "overview": "Alien beings who secretly inhabited Earth thousands of years ago are back to claim it as their own! Pull on the Atomic Suit and set your weapons for a race that will take you through searing deserts, deadly caverns and ancient ruins on the way to the ultimate battle!"
+}

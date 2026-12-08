@@ -1,0 +1,111 @@
+{
+  "serial": "T-15076-00",
+  "title": "Blaster Master 2",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "Software Creations",
+  "publisher": [
+    {
+      "name": "Sunsoft",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 85
+        },
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    }
+  ],
+  "overview": "Wreck Reational Vehicle.\n\nMaster Jason's redesigned assault vehicle, S.O.P.H.I.A., to help him recapture his stolen weapons. And blast the vilest of underground vermin - the Mutant boss!\n\n- Exit pod for hand-to-hand combat\n- 360° firing field to conquer evil\n- Powerups make Jason and S.O.P.H.I.A. even more devastating\n- Destroy rock obstacles\n- Hover high above danger\n- Scale piers and platforms\n- Deploy special weapons"
+}

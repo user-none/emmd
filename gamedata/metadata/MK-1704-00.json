@@ -1,0 +1,38 @@
+{
+  "serial": "MK-1704-00",
+  "title": "Lemmings",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1992-12-10",
+  "developer": "DMA Design",
+  "publisher": [
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    }
+  ],
+  "overview": "The Lemmings are on the move! They walk off cliffs, wander mindlessly into flames and drop like rocks into pools of water. They need you to help them dig, build and blast their way to safety in over 100 levels that go from fun to beyond mayhem!"
+}

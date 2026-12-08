@@ -1,0 +1,69 @@
+{
+  "serial": "T-30013-00",
+  "title": "Super Volley Ball",
+  "native_title": "スーパーバレーボール",
+  "category": "Games",
+  "regions": [
+    "Japan"
+  ],
+  "languages": [
+    "Japanese"
+  ],
+  "release_date": "1991-02-01",
+  "developer": "Khaos",
+  "publisher": [
+    {
+      "name": "Video System",
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "Japan",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 61
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Japan",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 2
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Japan",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.31
+        }
+      ]
+    }
+  ],
+  "overview": "A Full-Fledged Sports Simulation\n\n本格派スポーツシミュレーション"
+}

@@ -1,0 +1,36 @@
+{
+  "serial": "T-081156-01",
+  "title": "Mortal Kombat (Beta)",
+  "category": "Prototypes",
+  "regions": [
+    "USA",
+    "Japan",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "developer": "Probe Software",
+  "publisher": [
+    {
+      "name": "Arena Entertainment",
+      "regions": [
+        "USA",
+        "Europe"
+      ]
+    },
+    {
+      "name": "Acclaim Japan",
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ]
+}

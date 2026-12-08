@@ -1,0 +1,104 @@
+{
+  "serial": "T-239036-00",
+  "title": "Pocahontas",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1996",
+  "developer": "Funcom",
+  "publisher": [
+    {
+      "name": "Sega of America",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 7.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "overview": "Only You Can Find the Path to Peace.\n\nAs Pocahontas, you must use courage and quick thinking to conquer obstacles and help your animal friends. Can you save a fallen bird, free a trapped deer, and help a baby bear get out of a tree? Each time you succeed, you'll earn a special power - so you can soar, swim, and race through forests, across rivers and over mountains. But hurry. A war is about to begin. And only you can stop it.\n\n- Conquer over 65 thrilling challenges.\n- Explore the Enchanted Glade, the Indian Village and the Settler's Fort.\n- Play along to songs including \"Colors of the Wind\" and \"Just Around the Riverbend.\""
+}

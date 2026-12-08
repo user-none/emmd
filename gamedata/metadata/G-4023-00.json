@@ -1,0 +1,60 @@
+{
+  "serial": "G-4023-00",
+  "title": "Zoom!",
+  "native_title": "ズーム",
+  "category": "Games",
+  "regions": [
+    "Japan"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1990-01-13",
+  "developer": "Sigma Pro-Tech",
+  "publisher": [
+    {
+      "name": "Sega Enterprises",
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "genres": [
+    "Action",
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.0537
+        }
+      ]
+    }
+  ],
+  "overview": "Hurry, Smart. Save the Earth! Wipe out the demon grids.\n\n急げ！スマート。地球を救え！魔界陣を消滅させろ。"
+}

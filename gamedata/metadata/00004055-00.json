@@ -1,0 +1,77 @@
+{
+  "serial": "00004055-00",
+  "title": "Wrestle War",
+  "native_title": "レッスルウォー",
+  "category": "Games",
+  "regions": [
+    "Japan",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1991-06-28",
+  "developer": "Sega R&D 2",
+  "publisher": [
+    {
+      "name": "Sega Enterprises",
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.316
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 55
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    }
+  ],
+  "overview": "Body Slams and Back Drops, Lariats and Pile Drivers - be a part of the action with Wrestle War from Sega!"
+}

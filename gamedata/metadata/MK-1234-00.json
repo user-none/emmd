@@ -1,0 +1,71 @@
+{
+  "serial": "MK-1234-00",
+  "title": "ATP Tour Championship Tennis",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1995",
+  "developer": "SIMS",
+  "publisher": [
+    {
+      "name": "Sega of America",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "overview": "Endorsed by the Best Players in the World!\n\nATP Tour tennis is the exciting and challenging world of men's professional tennis, featuring 32 of today's top players competing in 11 official Tour events worldwide!\n\nATP Tour Game Features:\n- Each star performs according to his ratings in 7 key areas including serve, volley, forehand, backhand, & court coverage.\n- Battery tracks tournament prize money won on the circuit, your ATP Tour ranking, and complete match stats.\n- Play singles or doubles on 4 different court surfaces: Hardcourts, Indoor Carpet, Grass, or Clay. In tournament mode, play on the actual surfaces with the real prize structure.\n- Step back in time and compete against 8 legends of the game on the ATP Senior Tour, including Ilie Nastase and Arthur Ashe.\n- Create your own player & put yourself on the court against the best players in the world! Or see how Michael Chang would have fared against Arthur Ashe in exhibition match mode."
+}

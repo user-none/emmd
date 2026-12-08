@@ -1,0 +1,128 @@
+{
+  "serial": "MK-1042-00",
+  "title": "Ecco the Dolphin",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe",
+    "Korea"
+  ],
+  "languages": [
+    "English"
+  ],
+  "barcodes": [
+    "0 10086 01042 8",
+    "4 974365 610425"
+  ],
+  "release_date": "1992",
+  "developer": "Novotrade",
+  "publisher": [
+    {
+      "name": "Sega of America",
+      "regions": [
+        "USA",
+        "Europe",
+        "Korea"
+      ]
+    }
+  ],
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 94
+        },
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 97
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    }
+  ],
+  "overview": "You are Ecco, a powerful young dolphin. A mysterious storm has swept your family from the sea. The search to find them will take you through vast underwater realms of treachery, beauty and adventure. Use your sonar to discover hidden caverns and unlock the secrets of crystal glyphs. Charge packs of bloodthirsty sharks. Dive deep... but don't linger too long, because you're a mammal and need air to breathe. In your quest, you'll discover that more than your family's safety is at stake. The fate of the whole world rests on your wits and fins.\n\n- Explore over 25 giant levels of solving puzzles and fighting denizens of the sea.\n- 8 Megs of aquatic excitement with password save.\n- Knife through the waters, flip above the waves, with motions created from real dolphins."
+}

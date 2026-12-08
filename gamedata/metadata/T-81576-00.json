@@ -1,0 +1,61 @@
+{
+  "serial": "T-81576-00",
+  "title": "College Slam",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1996-02-29",
+  "developer": "Iguana UK",
+  "publisher": [
+    {
+      "name": "Acclaim Entertainment",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    }
+  ],
+  "overview": "Welcome to the College Slam arena! The crowd's on their feet... over 40 college teams, cheerleaders... fight songs... all the rivalry... all the madness! There's a wild dunk... the backboard shatters! This is the slammingest hoops action ever... and there's more... head-to-head, tournament, and season-long play! College Slam is gonna take you to school."
+}

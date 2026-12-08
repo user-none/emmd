@@ -1,0 +1,99 @@
+{
+  "serial": "T-50696-00",
+  "title": "Virtual Pinball",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "BudgeCo",
+  "publisher": [
+    {
+      "name": "Electronic Arts",
+      "regions": [
+        "USA",
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Pinball"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 57
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    }
+  ],
+  "overview": "The Only Game You Can Make the Way You Want\n\nYou design the pinball game, you build it, you play it! You choose the backgrounds, place the parts, pick the music and adjust the ball speed! Or, you can test your skill on 29 awesome games already included!\n\nSuper Flippin' Features:\n- Create your own games - from the layout to the ball speed\n- 6 cool game themes and ten super backgrounds\n- 38 different game parts to choose from\n- Save up to 10 personal games\n- 29 awesome pre-made games including 6 games by a top arcade pinball designer\n- Super multi-level play and special bonus rounds"
+}

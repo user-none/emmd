@@ -1,0 +1,91 @@
+{
+  "serial": "T-13073-00",
+  "title": "Atomic Runner",
+  "native_title": "チェルノブ",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Japan"
+  ],
+  "languages": [
+    "English",
+    "Japanese"
+  ],
+  "release_date": "1992-10-16",
+  "developer": "Data East",
+  "publisher": [
+    {
+      "name": "Data East USA",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Data East",
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0816
+        }
+      ]
+    }
+  ],
+  "overview": "The Atomic Runner races to save the Earth from the onslaught of a xenophobic alien race and their cybernetic robot slaves."
+}

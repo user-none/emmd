@@ -1,0 +1,96 @@
+{
+  "serial": "MK-1020-02",
+  "title": "ToeJam & Earl",
+  "category": "Games",
+  "regions": [
+    "Japan",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1991-11-18",
+  "developer": "Johnson Voorsanger Productions",
+  "publisher": [
+    {
+      "name": "Sega Enterprises",
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Action"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2517
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    }
+  ],
+  "overview": "ToeJam and Earl, the two baddest 'rappers' in the universe, had an accident while out cruisin' the galaxy, and crashed down to Earth. Give these two funky aliens a hand putting their spaceship back together!"
+}

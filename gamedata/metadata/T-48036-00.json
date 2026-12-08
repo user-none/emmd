@@ -1,0 +1,79 @@
+{
+  "serial": "T-48036-00",
+  "title": "Ms. Pac-Man",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1995",
+  "developer": "Innerprise Software",
+  "publisher": [
+    {
+      "name": "Tengen",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Time Warner Interactive",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Action",
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Game Informer",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 28
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    }
+  ],
+  "overview": "36 Wild and Crazy Mazes for More Fun Than Ever!\n\nMs. Pac-Man has 36 ways to drive you totally wild and crazy with more fun than you've ever imagined. She gets to run around in 36 unique, mind-boggling mazes! Some small ones. Some so big you'll have to scroll around. Some that are mighty strange. And some that are straight out of the arcades! Whether you choose Easy, Normal, Hard or Crazy speeds, Ms. Pac-Man will have you running ragged! There's even a Pac Booster button to really let her shake those pesky ghosts. Play Ms. Pac-Man by yourself or take turns with a friend. Better yet, two can play at the same time - one as the divine Ms. Pac-Man; the other, as the original Pac-Man!"
+}

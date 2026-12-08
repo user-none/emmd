@@ -1,0 +1,116 @@
+{
+  "serial": "MK-1840-00",
+  "title": "Bugs Bunny in Double Trouble",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Italian"
+  ],
+  "release_date": "1996",
+  "developer": "Probe Entertainment",
+  "publisher": [
+    {
+      "name": "Ballistic",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5.5
+        },
+        {
+          "score": 5.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    }
+  ],
+  "overview": "\"What's Up, Doc?\"\n\nBugs Bunny has dreamed his way into double trouble. A Mad Scientist is after Bugs' brain! To escape, Bugs must use the Scientist's Televisor to travel through dreamland and outwit his Looney Tunes pals including Daffy Duck, Elmer Fudd, and Yosemite Sam. But Bugs' nightmare doesn't end there. Before he can rest, Bugs must rocket to Mars to battle Marvin the Martian and his trusty dog K-9.\n\nMove fast or... \"That's all Folks!\""
+}

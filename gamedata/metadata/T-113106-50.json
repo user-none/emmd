@@ -1,0 +1,66 @@
+{
+  "serial": "T-113106-50",
+  "title": "Second Samurai",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1994",
+  "developer": "Vivid Image",
+  "publisher": [
+    {
+      "name": "Psygnosis",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    }
+  ],
+  "overview": "Experience the ultimate in martial arts mayhem as the Samurai confronts the Demon King in an all action adventure that's full of Eastern promise. Combining beat 'em up combat with platform puzzling and awesomely evil level bosses, Second Samurai is a monster of a game! Explore the massive levels and secret zones solo, or take a friend, because two-player action is just one of this killer contest's many features. And never forget The Code Of The Samurai: Live by the sword, die by the sword!"
+}

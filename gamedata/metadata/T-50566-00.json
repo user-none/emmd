@@ -1,0 +1,137 @@
+{
+  "serial": "T-50566-00",
+  "title": "Mutant League Football",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993-06-25",
+  "developer": "Mutant Productions",
+  "publisher": [
+    {
+      "name": "Electronic Arts",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Electronic Arts Victor",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        },
+        {
+          "score": 88
+        },
+        {
+          "score": 88
+        },
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    }
+  ],
+  "overview": "\"The Glory Goes to the Gory!\"\n\nAnything can happen when the most awesome mutants battle to prove who rules the galactic gridiron.\n\nCool Mutant Features:\n- 16 vicious teams of aliens, robots, trolls, skeletons and super-humans.\n- Set the \"Death Index\" from Rough all the way up to Annihilation.\n- Call wild plays or nasty audibles - when the QB throws a bomb, it's the real thing!\n- Watch instant replays to see where the body parts land.\n- Throw T-N-T at the halftime marching band."
+}

@@ -1,0 +1,121 @@
+{
+  "serial": "00001309-00",
+  "title": "Fatal Labyrinth",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Japan",
+    "Europe"
+  ],
+  "languages": [
+    "English",
+    "Japanese"
+  ],
+  "release_date": "1991",
+  "developer": "Sega R&D 9",
+  "publisher": [
+    {
+      "name": "Sega of America",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Sega Enterprises",
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Sega Pro",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 51
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 55
+        }
+      ]
+    }
+  ],
+  "overview": "Dragonia has arisen! Darkness will consume the world unless the Holy Goblet is taken from the Dragon's vile talons. You are Trykaar, a brave swordsman chosen by the villagers to rescue them from eternal doom.\n\nBravely enter Dragonia Castle. Uncover a vast array of weapons and magic, with their uses revealed as you journey upward through ever-changing mazes. But be forewarned; there are no maps to aid you since you'll never see the Castle the same way twice. You're on your own.\n\nWhether you are new to dungeon travel or a veteran of many miles, Fatal Labyrinth holds surprises and high adventure that will keep your sword flashing headlong into the clutches of the Dragon's minions."
+}

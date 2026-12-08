@@ -1,0 +1,100 @@
+{
+  "serial": "T-103016-00",
+  "title": "Fatal Fury",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "Gai Brain",
+  "publisher": [
+    {
+      "name": "Takara",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 89
+        },
+        {
+          "score": 88
+        },
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    }
+  ],
+  "overview": "Are You Tough Enough for the Ultimate Fighting Challenge?\n\nOnly the toughest and meanest will survive the King of Fighters Tournament. Battle through South Town as day turns to night. Use your street-fighting skills to beat your opponents. These fighters are tough - some can change shape, and even toss tornadoes or bolts of flame at you. And one can even magically change shape to increase the challenge.\n\nStrike hard until all have been defeated. For only through deadly combat can you be crowned the King of Fighters.\n\n- Huge characters, realistic animation and heart-pounding sound effects\n- Choose from among 9 fighters with dozens of special moves\n- Battle through 6 locations, including pouring rain and more\n- Championship or street fight modes\n- Play against the computer or tackle another player in head-to-head combat"
+}

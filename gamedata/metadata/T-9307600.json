@@ -1,0 +1,98 @@
+{
+  "serial": "T-9307600",
+  "title": "Sensible Soccer",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Japan",
+    "Europe"
+  ],
+  "languages": [
+    "English",
+    "French",
+    "German",
+    "Italian"
+  ],
+  "release_date": "1993",
+  "developer": "Sensible Software",
+  "publisher": [
+    {
+      "name": "Renegade Software",
+      "regions": [
+        "USA",
+        "Japan",
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    }
+  ],
+  "overview": "Take charge of your favourite club or national team from all over Europe in a whole host of different cup and league competitions. With all the atmosphere of European Soccer at its highest level, you (and your friends) can take a squad of 15 players on to cup glory! There's no other football game quite like it!"
+}

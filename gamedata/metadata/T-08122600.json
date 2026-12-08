@@ -1,0 +1,90 @@
+{
+  "serial": "T-08122600",
+  "title": "RoboCop 3",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "Eden Entertainment Software",
+  "publisher": [
+    {
+      "name": "Flying Edge",
+      "regions": [
+        "USA",
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 52
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 54
+        }
+      ]
+    }
+  ],
+  "overview": "You're half-man, half-machine... and all cop! But, when OCP starts throwing innocent people out of their homes, it's time to join the renegades! Win back the streets with new laser-gun, flame-thrower, and missile-launcher multi-weapon attachments. Strap on a jet-pack for rapid airborne assault! Defeat corrupt Rehab cops, giant ED-209s, and OCP's latest techno-warrior... Otomo!\n\nIt's the real RoboCop on your Genesis for the first time ever! Bring him home to clean up your neighborhood!"
+}

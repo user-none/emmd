@@ -1,0 +1,58 @@
+{
+  "serial": "MK-1131-00",
+  "title": "Phelios",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1991-12-19",
+  "developer": "Namco",
+  "publisher": [
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 56
+        }
+      ]
+    }
+  ],
+  "overview": "Artemis, the goddess of the moon, has been kidnapped by the evil ruler of the darkness known as Typhon. Apollo must traverse seven treacherous areas in order to rescue his love!"
+}

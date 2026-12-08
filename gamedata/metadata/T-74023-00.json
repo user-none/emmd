@@ -1,0 +1,80 @@
+{
+  "serial": "T-74023-00",
+  "title": "Double Dragon II: The Revenge",
+  "native_title": "ダブルドラゴンII ザ・リベンジ",
+  "category": "Games",
+  "regions": [
+    "Japan"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1991-12-20",
+  "developer": "Quest",
+  "publisher": [
+    {
+      "name": "PALSOFT",
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "Japan",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 30
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Japan",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 29
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.0867
+        }
+      ]
+    }
+  ],
+  "overview": "The roaring secret arts of Sosetsuken! 2-player simultaneous play!\n\nうなる双截拳奥義！２人同時プレイ可能！"
+}

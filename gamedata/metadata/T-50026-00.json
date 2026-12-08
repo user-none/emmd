@@ -1,0 +1,79 @@
+{
+  "serial": "T-50026-00",
+  "title": "Populous",
+  "native_title": "ポピュラス",
+  "category": "Games",
+  "regions": [
+    "Japan",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "barcodes": [
+    "5 015839 097003"
+  ],
+  "release_date": "1990",
+  "developer": "Bullfrog Productions",
+  "publisher": [
+    {
+      "name": "Sega Enterprises",
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "name": "Electronic Arts",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.0024
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    }
+  ],
+  "overview": "- Now's your chance to play God!\n- Create the world in a week and destroy it in a heartbeat\n- Conquer 500 hostile worlds\n- Unleash floods, volcanoes, swamps & earthquakes"
+}

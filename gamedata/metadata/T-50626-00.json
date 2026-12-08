@@ -1,0 +1,93 @@
+{
+  "serial": "T-50626-00",
+  "title": "General Chaos",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "Game Refuge",
+  "publisher": [
+    {
+      "name": "Electronic Arts",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Electronic Arts Victor",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Action",
+    "Strategy"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    }
+  ],
+  "overview": "Colossal Destruction and Mayhem\n\nCommand the armies of General Chaos against General Havoc's troops in this multi-player action game of brute strength and awesome firepower.\n\n- 1-4 player head-to-head and cooperative play\n- Over 50 different battlefields\n- 4 squads to choose from: the Assault Team, the Commandos, the Demolition Squad and the Brute Force Troop\n- Brutal hand-to-hand combat\n- 5 unique weapon types: flame throwers, machine guns, bazookas, grenades, and dynamite"
+}

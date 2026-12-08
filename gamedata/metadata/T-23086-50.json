@@ -1,0 +1,59 @@
+{
+  "serial": "T-23086-50",
+  "title": "Kick Off 3: European Challenge",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English",
+    "French",
+    "German",
+    "Spanish",
+    "Italian"
+  ],
+  "release_date": "1994-11-26",
+  "developer": "Anco Games",
+  "publisher": [
+    {
+      "name": "VIC Tokai Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 44
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    }
+  ],
+  "overview": "Superb \"Game Play\" with instant playability.\n\n100 European and 24 International teams, each with a different style and strength based on the quality of 9 types of key players like playmakers, wingers, liberos etc. A soccer game unlike any other you have ever played."
+}

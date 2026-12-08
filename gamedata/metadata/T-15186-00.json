@@ -1,0 +1,107 @@
+{
+  "serial": "T-15186-00",
+  "title": "The Death and Return of Superman",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1995",
+  "developer": "Blizzard Entertainment",
+  "publisher": [
+    {
+      "name": "Sunsoft",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Acclaim Entertainment",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 49
+        }
+      ]
+    }
+  ],
+  "overview": "- Brace yourself for a hard-hitting fight to the finish that lets you relive the classic DC comic book series!\n- As Superman, fight for your life against mighty Doomsday, the vile distributor of death and destruction!\n- Then, control the destiny of the four Supermen - each claiming to be the one true Superman!\n- Explode through 10 levels of super-powered battles and fly at furious speeds - until only the real Superman is left standing!"
+}

@@ -1,0 +1,42 @@
+{
+  "serial": "00004027-00",
+  "title": "Cyberball",
+  "native_title": "サイバーボール",
+  "category": "Games",
+  "regions": [
+    "Japan"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1990-07-28",
+  "developer": "Sega R&D 2",
+  "publisher": [
+    {
+      "name": "Sega Enterprises",
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Mega Modem"
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5373
+        }
+      ]
+    }
+  ],
+  "overview": "The football game of the near future. Kick off!\n\n近未来のフットボールゲーム。キックオフ！"
+}

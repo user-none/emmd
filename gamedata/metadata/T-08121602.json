@@ -1,0 +1,80 @@
+{
+  "serial": "T-08121602",
+  "title": "The Simpsons: Bart's Nightmare",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "Sculptured Software",
+  "publisher": [
+    {
+      "name": "Flying Edge",
+      "regions": [
+        "USA",
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 39
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    }
+  ],
+  "overview": "I can hear you saying: \"Bart Simpson lost his homework? Suuure. What's his lame excuse this time?\"\n\nHey, I swear, I fell asleep!\n\nWhat a nightmare. Eight levels, each one scarier than the last, with villains like Homer Kong, Momthra, and Barney Gumble riding a pink elephant. I have to collect a page on each level, before I wake up and blow the whole assignment!\n\nYou're my only hope, man."
+}

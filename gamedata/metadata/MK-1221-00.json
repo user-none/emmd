@@ -1,0 +1,105 @@
+{
+  "serial": "MK-1221-00",
+  "title": "NBA Action '94",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1994",
+  "developer": "Malibu Interactive",
+  "publisher": [
+    {
+      "name": "Sega of America",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 5,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 33
+        }
+      ]
+    }
+  ],
+  "overview": "NBA Action at Its Finest!\n\nThe Most Complete NBA Game With 300 Players, All 27 Teams & Special Hall of Fame Option... Hosted by Marv Albert!\n\nRealistic Features\n- Fast-paced 5-on-5 Action!\n- Select a 20/40/82 Game Season\n- 1993-94 NBA Rosters including Ewing, Malone, Kemp, Pippen & more!\n- Battery Backup Saves Standings & Stats for a Full Season\n\nGreat NBA Gameplay\n- \"Speed Bursts\"\n- Substitutions\n- 14 Different Styles of Rim-Rattling Jams!\n- Adjustable Defensive Intensity for Each Player\n- Run Patterned Offensive Plays - Set Screens, Clear-out\n\nSpecial Hall of Fame Teams\n\nSelect from 3 teams of All-Time Greats Including Rick Barry, Bill Walton, Jerry West, \"Hondo\" Havlicek, \"Pistol Pete\" Maravich, Willis Reed, Walt Frazier, Bob Cousy & more!"
+}

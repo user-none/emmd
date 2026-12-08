@@ -1,0 +1,78 @@
+{
+  "serial": "ACLD002-03",
+  "title": "Star Control",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1991",
+  "developer": "Toys for Bob",
+  "publisher": [
+    {
+      "name": "Ballistic",
+      "regions": [
+        "USA",
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Action",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "overview": "Experience Killer Combat in the 27th Century!\n\nYou are the ultimate starship warrior, fighting the most epic space struggle since Star Wars. You must join forces with the Alliance of Free Stars to defend the galaxy against the conquesting armies of the ruthless Ur-Quan Hierarchy. The fate of all humanity is in your hands.\n\n- Furious space combat plus engaging 3-D strategy\n- Engage in 15 explosive space-battle scenarios\n- Play to 5 mega-bits of interstellar sound effects and music."
+}

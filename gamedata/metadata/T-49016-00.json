@@ -1,0 +1,105 @@
+{
+  "serial": "T-49016-00",
+  "title": "Whip Rush",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1990",
+  "developer": "VIC Tokai",
+  "publisher": [
+    {
+      "name": "Renovation Products",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 48
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    }
+  ],
+  "overview": "It is the 22nd century, and mankind has drained every planet in the solar system of its natural resources. A team of three Alpha-type robot spaceships was sent to the nearest neighboring systems to seek out new sources, mine them, and send the scarce materials back to Earth.\n\nOne day, while the team was investigating the planet called Voltegeus, it suddenly ceased to transmit and could not be contacted. Many years passed without a sign, and the ships were given up for lost. Then, Earth Defense Headquarters received word from Pluto Base of a huge unidentified object approaching our system. An infra-scan probe revealed the three Alpha ships at its core. In the hands of a hostile alien intelligence, the ships had been transformed into a gigantic, heavily-armed, flying fortress - bent on destroying Earth!\n\nThe defenses of Earth have all failed to halt the juggernaut of destruction, and it now threatens to obliterate the planet. In a final desperate bid for survival, all resources have been expended to create one mighty jet fighter: Whip Rush. You must pilot Whip Rush on a noble mission to deliver mankind from certain doom!"
+}

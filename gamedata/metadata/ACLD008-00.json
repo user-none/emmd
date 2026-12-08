@@ -1,0 +1,113 @@
+{
+  "serial": "ACLD008-00",
+  "title": "Test Drive II: The Duel",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1992",
+  "developer": "Distinctive Software",
+  "publisher": [
+    {
+      "name": "Ballistic",
+      "regions": [
+        "USA",
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.25
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 57
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    }
+  ],
+  "overview": "The #1 Racing Game Featuring the World's Fastest Cars!\n\n- Race head-to-head against the computer or the clock.\n- Blast through tight tunnels, bone-dry deserts, up twisting mountains. Streak past cops and scenic cities.\n- Drive the Ferrari F40 - a twin turbo V8 with 478 horses ready to roar.\n- Drive the Porsche 959 - the legendary road rocket that'll do 0-60 mph in 3.6 seconds.\n- Drive the Lamborghini Diablo - an eye-popping exotic with a top speed of 202 mph.\n- Ballistic Power-RAM lets you save your high scores, fastest times - then erase all with a single command!\n- Powershift with a stick or choose the automatic transmission."
+}

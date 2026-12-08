@@ -1,0 +1,39 @@
+{
+  "serial": "00001051-0",
+  "title": "Sonic The Hedgehog 2 (Beta) (1992-09-24)",
+  "category": "Prototypes",
+  "regions": [
+    "USA",
+    "Japan",
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "developer": "Sonic Team",
+  "publisher": [
+    {
+      "name": "Sega of America",
+      "regions": [
+        "USA"
+      ]
+    },
+    {
+      "name": "Sega Enterprises",
+      "regions": [
+        "Japan"
+      ]
+    },
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true
+}

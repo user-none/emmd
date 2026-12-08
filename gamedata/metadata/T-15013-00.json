@@ -1,0 +1,72 @@
+{
+  "serial": "T-15013-00",
+  "title": "Tel-Tel Stadium",
+  "native_title": "ＴＥＬ・ＴＥＬスタジアム",
+  "category": "Games",
+  "regions": [
+    "Japan"
+  ],
+  "languages": [
+    "Japanese"
+  ],
+  "release_date": "1990-10-21",
+  "developer": "Sunsoft",
+  "publisher": [
+    {
+      "name": "Sunsoft",
+      "regions": [
+        "Japan"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Mega Modem"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Sega Pro",
+      "region": "Japan",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "Japan",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.8451
+        }
+      ]
+    }
+  ],
+  "overview": "A baseball simulation where your strategy decides the game!!\n\nCan you become a great manager...?\n\n君の作戦が勝負をキメる野球シミュレーション!!\n\nキミは、名監督になれるか…？"
+}

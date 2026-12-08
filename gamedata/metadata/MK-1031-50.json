@@ -1,0 +1,40 @@
+{
+  "serial": "MK-1031-50",
+  "title": "Captain America and the Avengers",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "Data East",
+  "publisher": [
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Beat 'em Up",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 37
+        }
+      ]
+    }
+  ],
+  "overview": "Listen up, Avengers, this is Captain America speaking! Red Skull is using the world's most powerful villains to terrorize the earth! And what's more, this is just a diversion to stall us while he finishes building a giant laser cannon on the moon! Iron Man, Hawk, Vision... it's up to us to stop him!"
+}

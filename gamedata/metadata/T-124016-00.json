@@ -1,0 +1,120 @@
+{
+  "serial": "T-124016-00",
+  "title": "Soldiers of Fortune",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1993",
+  "developer": "The Bitmap Brothers",
+  "publisher": [
+    {
+      "name": "Spectrum HoloByte",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        },
+        {
+          "score": 80
+        },
+        {
+          "score": 85
+        },
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "USA",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "USA",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    }
+  ],
+  "overview": "High Risk. High Pay. Deadly Play.\n\nIt's eight miles of bubbling mud pits to the compound. Once inside, you're up against the deadly Chaos Engine. It has the power to create any kind of trap, any type of monster. If you can make it back, you'll never need to work again.\n\nGoing solo would be lethal. Who to take? The Thug and his sawed-off? That Mercenary with the Gatling gun? Be sure to take the right cover man 'cause this could either be your last day of work or your last day of life.\n\n- 16 megs of screamin' shoot-'em-all action for one or two players\n- Build your elite fighting team from six heavy hitters with custom arsenals\n- Labyrinths full of secret rooms, nightmarish monsters and traps spawned by the Chaos Engine\n- Hard-rocking soundtrack with digitized speech"
+}

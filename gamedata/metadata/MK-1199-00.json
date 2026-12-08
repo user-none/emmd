@@ -1,0 +1,32 @@
+{
+  "serial": "MK-1199-00",
+  "title": "Classic Collection",
+  "category": "Games",
+  "regions": [
+    "Europe"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1996",
+  "publisher": [
+    {
+      "name": "Sega Europe",
+      "regions": [
+        "Europe"
+      ]
+    }
+  ],
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "overview": "Classic Collection is a compilation of four Mega Drive games on one cartridge:\n\n- Alex Kidd in the Enchanted Castle\n- Altered Beast\n- Flicky\n- Gunstar Heroes\n\nUp to two players are supported."
+}

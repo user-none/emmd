@@ -1,0 +1,100 @@
+{
+  "serial": "T-50936-00",
+  "title": "NBA Live 95",
+  "category": "Games",
+  "regions": [
+    "USA",
+    "Europe",
+    "Korea"
+  ],
+  "languages": [
+    "English",
+    "Korean"
+  ],
+  "release_date": "1994-10-28",
+  "developer": "Hitmen Productions",
+  "publisher": [
+    {
+      "name": "Electronic Arts",
+      "regions": [
+        "USA",
+        "Europe",
+        "Korea"
+      ]
+    }
+  ],
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "Europe",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "overview": "All New, Fast & Awesome\n\nNBA Live '95 is totally new. EA Sports brings you the best basketball game to date. It combines fast action-packed gameplay with all the strategy and realism of 5-on-5 basketball.\n\nAll New Features\n- New 30 degree perspective opens up the court like never before\n- New live TV-style presentation brings a new gaming experience\n- Cool new passing on the run and turbo features equal real fast breaks\n- Fresh dunks, alley oops and passing animations that you control\n- New slow motion dunk feature allows you to relish the big plays\n- 46 offensive plays & 4 defensive sets\n- 16 megs of intense gameplay\n- Accurate player & user stats are saved via battery backup\n- Fresh jammin' music gets you hyped to play\n- All 27 '94-'95 NBA teams plus 2 NBA All-Star and 4 custom teams\n- '94-'95 NBA schedule - Play a full or reduced season, playoffs, even trade players\n- Control the match-ups on D, do you Double Team Ewing?\n- 4 Way Play support - Any combination of 4 players equals hard core competition"
+}

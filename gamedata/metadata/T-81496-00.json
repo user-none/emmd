@@ -1,0 +1,62 @@
+{
+  "serial": "T-81496-00",
+  "title": "Dragon: The Bruce Lee Story",
+  "category": "Games",
+  "regions": [
+    "USA"
+  ],
+  "languages": [
+    "English"
+  ],
+  "release_date": "1995",
+  "developer": "Acclaim Entertainment",
+  "publisher": [
+    {
+      "name": "Acclaim Entertainment",
+      "regions": [
+        "USA"
+      ]
+    }
+  ],
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 3,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "USA",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    }
+  ],
+  "overview": "Martial arts action is defined by only one man: Bruce Lee! Now enter the world of Dragon for the ultimate martial arts showdown... authentic, fierce, brutal. It's a jeet kune do fight to the finish with multiple combat modes, deadly weapons and chain-wielding villains. In the end, you must face The Phantom... in a mystical battle for your very soul!"
+}
