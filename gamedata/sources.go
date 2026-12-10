@@ -15,6 +15,10 @@ import (
 // <product number>.json file per title.
 const metadataDir = "metadata"
 
+// cheatsDir is the directory in Cheats holding one <product number>.json
+// file per title.
+const cheatsDir = "cheats"
+
 // MetadataSource supplies the embedded game metadata to the desktop UI.
 type MetadataSource struct{}
 
@@ -50,4 +54,21 @@ func (s MetadataSource) AllGameMetadata() map[string]content.GameMetadata {
 		}
 	}
 	return all
+}
+
+// CheatsSource supplies the embedded cheats to the desktop UI.
+type CheatsSource struct{}
+
+// GameCheats decodes the embedded entry named by the product number,
+// returning false when there is no entry or it cannot be decoded.
+func (CheatsSource) GameCheats(serial string) (content.GameCheats, bool) {
+	data, err := fs.ReadFile(Cheats, cheatsDir+"/"+serial+".json")
+	if err != nil {
+		return content.GameCheats{}, false
+	}
+	var c content.GameCheats
+	if err := json.Unmarshal(data, &c); err != nil {
+		return content.GameCheats{}, false
+	}
+	return c, true
 }

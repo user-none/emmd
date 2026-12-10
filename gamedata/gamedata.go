@@ -12,3 +12,10 @@ import "embed"
 //
 //go:embed metadata/*.json
 var Metadata embed.FS
+
+// Cheats holds one JSON file per title under cheats/, named by product
+// number like the metadata, with the title's Game Genie and Pro Action
+// Replay cheats.
+//
+//go:embed cheats/*.json
+var Cheats embed.FS

@@ -12,9 +12,15 @@ import (
 // metadataFiles returns the product numbers of the embedded metadata files
 func metadataFiles(t *testing.T) []string {
 	t.Helper()
-	entries, err := fs.ReadDir(Metadata, metadataDir)
+	return embeddedFiles(t, Metadata, metadataDir)
+}
+
+// embeddedFiles returns the product numbers of the JSON files in dir of fsys
+func embeddedFiles(t *testing.T, fsys fs.FS, dir string) []string {
+	t.Helper()
+	entries, err := fs.ReadDir(fsys, dir)
 	if err != nil {
-		t.Fatalf("read embedded metadata: %v", err)
+		t.Fatalf("read embedded %s: %v", dir, err)
 	}
 	var serials []string
 	for _, e := range entries {
@@ -64,6 +70,36 @@ func TestAllGameMetadata(t *testing.T) {
 	for _, serial := range serials {
 		if m, ok := all[serial]; !ok || m.Serial != serial {
 			t.Errorf("%s: missing or wrong entry", serial)
+		}
+	}
+}
+
+func TestGameCheats_EveryFileDecodes(t *testing.T) {
+	serials := embeddedFiles(t, Cheats, cheatsDir)
+	if len(serials) == 0 {
+		t.Fatal("no embedded cheat files")
+	}
+	var src CheatsSource
+	for _, serial := range serials {
+		c, ok := src.GameCheats(serial)
+		if !ok {
+			t.Errorf("%s: does not decode", serial)
+			continue
+		}
+		if c.Serial != serial {
+			t.Errorf("%s: serial field is %q", serial, c.Serial)
+		}
+		if len(c.Cheats) == 0 {
+			t.Errorf("%s: no cheats", serial)
+		}
+	}
+}
+
+func TestGameCheats_Unknown(t *testing.T) {
+	var src CheatsSource
+	for _, serial := range []string{"", "NOT-A-SERIAL", "../cheats/MK-1079-00"} {
+		if _, ok := src.GameCheats(serial); ok {
+			t.Errorf("GameCheats(%q) found an entry", serial)
 		}
 	}
 }

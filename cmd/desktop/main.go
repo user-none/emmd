@@ -44,6 +44,7 @@ func main() {
 		DataDirName:                "emmd",
 		Icon:                       icon,
 		RetroAchievementsConsoleID: 1,
+		CheatFormat:                "mega drive",
 		// Release builds have the update signing keys stamped in; other
 		// builds have none and the update system stays off
 		Update: &desktop.UpdateConfig{
@@ -53,6 +54,7 @@ func main() {
 			Keys:           splitKeys(updateKeys),
 		},
 		Metadata: gamedata.MetadataSource{},
+		Cheats:   gamedata.CheatsSource{},
 	}
 
 	if err := desktop.Run(factory, emu); err != nil {
