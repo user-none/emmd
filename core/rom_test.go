@@ -260,3 +260,56 @@ func TestProductNumber_InvalidBytes(t *testing.T) {
 		}
 	}
 }
+
+// checksumROM returns a ROM of size bytes with the given header ROM end
+// address and words 0x0102, 0x0304 at $200
+func checksumROM(size int, end uint32) []byte {
+	rom := make([]byte, size)
+	binary.BigEndian.PutUint32(rom[0x1A4:0x1A8], end)
+	copy(rom[0x200:], []byte{0x01, 0x02, 0x03, 0x04})
+	return rom
+}
+
+func TestFixChecksum(t *testing.T) {
+	rom := checksumROM(0x400, 0x3FF)
+	fixChecksum(rom)
+	if got := binary.BigEndian.Uint16(rom[0x18E:0x190]); got != 0x0406 {
+		t.Errorf("checksum = %04X, want 0406", got)
+	}
+}
+
+func TestFixChecksum_StopsAtHeaderEnd(t *testing.T) {
+	rom := checksumROM(0x400, 0x201)
+	rom[0x300] = 0xFF
+	fixChecksum(rom)
+	if got := binary.BigEndian.Uint16(rom[0x18E:0x190]); got != 0x0102 {
+		t.Errorf("checksum = %04X, want 0102 (only $200-$201)", got)
+	}
+}
+
+func TestFixChecksum_OddEnd(t *testing.T) {
+	rom := checksumROM(0x400, 0x202)
+	fixChecksum(rom)
+	if got := binary.BigEndian.Uint16(rom[0x18E:0x190]); got != 0x0402 {
+		t.Errorf("checksum = %04X, want 0402 (0102 + 0300)", got)
+	}
+}
+
+func TestFixChecksum_HeaderEndPastData(t *testing.T) {
+	rom := checksumROM(0x204, 0xFFFFFFFF)
+	fixChecksum(rom)
+	if got := binary.BigEndian.Uint16(rom[0x18E:0x190]); got != 0x0406 {
+		t.Errorf("checksum = %04X, want 0406", got)
+	}
+}
+
+func TestFixChecksum_NotChanged(t *testing.T) {
+	rom := checksumROM(0x400, 0x1FF)
+	rom[0x18E], rom[0x18F] = 0xAB, 0xCD
+	fixChecksum(rom)
+	if rom[0x18E] != 0xAB || rom[0x18F] != 0xCD {
+		t.Errorf("header end before $200: checksum changed to %02X%02X", rom[0x18E], rom[0x18F])
+	}
+	short := make([]byte, 0x1FF)
+	fixChecksum(short)
+}

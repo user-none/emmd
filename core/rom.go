@@ -117,3 +117,38 @@ func ValidateChecksum(rom []byte) error {
 	}
 	return nil
 }
+
+// Header fields used by the checksum fix.
+const (
+	checksumStart  = 0x200 // first byte the checksum covers
+	checksumOffset = 0x18E // header checksum word
+	romEndOffset   = 0x1A4 // header ROM end address (inclusive)
+)
+
+// fixChecksum recomputes the header checksum of a ROM that was changed
+// after loading and stores it at $18E, so a game that checks its ROM
+// against the header at boot accepts the changes. The sum covers the
+// big-endian words from $200 through the header's ROM end address, or the
+// end of the data when that comes first; an odd trailing byte counts as a
+// high byte. Nothing is changed when the ROM is shorter than $200 or the
+// header's end address is before $200.
+func fixChecksum(rom []byte) {
+	if len(rom) < checksumStart {
+		return
+	}
+	end := uint64(binary.BigEndian.Uint32(rom[romEndOffset:romEndOffset+4])) + 1
+	if end <= checksumStart {
+		return
+	}
+	end = min(end, uint64(len(rom)))
+
+	var sum uint16
+	data := rom[checksumStart:end]
+	for i := 0; i+1 < len(data); i += 2 {
+		sum += binary.BigEndian.Uint16(data[i : i+2])
+	}
+	if len(data)%2 != 0 {
+		sum += uint16(data[len(data)-1]) << 8
+	}
+	binary.BigEndian.PutUint16(rom[checksumOffset:checksumOffset+2], sum)
+}

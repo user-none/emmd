@@ -42,6 +42,10 @@ type Emulator struct {
 	// Pre-allocated audio buffer for external consumption
 	audioBuffer []int16
 
+	// romModified is set when WriteROM changes the ROM before Start, which
+	// then fixes the header checksum
+	romModified bool
+
 	// Low-pass filter state (Model 1 RC filter, persists across frames)
 	filterPrevL float64
 	filterPrevR float64
@@ -100,6 +104,7 @@ func (e *Emulator) SetRom(rom []byte) {
 	e.scanlines = timing.Scanlines
 	e.audioBuffer = make([]int16, 0, 2048)
 	e.gameID, _ = ProductNumber(rom)
+	e.romModified = false
 }
 
 // SetDisc is a no-op; the Mega Drive is cartridge-based.
@@ -287,8 +292,18 @@ func (e *Emulator) SetSRAM(data []byte) {
 // Close releases any resources held by the emulator.
 func (e *Emulator) Close() {}
 
-// Start finalizes emulator state after all options are applied.
-func (e *Emulator) Start() {}
+// Start finalizes emulator state after all options are applied. When the
+// ROM was changed between SetRom and Start, its header checksum is fixed so
+// games that check it at boot run. The 68000 is then reset again so it
+// reads the reset vectors after the ROM writes.
+func (e *Emulator) Start() {
+	if e.bus != nil && e.romModified {
+		fixChecksum(e.bus.rom)
+	}
+	if e.m68k != nil {
+		e.m68k.Reset()
+	}
+}
 
 // SetOption applies a core option change identified by key.
 func (e *Emulator) SetOption(key string, value string) {

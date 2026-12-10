@@ -53,6 +53,16 @@ func (e *Emulator) flatByte(off uint32) *byte {
 	return nil
 }
 
+// romByte returns the byte backing a cartridge ROM bus address, or nil
+// when the address is past the end of the loaded ROM. Without a mapper a
+// ROM bus address is the offset in the ROM image.
+func (e *Emulator) romByte(addr uint32) *byte {
+	if addr < uint32(len(e.bus.rom)) {
+		return &e.bus.rom[addr]
+	}
+	return nil
+}
+
 // copyMemory copies between buf and the bytes at consecutive addresses
 // starting at addr, stopping at the first unmapped address or on address
 // wraparound. It returns the number of bytes copied.
@@ -108,4 +118,22 @@ func (e *Emulator) ReadMemoryFlat(off uint32, buf []byte) uint32 {
 // number of bytes written.
 func (e *Emulator) WriteMemoryFlat(off uint32, data []byte) uint32 {
 	return e.copyMemory(off, data, e.flatByte, true)
+}
+
+// ReadROM reads from a cartridge ROM bus address into buf and returns the
+// number of bytes read.
+func (e *Emulator) ReadROM(addr uint32, buf []byte) uint32 {
+	return e.copyMemory(addr, buf, e.romByte, false)
+}
+
+// WriteROM writes data to a cartridge ROM bus address and returns the
+// number of bytes written. The change lasts until the game is closed and
+// is not part of save states. A write marks the ROM modified, so Start
+// fixes the header checksum.
+func (e *Emulator) WriteROM(addr uint32, data []byte) uint32 {
+	n := e.copyMemory(addr, data, e.romByte, true)
+	if n > 0 {
+		e.romModified = true
+	}
+	return n
 }

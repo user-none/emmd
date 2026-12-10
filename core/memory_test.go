@@ -228,3 +228,146 @@ func TestWriteMemoryFlat(t *testing.T) {
 		t.Errorf("WriteMemoryFlat past cart RAM returned %d, want 0", n)
 	}
 }
+
+func TestReadROM(t *testing.T) {
+	e := &Emulator{bus: makeTestBus()}
+	buf := make([]byte, 4)
+	if n := e.ReadROM(0x000000, buf); n != 4 {
+		t.Fatalf("ReadROM returned %d, want 4", n)
+	}
+	if buf[0] != 0x00 || buf[1] != 0xFF || buf[2] != 0x00 || buf[3] != 0x00 {
+		t.Errorf("ReadROM got % X, want 00 FF 00 00", buf)
+	}
+}
+
+func TestWriteROM_InRange(t *testing.T) {
+	e := &Emulator{bus: makeTestBus()}
+	if n := e.WriteROM(0x000200, []byte{0x60, 0x02}); n != 2 {
+		t.Fatalf("WriteROM returned %d, want 2", n)
+	}
+	buf := make([]byte, 2)
+	if n := e.ReadROM(0x000200, buf); n != 2 || buf[0] != 0x60 || buf[1] != 0x02 {
+		t.Errorf("ReadROM after WriteROM = %d, % X; want 2, 60 02", n, buf)
+	}
+}
+
+func TestWriteROM_SeenByCPUBus(t *testing.T) {
+	e := &Emulator{bus: makeTestBus()}
+	e.WriteROM(0x000200, []byte{0x4E, 0x75})
+	if got := e.bus.Read16(0x000200); got != 0x4E75 {
+		t.Errorf("bus Read16(0x200) = %04X, want 4E75", got)
+	}
+}
+
+func TestWriteROM_PartialAtEnd(t *testing.T) {
+	e := &Emulator{bus: makeTestBus()}
+	end := uint32(len(e.bus.rom))
+	if n := e.WriteROM(end-1, []byte{0xAA, 0xBB}); n != 1 {
+		t.Errorf("WriteROM at the last byte returned %d, want 1", n)
+	}
+	if e.bus.rom[end-1] != 0xAA {
+		t.Errorf("last ROM byte = %02X, want AA", e.bus.rom[end-1])
+	}
+	if n := e.ReadROM(end-1, make([]byte, 2)); n != 1 {
+		t.Errorf("ReadROM at the last byte returned %d, want 1", n)
+	}
+}
+
+func TestWriteROM_PastEnd(t *testing.T) {
+	e := &Emulator{bus: makeTestBus()}
+	romLen := len(e.bus.rom)
+	if n := e.WriteROM(uint32(romLen), []byte{0xAA}); n != 0 {
+		t.Errorf("WriteROM past the end returned %d, want 0", n)
+	}
+	if n := e.WriteROM(0xFF0000, []byte{0xAA}); n != 0 {
+		t.Errorf("WriteROM to a RAM address returned %d, want 0", n)
+	}
+	if len(e.bus.rom) != romLen {
+		t.Errorf("ROM length changed to %d, want %d", len(e.bus.rom), romLen)
+	}
+}
+
+func TestWriteROM_Wraparound(t *testing.T) {
+	e := &Emulator{bus: makeTestBus()}
+	if n := e.WriteROM(0xFFFFFFFF, []byte{0xAA, 0xBB}); n != 0 {
+		t.Errorf("WriteROM at 0xFFFFFFFF returned %d, want 0", n)
+	}
+	if e.bus.rom[0] != 0x00 {
+		t.Errorf("ROM byte 0 = %02X after wraparound write, want 00", e.bus.rom[0])
+	}
+}
+
+func TestROM_BeforeSetRom(t *testing.T) {
+	e := &Emulator{}
+	if n := e.ReadROM(0, make([]byte, 2)); n != 0 {
+		t.Errorf("ReadROM before SetRom returned %d, want 0", n)
+	}
+	if n := e.WriteROM(0, []byte{1, 2}); n != 0 {
+		t.Errorf("WriteROM before SetRom returned %d, want 0", n)
+	}
+}
+
+func TestStart_UsesPatchedResetVector(t *testing.T) {
+	rom := make([]byte, 0x400)
+	rom[1] = 0xFF
+	rom[6] = 0x02
+	e := NewEmulator()
+	e.SetRom(rom)
+	if pc := e.m68k.Registers().PC; pc != 0x000200 {
+		t.Fatalf("PC after SetRom = %06X, want 000200", pc)
+	}
+	if n := e.WriteROM(0x000004, []byte{0x00, 0x00, 0x03, 0x00}); n != 4 {
+		t.Fatalf("WriteROM returned %d, want 4", n)
+	}
+	e.Start()
+	if pc := e.m68k.Registers().PC; pc != 0x000300 {
+		t.Errorf("PC after Start = %06X, want 000300", pc)
+	}
+}
+
+func TestStart_BeforeSetRom(t *testing.T) {
+	e := NewEmulator()
+	e.Start()
+}
+
+func TestStart_FixesChecksumAfterROMWrite(t *testing.T) {
+	rom := checksumROM(0x400, 0x3FF)
+	rom[1] = 0xFF
+	rom[6] = 0x02
+	rom[0x18E], rom[0x18F] = 0x04, 0x06
+
+	e := NewEmulator()
+	e.SetRom(rom)
+	e.WriteROM(0x200, []byte{0x10, 0x00})
+	e.Start()
+	if got := e.bus.Read16(0x18E); got != 0x1304 {
+		t.Errorf("checksum after Start = %04X, want 1304", got)
+	}
+}
+
+func TestSetRom_ClearsROMModified(t *testing.T) {
+	e := NewEmulator()
+	e.SetRom(checksumROM(0x400, 0x3FF))
+	e.WriteROM(0x200, []byte{0x10, 0x00})
+
+	rom := checksumROM(0x400, 0x3FF)
+	rom[0x18E], rom[0x18F] = 0xAB, 0xCD
+	e.SetRom(rom)
+	e.Start()
+	if got := e.bus.Read16(0x18E); got != 0xABCD {
+		t.Errorf("checksum after Start = %04X, want ABCD unchanged for a new ROM", got)
+	}
+}
+
+func TestStart_KeepsChecksumWithoutROMWrite(t *testing.T) {
+	rom := checksumROM(0x400, 0x3FF)
+	rom[0x18E], rom[0x18F] = 0xAB, 0xCD
+
+	e := NewEmulator()
+	e.SetRom(rom)
+	e.WriteROM(0x400, []byte{0x10})
+	e.Start()
+	if got := e.bus.Read16(0x18E); got != 0xABCD {
+		t.Errorf("checksum after Start = %04X, want ABCD unchanged", got)
+	}
+}

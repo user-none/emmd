@@ -89,6 +89,9 @@ func TestCreateEmulatorInterfaces(t *testing.T) {
 	if _, ok := emu.(coreif.BatterySaver); !ok {
 		t.Error("emulator does not implement coreif.BatterySaver")
 	}
+	if _, ok := emu.(coreif.GameROM); !ok {
+		t.Error("emulator does not implement coreif.GameROM")
+	}
 }
 
 func TestCartridgeInfo(t *testing.T) {
