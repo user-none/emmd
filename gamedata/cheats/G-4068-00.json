@@ -1,0 +1,41 @@
+{
+  "serial": "G-4068-00",
+  "master_code": "CTEA-AA2T",
+  "cheats": [
+    {
+      "name": "Enabled Cheat Code Map In Options",
+      "code": "FFFD2B:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "D65A-AABR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "D63A-AAEC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Magic",
+      "code": "FFFD45:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "A22A-AN7G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump In Mid Air (Multi-Jumps)",
+      "code": "AA5A-AAFR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Map/Level Select is always available in the Option menu",
+      "code": "A47A-AABN",
+      "format": "game_genie"
+    }
+  ]
+}

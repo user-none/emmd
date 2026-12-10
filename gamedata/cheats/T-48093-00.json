@@ -1,0 +1,30 @@
+{
+  "serial": "T-48093-00",
+  "cheats": [
+    {
+      "name": "Enable Toaplan Mode",
+      "code": "FF0861:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AKST-AA84",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Ships P1",
+      "code": "FF088B:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "AKEA-AA6E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keep Big Chip After The Death",
+      "code": "FF08C3:0001",
+      "format": "action_replay"
+    }
+  ]
+}

@@ -1,0 +1,476 @@
+{
+  "serial": "00005501-01",
+  "master_code": "ATBA-AA4R",
+  "cheats": [
+    {
+      "name": "999 HP",
+      "code": "FFC1D2:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "All battle magic is 1/2x as powerful",
+      "code": "FCYA-ACCJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "All battle magic is 1/4x as powerful",
+      "code": "L2YA-AECJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "All battle magic is 2x more powerful",
+      "code": "G1YA-AACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "All Battle Magic Is 2X More Powerful",
+      "code": "GJYA-AACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "All battle magic is 4x more powerful",
+      "code": "G2YA-AACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "All clones are free",
+      "code": "AL5T-AA76",
+      "format": "game_genie"
+    },
+    {
+      "name": "All enemies die in one strike",
+      "code": "REYA-A6TY",
+      "format": "game_genie"
+    },
+    {
+      "name": "All medical care is free",
+      "code": "AL6T-AA50",
+      "format": "game_genie"
+    },
+    {
+      "name": "All teleporting is free",
+      "code": "AMFT-AA4G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Any character can equip any weapon or any armor",
+      "code": "FCZT-AA6J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Battle magic does not use up your tp",
+      "code": "CTWT-AA3L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can always run from battle",
+      "code": "AX4A-AA58",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can always teleport to Arima, Oputa, Zema, Kueri, or Piata.",
+      "code": "FFC704:0405\nFFC706:0607\nFFC708:0809",
+      "format": "action_replay"
+    },
+    {
+      "name": "Can buy Moon Dew in the item shop in Paseo (costs $12000).",
+      "code": "C2MA-C8AW\nACEA-ELEN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can buy Star Mist in the item shop in Paseo (costs $1000).",
+      "code": "CYMA-C8AW\nACEA-ELEN",
+      "format": "game_genie"
+    },
+    {
+      "name": "DEF Nei",
+      "code": "FFC05E:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "DEF Rolf",
+      "code": "FFC01E:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Do all peaceful magic if you have enough tp,tp is not deducted",
+      "code": "RGZA-A6XL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Do All Peaceful Magic Regardless TP (TP Points Are Deducted)",
+      "code": "BCXA-AA2L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Do all peaceful magic regardless tp, tp points are deducted",
+      "code": "BXCA-AA2L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Everthing at armor store is free",
+      "code": "RG8A-A60R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Everthing at armorer's store is free",
+      "code": "RG7T-A6V2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Everthing at tool shop is free",
+      "code": "RG9T-A60J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Everthing is free",
+      "code": "BXJA-AA26",
+      "format": "game_genie"
+    },
+    {
+      "name": "Everyone in your party will level-up to level 99 after one battle",
+      "code": "BD3A-AA9N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite HP",
+      "code": "FFC004:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite HP",
+      "code": "FFC044:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite TP",
+      "code": "FFC008:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite TP",
+      "code": "FFC048:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Item Modifier Slot 2 - Nei",
+      "code": "FFC069:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Item Modifier Slot 2 - Rolf",
+      "code": "FFC029:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Item Slot 1 Rolf - Dynamite",
+      "code": "FFC028:02",
+      "format": "action_replay"
+    },
+    {
+      "name": "Item Slot 1 Rolf - Fire Staff",
+      "code": "FFC028:67",
+      "format": "action_replay"
+    },
+    {
+      "name": "Item Slot 1 Rolf - Key Tube",
+      "code": "FFC028:03",
+      "format": "action_replay"
+    },
+    {
+      "name": "Item Slot 1 Rolf - Laser Bar",
+      "code": "FFC028:63",
+      "format": "action_replay"
+    },
+    {
+      "name": "Item Slot 1 Rolf - Neishield",
+      "code": "FFC028:54",
+      "format": "action_replay"
+    },
+    {
+      "name": "Item Slot 1 Rolf - Neishot",
+      "code": "FFC028:7A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Item Slot 1 Rolf - Neisword",
+      "code": "FFC028:6C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Item Slot 1 Rolf - Plasma Ring",
+      "code": "FFC028:0C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Item Slot 1 Rolf - Recorder",
+      "code": "FFC028:0A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Makes the Bow Gun a 1 handed weapon.",
+      "code": "LY4A-CFLY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Makes the Cannon a 1 handed weapon.",
+      "code": "JT4A-CFPY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Makes the Foi technique 5x as strong.",
+      "code": "KN4T-DD50",
+      "format": "game_genie"
+    },
+    {
+      "name": "Makes the Foi technique twice as strong.",
+      "code": "D24T-DD50",
+      "format": "game_genie"
+    },
+    {
+      "name": "Makes the Knife 10x stronger (50 attack), and has 10 defense instead of zero.",
+      "code": "BJ3A-DER0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Makes the Knife twice as strong (10 attack instead of 5).",
+      "code": "AA3A-CYG0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Makes the Shotgun a 1 handed weapon.",
+      "code": "JT4A-CFMY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Makes the Steel Bar 10x stronger (70 attack), and has 10 defense instead of 2.",
+      "code": "BJ3T-CNTG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Makes the Steel Bar twice as strong (14 attack instead of 7).",
+      "code": "AJ3T-C6AG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Max AGI",
+      "code": "FFC014:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max AGI",
+      "code": "FFC054:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max ATT",
+      "code": "FFC01C:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max ATT",
+      "code": "FFC05C:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max DEX",
+      "code": "FFC018:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max DEX",
+      "code": "FFC058:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max EXP",
+      "code": "FFC00D:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max EXP",
+      "code": "FFC04D:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max HP",
+      "code": "FFC002:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max HP",
+      "code": "FFC042:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max INT",
+      "code": "FFC012:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max INT",
+      "code": "FFC052:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max LUCK",
+      "code": "FFC016:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max STR",
+      "code": "FFC010:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max STR",
+      "code": "FFC050:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max TP",
+      "code": "FFC006:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max TP",
+      "code": "FFC046:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "MaxLUCK",
+      "code": "FFC056:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Moon Dew is free.",
+      "code": "AA1A-CAGW",
+      "format": "game_genie"
+    },
+    {
+      "name": "More frequent random battles.",
+      "code": "REMT-C604",
+      "format": "game_genie"
+    },
+    {
+      "name": "Mucho Money",
+      "code": "FFC622:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "No HP lost in damage zones",
+      "code": "CV2T-AA5R",
+      "format": "game_genie"
+    },
+    {
+      "name": "No HP taken from venom strikes",
+      "code": "CJ0A-AA2Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "No HP taken off from physical strikes",
+      "code": "CJZT-AA2N",
+      "format": "game_genie"
+    },
+    {
+      "name": "No one in your party will take damage when using Megid.",
+      "code": "AJWA-AA78",
+      "format": "game_genie"
+    },
+    {
+      "name": "No Random Attacks!",
+      "code": "FFCB0D:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "No random battles.",
+      "code": "E2MT-CA88",
+      "format": "game_genie"
+    },
+    {
+      "name": "Players Never Get Paralyzed",
+      "code": "AJ0T-AA4W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Random battles happen every 10 steps (20 steps in dungeons and towers).",
+      "code": "FAMT-CAG6\nHTMT-DFR4\nE2MT-CN88",
+      "format": "game_genie"
+    },
+    {
+      "name": "Random battles happen every 50 steps (100 steps in dungeons and towers).",
+      "code": "3AMT-CAG6\nHTMT-DFR4\nE2MT-CN88",
+      "format": "game_genie"
+    },
+    {
+      "name": "Shir Max Experience",
+      "code": "FFC1CD:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Star Mist costs $6000.",
+      "code": "RA1A-DRGC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Star Mist is free.",
+      "code": "AA1A-CAGC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game in ??? (snow covered town where everyone speaks a foreign language).",
+      "code": "BLFA-AAAT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game in Arima.",
+      "code": "A0FA-AAAT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game in Kueri.",
+      "code": "BCFA-AAAT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game in Oputa.",
+      "code": "A4FA-AAAT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game in Piata.",
+      "code": "BGFA-AAAT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game in Zema.",
+      "code": "A8FA-AAAT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With Visiphone",
+      "code": "S0FT-AACG",
+      "format": "game_genie"
+    },
+    {
+      "name": "very few random battles.",
+      "code": "KEMT-C784",
+      "format": "game_genie"
+    },
+    {
+      "name": "Walk Through Walls",
+      "code": "AB0T-AA68",
+      "format": "game_genie"
+    },
+    {
+      "name": "Your Regular Attacks Are More Powerful",
+      "code": "KAYA-AS2R\nGJYA-AAC8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Your Regular Attacks Are Much More Powerful",
+      "code": "KAYA-AM2R\nBAYA-AAC8",
+      "format": "game_genie"
+    }
+  ]
+}

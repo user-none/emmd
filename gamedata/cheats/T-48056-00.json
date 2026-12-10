@@ -1,0 +1,165 @@
+{
+  "serial": "T-48056-00",
+  "cheats": [
+    {
+      "name": "10 lives after continue--both players",
+      "code": "BGET-AACL",
+      "format": "game_genie"
+    },
+    {
+      "name": "2 lives after continue (both players)",
+      "code": "AGET-AACL",
+      "format": "game_genie"
+    },
+    {
+      "name": "4 lives after continue (both players)",
+      "code": "ARET-AACL",
+      "format": "game_genie"
+    },
+    {
+      "name": "6 lives after continue (both players)",
+      "code": "A0ET-AACL",
+      "format": "game_genie"
+    },
+    {
+      "name": "8 lives after continue (both players)",
+      "code": "A8ET-AACL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Almost infinite lives (player 1)",
+      "code": "960T-AREW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Almost infinite lives for (player 2)",
+      "code": "S60T-BA66",
+      "format": "game_genie"
+    },
+    {
+      "name": "Banana is worth 50,000 instead of 5,000",
+      "code": "LCGA-AHYA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Cherry is worth 10,000 instead of 1,000",
+      "code": "CCGA-ARM6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enemies Always Ghosts",
+      "code": "FF02CB:0068",
+      "format": "action_replay"
+    },
+    {
+      "name": "Ghosts stay blue 1/2 as long as normal",
+      "code": "KBCA-AF22",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ghosts stay blue 2x as long as normal",
+      "code": "KBCA-AH22",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ghosts stay blue 4x as long as normal",
+      "code": "KBCA-AM22",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ghosts stay blue 8x as long as normal",
+      "code": "KBCA-AS22",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ghosts stay in their home",
+      "code": "KBFA-ATK2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Continue",
+      "code": "ALET-AA34",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Continue",
+      "code": "FF011D:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite lives for players 1 and 2",
+      "code": "ALEA-AA6W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Pac-Men",
+      "code": "FF428B:0007",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "CVBA-AA98",
+      "format": "game_genie"
+    },
+    {
+      "name": "Lemon is worth 30,000 instead of 3,000",
+      "code": "GCGA-BL58",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 10 lives",
+      "code": "BE0T-AAEW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 2 lives",
+      "code": "AE0T-AAEW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 4 lives",
+      "code": "AN0T-AAEW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 6 lives",
+      "code": "AY0T-AAEW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 8 lives",
+      "code": "A60T-AAEW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 10 lives",
+      "code": "BE0T-BA66",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 2 lives",
+      "code": "AE0T-BA66",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 4 lives",
+      "code": "AN0T-BA66",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 6 lives",
+      "code": "AY0T-BA66",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 8 lives",
+      "code": "A60T-BA66",
+      "format": "game_genie"
+    },
+    {
+      "name": "Strawberry is worth 20,000 instead of 2,000",
+      "code": "ECGA-A6X4",
+      "format": "game_genie"
+    }
+  ]
+}

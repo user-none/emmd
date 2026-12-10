@@ -1,0 +1,15 @@
+{
+  "serial": "T-81526-00",
+  "cheats": [
+    {
+      "name": "Debug menu is always available in the pause menu",
+      "code": "RGCT-A6WT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Press Left on Main Menu to enable Debug Options in Pause Menu during gameplay",
+      "code": "FF08BB:000B",
+      "format": "action_replay"
+    }
+  ]
+}

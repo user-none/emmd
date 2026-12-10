@@ -1,0 +1,45 @@
+{
+  "serial": "MK-1548-00",
+  "cheats": [
+    {
+      "name": "1 Hit Invincible",
+      "code": "FFA18F:0010",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Hearts",
+      "code": "FFAEDB:000C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Hearts 1P 2P",
+      "code": "AKST-AA8G\nAKHA-CA6J\nAKTT-AA6J\nAKJA-CA7Y\nAKVA-AA9W\nAKTA-AA6L\nAKHA-CA8E\nAKVA-AA2N\nAKJA-CA4L\nAKVT-AA48",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FFA1A3:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives 1P 2P",
+      "code": "AKST-AA9T\nAKHA-CA7C\nAKTT-AA66\nAKJA-CA8W\nAKVT-AA26\nAKTA-AA76\nAKHA-CA9J\nAKVA-AA3L\nAKJA-CA5Y\nAKVT-AA60",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite White Crystals",
+      "code": "FFA19B:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility P1 P2",
+      "code": "RZST-A6TT\nRZHT-C6XT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keep heaving weapon after losing a life",
+      "code": "AKST-AA9G",
+      "format": "game_genie"
+    }
+  ]
+}

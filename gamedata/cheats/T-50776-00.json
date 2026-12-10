@@ -1,0 +1,102 @@
+{
+  "serial": "T-50776-00",
+  "master_code": "ATDA-AA6T",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Auto Race At 200+ MPH",
+      "code": "FF0768:007F",
+      "format": "action_replay"
+    },
+    {
+      "name": "BADASS Cheat is Active",
+      "code": "FFF0B9:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Don't Get Charged For Beginner Skates",
+      "code": "ACDB-8AF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Don't Get Charged For Beginner Wheels",
+      "code": "ACDB-8AFW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Don't Get Charged For Entering Races",
+      "code": "AXLV-EA3N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Don't Get Charged For Equipment.",
+      "code": "AL5V-GA4J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Cash",
+      "code": "FFEF58:03E8",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "R16T-66VG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Food",
+      "code": "AM7B-CA8T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "FFDC06:0008",
+      "format": "action_replay"
+    },
+    {
+      "name": "Makes You Jump Higher",
+      "code": "PHLB-DJTE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Makes You Jump Much Higher",
+      "code": "PHLB-DETE",
+      "format": "game_genie"
+    },
+    {
+      "name": "No Traffic",
+      "code": "AL1B-CA7E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set Max./Infinite Money ($32767)",
+      "code": "FFEF58:00A8\nFFEF59:0061",
+      "format": "action_replay"
+    },
+    {
+      "name": "Skate Much Faster",
+      "code": "ADEV-CA4W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Slows The Game Down, And Makes You Jump Much Higher",
+      "code": "AT8B-EA9R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With $10,000",
+      "code": "CA7V-GRNE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With $25,000",
+      "code": "ZA7V-GC6E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With $500",
+      "code": "8T7V-GCEE",
+      "format": "game_genie"
+    }
+  ]
+}

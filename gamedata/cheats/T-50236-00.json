@@ -1,0 +1,137 @@
+{
+  "serial": "T-50236-00",
+  "master_code": "RH9A-R6ZN",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Freeze penalty timers",
+      "code": "ACSA-AA58",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze timer",
+      "code": "ADBT-AAHE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time (Minutes)",
+      "code": "FFC468:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Minutes)",
+      "code": "FFD8E8:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Minutes)",
+      "code": "FFD8FA:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Seconds)",
+      "code": "FFC469:0079",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Seconds)",
+      "code": "FFD8E9:0079",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Seconds)",
+      "code": "FFD8FB:0079",
+      "format": "action_replay"
+    },
+    {
+      "name": "Penalty timers run at 1/10x normal speed",
+      "code": "8CSA-AAEN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Penalty timers run at 1/2x normal speed",
+      "code": "GCSA-AAEN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Penalty timers run at 1/3x normal speed",
+      "code": "KCSA-AAEN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Penalty timers run at 10x normal speed",
+      "code": "ALSA-AAEN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Penalty timers run at 2x normal speed",
+      "code": "BWSA-AAEN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Penalty timers run at 3x normal speed",
+      "code": "BCSA-AAEN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play 4-on-4 instead of 6-on-6",
+      "code": "AVDA-AAF4\nAWPA-BE42",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play 5-on-5 instead of 6-on-6",
+      "code": "AZDA-AAF4\nA0PA-BE42",
+      "format": "game_genie"
+    },
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FFD903:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 1 Score Always 0 (Alternate)",
+      "code": "FFD915:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0",
+      "code": "FFD98B:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0 (Alternate)",
+      "code": "FFD99D:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Timer runs at 1/10x normal speed",
+      "code": "CHBT-ACHE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Timer runs at 1/2x normal speed",
+      "code": "L1BT-ALHE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Timer runs at 1/3x normal speed",
+      "code": "V5BT-AGHE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Timer runs at 10x normal speed",
+      "code": "YXBT-AY9E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Timer runs at 2x normal speed",
+      "code": "LXBT-BLHE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Timer runs at 3x normal speed",
+      "code": "95BT-B8HE",
+      "format": "game_genie"
+    }
+  ]
+}

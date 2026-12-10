@@ -1,0 +1,66 @@
+{
+  "serial": "T-25123-00",
+  "master_code": "ATBT-AA72",
+  "cheats": [
+    {
+      "name": "Enable Stage Select",
+      "code": "RTMA-ACC8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enables level select and extra lives cheats. See notes.",
+      "code": "BTLA-AA8R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hit Anywhere",
+      "code": "HL0T-AA3J\nRG0T-A6Y0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AJ4T-AA42",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "GT3T-AN2R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility (can fly thru enemies, enemy fire, etc). (Alternate).",
+      "code": "GT3T-AA2R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keep Special Helpers Shots After The Death",
+      "code": "AJ1T-AA6L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Main gun is 10x as strong",
+      "code": "LA5T-AAFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Main gun is twice as strong",
+      "code": "CA5T-AAFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "One Hit Kills",
+      "code": "Z40T-AJZT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Skip Intro Screens",
+      "code": "ATWA-AA8N\nHALT-BAWG",
+      "format": "game_genie"
+    },
+    {
+      "name": "The extra lives controller cheat adds 5 lives each time instead of just 1",
+      "code": "SAST-BYV0",
+      "format": "game_genie"
+    }
+  ]
+}

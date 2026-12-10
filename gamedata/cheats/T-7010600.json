@@ -1,0 +1,55 @@
+{
+  "serial": "T-7010600",
+  "cheats": [
+    {
+      "name": "Jump the entire length of the screen (when standing still)",
+      "code": "53BA-JADG\nEKCA-K92L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump the entire length of the screen (when standing still)",
+      "code": "A5AA-M7T4\nA49A-LESN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump twice as far (when standing still)",
+      "code": "A5AA-L4T4\nA49A-MHSN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump twice as far (when standing still)",
+      "code": "KVBA-JADG\n0VCA-K92L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Most enemies are gone, and you can walk thru/over most walls or obstacles",
+      "code": "ATMT-AA8Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "No Power to the door near the end of Stage 2",
+      "code": "FFEBED:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Vine in Stage 1 (far left screen) can be used over & over again",
+      "code": "FFEB41:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "When you fire a super shot with your pistol (hold down the shoot button for 4 seconds), it only uses 1 part of your ammo (instead of 100)",
+      "code": "AV1T-M96C",
+      "format": "game_genie"
+    },
+    {
+      "name": "When you use your pistol shield (hold down the shoot button for 2 seconds), it only uses 1 part of your ammo (instead of 10)",
+      "code": "971A-M992",
+      "format": "game_genie"
+    },
+    {
+      "name": "Worm Crawling Can't Hit You",
+      "code": "FFEADB:0001",
+      "format": "action_replay"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "serial": "T-172146-03",
+  "cheats": [
+    {
+      "name": "Infinite Time (Minutes)",
+      "code": "FFC4CA:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Seconds)",
+      "code": "FFC4CB:0028",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FFCADD:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0",
+      "code": "FFC73F:00",
+      "format": "action_replay"
+    }
+  ]
+}

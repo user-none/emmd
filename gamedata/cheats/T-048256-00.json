@@ -1,0 +1,75 @@
+{
+  "serial": "T-048256-00",
+  "cheats": [
+    {
+      "name": "Enable Debug Mode Settings In The Training Selection In Options",
+      "code": "RE3A-A60N\nAE3A-A2GW\nAT3A-AAGY\nAJ3A-A480\nJE3A-AE02",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Free play Credit Limit Option",
+      "code": "AA2T-AAHW\nAA2T-AAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Free play Credit",
+      "code": "AYYA-AAJT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time Continue",
+      "code": "ALHT-AA3E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hit Anywhere",
+      "code": "RHGT-A60W\nBXGT-AA9E\nRHJT-A6VG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite \"B\" (Explosive Blasts)",
+      "code": "FFD947:0006",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Bombs",
+      "code": "AC2A-AAH4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Bombs",
+      "code": "AL2A-AA92",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Credits",
+      "code": "ALHT-AA5W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "ADAA-AACR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "SDAA-BCWN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Ships",
+      "code": "FFD945:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "R1LA-A6Z4",
+      "format": "game_genie"
+    },
+    {
+      "name": "One Hit Kill",
+      "code": "RHHA-A6VT",
+      "format": "game_genie"
+    }
+  ]
+}

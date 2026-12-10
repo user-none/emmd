@@ -1,0 +1,101 @@
+{
+  "serial": "G-004122-00",
+  "master_code": "BVBT-AA3A\nAA7T-AAHY\n127T-B8S0",
+  "cheats": [
+    {
+      "name": "Infinite Double Jump P1",
+      "code": "FF8487:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Double Jump P2",
+      "code": "FF8887:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Double Jump P3",
+      "code": "FF8C87:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Double Jump P4",
+      "code": "FF9087:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "9TWT-BCCN\n96WT-AACR\nSEWT-AKCT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy P1",
+      "code": "FF8479:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy P2",
+      "code": "FF9079:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health P1",
+      "code": "FF8479:00DF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health P2",
+      "code": "FF8879:00DF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health P3",
+      "code": "FF8C79:00DF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health P4",
+      "code": "FF9079:00DF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Ki P1",
+      "code": "FF84B9:00DF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Ki P2",
+      "code": "FF90B9:00DF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Special P2",
+      "code": "FF88B9:00DF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Special P3",
+      "code": "FF8CB9:00DF",
+      "format": "action_replay"
+    },
+    {
+      "name": "No Special P1",
+      "code": "FF84B9:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "No Special P2",
+      "code": "FF88B9:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "No Special P3",
+      "code": "FF8CB9:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "No Special P4",
+      "code": "FF90B9:0000",
+      "format": "action_replay"
+    }
+  ]
+}

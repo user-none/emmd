@@ -1,0 +1,380 @@
+{
+  "serial": "T-47046-00",
+  "cheats": [
+    {
+      "name": "1 Hit Invincibility",
+      "code": "FFE16D:0010",
+      "format": "action_replay"
+    },
+    {
+      "name": "1-up worth double",
+      "code": "LK3T-FJ0R",
+      "format": "game_genie"
+    },
+    {
+      "name": "1-up worth nothing",
+      "code": "RF3T-E60R",
+      "format": "game_genie"
+    },
+    {
+      "name": "1-up worth triple",
+      "code": "LK3T-FN0R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can shoot thru walls, buildings, etc",
+      "code": "ACGA-EA6L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can walk thru walls, buildings, etc",
+      "code": "ABFA-AA5E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Character Blinks",
+      "code": "AB6A-EA50",
+      "format": "game_genie"
+    },
+    {
+      "name": "Combined Gives Andy Infinite Lives",
+      "code": "AXNA-AA3N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Combined Gives Ben Infinite Lives",
+      "code": "AXMA-AA9E\nATTA-AA6G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue with 0 cannon rounds instead of 30",
+      "code": "ADST-AAG0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue with 0 machine gun rounds instead of 30",
+      "code": "ADST-AAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue with 0 super bombs instead of 4",
+      "code": "ADST-AAG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue with 10 cannon rounds",
+      "code": "BMST-AAG0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue with 10 machine gun rounds",
+      "code": "BMST-AAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue with 100 cannon rounds",
+      "code": "NXST-AAG0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue with 100 machine gun rounds",
+      "code": "NXST-AAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue with 2 super bombs",
+      "code": "AMST-AAG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue with 5 super bombs",
+      "code": "A1ST-AAG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue with 50 cannon rounds",
+      "code": "GMST-AAG0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue with 50 machine gun rounds",
+      "code": "GMST-AAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue with 9 super bombs",
+      "code": "BHST-AAG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Get 2nd, 3rd, Etc., 1-Ups Every 10,000 Points",
+      "code": "HV3T-FEP8\nAF3T-EAGA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Get First 1-Up At 1,000 Points",
+      "code": "1K3T-FBFC\nJV3T-EL7G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Gives Andy Unlimited Cannon Shots",
+      "code": "ALBA-EA7N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Gives Andy Unlimited Machine Gun Bullets",
+      "code": "ALBA-EA8L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Gives Andy Unlimited Super Bombs",
+      "code": "AVMT-AA76",
+      "format": "game_genie"
+    },
+    {
+      "name": "Gives Ben Unlimited Cannon Shots",
+      "code": "ALAT-EA9W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Gives Ben Unlimited Machine Gun Bullets",
+      "code": "ALBA-EA2T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Gives Ben Unlimited Super Bombs",
+      "code": "AVNA-AA4R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Ammo P1 P2",
+      "code": "ALCT-EA3L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Credit P1",
+      "code": "AMPT-AA5A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Credit P2",
+      "code": "AMRA-AA2T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite lives (player 1)",
+      "code": "BDMA-AA9E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite lives (player 2)",
+      "code": "BDNA-AA3N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite S. Bomb P1",
+      "code": "AKNA-AA4R\nAKMT-AA5W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite S. Bomb P2",
+      "code": "AKNA-AA2G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "ATGT-AA2L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Continues With 1 Life",
+      "code": "ADMT-AADL\nWXMT-BCDN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Continues With 11 Lives",
+      "code": "ADMT-AADL\nR5MT-BEDN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Continues With 2 Lives",
+      "code": "ADMT-AADL\nYDMT-BCDN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Continues With 26 Lives",
+      "code": "ADMT-AADL\nZ5MT-AG5N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Continues With 6 Lives",
+      "code": "ADMT-AADL\nV5MT-BEDN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Has Infinite Super Bombs",
+      "code": "AVMT-AA5W\nAVNA-AA4R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Starts With 1 Life",
+      "code": "AC6T-AACG\nWW6T-BCCJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 100 cannon rounds",
+      "code": "AC6T-AADG\nGW6T-BLM6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Starts With 100 Cannon Rounds",
+      "code": "AC6T-AADG\nGW6T-BLMJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Starts With 100 Machine Gun Rounds",
+      "code": "AC6T-AAC6\nGW6T-BLL8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Starts With 11 Lives",
+      "code": "AC6T-AACG\nR46T-BECJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Starts With 2 Lives",
+      "code": "AC6T-AACG\nYC6T-BCCJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Starts With 26 Lives",
+      "code": "AC6T-AACG\nZ46T-AG4J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Starts With 50 Cannon Rounds",
+      "code": "AC6T-AADG\nFC6T-AG5J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Starts With 50 Machine Gun Rounds",
+      "code": "AC6T-AAC6\nFC6T-AG48",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Starts With 6 Lives",
+      "code": "AC6T-AACG\nV46T-BECJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Starts With 6 Super Bombs",
+      "code": "AC6T-AADT\n6C6T-BRDW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Starts With 9 Super Bombs",
+      "code": "AC6T-AADT\n8C6T-BRDW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Continues With 1 Life",
+      "code": "ADNA-AAFT\nWXNA-BCFW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Continues With 11 Lives",
+      "code": "ADNA-AAFT\nR5NA-BEFW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Continues With 2 Lives",
+      "code": "ADNA-AAFT\nYDNA-BCFW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Continues With 26 Lives",
+      "code": "ADNA-AAFT\nZ5NA-AG7W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Continues With 6 Lives",
+      "code": "ADNA-AAFT\nV5NA-BEFW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Has Infinite Supply Of Super Bombs",
+      "code": "AVMT-AA76\nAVNA-AA2G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Starts With 1 Life",
+      "code": "AC6T-AAD4\nWW6T-BCD6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Starts With 100 Cannon Rounds",
+      "code": "AC6T-AAE4\nGW6T-BLN6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Starts With 100 Machine Gun Rounds",
+      "code": "AC6T-AAET\nGW6T-BLNW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Starts With 11 Lives",
+      "code": "AC6T-AAD4\nR46T-BED6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Starts With 2 Lives",
+      "code": "AC6T-AAD4\nYC6T-BCD6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Starts With 26 Lives",
+      "code": "AC6T-AAD4\nZ46T-AG56",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Starts With 50 Cannon Rounds",
+      "code": "AC6T-AAE4\nFC6T-AG66",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Starts With 50 Machine Gun Rounds",
+      "code": "AC6T-AAET\nFC6T-AG6W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Starts With 6 Lives",
+      "code": "AC6T-AAD4\nV46T-BED6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Starts With 6 Super Bombs",
+      "code": "AC6T-AAFE\n6C6T-BRFG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Starts With 9 Super Bombs",
+      "code": "AC6T-AAFE\n8C6T-BRFG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start At Stage 2",
+      "code": "9W6T-BCKL\nAW6T-AABN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start At Stage 3",
+      "code": "9W6T-BCKL\nBC6T-AABN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start At Stage 4",
+      "code": "9W6T-BCKL\nBW6T-AABN",
+      "format": "game_genie"
+    }
+  ]
+}

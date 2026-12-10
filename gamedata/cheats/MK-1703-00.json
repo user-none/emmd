@@ -1,0 +1,25 @@
+{
+  "serial": "MK-1703-00",
+  "cheats": [
+    {
+      "name": "different sound effect",
+      "code": "ACWA-AAAA",
+      "format": "game_genie"
+    },
+    {
+      "name": "no cursor when drawing",
+      "code": "AAJA-AASY",
+      "format": "game_genie"
+    },
+    {
+      "name": "no music or sound effects",
+      "code": "ACWA-AAAE\nACYA-AA62",
+      "format": "game_genie"
+    },
+    {
+      "name": "no music when drawing with a pencil",
+      "code": "ACTA-AA6J",
+      "format": "game_genie"
+    }
+  ]
+}

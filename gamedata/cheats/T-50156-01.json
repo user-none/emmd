@@ -1,0 +1,172 @@
+{
+  "serial": "T-50156-01",
+  "master_code": "R11A-R6WW",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "\"K\" Always 55",
+      "code": "FFF1C3:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "\"L\" Always 55",
+      "code": "FFF1C1:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "All items are free even though the price still shows on screen",
+      "code": "A2DA-CA38",
+      "format": "game_genie"
+    },
+    {
+      "name": "Bravery (?) Always 255",
+      "code": "FFF1BF:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Vitality from enemies (Invincible)",
+      "code": "AC0A-AA8A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 0 bravery points instead of 35",
+      "code": "ABTT-AADE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 0 coins instead of 20",
+      "code": "ABTT-AAD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 0 kindness points instead of 15",
+      "code": "ABTT-AADT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 0 luck points instead of 20",
+      "code": "ABTT-AADL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 100 bravery points",
+      "code": "NVTT-AADE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 100 coins",
+      "code": "NVTT-AAD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 300 bravery points",
+      "code": "FVTT-ACDE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 50 bravery points",
+      "code": "GKTT-AADE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 50 kindness points",
+      "code": "GKTT-AADT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 50 luck points",
+      "code": "GKTT-AADL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 500 bravery points",
+      "code": "8VTT-ACDE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 500 coins",
+      "code": "8VTT-ACD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 99 kindness points",
+      "code": "NPTT-AADT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 99 luck points",
+      "code": "NPTT-AADL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian starts with 999 coins",
+      "code": "67TT-AGD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian, Phillip, and Kevin start with 100 vitality points",
+      "code": "NVVT-BA8R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Julian, Phillip, and Kevin start with 50 vitality points",
+      "code": "GKVT-BA8R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Kevin starts with 100 coins instead of 10",
+      "code": "NVTT-AAF0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Kevin starts with 300 bravery points instead of 15",
+      "code": "FVTT-ACFE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Kevin starts with 99 kindness points instead of 35",
+      "code": "NPTT-AAFT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Kevin starts with 99 luck points instead of 20",
+      "code": "NPTT-AAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Phillip starts with 100 coins instead of 15",
+      "code": "NVTT-AAEY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Phillip starts with 300 bravery points instead of 20",
+      "code": "FVTT-ACEC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Phillip starts with 99 kindness points instead of 15",
+      "code": "NPTT-AAER",
+      "format": "game_genie"
+    },
+    {
+      "name": "Phillip starts with 99 luck points instead of 35",
+      "code": "NPTT-AAEJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Swim without losing vitality points",
+      "code": "AJYT-AA9E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Vitality Always 255",
+      "code": "FFA58F:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Walk thru walls",
+      "code": "A37A-CA3N",
+      "format": "game_genie"
+    }
+  ]
+}

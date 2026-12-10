@@ -1,0 +1,86 @@
+{
+  "serial": "T-13063-00",
+  "master_code": "AJBA-AA4Y",
+  "cheats": [
+    {
+      "name": "Can select 9 lives in the Options menu",
+      "code": "BF1T-BA74",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can select up to 9 continues in the Option menu",
+      "code": "BF1T-AAG4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time Continue",
+      "code": "AKFA-AA46",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Continue",
+      "code": "AKFA-AA76",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "AWYA-AA8N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AKXA-AA46",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FF46CB:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincible",
+      "code": "FF46C7:0010",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Infinite Health",
+      "code": "FF4757:0036",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Infinite Lives",
+      "code": "FF46CB:000A",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Invincibility (blinking)",
+      "code": "FF46C7:001B",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Infinite Continues",
+      "code": "FF477D:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Infinite Health",
+      "code": "FF4807:0036",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Infinite Lives",
+      "code": "FF477B:000A",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Invincibility (blinking)",
+      "code": "FF4777:001B",
+      "format": "action_replay"
+    },
+    {
+      "name": "Stage Modifier",
+      "code": "FF2575:0001",
+      "format": "action_replay"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "serial": "T-50256-00",
+  "master_code": "R19T-R6ZT",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Enabled Cheat Code Level Select In Options",
+      "code": "RHAA-E6VA\nRHBT-E6VL\nRHAA-E6XG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time Lava",
+      "code": "ALCT-EA4T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Credits",
+      "code": "AMCA-EA4C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "ALFA-EA3C\nALLT-EA88",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AL5A-EA80\nAMVT-EA64",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Secondary Weapon",
+      "code": "FF4B47:004B",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "RGET-E6YA",
+      "format": "game_genie"
+    },
+    {
+      "name": "The lava doesn't move up.",
+      "code": "ALET-EA38",
+      "format": "game_genie"
+    },
+    {
+      "name": "Untouchable",
+      "code": "R0LT-E60A\nR0FA-E6TR",
+      "format": "game_genie"
+    }
+  ]
+}

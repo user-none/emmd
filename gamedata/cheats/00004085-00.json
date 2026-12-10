@@ -1,0 +1,130 @@
+{
+  "serial": "00004085-00",
+  "cheats": [
+    {
+      "name": "Disable Infinite Shuriken Cheat",
+      "code": "FF0001:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Disable Invincibility Cheat",
+      "code": "FF000B:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enable 6-Button Mode",
+      "code": "AAHA-EA4N\nE20A-EA2W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Alternate Sega Logo Intro",
+      "code": "JBYT-AAAA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Infinite Shuriken Cheat",
+      "code": "ACVA-AA34\nB20A-EA3R\nBJZT-EA3R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Infinite Shuriken Cheat",
+      "code": "FF0001:00B0",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enable Invincibility Cheat",
+      "code": "42MT-EA60",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Invincibility Cheat",
+      "code": "FF000B:0052",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "ATNA-EA7C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "B2NA-EA6G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FF37E9:0016",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AWZT-AA96",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FF37E0:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Ninjitsu",
+      "code": "FF37E6:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Ninjutsu",
+      "code": "ATYA-EA8E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Shurikens",
+      "code": "AT0A-EA32\nATZT-EA5A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Shurikens (7 for Shurikens Burst)",
+      "code": "AT0A-EA32",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Shurikins",
+      "code": "FF37E3:0046",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "A55T-CA7J\nHTHT-EA5A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "B55T-CA7E\nCAHT-EA40",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "FF4165:000F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "RYMA-E6T4\nRYMT-E6XE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jitsu of Mijin doesn't cost a life",
+      "code": "ATAT-EA6J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keep Flaming Shurikens after being Hit",
+      "code": "C2VA-EA46",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keep Flaming Shurikens after Dying",
+      "code": "A59T-CA62",
+      "format": "game_genie"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "serial": "T-50306-00",
+  "master_code": "R19T-R6Z8",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Freeze Time",
+      "code": "RGYA-A60C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Have Insane Score P1",
+      "code": "FFB12A:00FF\nFFB12A:00FF",
+      "format": "action_replay"
+    }
+  ]
+}

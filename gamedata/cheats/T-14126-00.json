@@ -1,0 +1,75 @@
+{
+  "serial": "T-14126-00",
+  "cheats": [
+    {
+      "name": "Have Flower (Turn Off After Giving To Lucy)",
+      "code": "FFFB25:0004",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have Ropeway Ticket",
+      "code": "FFFC27:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have Train Ticket",
+      "code": "FFFC29:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives (Pacman Arcade)",
+      "code": "FF0DA5:0004",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives - Pac-Man Arcade",
+      "code": "ATTV-WA9W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Power Pill Time - Pac-Man Arcade",
+      "code": "AAHB-WADC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Power Pill Time - Pac-Man Arcade",
+      "code": "FF0D0B:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Power-Pellet",
+      "code": "AVJT-AA98",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Powerdot Time (Pacman Arcade)",
+      "code": "FF0D0B:0046",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Powerdots",
+      "code": "FFFC21:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Select Exit at the Password screen to play Pac Man Jr",
+      "code": "AE7T-JAD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Select Exit at the Password screen to play the original Pac Man",
+      "code": "AA7T-JAD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Select Exit on Password Screen to Access Sound Test",
+      "code": "FFE199:0004",
+      "format": "action_replay"
+    },
+    {
+      "name": "Select Password at the title screen to play the original Pac Man",
+      "code": "AEXA-JAC0",
+      "format": "game_genie"
+    }
+  ]
+}

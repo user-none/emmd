@@ -1,0 +1,50 @@
+{
+  "serial": "MK-1547-00",
+  "cheats": [
+    {
+      "name": "Auto Block against grabbing PL1",
+      "code": "ABYB-TA82",
+      "format": "game_genie"
+    },
+    {
+      "name": "Auto block againt kick/punch PL1",
+      "code": "AK0B-RAHY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "K64B-XY62\n2Y4B-XGPC\n964B-WAFE\nXA4B-WCFG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy P1",
+      "code": "FF0199:004F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy P2",
+      "code": "FF1D6F:004F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Ones Digit)",
+      "code": "FF4063:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Tens Digit)",
+      "code": "FF4062:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Dies One Hit",
+      "code": "FF0199:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Dies One Hit",
+      "code": "FF1D6F:0000",
+      "format": "action_replay"
+    }
+  ]
+}

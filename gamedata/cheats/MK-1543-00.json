@@ -1,0 +1,107 @@
+{
+  "serial": "MK-1543-00",
+  "master_code": "AJBT-AA5R",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Always Have Hammer",
+      "code": "FFEE0B:0020",
+      "format": "action_replay"
+    },
+    {
+      "name": "Automatically go to the level select screen when you start the game",
+      "code": "RE3T-C6W6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hit Anywhere",
+      "code": "DJGT-CA8Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Continues",
+      "code": "AMTA-AA78",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "AVRT-CA76",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "FFD201:0020",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "REFA-C6TT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AKSA-CA8T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FFE8ED:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Input Secret Number 0000",
+      "code": "AK9A-LA7E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "KKRA-CN5C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility (Disable Hit Detection)",
+      "code": "RYFA-C6TN\nRZRA-C6XJ\nRZRT-C618",
+      "format": "game_genie"
+    },
+    {
+      "name": "Not die under press obstacles rising up on platform",
+      "code": "RYFT-C6XA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Protection From Most Enemies",
+      "code": "SAFA-CYTT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 2 Continues, instead of none, like the Japanese version",
+      "code": "SCCA-BJ0J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 9 Lives",
+      "code": "BF5T-AAEG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With ?? Lives",
+      "code": "AZ5T-AAEG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Take Less Damage",
+      "code": "HTET-DAHW\nAEET-CAHY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Take No Damage When Falling Down Most Holes",
+      "code": "SBRT-CYZ6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Untouchable",
+      "code": "FFD203:0002",
+      "format": "action_replay"
+    }
+  ]
+}

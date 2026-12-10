@@ -1,0 +1,35 @@
+{
+  "serial": "T-32023-01",
+  "cheats": [
+    {
+      "name": "Can drive your tank thru walls and buildings",
+      "code": "AB2A-AA7C\nAB2T-AA68\nAK5T-AA5Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can shoot thru walls, buildings, etc with your tank's Normal Shot (A button).",
+      "code": "ALRT-AA9J\nDLRT-AA30",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time",
+      "code": "AKLT-AA72",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time",
+      "code": "FFBEB4:3E66",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AKYT-AA3J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Shields",
+      "code": "AK5T-AA5Y",
+      "format": "game_genie"
+    }
+  ]
+}

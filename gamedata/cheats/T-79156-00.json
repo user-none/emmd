@@ -1,0 +1,40 @@
+{
+  "serial": "T-79156-00",
+  "cheats": [
+    {
+      "name": "Infinite Energy",
+      "code": "FF91D5:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FF9193:0002",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FF9193:000A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Instant Running",
+      "code": "FF91D6:0314",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincible",
+      "code": "FF91CD:002F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Izzy Cursor Mode (In-Game)",
+      "code": "FF9133:000A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Izzy Cursor Mode Off (In-Game)",
+      "code": "FF9133:0000",
+      "format": "action_replay"
+    }
+  ]
+}

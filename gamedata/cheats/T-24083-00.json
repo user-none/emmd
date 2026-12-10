@@ -1,0 +1,155 @@
+{
+  "serial": "T-24083-00",
+  "cheats": [
+    {
+      "name": "Enemy 1 Has No Health",
+      "code": "FF9241:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enemy 2 Has No Health",
+      "code": "FF9341:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enemy 2's Name is always displayed",
+      "code": "FF9311:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Bonus Points P1",
+      "code": "FFF411:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite credits",
+      "code": "ALCA-AA8W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Credits (Continues) P1",
+      "code": "FF9049:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "9TGA-BCFN\nNNGA-AAFR\nJEGA-BBFT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health P1",
+      "code": "FF9041:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "9V4A-BCHY\nBF4A-AAH0\nKP4A-BBH2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives P1",
+      "code": "FF904B:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite players for both sides",
+      "code": "ALCA-AA5T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite time",
+      "code": "AB2A-BE88",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "FFF123:0089",
+      "format": "action_replay"
+    },
+    {
+      "name": "Start on Stage 2",
+      "code": "P2TA-BE1J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Stage 3",
+      "code": "P2TA-BJ1J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Stage 4",
+      "code": "P2TA-BN1J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Stage 5",
+      "code": "P2TA-BT1J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Stage 6",
+      "code": "P2TA-BY1J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Stage 7",
+      "code": "P2TA-B21J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Stage 8",
+      "code": "P2TA-B61J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Stage 9",
+      "code": "P2TA-BA1J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 0 credits",
+      "code": "ATZA-AAE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 5 credits",
+      "code": "ATZA-ALE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 6 players",
+      "code": "AY4T-BA2A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 7 credits",
+      "code": "ATZA-ARE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 7 players",
+      "code": "A24T-BA2A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 8 players",
+      "code": "A64T-BA2A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 9 credits",
+      "code": "ATZA-AWE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Time goes by 2x as fast",
+      "code": "AK2A-BE88",
+      "format": "game_genie"
+    },
+    {
+      "name": "Time goes by 4x as fast",
+      "code": "AV2A-BE88",
+      "format": "game_genie"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "serial": "MK-1572-00",
+  "cheats": [
+    {
+      "name": "Enabled Cheat Code Level Select. See Note",
+      "code": "FFD50F:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enabled Cheat Code Level Select. See Note",
+      "code": "RFXA-A6YN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Have all dna on world 1",
+      "code": "FFD4FB:000A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have all dna on world 2",
+      "code": "FFD4FD:000A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have all dna on world 3",
+      "code": "FFD4FF:000A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have all dna on world 4",
+      "code": "FFD501:000A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have all dna on world 5",
+      "code": "FFD503:000A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FFCA8F:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinity mode",
+      "code": "FFCA65:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility against some enemies",
+      "code": "AKCT-AA8N\nCWJT-CA68",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibilty",
+      "code": "CBCT-AA8G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Some Attacks Don't Hurt",
+      "code": "AKMA-AA58",
+      "format": "game_genie"
+    },
+    {
+      "name": "Spawn in main menu",
+      "code": "FFCA8B:0000",
+      "format": "action_replay"
+    }
+  ]
+}

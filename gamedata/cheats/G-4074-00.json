@@ -1,0 +1,325 @@
+{
+  "serial": "G-4074-00",
+  "cheats": [
+    {
+      "name": "Bogus jump",
+      "code": "AA5T-B52Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both players start with 1 life",
+      "code": "AABT-BA7R\nABPA-EAH6\nABPT-EABG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both players start with 10 lives",
+      "code": "BEBT-BA7R\nB1PA-EAH6\nABPT-EABG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both players start with 20 lives",
+      "code": "CNBT-BA7R\nCPPA-EAH6\nABPT-EABG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both players start with 3 lives",
+      "code": "AJBT-BA7R\nAKPA-EAH6\nABPT-EABG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both players start with 5 lives",
+      "code": "ATBT-BA7R\nAVPA-EAH6\nABPT-EABG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Controllable Jump",
+      "code": "AA5A-AAH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extremely bogus jump",
+      "code": "AA5T-B92Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Higher jump",
+      "code": "AA5T-BZ2Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinie Energy",
+      "code": "AJ7T-AA9J\nAKHT-AA8A\nAVST-AA4J\nAJ6A-CA3E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Continues Player 1",
+      "code": "AKPA-EA9N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Continues Player 2",
+      "code": "AKPT-EA20",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health P1",
+      "code": "FFE007:0016",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health P2",
+      "code": "FFE087:0016",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite lives",
+      "code": "C3BT-AA5A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FFE046:0500",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives P1",
+      "code": "FFE046:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives P2",
+      "code": "FFE0C6:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "9WVT-BCG2\nBCVT-AAG4\nF0VT-AB86",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump in Midair",
+      "code": "RGBA-A6ZN\nRGBA-A6ZW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Level Select - Level 1",
+      "code": "FFFE41:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 10",
+      "code": "FFFE41:0A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 11",
+      "code": "FFFE41:0B",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 12",
+      "code": "FFFE41:0C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 13",
+      "code": "FFFE41:0D",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 14",
+      "code": "FFFE41:0E",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 15",
+      "code": "FFFE41:0F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 16",
+      "code": "FFFE41:10",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 2",
+      "code": "FFFE41:01",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 3",
+      "code": "FFFE41:02",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 4",
+      "code": "FFFE41:03",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 5",
+      "code": "FFFE41:04",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 6",
+      "code": "FFFE41:05",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 7",
+      "code": "FFFE41:06",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 8",
+      "code": "FFFE41:07",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 9",
+      "code": "FFFE41:08",
+      "format": "action_replay"
+    },
+    {
+      "name": "Mega-jump",
+      "code": "AA5T-BK2Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Mildly bogus jump",
+      "code": "AA5T-B72Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "No Health Enemy 1",
+      "code": "FFE107:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "No Health Enemy 2",
+      "code": "FFE187:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "No Health Enemy 3",
+      "code": "FFE207:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Player 1 starts with 1 life",
+      "code": "AABT-BA7R\nABPA-EAH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 10 lives",
+      "code": "BEBT-BA7R\nB1PA-EAH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 20 lives",
+      "code": "CNBT-BA7R\nCPPA-EAH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 3 lives",
+      "code": "AJBT-BA7R\nAKPA-EAH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 5 lives",
+      "code": "ATBT-BA7R\nAVPA-EAH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 10",
+      "code": "BJZT-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 11",
+      "code": "BNZT-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 12",
+      "code": "BTZT-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 13",
+      "code": "BYZT-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 2",
+      "code": "AJZT-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 3",
+      "code": "ANZT-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 4",
+      "code": "ATZT-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 5",
+      "code": "AYZT-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 6",
+      "code": "A2ZT-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 7",
+      "code": "A6ZT-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 8",
+      "code": "BAZT-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 9",
+      "code": "BEZT-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 1 energy block",
+      "code": "APBT-AAD4\nAN0T-AAAL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 3 energy blocks",
+      "code": "BPBT-AAD4\nBN0T-AAAL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 5 energy blocks",
+      "code": "CPBT-AAD4\nCN0T-AAAL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Super jump",
+      "code": "AA5T-BV2Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Take less damage",
+      "code": "PT7T-AA54\nCKHA-AA5J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Untouchable",
+      "code": "RY7T-A6V8\nRZHA-A6XJ\nRZPT-A6YL\nRZST-A6WJ\nRZXT-A6YL\nRY7T-A600",
+      "format": "game_genie"
+    }
+  ]
+}

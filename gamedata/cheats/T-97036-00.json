@@ -1,0 +1,20 @@
+{
+  "serial": "T-97036-00",
+  "cheats": [
+    {
+      "name": "Infinite Time Remaining In Quarter (Minutes)",
+      "code": "FF0B3F:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time Remaining In Quarter (Seconds)",
+      "code": "FF0B41:003B",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time To Choose Play/To Break",
+      "code": "FF0B3D:0099",
+      "format": "action_replay"
+    }
+  ]
+}

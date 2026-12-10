@@ -1,0 +1,20 @@
+{
+  "serial": "T-048416-00",
+  "cheats": [
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FFBC25:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0 (P2/CPU)",
+      "code": "FFBC27:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Turn code on to instantly end period during game play",
+      "code": "AKBA-GA3N",
+      "format": "game_genie"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "serial": "MK-1060-00",
+  "master_code": "ATBT-AA22",
+  "cheats": [
+    {
+      "name": "Enabled Cheat Code Play The Same Two Ships",
+      "code": "FFF247:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enabled Cheat Code Stage Select",
+      "code": "REFT-A6YN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "ADSA-AAEY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AXRA-AA38",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "EXPT-AAEY\nA5PT-AA7N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "R1RT-A61L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "RYHT-C6VJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 255 Lives",
+      "code": "96GA-BE2T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 99 Lives",
+      "code": "NNGA-BE2T",
+      "format": "game_genie"
+    }
+  ]
+}

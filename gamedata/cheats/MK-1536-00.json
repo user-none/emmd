@@ -1,0 +1,40 @@
+{
+  "serial": "MK-1536-00",
+  "cheats": [
+    {
+      "name": "Infinite Energy",
+      "code": "9VMT-BCAE\nNPMT-AAAG\nXFMT-BBAJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FF9099:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "ALCA-CA9E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FF9115:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Pause the game and press A for Debug menu",
+      "code": "BJTA-AA3R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 255 Lives",
+      "code": "96RT-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 3X As Much Energy",
+      "code": "WBYT-CAA2",
+      "format": "game_genie"
+    }
+  ]
+}

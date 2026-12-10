@@ -1,0 +1,297 @@
+{
+  "serial": "T-50166-01",
+  "master_code": "R18A-06WJ",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Character 1 Age Modifier",
+      "code": "FFCE62:0C00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Character 1 Learned All Sorcerer Spells",
+      "code": "FFCE92:FFFF\nFFCE94:FFFF\nFFCE96:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Character 1 Sex Modifiers",
+      "code": "FFCE4C:0100",
+      "format": "action_replay"
+    },
+    {
+      "name": "Character 2 Learned All Sorcerer Spells",
+      "code": "FFCF18:FFFF\nFFCF1A:FFFF\nFFCF1C:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Character 2 Sex Modifiers",
+      "code": "FFCED2:0100",
+      "format": "action_replay"
+    },
+    {
+      "name": "Character 3 Learned All Sorcerer Spells",
+      "code": "FFCF9E:FFFF\nFFCFA0:FFFF\nFFCFA2:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Create characters with all stats at 25",
+      "code": "HWDA-FEMC\nA0DA-ELDE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Create New Character With All Stats At X Amount",
+      "code": "HWDA-FEMC\nAADA-ELDE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Cudgel costs nothing instead of 15",
+      "code": "AC7T-EAEW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Dagger costs nothing instead of 8",
+      "code": "AC7T-EAEA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Don't get charged for items you can afford",
+      "code": "AK8A-CA30",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hand axe costs nothing instead of 10",
+      "code": "AC7T-EAEN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility against many monsters",
+      "code": "AMEA-CA8C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Long dagger costs nothing instead of 20",
+      "code": "AC7T-EAFE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Many of the more expensive items cost nothing",
+      "code": "AB4A-DE86",
+      "format": "game_genie"
+    },
+    {
+      "name": "Max Character 1 Can Cast Spells & AC",
+      "code": "FFCE64:01FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 1 Exp",
+      "code": "FFCEA2:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 1 Food & Always In \"Good\" Conditions",
+      "code": "FFCE66:FF00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 1 Gems",
+      "code": "FFCE9C:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 1 Gold (4 Billions)",
+      "code": "FFCEA6:FFFF\nFFCEA8:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 1 HP",
+      "code": "FFCE9E:FFFF\nFFCEB4:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 1 Int & Per",
+      "code": "FFCEAC:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 1 Luc & Level",
+      "code": "FFCEB0:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 1 SL & End",
+      "code": "FFCEB2:09FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 1 SP",
+      "code": "FFCE98:FFFF\nFFCE9A:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 1 Spd & Acy",
+      "code": "FFCEAE:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 2 Can Cast Spells & AC",
+      "code": "FFCEEA:01FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 2 Exp",
+      "code": "FFCF28:FFFF\nFFCF2A:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 2 Food & Always In \"Good\" Conditions",
+      "code": "FFCEEC:FF00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 2 Gems",
+      "code": "FFCF22:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 2 Gold (4 Billions)",
+      "code": "FFCF2C:FFFF\nFFCF2E:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 2 HP",
+      "code": "FFCF24:FFFF\nFFCF3A:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 2 Int & Per",
+      "code": "FFCF32:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 2 Luc & Level",
+      "code": "FFCF36:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 2 SL & End",
+      "code": "FFCF38:09FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 2 SP",
+      "code": "FFCF1E:FFFF\nFFCF20:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 2 Spd & Acy",
+      "code": "FFCF34:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 3 Alignment & Mig",
+      "code": "FFCFB6:01FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 3 Can Cast Spells & AC",
+      "code": "FFCF70:01FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 3 Exp",
+      "code": "FFCFAE:FFFF\nFFCFB0:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 3 Food & Always In \"Good\" Conditions",
+      "code": "FFCF72:FF00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 3 Gems",
+      "code": "FFCFA8:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 3 Gold (4 Billions)",
+      "code": "FFCFB2:FFFF\nFFCFB4:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 3 HP",
+      "code": "FFCFAA:FFFF\nFFCFC0:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 3 Int & Per",
+      "code": "FFCFB8:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 3 Luc & Level",
+      "code": "FFCFBC:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 3 SL & End",
+      "code": "FFCFBE:09FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 3 SP",
+      "code": "FFCFA4:FFFF\nFFCFA6:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Character 3 Spd & Acy",
+      "code": "FFCFBA:FFFF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Endurance",
+      "code": "FFCA79:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Intellect",
+      "code": "FFCA77:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Might",
+      "code": "FFCA76:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Personality",
+      "code": "FFCA78:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Speed",
+      "code": "FFCA7A:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Nunchakas costs nothing instead of 30",
+      "code": "AC7T-EAF0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Only One Monster In Battle",
+      "code": "FFFE4A:0100",
+      "format": "action_replay"
+    },
+    {
+      "name": "Sell items at their full value",
+      "code": "CK9T-CA64",
+      "format": "game_genie"
+    },
+    {
+      "name": "Short sword costs nothing instead of 15",
+      "code": "AC7T-EAFT",
+      "format": "game_genie"
+    }
+  ]
+}

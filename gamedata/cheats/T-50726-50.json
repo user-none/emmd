@@ -1,0 +1,32 @@
+{
+  "serial": "T-50726-50",
+  "master_code": "R19T-8618",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Enabled World and Level Select in Pause. See Note",
+      "code": "AK0A-CA3J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time",
+      "code": "ATCA-CA8A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "AKAA-EA60",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AKRT-CA7W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Untouchable",
+      "code": "RZAA-E6XY",
+      "format": "game_genie"
+    }
+  ]
+}

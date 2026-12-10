@@ -1,0 +1,50 @@
+{
+  "serial": "T-79086-50",
+  "cheats": [
+    {
+      "name": "Infinite Credits",
+      "code": "FFBD19:0002",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite D",
+      "code": "ALCT-AA9L\nAL7T-AA84",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite F",
+      "code": "RF5T-A6W0\nALLT-AA5L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Fuel",
+      "code": "FFBD1C:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FFBD1B:0045",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Rockets",
+      "code": "AWSA-AA8W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Rockets",
+      "code": "FFE479:0014",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "FFE46B:0010",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility Against Rockets Enemies",
+      "code": "R07A-A6X4",
+      "format": "game_genie"
+    }
+  ]
+}

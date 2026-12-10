@@ -1,0 +1,1001 @@
+{
+  "serial": "00001051-00",
+  "master_code": "AJBT-AA34",
+  "cheats": [
+    {
+      "name": "Always Have 224 Rings (Official Code)",
+      "code": "FFFE21:00E0",
+      "format": "action_replay"
+    },
+    {
+      "name": "Become Super Sonic With 0 Emeralds",
+      "code": "ACZT-CACA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Become Super Sonic With 0 Rings",
+      "code": "ACZT-CACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Defeat Final Stage Bosses With 1 Hit",
+      "code": "FFB461:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Defeat Stage 1 Robotnik With 1 Hit",
+      "code": "FFB521:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Defeat Stage 2 Robotnik With 1 Hit",
+      "code": "FFB621:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Defeat Stage 3 Robotnik With 1 Hit",
+      "code": "FFB721:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Defeat Stage 4 Robotnik With 1 Hit",
+      "code": "FFB821:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Defeat Stage 5 Robotnik With 1 Hit",
+      "code": "FFB921:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Defeat Stage 6 Robotnik With 1 Hit",
+      "code": "FFBA21:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Defeat Stage 7 Robotnik With 1 Hit",
+      "code": "FFBB21:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Defeat Stage 8 Robotnik With 1 Hit",
+      "code": "FFBC21:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Disable Water",
+      "code": "FFF730:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Don't Use Up Rings To Maintain Transformation of Super Sonic",
+      "code": "ACZT-CAFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Debug Mode",
+      "code": "FFFFFA:0100",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enable Debugger",
+      "code": "AE7T-AAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Stage Select",
+      "code": "FFFFD0:0100",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enable Super Sonic (All Chaos Emeralds Collected)",
+      "code": "FFFFB0:0007",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enable Super Sonic (All Chaos Emeralds Collected)",
+      "code": "FFFFB1:0007",
+      "format": "action_replay"
+    },
+    {
+      "name": "Glowing Sonic",
+      "code": "FFF65F:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Hyper Mode P1",
+      "code": "FFB01E:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Hyper Mode P2",
+      "code": "FFB05E:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FFFE12:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives (Player 1)",
+      "code": "JW3A-CA4J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite lives (player 1)",
+      "code": "JW3A-CA4Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives (Player 2)",
+      "code": "JXGA-CA7G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite lives (player 2)",
+      "code": "JXGA-CA7W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Rings",
+      "code": "FFFE20:00C8",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time Underwater For Sonic",
+      "code": "FFB028:00FA",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time Underwater For Tails",
+      "code": "FFB068:00FA",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility - Sonic and Tails",
+      "code": "R16A-G6XT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility For Sonic (Always Have Shield)",
+      "code": "FFB02B:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility For Sonic (Enemies Can't Touch You)",
+      "code": "FFB030:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility For Tails (Always Have Shield)",
+      "code": "FFB06B:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility For Tails (Enemies Can't Touch You)",
+      "code": "FFB070:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility/Invisibility",
+      "code": "FFB031:0040",
+      "format": "action_replay"
+    },
+    {
+      "name": "Jump A Little Higher",
+      "code": "FVVT-CAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump A Lot Higher",
+      "code": "EBVT-CAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump Lower",
+      "code": "KBVT-CAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump Really High",
+      "code": "CBVT-CAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Level select menu",
+      "code": "RE8A-A60G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Level Select Menu (At Title Screen, Hold Down A While Pressing Start)",
+      "code": "RE8A-A60W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 0 chaos emeralds to become Super Sonic",
+      "code": "ACZT-CACN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 1 Chaos Emerald to become Super Sonic",
+      "code": "AGZT-CACN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 1 Chaos Emerald To Become Super Sonic (In Addition To Rings)",
+      "code": "AGZT-CACA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 1 Ring To Become Super Sonic (In Addition To Chaos Emeralds - Don't Lose Rings With Time",
+      "code": "AGZT-CACJ\nK4ZT-CA9N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 1 ring to become Super Sonic, don't lose rings with time",
+      "code": "AGZT-CACY\nK4ZT-CA92",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 10 rings to become Super Sonic",
+      "code": "BLZT-CACY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 10 Rings To Become Super Sonic (In Addition To Chaos Emeralds)",
+      "code": "BLZT-CACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 2 chaos emeralds to become Super Sonic",
+      "code": "ALZT-CACN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 2 Chaos Emeralds To Become Super Sonic (In Addition To Rings)",
+      "code": "ALZT-CACA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 25 rings to become Super Sonic",
+      "code": "DGZT-CACY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 25 Rings To Become Super Sonic (In Addition To Chaos Emeralds)",
+      "code": "DGZT-CACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 3 chaos emeralds to become Super Sonic",
+      "code": "ARZT-CACN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 3 Chaos Emeralds To Become Super Sonic (In Addition To Rings)",
+      "code": "ARZT-CACA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 4 Chaos Emeralds To Become Super Sonic",
+      "code": "AWZT-CACN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 4 Chaos Emeralds To Become Super Sonic (In Addition To Rings)",
+      "code": "AWZT-CACA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 40 rings to become Super Sonic",
+      "code": "FCZT-CACY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 40 Rings To Become Super Sonic (In Addition To Chaos Emeralds)",
+      "code": "FCZT-CACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 5 chaos emeralds to become Super Sonic",
+      "code": "A0ZT-CACN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 5 Chaos Emeralds To Become Super Sonic (In Addition To Rings)",
+      "code": "A0ZT-CACA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 5 rings to become Super Sonic",
+      "code": "A0ZT-CACY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 5 Rings To Become Super Sonic (In Addition To Chaos Emeralds)",
+      "code": "A0ZT-CACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 6 chaos emeralds to become Super Sonic",
+      "code": "A4ZT-CACN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Need 6 Chaos Emeralds To Become Super Sonic (In Addition To Rings)",
+      "code": "A4ZT-CACA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Once Invincible (Stars), Sonic Stays Invincible For The Rest Of The Level",
+      "code": "ALTA-CA9J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Once invincible [stars], Sonic stays Invincible for the rest of the level",
+      "code": "ALTA-CA9Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "One Hit And You Are Invincible",
+      "code": "982T-C9F8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play As Super Sonic (No Powers)",
+      "code": "FFFE19:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Remove Floor Spikes",
+      "code": "ABNT-CA60",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Multiplier",
+      "code": "FFF710:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Rings Worth 2 (Player 1",
+      "code": "SAST-DJ1A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 2 (player 1)",
+      "code": "SATA-DJTJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 2 (Player 2)",
+      "code": "SATA-DJVW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 2 (player 2)",
+      "code": "SATA-DJW8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 2 in special stages (Sonic only)",
+      "code": "SBJA-HJV2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 2 In Special Stages (Sonic)",
+      "code": "SBJA-HJWJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 2 in special stages (Tails only)",
+      "code": "SBJA-HJV8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 2 In Special Stages (Tails)",
+      "code": "SBJA-HJWR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 3 (Player 1)",
+      "code": "SAST-DN1A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 3 (player 1)",
+      "code": "SATA-DNTJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 3 (Player 2)",
+      "code": "SATA-DNVW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 3 (player 2)",
+      "code": "SATA-DNW8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 3 in special stages (Sonic only)",
+      "code": "SBJA-HNV2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 3 In Special Stages (Sonic)",
+      "code": "SBJA-HNWJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 3 in special stages (Tails only)",
+      "code": "SBJA-HNV8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 3 In Special Stages (Tails)",
+      "code": "SBJA-HNWR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 4 (Player 1)",
+      "code": "SAST-DT1A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 4 (player 1)",
+      "code": "SATA-DTTJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 4 (Player 2)",
+      "code": "SATA-DTVW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 4 (player 2)",
+      "code": "SATA-DTW8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 4 in special stages (Sonic only)",
+      "code": "SBJA-HTV2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 4 In Special Stages (Sonic)",
+      "code": "SBJA-HTWJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 4 in special stages (Tails only)",
+      "code": "SBJA-HTV8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 4 In Special Stages (Tails)",
+      "code": "SBJA-HTWR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 5 (Player 1)",
+      "code": "SAST-DY1A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 5 (player 1)",
+      "code": "SATA-DYTJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 5 (Player 2)",
+      "code": "SATA-DYVW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 5 (player 2)",
+      "code": "SATA-DYW8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 5 in special stages (Sonic only)",
+      "code": "SBJA-HYV2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 5 In Special Stages (Sonic)",
+      "code": "SBJA-HYWJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 5 in special stages (Tails only)",
+      "code": "SBJA-HYV8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 5 In Special Stages (Tails)",
+      "code": "SBJA-HYWR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 6 (Player 1)",
+      "code": "SAST-D21A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 6 (player 1)",
+      "code": "SATA-D2TJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 6 (Player 2)",
+      "code": "SATA-D2VW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 6 (player 2)",
+      "code": "SATA-D2W8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 6 in special stages (Sonic only)",
+      "code": "SBJA-H2V2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 6 In Special Stages (Sonic)",
+      "code": "SBJA-H2WJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 6 in special stages (Tails only)",
+      "code": "SBJA-H2V8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 6 In Special Stages (Tails)",
+      "code": "SBJA-H2WR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 7 (Player 1)",
+      "code": "SAST-D61A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 7 (player 1)",
+      "code": "SATA-D6TJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 7 (Player 2)",
+      "code": "SATA-D6VW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 7 (player 2)",
+      "code": "SATA-D6W8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 7 in special stages (Sonic only)",
+      "code": "SBJA-H6V2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 7 In Special Stages (Sonic)",
+      "code": "SBJA-H6WJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 7 in special stages (Tails only)",
+      "code": "SBJA-H6V8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 7 In Special Stages (Tails)",
+      "code": "SBJA-H6WR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 8 (Player 1)",
+      "code": "SAST-DA1A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 8 (player 1)",
+      "code": "SATA-DATJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 8 (Player 2)",
+      "code": "SATA-DAVW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 8 (player 2)",
+      "code": "SATA-DAW8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 8 in special stages (Sonic only)",
+      "code": "SBJA-HAV2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 8 In Special Stages (Sonic)",
+      "code": "SBJA-HAWJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings worth 8 in special stages (Tails only)",
+      "code": "SBJA-HAV8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rings Worth 8 In Special Stages (Tails)",
+      "code": "SBJA-HAWR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sonic becomes invisible and invincible for the rest of the level after getting hit",
+      "code": "ALTA-CA82",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sonic Becomes Invisible And Invincible For The Rest Of The Level After Getting Hit (Must Have At Least One Ring - Switch Off And Then On To Make Sonic Visible)",
+      "code": "ALTA-CA8N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sonic Doesn't Lose Rings When Hit",
+      "code": "ATTT-CA4W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sonic doesn't lose rings when hit",
+      "code": "ATTT-CA58",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sonic gets Tails' Tails",
+      "code": "FFB800:0504\nFFB83E:B000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Sonic Needs Only 1 Ring Instead Of 50 To Enter Special Stage After Touching A Star Post",
+      "code": "AH2T-CAH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sonic Needs Only 1 Ring Instead Of 50 To Enter Special Stage After Touching A Star Post",
+      "code": "AH2T-CAHN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sonic Stays Invincible For A Longer Time After Getting Hit",
+      "code": "982T-CAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sonic stays invincible for a longer time after getting hit",
+      "code": "982T-CAGL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sonic Stays Invincible For A Shorter Time After Getting Hit",
+      "code": "A02T-CAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sonic stays invincible for a shorter time after getting hit",
+      "code": "A02T-CAGL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sonic's Ring Count Goes To 99 You Get Hit 4",
+      "code": "NNTT-CACY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start most levels with some rings (1 player game only)",
+      "code": "2VAT-BCRA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Most Levels With Some Rings (1-Player Game Only - The Number Of Rings Varies With The Stage, And You Can Still Lose Rings)",
+      "code": "2VAT-BCRN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 1 Life Instead Of 3 (Player 1)",
+      "code": "AE8A-AAD2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 1 life instead of 3 (player 1)",
+      "code": "AE8A-AADN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 1 life instead of 3 (player 2)",
+      "code": "AE8A-AADW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 25 Lives (Player 1)",
+      "code": "DE8A-AAD2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 25 lives (player 1)",
+      "code": "DE8A-AADN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 25 lives (player 2)",
+      "code": "DE8A-AADW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 5 Lives (Player 1)",
+      "code": "AY8A-AAD2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 5 lives (player 1)",
+      "code": "AY8A-AADN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 5 lives (player 2)",
+      "code": "AY8A-AADW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 50 Lives (Player 1)",
+      "code": "GJ8A-AAD2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 50 lives (player 1)",
+      "code": "GJ8A-AADN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 50 Lives (Player 2)",
+      "code": "GJ8A-AAD8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 50 lives (player 2)",
+      "code": "GJ8A-AADW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 7 Lives (Player 1)",
+      "code": "A68A-AAD2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 7 lives (player 1)",
+      "code": "A68A-AADN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 7 lives (player 2)",
+      "code": "A68A-AADW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 75 Lives (Player 1)",
+      "code": "KN8A-AAD2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 75 lives (player 1)",
+      "code": "KN8A-AADN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 75 lives (player 2)",
+      "code": "KN8A-AADW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 9 Lives (Player 1)",
+      "code": "BE8A-AAD2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 9 lives (player 1)",
+      "code": "BE8A-AADN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 9 lives (player 2)",
+      "code": "BE8A-AADW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 99 Lives (Player 1)",
+      "code": "NN8A-AAD2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 99 lives (player 1)",
+      "code": "NN8A-AADN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 99 lives (player 2)",
+      "code": "NN8A-AADW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Super Sonic doesn't lose rings with time",
+      "code": "K4ZT-CA92",
+      "format": "game_genie"
+    },
+    {
+      "name": "Super Sonic Doesn't Lose Rings With Time",
+      "code": "K4ZT-CA9N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Switch F/X On For Levitate Jump For Sonic",
+      "code": "FFB012:00FE",
+      "format": "action_replay"
+    },
+    {
+      "name": "Switch F/X On For Levitate Jump For Tails",
+      "code": "FFB052:00FE",
+      "format": "action_replay"
+    },
+    {
+      "name": "Tails Doesn't Lose Rings When Hit",
+      "code": "ATTT-CA5G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Tails doesn't lose rings when hit",
+      "code": "ATTT-CA6W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Tails' Ring Count Goes To 99 When You Get Hit 5",
+      "code": "NNTT-CADJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "The Regular Level Music Plays When Super Sonic, Instead of The Super Theme",
+      "code": "ADFT-8AF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Unlimited Time",
+      "code": "FFFE24:0007",
+      "format": "action_replay"
+    },
+    {
+      "name": "Untouchable Sonic and Tails",
+      "code": "R16A-G6YC\nR16A-G6XE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Walk Thru Solid Objects",
+      "code": "J4PA-CA54",
+      "format": "game_genie"
+    },
+    {
+      "name": "Warp To End of Stage P1",
+      "code": "FFB008:003C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Warp To End of Stage P2",
+      "code": "FFB048:003C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Aquatic Ruin Act 1",
+      "code": "FFFE10:0F00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Aquatic Ruin Act 2",
+      "code": "FFFE10:0F01",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Casino Night Act 1",
+      "code": "FFFE10:0C00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Casino Night Act 2",
+      "code": "FFFE10:0C01",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Chemical Plant Act 1",
+      "code": "FFFE10:0D00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Chemical Plant Act 2",
+      "code": "FFFE10:0D01",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Death Egg",
+      "code": "FFFE10:0E00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Emerald Hill Act 1",
+      "code": "FFFE10:00\nFFFE11:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Emerald Hill Act 2",
+      "code": "FFFE10:00\nFFFE11:01",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Hill Top Act 1",
+      "code": "FFFE10:0700",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Hill Top Act 2",
+      "code": "FFFE10:0701",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Metropolis Act 1",
+      "code": "FFFE10:0400",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Metropolis Act 2",
+      "code": "FFFE10:0401",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Metropolis Act 3",
+      "code": "FFFE10:0500",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Mystic Cave Act 1",
+      "code": "FFFE10:0B00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Mystic Cave Act 2",
+      "code": "FFFE10:0B01",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Oil Ocean Act 1",
+      "code": "FFFE10:0A00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Oil Ocean Act 2",
+      "code": "FFFE10:0A01",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Sky Chase",
+      "code": "FFFE10:1000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Zone Select - Wing Fortress",
+      "code": "FFFE10:0600",
+      "format": "action_replay"
+    }
+  ]
+}

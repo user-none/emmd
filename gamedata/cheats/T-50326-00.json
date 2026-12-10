@@ -1,0 +1,392 @@
+{
+  "serial": "T-50326-00",
+  "master_code": "RH9T-860E",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Bonus Armor",
+      "code": "97ET-B88T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Campaign 1 - Infinite Armor",
+      "code": "FFACDC:270F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 1 - Infinite Guns",
+      "code": "FFAE9C:270F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 1 - Infinite Hellfires",
+      "code": "FFAF1D:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 1 - Infinite Hydras",
+      "code": "FFAEDD:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 2 - Infinite Armor",
+      "code": "FFAE14:270F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 2 - Infinite Guns",
+      "code": "FFAFD4:270F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 2 - Infinite Hellfires",
+      "code": "FFB055:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 2 - Infinite Hydras",
+      "code": "FFB015:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 3 - Infinite Armor",
+      "code": "FFB924:270F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 3 - Infinite Guns",
+      "code": "FFBAE4:270F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 3 - Infinite Hellfires",
+      "code": "FFBB65:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 3 - Infinite Hydras",
+      "code": "FFBB25:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 4 - Infinite Armor",
+      "code": "FFB61C:270F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 4 - Infinite Guns",
+      "code": "FFB7DC:270F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 4 - Infinite Hellfires",
+      "code": "FFB85D:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Campaign 4 - Infinite Hydras",
+      "code": "FFB81D:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Can choose Copilot Jake for Campaign's 1 and 2",
+      "code": "AA3A-AA90",
+      "format": "game_genie"
+    },
+    {
+      "name": "Chain gun capacity is 2,000 rounds",
+      "code": "4BST-WREN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Chain gun capacity is 5,000 rounds",
+      "code": "VBST-XGEN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Chain gun capacity is 600 rounds instead of 1,178",
+      "code": "MBST-WEEN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Chain gun inflicts 12 points of damage",
+      "code": "BVST-WAER",
+      "format": "game_genie"
+    },
+    {
+      "name": "Chain gun inflicts 2 points of damage instead of 3",
+      "code": "AKST-WAER",
+      "format": "game_genie"
+    },
+    {
+      "name": "Chain gun inflicts 6 points of damage",
+      "code": "A3ST-WAER",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enemies Don't Shoot At You",
+      "code": "JXMT-AABN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fly through buildings, rocks, etc.",
+      "code": "ADAA-AA22",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fuel capacity is 200 units",
+      "code": "3BET-AAAC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fuel capacity is 50 units instead of 100",
+      "code": "GKET-AAAC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fuel capacity is 500 units",
+      "code": "8VET-ACAC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Helicopter carries 1 passenger instead of 6",
+      "code": "AHSA-AAFR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Helicopter carries 10 passengers",
+      "code": "BMSA-AAFR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Helicopter carries 3 passengers",
+      "code": "ASSA-AAFR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Helicopter consumes fuel faster",
+      "code": "AVET-AAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Helicopter consumes fuel slower",
+      "code": "AFET-AAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Helicopter consumes no fuel",
+      "code": "ABET-AAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hellfire capacity is 25 missiles",
+      "code": "DFST-WAGJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hellfire capacity is 4 missiles instead of 8",
+      "code": "AVST-WAGJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hellfire capacity is 99 missiles",
+      "code": "NPST-WAGJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hellfire missile inflicts 200 points of damage",
+      "code": "3BST-WAGL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hellfire missile inflicts 400 points of damage",
+      "code": "WBST-WCGL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hellfire missile inflicts 50 points of damage instead of 100",
+      "code": "GKST-WAGL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hydra capacity is 100 rockets",
+      "code": "NVST-WAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hydra capacity is 20 rockets instead of 38",
+      "code": "CVST-WAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hydra capacity is 300 rockets",
+      "code": "FVST-WCFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hydra rocket inflicts 10 points of damage instead of 25",
+      "code": "BKST-WAFN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hydra rocket inflicts 100 points of damage",
+      "code": "NVST-WAFN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hydra rocket inflicts 50 points of damage",
+      "code": "GKST-WAFN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Armor",
+      "code": "ALXA-AA98\nALRT-AA2C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Armor",
+      "code": "BLXT-AA2N\nR0RT-A6TT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite capacity for all weapons",
+      "code": "AMLT-AA44",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Fuel",
+      "code": "FF10AA:270F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health [Air Superiority]",
+      "code": "FFACDD:0058",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health [Embassy City]",
+      "code": "FFB925:0058",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health [Nuclear Storm]",
+      "code": "FFB61D:0058",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health [Scud Buster]",
+      "code": "FFAE15:0058",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite lives",
+      "code": "D3ZA-AA7E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FF10B7:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "SFZA-AYZE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Load",
+      "code": "ADSA-AA7Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Passenger Load",
+      "code": "FF10B3:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "R0XT-A6TN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Maximum armor protection is 1,200",
+      "code": "0BET-AJGT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Maximum armor protection is 2,500",
+      "code": "2VET-AWGT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Maximum armor protection is 300 instead of 600",
+      "code": "FVET-ACGT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Red cross box worth 2 extra lives instead of 1",
+      "code": "SHRA-BJYR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Red cross box worth 4 extra lives",
+      "code": "SHRA-BTYR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Red cross box worth nothing",
+      "code": "AXRA-AA6R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at campaign 2",
+      "code": "AE1A-AAGG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at campaign 3",
+      "code": "AJ1A-AAGG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at campaign 4",
+      "code": "AN1A-AAGG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 1 life instead of 3",
+      "code": "AE1A-AADC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 2 lives",
+      "code": "AJ1A-AADC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 5 lives",
+      "code": "AY1A-AADC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 9 lives",
+      "code": "BE1A-AADC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Unlimited Fuel",
+      "code": "SFYA-AYY6",
+      "format": "game_genie"
+    },
+    {
+      "name": "You And Enemy Have Protection From Shots (Almost Useless)",
+      "code": "BWXT-AA2N",
+      "format": "game_genie"
+    },
+    {
+      "name": "You Have Protection From Shots",
+      "code": "ALXA-AA98",
+      "format": "game_genie"
+    }
+  ]
+}

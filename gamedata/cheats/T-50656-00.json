@@ -1,0 +1,87 @@
+{
+  "serial": "T-50656-00",
+  "master_code": "BD7A-8A82",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "1 minute periods (Only works when you leave the period length at 10 minutes)",
+      "code": "HV6A-AADA",
+      "format": "game_genie"
+    },
+    {
+      "name": "7 minute periods (Only works when you leave the period length at 10 minutes)",
+      "code": "YV6A-ACDA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Energy bars only recharge half as fast when your players are resting",
+      "code": "AV7A-AAA4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Energy bars recharge 3x as fast when your players are resting",
+      "code": "DP7A-AAA4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Energy bars recharge 4x as fast when your players are resting",
+      "code": "EV7A-AAA4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Energy bars recharge twice as fast when your players are resting",
+      "code": "CK7A-AAA4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Gets rid of some ref calls/penalties (icing, etc)",
+      "code": "AAXT-CA2A\nATWA-CA7G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite energy bars",
+      "code": "AKMT-CA6C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time (Minutes)",
+      "code": "FFC468:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Seconds)",
+      "code": "FFC469:0079",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite time (stops the clock)",
+      "code": "AKRT-CA94",
+      "format": "game_genie"
+    },
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FFC6DB:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0",
+      "code": "FFCA3F:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "The goalies can hold onto the puck 3x as long before the ref calls a face off",
+      "code": "YVKT-CCAR",
+      "format": "game_genie"
+    },
+    {
+      "name": "The puck will always stay on the ice (when shooting)",
+      "code": "A40A-AA6J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Your goalie can hold onto the puck as long as you want without the ref calling a face off",
+      "code": "AMLA-AA8G",
+      "format": "game_genie"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "serial": "G-4025-00",
+  "cheats": [
+    {
+      "name": "Enable Main Menu",
+      "code": "AKNT-CA8E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Credits",
+      "code": "AJ9T-AA7J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AKYA-AA7N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Special Weapons",
+      "code": "AVDA-CA9E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "AJ6A-AA2J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "ATDA-AN42",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keep Special Weapons After The Death",
+      "code": "AVWA-AA9Y\nAVVT-AA4N",
+      "format": "game_genie"
+    }
+  ]
+}

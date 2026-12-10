@@ -1,0 +1,95 @@
+{
+  "serial": "T-115026-00",
+  "cheats": [
+    {
+      "name": "Continue With 25 Lives",
+      "code": "DECT-AAD6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue With 9 Lives",
+      "code": "BECT-AAD6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "AMTT-AA4R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FFC485:0007",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AJCT-AA98",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FFC483:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select",
+      "code": "AF8T-AAG0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Level Select - Alien Forest",
+      "code": "FFC481:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Marine Temple",
+      "code": "FFC481:03",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - The Spaceport",
+      "code": "FFC481:04",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - The Volcano",
+      "code": "FFC481:02",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Waldo's Starship",
+      "code": "FFC481:01",
+      "format": "action_replay"
+    },
+    {
+      "name": "Start With A Little More Energy",
+      "code": "BHST-AAAJ\nBHVT-AAA8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With A Little More Energy",
+      "code": "BHST-AACY\nBHVT-AADL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With A Lot More Energy",
+      "code": "DDST-AAAJ\nDDVT-AAA8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With A Lot More Energy",
+      "code": "DDST-AACY\nDDVT-AADL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With Mega Energy",
+      "code": "9MST-AAAJ\n9MVT-AAA8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With Mega Energy",
+      "code": "9MST-AACY\n9MVT-AADL",
+      "format": "game_genie"
+    }
+  ]
+}

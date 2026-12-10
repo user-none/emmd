@@ -1,0 +1,20 @@
+{
+  "serial": "T-8110600",
+  "cheats": [
+    {
+      "name": "Enable Debug Opitions",
+      "code": "AB5A-AN3T\nACXT-AN8N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FF8C19:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0",
+      "code": "FF8C17:00",
+      "format": "action_replay"
+    }
+  ]
+}

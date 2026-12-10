@@ -1,0 +1,26 @@
+{
+  "serial": "00005514-00",
+  "master_code": "BT6A-AA6W",
+  "cheats": [
+    {
+      "name": "Can't Crash",
+      "code": "FFD9B3:0094",
+      "format": "action_replay"
+    },
+    {
+      "name": "Faster high end acceleration and higher top speed",
+      "code": "DAAA-CACL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Faster low end acceleration and higher top speed",
+      "code": "BJAA-CAFG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Your position is always reported as 1st place, not when you choose rival (switchable)",
+      "code": "RE5T-C6Z6",
+      "format": "game_genie"
+    }
+  ]
+}

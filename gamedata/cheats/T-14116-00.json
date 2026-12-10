@@ -1,0 +1,30 @@
+{
+  "serial": "T-14116-00",
+  "cheats": [
+    {
+      "name": "Infinite Rests P1 (Puzzle Mode)",
+      "code": "FF41E7:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Once you get the fairy, she'll keep coming back after every 2 pieces.",
+      "code": "AJJT-AA7Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "P1 Score Always 0",
+      "code": "FF4161:00\nFF4162:00\nFF4163:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Pieces Fall Much Slower in Normal Mode (Easy setting only)",
+      "code": "TBAA-AKNJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "The Fairy Meter Fills Up Much Faster (Doesn't apply to the Easy setting)",
+      "code": "JAKA-BAYA",
+      "format": "game_genie"
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "serial": "T-93026-01",
+  "cheats": [
+    {
+      "name": "1 Hit Kill Some Enemies",
+      "code": "FF8C71:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Auto-jump when walking Right",
+      "code": "D56T-CA4Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enemies automatically hit",
+      "code": "ACZT-CA86",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enemies can't move",
+      "code": "AC5T-CAKA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enemies walk fast",
+      "code": "AC5T-CAKY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hit Anywhere",
+      "code": "E40A-CA20",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "AAZA-AADR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Fly",
+      "code": "RELT-A600\nA2PA-AA4R\nAJPA-AA6G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AAZT-AAE8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "AM5A-CA4R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "R0ZT-C6Z2\nR17A-C6XL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "R0ZT-C6ZL\nR17A-C6XL\nR18T-C6W2\nRYAT-E6Z0\nRYAT-E6VW\nR19T-C6W2\nR17A-C6VJ\nR16T-C61R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Take less steps",
+      "code": "AART-AATA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Untouchable To Enemies",
+      "code": "ACZT-CAF0",
+      "format": "game_genie"
+    }
+  ]
+}

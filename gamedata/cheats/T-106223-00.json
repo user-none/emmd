@@ -1,0 +1,25 @@
+{
+  "serial": "T-106223-00",
+  "cheats": [
+    {
+      "name": "Infinite Ball Possession Time",
+      "code": "FF5975:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "FF5973:0059",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Score Always 0",
+      "code": "FF56DB:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Score Always 0",
+      "code": "FF577B:00",
+      "format": "action_replay"
+    }
+  ]
+}

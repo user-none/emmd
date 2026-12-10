@@ -1,0 +1,30 @@
+{
+  "serial": "T-95126-00",
+  "cheats": [
+    {
+      "name": "Debug Mode Accessible",
+      "code": "AJYT-AA3G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Shot Time",
+      "code": "FF9C9C:0025",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Seconds)",
+      "code": "FF9C9A:0049",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 1 Has A High Score (P1)",
+      "code": "FF9CD7:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0 (P2/CPU)",
+      "code": "FF9DD7:00",
+      "format": "action_replay"
+    }
+  ]
+}

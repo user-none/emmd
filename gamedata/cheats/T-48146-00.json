@@ -1,0 +1,40 @@
+{
+  "serial": "T-48146-00",
+  "cheats": [
+    {
+      "name": "Infinite Energy",
+      "code": "RGWA-G61W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AWXA-GA24",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives (Ignore HUD)",
+      "code": "FFED14:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Missiles",
+      "code": "FF0B8D:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Missles",
+      "code": "AWZA-GA86",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 9 Lives",
+      "code": "BE4A-GAER",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 99 Missles",
+      "code": "NRST-HA6E",
+      "format": "game_genie"
+    }
+  ]
+}

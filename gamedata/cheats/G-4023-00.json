@@ -1,0 +1,635 @@
+{
+  "serial": "G-4023-00",
+  "cheats": [
+    {
+      "name": "Banana Powerup (Slows Enemies)",
+      "code": "FFF10F:000F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Banana Powerup (Slows Enemies) is always active",
+      "code": "BBRT-AA5G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Debug Menu Enabled",
+      "code": "2EET-BGS4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hour Glass Powerup (Freezes Enemies)",
+      "code": "FFF111:000F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Hour Glass Powerup (Freezes Enemies) is always active",
+      "code": "BVRT-AA66",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FFF00B:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite lives (1 player game only)",
+      "code": "EK4A-AA2W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives (Player 1 - 2 player game)",
+      "code": "AK4A-AA28",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite lives (player 2)",
+      "code": "ALHT-AA48",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite rubber balls (player 1)",
+      "code": "AWAA-AA7J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite rubber balls (player 2)",
+      "code": "AWFA-AA4Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "AJZT-AA4T\nAAZT-AA42",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility P1",
+      "code": "9TZT-BCEW\nAJZT-AVEY\nF6ZT-BB60",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility P2",
+      "code": "9WGT-BCFA\nALGT-AVFC\nF8GT-BK7E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Mushroom Powerup (Speeds You Up)",
+      "code": "FFF029:000F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Player 1 starts on stage 1, field 2",
+      "code": "ABJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 1, field 3",
+      "code": "AFJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 1, field 4",
+      "code": "AKJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 1, field 5",
+      "code": "APJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 1, field 6",
+      "code": "AVJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 2, field 1",
+      "code": "AZJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 2, field 2",
+      "code": "A3JA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 2, field 3",
+      "code": "A7JA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 2, field 4",
+      "code": "BBJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 2, field 5",
+      "code": "BFJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 2, field 6",
+      "code": "BKJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 3, field 1",
+      "code": "BPJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 3, field 2",
+      "code": "BVJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 3, field 3",
+      "code": "BZJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 3, field 4",
+      "code": "B3JA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 3, field 5",
+      "code": "B7JA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 3, field 6",
+      "code": "CBJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 4, field 1",
+      "code": "CFJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 4, field 2",
+      "code": "CKJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 4, field 3",
+      "code": "CPJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 4, field 4",
+      "code": "CVJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 4, field 5",
+      "code": "CZJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 4, field 6",
+      "code": "C3JA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 5, field 1",
+      "code": "C7JA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 5, field 2",
+      "code": "DBJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 5, field 3",
+      "code": "DFJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 5, field 4",
+      "code": "DKJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 5, field 5",
+      "code": "DPJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 5, field 6",
+      "code": "DVJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 6, field 1",
+      "code": "DZJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 6, field 2",
+      "code": "D3JA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 6, field 3",
+      "code": "D7JA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 6, field 4",
+      "code": "EBJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 6, field 5",
+      "code": "EFJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts on stage 6, field 6",
+      "code": "EKJA-AABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 1, field 2",
+      "code": "ABJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 1, field 3",
+      "code": "AFJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 1, field 4",
+      "code": "AKJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 1, field 5",
+      "code": "APJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 1, field 6",
+      "code": "AVJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 2, field 1",
+      "code": "AZJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 2, field 2",
+      "code": "A3JA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 2, field 3",
+      "code": "A7JA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 2, field 4",
+      "code": "BBJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 2, field 5",
+      "code": "BFJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 2, field 6",
+      "code": "BKJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 3, field 1",
+      "code": "BPJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 3, field 2",
+      "code": "BVJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 3, field 3",
+      "code": "BZJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 3, field 4",
+      "code": "B3JA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 3, field 5",
+      "code": "B7JA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 3, field 6",
+      "code": "CBJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 4, field 1",
+      "code": "CFJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 4, field 2",
+      "code": "CKJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 4, field 3",
+      "code": "CPJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 4, field 4",
+      "code": "CVJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 4, field 5",
+      "code": "CZJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 4, field 6",
+      "code": "C3JA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 5, field 1",
+      "code": "C7JA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 5, field 2",
+      "code": "DBJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 5, field 3",
+      "code": "DFJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 5, field 4",
+      "code": "DKJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 5, field 5",
+      "code": "DPJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 5, field 6",
+      "code": "DVJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 6, field 1",
+      "code": "DZJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 6, field 2",
+      "code": "D3JA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 6, field 3",
+      "code": "D7JA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 6, field 4",
+      "code": "EBJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 6, field 5",
+      "code": "EFJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts on stage 6, field 6",
+      "code": "EKJA-AABT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at zero time",
+      "code": "AJZT-AA4T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 030 Seconds",
+      "code": "HWNA-BESJ\nD4NA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 050 Seconds",
+      "code": "HWNA-BESJ\nGLNA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 060 Seconds",
+      "code": "HWNA-BESJ\nHWNA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 080 Seconds",
+      "code": "HWNA-BESJ\nLCNA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 090 Seconds",
+      "code": "HWNA-BESJ\nMLNA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 100 Seconds",
+      "code": "HWNA-BESJ\nNWNA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 120 Seconds",
+      "code": "HWNA-BESJ\nSCNA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 150 Seconds",
+      "code": "HWNA-BESJ\nW4NA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 160 Seconds",
+      "code": "HWNA-BESJ\nYCNA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 180 Seconds",
+      "code": "HWNA-BESJ\n0WNA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 200 Seconds",
+      "code": "HWNA-BESJ\n3CNA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 240 Seconds",
+      "code": "HWNA-BESJ\n8CNA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 250 Seconds",
+      "code": "HWNA-BESJ\n9LNA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 255 Seconds",
+      "code": "HWNA-BESJ\n98NA-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 270 Seconds",
+      "code": "HWNA-BESJ\nB4NA-ACHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 300 Seconds",
+      "code": "HWNA-BESJ\nFWNA-ACHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 320 Seconds",
+      "code": "HWNA-BESJ\nJCNA-ACHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 350 Seconds",
+      "code": "HWNA-BESJ\nM4NA-ACHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 360 Seconds",
+      "code": "HWNA-BESJ\nPCNA-ACHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 400 Seconds",
+      "code": "HWNA-BESJ\nWCNA-ACHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 420 Seconds",
+      "code": "HWNA-BESJ\nYWNA-ACHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 450 Seconds",
+      "code": "HWNA-BESJ\n2LNA-ACHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 480 Seconds",
+      "code": "HWNA-BESJ\n6CNA-ACHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Every Level With 500 Seconds",
+      "code": "HWNA-BESJ\n8WNA-ACHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start stage 1, field 1 time at 200",
+      "code": "3CTA-AAAW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start stage 1, field 1 time at 50",
+      "code": "GLTA-AAAW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start stage 1, field 1 time at 80",
+      "code": "LCTA-AAAW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 10 lives (player 1)",
+      "code": "BFHT-AAF0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 10 lives (player 2)",
+      "code": "BFHT-AAGL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 2 lives (player 2)",
+      "code": "AFHT-AAGL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 2 lives instead of 3 (player 1)",
+      "code": "AFHT-AAF0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 25 rubber balls (both players)",
+      "code": "DGVA-AAC8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 6 lives (player 1)",
+      "code": "AZHT-AAF0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 6 lives (player 2)",
+      "code": "AZHT-AAGL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 75 rubber balls (both players)",
+      "code": "KRVA-AAC8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 8 lives (player 1)",
+      "code": "A7HT-AAF0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 8 lives (player 2)",
+      "code": "A7HT-AAGL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 99 rubber balls (both players)",
+      "code": "NRVA-AAC8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sun Powerup (Invincibility)",
+      "code": "FFF02F:000F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Sun Powerup (Invincibility) is always active",
+      "code": "AB3A-AA5T",
+      "format": "game_genie"
+    }
+  ]
+}

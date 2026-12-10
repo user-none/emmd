@@ -1,0 +1,35 @@
+{
+  "serial": "00004037-00",
+  "cheats": [
+    {
+      "name": "Freeze Time",
+      "code": "RE3T-A6YW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "ALCA-AA84\nALCA-AA8Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AJET-EA9J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "AAGT-EA7R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Select Starting Stage",
+      "code": "AA2T-AACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Skip ROM Check",
+      "code": "AJBT-AACJ",
+      "format": "game_genie"
+    }
+  ]
+}

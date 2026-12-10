@@ -1,0 +1,406 @@
+{
+  "serial": "T-49146-00",
+  "master_code": "AACA-AA78",
+  "cheats": [
+    {
+      "name": "65,000 Experience",
+      "code": "FFE29C:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "All Bosses Die with 1 Hit (No Health)",
+      "code": "FFE28D:0000\nFFE2A7:0000\nFFE321:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Almost invincible",
+      "code": "BD0T-AA42",
+      "format": "game_genie"
+    },
+    {
+      "name": "Amulet costs $500 (instead of $1000)",
+      "code": "8WBT-ACCN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Broad Sword costs $4000 (instead of $8000)",
+      "code": "WB7A-ACGL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Get 6 uses from the Amulet (instead of 3)",
+      "code": "A4BT-AACE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Get 6 uses from the Brosha Serum (instead of 3)",
+      "code": "A4BA-AACN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Get 6 uses from the Mirror (instead of 3)",
+      "code": "A4BA-AAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Herb costs $50 (instead of $100)",
+      "code": "GLAT-AAGN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Amulet Uses",
+      "code": "FFE2E6:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "FFE296:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Gold",
+      "code": "ALAA-AA3W\nALDA-AA5C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Item",
+      "code": "AJHT-AA2G\nAJHT-AA44\nAJHA-AA9C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Ring Power",
+      "code": "AKWT-AA5Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite ring power",
+      "code": "RFWT-A6XT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "AM0T-AA5L\nBD0T-AA42",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "R10T-A6TL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Make enemies easier to defeat",
+      "code": "KD0A-AH3A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Make enemies extremely easy to defeat",
+      "code": "KD0A-AD3A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Make enemies harder to defeat",
+      "code": "AH0A-BA3A\nRH0A-A6VC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Make enemies very easy to defeat",
+      "code": "KD0A-AS3A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Make ring power recharge cost nothing",
+      "code": "B4AA-AA3E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Makes all items cost nothing",
+      "code": "AWDA-AA5A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Max & infinite gold",
+      "code": "FFE2AA:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Defense",
+      "code": "FFE2A0:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max HP",
+      "code": "FFE298:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Strength",
+      "code": "FFE29E:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Mirror costs $250 (instead of $500)",
+      "code": "9LBA-AAG6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Necklace costs $25,000 (instead of $50,000)",
+      "code": "ZCBT-AC72",
+      "format": "game_genie"
+    },
+    {
+      "name": "Recharge ring power to 100",
+      "code": "NWAA-AAB0\nNV9T-AAFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Recharge ring power to 50 instead of 255",
+      "code": "GLAA-AAB0\nGK9T-AAFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Recharge ring power to 500",
+      "code": "8WAA-ACB0\n8V9T-ACFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Recharge ring power to 750",
+      "code": "74AA-AEB0\n739T-AEFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Recharge ring power to 999",
+      "code": "68AA-AGB0\n679T-AGFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Short Sword",
+      "code": "FFE2B6:00C0",
+      "format": "action_replay"
+    },
+    {
+      "name": "Short Sword costs $200 (instead of $400)",
+      "code": "3B7A-AADA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with all weapons, armor, shields, rings, and equipable items",
+      "code": "ETVA-ACC6\n4EVA-BADA\nC6VA-BA48",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with everything",
+      "code": "ETVA-ACC6\n4EVA-BADA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with the Banded Armor and Battle Armor",
+      "code": "TAVA-ABHW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with the Broad Sword and the Banded Slayer",
+      "code": "TAVA-ABHN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with the Chain Mail and Plate Mail",
+      "code": "TAVA-ABHT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with the Flame Sword and the Leather Armor",
+      "code": "TAVA-ABHR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with the Heal Ring and Protect Ring",
+      "code": "TAVA-ABH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with the Large Shield and Banded Shield",
+      "code": "TAVA-ABH0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with the Shield Ring and Time Ring",
+      "code": "TAVA-ABH4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with the Short Sword and Long Sword",
+      "code": "TAVA-ABHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with the the Battle Shield and Power Ring",
+      "code": "TAVA-ABH2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 0 gold",
+      "code": "AATT-AAHR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 10 hit points",
+      "code": "HTVA-BAN2\nBJVA-AAE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 10,000 experience",
+      "code": "RETT-A606\n9TTT-BCR8\nCATT-ARSA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 10,000 gold",
+      "code": "CATT-ARSR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 100 gold",
+      "code": "NTTT-AAHR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 100 hit points",
+      "code": "HTVA-BAN2\nNTVA-AAE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 15,000 experience",
+      "code": "RETT-A606\n9TTT-BCR8\nXATT-BYSA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 20,000 experience",
+      "code": "RETT-A606\n9TTT-BCR8\nEATT-A61A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 20,000 gold",
+      "code": "EATT-A61R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 25,000 experience",
+      "code": "RETT-A606\n9TTT-BCR8\nZATT-AC9A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 250 hit points",
+      "code": "HTVA-BAN2\n9JVA-AAE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 30,000 gold",
+      "code": "GATT-BL9R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 300 gold",
+      "code": "FTTT-ACHR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 37,500 experience",
+      "code": "RETT-A606\n9TTT-BCR8\nSTTT-BFHA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 40 hit points",
+      "code": "HTVA-BAN2\nFAVA-AAE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 40,000 gold",
+      "code": "JATT-B3HR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 5,000 experience",
+      "code": "RETT-A606\n9TTT-BCR8\nVATT-BGHA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 5,000 gold",
+      "code": "VATT-BGHR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 50,000 experience",
+      "code": "RETT-A606\n9TTT-BCR8\nLATT-AH1A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 50,000 gold",
+      "code": "LATT-AH1R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 500 gold",
+      "code": "8TTT-ACHR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 500 hit points",
+      "code": "HTVA-BAN2\n8TVA-ACE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 60 hit points",
+      "code": "HTVA-BAN2\nHTVA-AAE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 65,535 experience",
+      "code": "RETT-A606\n9TTT-BCR8\n96TT-B99A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 65,535 gold",
+      "code": "96TT-B99R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 700 gold",
+      "code": "1TTT-AEHR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 750 hit points",
+      "code": "HTVA-BAN2\n72VA-AEE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 80 hit points",
+      "code": "HTVA-BAN2\nLAVA-AAE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 9,999 hit points",
+      "code": "HTVA-BAN2\nB6VA-ARN4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 900 gold",
+      "code": "TTTT-AGHR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 999 hit points",
+      "code": "HTVA-BAN2\n66VA-AGE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Steel Sword",
+      "code": "FFE2B7:00C0",
+      "format": "action_replay"
+    },
+    {
+      "name": "The Mirror freezes enemies for twice as long",
+      "code": "0AHT-AJAC",
+      "format": "game_genie"
+    }
+  ]
+}

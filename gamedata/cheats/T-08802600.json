@@ -1,0 +1,56 @@
+{
+  "serial": "T-08802600",
+  "master_code": "CABT-AA3A",
+  "cheats": [
+    {
+      "name": "Infinite 57mm",
+      "code": "FFC577:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite AA-7",
+      "code": "FFC57B:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite AA-8",
+      "code": "FFC579:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite AS-7",
+      "code": "FFC57F:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite AS-8",
+      "code": "FFC57D:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Fuel",
+      "code": "RGFA-A6X4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Gun",
+      "code": "FFC575:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Start A New Game With 99 AA-8 Missiles",
+      "code": "NSDT-CAEW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start A New Game With 99 AS-8 Missiles",
+      "code": "NSDT-CAE8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start A New Game With Twice As Much Fuel",
+      "code": "6DET-CAAN",
+      "format": "game_genie"
+    }
+  ]
+}

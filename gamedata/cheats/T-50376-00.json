@@ -1,0 +1,127 @@
+{
+  "serial": "T-50376-00",
+  "master_code": "R19T-860T",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "3-point baskets worth 10",
+      "code": "BKVA-AAAW",
+      "format": "game_genie"
+    },
+    {
+      "name": "3-point baskets worth 5",
+      "code": "AZVA-AAAW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Baskets worth 3",
+      "code": "AKTT-AAF0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Baskets worth 5",
+      "code": "AZTT-AAF0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Free throws worth 10",
+      "code": "BKTT-AAFG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Free throws worth 2",
+      "code": "AKTT-AAFG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Free throws worth 4",
+      "code": "AVTT-AAFG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Free throws worth 5",
+      "code": "AZTT-AAFG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Ball Possession Time P1",
+      "code": "FFA655:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Player 1 starts with 0 timeouts",
+      "code": "AA8T-CABE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 10 points",
+      "code": "BJCA-AAHY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 15 points",
+      "code": "B6CA-AAHY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 20 points",
+      "code": "CTCA-AAHY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 25 points",
+      "code": "DECA-AAHY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 4 timeouts",
+      "code": "AT8T-CABE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 5 points",
+      "code": "AYCA-AAHY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 10 points",
+      "code": "BJCA-AAH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 15 points",
+      "code": "B6CA-AAH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 20 points",
+      "code": "CTCA-AAH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 25 points",
+      "code": "DECA-AAH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 5 points",
+      "code": "AYCA-AAH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Stop shot clock",
+      "code": "ATHA-AA2L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FFA645:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0 (P2/CPU)",
+      "code": "FFA647:00",
+      "format": "action_replay"
+    }
+  ]
+}

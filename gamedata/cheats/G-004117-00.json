@@ -1,0 +1,52 @@
+{
+  "serial": "G-004117-00",
+  "master_code": "NTBT-AA5R",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Infinite Continues",
+      "code": "AMST-AA6C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "A2EA-CA7W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AKRA-CA3E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Input Secret Number 0000",
+      "code": "AK8A-LA8Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility (Disable Hit Detection)",
+      "code": "RYEA-C6ZR\nRZNT-C6Z6\nRZPT-C6WW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Not die under press obstacles rising up on platform",
+      "code": "RYFA-C6TC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Select Game Start on Title Screen to enable Stage Select",
+      "code": "RE2T-C6Y6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with ?? Lives",
+      "code": "AZ5A-AAHN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Take Less Damage",
+      "code": "HTEA-DAEY\nAEEA-CAE0",
+      "format": "game_genie"
+    }
+  ]
+}

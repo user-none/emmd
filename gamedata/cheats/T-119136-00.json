@@ -1,0 +1,90 @@
+{
+  "serial": "T-119136-00",
+  "cheats": [
+    {
+      "name": "Enabled Jump Frenzy",
+      "code": "FF1AEF:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Ballzooka",
+      "code": "FF0435:0019",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "AKLA-AA7E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "BTJA-AA5W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FF0401:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Smart Bombs",
+      "code": "FF0437:0006",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "BWWT-AA2E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "FF0447:007A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Tokens",
+      "code": "FF0417:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "EVLA-AA4L\nABLA-AA50\nKVLA-ACD2\nABMA-AA2W\n6BMA-B72Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Marbles Are Worth 3",
+      "code": "SFHT-BNWR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Marbles Are Worth 7",
+      "code": "SFHT-B6WR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Moon Jump",
+      "code": "1G3A-A6V8\nD83A-AACA\nAC3A-BV4C\nRG3A-A6WE\nF16B-8EAA\nJD6B-8VAC\nN96B-8HAE\nAX6B-8R2G\nHX6B-9JJJ\nTD6B-9Z2L\nJ16B-9RJN\nKM6B-8AAR\nJM6B-9RJT\nKX6B-8AAW\nR16B-86TY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start Most Main Levels With More Time",
+      "code": "TPAT-ANCN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 25 Lives",
+      "code": "DEMT-AAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 50 Lives",
+      "code": "GJMT-AAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 9 Lives",
+      "code": "BEMT-AAF6",
+      "format": "game_genie"
+    }
+  ]
+}

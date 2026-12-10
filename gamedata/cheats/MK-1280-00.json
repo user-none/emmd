@@ -1,0 +1,35 @@
+{
+  "serial": "MK-1280-00",
+  "cheats": [
+    {
+      "name": "Infinite Money (Hundreds and Tens Thousands)",
+      "code": "FF8CBD:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Money (Hundreds)",
+      "code": "FF8CC3:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Money (Millions)",
+      "code": "FF8CBB:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Money (Ones)",
+      "code": "FF8CC7:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Money (Tens)",
+      "code": "FF8CC5:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Money (Thousands)",
+      "code": "FF8CC1:0099",
+      "format": "action_replay"
+    }
+  ]
+}

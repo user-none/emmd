@@ -1,0 +1,25 @@
+{
+  "serial": "T-048236-00",
+  "cheats": [
+    {
+      "name": "High Score Team 1 (P1)",
+      "code": "FF1735:0025",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "FF1719:0052",
+      "format": "action_replay"
+    },
+    {
+      "name": "Put Secret teams on Map",
+      "code": "E4KT-AASJ\nE8KT-ACSE\nFGKT-AERY\nERKT-ALSL\nEWKT-ATSW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Team 2 Score Always 0 (P2/CPU)",
+      "code": "FF1739:00",
+      "format": "action_replay"
+    }
+  ]
+}

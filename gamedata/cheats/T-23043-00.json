@@ -1,0 +1,51 @@
+{
+  "serial": "T-23043-00",
+  "master_code": "AJBT-AA5T",
+  "cheats": [
+    {
+      "name": "Automatically go to the level select screen when you start the game",
+      "code": "ALLT-EA8J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Stage Select Menu when Starting a New Game",
+      "code": "FFFE3A:0403",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Charge",
+      "code": "AKSA-AA6R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Charge",
+      "code": "FFC3AE:0800",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "AMET-CA8G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "FFFE21:0004",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "EL9A-CN8Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with a little more energy",
+      "code": "A9ST-CACN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with a lot more energy",
+      "code": "CDST-CACN",
+      "format": "game_genie"
+    }
+  ]
+}

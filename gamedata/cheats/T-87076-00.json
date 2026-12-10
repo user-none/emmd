@@ -1,0 +1,15 @@
+{
+  "serial": "T-87076-00",
+  "cheats": [
+    {
+      "name": "Always Player 1's Turn",
+      "code": "FFD2F7:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Always Player 2's Turn",
+      "code": "FFD2F7:0001",
+      "format": "action_replay"
+    }
+  ]
+}

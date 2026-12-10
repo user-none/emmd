@@ -1,0 +1,170 @@
+{
+  "serial": "MK-1204-00",
+  "cheats": [
+    {
+      "name": "Both Players Energy Refills Fast",
+      "code": "AVLA-AAJC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Choose 1 To 19 Rounds Instead Of 1 To 12 On Options Screen",
+      "code": "CTLT-AAC0\nCNLT-AAFE",
+      "format": "game_genie"
+    },
+    {
+      "name": "cpu don't fight back",
+      "code": "ABLA-AAJJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy P1",
+      "code": "FF84BD:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy P2",
+      "code": "FF853D:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Instant KO on knockdown",
+      "code": "FF85D5:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Knockout Count Is 3 Instead Of 10",
+      "code": "APDA-AADJ\nAPHT-AAEN\nAPHT-AAC6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Knockout Count Is 5",
+      "code": "AZDA-AADJ\nAZHT-AAEN\nAZHT-AAC6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Knockout Count Is 7",
+      "code": "A7DA-AADJ\nA7HT-AAEN\nA7HT-AAC6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Knockout Count Is 9",
+      "code": "BFDA-AADJ\nBFHT-AAEN\nBFHT-AAC6",
+      "format": "game_genie"
+    },
+    {
+      "name": "No Energy P1",
+      "code": "FF84BD:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "No Energy P2",
+      "code": "FF853D:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Player 1 Scores Fewer Points",
+      "code": "734T-ABYG\nYB4T-B26J\nATAT-AABY\nBJAT-AAFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Scores More Points",
+      "code": "734T-ABYG\nYB4T-B26J\nEAAT-AABY\nBJAT-AAFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1's Damage Meter Recovers Faster",
+      "code": "P3WT-BFXR\n0BWT-B25T\nCAAT-AACE\nAJAT-AAGE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1's Damage Meter Recovers More Slowly",
+      "code": "P3WT-BFXR\n0BWT-B25T\nAEAT-AACE\nAJAT-AAGE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1's Damage Meter Recovers Much Faster",
+      "code": "P3WT-BFXR\n0BWT-B25T\nJAAT-AACE\nAJAT-AAGE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Scores Fewer Points",
+      "code": "734T-ABYG\nYB4T-B26J\nBJAT-AABY\nATAT-AAFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 Scores More Points",
+      "code": "734T-ABYG\nYB4T-B26J\nBJAT-AABY\nEAAT-AAFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2's Damage Meter Recovers Faster",
+      "code": "P3WT-BFXR\n0BWT-B25T\nAJAT-AACE\nCAAT-AAGE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2's Damage Meter Recovers More Slowly",
+      "code": "P3WT-BFXR\n0BWT-B25T\nAJAT-AACE\nAEAT-AAGE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2's Damage Meter Recovers Much Faster",
+      "code": "P3WT-BFXR\n0BWT-B25T\nAJAT-AACE\nJAAT-AAGE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Referee Always Say Fight",
+      "code": "ABAA-AAJW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Referee Count Faster When The Player Is Knock Down",
+      "code": "ABDA-AA3L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Referee Only Count To 1 For Knockout",
+      "code": "ABDA-AA5G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rounds last 1 minute",
+      "code": "2PGA-AJDL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rounds last 2 minutes",
+      "code": "RPGA-AWDL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rounds last 3 minutes",
+      "code": "EPGA-A6DL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rounds last 30 seconds instead of 1:30",
+      "code": "PPGA-AEDL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rounds last 5 minutes",
+      "code": "TPGA-BRDL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rounds last 7 minutes",
+      "code": "6PGA-AAML",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rounds last 9 minues, 59 seconds",
+      "code": "57GA-A6ML",
+      "format": "game_genie"
+    },
+    {
+      "name": "Select Up To 42 Rounds",
+      "code": "ANMA-AADC",
+      "format": "game_genie"
+    }
+  ]
+}

@@ -1,0 +1,191 @@
+{
+  "serial": "00001203-00",
+  "master_code": "AJBA-AA4A",
+  "cheats": [
+    {
+      "name": "All tournament opponents will shoot birdie on each hole",
+      "code": "ACRT-BE4A",
+      "format": "game_genie"
+    },
+    {
+      "name": "All tournament opponents will shoot par on each hole",
+      "code": "BCRT-BE4A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always on same Stroke",
+      "code": "AV5A-AA4J\nAK5T-AA7E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Computer won't change wind strength during game",
+      "code": "DLLT-AA50",
+      "format": "game_genie"
+    },
+    {
+      "name": "No penalty stroke for hitting ball in water hazard or out of bounds",
+      "code": "AK5T-AA4G",
+      "format": "game_genie"
+    },
+    {
+      "name": "P1 Always on 1st Stroke",
+      "code": "FFF24A:0000\nFFF265:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1's Always Has A Hole-In-One",
+      "code": "FFF24A:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1's Always Has A Hole-In-One Every Hole (On Scoreboard)",
+      "code": "FFF265:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Set wind direction to East",
+      "code": "9WLA-BCG0\nDCLA-AAG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind direction to North",
+      "code": "9WLA-BCG0\nCCLA-AAG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind direction to Northeast",
+      "code": "9WLA-BCG0\nCWLA-AAG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind direction to Northwest",
+      "code": "9WLA-BCG0\nBWLA-AAG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind direction to South",
+      "code": "9WLA-BCG0\nACLA-AAG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind direction to Southeast",
+      "code": "9WLA-BCG0\nDWLA-AAG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind direction to Southwest",
+      "code": "9WLA-BCG0\nAWLA-AAG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind direction to West",
+      "code": "9WLA-BCG0\nBCLA-AAG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind strength to 1 (No wind)",
+      "code": "ACLA-AAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind strength to 2 (Weak)",
+      "code": "9WLA-BCG6\nAGLA-AAG8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind strength to 3",
+      "code": "9WLA-BCG6\nALLA-AAG8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind strength to 4",
+      "code": "9WLA-BCG6\nARLA-AAG8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind strength to 5 (Moderate)",
+      "code": "9WLA-BCG6\nAWLA-AAG8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind strength to 6",
+      "code": "9WLA-BCG6\nA0LA-AAG8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind strength to 7",
+      "code": "9WLA-BCG6\nA4LA-AAG8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind strength to 8",
+      "code": "9WLA-BCG6\nA8LA-AAG8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set wind strength to 9 (Strong)",
+      "code": "9WLA-BCG6\nBCLA-AAG8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at level 10",
+      "code": "BM0A-AAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at level 11",
+      "code": "BS0A-AAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at level 12",
+      "code": "BX0A-AAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at level 2",
+      "code": "AM0A-AAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at level 3",
+      "code": "AS0A-AAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at level 4",
+      "code": "AX0A-AAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at level 5",
+      "code": "A10A-AAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at level 6",
+      "code": "A50A-AAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at level 7",
+      "code": "A90A-AAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at level 8",
+      "code": "BD0A-AAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at level 9",
+      "code": "BH0A-AAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Take one shot and go to Fantasy Zone Minigame",
+      "code": "AB5T-AA9G\nBW6A-AA88",
+      "format": "game_genie"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "serial": "T-50556-00",
+  "cheats": [
+    {
+      "name": "Infinite Shot Time",
+      "code": "FFA6F5:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Timer (Seconds)",
+      "code": "FFA6ED:0059",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 1 Score Always 0 (Right Team)",
+      "code": "FFA6E5:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0 (Left Team)",
+      "code": "FFA6E7:00",
+      "format": "action_replay"
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "serial": "T-49063-00",
+  "cheats": [
+    {
+      "name": "65,000 Experience",
+      "code": "FFE29C:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "65,000 Gold",
+      "code": "FFE2AA:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "All Bosses Die With 1 Hit (No Health)",
+      "code": "FFE28D:0000\nFFE2A7:0000\nFFE321:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enabled Cheat Code Health Increase",
+      "code": "RGGA-A61A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Amulet Uses (Must Purchase Amulet First)",
+      "code": "FFE2E6:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "BDYT-AA3W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "FFE296:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Gold",
+      "code": "TCAA-ARW0\nV4DA-BRLA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Item",
+      "code": "AJHT-AA24\nAJHT-AA38\nAJHT-AA6W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Ring Power",
+      "code": "S3WT-B2FC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "R1YA-A6Z2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Max Defense",
+      "code": "FFE2A0:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max HP",
+      "code": "FFE298:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Strength",
+      "code": "FFE29E:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Short Sword",
+      "code": "FFE2B6:00C0",
+      "format": "action_replay"
+    },
+    {
+      "name": "Steel Swd",
+      "code": "FFE2B7:00C0",
+      "format": "action_replay"
+    }
+  ]
+}

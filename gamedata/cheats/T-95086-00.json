@@ -1,0 +1,1005 @@
+{
+  "serial": "T-95086-00",
+  "cheats": [
+    {
+      "name": "Allways Have Super Speed",
+      "code": "AMRA-AA3C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Almost infinite health",
+      "code": "AL8T-AA3G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always get a bonus victim/neighbor at the end of every level. See notes.",
+      "code": "ALLA-AA6G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always have 3 neighbors to save for each level (instead of 10), even if some of them got killed in the previous level. See notes.",
+      "code": "HV2T-BAR0\nAP2T-AAG2\nA32T-AA84",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always have 7 neighbors to save for each level (instead of 10), even if some of them got killed in the previous level. See notes.",
+      "code": "HV2T-BAR0\nA72T-AAG2\nA32T-AA84",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always have all 10 neighbors to save for each level, even if some of them got killed in the previous level",
+      "code": "HV2T-BAR0\nBK2T-AAG2\nA32T-AA84",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ancient Artifact worth 75, instead of 30",
+      "code": "KS4T-AAFW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Any weapon/ammo pick-up gives you 999",
+      "code": "HX4T-BENW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Automatically get the Ancient Artifacts (Holy Cross) with 255 ammo when you start walking around. See notes.",
+      "code": "9T6T-BCEJ\nSY6T-BZ6N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Automatically get the Weed Eater with 255 ammo as soon as you start walking around. See notes.",
+      "code": "9T5T-BCDL\nSN5T-BZ5R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Baby worth 1400 points, instead of 700",
+      "code": "SASA-CLGN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Bazooka Doesn't Push Back",
+      "code": "AMKA-AA7Y\nAMKA-AA76",
+      "format": "game_genie"
+    },
+    {
+      "name": "Bazooka has no kickback",
+      "code": "AMWT-AA28",
+      "format": "game_genie"
+    },
+    {
+      "name": "Bazooka worth 10, instead of 5",
+      "code": "BM4T-AAFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "BBQ Guy worth 210 points, instead of 105",
+      "code": "4JRT-CAD4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Chainsaw guys die automatically when they touch you",
+      "code": "AC0A-CA88",
+      "format": "game_genie"
+    },
+    {
+      "name": "Cheerleader worth 2000 points, instead of 1000",
+      "code": "4AZA-CRGE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue with 1/2 health",
+      "code": "A1ET-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Dog worth 1000 points, instead of 500",
+      "code": "7AWA-CGFN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each key worth 9 on pick up",
+      "code": "BH5A-AAAR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Evil School Teacher worth 100 points, instead of 10",
+      "code": "NTXA-CAHG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Explorer worth 1000 points, instead of 500",
+      "code": "7AYT-CGDT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fire extinguisher freeze time lasts much longer",
+      "code": "P2RA-DAVA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fire extinguisher keeps enemies frozen until you exit the level",
+      "code": "AJRA-CA6T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fire extinguishers worth 250, instead of 99",
+      "code": "9M4T-AAFN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fire extinguishers worth 99 on pick up",
+      "code": "NS4T-AAFN",
+      "format": "game_genie"
+    },
+    {
+      "name": "First Aid Kits worth 2",
+      "code": "AM5A-AAA6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Get 1000 points for every victim rescued after you exit (instead of 50). See notes.",
+      "code": "7CKT-AGCJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Get 500 points for every victim rescued after you exit (instead of 50). See notes.",
+      "code": "8WKT-ACCJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ghost Kid Potion lasts 2x longer",
+      "code": "1DGA-A0C8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Gold Bar worth 2000 points, instead of 1000",
+      "code": "4D5T-ARBE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Gold Pieces worth 1000 points, instead of 500",
+      "code": "7D5A-AGHN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hatchet guys (Evil Dolls) die automatically when they touch you",
+      "code": "ACEA-CA3W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Have Infinite Lives P2",
+      "code": "FFFB0E:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have Zero Humans Remaining",
+      "code": "FFFC6B:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite All Items",
+      "code": "AMXT-AA2G\nAMZA-AA9G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Ancient Artifacts",
+      "code": "FFFA7C:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Bazooka",
+      "code": "FFFA7E:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Decoy",
+      "code": "FFFAA2:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Fire Extinguishers",
+      "code": "FFFA76:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite First Aids",
+      "code": "FFFA9C:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Footballs",
+      "code": "FFFA8C:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Ghost Potion",
+      "code": "FFFA94:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FFFA47:000A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health Extra",
+      "code": "AMZA-AA7A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Ice Pops",
+      "code": "FFFA84:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Ice Pops 2",
+      "code": "FFFA86:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Keys",
+      "code": "FFFA8E:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite keys once you have at least one",
+      "code": "AMVA-AA4G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite lives",
+      "code": "A47A-AA6W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AL7A-AA6W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Martian Bubble Guns",
+      "code": "FFFA78:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Monster Potion",
+      "code": "FFFA92:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Monster Potion 2",
+      "code": "FFFA98:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Pandora's Box",
+      "code": "FFFA9E:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Random Potion",
+      "code": "FFFA96:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Silver Ware",
+      "code": "FFFA8A:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Skeleton Keys - Both Players",
+      "code": "AMVA-AA8C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Skull Key",
+      "code": "FFFAA0:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Soda Pop Cans",
+      "code": "FFFA80:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite special items once you have at least 1 (Except Keys)",
+      "code": "DDXT-AA2G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Speed Shoes",
+      "code": "FFFA90:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite weapons once you have at least 1",
+      "code": "AMWA-AA88",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Weedeaters",
+      "code": "FFFA7A:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Inner-Tuber worth 200 points, instead of 100",
+      "code": "3AYA-CAAY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "AC8T-AN3C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "FF05AD:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility (alt)",
+      "code": "R08A-A61T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility against Ground Hazards (Weeds, Spikes, Electricity, Cacti, Cobwebs?) - Both Players",
+      "code": "DX5T-AA50",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility against Martian Bubble Gun",
+      "code": "D55T-AA86",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible To Giant Baby Stomps",
+      "code": "CD6A-AA32",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible To Jelly Blobs",
+      "code": "BX6A-AA3C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keys worth 2",
+      "code": "AM5A-AAAR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Kill some enemies with 1 hit",
+      "code": "ACEA-CA5W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Level select",
+      "code": "VWXT-B38N\n3CXT-BX8T\nG8YT-AAG4\nRGZA-A6XT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Makes the squirt gun ultra strong (kills most enemies with 1 hit)",
+      "code": "937A-EAGG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Maximum number of Lives is 10, instead of 6",
+      "code": "BH5A-AAFW\nBGLA-AAG6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Monster Potion lasts twice as long",
+      "code": "YDFA-A8D6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Monster Potion worth 2",
+      "code": "AM5A-AAAW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Most enemies completely ignore you and the neighbors (they never chase after you). See notes.",
+      "code": "RZSA-A6ZR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Neighbors are invincible",
+      "code": "RY2A-C610",
+      "format": "game_genie"
+    },
+    {
+      "name": "Only have to save 3 neighbors (instead of 10) to finish each level. See notes.",
+      "code": "AP0A-AACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Only have to save 7 neighbors (instead of 10) to finish each level. See notes.",
+      "code": "A70A-AACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Only need 20,000 points for bonus victim",
+      "code": "EB2T-A6VT\nECLA-A6YR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Package of soda pop cans worth 99",
+      "code": "NS4T-AAF0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Package of squirt guns worth 999",
+      "code": "694T-AGFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Pandora's Box worth 2",
+      "code": "AM5A-AAA8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Pause and unpause to exit to next level. See notes.",
+      "code": "9V4A-BCG6\nPP4A-B39A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Pause the game to get 255 Monster Potions. See notes.",
+      "code": "9V4A-BCH0\nWP4A-BZ94",
+      "format": "game_genie"
+    },
+    {
+      "name": "Pause the game to get the Bazooka along with 255 ammo. See notes.",
+      "code": "9V4A-BCHN\nS74A-BZ9T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play as the Monster. See notes.",
+      "code": "P49T-BE16",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play unused song at title screen",
+      "code": "AF0T-AAB4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Prevent Tourist Couple from transforming into Werewolves",
+      "code": "AT3A-AA4R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Prevent Tourist Couple from transforming into Werewolves",
+      "code": "FFFBD5:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Shoot thru walls",
+      "code": "RZPA-A6VT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Skeleton Keys worth 2",
+      "code": "AM5A-AABA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Soda Pop Cans are 2x stronger",
+      "code": "A37A-EAGW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Soda Pop Cans are 3x stronger",
+      "code": "BF7A-EAGW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Soda Pop Cans worth 50, instead of 20",
+      "code": "GM4T-AAF0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Soldier worth 200 points, instead of 100",
+      "code": "3AVA-CAEC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Speed Shoes last 2x longer",
+      "code": "YXXA-ANDT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Speed Shoes worth 2",
+      "code": "AM5A-AAAT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Squirt Gun is 2x stronger",
+      "code": "AK7A-EAGG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Squirt Gun is 4x stronger",
+      "code": "AV7A-EAGG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Squirt Guns worth 250, instead of 99",
+      "code": "9M4T-AAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start every level with 04 neighbors",
+      "code": "AV2T-BA80\nAK2T-AA82\nBLLA-AA8C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start every level with 07 neighbors",
+      "code": "A72T-BA80\nAK2T-AA82\nBLLA-AA8C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start every level with 10 neighbors",
+      "code": "BK2T-BA80\nAK2T-AA82\nBLLA-AA8C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Bonus Level Cheerleaders vs the Monsters",
+      "code": "G70A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Bonus Level Curse of the Pharaohs",
+      "code": "GZ0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Bonus Level Day of the Tentacle",
+      "code": "GP0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Bonus Level Mushroom Men",
+      "code": "G30A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Bonus Level Someplace Very Warm",
+      "code": "GV0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Bonus Level Son of Dr. Tongue",
+      "code": "GK0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Credit Level Monsters Among Us",
+      "code": "GF0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 10",
+      "code": "BK0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 11",
+      "code": "BP0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 12",
+      "code": "BV0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 13",
+      "code": "BZ0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 14",
+      "code": "B30A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 15",
+      "code": "B70A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 16",
+      "code": "CB0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 17",
+      "code": "CF0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 18",
+      "code": "CK0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 19",
+      "code": "CP0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 2",
+      "code": "AK0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 20",
+      "code": "CV0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 21",
+      "code": "CZ0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 22",
+      "code": "C30A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 23",
+      "code": "C70A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 24",
+      "code": "DB0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 25",
+      "code": "DF0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 26",
+      "code": "DK0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 27",
+      "code": "DP0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 28",
+      "code": "DV0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 29",
+      "code": "DZ0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 3",
+      "code": "AP0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 30",
+      "code": "D30A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 31",
+      "code": "D70A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 32",
+      "code": "EB0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 33",
+      "code": "EF0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 34",
+      "code": "EK0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 35",
+      "code": "EP0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 36",
+      "code": "EV0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 37",
+      "code": "EZ0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 38",
+      "code": "E30A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 39",
+      "code": "E70A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 4",
+      "code": "AV0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 40",
+      "code": "FB0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 41",
+      "code": "FF0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 42",
+      "code": "FK0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 43",
+      "code": "FP0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 44",
+      "code": "FV0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 45",
+      "code": "FZ0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 46",
+      "code": "F30A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 47",
+      "code": "F70A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Level 48",
+      "code": "GB0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 5",
+      "code": "AZ0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 6",
+      "code": "A30A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 7",
+      "code": "A70A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 8",
+      "code": "BB0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on level 9",
+      "code": "BF0A-AAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 1 life",
+      "code": "AB2T-AABJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 1/2 health",
+      "code": "AZ2T-AAA6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 10 lives",
+      "code": "BF2T-AABJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 100 shots in starting weapon",
+      "code": "NV2T-AAB4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 50 shots in starting weapon",
+      "code": "GK2T-AAB4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 500 shots in starting weapon",
+      "code": "8V2T-ACB4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 7 lives",
+      "code": "A32T-AABJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 9 first aid kits instead of 1",
+      "code": "BF2T-AACG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 900 shots in starting weapon",
+      "code": "TV2T-AGB4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with a decoy",
+      "code": "NV2T-AACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with a ghost potion",
+      "code": "L32T-AACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with a monster potion",
+      "code": "LV2T-AACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with a pandora's box",
+      "code": "NB2T-AACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with a random potion",
+      "code": "MB2T-AACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with a skeleton key",
+      "code": "NK2T-AACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with ancient artifacts",
+      "code": "H32T-AAB6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with bazookas",
+      "code": "JB2T-AAB6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with fire extinguishers",
+      "code": "HB2T-AAB6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with footballs",
+      "code": "K32T-AAB6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with ice pops",
+      "code": "J32T-AAB6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with martian bubble guns",
+      "code": "HK2T-AAB6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with plates",
+      "code": "KK2T-AAB6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with silverware",
+      "code": "KV2T-AAB6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with soda pop cans instead of squirt guns",
+      "code": "JK2T-AAB6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with speed shoes instead of a first aid kit",
+      "code": "LK2T-AACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with tomatoes",
+      "code": "JV2T-AAB6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with weedeaters",
+      "code": "HV2T-AAB6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Title screen music / sound effect / sample modifier",
+      "code": "AB0T-AAB4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Tourist Couple worth 400 points, instead of 200",
+      "code": "WA0A-CCA4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Trampoline Girl worth 600 points, instead of 300",
+      "code": "MATA-CEFY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Walk through walls, buildings, etc",
+      "code": "RZMT-A6WW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Walk thru walls and Walk on water while you're the Monster",
+      "code": "RZMT-A6W2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Weapons Infinite Squirt Gun",
+      "code": "FFFA74:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Weed-Eater is 2x stronger",
+      "code": "AK7A-EAGN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Weed-Eater is 4x stronger",
+      "code": "AV7A-EAGN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Weed-eater worth 500, instead of 300",
+      "code": "8X4T-ACFT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Zombies die automatically when they touch you",
+      "code": "ABKT-CA7R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Zombies don't respawn, and most other enemies are gone",
+      "code": "AJMT-CA78",
+      "format": "game_genie"
+    }
+  ]
+}

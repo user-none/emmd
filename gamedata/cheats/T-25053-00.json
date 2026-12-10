@@ -1,0 +1,55 @@
+{
+  "serial": "T-25053-00",
+  "cheats": [
+    {
+      "name": "Freeze Time",
+      "code": "FF7F81:0037",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Credit",
+      "code": "FF7F95:0007",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite energy",
+      "code": "ATMA-AA3A\nATMA-AA3T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "E2MA-AR28",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "FF011F:00BF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite lives",
+      "code": "AJEA-AA8A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "AJ5T-AA6W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "AJ5T-AA7N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "RYLT-A616",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump Midair",
+      "code": "FF0109:00D0",
+      "format": "action_replay"
+    }
+  ]
+}

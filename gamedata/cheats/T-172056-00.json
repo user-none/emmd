@@ -1,0 +1,22 @@
+{
+  "serial": "T-172056-00",
+  "master_code": "R09B-86XJ",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Never Miss A Shot",
+      "code": "N40T-0A52\nHC0T-0THA\nAW0T-0VHC\n900T-17SE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FFF97F:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0 (P2/CPU)",
+      "code": "FFF8E7:00",
+      "format": "action_replay"
+    }
+  ]
+}

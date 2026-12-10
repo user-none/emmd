@@ -1,0 +1,105 @@
+{
+  "serial": "T-08132601",
+  "cheats": [
+    {
+      "name": "Display Shot% Powerup",
+      "code": "FF1D39:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Dunk and Layup From Anywhere",
+      "code": "AAXB-LA2R\nPJXB-LCAT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Shot Clock",
+      "code": "FF1F39:0018",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Shot Clock (Team 1)",
+      "code": "FF1F3B:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Seconds)",
+      "code": "FF1F15:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Turbo P1 (Team 1)",
+      "code": "FF3BA7:0020",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Turbo P2 (Team 2)",
+      "code": "FF3DE7:0020",
+      "format": "action_replay"
+    },
+    {
+      "name": "Juice Mode Powerup",
+      "code": "FF1D3B:0002",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Interception Powerup",
+      "code": "FF1D29:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Infinite Turbo",
+      "code": "FF3CC7:0020",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Infinite Turbo Powerup",
+      "code": "FF1E1B:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Interception Powerup",
+      "code": "FF1D2B:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 On-Fire Powerup",
+      "code": "FF1E17:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Super Dunk Powerup",
+      "code": "FF1E13:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Interception Powerup",
+      "code": "FF1D2D:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Infinite Turbo",
+      "code": "FF3F07:0020",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Infinite Turbo Powerup",
+      "code": "FF1E1D:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Interception Powerup",
+      "code": "FF1D2F:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 On-Fire Powerup",
+      "code": "FF1E19:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Super Dunk Powerup",
+      "code": "FF1E15:0001",
+      "format": "action_replay"
+    }
+  ]
+}

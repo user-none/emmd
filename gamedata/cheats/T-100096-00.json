@@ -1,0 +1,30 @@
+{
+  "serial": "T-100096-00",
+  "cheats": [
+    {
+      "name": "Fake Have Tons Of Money",
+      "code": "FFA262:0099\nFFA262:0099\nFFA264:0099\nFFA264:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Fake Have Tons of Money",
+      "code": "FFA262:0099\nFFA263:0099\nFFA264:0099\nFFA265:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Start a new game with $900. See notes.",
+      "code": "AD7V-LWH0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start a new game with $9000. See notes.",
+      "code": "AD7V-MBH0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With $1 Million",
+      "code": "FFA262:0001",
+      "format": "action_replay"
+    }
+  ]
+}

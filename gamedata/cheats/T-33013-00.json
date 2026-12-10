@@ -1,0 +1,45 @@
+{
+  "serial": "T-33013-00",
+  "cheats": [
+    {
+      "name": "Can Charge Up Longer P1",
+      "code": "FFC018:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Credit",
+      "code": "AWTA-AA3L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Credit",
+      "code": "FFE067:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives P1",
+      "code": "FFC016:000A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives P2",
+      "code": "FFC216:000A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Keep Special Helpers Shots And Power of Weapons After The Death",
+      "code": "ALKT-AA6J\nALSA-AA6J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keep Special Helpers Shots And Power of Weapons After The Death",
+      "code": "FFC011:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Less SFX",
+      "code": "FFC017:0000",
+      "format": "action_replay"
+    }
+  ]
+}

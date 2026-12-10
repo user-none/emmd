@@ -1,0 +1,52 @@
+{
+  "serial": "T-50076-01",
+  "master_code": "R19T-R6Z8",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Infinite Energy",
+      "code": "AKTA-AA5A\nAJ6T-AA9E\nAJTT-AA54",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "FF01C0:00E6",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AKDT-AA4C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives (Alternate Code)",
+      "code": "FF13AF:0005",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Potions",
+      "code": "AK7T-AA7G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "FF0A7B:0010",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "RY8T-A6Y4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible",
+      "code": "FF13B1:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Unlimited Lives",
+      "code": "E34A-JABG",
+      "format": "game_genie"
+    }
+  ]
+}

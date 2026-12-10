@@ -1,0 +1,30 @@
+{
+  "serial": "T-25073-00",
+  "cheats": [
+    {
+      "name": "Disable Debug Invincibility",
+      "code": "FF0001:0010",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enable Debug Invincibility",
+      "code": "FF0001:0018",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enable Debug Invincibility",
+      "code": "GAZT-AA32",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "DADA-AA8G\nDADA-AA5L\nBADA-AA66",
+      "format": "game_genie"
+    },
+    {
+      "name": "Pause the game, press C, then unpause for Debug menu",
+      "code": "AANA-BE5C",
+      "format": "game_genie"
+    }
+  ]
+}

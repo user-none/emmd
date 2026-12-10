@@ -1,0 +1,382 @@
+{
+  "serial": "T-50566-00",
+  "master_code": "R19T-86VA",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "1st and 15 after a kickoff or a 1st down",
+      "code": "ZBST-4AG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "1st and 15 after a punt or loss of downs",
+      "code": "ZA1T-4AAW",
+      "format": "game_genie"
+    },
+    {
+      "name": "1st and 20 after a kickoff or a 1st down",
+      "code": "6BST-4AG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "1st and 20 after a punt or loss of downs",
+      "code": "6A1T-4AAW",
+      "format": "game_genie"
+    },
+    {
+      "name": "1st and 5 after a kickoff or a 1st down",
+      "code": "HBST-4AG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "1st and 5 after a punt or loss of downs",
+      "code": "HA1T-4AAW",
+      "format": "game_genie"
+    },
+    {
+      "name": "1st and 50 after a kickoff or a 1st down",
+      "code": "GBST-4EG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "1st and 50 after a punt or loss of downs",
+      "code": "GA1T-4EAW",
+      "format": "game_genie"
+    },
+    {
+      "name": "1st and goal after a kickoff or a 1st down",
+      "code": "NBST-4JG2",
+      "format": "game_genie"
+    },
+    {
+      "name": "1st and goal after a punt or loss of downs",
+      "code": "NA1T-4JAW",
+      "format": "game_genie"
+    },
+    {
+      "name": "2 downs to get a 1st down instead of 4",
+      "code": "AKBA-0AGR\nAKTA-4ADY",
+      "format": "game_genie"
+    },
+    {
+      "name": "2 point conversion worth 0 points",
+      "code": "AJMA-4A50",
+      "format": "game_genie"
+    },
+    {
+      "name": "2 point conversion worth 1 point",
+      "code": "REMA-5EX0",
+      "format": "game_genie"
+    },
+    {
+      "name": "2 point conversion worth 3 points",
+      "code": "REMA-5NX0",
+      "format": "game_genie"
+    },
+    {
+      "name": "2 point conversion worth 4 points",
+      "code": "REMA-5TX0",
+      "format": "game_genie"
+    },
+    {
+      "name": "2 point conversion worth 5 points",
+      "code": "REMA-5YX0",
+      "format": "game_genie"
+    },
+    {
+      "name": "2 point conversion worth 6 points",
+      "code": "REMA-52X0",
+      "format": "game_genie"
+    },
+    {
+      "name": "2 point conversion worth 7 points",
+      "code": "REMA-56X0",
+      "format": "game_genie"
+    },
+    {
+      "name": "2 point conversion worth 8 points",
+      "code": "REMA-5AX0",
+      "format": "game_genie"
+    },
+    {
+      "name": "3 downs to get a 1st down instead of 4",
+      "code": "APBA-0AGR\nAPTA-4ADY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can not be tackled",
+      "code": "ABMA-4A4N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can run out of bounds on the sidelines and easily run all the way for a touchdown (Right side only)",
+      "code": "FA4T-2A3C\nDALA-4A2W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can run over land mines without blowing up and fumbling the ball",
+      "code": "BJ5T-2A4R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can run over open areas on the field without being sucked out",
+      "code": "FA4A-2A9L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each quarter is 1 minute long",
+      "code": "AG2T-0CHE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each quarter is 15 minutes long",
+      "code": "B82T-0CHE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each quarter is 30 minutes long",
+      "code": "D42T-0CHE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra point worth 0 points",
+      "code": "AJXT-4A46",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra point worth 2 points",
+      "code": "REXT-5JW6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra point worth 3 points",
+      "code": "REXT-5NW6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra point worth 4 points",
+      "code": "REXT-5TW6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra point worth 5 points",
+      "code": "REXT-5YW6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra point worth 6 points",
+      "code": "REXT-52W6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra point worth 7 points",
+      "code": "REXT-56W6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra point worth 8 points",
+      "code": "REXT-5AW6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Field goal worth 0 points",
+      "code": "AJXT-4A6Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Field goal worth 1 point",
+      "code": "REXT-5EYY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Field goal worth 2 points",
+      "code": "REXT-5JYY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Field goal worth 4 points",
+      "code": "REXT-5TYY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Field goal worth 5 points",
+      "code": "REXT-5YYY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Field goal worth 6 points",
+      "code": "REXT-52YY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Field goal worth 7 points",
+      "code": "REXT-56YY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Field goal worth 8 points",
+      "code": "REXT-5AYY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite timeouts",
+      "code": "RHJA-461A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Kick meter goes up to 1/3 maximum",
+      "code": "BXXA-2AH8\nBXXT-2AAG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Kick meter goes up to 2/3 maximum",
+      "code": "DDXA-2AH8\nDDXT-2AAG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Once kick meter reaches maximum, it stays there",
+      "code": "RHXT-26TR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play clock is 15 seconds",
+      "code": "CWSA-4AG6\nCXJT-4ADN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play clock is 30 seconds",
+      "code": "D4SA-4AG6\nD5JT-4ADN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play clock is 60 seconds",
+      "code": "HWSA-4AG6\nHXJT-4ADN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play clock is 90 seconds",
+      "code": "MLSA-4AG6\nMMJT-4ADN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play clock is infinite",
+      "code": "RGSA-460L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Safety worth 0 points",
+      "code": "AL7T-2A36",
+      "format": "game_genie"
+    },
+    {
+      "name": "Safety worth 1 point",
+      "code": "RG7T-3EV6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Safety worth 3 points",
+      "code": "RG7T-3NV6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Safety worth 4 points",
+      "code": "RG7T-3TV6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Safety worth 5 points",
+      "code": "RG7T-3YV6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Safety worth 6 points",
+      "code": "RG7T-32V6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Safety worth 7 points",
+      "code": "RG7T-36V6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Safety worth 8 points",
+      "code": "RG7T-3AV6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 0 timeouts",
+      "code": "ADKT-3A7E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 1 timeout",
+      "code": "AHKT-3A7E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 2 timeouts",
+      "code": "AMKT-3A7E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 5 timeouts",
+      "code": "A1KT-3A7E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 8 timeouts",
+      "code": "BDKT-3A7E",
+      "format": "game_genie"
+    },
+    {
+      "name": "The down never increments",
+      "code": "AKTA-4A2E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Timeouts not reset at halftime",
+      "code": "AXEA-4A9L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Touchdown worth 0 points",
+      "code": "AJMA-4A22",
+      "format": "game_genie"
+    },
+    {
+      "name": "Touchdown worth 1 point",
+      "code": "REMA-5ET2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Touchdown worth 2 points",
+      "code": "REMA-5JT2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Touchdown worth 3 points",
+      "code": "REMA-5NT2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Touchdown worth 4 points",
+      "code": "REMA-5TT2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Touchdown worth 5 points",
+      "code": "REMA-5YT2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Touchdown worth 7 points",
+      "code": "REMA-56T2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Touchdown worth 8 points",
+      "code": "REMA-5AT2",
+      "format": "game_genie"
+    }
+  ]
+}

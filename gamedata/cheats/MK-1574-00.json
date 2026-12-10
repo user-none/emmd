@@ -1,0 +1,40 @@
+{
+  "serial": "MK-1574-00",
+  "cheats": [
+    {
+      "name": "Infinite Ammo Shadow",
+      "code": "FF9C71:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Ammo Taschile",
+      "code": "FF978F:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Ammo Zach",
+      "code": "FF92AD:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "HVZA-DJM4\nJKZA-D0NA\nHVZA-CAD6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy Shadow",
+      "code": "FF9C6B:004B",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy Tashile",
+      "code": "FF9789:0064",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy Zach",
+      "code": "FF92A7:0078",
+      "format": "action_replay"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "serial": "T-50756-00",
+  "master_code": "R0MV-86VR",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Infinite Ball Possession",
+      "code": "FF90CD:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Sound Test Unlocked Under Coaching Options",
+      "code": "A65A-CAD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FF90D7:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0 (P2/CPU)",
+      "code": "FF90D3:00",
+      "format": "action_replay"
+    }
+  ]
+}

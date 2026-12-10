@@ -1,0 +1,35 @@
+{
+  "serial": "T-8142650",
+  "cheats": [
+    {
+      "name": "Anchor & Coin Salvage",
+      "code": "FF0744:0403",
+      "format": "action_replay"
+    },
+    {
+      "name": "Boot & Bottle Salvage",
+      "code": "FF074A:0A09",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enables \"TESTING123\" Password",
+      "code": "CYLT-B4FN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fire Extinguisher & Chalice Salvage",
+      "code": "FF0746:0605",
+      "format": "action_replay"
+    },
+    {
+      "name": "Rock & Rope Salvage",
+      "code": "FF0742:0201",
+      "format": "action_replay"
+    },
+    {
+      "name": "Wrench & Hook Salvage",
+      "code": "FF0748:0807",
+      "format": "action_replay"
+    }
+  ]
+}

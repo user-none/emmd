@@ -1,0 +1,146 @@
+{
+  "serial": "T-104026-02",
+  "master_code": "AACA-AA86",
+  "cheats": [
+    {
+      "name": "Almost No Health For Enemy While Sword Fighting",
+      "code": "FF69BF:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Cannons Reload Much Faster During Sea Battles",
+      "code": "FFFF41:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Don't get charged in shops (sugar, food, goods).",
+      "code": "ALKA-AA2N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Don't Lose Any Crew Members When You Have Sword Fights (Although You Can Still Lose The Duel)",
+      "code": "AMRA-AA2J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enemy Cannons Can Only Shoot At You Once During A Battle",
+      "code": "RG6A-C6VA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Have Lots of Money",
+      "code": "FF01E0:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have Lots of Money ($9,999,990)",
+      "code": "FF01DF:000F\nFF01E0:423F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have Lots of Money ($99,990)",
+      "code": "FF01E0:270F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have Lots of Money ($99,999,990)",
+      "code": "FF01DF:0098\nFF01E0:967F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have Lots of Money ($999,990)",
+      "code": "FF01DF:0001\nFF01E0:869F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have Money Maxed Out",
+      "code": "FF01E0:00FF\nFF01E0:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite energy during sword fights, plus your opponent won't gain any energy when he hits you (this makes it much easier to win the fight).",
+      "code": "A5EA-AA96",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite energy during sword fights.",
+      "code": "AMEA-AA96",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health While Sword Fighting",
+      "code": "FF12FB:0024",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Crew Members",
+      "code": "FF01C5:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Merchant Always Has 9 Cannons (In Ship Merchant Area)",
+      "code": "FF01C6:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Never age (your age and health will never change).",
+      "code": "AMYT-AA4J",
+      "format": "game_genie"
+    },
+    {
+      "name": "The Number of Cannons You Have Doesn't Decrease When You Try To Sell Them At Seaside Towns",
+      "code": "AJ1A-AA84",
+      "format": "game_genie"
+    },
+    {
+      "name": "When You Choose English Buccaneer As Your Nationality, You Will Start The Game With $20,000 Gold! (Instead Of Only $2000 Gold)",
+      "code": "4BKA-JRC0",
+      "format": "game_genie"
+    },
+    {
+      "name": "When You Choose English Buccaneer As Your Nationality, You Will Start The Game With $5000 Gold! (Instead Of Only $2000 Gold)",
+      "code": "8VKA-JCC0",
+      "format": "game_genie"
+    },
+    {
+      "name": "When You Choose English Buccaneer As Your Nationality, You Will Start The Game With $80,000 Gold! (Instead Of Only $2000 Gold)",
+      "code": "JBKA-K8C0",
+      "format": "game_genie"
+    },
+    {
+      "name": "When You Choose English Buccaneer As Your Nationality, You Will Start The Game With 12 Cannons (Instead Of Only 8)",
+      "code": "AFKA-J2CY",
+      "format": "game_genie"
+    },
+    {
+      "name": "When You Choose English Buccaneer As Your Nationality, You Will Start The Game With 20 Cannons (Instead Of Only 8)",
+      "code": "AFKA-KJCY",
+      "format": "game_genie"
+    },
+    {
+      "name": "When You Choose English Buccaneer As Your Nationality, You Will Start The Game With 250 Crew Members (Instead Of Only 40)",
+      "code": "9KKA-JACW",
+      "format": "game_genie"
+    },
+    {
+      "name": "When You Choose English Buccaneer As Your Nationality, You Will Start The Game With 30 Crew Members (Instead of 40)",
+      "code": "D3KA-JACW",
+      "format": "game_genie"
+    },
+    {
+      "name": "When You Choose English Buccaneer As Your Nationality, You Will Start The Game With 56 Crew Members (Instead Of Only 40)",
+      "code": "HBKA-JACW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Your ship always sails faster on map",
+      "code": "CLXA-CA2Y\nECXA-DA3J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Your ship always sails much faster on map",
+      "code": "CLXA-CA2Y\nG4XA-DA3J",
+      "format": "game_genie"
+    }
+  ]
+}

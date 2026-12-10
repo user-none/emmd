@@ -1,0 +1,25 @@
+{
+  "serial": "MK-1230-00",
+  "cheats": [
+    {
+      "name": "Infinite Time (Minutes)",
+      "code": "FF57C4:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Seconds)",
+      "code": "FF57C5:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FF50B1:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0",
+      "code": "FF5B02:00",
+      "format": "action_replay"
+    }
+  ]
+}

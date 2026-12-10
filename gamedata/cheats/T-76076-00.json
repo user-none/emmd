@@ -1,0 +1,15 @@
+{
+  "serial": "T-76076-00",
+  "cheats": [
+    {
+      "name": "CHRM Maxed At 255",
+      "code": "FF0FFC:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "HLTH Maxed At 255",
+      "code": "FF0FFA:00FF",
+      "format": "action_replay"
+    }
+  ]
+}

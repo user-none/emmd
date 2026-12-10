@@ -1,0 +1,75 @@
+{
+  "serial": "T-103026-00",
+  "cheats": [
+    {
+      "name": "Infinite Energy",
+      "code": "SERA-DE0N\n96RA-CAGR\nG2RA-D0RT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy P1",
+      "code": "FF3B37:003C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy P2",
+      "code": "FF3D37:003C",
+      "format": "action_replay"
+    },
+    {
+      "name": "No Energy P1",
+      "code": "FF3B37:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "No Energy P2",
+      "code": "FF3D37:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Is Frozen In-Place",
+      "code": "FF3B2B:00A2",
+      "format": "action_replay"
+    },
+    {
+      "name": "Stage Select - Stage 1",
+      "code": "FF15F9:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Stage Select - Stage 2",
+      "code": "FF15F9:01",
+      "format": "action_replay"
+    },
+    {
+      "name": "Stage Select - Stage 3",
+      "code": "FF15F9:02",
+      "format": "action_replay"
+    },
+    {
+      "name": "Stage Select - Stage 4",
+      "code": "FF15F9:03",
+      "format": "action_replay"
+    },
+    {
+      "name": "Stage Select - Stage 5",
+      "code": "FF15F9:04",
+      "format": "action_replay"
+    },
+    {
+      "name": "Stage Select - Stage 6",
+      "code": "FF15F9:05",
+      "format": "action_replay"
+    },
+    {
+      "name": "Stage Select - Stage 7",
+      "code": "FF15F9:06",
+      "format": "action_replay"
+    },
+    {
+      "name": "Stage Select - Stage 8",
+      "code": "FF15F9:07",
+      "format": "action_replay"
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "serial": "MK-1062-00",
+  "cheats": [
+    {
+      "name": "ACME Flags Are Worth 2 Points (Instead of Only 1)",
+      "code": "HBWA-PJ0Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "ACME Flags Are Worth 5 Points (Instead of Only 1)",
+      "code": "HBWA-PY0Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Clock Counts Down Faster",
+      "code": "EACT-NAEL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Clock Counts Down Much Slower (Clock May Look Weird)",
+      "code": "S6CT-NAEL\nFJCT-NAE0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Clock Counts Down Slower",
+      "code": "S6CT-NAEL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Coyote walks much faster (much easier to catch the Roadrunner)",
+      "code": "BC5A-LAH4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Continue",
+      "code": "ATEA-LA86",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "AW4A-LA2R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "C44A-LA2N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lightning Bolt Speed Items",
+      "code": "FF0019:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AX9T-LA9A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FF0017:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "FFBD83:0021",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Turbo",
+      "code": "AWTT-LA76",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keep Acme Points After The Death",
+      "code": "AXNT-JA7G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keep Turbo After The Death",
+      "code": "AX9T-LA76",
+      "format": "game_genie"
+    },
+    {
+      "name": "Press A on Title Screen for Debug Menu",
+      "code": "FFF7F7:0006",
+      "format": "action_replay"
+    },
+    {
+      "name": "Press A on Title Screen for Debug Menu",
+      "code": "REKA-L6Z2",
+      "format": "game_genie"
+    }
+  ]
+}

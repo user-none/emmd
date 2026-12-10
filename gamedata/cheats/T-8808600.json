@@ -1,0 +1,40 @@
+{
+  "serial": "T-8808600",
+  "cheats": [
+    {
+      "name": "Infinite Energy",
+      "code": "AVRT-2A60",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FF8D29:0005",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AVRT-2A72\nAVRA-2A7A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FF8D25:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Soda Cans",
+      "code": "FF8D1B:0009\nFF8D1C:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite White Stars",
+      "code": "FF8D2B:0009\nFF8D2C:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "ACHT-2N6L\nSFRT-3ET6",
+      "format": "game_genie"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "serial": "T-50636-00",
+  "master_code": "RH9V-860T",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "1 Ball For A Walk",
+      "code": "AF0T-AAE0",
+      "format": "game_genie"
+    },
+    {
+      "name": "1 Strike For An Out",
+      "code": "AF0T-AAAY",
+      "format": "game_genie"
+    },
+    {
+      "name": "5 Strikes For An Out",
+      "code": "AZ0T-AAAY",
+      "format": "game_genie"
+    },
+    {
+      "name": "6 Balls For A Walk",
+      "code": "A30T-AAE0",
+      "format": "game_genie"
+    },
+    {
+      "name": "All Power-ups Are Free, Even If You Don't Have Enough Money",
+      "code": "ALAA-CA7L\nRF5T-C6WC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Balls Don't Count",
+      "code": "AK0T-AA6L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Don't Get Charged For Power-ups",
+      "code": "ALAA-CA7L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Outs Don't Count For Batter Outs In The Outfield Still Count",
+      "code": "AK0T-AA5A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Strikes Don't Count",
+      "code": "AK0T-AA2J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Team 1 Has Max Money",
+      "code": "FF864A:0099\nFF864A:0099\nFF864C:0099\nFF864C:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 1 Has Max Money",
+      "code": "FF864A:0099\nFF864B:0099\nFF864C:0099\nFF864D:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FF9944:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0 (P2/CPU)",
+      "code": "FF9945:00",
+      "format": "action_replay"
+    }
+  ]
+}

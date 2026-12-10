@@ -1,0 +1,57 @@
+{
+  "serial": "T-50706-00",
+  "master_code": "RZZB-66XE",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Each Goal Worth 2 (Both players)",
+      "code": "GBVA-DJZY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each goal worth 3 (both players)",
+      "code": "GBVA-DNZY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each goal worth 5 (both players)",
+      "code": "GBVA-DYZY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each goal worth 8 (both players)",
+      "code": "GBVA-DAZY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts each game with 10 more pts.",
+      "code": "PYNA-DYYJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts each game with 16 more pts.",
+      "code": "PYNA-DAYJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts each game with 2 more pts.",
+      "code": "PYNA-DEYJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts each game with 6 more pts.",
+      "code": "PYNA-DNYJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FFFC47:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0 (P2/CPU)",
+      "code": "FFFC48:00",
+      "format": "action_replay"
+    }
+  ]
+}

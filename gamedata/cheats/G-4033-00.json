@@ -1,0 +1,25 @@
+{
+  "serial": "G-4033-00",
+  "cheats": [
+    {
+      "name": "99 Lives",
+      "code": "FF1009:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "REEA-A6YL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "RZNA-A6TT\nRZNT-A6WN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility (Disable Hit Detection)",
+      "code": "RZFT-A6VN\nRZGA-A6VT\nRZGA-A6W4\nRZGA-A6TN",
+      "format": "game_genie"
+    }
+  ]
+}

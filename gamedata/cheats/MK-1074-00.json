@@ -1,0 +1,130 @@
+{
+  "serial": "MK-1074-00",
+  "cheats": [
+    {
+      "name": "Bosses die instantly",
+      "code": "ACET-DJ8G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can climb down anywhere by pressing Down",
+      "code": "AXJA-AA5Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can climb up anywhere by pressing UP",
+      "code": "AMJA-AA44",
+      "format": "game_genie"
+    },
+    {
+      "name": "Continue",
+      "code": "FF0071:0008",
+      "format": "action_replay"
+    },
+    {
+      "name": "Emulator Only: 'Sonic Debugger' Effect",
+      "code": "ADJT-AA3L\nDWCA-AA7A\nADJT-AA5G\nGLCA-AA36\nACAT-AA8W\nAMHT-AA88",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time Continue",
+      "code": "AKFA-AA44",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite bombs (weapon 1)",
+      "code": "AW3A-CA6N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Continue",
+      "code": "AKPA-AA32",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FF005A:000C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite HP",
+      "code": "A5YA-AA8T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite HP. Your characters remain silent after a hit",
+      "code": "R1YA-A60J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite jump",
+      "code": "FCHA-AA6Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "A4FA-AA5J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Primary Weapon",
+      "code": "FF005C:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Secondary Weapon",
+      "code": "FF005D:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite shots (weapon 2)",
+      "code": "AW2A-CA46",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "BCAA-AR7Y\nDCAA-AN7E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible against 'big' objects (bodies of enemies, etc)",
+      "code": "ADTT-AA5C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible against 'small' objects (bullets, etc)",
+      "code": "CXNT-AN2G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible against a gas in the tonnel(the 1st part of the last level)",
+      "code": "RGNA-A6TJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible against dangerous zones (lava, spikes, etc)",
+      "code": "PMMA-AA3L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible against explosions",
+      "code": "ADSA-AA2N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keep Money After the Death",
+      "code": "AVNT-AA4L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Max Money",
+      "code": "FF0069:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Unlimited Men",
+      "code": "FF006B:0003",
+      "format": "action_replay"
+    }
+  ]
+}

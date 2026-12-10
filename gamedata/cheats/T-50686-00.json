@@ -1,0 +1,362 @@
+{
+  "serial": "T-50686-00",
+  "master_code": "RH9T-860T",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "'Blast' affects all characters [including your heroes and bosses]",
+      "code": "RGBT-A61W",
+      "format": "game_genie"
+    },
+    {
+      "name": "1 Hit/Shot/Use Blast Kill Enemies/Bosses",
+      "code": "FF89E3:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "1 Use Blast Kill Some Enemies In Game",
+      "code": "ACBT-AAHY",
+      "format": "game_genie"
+    },
+    {
+      "name": "All Items Are Free, Even If You Don't Have Enough Silver",
+      "code": "RGZA-A6XC\nRGZA-A6WC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Almost Complete Invincibility",
+      "code": "PBHT-BEV2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Amazon is invincible against falls, if she attacks just before landing",
+      "code": "E4JA-AA5Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Amazon is invincible against falls, if she doesn't attack just before landing.",
+      "code": "E4HT-AA6J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Amazon's HP doesn't decrease when falling, if she attacks just before landing",
+      "code": "AWJA-AA58",
+      "format": "game_genie"
+    },
+    {
+      "name": "Amazon's HP doesn't decrease when falling, if she doesn't attack just before landing",
+      "code": "AWHT-AA6W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Barbarian is invincible against falls, if he attacks just before landing",
+      "code": "E4NT-AA5T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Barbarian is invincible against falls, if he doesn't attack just before landing",
+      "code": "E4NA-AA6L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Barbarian's HP doesn't decrease when falling, if he attacks just before landing",
+      "code": "AWNT-AA54",
+      "format": "game_genie"
+    },
+    {
+      "name": "Barbarian's HP doesn't decrease when falling, if he doesn't attack just before landing",
+      "code": "AWNA-AA6Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Character select music",
+      "code": "ANGA-ETF4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Dangerous items don't decrease your HP",
+      "code": "AK3A-AA42",
+      "format": "game_genie"
+    },
+    {
+      "name": "Dangerous surfaces don't decrease your HP",
+      "code": "AKYT-AA3G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Don't Get Charged For Items (Invisibility, Healing, Etc]",
+      "code": "RGZA-A6XC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enemies don't decrease your HP",
+      "code": "AK1T-AA6W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra continue music",
+      "code": "ANGA-E8F4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Female Character Has High Jump [Only Works When You Have Full Health]",
+      "code": "AB8T-PAK6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Female Character Has High Jump All The Time",
+      "code": "AB8T-PAK6\nACKA-BAN8\nACJA-BALL\nACJA-BAML",
+      "format": "game_genie"
+    },
+    {
+      "name": "Female Character Has High Jump Most Of The Time",
+      "code": "AB8T-PAK6\nACKA-BAN8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Female Character Has Super High Jump [Only Works When You Have Full Health]",
+      "code": "AB8T-PAB6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Female Character Has Super High Jump All The Time",
+      "code": "AB8T-PAB6\nACKA-BAE8\nACJA-BACL\nACJA-BADL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Female Character Has Super High Jump Most Of The Time",
+      "code": "AB8T-PAB6\nACKA-BAE8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Game over music",
+      "code": "ANGA-EWF4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Get or use an item, and you'll get 99 of it",
+      "code": "NN8T-BE7N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Blast Rods",
+      "code": "FFEB4D:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy P1/P2",
+      "code": "AK1T-AA6W\nAWHT-AA6W\nAKYT-AA3G\nAVYT-AA5J\nAK3A-AA42\nAWNA-AA6Y\nAWTA-AA6E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Gas Potion",
+      "code": "FFEB49:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FF9B63:00FF\nFF94D1:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Items P1/P2",
+      "code": "AJ8T-AA6T\nAJ8T-AA7T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AJ2A-AA56",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Silver P1/P2",
+      "code": "ALZA-AA5E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Strength Scrolls",
+      "code": "FFEB4B:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Transform Scroll",
+      "code": "FFEB4F:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility P1/P2",
+      "code": "RZ1A-A608\nR0HT-A6YW\nR0JA-A6X8\nRZYA-A61E\nRZ2T-A6Y6\nRZYT-A6W0\nR0NA-A6YY\nR0NT-A6X4\nR0TA-A6YE\nR0TT-A6X2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible against dangerous items",
+      "code": "AB2T-AA66",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible against dangerous surfaces",
+      "code": "K3YA-AA9J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible against enemies",
+      "code": "AB1A-AA88",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible against swamp gas",
+      "code": "GVYT-AA4E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keep Power Of Weapon After The Death",
+      "code": "ALEA-AA5T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keep Power Of Weapon After The Death",
+      "code": "FFF44B:0002",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level 1 Boss music",
+      "code": "ANGA-EJF4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Level 1 Common music",
+      "code": "ANGA-ENF4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Level 4 Boss music",
+      "code": "ANGA-E2F4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Level 4 Common music",
+      "code": "ANGA-EEF4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Level 6 Common music And the title screen music [Changes nothing]",
+      "code": "ANGA-ECF4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Level 8 Boss music",
+      "code": "ANGA-E6F4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Level 8 Common music",
+      "code": "ANGA-ERF4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Levels 2, 7 Boss music",
+      "code": "ANGA-ELF4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Levels 2, 7 Common music",
+      "code": "ANGA-EGF4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Levels 3, 5 Boss music",
+      "code": "ANGA-E4F4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Levels 3, 5 Common music",
+      "code": "ANGA-EYF4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Mage is invincible against falls, if he attacks just before landing",
+      "code": "E4TT-AA5R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Mage is invincible against falls, if he doesn't attack just before landing",
+      "code": "E4TA-AA54",
+      "format": "game_genie"
+    },
+    {
+      "name": "Mage's HP doesn't decrease when falling, if he attacks just before landing",
+      "code": "AWTT-AA52",
+      "format": "game_genie"
+    },
+    {
+      "name": "Mage's HP doesn't decrease when falling, if he doesn't attack just before landing",
+      "code": "AWTA-AA6E",
+      "format": "game_genie"
+    },
+    {
+      "name": "One hit [not shot] kills an enemy and its form",
+      "code": "FV1A-AEVC",
+      "format": "game_genie"
+    },
+    {
+      "name": "One shot [not hit] kills an enemy and its form",
+      "code": "FV2A-AE10",
+      "format": "game_genie"
+    },
+    {
+      "name": "Prelude music",
+      "code": "ANGA-FAF4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Shop music",
+      "code": "ANGA-FCF4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Silence",
+      "code": "ANGA-EAF4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start With 9 Lives",
+      "code": "BF8A-AACR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Super Low Gravity",
+      "code": "LBGT-AAB0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Swamp gas doesn't decrease your HP",
+      "code": "AVYT-AA5J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Take No Damage From Lava, Spikes, And Most \"Fire\" Type Enemies",
+      "code": "ABYT-AABJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Unlimited Force Fields For Player 1",
+      "code": "FFEB47:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Victory music",
+      "code": "ANGA-E0F4",
+      "format": "game_genie"
+    },
+    {
+      "name": "When You Use A Force Field, It Will Last For The For The Entire Game [Unless You Activate Something Else Or Lose A Life]",
+      "code": "ALDT-AA4E",
+      "format": "game_genie"
+    },
+    {
+      "name": "When You Use Invisibility, It Will Last For The Entire Game [Unless You Activate Something Else Or Lose A Life]",
+      "code": "ALDT-AA3T",
+      "format": "game_genie"
+    }
+  ]
+}

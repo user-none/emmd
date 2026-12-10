@@ -1,0 +1,25 @@
+{
+  "serial": "T-50916-00",
+  "cheats": [
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FFFA51:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0 (P2/CPU)",
+      "code": "FFFA52:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Unlock all cheats",
+      "code": "FFE2DA:00FF\nFFE2DA:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Unlock All Cheats",
+      "code": "FFE2DA:00FF\nFFE2DB:00FF",
+      "format": "action_replay"
+    }
+  ]
+}

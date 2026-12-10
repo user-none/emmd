@@ -1,0 +1,30 @@
+{
+  "serial": "00001123-00",
+  "cheats": [
+    {
+      "name": "Always Have Turbo Available",
+      "code": "FF9D29:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "AD6T-AAA0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Turbo",
+      "code": "AV3T-AA6E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinte Time",
+      "code": "FF9EF7:003C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Start The Race With 99 Seconds Instead of 60",
+      "code": "NS6A-AADC",
+      "format": "game_genie"
+    }
+  ]
+}

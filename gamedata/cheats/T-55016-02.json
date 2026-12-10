@@ -1,0 +1,141 @@
+{
+  "serial": "T-55016-02",
+  "master_code": "CTBT-AA36",
+  "cheats": [
+    {
+      "name": "0 continues instead of 4",
+      "code": "ACDA-CAB6\nACET-CAHE",
+      "format": "game_genie"
+    },
+    {
+      "name": "1 continue",
+      "code": "AGDA-CAB6\nAGET-CAHE",
+      "format": "game_genie"
+    },
+    {
+      "name": "2 continues",
+      "code": "ALDA-CAB6\nALET-CAHE",
+      "format": "game_genie"
+    },
+    {
+      "name": "9 continues",
+      "code": "BGDA-CAB6\nBGET-CAHE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Don't lose boats from accidents and enemy fire",
+      "code": "RGVT-C6TY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Continues",
+      "code": "FF53BD:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite continues",
+      "code": "RGJA-C60G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite fuel supply",
+      "code": "RHKT-A61L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "ALVT-CA20",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FF3BA5:0006",
+      "format": "action_replay"
+    },
+    {
+      "name": "Start at chapter 2",
+      "code": "ACDA-CAEJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at chapter 3",
+      "code": "AGDA-CAEJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at chapter 4",
+      "code": "ALDA-CAEJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at chapter 5",
+      "code": "ARDA-CAEJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at chapter 6",
+      "code": "AWDA-CAEJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 1 boat",
+      "code": "ACDT-DA4N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 10 boats",
+      "code": "BGDT-DA4N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 2 boats",
+      "code": "AGDT-DA4N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Top Speed Is 105 Mph",
+      "code": "FDHA-A4B2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Top speed is 105 mph",
+      "code": "FDHA-A4B2\nFDHA-A4B8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Top Speed Is 105 Mph",
+      "code": "FDHA-A4B8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Top Speed Is 125 Mph",
+      "code": "ZDHA-A8B2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Top speed is 125 mph",
+      "code": "ZDHA-A8B2\nZDHA-A8B8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Top Speed Is 125 Mph",
+      "code": "ZDHA-A8B8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Top Speed Is 80 Mph Instead Of 93",
+      "code": "BDHA-AYB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Top speed is 80 mph instead of 93",
+      "code": "BDHA-AYB2\nBDHA-AYB8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Top Speed Is 80 Mph Instead Of 93",
+      "code": "BDHA-AYB8",
+      "format": "game_genie"
+    }
+  ]
+}

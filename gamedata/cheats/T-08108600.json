@@ -1,0 +1,196 @@
+{
+  "serial": "T-08108600",
+  "master_code": "REBT-A6TN",
+  "cheats": [
+    {
+      "name": "Body slam does a lot more damage",
+      "code": "SCCA-CAA8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Body slam does more damage",
+      "code": "HWCA-CAA8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Body slam does no damage",
+      "code": "ACCA-CAA8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Clothesline does a lot more damage",
+      "code": "BWCA-CTVY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Clothesline does more damage",
+      "code": "BWCA-CJKY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Clothesline does no damage",
+      "code": "BWCA-CABY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Elbow drop does a lot more damage (not flying elbowdrop)",
+      "code": "CCCA-CA3A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Elbow drop does more damage (not flying elbowdrop)",
+      "code": "CCCA-DAKA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Elbow drop does no damage (not flying elbowdrop)",
+      "code": "CCCA-CABA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Flying dropkick does a lot more damage",
+      "code": "NCCA-CABE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Flying dropkick does more damage",
+      "code": "GCCA-CABE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Flying dropkick does no damage",
+      "code": "ACCA-CABE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Head butt does a lot more damage",
+      "code": "GCCA-CJBJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Head butt does more damage",
+      "code": "CCCA-CJBJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Head butt does no damage",
+      "code": "ACCA-CJBJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hiptoss does a lot more damage",
+      "code": "HWCA-CABG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hiptoss does more damage",
+      "code": "D4CA-CABG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hiptoss does no damage",
+      "code": "ACCA-CABG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "9WHT-FGP4\nECHT-ECF6\n98HT-EAF8\n9LHT-FVRA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health P1",
+      "code": "FFB8FB:0032",
+      "format": "action_replay"
+    },
+    {
+      "name": "Kick does a lot more damage",
+      "code": "DWCA-DALJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Kick does more damage",
+      "code": "DWCA-DTCJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Kick does no damage",
+      "code": "DWCA-CACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 1/2 energy",
+      "code": "WCWA-CAEE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 1/4 energy",
+      "code": "KCWA-CAEE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 3/4 energy",
+      "code": "5CWA-CAEE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 1/2 energy",
+      "code": "WCWT-CAFG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 1/4 energy",
+      "code": "KCWT-CAFG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 3/4 energy",
+      "code": "5CWT-CAFG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Punch does a lot more damage",
+      "code": "GCCA-CAAR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Punch does more damage",
+      "code": "DCCA-CAAR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Punch does no damage",
+      "code": "ACCA-CAAR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Stomp does a lot more damage",
+      "code": "ACCA-DAKC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Stomp does more damage",
+      "code": "ACCA-DABC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Stomp does no damage",
+      "code": "ACCA-CABC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Suplex does a lot more damage",
+      "code": "LWCA-CAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Suplex does more damage",
+      "code": "FLCA-CAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Suplex does no damage",
+      "code": "ACCA-CAB2",
+      "format": "game_genie"
+    }
+  ]
+}

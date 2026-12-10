@@ -1,0 +1,190 @@
+{
+  "serial": "T-70176-00",
+  "cheats": [
+    {
+      "name": "0 Red Gems Remaining",
+      "code": "FFFA47:0030\nFFFA48:0030",
+      "format": "action_replay"
+    },
+    {
+      "name": "Gems automatically collected",
+      "code": "RHHB-06XN\nRHHB-06XR",
+      "format": "game_genie"
+    },
+    {
+      "name": "If you fall into the water or into the void you will not die",
+      "code": "AA4V-2A60",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Coconuts",
+      "code": "FFFB10:0009\nFFFB10:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Coconuts",
+      "code": "FFFB10:0009\nFFFB11:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Double Bananas",
+      "code": "FFFB0C:0009\nFFFB0C:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Double Bananas",
+      "code": "FFFB0C:0009\nFFFB0D:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "AMHV-0A86",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FFF4DB:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AJ5V-2A4L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AJ5V-2A4T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FFFAD4:0033",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "AMJV-0A54",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "FFF9BE:0035",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Tribe Mask (ie. Infinite Invulnerability)",
+      "code": "FFFB12:0009\nFFFB12:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Tribe Mask (ie. Infinite Invulnerability)",
+      "code": "FFFB12:0009\nFFFB13:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite weapons",
+      "code": "AJYV-2A3E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Wooden Boomerangs",
+      "code": "FFFB0E:0009\nFFFB0E:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Wooden Boomerangs",
+      "code": "FFFB0E:0009\nFFFB0F:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "B3SV-2N2G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump higher",
+      "code": "AAZB-3Z7J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump In Mid-Air (Multi Jumps)",
+      "code": "BTZB-2A5J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump In Mid-Air (Multi Jumps)",
+      "code": "BTZB-2A5R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump On Any Height",
+      "code": "AAZB-2ACC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump On Any Height",
+      "code": "AAZB-2ACJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Pause the game and press A to enable free movement",
+      "code": "AANT-EAFN\nJANT-EAFL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Pause the game and press B to access the debug menu",
+      "code": "RF5B-26TE\nAF5B-2AA2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Points auto-increases",
+      "code": "RHGV-06Z4\nRHGV-06ZY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Power menu",
+      "code": "AM6V-0A86",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 10 lives",
+      "code": "HHGV-0ACC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 2 lives",
+      "code": "GHGV-0ACC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 5 lives",
+      "code": "GXGV-0ACC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Stop the time",
+      "code": "N5JB-0A4C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Take objects anywhere",
+      "code": "AKVV-2A2A\nAKVB-2A9G\nAKVB-2A8C\nAKVB-2A7J",
+      "format": "game_genie"
+    },
+    {
+      "name": "The game auto-completes itself, collecting all mysteries",
+      "code": "AJ1B-2A9E\nAJ1B-2A9R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Untouchable",
+      "code": "R1HV-060J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Weapon",
+      "code": "AJYV-2A28",
+      "format": "game_genie"
+    }
+  ]
+}

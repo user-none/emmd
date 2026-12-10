@@ -1,0 +1,111 @@
+{
+  "serial": "MK-1555-00",
+  "master_code": "ATBT-AA5G",
+  "cheats": [
+    {
+      "name": "Continue with ?? Lives",
+      "code": "AZFT-MA2C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Disable Debug Invincibility",
+      "code": "FFAEF1:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enable Debug Invincibility",
+      "code": "F50A-CA4C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Debug Invincibility",
+      "code": "FFAEF1:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Get Dropped At The Spot After A Special Stage",
+      "code": "BK8A-AA96",
+      "format": "game_genie"
+    },
+    {
+      "name": "High moon jump with slow descent.",
+      "code": "CBSA-CAA8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Continues",
+      "code": "AM9A-LA4E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "AJRA-JA60\nAKRA-CA2A\nAKWA-CA5N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FFC038:0004",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "ALCT-AA9W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FFE578:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Bonus Rooms)",
+      "code": "AX7T-AA22\nAX7T-AA4G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "AABT-AEG4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "RH0A-C6ZR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "RYRA-J6Y0\nRZRA-C6TA\nRZWA-C6XN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility And Level Select",
+      "code": "AABT-ANG4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility, Level Select, And All Hidden Items Are Shown With A Blue Star",
+      "code": "AABT-B8G4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump in Midair",
+      "code": "AB0T-CC6N\n8B0T-CCER\nRF0T-C6YT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 9 Continues, instead of 5, like the Japanese version",
+      "code": "9V5T-BCAG\nBF5T-AAAJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with ?? Lives",
+      "code": "AZ5T-BA9E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Super high moon jump with slow descent.",
+      "code": "BKSA-CAA8",
+      "format": "game_genie"
+    }
+  ]
+}

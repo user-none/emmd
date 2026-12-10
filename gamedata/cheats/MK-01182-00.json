@@ -1,0 +1,36 @@
+{
+  "serial": "MK-01182-00",
+  "master_code": "AJBT-AA4T",
+  "cheats": [
+    {
+      "name": "1 Hit Kills",
+      "code": "FFC883:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FFFE63:0008",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Hp",
+      "code": "AKZT-AA6E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "AB6T-AN9C\nACGA-AN82",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "R1EA-C6ZY\nR02A-A60L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 255 Malins aka gold",
+      "code": "FFFE67:00FF",
+      "format": "action_replay"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "serial": "MK-1124-00",
+  "cheats": [
+    {
+      "name": "Character Blinks",
+      "code": "ACJA-AA86",
+      "format": "game_genie"
+    },
+    {
+      "name": "Five Minutes Per Level",
+      "code": "AYCA-CAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time Continue P1",
+      "code": "FF6C73:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Guards can't see you. See notes.",
+      "code": "RZ0T-C612",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite credits (player 1)",
+      "code": "AT2T-CA3E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite credits (player 2)",
+      "code": "AT4T-CA50",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "D7KT-AACG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite lives (player 1)",
+      "code": "PBKT-AA68",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite lives (player 2)",
+      "code": "PVLA-AA3L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "AJDA-CA5L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "FADA-CY0T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite time",
+      "code": "LTDA-CA8T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "9WKT-BGKL\nALKT-AABN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility/Untouchable P1. You can pass through enemies and bullets. For region (World) (Rev B)",
+      "code": "RZCT-C6ZA\nRZDA-C6TC\nR0HT-C6ZW\nR09A-C6ZT\nR1DA-C6YW\nR0LA-C6T4\nR0VA-C61T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility/Untouchable P2. You can pass through enemies and bullets. For region (World) (Rev B)",
+      "code": "RZDA-C6VA\nRZDA-C6YC\nR0HT-C6ZW\nR09T-C6TG\nR1DA-C60W\nR0LA-C6WY\nR0VT-C6VA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 continues with 25 lives",
+      "code": "AA2T-CACW\n3T2T-DF4Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with 25 lives",
+      "code": "AA6T-AAGJ\n3T6T-BF8L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 continues with 25 lives",
+      "code": "AA4T-CAFE\n3T4T-DF7G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with 25 lives",
+      "code": "AA6T-AAHR\n3T6T-BF9T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sets player lives lower limit on option screen to 1",
+      "code": "968T-B946\nAE8T-AADW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sets player lives upper limit on option screen to 9",
+      "code": "968T-B946\nBN8T-AADL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start clock at 1 minute instead of 3",
+      "code": "AECA-CAF8\nAE2T-CACA\nAE4T-CAEW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start clock at 2 minutes",
+      "code": "AJCA-CAF8\nAJ2T-CACA\nAJ4T-CAEW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start clock at 6 minutes",
+      "code": "A2CA-CAF8\nA22T-CACA\nA24T-CAEW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start clock at 9 minutes",
+      "code": "BECA-CAF8\nBE2T-CACA\nBE4T-CAEW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on stage 10",
+      "code": "BYBT-AAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on stage 2",
+      "code": "AJBT-AAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on stage 3",
+      "code": "ANBT-AAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on stage 4",
+      "code": "AYBT-AAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on stage 5",
+      "code": "A2BT-AAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on stage 6",
+      "code": "A6BT-AAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on stage 7",
+      "code": "BEBT-AAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on stage 8",
+      "code": "BJBT-AAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on stage 9",
+      "code": "BNBT-AAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Walk thru doors without opening them",
+      "code": "AC0A-CA2R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Walk thru walls. See notes.",
+      "code": "AL5T-AA46\nAL5T-AA6G",
+      "format": "game_genie"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "serial": "MK-1721-45",
+  "cheats": [
+    {
+      "name": "All Chicks Rescues",
+      "code": "FFD883:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Fake Rescued All Chicks In Bonus Round",
+      "code": "FFD28E:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Helicopters",
+      "code": "FFF82A:0008",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives P1",
+      "code": "FF13DE:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives P1",
+      "code": "FFD882:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Magic",
+      "code": "FF13E4:0007",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "FF0F03:0089",
+      "format": "action_replay"
+    },
+    {
+      "name": "Low Timer (Minutes)",
+      "code": "FF92F9:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Low Timer (Seconds)",
+      "code": "FF92FA:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FFF01C:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0 (P2/CPU)",
+      "code": "FFF01D:00",
+      "format": "action_replay"
+    }
+  ]
+}

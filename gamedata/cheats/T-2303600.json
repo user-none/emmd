@@ -1,0 +1,315 @@
+{
+  "serial": "T-2303600",
+  "cheats": [
+    {
+      "name": "Can select up to 40 continues at the Options screen",
+      "code": "FE5A-CAGW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Can select up to 40 lives at the Options screen",
+      "code": "FE5A-CAET",
+      "format": "game_genie"
+    },
+    {
+      "name": "Don't fall when you walk off ledges (Walk on air)",
+      "code": "NB3T-CA94",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite chances",
+      "code": "AV8A-CA7Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite continues",
+      "code": "AJ9T-CA5Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "9T9T-BCBJ\nNN9T-AABL\n7Y9T-A5VN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FFCDED:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AB8A-CAF0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FFEBD9:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "AV6A-CA5E\nAV5T-CA4A\nRZ6A-C6TG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "FFEBDF:0010",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "RZ1T-C61W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility icon lasts 10x about normal",
+      "code": "RAMT-DRAE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility icon lasts 2x about normal",
+      "code": "0AMT-CJAE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility icon lasts 5x about normal",
+      "code": "1AMT-C0AE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility icon lasts about 1/2x normal",
+      "code": "FTMT-CCAE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible (except against superboss)",
+      "code": "AK2A-CA7C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincible against superboss",
+      "code": "A4HA-CA2C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Life Chakra worth 0% extra life",
+      "code": "AAMA-CAG6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Life Chakra worth 10% extra life",
+      "code": "BJMA-CAG6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Life Chakra worth 100% extra life",
+      "code": "NTMA-CAG6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Life Chakra worth 50% extra life",
+      "code": "GJMA-CAG6",
+      "format": "game_genie"
+    },
+    {
+      "name": "No invincibility icon",
+      "code": "AAMT-CAAE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Not invincible after a knockdown",
+      "code": "AB8A-CAFA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Not invincible when first put on screen",
+      "code": "AB1T-CABC",
+      "format": "game_genie"
+    },
+    {
+      "name": "One hit kills mini-boss",
+      "code": "RHAT-C6ZG",
+      "format": "game_genie"
+    },
+    {
+      "name": "One hit kills superboss",
+      "code": "ACNA-CA88",
+      "format": "game_genie"
+    },
+    {
+      "name": "Only fight the bosses",
+      "code": "BAHT-AA6N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Other soldiers and mini-boss cannot hurt you",
+      "code": "AK6A-CA5E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play every 2nd level",
+      "code": "SAHT-BJ02",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play every 3rd level",
+      "code": "SAHT-BN02",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play every 4th level",
+      "code": "SAHT-BT02",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play every 5th level",
+      "code": "SAHT-BY02",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play every 6th level",
+      "code": "SAHT-B202",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play every 7th level",
+      "code": "SAHT-B602",
+      "format": "game_genie"
+    },
+    {
+      "name": "Some soldiers can't hurt you",
+      "code": "AV6A-CA2G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Special attack is fatal if your life meter is low",
+      "code": "A35T-CA32",
+      "format": "game_genie"
+    },
+    {
+      "name": "Special attack uses no life",
+      "code": "BV5T-CA32",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Round 1-2 [level 2]",
+      "code": "AJHT-AA7R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Round 1-3 [level 3]",
+      "code": "SAHT-BEZR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Round 1-Boss [level 4]",
+      "code": "SAHT-BJZR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Round 2-1 [level 5]",
+      "code": "SAHT-BNZR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Round 2-2 [level 6]",
+      "code": "SAHT-BTZR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Round 2-3 [level 7]",
+      "code": "SAHT-BYZR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Round 2-Boss [level 8]",
+      "code": "SAHT-B2ZR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Round 3-1 [level 9]",
+      "code": "SAHT-B6ZR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Round 3-2 [level 10]",
+      "code": "SAHT-BAZR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 0 continues",
+      "code": "ABFT-AAD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 1 chance",
+      "code": "AFFT-AAD6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 1 continue",
+      "code": "AFFT-AAD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 10 chances",
+      "code": "BKFT-AAD6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 10 continues",
+      "code": "BKFT-AAD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 99 chances (ignore counter)",
+      "code": "NPFT-AAD6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 99 continues (ignore counter)",
+      "code": "NPFT-AAD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with life at 150%",
+      "code": "W31T-CAAJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with life at 200%",
+      "code": "3B1T-CAAJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with life at 25%",
+      "code": "DF1T-CAAJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with life at 50%",
+      "code": "GK1T-CAAJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with life at 75%",
+      "code": "KP1T-CAAJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "You don't flicker while invincible",
+      "code": "Z32A-CTFR",
+      "format": "game_genie"
+    },
+    {
+      "name": "You're invisible",
+      "code": "732A-CTF0",
+      "format": "game_genie"
+    },
+    {
+      "name": "You're invisible and flicker while invincible",
+      "code": "Z32A-CTFR\n732A-CTF0",
+      "format": "game_genie"
+    }
+  ]
+}

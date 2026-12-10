@@ -1,0 +1,145 @@
+{
+  "serial": "MK-1840-00",
+  "cheats": [
+    {
+      "name": "Enable Cheat Menu",
+      "code": "FFFAC1:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enable Cheat Menu",
+      "code": "RF4A-E618",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time",
+      "code": "ACNA-EAD8\nACMT-EADT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time From The Chase Bull",
+      "code": "ACMT-EAEL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Carrot (Health)",
+      "code": "FF014F:0064",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Carrots Conntinue",
+      "code": "FFFA5B:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Carrots Credits",
+      "code": "AX3A-AA4C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "ADTT-AAF4\nACFT-EAEN\nACGA-EABJ\nACGA-EAHT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy In Bonus Stage",
+      "code": "A4GA-EA3G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy in Mars",
+      "code": "A4FT-EA6L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy in One code",
+      "code": "A4GA-EA9R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy In Space",
+      "code": "A5TT-AA72",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Honey Jars",
+      "code": "FFF977:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Keys",
+      "code": "AVEA-CA36",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AWGT-EA2L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FF00FF:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Weapon Carrot",
+      "code": "AXDT-EA9T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Weapon Carrot",
+      "code": "FF0137:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Weapon Dynamite",
+      "code": "AXEA-EA3L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Weapon Dynamite",
+      "code": "FF0139:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Weapon Homing Carrot",
+      "code": "AXEA-EA5E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Weapon Homing Carrots",
+      "code": "FF013B:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Weapon Honey Jars and Book",
+      "code": "AXDT-EA70",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Weapon In Space",
+      "code": "AVSA-EA4J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "AWPT-EA2W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "AWPT-EA2W\nAXVT-AA4Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start A New Game With 20 Lives",
+      "code": "CXRA-EAGC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start A New Game With 9 Lives",
+      "code": "BHRA-EAGC",
+      "format": "game_genie"
+    }
+  ]
+}

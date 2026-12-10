@@ -1,0 +1,65 @@
+{
+  "serial": "MK-1031-50",
+  "cheats": [
+    {
+      "name": "Changes most weapons on stages",
+      "code": "FF2463:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Continue With 250 Energy",
+      "code": "9LHA-AAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time When Choosing Characters After The Death",
+      "code": "AJGT-CA96",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time When Choosing Characters After The Death",
+      "code": "FFAAA3:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Characters After The Death",
+      "code": "A3ZT-AA2G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Characters After The Death",
+      "code": "FF9E89:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "AKSA-AA6J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "RFZT-A6TG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "DVVT-AN62",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "FF9E83:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Start With 250 Energy",
+      "code": "9KVA-AAEN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Unlimited Energy",
+      "code": "FF9F0B:0064",
+      "format": "action_replay"
+    }
+  ]
+}

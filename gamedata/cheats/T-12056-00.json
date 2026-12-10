@@ -1,0 +1,882 @@
+{
+  "serial": "T-12056-00",
+  "master_code": "M27T-AA86",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "1st normal hit wins (except throws or grabs)",
+      "code": "RFJT-C60L",
+      "format": "game_genie"
+    },
+    {
+      "name": "All P1 Hits/Projectiles Burn [Blue]",
+      "code": "FF8360:0022\nFF8362:0022",
+      "format": "action_replay"
+    },
+    {
+      "name": "All P1 Hits/Projectiles Burn [Red]",
+      "code": "FF8360:002A\nFF8362:002A",
+      "format": "action_replay"
+    },
+    {
+      "name": "All P1 Hits/Projectiles Shock",
+      "code": "FF8360:001A\nFF8362:001A",
+      "format": "action_replay"
+    },
+    {
+      "name": "All P2 Hits/Projectiles Burn [Blue]",
+      "code": "FF80E0:0022\nFF80E2:0022",
+      "format": "action_replay"
+    },
+    {
+      "name": "All P2 Hits/Projectiles Burn [Red]",
+      "code": "FF80E0:002A\nFF80E2:002A",
+      "format": "action_replay"
+    },
+    {
+      "name": "All P2 Hits/Projectiles Shock",
+      "code": "FF80E0:001A\nFF80E2:001A",
+      "format": "action_replay"
+    },
+    {
+      "name": "All P2 Projectiles Are Normal",
+      "code": "FF80E0:0014\nFF80E2:0014",
+      "format": "action_replay"
+    },
+    {
+      "name": "All Super Moves Disable",
+      "code": "MALA-AATE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Allows up to 7 turbo stars on Start Game",
+      "code": "CCTA-AAEC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always Hyper Fireball",
+      "code": "SXRT-D4B0\nAXRT-CAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always Play In Barrels Bonus Stage",
+      "code": "REHA-A6W0\nHTHA-BAC2\nCJHA-AAC4\nJ2HA-AA5A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always Play In Bricks Bonus Stage",
+      "code": "REHA-A6W0\nHTHA-BAC2\nCEHA-AAC4\nJ2HA-AA5A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always Play In Car Bonus Stage",
+      "code": "REHA-A6W0\nHTHA-BAC2\nCAHA-AAC4\nJ2HA-AA5A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Balrog's Turnaround Punches are always Final Level Turnaround Punches",
+      "code": "HTFT-FAJ0\nAAFT-EYA2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Balrog's Turnaround Punches are always Level 2 Turnaround Punches",
+      "code": "HTFT-FAJ0\n8AFT-EAA2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Blanka's cannon ball can hit anybody from any distance",
+      "code": "B8AT-G9FA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Blanka's fierce forward ball does more damage",
+      "code": "B8AT-G9FE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both characters are untouchable",
+      "code": "JKFA-CJSN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both characters are untouchble (not from throws)",
+      "code": "ABMT-C70L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both characters turn back to there original color when hit",
+      "code": "CTSA-AAAR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both Players Are Hyper",
+      "code": "ZYKA-ATKG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both players are untouchble",
+      "code": "AVMT-CA0L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both Players Can't Be Pushed Back When Hit (Works only on ground)",
+      "code": "A88A-CAAW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both Players Get Set On Fire When Hit (Works only on ground)",
+      "code": "A88A-CAXA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both players start with 1/2 health",
+      "code": "MAGA-AAFN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both players start with 1/4 health",
+      "code": "FTGA-AAFN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both players start with 3/4 health",
+      "code": "TTGA-AAFN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Both Players Take Less Damage From Hits",
+      "code": "AFFT-CG76",
+      "format": "game_genie"
+    },
+    {
+      "name": "Cammy's Cannon Drill recovers 6 frames faster",
+      "code": "ACYA-RCAT\nACYA-RCAY\nACYA-REA8\nACYA-RCBC\nACYA-RGBN\nACYA-RCBT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Cammy's roundhouse cannon drill does more damage",
+      "code": "AG1T-G9DE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Characters In Hyper Mode",
+      "code": "8NKA-A0VG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Choose Same Character up to 8 Times in Group Mode",
+      "code": "RHLA-E6X8\nRHLT-A6X8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Chun-li's fireball does more damage",
+      "code": "D4GT-G9HA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Color Background",
+      "code": "LVEA-DA30",
+      "format": "game_genie"
+    },
+    {
+      "name": "CPU Can't Hit You With Regular Attacks",
+      "code": "AFFT-CAAE",
+      "format": "game_genie"
+    },
+    {
+      "name": "CPU don't fight back",
+      "code": "RHSA-CAL4",
+      "format": "game_genie"
+    },
+    {
+      "name": "CPU Gets Hurt When Attacking With Regular Hits",
+      "code": "AFFT-CCAC",
+      "format": "game_genie"
+    },
+    {
+      "name": "cpu hit themself by regular attacks from anywhere and hit the opponents with regular combo attacks",
+      "code": "AFFT-CAJC",
+      "format": "game_genie"
+    },
+    {
+      "name": "CPU or Player 2 is untouchable, hit yourself anywhere",
+      "code": "JKFA-CJH6",
+      "format": "game_genie"
+    },
+    {
+      "name": "CPU Plays Instead of You",
+      "code": "F26A-AEY0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Dee Jay always gets all 4 possible hits on his Machine Gun Uppercut",
+      "code": "RFBA-E60W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Dee Jay's fierce Max Out does more damage",
+      "code": "D5DA-G9C4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Dee Jay,Ryu,Guile,Ken,Chun Li,Dhalsim,Sagat have a combo fireball",
+      "code": "A7HA-CAAR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Dhalsim's fierce yoga fire does more damage",
+      "code": "AGMA-G9AJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Disable Throws",
+      "code": "RYMT-A6W8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Dizziness doesn't last",
+      "code": "RHEA-C6ZN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Don't take damage except from throws or grabs--both players",
+      "code": "AKKA-CA2L",
+      "format": "game_genie"
+    },
+    {
+      "name": "E. Honda's fierce sumo torpedo does more damage",
+      "code": "AK8T-G9D8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Easier Button Mashing Moves (Hundred Hand Slap, Lightning Kick, and Electric Thunder)",
+      "code": "FDNT-DJTJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Easier Special Moves",
+      "code": "RHPT-C6XG\nCMNT-DAWC\nBD7A-CACA\nCJ0A-FAVJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Every hit is a \"hard hit\"--opponent almost never gets knocked down",
+      "code": "RFHT-C614\nBKHT-DE92",
+      "format": "game_genie"
+    },
+    {
+      "name": "Every hit knocks opponent down",
+      "code": "RFHT-C614\nDVHT-DE92",
+      "format": "game_genie"
+    },
+    {
+      "name": "Every hit sets opponent on fire",
+      "code": "RFHT-C614\nGBHT-DE92",
+      "format": "game_genie"
+    },
+    {
+      "name": "Every hit sets opponent on fire and knocks him down",
+      "code": "RFHT-C614\nDBHT-DE92",
+      "format": "game_genie"
+    },
+    {
+      "name": "Every hit zaps opponent and knocks him down",
+      "code": "RFHT-C614\nDKHT-DE92",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fei Long's roundhouse dragon kick does more damage",
+      "code": "AL9T-G9CE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fierce projectiles go much faster for Chun-li",
+      "code": "GVYA-DZ24",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fierce projectiles go much faster for Ryu, Ken, Dhalsim, Guile, and Dee Jay",
+      "code": "GVST-DZ34",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fierce projectiles go much faster for Sagat",
+      "code": "6KWT-DS3A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fighters can hit anywhere",
+      "code": "EBLT-DANL",
+      "format": "game_genie"
+    },
+    {
+      "name": "fighters can hit anywhere #2",
+      "code": "EBLT-DA0R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fighters Fall From The Sky When Thrown",
+      "code": "HGFA-A30C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fireballs Are Harmless",
+      "code": "RZGT-C6XJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fix incorrect damage value (too high) assigned to Chun Li's Ground Throw",
+      "code": "BRKT-DJ2A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fix incorrect damage value (too high) assigned to Guile's Hip Toss Throw",
+      "code": "BRFT-DJ5G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fix incorrect damage value (too high) assigned to M. Bison's Throw",
+      "code": "BRXT-CAFN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fix incorrect damage value (too high) assigned to Zangief's Piledriver and Brain Buster Throws",
+      "code": "BS8A-CAHE\nBS8T-CAHJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fix incorrect recovery time (too fast) assigned to Guile's Sonic Boom",
+      "code": "DWHT-CAB6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Fix incorrect recovery time (too slow) assigned to Sagat's High Tiger Shot",
+      "code": "E34T-CACL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time Continue",
+      "code": "FF8285:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Freeze Timer",
+      "code": "FF986F:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Go to all three bonus stages",
+      "code": "REHA-A6W0\nJ2HA-AA5A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Guile can grab or throw fighters from anywhere on the ground",
+      "code": "ARET-DEXJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Guile's fierce sonic boom does more damage",
+      "code": "AGDT-G9D8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Guile, Dhalsim, Deejay, Sagat Have Combo Fireballs",
+      "code": "KBST-CELE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Guile,Ken,Ryu,Dee Jay,Satgat,Dhalsim,Chun Li Projectiles Do Less Damage",
+      "code": "CVGT-CA8R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Guile,Ken,Ryu,Dee Jay,Satgat,Dhalsim,Chun Li Projectiles Don't Harm Characters At All",
+      "code": "DVGT-CA8R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hit Anywhere Both Players",
+      "code": "PKFT-CYWY\nHVFT-CAC0\nZ3FT-C042",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hyper Fireball Speed",
+      "code": "9VTT-DGCJ\nBBTT-CACL\n97TT-CACN\nJKTT-CPCR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hyper Ken and Ryu",
+      "code": "WK0A-CAE4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "9VET-BCBC\n0BET-AABE\nHZET-ABBG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "AM8T-AA34",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "AX8T-AAB4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "FF986E:0098",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time - Time Challenge",
+      "code": "AM8A-AA6C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jab projectiles go much slower for Chun-li",
+      "code": "PVYA-D920",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jab projectiles go much slower for Ryu, Ken, Dhalsim, Guile, and Dee Jay",
+      "code": "PVST-D930",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jab projectiles go much slower for Sagat",
+      "code": "PVWT-D926",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump and you're untouchable",
+      "code": "BT5T-AABC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ken and Ryu Hurricane Kicks Are Faster",
+      "code": "RB1T-CRDG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ken and Ryu's dragon punch are fast",
+      "code": "AB1A-CRRN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ken can throw combo fireballs",
+      "code": "ABTA-CAB0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ken can't throw fireball",
+      "code": "APTA-C5AG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ken can't throw fireball",
+      "code": "DBTA-CA2G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ken fireball don't go no where",
+      "code": "DBTA-CA2A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ken fireball don't go no where",
+      "code": "DBTA-CA2Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ken fireball is below",
+      "code": "ABTA-CA28",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ken Has Combo Fireballs",
+      "code": "FVTA-DA30",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ken's fierce fireball does more damage",
+      "code": "AF6A-G9FJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ken's roundhouse hurricane kick does much more damage",
+      "code": "AF5T-G9GE",
+      "format": "game_genie"
+    },
+    {
+      "name": "M. Bison's fierce psycho crusher does more damage",
+      "code": "AGNA-G9D4",
+      "format": "game_genie"
+    },
+    {
+      "name": "No charging required for some special moves",
+      "code": "CMNT-DTWC",
+      "format": "game_genie"
+    },
+    {
+      "name": "One Hit For CPU",
+      "code": "AJGA-AZFJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Only Ken And Ryu Can Throw Fireballs",
+      "code": "AB0T-DATW",
+      "format": "game_genie"
+    },
+    {
+      "name": "P1 Can Perform Special Moves in Mid-Air",
+      "code": "FF80C1:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Can't Be Hit [Can still be grabbed]",
+      "code": "FF80EC:0010",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Color Modifier - Color 1",
+      "code": "9VET-BCDE\nABET-AADG\nVZET-AFDJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "P1 Color Modifier - Color 2",
+      "code": "9VET-BCDE\nEBET-AADG\nVZET-AFDJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "P1 Color Modifier - Color 3",
+      "code": "9VET-BCDE\nJBET-AADG\nVZET-AFDJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "P1 Color Modifier - Color 4",
+      "code": "9VET-BCDE\nNBET-AADG\nVZET-AFDJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "P1 Color Modifier - Color 5",
+      "code": "9VET-BCDE\nTBET-AADG\nVZET-AFDJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "P1 Color Modifier - Color 6",
+      "code": "9VET-BCDE\nYBET-AADG\nVZET-AFDJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "P1 Color Modifier - Color 7",
+      "code": "9VET-BCDE\n2BET-AADG\nVZET-AFDJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "P1 Color Modifier - Color 8",
+      "code": "9VET-BCDE\n6BET-AADG\nVZET-AFDJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "P1 Infinite Health",
+      "code": "FF803D:00B0",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Never Dizzies",
+      "code": "FF806D:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 No Health",
+      "code": "FF803D:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Throws Disabled",
+      "code": "FF82CA:0000\nFF82CA:0000\nFF82CC:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Vega never loses his Claw",
+      "code": "FF8095:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Can Perform Special Moves in Mid-Air",
+      "code": "FF8341:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Can't Be Hit [Can still be grabbed]",
+      "code": "FF83EC:0010",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Color Modifier - Color 1",
+      "code": "9VET-BCDW\nABET-AADY\nVZET-AMD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "P2 Color Modifier - Color 2",
+      "code": "9VET-BCDW\nEBET-AADY\nVZET-AMD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "P2 Color Modifier - Color 3",
+      "code": "9VET-BCDW\nJBET-AADY\nVZET-AMD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "P2 Color Modifier - Color 4",
+      "code": "9VET-BCDW\nNBET-AADY\nVZET-AMD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "P2 Color Modifier - Color 5",
+      "code": "9VET-BCDW\nTBET-AADY\nVZET-AMD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "P2 Color Modifier - Color 6",
+      "code": "9VET-BCDW\nYBET-AADY\nVZET-AMD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "P2 Color Modifier - Color 7",
+      "code": "9VET-BCDW\n2BET-AADY\nVZET-AMD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "P2 Color Modifier - Color 8",
+      "code": "9VET-BCDW\n6BET-AADY\nVZET-AMD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "P2 Infinite Health",
+      "code": "9VET-BCBT\n0BET-AABW\nHZET-AHBY",
+      "format": "game_genie"
+    },
+    {
+      "name": "P2 Infinite Health",
+      "code": "FF833D:00B0",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Never Dizzies",
+      "code": "FF836D:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 No Health",
+      "code": "FF833D:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Throws Disabled",
+      "code": "FF804A:0000\nFF804A:0000\nFF804C:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Vega never loses his Claw",
+      "code": "FF8315:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Player 1 Can Move When The Fight Start",
+      "code": "AC2T-CAEC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Is Hyper",
+      "code": "AC2T-CAD6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 Is Invincible Against Regular Hits (They Are All Moves, Except Fireballs And Throws)",
+      "code": "RFFT-C6TG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 or CPU is untouchable",
+      "code": "JKFA-CJHW",
+      "format": "game_genie"
+    },
+    {
+      "name": "players always stuck together",
+      "code": "AVMT-CAZG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Players Jump Faster (Doesn't Work For The Computer)",
+      "code": "HXKT-DAMA\nNDKT-CCDC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Players Jump Slower (Doesn't Work For The Computer)",
+      "code": "HXKT-DAMA\n6DKT-CADC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Rapid Attacks P1",
+      "code": "FF8290:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Rapid Attacks P2",
+      "code": "FF8590:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Regular Punch And Kicks Has a Combo Attack For Both Players",
+      "code": "AFFT-CG6J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ryu and ken can do shoryuken fire balls",
+      "code": "AB0T-DJTW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ryu and ken can do shoryuken fire balls (ken does his shoryuken)",
+      "code": "AB0T-DTTW",
+      "format": "game_genie"
+    },
+    {
+      "name": "ryu and ken can hurt the players with there shoryuken without even touching them",
+      "code": "AB0T-D582",
+      "format": "game_genie"
+    },
+    {
+      "name": "ryu and ken Hurricane Kicks moves further",
+      "code": "AB1T-DRDG",
+      "format": "game_genie"
+    },
+    {
+      "name": "ryu and ken release there fire ball fast",
+      "code": "AB0T-DVER",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ryu Can't Throw Fireballs",
+      "code": "DFTT-D924",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ryu's Dragon Punch goes as far as Ken's Dragon Punch",
+      "code": "RF1A-C6TA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ryu's jab dragon punch [very near] does more damage",
+      "code": "AF4A-G9AE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ryu, Ken, Sagat Can Throw You Anywhere",
+      "code": "GVZA-DA36",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sagat's fierce high tiger does more damage",
+      "code": "AGST-G9BJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Sagat's Tiger Uppercut goes as far as Ken's Dragon Punch",
+      "code": "YV4T-CJF0\nNF4T-CNF2\n0P4T-CTF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Select Options on Title Screen for Debug Menu",
+      "code": "04TT-BW8A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Skip Intro Screens",
+      "code": "C3WT-AA32\nA3WT-AA4J\nRFXA-A6WR\nRZXA-A6WY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Skip VS Screen",
+      "code": "SC9T-B200",
+      "format": "game_genie"
+    },
+    {
+      "name": "Some special moves can be done in the air",
+      "code": "AC5A-CAB2",
+      "format": "game_genie"
+    },
+    {
+      "name": "T. Hawk Easy Mexican Typhoon",
+      "code": "CJ0A-FAVJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Timer Always 99 Or 66",
+      "code": "SAMA-AATE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Untouchable",
+      "code": "BN5T-AABC",
+      "format": "game_genie"
+    },
+    {
+      "name": "untouchble to regular attacks and projectiles",
+      "code": "AFFT-CAJN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Vega never loses his Claw",
+      "code": "AMHA-CA8G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Vega's Claw absorbs 4 more hits before there is a chance of it becoming dislodged",
+      "code": "BXHA-CAGA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Vega's Rolling Crystal Flash is slightly faster/farther",
+      "code": "JAKT-EGHE",
+      "format": "game_genie"
+    },
+    {
+      "name": "You Can Have a Combo Attack And CPU Get Hurt When Hitting You",
+      "code": "AFFT-CAAC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Zangief air throw (hold forward down and push the B or C button",
+      "code": "AS4T-CYSE\nAS4T-C4HW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Zangief auto spin attack",
+      "code": "AS5T-CK98",
+      "format": "game_genie"
+    },
+    {
+      "name": "Zangief automatically can do a suplex",
+      "code": "AS5T-CSX8\nAS6T-C530",
+      "format": "game_genie"
+    },
+    {
+      "name": "Zangief can grab you with his Spinning Piledriver and Suplex move from anywhere",
+      "code": "AS6T-C530",
+      "format": "game_genie"
+    },
+    {
+      "name": "Zangief Easy Spinning Piledriver, Atomic Suplex, and Running Bear Grab",
+      "code": "BD7A-CACA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Zangief regular grabs from anywhere",
+      "code": "AS4T-CAE8",
+      "format": "game_genie"
+    }
+  ]
+}

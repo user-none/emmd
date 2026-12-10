@@ -1,0 +1,65 @@
+{
+  "serial": "MK-1540-00",
+  "cheats": [
+    {
+      "name": "Cannot Be Touched",
+      "code": "FFF96F:002A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Hat Disappears After Going Forward",
+      "code": "FFFDC7:000A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Chilli",
+      "code": "AMFA-AA38",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "AMJA-AA22",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AWGT-CA3N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FFE4AD:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Weapon",
+      "code": "AK9A-CA6L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Yellow Hats",
+      "code": "FFE4AB:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "AB7T-CN5T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "R0JB-26WE\nR0NB-260G\nR0MV-261Y\nR0LB-26WY\nR0PB-26Z8\nR0RV-26WN\nR0KB-26YN\nR0KB-26XJ\nR1GV-260A\nR1GB-26XC\nR06B-26TT\nR1KB-26Z6\nR1JB-26Y6\nR06V-26W6",
+      "format": "game_genie"
+    },
+    {
+      "name": "No Charge Dash",
+      "code": "FFF94D:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Super Long Jump",
+      "code": "FFF961:0002",
+      "format": "action_replay"
+    }
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "serial": "00004052-00",
+  "master_code": "REBT-A6ZJ",
+  "cheats": [
+    {
+      "name": "Accelerate much faster in high gear",
+      "code": "EVDA-ACC2\nBBDA-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Accelerate much faster in high gear, with a top speed of 214 mph",
+      "code": "LFDT-ACDY\nBBDT-AAD0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Accelerate much faster in Low and high gear",
+      "code": "1VCT-AAHA\nBBCT-AAHC\nEVDA-ACC2\nBBDA-AAC4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Accelerate much faster in low gear, and have a top speed of 119 mph (in low gear)",
+      "code": "1VCT-AAHA\nBBCT-AAHC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Accelerate much faster in low gear, and have a top speed of 202 mph (in low gear)",
+      "code": "JKCT-ACHA\nBBCT-AAHC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Accelerate much faster in low gear, and have a top speed of 220 mph (in low gear)",
+      "code": "M3CT-ACHA\nBBCT-AAHC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always burning rubber",
+      "code": "AVBT-AANG\nAVBT-AANJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always drive at 200MPH/320KPH",
+      "code": "FFF03E:0140",
+      "format": "action_replay"
+    },
+    {
+      "name": "Automatically turns on roads",
+      "code": "ABFA-AAPC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Default Control Scheme is the same as the Japanese version",
+      "code": "AAJT-AAD2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Display Debug Codes",
+      "code": "AJSA-AA3R\nAJ2T-AA7E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Display Debug Codes",
+      "code": "AJSA-AA46\nAJ2T-AA88",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Hyper Difficulty Level",
+      "code": "AAFT-AA7A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Hyper Difficulty Level",
+      "code": "FFF6AB:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enable Infinite Time Cheat",
+      "code": "AA4T-AA6J\nAA4T-AA7C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Infinite Time Cheat",
+      "code": "AA4T-AA8C\nAA4T-AA86",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Invincibility Cheat",
+      "code": "RZGT-A610",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Invincibility Cheat",
+      "code": "RZGT-A6XJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Timer",
+      "code": "FFF11F:0016",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have Hyper Difficulty Level Max Speed and Acceleration on non-Hyper Difficulty Levels",
+      "code": "ABCA-AA2J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Have Hyper Difficulty Level Max Speed and Acceleration on non-Hyper Difficulty Levels",
+      "code": "ABCA-AA6L",
+      "format": "game_genie"
+    },
+    {
+      "name": "If you switch in to high gear the game will restart",
+      "code": "ABFA-AAKT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "FFF130:0909",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "RE4T-A6ZJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite time to complete race",
+      "code": "RY4T-A6ZJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Instantly stop when using your breaks or switching gears",
+      "code": "ABCT-AANL",
+      "format": "game_genie"
+    },
+    {
+      "name": "No cars",
+      "code": "AAZA-AAS0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Only watch the demo play",
+      "code": "AB0T-AAMY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 60 seconds (easy and super easy levels)",
+      "code": "AA2A-ANAR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 60 seconds (hard and normal levels)",
+      "code": "AA2A-ANAY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 60 seconds (pro and super levels)",
+      "code": "AA2A-ANAJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 99 seconds (easy and super easy levels)",
+      "code": "BE2A-AWAR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 99 seconds (hard and normal levels)",
+      "code": "BE2A-AWAY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 99 seconds (pro and super levels)",
+      "code": "BE2A-AWAJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "The light is already blue so you can drive",
+      "code": "ABBA-AADJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Time Set With Last Two Numbers",
+      "code": "FFFE15:0099",
+      "format": "action_replay"
+    },
+    {
+      "name": "Top speed in low gear is around 202 mph",
+      "code": "JKCT-ACHA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Top speed in low gear is around 220 mph",
+      "code": "M3CT-ACHA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Turn Options Menu into Hyper Options Menu",
+      "code": "AJET-AA68\nAJET-AA8R\nAAFA-AA2E\nAAFT-AA7A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Turn Options Menu into Hyper Options Menu",
+      "code": "FFF6AB:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Untouchable",
+      "code": "ABGT-AAHA\nABGT-AAHG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Untouchable",
+      "code": "ABGT-AAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Untouchable to obstacles",
+      "code": "ABHA-AAXY",
+      "format": "game_genie"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "serial": "T-73033-00",
+  "cheats": [
+    {
+      "name": "Always Have Shield",
+      "code": "FFACB1:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Enable Weapon Cheat. See Notes",
+      "code": "AJYT-AA28",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Weapon Cheat. See Notes",
+      "code": "FFC22D:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Credits",
+      "code": "ALGT-AA3C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Credits",
+      "code": "FFACD1:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy And Shield",
+      "code": "AKAT-AA3T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "ABAT-AAC2\nAKAT-AA4R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "AKAT-AA4R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FFACD3:0004",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "9BAT-AA3R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "AA9T-AN5C\nABCA-AN2W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility (blinking)",
+      "code": "FFAC9F:0012",
+      "format": "action_replay"
+    },
+    {
+      "name": "Keep Power of Weapons After The Death",
+      "code": "AKAT-AA6W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Keep Power of Weapons After The Death",
+      "code": "FFACB7:0003",
+      "format": "action_replay"
+    },
+    {
+      "name": "Start with ?? Lives",
+      "code": "BECT-BA6T",
+      "format": "game_genie"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "serial": "T-113096-50",
+  "cheats": [
+    {
+      "name": "1 Jump Kill Final Boss",
+      "code": "BT3A-WA7T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time",
+      "code": "FFEE49:00AD",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Attempts",
+      "code": "FFEBF5:0040",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Items",
+      "code": "AJXT-YA5C\nAJYA-YA4J\nAJ3A-YA80",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Items",
+      "code": "FFEE11:0008\nFFEE13:0008\nFFEE1D:0008\nFFEE15:0008\nFFEE17:0008",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FFEBF3:0003",
+      "format": "action_replay"
+    }
+  ]
+}

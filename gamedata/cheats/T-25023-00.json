@@ -1,0 +1,26 @@
+{
+  "serial": "T-25023-00",
+  "master_code": "CABA-AA38",
+  "cheats": [
+    {
+      "name": "Enable Stage Select during gameplay (Enable before start of game)",
+      "code": "AA0T-BTYJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Have 0 Steps Taken",
+      "code": "FFF635:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have 0 Steps Taken",
+      "code": "HTST-BAM6\nAAST-AAD8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Walk Thru Walls",
+      "code": "AEPT-AACG",
+      "format": "game_genie"
+    }
+  ]
+}

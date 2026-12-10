@@ -1,0 +1,36 @@
+{
+  "serial": "T-49116-00",
+  "master_code": "AJCA-AA8E",
+  "cheats": [
+    {
+      "name": "Freeze Time",
+      "code": "AJPT-AA52",
+      "format": "game_genie"
+    },
+    {
+      "name": "Freeze Time",
+      "code": "FFF335:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Stamina",
+      "code": "ALVT-AA28",
+      "format": "game_genie"
+    },
+    {
+      "name": "Max Power",
+      "code": "FFF2B4:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Speed",
+      "code": "FFF2BC:03E7",
+      "format": "action_replay"
+    },
+    {
+      "name": "Max Stamina",
+      "code": "FFF2B2:03E7",
+      "format": "action_replay"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "serial": "MK-114600",
+  "cheats": [
+    {
+      "name": "Enable Level Select",
+      "code": "AAHT-AN3J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Every Hit Refills Your Life",
+      "code": "9X2T-BGPT\nND2T-AAFW\n992T-AAFY\n0D2T-BBF0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "9TTT-BCCY\nNATT-AAC0\n0ATT-BBC2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "FF02B2:0600",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time",
+      "code": "FF02B3:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Remove Status Bars From The Play Screen",
+      "code": "FF01F5:0000",
+      "format": "action_replay"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "serial": "T-50856-00",
+  "master_code": "RZ3B-Y60R",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "Infinite Time (Minutes)",
+      "code": "FFC022:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Time (Seconds)",
+      "code": "FFC023:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Season 1st place bug",
+      "code": "ADLT-WE7L\nADLT-WL7R\nAANA-WE4E\nAANA-WL4J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Team 1 Score Always 0",
+      "code": "FFC5FB:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Team 2 Score Always 0",
+      "code": "FFC295:00",
+      "format": "action_replay"
+    }
+  ]
+}

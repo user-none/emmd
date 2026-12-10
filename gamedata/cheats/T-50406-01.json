@@ -1,0 +1,20 @@
+{
+  "serial": "T-50406-01",
+  "cheats": [
+    {
+      "name": "Infinite Bombs",
+      "code": "FF146B:0009",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FF1471:0007",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FF13E7:0009",
+      "format": "action_replay"
+    }
+  ]
+}

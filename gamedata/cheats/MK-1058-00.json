@@ -1,0 +1,450 @@
+{
+  "serial": "MK-1058-00",
+  "cheats": [
+    {
+      "name": "'Lose!' does not count in genie bonus round",
+      "code": "ATPB-0A6W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Access the Debug menu by pressing A in the Option menu",
+      "code": "D2GB-0A58",
+      "format": "game_genie"
+    },
+    {
+      "name": "Access the Debug menu by pressing A in the Option menu",
+      "code": "D2GB-0A5C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always Have 17 Apples",
+      "code": "FFEFE1:0037",
+      "format": "action_replay"
+    },
+    {
+      "name": "Always Have 9 Gems",
+      "code": "FFEFE3:0039",
+      "format": "action_replay"
+    },
+    {
+      "name": "Always Have Three Lives",
+      "code": "FF7E3C:0033",
+      "format": "action_replay"
+    },
+    {
+      "name": "Blink 2x longer after being hit",
+      "code": "LACB-0ABC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Blink 3x longer after being hit",
+      "code": "SACB-0ABC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each apple found worth 0 apples",
+      "code": "ATBV-0A4A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each apple found worth 10 apples",
+      "code": "6ABV-094E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each gem found worth 0 gems",
+      "code": "ATBV-0A68",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each gem found worth 10 gems",
+      "code": "6JBV-097C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each genie token found worth 0 genie tokens",
+      "code": "AX4B-YA82",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each genie token found worth 2 genie tokens",
+      "code": "HH4B-ZJ02",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each genie token found worth 4 genie tokens",
+      "code": "HH4B-ZT02",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each genie token found worth 8 genie tokens",
+      "code": "HH4B-ZA02",
+      "format": "game_genie"
+    },
+    {
+      "name": "Genie hearts do not increase health",
+      "code": "D51V-YA32",
+      "format": "game_genie"
+    },
+    {
+      "name": "Genie hearts restore health to maximum",
+      "code": "CM1V-YA32",
+      "format": "game_genie"
+    },
+    {
+      "name": "Genie tokens never decrease in genie bonus round",
+      "code": "ATNV-0A68",
+      "format": "game_genie"
+    },
+    {
+      "name": "High Jump with slower descent",
+      "code": "FCRB-YAC6\nNCRB-YABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Hyper Mode (Sky)",
+      "code": "FFF09E:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite apples",
+      "code": "ATBV-0A5L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite apples",
+      "code": "ATBV-0A6G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Apples",
+      "code": "ATBV-0A6J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Apples",
+      "code": "FFEFE0:3130",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Continue",
+      "code": "ATFB-0A32",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite continues",
+      "code": "ATFB-0A26",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Controllable Jump",
+      "code": "ACMV-YACL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "ATCB-0A24",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "ATCB-0A30",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "FFEFFA:0008",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Energy",
+      "code": "FFEFFA:0808",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "FF7E3C:3300",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives",
+      "code": "RGJB-Y608",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite lives",
+      "code": "RGJB-Y6Z8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "ADWB-YR98",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "ADWV-YA26",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility",
+      "code": "FFF0F2:0200\n1ABB60:6606",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "R1WV-Y6T4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump higher",
+      "code": "D4RB-YAC6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump much higher",
+      "code": "CLRB-YAC6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Jump On Any Height",
+      "code": "ACMV-YADG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Moon Jump with slower descent",
+      "code": "CLRB-YAC6\nNCRB-YABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Pause the game and press A to skip levels",
+      "code": "FF7279:0036",
+      "format": "action_replay"
+    },
+    {
+      "name": "Picking up an apple kills all enemies on screen",
+      "code": "GJRT-BM8A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Picking up an apple refills some of your health",
+      "code": "F2RT-A98A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play The Three Abu Bonus Levels",
+      "code": "FFF176:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Press B in the Options Menu for Debug Menu",
+      "code": "FF7279:0050",
+      "format": "action_replay"
+    },
+    {
+      "name": "Skip to the next level by pausing the game and pressing A",
+      "code": "ABAT-B93L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Some enemies attack themselves when they get close to you",
+      "code": "AMXV-YA82",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at Abu in the Cave",
+      "code": "A4WB-YACN\nX4WB-YAWE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at Cave of Wonders",
+      "code": "A0WB-YACN\nXLWB-YAWE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at Inside the Lamp",
+      "code": "BGWB-YACN\nZLWB-YAWE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at Jafar's Palace",
+      "code": "BRWB-YACN\n04WB-YAWE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at Jafar's Quarters",
+      "code": "BWWB-YACN\n0LWB-YAWE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at Rug Ride",
+      "code": "BCWB-YACN\nY4WB-YAWE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at Sultan's Dungeon",
+      "code": "AWWB-YACN\nW4WB-YAWE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at Sultan's Palace",
+      "code": "BLWB-YACN\nZ4WB-YAWE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start at The Escape",
+      "code": "A8WB-YACN\nYLWB-YAWE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 0 apples",
+      "code": "GCXB-ZAM8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 1 health unit instead of 8",
+      "code": "AGXB-YAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 1 life",
+      "code": "GEAB-0AC0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 10 gems",
+      "code": "GCXB-ZCMG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 12 health units instead of 8",
+      "code": "BWXB-YAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 16 health units instead of 8",
+      "code": "CCXB-YAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 2 health units instead of 8",
+      "code": "ALXB-YAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 20 apples",
+      "code": "GCXB-ZEM8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 20 gems",
+      "code": "GCXB-ZEMG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 32 health units instead of 8",
+      "code": "ECXB-YAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 4 health units instead of 8",
+      "code": "AWXB-YAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 5 apples",
+      "code": "G0XB-ZAM8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 5 gems",
+      "code": "G0XB-ZAMG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 50 apples",
+      "code": "GCXB-ZLM8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 50 gems",
+      "code": "GCXB-ZLMG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 7 lives",
+      "code": "G6AB-0AC0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 9 lives",
+      "code": "HEAB-0AC0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 99 apples",
+      "code": "HGXB-ZWM8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with 99 gems",
+      "code": "HGXB-ZWMG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Super Jump with slower descent",
+      "code": "DWRB-YAC6\nNCRB-YABL",
+      "format": "game_genie"
+    },
+    {
+      "name": "The apple thief won't steal your apples",
+      "code": "BMYV-YA6G",
+      "format": "game_genie"
+    },
+    {
+      "name": "Throwing An Apple Uses All Apples",
+      "code": "9TBV-1GMA\nRYBV-06XJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Tries Are 1 Gem At Peddler's Stall",
+      "code": "GH9B-ZALJ\nB59B-YA5E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Tries Are 3 Gems At Peddler's Stall",
+      "code": "GS9B-ZALJ\nA59B-YA5E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Tries Are Free At Peddler's Stall",
+      "code": "GD9B-ZALJ\nCM9B-YA5E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Wishes Are 1 Gem At Peddler's Stall",
+      "code": "GH9B-ZAPC\nEM9B-YA7W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Wishes Are 3 Gems At Peddler's Stall",
+      "code": "GS9B-ZAPC\nDM9B-YA7W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Wishes Are 5 Gems At Peddler's Stall",
+      "code": "G19B-ZAPC\nCM9B-YA7W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Wishes Are 7 Gems At Peddler's Stall",
+      "code": "G99B-ZAPC\nBM9B-YA7W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Wishes Are Free At Peddler's Stall",
+      "code": "GD9B-ZAPC\nE59B-YA7W",
+      "format": "game_genie"
+    }
+  ]
+}

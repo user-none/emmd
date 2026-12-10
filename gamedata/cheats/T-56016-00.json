@@ -1,0 +1,111 @@
+{
+  "serial": "T-56016-00",
+  "master_code": "DJBT-AA4A",
+  "cheats": [
+    {
+      "name": "Car Crash Does Twice As Much Damage",
+      "code": "CV1T-EAC6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Car Never Damages When Crashed",
+      "code": "A31T-EA44",
+      "format": "game_genie"
+    },
+    {
+      "name": "Gun Never Requires Reload",
+      "code": "EX2A-EA9A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Health (When On Foot)",
+      "code": "FF25AF:00FF",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Lives (When On Foot)",
+      "code": "AX6T-EA6T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Lives (When On Foot)",
+      "code": "FF2629:0006",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Stamina",
+      "code": "BM0T-EA4L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Time (Seconds) (When On Foot)",
+      "code": "FF177B:0059",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility",
+      "code": "G56T-EA6L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Stamina Replenishes Faster",
+      "code": "SH6T-FJW2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start On Stage 10",
+      "code": "BE1A-GAF0\nBJ1A-GAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start On Stage 11",
+      "code": "BJ1A-GAF0\nBN1A-GAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start On Stage 2",
+      "code": "AE1A-GAF0\nAJ1A-GAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start On Stage 3",
+      "code": "AJ1A-GAF0\nAN1A-GAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start On Stage 4",
+      "code": "AN1A-GAF0\nAT1A-GAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start On Stage 5",
+      "code": "AT1A-GAF0\nAY1A-GAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start On Stage 6",
+      "code": "AY1A-GAF0\nA21A-GAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start On Stage 7",
+      "code": "A21A-GAF0\nA61A-GAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start On Stage 8",
+      "code": "A61A-GAF0\nBA1A-GAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start On Stage 9",
+      "code": "BA1A-GAF0\nBE1A-GAF8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Stop Timer (Except On Car Sequences)",
+      "code": "MM7A-EA28",
+      "format": "game_genie"
+    }
+  ]
+}

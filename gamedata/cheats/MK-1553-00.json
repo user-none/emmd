@@ -1,0 +1,605 @@
+{
+  "serial": "MK-1553-00",
+  "cheats": [
+    {
+      "name": "Always have 360-degree sonar blast",
+      "code": "A4KT-2A38",
+      "format": "game_genie"
+    },
+    {
+      "name": "Eating fish does not heal at all (Most of the time)",
+      "code": "ADLA-WAD4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Eating fish heals 1/2x as much as usual (Most of the time)",
+      "code": "BDLA-WAD4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Eating fish heals 2x as much as usual (Most of the time)",
+      "code": "EDLA-WAD4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Eating fish heals Ecco completely (Most of the time)",
+      "code": "HDLA-WAD4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ecco jumps much higher.",
+      "code": "93BA-V95N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ecco swims much faster when using the C button.",
+      "code": "CC7A-TAB8",
+      "format": "game_genie"
+    },
+    {
+      "name": "Ecco swims through rocks and barriers by pressing the B (Dash) button.",
+      "code": "GB2A-TAA4",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite air",
+      "code": "AKZA-TA7A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Air",
+      "code": "FFAA18:0400",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FFAA16:0040",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Health",
+      "code": "FFAA1F:0040",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite health and air",
+      "code": "REAA-W6V0",
+      "format": "game_genie"
+    },
+    {
+      "name": "Invincibility (Stars)",
+      "code": "FFAB6C:0258",
+      "format": "action_replay"
+    },
+    {
+      "name": "Invincibility (Stars)",
+      "code": "FFAB74:0258",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 1",
+      "code": "FFA7D6:00",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 10",
+      "code": "FFA7D6:09",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 11",
+      "code": "FFA7D6:0A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 12",
+      "code": "FFA7D6:0B",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 13",
+      "code": "FFA7D6:0C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 14",
+      "code": "FFA7D6:0D",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 15",
+      "code": "FFA7D6:0E",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 16",
+      "code": "FFA7D6:0F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 17",
+      "code": "FFA7D6:10",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 18",
+      "code": "FFA7D6:11",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 19",
+      "code": "FFA7D6:12",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 2",
+      "code": "FFA7D6:01",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 20",
+      "code": "FFA7D6:13",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 21",
+      "code": "FFA7D6:14",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 22",
+      "code": "FFA7D6:15",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 23",
+      "code": "FFA7D6:16",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 24",
+      "code": "FFA7D6:17",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 25",
+      "code": "FFA7D6:18",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 26",
+      "code": "FFA7D6:19",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 27",
+      "code": "FFA7D6:1A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 28",
+      "code": "FFA7D6:1B",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 29",
+      "code": "FFA7D6:1C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 3",
+      "code": "FFA7D6:02",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 30",
+      "code": "FFA7D6:1D",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 31",
+      "code": "FFA7D6:1E",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 32",
+      "code": "FFA7D6:1F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 33",
+      "code": "FFA7D6:20",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 34",
+      "code": "FFA7D6:21",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 35",
+      "code": "FFA7D6:22",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 36",
+      "code": "FFA7D6:23",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 37",
+      "code": "FFA7D6:24",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 38",
+      "code": "FFA7D6:25",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 39",
+      "code": "FFA7D6:26",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 4",
+      "code": "FFA7D6:03",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 40",
+      "code": "FFA7D6:27",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 41",
+      "code": "FFA7D6:28",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 42",
+      "code": "FFA7D6:29",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 43",
+      "code": "FFA7D6:2A",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 44",
+      "code": "FFA7D6:2B",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 45",
+      "code": "FFA7D6:2C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 46",
+      "code": "FFA7D6:2D",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 47",
+      "code": "FFA7D6:2E",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 48",
+      "code": "FFA7D6:2F",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 49",
+      "code": "FFA7D6:30",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 5",
+      "code": "FFA7D6:04",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 6",
+      "code": "FFA7D6:05",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 7",
+      "code": "FFA7D6:06",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 8",
+      "code": "FFA7D6:07",
+      "format": "action_replay"
+    },
+    {
+      "name": "Level Select - Level 9",
+      "code": "FFA7D6:08",
+      "format": "action_replay"
+    },
+    {
+      "name": "No rings lost for missing gates in 3D stages",
+      "code": "ALBA-4A8R",
+      "format": "game_genie"
+    },
+    {
+      "name": "No rings lost for shooting gates in 3D stages",
+      "code": "AKCT-4A7N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Pause the game and press A for Debug Menu",
+      "code": "BHFA-VN8J\nRHFA-T604",
+      "format": "game_genie"
+    },
+    {
+      "name": "Pause the game and press A for Debug Menu",
+      "code": "BHLA-VN2R\nRHLA-T6VA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Aqua Tubeway",
+      "code": "DP0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Asterite's Cave",
+      "code": "CZ0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Asterite's Home",
+      "code": "D30A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Atlantis",
+      "code": "EB0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Big Water",
+      "code": "F30A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Black Clouds",
+      "code": "EP0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on City of Forever",
+      "code": "EK0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Convergence",
+      "code": "A30A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Crystal Springs",
+      "code": "CB0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Dark Sea",
+      "code": "E70A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Deep Ridge",
+      "code": "AF0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Eagle's Bay",
+      "code": "C30A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Epilogue",
+      "code": "D70A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Fault Zone",
+      "code": "CF0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Fin to Feather",
+      "code": "C70A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Fish City",
+      "code": "EF0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Four Islands",
+      "code": "BV0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Gateway",
+      "code": "CK0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Globe Holder",
+      "code": "A70A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Gravitor Box",
+      "code": "EZ0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Home Bay",
+      "code": "B30A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Innuendo",
+      "code": "FP0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Inside",
+      "code": "FF0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Inter",
+      "code": "FK0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Lunar Bay",
+      "code": "E30A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Maze of Stone",
+      "code": "BZ0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Moray Abyss",
+      "code": "DZ0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on New Machine",
+      "code": "FB0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Sea of Birds",
+      "code": "AP0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Sea of Darkness",
+      "code": "B70A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Sea of Green",
+      "code": "AB0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Secret Cave",
+      "code": "AV0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Sky Tides",
+      "code": "DV0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Skylands",
+      "code": "DB0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Skyway",
+      "code": "CV0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on The Eye",
+      "code": "AK0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on The Hungry Ones",
+      "code": "AZ0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on The Lost Orcas",
+      "code": "BK0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on The Machine",
+      "code": "GB0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on The Pod",
+      "code": "F70A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Trans",
+      "code": "FV0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Trellia's Bay",
+      "code": "CP0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Tube of Medusa",
+      "code": "DF0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Two Tides",
+      "code": "BF0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Vents of Medusa",
+      "code": "BP0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Vortex Arrived",
+      "code": "DK0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Vortex Future",
+      "code": "EV0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start on Vortex Queen",
+      "code": "FZ0A-TAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Swim in air",
+      "code": "RFHT-T6XA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Swim through walls",
+      "code": "ACNA-TA9L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Swimming in the air.",
+      "code": "RFDA-T60A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Swimming through walls.",
+      "code": "ACHT-TA7L",
+      "format": "game_genie"
+    }
+  ]
+}

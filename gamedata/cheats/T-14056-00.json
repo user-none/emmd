@@ -1,0 +1,115 @@
+{
+  "serial": "T-14056-00",
+  "cheats": [
+    {
+      "name": "Accelerate faster (player 1)",
+      "code": "HT7T-BEJL\nNA7T-ACAN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Accelerate faster (player 2)",
+      "code": "HT7T-BESG\nNA7T-ACHJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always Have Great Acceleration P1",
+      "code": "FF0304:009C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Always Have Great Acceleration P2",
+      "code": "FF0306:009C",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have Ultra Acceleration P1",
+      "code": "FF0225:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Have Ultra Acceleration P2",
+      "code": "FF0227:0000",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite time (player 1)",
+      "code": "A5NT-AA9E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite time (player 2)",
+      "code": "A5PA-AA4W",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Timer P1",
+      "code": "FF0316:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Infinite Timer P2",
+      "code": "FF0317:0063",
+      "format": "action_replay"
+    },
+    {
+      "name": "Set time for Honolulu to 65",
+      "code": "L03T-ECVT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set time for Honolulu to 90 instead of 75",
+      "code": "L03T-FYVT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set time to 65 for all tracks",
+      "code": "HT9A-DARJ\nJE9A-CAGL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set time to 65 for Atlanta and New York",
+      "code": "JG3T-ECVJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set time to 70 for Detroit and Death Valley",
+      "code": "J43T-ENVR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set time to 70 for Grand Canyon and Denver",
+      "code": "J43T-ENVN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set time to 70 for Santa Fe and Miami",
+      "code": "J43T-ENVL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set time to 90 for Atlanta and New York instead of 75 and 80",
+      "code": "ML3T-FYVJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set time to 95 for all tracks",
+      "code": "HT9A-DARJ\nM69A-CAGL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set time to 95 for Detroit and Death Valley instead of 70 and 85",
+      "code": "M83T-F8VR",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set time to 95 for Grand Canyon and Denver instead of 80 and 85",
+      "code": "M83T-F8VN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Set time to 95 for Santa Fe and Miami instead of 80 and 75",
+      "code": "M83T-F8VL",
+      "format": "game_genie"
+    }
+  ]
+}

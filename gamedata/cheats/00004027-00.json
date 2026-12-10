@@ -1,0 +1,196 @@
+{
+  "serial": "00004027-00",
+  "master_code": "DAHT-AA7C",
+  "cheats": [
+    {
+      "name": "Freeze play selection timer",
+      "code": "BXDT-AA9N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Game clock runs at 1/10x normal speed",
+      "code": "3DEA-AAGW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Game clock runs at 1/2x normal speed",
+      "code": "FDEA-AAGW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Game clock runs at 1/5x normal speed",
+      "code": "NXEA-AAGW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Game clock runs at 10x normal speed",
+      "code": "AMEA-AAGW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Game clock runs at 2x normal speed",
+      "code": "BMEA-AAGW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Game clock runs at 5x normal speed",
+      "code": "AXEA-AAGW",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Gametime",
+      "code": "FFF56D:0046",
+      "format": "action_replay"
+    },
+    {
+      "name": "Play selection timer runs down at 1/10x normal speed",
+      "code": "LDDT-AAHJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play selection timer runs down at 1/2x normal speed",
+      "code": "CDDT-AAHJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play selection timer runs down at 1/4x normal speed",
+      "code": "EDDT-AAHJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play selection timer runs down at 1/7x normal speed",
+      "code": "HDDT-AAHJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play selection timer runs down at 2x normal speed",
+      "code": "AXDT-AAHJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play selection timer runs down at 3x normal speed",
+      "code": "ASDT-AAHJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play selection timer runs down at 4x normal speed",
+      "code": "AMDT-AAHJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with $10,000 (2-player game)",
+      "code": "ACLT-ACHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with $100,000 (2-player game)",
+      "code": "ACLT-BAHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with $25,000 (2-player game)",
+      "code": "LCLT-AEHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with $250,000 (2-player game)",
+      "code": "ACLT-ALSL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with $50,000 (2-player game)",
+      "code": "ACLT-ALHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with $500,000 (2-player game)",
+      "code": "ACLT-BA1L",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts with $999,900 (2-player game)",
+      "code": "XGLT-BXHL",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with $10,000",
+      "code": "ACLT-ACHT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with $100,000",
+      "code": "ACLT-BAHT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with $25,000",
+      "code": "LCLT-AEHT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with $250,000",
+      "code": "ACLT-ALST",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with $50,000",
+      "code": "ACLT-ALHT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with $500,000",
+      "code": "ACLT-BA1T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts with $999,900",
+      "code": "XGLT-BXHT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with $10,000 (1-player game)",
+      "code": "ACLT-ACGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with $100,000 (1-player game)",
+      "code": "ACLT-BAGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with $25,000 (1-player game)",
+      "code": "LCLT-AEGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with $250,000 (1-player game)",
+      "code": "ACLT-ALRY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with $500,000 (1-player game)",
+      "code": "ACLT-BA0Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Start with $999,900 (1-player game)",
+      "code": "XGLT-BXGY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Workshop purchases are free (1 player game)",
+      "code": "ALVT-AACA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Workshop purchases are free for player 1 (2-player game)",
+      "code": "ALTT-AAEA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Workshop purchases are free for player 2",
+      "code": "ALVA-AADN",
+      "format": "game_genie"
+    }
+  ]
+}

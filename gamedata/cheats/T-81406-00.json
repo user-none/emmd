@@ -1,0 +1,652 @@
+{
+  "serial": "T-81406-00",
+  "master_code": "REDT-A602",
+  "master_code_required": true,
+  "cheats": [
+    {
+      "name": "All secret power-ups except slipper floors on for all players",
+      "code": "AXHW-YA5J\n9DHW-YA50\nAMJC-YGSE",
+      "format": "game_genie"
+    },
+    {
+      "name": "All secret power-ups on for all players",
+      "code": "AXHW-YA5J\n9DHW-YA50",
+      "format": "game_genie"
+    },
+    {
+      "name": "Display Shot% Powerup",
+      "code": "FF235B:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "Dunk and Layup From Anywhere",
+      "code": "ACVC-RA5W\n3LVC-RCDY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Enable Extended Roster",
+      "code": "98FC-Z96Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extened Roster Enabled",
+      "code": "ADBC-TCAG",
+      "format": "game_genie"
+    },
+    {
+      "name": "Infinite Shot Clock",
+      "code": "FF28B9:0019",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 3-Point Powerup",
+      "code": "FF22D3:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Goaltending Powerup",
+      "code": "FF22B3:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 High Shots Powerup",
+      "code": "FF231B:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Infinite Turbo",
+      "code": "FF4483:0020",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Infinite Turbo Powerup",
+      "code": "FF22C3:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Knockdown Both Opponents Powerup",
+      "code": "FF22EB:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Knockdown Opposite Opponent Powerup",
+      "code": "FF22F3:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Max Power Powerup",
+      "code": "FF22AB:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Offense Powerup",
+      "code": "FF22CB:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 On-Fire Powerup",
+      "code": "FF22BB:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Power Push Powerup",
+      "code": "FF22E3:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Quick Hands Powerup",
+      "code": "FF22A3:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Slippery Court Powerup",
+      "code": "FF230B:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Super Dunk Powerup",
+      "code": "FF22DB:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Super Speed Powerup",
+      "code": "FF22FB:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P1 Teleport Pass Powerup",
+      "code": "FF2303:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 3-Point Powerup",
+      "code": "FF22D5:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Goaltending Powerup",
+      "code": "FF22B5:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 High Shots Powerup",
+      "code": "FF231D:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Infinite Turbo",
+      "code": "FF45CD:0020",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Infinite Turbo Powerup",
+      "code": "FF22C5:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Knockdown Both Opponents Powerup",
+      "code": "FF22ED:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Knockdown Opposite Opponent Powerup",
+      "code": "FF22F5:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Max Power Powerup",
+      "code": "FF22AD:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Offense Powerup",
+      "code": "FF22CD:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 On-Fire Powerup",
+      "code": "FF22BD:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Power Push Powerup",
+      "code": "FF22E5:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Quick Hands Powerup",
+      "code": "FF22A5:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Slippery Court Powerup",
+      "code": "FF230D:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Super Speed Powerup",
+      "code": "FF22FD:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P2 Teleport Pass Powerup",
+      "code": "FF2305:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 3-Point Powerup",
+      "code": "FF22D7:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Goaltending Powerup",
+      "code": "FF22B7:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 High Shots Powerup",
+      "code": "FF231F:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Infinite Turbo",
+      "code": "FF4717:0020",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Infinite Turbo Powerup",
+      "code": "FF22C7:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Knockdown Both Opponents Powerup",
+      "code": "FF22EF:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Knockdown Opposite Opponent Powerup",
+      "code": "FF22F7:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Max Power Powerup",
+      "code": "FF22AF:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Offense Powerup",
+      "code": "FF22CF:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 On-Fire Powerup",
+      "code": "FF22BF:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Power Push Powerup",
+      "code": "FF22E7:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Quick Hands Powerup",
+      "code": "FF22A7:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Slippery Court Powerup",
+      "code": "FF230F:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Super Dunk Powerup",
+      "code": "FF22DF:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Super Speed Powerup",
+      "code": "FF22FF:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P3 Teleport Pass Powerup",
+      "code": "FF2307:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 3-Point Powerup",
+      "code": "FF22D9:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Goaltending Powerup",
+      "code": "FF22B9:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 High Shots Powerup",
+      "code": "FF2321:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Infinite Turbo",
+      "code": "FF4861:0020",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Infinite Turbo Powerup",
+      "code": "FF22C9:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Knockdown Both Opponents Powerup",
+      "code": "FF22F1:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Knockdown Opposite Opponent Powerup",
+      "code": "FF22F9:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Max Power Powerup",
+      "code": "FF22B1:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Offense Powerup",
+      "code": "FF22D1:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 On-Fire Powerup",
+      "code": "FF22C1:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Power Push Powerup",
+      "code": "FF22E9:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Quick Hands Powerup",
+      "code": "FF22A9:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Slippery Court Powerup",
+      "code": "FF2311:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Super Dunk Powerup",
+      "code": "FF22E1:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Super Speed Powerup",
+      "code": "FF2301:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "P4 Teleport Pass Powerup",
+      "code": "FF2309:0001",
+      "format": "action_replay"
+    },
+    {
+      "name": "player 1 always gets the ball after every shot you make",
+      "code": "AM7W-PA7R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 has high shots",
+      "code": "PFYC-PEXY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 has infinite turbo",
+      "code": "PFXW-PE0J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 has Max Power",
+      "code": "PFXW-PEY2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 has powered up 3 pointers",
+      "code": "PFXW-PE1J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 has powered up blocks",
+      "code": "PFYC-PETJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 has powered up goal tending",
+      "code": "PFXW-PEZJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 has powered up offense",
+      "code": "PFXW-PE02",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 has powered up super dunks",
+      "code": "PFXW-PE12",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 has Quick Hands",
+      "code": "PFXW-PEYJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 has teleport passing",
+      "code": "PFYC-PEWJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 is always on fire",
+      "code": "PFXW-PEZ2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 is faster",
+      "code": "PFYC-PEV2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 knocks both opponents down by pushing one",
+      "code": "PFYC-PET2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 knocks opposite opponent down",
+      "code": "PFYC-PEVJ",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 has high shots",
+      "code": "PKYC-PEX2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 has infinite turbo",
+      "code": "PKXW-PE0N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 has Max Power",
+      "code": "PKXW-PEY6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 has powered up 3 pointers",
+      "code": "PKXW-PE1N",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 has powered up blocks",
+      "code": "PKYC-PETN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 has powered up goal tending",
+      "code": "PKXW-PEZN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 has powered up offense",
+      "code": "PKXW-PE06",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 has powered up super dunks",
+      "code": "PKXW-PE16",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 has Quick Hands",
+      "code": "PKXW-PEYN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 has teleport passing",
+      "code": "PKYC-PEWN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 is always on fire",
+      "code": "PKXW-PEZ6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 is faster",
+      "code": "PKYC-PEV6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 knocks both opponents down by pushing one",
+      "code": "PKYC-PET6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 knocks opposite opponent down",
+      "code": "PKYC-PEVN",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 has high shots",
+      "code": "PPYC-PEX6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 has infinite turbo",
+      "code": "PPXW-PE0T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 has Max Power",
+      "code": "PPXW-PEZA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 has powered up 3 pointers",
+      "code": "PPXW-PE1T",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 has powered up blocks",
+      "code": "PPYC-PETT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 has powered up goal tending",
+      "code": "PPXW-PEZT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 has powered up offense",
+      "code": "PPXW-PE1A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 has powered up super dunks",
+      "code": "PPYC-PETA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 has Quick Hands",
+      "code": "PPXW-PEYT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 has teleport passing",
+      "code": "PPYC-PEWT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 is always on fire",
+      "code": "PPXW-PE0A",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 is faster",
+      "code": "PPYC-PEWA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 knocks both opponents down by pushing one",
+      "code": "PPYC-PEVA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 3 knocks opposite opponent down",
+      "code": "PPYC-PEVT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 has high shots",
+      "code": "PVYC-PEYA",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 has infinite turbo",
+      "code": "PVXW-PE0Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 has Max Power",
+      "code": "PVXW-PEZE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 has powered up 3 pointers",
+      "code": "PVXW-PE1Y",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 has powered up blocks",
+      "code": "PVYC-PETY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 has powered up goal tending",
+      "code": "PVXW-PEZY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 has powered up offense",
+      "code": "PVXW-PE1E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 has powered up super dunks",
+      "code": "PVYC-PETE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 has Quick Hands",
+      "code": "PVXW-PEYY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 has teleport passing",
+      "code": "PVYC-PEWY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 is always on fire",
+      "code": "PVXW-PE0E",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 is faster",
+      "code": "PVYC-PEWE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 knocks both opponents down by pushing one",
+      "code": "PVYC-PEVE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 4 knocks opposite opponent down",
+      "code": "PVYC-PEVY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Score from Anywhere (Normal Shots)",
+      "code": "HBJC-RA3R\nBBJC-RA2J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Title screen Music / sound effect / DAC/PCM sample modifier",
+      "code": "ABBC-NACJ",
+      "format": "game_genie"
+    }
+  ]
+}

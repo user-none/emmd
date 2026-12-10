@@ -1,0 +1,225 @@
+{
+  "serial": "MK-1225-00",
+  "cheats": [
+    {
+      "name": "1 play to get a 1st down instead of 4",
+      "code": "AKDA-EAHC",
+      "format": "game_genie"
+    },
+    {
+      "name": "15 yards needed for a 1st down",
+      "code": "ABDT-FD9N\nABDT-E8HY",
+      "format": "game_genie"
+    },
+    {
+      "name": "2 plays to get a 1st down instead of 4",
+      "code": "APDA-EAHC",
+      "format": "game_genie"
+    },
+    {
+      "name": "20 yards needed for a 1st down",
+      "code": "ABDT-E39N\nABDT-FJHY",
+      "format": "game_genie"
+    },
+    {
+      "name": "3 plays to get a 1st down instead of 4",
+      "code": "AVDA-EAHC",
+      "format": "game_genie"
+    },
+    {
+      "name": "5 yards needed for a 1st down",
+      "code": "ABDT-F19N\nABDT-ELHY",
+      "format": "game_genie"
+    },
+    {
+      "name": "Always 1st and goal",
+      "code": "AKDT-EA94",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each quarter is 1 minute long",
+      "code": "AD7T-CCHT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each quarter is 20 minutes long",
+      "code": "AD7T-CAST",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each quarter is 3 minutes long",
+      "code": "AD7T-CGHT",
+      "format": "game_genie"
+    },
+    {
+      "name": "Each quarter is 30 minutes long",
+      "code": "AD7T-DAST",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra pt. worth 0 pts.",
+      "code": "ABEA-EAEE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra pt. worth 10 pts.",
+      "code": "CBEA-EAEE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra pt. worth 4 pts.",
+      "code": "AVEA-EAEE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra pt. worth 5 pts.",
+      "code": "AZEA-EAEE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra pt. worth 7 pts.",
+      "code": "A7EA-EAEE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Extra pt. worth 9 pts.",
+      "code": "BFEA-EAEE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Field goal worth 0 pts.",
+      "code": "ABEA-EAER",
+      "format": "game_genie"
+    },
+    {
+      "name": "Field goal worth 10 pts.",
+      "code": "CBEA-EAER",
+      "format": "game_genie"
+    },
+    {
+      "name": "Field goal worth 5 pts.",
+      "code": "AZEA-EAER",
+      "format": "game_genie"
+    },
+    {
+      "name": "Field goal worth 6 pts.",
+      "code": "A3EA-EAER",
+      "format": "game_genie"
+    },
+    {
+      "name": "Field goal worth 9 pts.",
+      "code": "BFEA-EAER",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play clock does not run (infinite time to choose play)",
+      "code": "DANT-AA6C",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play clock resets to 30 seconds",
+      "code": "GBTA-CAFE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play clock resets to 45 seconds",
+      "code": "JZTA-CAFE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Play clock resets to 60 seconds",
+      "code": "NBTA-CAFE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 has infinite timeouts",
+      "code": "AVST-AA4R",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts each half with 0 timeouts",
+      "code": "ABTT-CAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts each half with 5 timeouts",
+      "code": "AZTT-CAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 1 starts each half with 8 timeouts",
+      "code": "BBTT-CAF6",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 has infinite timeouts",
+      "code": "AVST-AA6J",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts each half with 0 timeouts",
+      "code": "ABTT-CAGC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts each half with 5 timeouts",
+      "code": "AZTT-CAGC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Player 2 starts each half with 8 timeouts",
+      "code": "BBTT-CAGC",
+      "format": "game_genie"
+    },
+    {
+      "name": "Safety worth 0 pts.",
+      "code": "ABEA-EAGE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Safety worth 10 pts.",
+      "code": "CBEA-EAGE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Safety worth 5 pts.",
+      "code": "AZEA-EAGE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Safety worth 7 pts.",
+      "code": "A7EA-EAGE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Safety worth 9 pts.",
+      "code": "BFEA-EAGE",
+      "format": "game_genie"
+    },
+    {
+      "name": "Touchdown worth 0 pts.",
+      "code": "ABEA-EAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Touchdown worth 10 pts.",
+      "code": "CBEA-EAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Touchdown worth 3 pts.",
+      "code": "APEA-EAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Touchdown worth 5 pts.",
+      "code": "AZEA-EAE2",
+      "format": "game_genie"
+    },
+    {
+      "name": "Touchdown worth 9 pts.",
+      "code": "BFEA-EAE2",
+      "format": "game_genie"
+    }
+  ]
+}
