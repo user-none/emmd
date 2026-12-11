@@ -8,7 +8,19 @@ package main
 import (
 	"slices"
 	"testing"
+
+	"github.com/user-none/eblitui/desktop/signing"
 )
+
+func TestArtworkKeysParse(t *testing.T) {
+	keys, errs := signing.ParseKeys(artworkKeys)
+	if len(errs) != 0 {
+		t.Errorf("invalid artwork keys: %v", errs)
+	}
+	if keys.Empty() {
+		t.Error("no artwork keys")
+	}
+}
 
 func TestSplitKeys(t *testing.T) {
 	if got := splitKeys(""); got != nil {

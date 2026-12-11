@@ -26,6 +26,13 @@ var icon []byte
 // time by the release workflow with -ldflags "-X main.updateKeys=...".
 var updateKeys string
 
+// artworkKeys holds the public keys, as algorithm:base64 entries, trusted to
+// sign the artwork index. Unlike updateKeys they are part of the source, so
+// every build, including go run, verifies artwork the same way.
+var artworkKeys = []string{
+	"ed25519:ny8kTzx/RE+DHbsX+a280g7MgC2+vhhebwPr4x32/Ck=",
+}
+
 // splitKeys returns the keys in a comma separated list, or nil when the
 // list is empty
 func splitKeys(list string) []string {
@@ -52,6 +59,10 @@ func main() {
 			SignatureURL:   "https://github.com/user-none/emmd/releases/latest/download/manifest.sig",
 			ReleasePageURL: "https://github.com/user-none/emmd/releases/tag/v{version}",
 			Keys:           splitKeys(updateKeys),
+		},
+		Artwork: &desktop.ArtworkConfig{
+			URL:  "https://artwork.emmd.dev/",
+			Keys: artworkKeys,
 		},
 		Metadata: gamedata.MetadataSource{},
 		Cheats:   gamedata.CheatsSource{},
