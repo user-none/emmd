@@ -10,6 +10,19 @@ const (
 	MaxScreenHeight = 480
 )
 
+// Scanline timing in master clocks (vdp_reference.md sections 1 and 16).
+// A scanline is taken to start at H counter $00, the first displayed
+// pixel; Sega's sources do not give the line start, so this and the pixel
+// clocks behind displayEndMCLK need hardware validation.
+const (
+	// displayEndMCLK is the end of the display area, where H-int occurs:
+	// 256 pixels of 10 master clocks in H32, 320 pixels of 8 in H40.
+	displayEndMCLK = 2560
+
+	// mclkPerM68KCycle is the master clocks per 68K cycle.
+	mclkPerM68KCycle = 7
+)
+
 // BusReader provides word-level read access to the 68K bus for DMA transfers.
 type BusReader interface {
 	ReadWord(addr uint32) uint16
@@ -46,14 +59,15 @@ type VDP struct {
 	readBuffer   uint16 // Pre-fetch buffer for data reads
 
 	// Status
-	vIntPending      bool   // Bit 7: V-int occurred
-	spriteOverflow   bool   // Bit 6: too many sprites on a scanline
-	spriteCollision  bool   // Bit 5: two sprite pixels overlap
-	vBlank           bool   // Bit 3: in VBlank
-	hBlank           bool   // Bit 2: in HBlank
-	dmaEndCycle      uint64 // Cycle at which current DMA completes (0 = idle)
-	dmaStallCycles   int    // 68K cycles the CPU is stalled by 68K->VDP DMA (0 = none)
-	assertedIntLevel uint8  // Interrupt level asserted by register write (0 = none)
+	vIntPending     bool   // V-int request latch, cleared when the 68K acknowledges it
+	hIntPending     bool   // H-int request latch, cleared when the 68K acknowledges it
+	vipStatus       bool   // Status bit 7: set at VBlank start, cleared by a status read
+	spriteOverflow  bool   // Bit 6: too many sprites on a scanline
+	spriteCollision bool   // Bit 5: two sprite pixels overlap
+	vBlank          bool   // Bit 3: in VBlank
+	hBlank          bool   // Bit 2: in HBlank
+	dmaEndCycle     uint64 // Cycle at which current DMA completes (0 = idle)
+	dmaStallCycles  int    // 68K cycles the CPU is stalled by 68K->VDP DMA (0 = none)
 
 	// Counters
 	vCounter     uint16
@@ -114,25 +128,44 @@ func (v *VDP) DMAStallCycles() int {
 	return n
 }
 
-// TakeAssertedInterrupt returns and clears any interrupt level asserted
-// by a VDP register write (e.g., enabling V-int while V-int is pending).
-// When a V-int (level 6) is taken, vIntPending is cleared to match the
-// real hardware IACK (interrupt acknowledge) cycle behavior.
-func (v *VDP) TakeAssertedInterrupt() uint8 {
-	level := v.assertedIntLevel
-	v.assertedIntLevel = 0
-	if level == 6 {
-		v.vIntPending = false
+// RaiseVInt latches the V-int request when IE0 is set at the V-int point.
+// A V-blank that passes with IE0 clear leaves no request, so setting IE0
+// later does not raise one (vdp_reference.md, "V-int enable and pending
+// interaction").
+func (v *VDP) RaiseVInt() {
+	if v.vIntEnabled() {
+		v.vIntPending = true
 	}
-	return level
 }
 
-// AcknowledgeVInt clears vIntPending, matching the behavior of the real
-// hardware IACK (interrupt acknowledge) cycle. On the Genesis, the 68K's
-// interrupt acknowledge clears the VDP's V-int pending flag so that
-// re-enabling V-int inside the handler does not immediately re-trigger.
-func (v *VDP) AcknowledgeVInt() {
-	v.vIntPending = false
+// RaiseHInt latches the H-int request. The 68K sees it while IE1 is set.
+func (v *VDP) RaiseHInt() {
+	v.hIntPending = true
+}
+
+// IPL returns the interrupt level the VDP drives on the 68K: a latched
+// request counts while its enable bit is set (vdp_reference.md register
+// $01, "V-int enable and pending interaction"). V-int (6) has priority
+// over H-int (4).
+func (v *VDP) IPL() uint8 {
+	if v.vIntPending && v.vIntEnabled() {
+		return 6
+	}
+	if v.hIntPending && v.hIntEnabled() {
+		return 4
+	}
+	return 0
+}
+
+// AcknowledgeInterrupt clears the request latch of the level the 68K
+// took, at its interrupt acknowledge cycle.
+func (v *VDP) AcknowledgeInterrupt(level uint8) {
+	switch level {
+	case 6:
+		v.vIntPending = false
+	case 4:
+		v.hIntPending = false
+	}
 }
 
 // --- Register helpers ---
@@ -321,8 +354,8 @@ func (v *VDP) ReadControl(cycle uint64) uint16 {
 	// Bit 9: FIFO empty (always 1, no FIFO emulation)
 	status |= 1 << 9
 
-	// Bit 7: V-int pending
-	if v.vIntPending {
+	// Bit 7: V-int occurred
+	if v.vipStatus {
 		status |= 1 << 7
 	}
 
@@ -361,9 +394,11 @@ func (v *VDP) ReadControl(cycle uint64) uint16 {
 		status |= 1
 	}
 
-	// Reading status clears writePending, vIntPending, and sprite flags
+	// Reading status clears writePending, the V-int request, VIP and the
+	// sprite flags
 	v.writePending = false
 	v.vIntPending = false
+	v.vipStatus = false
 	v.spriteOverflow = false
 	v.spriteCollision = false
 
@@ -382,14 +417,6 @@ func (v *VDP) writeRegister(reg uint8, data uint8) {
 		v.hvLatched = false
 	}
 	v.regs[reg] = data
-
-	// When V-int enable (reg 1 bit 5) transitions 0->1 while V-int is
-	// pending, the VDP immediately asserts the interrupt line. On real
-	// hardware, INT is the logical AND of vIntPending and vIntEnabled,
-	// so enabling V-int with a pending interrupt causes immediate assertion.
-	if reg == 1 && oldVal&0x20 == 0 && data&0x20 != 0 && v.vIntPending {
-		v.assertedIntLevel = 6
-	}
 }
 
 // --- Data port ---
@@ -633,8 +660,9 @@ func (v *VDP) vCounterValue(line int) uint16 {
 
 // --- Scanline hooks ---
 
-// StartScanline updates VDP state for the start of a scanline.
-// Returns vInt and hInt flags indicating if those interrupts should fire.
+// StartScanline updates VDP state for the start of a scanline. vInt
+// reports that the V-int point is on this line (RaiseVInt checks IE0 when
+// it is reached); hInt reports that an H-int is due with IE1 set.
 func (v *VDP) StartScanline(line int) (vInt, hInt bool) {
 	v.currentLine = line
 	v.vCounter = v.vCounterValue(line)
@@ -642,18 +670,19 @@ func (v *VDP) StartScanline(line int) (vInt, hInt bool) {
 	activeHeight := v.ActiveHeight()
 
 	if line == 0 {
-		// Start of active display
+		// Start of active display. A V-int request not taken during
+		// V-blank is dropped (vdp_reference.md, "V-int enable and pending
+		// interaction").
 		v.vBlank = false
+		v.vIntPending = false
 	}
 
 	if line == activeHeight {
 		// Entering VBlank
 		v.vBlank = true
-		v.vIntPending = true
+		v.vipStatus = true
 		v.oddField = !v.oddField
-		if v.vIntEnabled() {
-			vInt = true
-		}
+		vInt = true
 	}
 
 	// H-int counter: on real hardware the counter is loaded from register

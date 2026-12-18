@@ -43,8 +43,9 @@ type GenesisBus struct {
 	sram         []byte // Battery-backed SRAM
 	sramStart    uint32 // SRAM start address from ROM header
 	sramEnd      uint32 // SRAM end address from ROM header
+	sramReg      uint8  // SRAM control register ($A130F1) bits 1-0 as written
 	sramEnabled  bool   // SRAM mapped into address space (vs ROM)
-	sramWritable bool   // SRAM is writable (vs read-only)
+	sramWritable bool   // SRAM is mapped and not write-protected
 
 	z80BusRequested bool
 	z80Reset        bool
@@ -68,6 +69,7 @@ func NewGenesisBus(rom []byte, vdp *VDP, io *IO, psg *sn76489.SN76489, ym2612 *Y
 		ym2612: ym2612,
 	}
 	bus.parseSRAMHeader()
+	bus.updateSRAMMapping()
 	return bus
 }
 
@@ -139,10 +141,14 @@ func (b *GenesisBus) Read8(addr uint32) uint8 {
 	case addr >= 0xA10000 && addr <= 0xA1001F:
 		return b.io.ReadRegister(b.cpu.Cycles(), addr)
 	case addr >= 0xA11100 && addr <= 0xA11101:
-		if b.z80BusRequested {
-			return 0x00
+		open := uint8(b.openBus() >> 8)
+		if addr&1 != 0 {
+			open = uint8(b.openBus())
 		}
-		return 0x01
+		if b.z80BusRequested {
+			return open &^ 0x01
+		}
+		return open | 0x01
 	case addr >= 0xA11200 && addr <= 0xA11201:
 		return 0x00
 	case addr >= 0xC00000 && addr <= 0xDFFFFF:
@@ -196,10 +202,11 @@ func (b *GenesisBus) Read16(addr uint32) uint16 {
 		cycle := b.cpu.Cycles()
 		return uint16(b.io.ReadRegister(cycle, addr))<<8 | uint16(b.io.ReadRegister(cycle, addr+1))
 	case addr >= 0xA11100 && addr <= 0xA11101:
+		open := b.openBus()
 		if b.z80BusRequested {
-			return 0x0000
+			return open &^ 0x0100
 		}
-		return 0x0100
+		return open | 0x0100
 	case addr >= 0xA11200 && addr <= 0xA11201:
 		return 0x0000
 	case addr >= 0xC00000 && addr <= 0xDFFFFF:
@@ -263,7 +270,8 @@ func (b *GenesisBus) Read32(addr uint32) uint32 {
 			lo := uint32(b.vdp.ReadControl(cycle))
 			return hi<<16 | lo
 		case port <= 0x0F:
-			return uint32(b.vdp.ReadHVCounterAtCycle(b.cpu.Cycles()))
+			hv := uint32(b.vdp.ReadHVCounterAtCycle(b.cpu.Cycles()))
+			return hv<<16 | hv
 		default:
 			return 0
 		}
@@ -322,9 +330,9 @@ func (b *GenesisBus) Write8(addr uint32, val uint8) {
 		cycle := b.cpu.Cycles()
 		switch {
 		case port <= 0x03:
-			b.vdp.WriteData(cycle, uint16(val))
+			b.vdp.WriteData(cycle, uint16(val)<<8|uint16(val))
 		case port <= 0x07:
-			b.vdp.WriteControl(cycle, uint16(val))
+			b.vdp.WriteControl(cycle, uint16(val)<<8|uint16(val))
 		case port >= 0x10 && port < 0x18:
 			b.psg.Write(val)
 		}
@@ -444,29 +452,62 @@ func (b *GenesisBus) Write32(addr uint32, val uint32) {
 	}
 }
 
-// Reset clears RAM. Implements m68k.Bus.
-func (b *GenesisBus) Reset() {
-	b.ram = [mainRAMSize]byte{}
-	b.z80RAM = [z80RAMSize]byte{}
+// AcknowledgeInterrupt implements m68k.InterruptAcknowledger. The VDP is
+// the only device that interrupts the 68K.
+func (b *GenesisBus) AcknowledgeInterrupt(level uint8) {
+	b.vdp.AcknowledgeInterrupt(level)
 }
 
-// sramControl returns the SRAM control register ($A130F1) value implied
-// by the current SRAM flags.
+// openBus returns the value of undriven data bus lines: the instruction
+// word after the current instruction, which is what the 68000 last
+// prefetched. Used for the undocumented bits of $A11100
+// (genesis_system_reference.md section 4.1).
+func (b *GenesisBus) openBus() uint16 {
+	if b.cpu == nil {
+		return 0
+	}
+	pc := b.cpu.Registers().PC & 0xFFFFFE
+	if pc >= 0xE00000 {
+		idx := pc & 0xFFFF
+		return uint16(b.ram[idx])<<8 | uint16(b.ram[(idx+1)&0xFFFF])
+	}
+	return b.readROM16(pc)
+}
+
+// Reset implements m68k.Bus. The 68000 RESET instruction only pulses the
+// reset output; work RAM and Z80 RAM have no reset input and keep their
+// contents, so nothing changes here.
+func (b *GenesisBus) Reset() {}
+
+// sramDirectROMSize is the largest ROM whose backup RAM at $200000 is
+// accessed directly, without the SRAM control register
+// (genesis_system_reference.md section 8.1).
+const sramDirectROMSize = 0x200000
+
+// sramControl returns the SRAM control register ($A130F1) value as last
+// written.
 func (b *GenesisBus) sramControl() uint8 {
-	var val uint8
-	if b.sramEnabled {
-		val |= 0x01
-	}
-	if b.sramWritable {
-		val |= 0x02
-	}
-	return val
+	return b.sramReg
 }
 
-// setSRAMControl applies a write to the SRAM control register ($A130F1).
+// setSRAMControl applies a write to the SRAM control register ($A130F1):
+// bit 0 maps SRAM over ROM, bit 1 write-protects it.
 func (b *GenesisBus) setSRAMControl(val uint8) {
-	b.sramEnabled = val&0x01 != 0
-	b.sramWritable = val&0x02 != 0
+	b.sramReg = val & 0x03
+	b.updateSRAMMapping()
+}
+
+// updateSRAMMapping derives whether SRAM is mapped and writable. On a
+// cartridge of up to 2 MB of ROM nothing else is at $200000, so SRAM is
+// always mapped and writable; above that the control register decides.
+func (b *GenesisBus) updateSRAMMapping() {
+	if len(b.rom) <= sramDirectROMSize {
+		b.sramEnabled = true
+		b.sramWritable = true
+		return
+	}
+	b.sramEnabled = b.sramReg&0x01 != 0
+	b.sramWritable = b.sramEnabled && b.sramReg&0x02 == 0
 }
 
 // readROM8 reads a byte from ROM.

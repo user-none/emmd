@@ -23,13 +23,14 @@ func (v *VDP) buildState(w *fieldWriter) {
 	w.u16("readBuffer", v.readBuffer)
 
 	w.flag("vIntPending", v.vIntPending)
+	w.flag("vipStatus", v.vipStatus)
+	w.flag("hIntPending", v.hIntPending)
 	w.flag("spriteOverflow", v.spriteOverflow)
 	w.flag("spriteCollision", v.spriteCollision)
 	w.flag("vBlank", v.vBlank)
 	w.flag("hBlank", v.hBlank)
 	w.u64("dmaEndCycle", v.dmaEndCycle)
 	w.i64("dmaStallCycles", int64(v.dmaStallCycles))
-	w.u8("assertedIntLevel", v.assertedIntLevel)
 
 	w.u16("vCounter", v.vCounter)
 	w.u8("hCounter", v.hCounter)
@@ -56,13 +57,14 @@ func (v *VDP) decodeState(r *fieldReader) func() {
 	readBuffer := r.u16("readBuffer")
 
 	vIntPending := r.flag("vIntPending")
+	vipStatus := r.flag("vipStatus")
+	hIntPending := r.flag("hIntPending")
 	spriteOverflow := r.flag("spriteOverflow")
 	spriteCollision := r.flag("spriteCollision")
 	vBlank := r.flag("vBlank")
 	hBlank := r.flag("hBlank")
 	dmaEndCycle := r.u64("dmaEndCycle")
 	dmaStallCycles := r.i64range("dmaStallCycles", 0, vdpMaxStallCycles)
-	assertedIntLevel := r.u8max("assertedIntLevel", 7)
 
 	vCounter := r.u16max("vCounter", 0x1FF)
 	hCounter := r.u8("hCounter")
@@ -86,13 +88,14 @@ func (v *VDP) decodeState(r *fieldReader) func() {
 		v.readBuffer = readBuffer
 
 		v.vIntPending = vIntPending
+		v.vipStatus = vipStatus
+		v.hIntPending = hIntPending
 		v.spriteOverflow = spriteOverflow
 		v.spriteCollision = spriteCollision
 		v.vBlank = vBlank
 		v.hBlank = hBlank
 		v.dmaEndCycle = dmaEndCycle
 		v.dmaStallCycles = dmaStallCycles
-		v.assertedIntLevel = assertedIntLevel
 
 		v.vCounter = vCounter
 		v.hCounter = hCounter

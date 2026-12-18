@@ -204,6 +204,34 @@ func TestGenesisBus_VDPControlRead(t *testing.T) {
 	}
 }
 
+// TestGenesisBus_VDPByteWriteBothHalves checks that a 68K byte write to the
+// VDP control port puts the byte on both halves of the word, so $8F is a
+// register write of $8F to register $0F, as on the Z80 path.
+func TestGenesisBus_VDPByteWriteBothHalves(t *testing.T) {
+	bus := makeTestBus()
+	bus.Write8(0xC00004, 0x8F)
+	if bus.vdp.regs[0x0F] != 0x8F {
+		t.Errorf("register $0F: expected 0x8F, got 0x%02X", bus.vdp.regs[0x0F])
+	}
+	if bus.vdp.writePending {
+		t.Error("byte register write left a command pending")
+	}
+}
+
+// TestGenesisBus_HVCounterLongRead checks that a long read of the HV counter
+// returns it in both words (two word reads).
+func TestGenesisBus_HVCounterLongRead(t *testing.T) {
+	bus := makeTestBus()
+	bus.vdp.StartScanline(100)
+	val := bus.Read32(0xC00008)
+	if val>>16 != val&0xFFFF {
+		t.Errorf("expected HV in both words, got 0x%08X", val)
+	}
+	if val>>24 != 100 {
+		t.Errorf("expected V counter 100 in the high byte, got 0x%08X", val)
+	}
+}
+
 func TestGenesisBus_VDPDataRead(t *testing.T) {
 	bus := makeTestBus()
 	val := bus.Read16(0xC00000)
@@ -212,11 +240,41 @@ func TestGenesisBus_VDPDataRead(t *testing.T) {
 	}
 }
 
+// TestGenesisBus_Z80BusRequest checks the bus grant bit (bit 8 of the word,
+// bit 0 of $A11100) and that the undriven bits return the instruction word
+// after the current instruction (genesis_system_reference.md 4.1). After
+// reset PC is $200, which holds NOP ($4E71).
 func TestGenesisBus_Z80BusRequest(t *testing.T) {
 	bus := makeTestBus()
-	val := bus.Read16(0xA11100)
-	if val != 0x0100 {
-		t.Errorf("expected Z80 bus granted 0x0100, got 0x%04X", val)
+	if val := bus.Read16(0xA11100); val != 0x4F71 {
+		t.Errorf("bus not requested: expected 0x4F71, got 0x%04X", val)
+	}
+	if val := bus.Read8(0xA11100); val != 0x4F {
+		t.Errorf("bus not requested: expected byte 0x4F, got 0x%02X", val)
+	}
+	if val := bus.Read8(0xA11101); val != 0x71 {
+		t.Errorf("expected odd byte 0x71, got 0x%02X", val)
+	}
+
+	bus.Write16(0xA11100, 0x0100)
+	if val := bus.Read16(0xA11100); val != 0x4E71 {
+		t.Errorf("bus granted: expected 0x4E71, got 0x%04X", val)
+	}
+	if val := bus.Read8(0xA11100); val != 0x4E {
+		t.Errorf("bus granted: expected byte 0x4E, got 0x%02X", val)
+	}
+}
+
+// TestGenesisBus_Z80BusRequestOpenBusRAM checks the undriven bits when the
+// 68K runs from work RAM.
+func TestGenesisBus_Z80BusRequestOpenBusRAM(t *testing.T) {
+	bus := makeTestBus()
+	bus.Write16(0xFF1002, 0x6612)
+	regs := bus.cpu.Registers()
+	regs.PC = 0xFF1002
+	bus.cpu.SetState(regs)
+	if val := bus.Read16(0xA11100); val != 0x6712 {
+		t.Errorf("expected 0x6712, got 0x%04X", val)
 	}
 }
 
@@ -237,20 +295,35 @@ func TestGenesisBus_UnmappedReturnsZero(t *testing.T) {
 	}
 }
 
+// TestGenesisBus_Reset checks that the RESET instruction's bus reset leaves
+// work RAM and Z80 RAM unchanged.
 func TestGenesisBus_Reset(t *testing.T) {
 	bus := makeTestBus()
 	bus.Write8(0xFF0000, 0x42)
+	bus.Write8(0xA00010, 0x24)
 	bus.Reset()
-	val := bus.Read8(0xFF0000)
-	if val != 0 {
-		t.Errorf("expected 0 after reset, got 0x%02X", val)
+	if val := bus.Read8(0xFF0000); val != 0x42 {
+		t.Errorf("work RAM: expected 0x42 after reset, got 0x%02X", val)
+	}
+	if val := bus.Read8(0xA00010); val != 0x24 {
+		t.Errorf("Z80 RAM: expected 0x24 after reset, got 0x%02X", val)
 	}
 }
 
-// makeTestBusWithSRAM creates a bus with a ROM that has valid SRAM header.
-// SRAM range: $200000-$203FFF (16KB).
+// makeTestBusWithSRAM creates a bus with a 1 KB ROM that has a valid SRAM
+// header. SRAM range: $200000-$203FFF (16KB). The ROM is under 2 MB, so the
+// SRAM is always mapped.
 func makeTestBusWithSRAM() *GenesisBus {
-	rom := make([]byte, 0x400) // Need at least $1BC bytes
+	return makeTestBusWithSRAMSize(0x400)
+}
+
+// largeSRAMROMSize is a ROM size over 2 MB, where $A130F1 maps the SRAM.
+const largeSRAMROMSize = 0x300000
+
+// makeTestBusWithSRAMSize creates a bus with a ROM of romSize bytes that has
+// a valid SRAM header. SRAM range: $200000-$203FFF (16KB).
+func makeTestBusWithSRAMSize(romSize int) *GenesisBus {
+	rom := make([]byte, romSize) // Need at least $1BC bytes
 	// Reset vectors (same as makeTestBus)
 	rom[0] = 0x00
 	rom[1] = 0xFF
@@ -307,76 +380,97 @@ func TestGenesisBus_SRAMNoHeader(t *testing.T) {
 	}
 }
 
-func TestGenesisBus_SRAMDisabledByDefault(t *testing.T) {
+// TestGenesisBus_SRAMMappedUpTo2MB checks that a cartridge with up to 2 MB
+// of ROM has its SRAM mapped and writable without $A130F1, and that the
+// register does not unmap or protect it (genesis_system_reference.md 8.1).
+func TestGenesisBus_SRAMMappedUpTo2MB(t *testing.T) {
 	bus := makeTestBusWithSRAM()
-	// SRAM should not be enabled by default; reads from SRAM range return ROM data
-	val := bus.Read8(0x200000)
-	// ROM is only 0x400 bytes, so address 0x200000 is past end -> should return 0
-	if val != 0 {
-		t.Errorf("expected 0 (ROM past end), got 0x%02X", val)
+	bus.Write8(0x200000, 0x42)
+	if val := bus.Read8(0x200000); val != 0x42 {
+		t.Errorf("expected 0x42 without $A130F1, got 0x%02X", val)
 	}
-}
-
-func TestGenesisBus_A130F1Enable(t *testing.T) {
-	bus := makeTestBusWithSRAM()
-	// Write 0x01 to enable SRAM (not writable)
-	bus.Write8(0xA130F1, 0x01)
-	if !bus.sramEnabled {
-		t.Error("expected sramEnabled to be true")
+	bus.Write8(0xA130F1, 0x00)
+	if val := bus.Read8(0x200000); val != 0x42 {
+		t.Errorf("expected 0x42 after $A130F1 = 0, got 0x%02X", val)
 	}
-	if bus.sramWritable {
-		t.Error("expected sramWritable to be false")
-	}
-	// Read back register
-	val := bus.Read8(0xA130F1)
-	if val != 0x01 {
-		t.Errorf("expected $A130F1 read 0x01, got 0x%02X", val)
-	}
-}
-
-func TestGenesisBus_A130F1EnableWritable(t *testing.T) {
-	bus := makeTestBusWithSRAM()
-	// Write 0x03 to enable SRAM + writable
 	bus.Write8(0xA130F1, 0x03)
+	bus.Write8(0x200000, 0x43)
+	if val := bus.Read8(0x200000); val != 0x43 {
+		t.Errorf("expected 0x43 after $A130F1 = 3, got 0x%02X", val)
+	}
+}
+
+// TestGenesisBus_SRAMDisabledByDefault checks that on a cartridge over 2 MB
+// the ROM is visible at the SRAM range until $A130F1 maps the SRAM.
+func TestGenesisBus_SRAMDisabledByDefault(t *testing.T) {
+	bus := makeTestBusWithSRAMSize(largeSRAMROMSize)
+	bus.rom[0x200000] = 0x99
+	if val := bus.Read8(0x200000); val != 0x99 {
+		t.Errorf("expected ROM byte 0x99, got 0x%02X", val)
+	}
+	bus.Write8(0x200000, 0x42)
+	bus.Write8(0xA130F1, 0x01)
+	if val := bus.Read8(0x200000); val != 0x00 {
+		t.Errorf("write while unmapped reached SRAM: got 0x%02X", val)
+	}
+}
+
+// TestGenesisBus_A130F1Enable checks that $01 maps the SRAM writable
+// (bit 1 = 0: write allowed).
+func TestGenesisBus_A130F1Enable(t *testing.T) {
+	bus := makeTestBusWithSRAMSize(largeSRAMROMSize)
+	bus.Write8(0xA130F1, 0x01)
 	if !bus.sramEnabled {
 		t.Error("expected sramEnabled to be true")
 	}
 	if !bus.sramWritable {
 		t.Error("expected sramWritable to be true")
 	}
-	val := bus.Read8(0xA130F1)
-	if val != 0x03 {
+	if val := bus.Read8(0xA130F1); val != 0x01 {
+		t.Errorf("expected $A130F1 read 0x01, got 0x%02X", val)
+	}
+}
+
+// TestGenesisBus_A130F1EnableProtected checks that $03 maps the SRAM
+// write-protected (bit 1 = 1: protect).
+func TestGenesisBus_A130F1EnableProtected(t *testing.T) {
+	bus := makeTestBusWithSRAMSize(largeSRAMROMSize)
+	bus.Write8(0xA130F1, 0x03)
+	if !bus.sramEnabled {
+		t.Error("expected sramEnabled to be true")
+	}
+	if bus.sramWritable {
+		t.Error("expected sramWritable to be false")
+	}
+	if val := bus.Read8(0xA130F1); val != 0x03 {
 		t.Errorf("expected $A130F1 read 0x03, got 0x%02X", val)
 	}
 }
 
 func TestGenesisBus_SRAMReadWrite(t *testing.T) {
-	bus := makeTestBusWithSRAM()
-	// Enable + writable
-	bus.Write8(0xA130F1, 0x03)
-	// Write a byte to SRAM
+	bus := makeTestBusWithSRAMSize(largeSRAMROMSize)
+	bus.Write8(0xA130F1, 0x01)
 	bus.Write8(0x200000, 0x42)
-	val := bus.Read8(0x200000)
-	if val != 0x42 {
+	if val := bus.Read8(0x200000); val != 0x42 {
 		t.Errorf("expected 0x42, got 0x%02X", val)
 	}
 }
 
 func TestGenesisBus_SRAMWriteProtected(t *testing.T) {
-	bus := makeTestBusWithSRAM()
-	// Enable but NOT writable (0x01)
-	bus.Write8(0xA130F1, 0x01)
+	bus := makeTestBusWithSRAMSize(largeSRAMROMSize)
+	bus.Write8(0xA130F1, 0x03)
 	bus.Write8(0x200000, 0x42)
-	// SRAM should still be all zeros (write ignored)
-	val := bus.Read8(0x200000)
-	if val != 0x00 {
-		t.Errorf("expected 0x00 (write protected), got 0x%02X", val)
+	bus.Write16(0x200002, 0x4243)
+	bus.Write32(0x200004, 0x42434445)
+	for addr := uint32(0x200000); addr < 0x200008; addr++ {
+		if val := bus.Read8(addr); val != 0x00 {
+			t.Errorf("$%06X: expected 0x00 (write protected), got 0x%02X", addr, val)
+		}
 	}
 }
 
 func TestGenesisBus_SRAMWordReadWrite(t *testing.T) {
 	bus := makeTestBusWithSRAM()
-	bus.Write8(0xA130F1, 0x03)
 	bus.Write16(0x200000, 0xBEEF)
 	val := bus.Read16(0x200000)
 	if val != 0xBEEF {
@@ -395,11 +489,8 @@ func TestGenesisBus_SRAMWordReadWrite(t *testing.T) {
 
 func TestGenesisBus_SRAMPreservedOnReset(t *testing.T) {
 	bus := makeTestBusWithSRAM()
-	bus.Write8(0xA130F1, 0x03)
 	bus.Write8(0x200000, 0x55)
 	bus.Reset()
-	// Re-enable SRAM after reset (register state is cleared)
-	bus.Write8(0xA130F1, 0x03)
 	val := bus.Read8(0x200000)
 	if val != 0x55 {
 		t.Errorf("expected 0x55 (SRAM preserved after reset), got 0x%02X", val)
@@ -408,7 +499,6 @@ func TestGenesisBus_SRAMPreservedOnReset(t *testing.T) {
 
 func TestGenesisBus_SRAMGetSet(t *testing.T) {
 	bus := makeTestBusWithSRAM()
-	bus.Write8(0xA130F1, 0x03)
 	bus.Write8(0x200000, 0xAB)
 	bus.Write8(0x200001, 0xCD)
 
@@ -501,16 +591,16 @@ func TestGenesisBus_TASRegisterNotSuppressed(t *testing.T) {
 }
 
 func TestGenesisBus_A130F1Disable(t *testing.T) {
-	bus := makeTestBusWithSRAM()
-	// Enable + writable, write data
-	bus.Write8(0xA130F1, 0x03)
+	bus := makeTestBusWithSRAMSize(largeSRAMROMSize)
+	bus.rom[0x200000] = 0x99
+	// Enable writable, write data
+	bus.Write8(0xA130F1, 0x01)
 	bus.Write8(0x200000, 0x42)
-	// Disable SRAM
+	// Disable SRAM: reads return ROM data
 	bus.Write8(0xA130F1, 0x00)
-	// Reads should now return ROM data (ROM is only 0x400 bytes, so 0x200000 is past end -> 0)
 	val := bus.Read8(0x200000)
-	if val != 0x00 {
-		t.Errorf("expected 0x00 (ROM past end, SRAM disabled), got 0x%02X", val)
+	if val != 0x99 {
+		t.Errorf("expected ROM byte 0x99 (SRAM disabled), got 0x%02X", val)
 	}
 	// Re-enable SRAM - data should still be there
 	bus.Write8(0xA130F1, 0x01)

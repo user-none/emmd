@@ -846,139 +846,139 @@ func TestVDP_VBlankEntry(t *testing.T) {
 	}
 }
 
-func TestVDP_VIntOnlyWhenEnabled(t *testing.T) {
-	vdp := makeTestVDP()
-	// V-int NOT enabled (reg 1 bit 5 = 0)
-	vdp.WriteControl(0, 0x8100)
-
+// enterVBlankVInt runs line 224 up to its V-int point.
+func enterVBlankVInt(vdp *VDP) {
 	vdp.StartScanline(0)
-	vInt, _ := vdp.StartScanline(224)
-	if vInt {
-		t.Error("vInt should not fire when V-int is disabled")
-	}
-	// But vIntPending should still be set
-	if !vdp.vIntPending {
-		t.Error("vIntPending should be set even when V-int is disabled")
+	if vInt, _ := vdp.StartScanline(224); vInt {
+		vdp.RaiseVInt()
 	}
 }
 
-func TestVDP_VIntReassertOnEnable(t *testing.T) {
+// The tests below follow the V-int request table in vdp_reference.md
+// register $01, "V-int enable and pending interaction".
+
+func TestVDP_VIntPointReportedOnVBlankLine(t *testing.T) {
 	vdp := makeTestVDP()
-	// Start with V-int disabled (reg 1 bit 5 = 0)
-	vdp.WriteControl(0, 0x8100)
-
-	// Trigger V-blank: vIntPending becomes true, but no vInt since disabled
+	vdp.WriteControl(0, 0x8100) // IE0 = 0
 	vdp.StartScanline(0)
-	vInt, _ := vdp.StartScanline(224)
-	if vInt {
-		t.Error("vInt should not fire when V-int is disabled")
+	if vInt, _ := vdp.StartScanline(223); vInt {
+		t.Error("vInt reported on line 223")
 	}
-	if !vdp.vIntPending {
-		t.Error("vIntPending should be set even when V-int is disabled")
-	}
-
-	// No interrupt asserted yet
-	if level := vdp.TakeAssertedInterrupt(); level != 0 {
-		t.Errorf("no interrupt should be asserted yet, got level %d", level)
-	}
-
-	// Enable V-int while vIntPending is true: should assert level 6
-	vdp.WriteControl(0, 0x8120)
-	if level := vdp.TakeAssertedInterrupt(); level != 6 {
-		t.Errorf("enabling V-int with pending should assert level 6, got %d", level)
-	}
-
-	// Second call should return 0 (already consumed)
-	if level := vdp.TakeAssertedInterrupt(); level != 0 {
-		t.Errorf("asserted interrupt should be cleared, got level %d", level)
+	if vInt, _ := vdp.StartScanline(224); !vInt {
+		t.Error("vInt point not reported on line 224 with IE0 = 0")
 	}
 }
 
-func TestVDP_VIntNoReassertWhenNotPending(t *testing.T) {
+func TestVDP_VIntRequestOnlyWhenEnabled(t *testing.T) {
 	vdp := makeTestVDP()
-	// V-int disabled
-	vdp.WriteControl(0, 0x8100)
-
-	// No V-blank yet: vIntPending is false
-	vdp.StartScanline(0)
-
-	// Enable V-int without vIntPending: should NOT assert
-	vdp.WriteControl(0, 0x8120)
-	if level := vdp.TakeAssertedInterrupt(); level != 0 {
-		t.Errorf("should not assert when vIntPending is false, got level %d", level)
-	}
-}
-
-func TestVDP_VIntNoReassertWhenAlreadyEnabled(t *testing.T) {
-	vdp := makeTestVDP()
-	// V-int already enabled
-	vdp.WriteControl(0, 0x8120)
-
-	// Trigger V-blank
-	vdp.StartScanline(0)
-	vdp.StartScanline(224)
-
-	// Write reg 1 again with V-int still enabled (no 0->1 transition)
-	vdp.WriteControl(0, 0x8120)
-	if level := vdp.TakeAssertedInterrupt(); level != 0 {
-		t.Errorf("should not assert on re-write without 0->1 transition, got level %d", level)
-	}
-}
-
-func TestVDP_VIntAcknowledgeClearsPending(t *testing.T) {
-	vdp := makeTestVDP()
-	// Enable V-int
-	vdp.WriteControl(0, 0x8120)
-
-	// Trigger V-blank: vIntPending = true, vInt = true
-	vdp.StartScanline(0)
-	vInt, _ := vdp.StartScanline(224)
-	if !vInt {
-		t.Fatal("vInt should fire")
-	}
-
-	// Simulate IACK: acknowledge the V-int (clears vIntPending)
-	vdp.AcknowledgeVInt()
-
-	// Simulate handler: disable V-int then re-enable V-int.
-	// Since vIntPending was cleared by the acknowledge, re-enabling
-	// V-int should NOT re-assert the interrupt.
-	vdp.WriteControl(0, 0x8100) // disable V-int
-	vdp.WriteControl(0, 0x8120) // re-enable V-int
-	if level := vdp.TakeAssertedInterrupt(); level != 0 {
-		t.Errorf("V-int should not re-assert after acknowledge, got level %d", level)
-	}
-}
-
-func TestVDP_VIntReassertClearsPending(t *testing.T) {
-	vdp := makeTestVDP()
-	// Start with V-int disabled
-	vdp.WriteControl(0, 0x8100)
-
-	// Trigger V-blank: vIntPending = true, no vInt (V-int disabled)
-	vdp.StartScanline(0)
-	vdp.StartScanline(224)
-	if !vdp.vIntPending {
-		t.Fatal("vIntPending should be set")
-	}
-
-	// Enable V-int: 0->1 transition with vIntPending -> asserts level 6
-	vdp.WriteControl(0, 0x8120)
-	level := vdp.TakeAssertedInterrupt()
-	if level != 6 {
-		t.Fatalf("expected asserted level 6, got %d", level)
-	}
-
-	// TakeAssertedInterrupt for level 6 should have cleared vIntPending
+	vdp.WriteControl(0, 0x8100) // IE0 = 0
+	enterVBlankVInt(vdp)
 	if vdp.vIntPending {
-		t.Error("vIntPending should be cleared after TakeAssertedInterrupt returns level 6")
+		t.Error("V-int request set with IE0 = 0")
 	}
+	if ipl := vdp.IPL(); ipl != 0 {
+		t.Errorf("IPL = %d, want 0", ipl)
+	}
+	// The status bit is set regardless of IE0
+	if status := vdp.ReadControl(0); status&(1<<7) == 0 {
+		t.Error("status bit 7 not set at VBlank with IE0 = 0")
+	}
+}
 
-	// Disabling then re-enabling V-int should NOT re-assert
+func TestVDP_VIntNotRaisedByLaterEnable(t *testing.T) {
+	vdp := makeTestVDP()
+	vdp.WriteControl(0, 0x8100) // IE0 = 0 at the V-int point
+	enterVBlankVInt(vdp)
+	vdp.StartScanline(259)
+	vdp.WriteControl(0, 0x8120) // IE0 = 1 later in the same V-blank
+	if ipl := vdp.IPL(); ipl != 0 {
+		t.Errorf("IPL = %d after enabling IE0 past the V-int point, want 0", ipl)
+	}
+}
+
+func TestVDP_VIntRequestFollowsEnable(t *testing.T) {
+	vdp := makeTestVDP()
+	vdp.WriteControl(0, 0x8120)
+	enterVBlankVInt(vdp)
+	if ipl := vdp.IPL(); ipl != 6 {
+		t.Fatalf("IPL = %d, want 6", ipl)
+	}
+	vdp.WriteControl(0, 0x8100)
+	if ipl := vdp.IPL(); ipl != 0 {
+		t.Errorf("IPL = %d with IE0 = 0, want 0", ipl)
+	}
+	vdp.WriteControl(0, 0x8120)
+	if ipl := vdp.IPL(); ipl != 6 {
+		t.Errorf("IPL = %d after setting IE0 again in the same V-blank, want 6", ipl)
+	}
+}
+
+func TestVDP_VIntAcknowledgeClearsRequestNotStatus(t *testing.T) {
+	vdp := makeTestVDP()
+	vdp.WriteControl(0, 0x8120)
+	enterVBlankVInt(vdp)
+	vdp.AcknowledgeInterrupt(6)
+	if ipl := vdp.IPL(); ipl != 0 {
+		t.Errorf("IPL = %d after acknowledge, want 0", ipl)
+	}
 	vdp.WriteControl(0, 0x8100)
 	vdp.WriteControl(0, 0x8120)
-	if level := vdp.TakeAssertedInterrupt(); level != 0 {
-		t.Errorf("V-int should not re-assert after pending was cleared, got level %d", level)
+	if ipl := vdp.IPL(); ipl != 0 {
+		t.Errorf("IPL = %d after re-enable following acknowledge, want 0", ipl)
+	}
+	// vdp_reference.md section 4: the acknowledge leaves status bit 7 set
+	if status := vdp.ReadControl(0); status&(1<<7) == 0 {
+		t.Error("status bit 7 cleared by the acknowledge")
+	}
+}
+
+func TestVDP_VIntStatusReadClearsRequest(t *testing.T) {
+	vdp := makeTestVDP()
+	vdp.WriteControl(0, 0x8120)
+	enterVBlankVInt(vdp)
+	vdp.ReadControl(0)
+	if ipl := vdp.IPL(); ipl != 0 {
+		t.Errorf("IPL = %d after status read, want 0", ipl)
+	}
+}
+
+func TestVDP_VIntRequestDroppedAtLine0(t *testing.T) {
+	vdp := makeTestVDP()
+	vdp.WriteControl(0, 0x8120)
+	enterVBlankVInt(vdp)
+	vdp.WriteControl(0, 0x8100) // not taken, IE0 cleared
+	vdp.StartScanline(0)
+	vdp.StartScanline(12)
+	vdp.WriteControl(0, 0x8120)
+	if ipl := vdp.IPL(); ipl != 0 {
+		t.Errorf("IPL = %d in active display after an untaken V-int, want 0", ipl)
+	}
+}
+
+func TestVDP_HIntRequestAndPriority(t *testing.T) {
+	vdp := makeTestVDP()
+	vdp.WriteControl(0, 0x8010) // IE1 = 1
+	vdp.WriteControl(0, 0x8120) // IE0 = 1
+	vdp.RaiseHInt()
+	if ipl := vdp.IPL(); ipl != 4 {
+		t.Errorf("IPL = %d with H-int requested, want 4", ipl)
+	}
+	vdp.WriteControl(0, 0x8000) // IE1 = 0
+	if ipl := vdp.IPL(); ipl != 0 {
+		t.Errorf("IPL = %d with IE1 = 0, want 0", ipl)
+	}
+	vdp.WriteControl(0, 0x8010)
+	enterVBlankVInt(vdp)
+	if ipl := vdp.IPL(); ipl != 6 {
+		t.Errorf("IPL = %d with V-int and H-int requested, want 6", ipl)
+	}
+	vdp.AcknowledgeInterrupt(6)
+	if ipl := vdp.IPL(); ipl != 4 {
+		t.Errorf("IPL = %d after V-int acknowledge, want 4", ipl)
+	}
+	vdp.AcknowledgeInterrupt(4)
+	if ipl := vdp.IPL(); ipl != 0 {
+		t.Errorf("IPL = %d after H-int acknowledge, want 0", ipl)
 	}
 }
 

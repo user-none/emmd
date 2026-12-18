@@ -122,7 +122,7 @@ func (y *YM2612) buildState(w *fieldWriter) {
 	w.i64("cycleAccum", int64(y.cycleAccum))
 	w.i64("resampAccum", int64(y.resampAccum))
 	w.u64("nativeSampleCount", y.nativeSampleCount)
-	w.u64("busyUntil", y.busyUntil)
+	w.u64("busyUntilCycle", y.busyUntil)
 	w.u8("lastStatus", y.lastStatus)
 	w.u64("lastStatusSample", y.lastStatusSample)
 }
@@ -193,7 +193,7 @@ func (y *YM2612) decodeState(r *fieldReader) func() {
 	cycleAccum := r.i64range("cycleAccum", 0, 143)
 	resampAccum := r.i64range("resampAccum", 0, int64(y.nativeClock)-1)
 	nativeSampleCount := r.u64("nativeSampleCount")
-	busyUntil := r.u64("busyUntil")
+	busyUntil := r.u64("busyUntilCycle")
 	lastStatus := r.u8("lastStatus")
 	lastStatusSample := r.u64("lastStatusSample")
 

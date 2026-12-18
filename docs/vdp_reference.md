@@ -101,6 +101,12 @@ Every scanline takes exactly 3420 master clocks, regardless of H32 or H40 mode.
 - H40: 420 pixels per scanline. 390 pixels at 8 MCLK + 30 pixels at 10 MCLK
   (HBlank uses /5 divisor) = 3420 MCLK total
 
+The 3420 master clocks per line match Sega's 63.7 us line (Addendum #3). The
+per-pixel clocks and pixel counts above are not given in the Genesis Software
+Manual, its Complement, the Sega Technical Overview or the Japanese manuals,
+and need validation; where the 30 slower H40 pixels fall is assumed to be in
+H-blank.
+
 **Frame timing:**
 
 | Parameter | NTSC | PAL |
@@ -266,6 +272,16 @@ Reading the control port ($C00004) returns a 16-bit status value:
 - Clears VIP (V-interrupt pending)
 - Clears SOV (sprite overflow) and SCL (sprite collision) flags
 
+**VIP is not cleared by the interrupt acknowledge.** Only a status read clears
+the status bit; taking the V-int does not. Sega's manuals do not say what the
+acknowledge does to VIP. Mega-lo-Mania (Europe) takes V-ints with SR = $2504
+and its main loop reads the status twice and then waits for bit 7, so the bit
+has to survive the acknowledge; if the acknowledge cleared it the game would
+wait forever. Cliffhanger polls bit 7 with V-int enabled and the 68K masked
+(SR = $2714) in the same way. The V-int request toward the 68K is separate
+from this bit (see "V-int enable and pending interaction" under register
+$01).
+
 ---
 
 ## 5. VDP Register Set
@@ -298,11 +314,41 @@ Sega's register map gives register $01 as `0 DE IE0 M1 M2 1 0 0`; bit 7 (VR) is
 not documented (shown as 0). Registers $0B-$17 cannot be written unless bit 2
 is 1 (Addendum #4). All registers are 0 at power-on.
 
-**V-int enable and pending interaction:** Disabling IE0 does not clear the V-int
-pending flag (VIP). If IE0 is re-enabled while VIP is still set, the V-int fires
-immediately. On real hardware, the interrupt output is effectively
-`VIP AND IE0`, so any transition of IE0 from 0 to 1 with VIP set causes immediate
-interrupt assertion.
+**V-int enable and pending interaction:** The V-int request toward the 68K is
+not documented by Sega. The behavior below is derived from retail games and
+differs from the common description, in which the interrupt output is
+`VIP AND IE0` and setting IE0 while VIP is set (for example after a V-blank
+that passed with IE0 = 0) raises the V-int immediately. Games that run on
+hardware rule that out:
+
+- Sesame Street Counting Cafe (USA) clears IE0, lets the V-int point on line
+  224 pass, and sets IE0 again on line 259 of the same V-blank. If a V-int is
+  raised at that write, its handler sets a flag that makes the next DMA
+  routine turn the display and IE0 off for good, and the game stays black.
+  So a V-blank that passes with IE0 = 0 leaves no V-int request.
+- Fatal Rewind (USA, Europe) (Rev 1) and The Killing Game Show (Japan) have
+  a V-int request raised with IE0 = 1 while the 68K is masked, then clear
+  IE0, and set it again during active display of a later frame before their
+  V-int handler pointer is set. If the request is still there the 68K jumps
+  through a zero pointer. So a request not taken during its V-blank does not
+  last into the next active display.
+
+Behavior that fits both:
+
+| Event | V-int request |
+|-------|---------------|
+| V-int point on the VBlank line, IE0 = 1 | Set |
+| V-int point on the VBlank line, IE0 = 0 | Not set |
+| 68K interrupt acknowledge of level 6 | Cleared |
+| Status read | Cleared |
+| Line 0 (end of VBlank) | Cleared |
+
+The 68K sees the request while IE0 = 1, so clearing and setting IE0 inside
+the same V-blank, before the 68K takes the interrupt, still raises it. The
+"line 0" rule is one of two that fit Fatal Rewind and The Killing Game Show;
+"cleared when IE0 is written 0" fits them as well. A hardware test is needed
+to tell them apart. The H-int request works the same way: set at the H-int
+point only when IE1 = 1, cleared by its acknowledge.
 
 ### Register $02 - Plane A Nametable Base Address
 
@@ -964,8 +1010,11 @@ The H counter is internally 9 bits; the upper 8 bits are externally readable.
 | H40 | $00-$B6 | $B7-$E3 skipped | $E4-$FF |
 
 Sega gives the counter range for the displayed area as $00-$7F (H32) and
-$00-$9F (H40), and $00-$DF (V28) or $00-$EF (V30) for the V counter. Sega
-states the HV counter value is not valid during vertical blanking.
+$00-$9F (H40), and $00-$DF (V28) or $00-$EF (V30) for the V counter (Genesis
+Software Manual; Sega Technical Overview page 36). Sega states the HV counter
+value is not valid during vertical blanking. The jump points and the HBlank
+column above are not in Sega's sources and need validation; the HBlank start
+conflicts with section 16 (see H-Blank there).
 
 ### V Counter
 
@@ -978,6 +1027,9 @@ The V counter is internally 9 bits with 8 bits externally readable.
 | NTSC V28 | $00-$EA | $EA | $E5 | 262 |
 | PAL V28 | $00-$FF, $00-$02 | $02 | $CA | 313 |
 | PAL V30 | $00-$FF, $00-$0A | $0A | $D2 | 313 |
+
+The point within a line at which the V counter advances is not given in any of
+Sega's sources.
 
 ### HV Counter Read Format ($C00008)
 
@@ -1021,12 +1073,33 @@ not displayed; V30 displays the full screen.
 ### Interrupt Timing (Sega)
 
 - V-int occurs just after vertical retrace starts. H-int occurs just before
-  horizontal retrace.
+  horizontal retrace, at the end of the display period. All of Sega's sources
+  agree: the Genesis Software Manual (page 9, interrupt figures), the Sega
+  Technical Overview (page 14 display figure, "generate horizontal interrupt"
+  at the right edge of the display area and "generate vertical interrupt" at
+  the start of the bottom retrace; page 16 interrupt figures) and the Japanese
+  Mega Drive Software Development Manual (page 9: H-int "immediately before
+  entering the horizontal retrace period", V-int "after entering the vertical
+  retrace period"). None gives the point in clocks or as an H counter value.
+- Sega's displayed H counter range is $00-$7F (H32) and $00-$9F (H40)
+  (section 15), 256 and 320 pixels. With the pixel clocks in section 1 (H32
+  10 MCLK per pixel, H40 8 MCLK per display pixel, the 10 MCLK pixels being in
+  H-blank) the end of the display area, and so the H-int point, is 2560 master
+  clocks after H counter $00 in both modes (about 365.7 68K cycles of the
+  488.57 in a line). The pixel clocks are not given in any of the Sega sources
+  above, and none says where a line starts relative to H counter $00; the
+  2560 value assumes the line starts at $00 and needs hardware validation.
 - The VDP loads the next line's display settings, including register values,
   about 36 CPU clocks after H-int, so an H-int handler can change the next
   line but not the line on which the interrupt occurred.
 - With register $0A = 0, an H-int occurs on line 224 (V counter $E0) and V-int
-  follows it by 14.7 us (a line is 63.7 us). If the line 224 H-int is still
+  follows it by 14.7 us (a line is 63.7 us) (Genesis Software Manual Addendum
+  #3; Genesis Software Development Manual Complement). The V-int is therefore raised near
+  the end of line 224, not at its start: the V counter reads $E0 and VB reads
+  1 for most of the line before it. Krusty's Super Fun House and Bubble and
+  Squeak poll `cmpi.b #$E0,$C00008` with a V-int handler that runs longer than
+  a line, and Sub-Terrania (USA) does the same; raising the V-int at the start
+  of line 224 makes them miss $E0 and wait forever. If the line 224 H-int is still
   being accepted when V-int is due, V-int is cancelled and an H-int occurs on
   line 225 instead (Addendum #3). An H-int that is not acknowledged stays
   pending and is processed later.
@@ -1036,6 +1109,12 @@ not displayed; V30 displays the full screen.
 - **Start:** After active display (H counter ~$B2 in H40, ~$92 in H32)
 - **End:** Near start of next active display (H counter ~$05)
 - Duration: approximately 27% of each scanline
+
+These values are not from Sega's sources and need validation. They conflict
+with the HBlank column of the H counter table in section 15 ($E4 in H40, $E9
+in H32). The Genesis Software Manual, the Sega Technical Overview, the
+Complement and the Japanese manuals define the HB status bit only as "during
+H blanking" and give no H counter values for its start or end.
 
 ---
 

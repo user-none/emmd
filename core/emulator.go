@@ -56,6 +56,17 @@ type Emulator struct {
 
 	// stateBuf is reused by Serialize to assemble the state body.
 	stateBuf []byte
+
+	// lineStartCycle is the 68K cycle count at the start of the current
+	// scanline, and z80LineCycles the Z80 cycles run in it. They give the
+	// time of Z80 accesses in 68K cycles.
+	lineStartCycle uint64
+	z80LineCycles  int
+	z80Active      bool
+
+	// vIntDelayCycles is the 68K cycles from the line 224 H-int point to
+	// the V-int (14.7 us, vdp_reference.md section 16).
+	vIntDelayCycles int
 }
 
 // NewEmulator creates an empty emulator. Cartridge content is provided
@@ -101,6 +112,8 @@ func (e *Emulator) SetRom(rom []byte) {
 	e.z80Disp = newCycleDispenser(timing.Z80ClockHz, timing.FPS, timing.Scanlines)
 	e.videoStd = videoStd
 	e.timing = timing
+	e.vIntDelayCycles = timing.M68KClockHz * 147 / 10000000
+	ym2612.SetClock(e.ymClock)
 	e.scanlines = timing.Scanlines
 	e.audioBuffer = make([]int16, 0, 2048)
 	e.gameID, _ = ProductNumber(rom)
@@ -121,15 +134,10 @@ func (e *Emulator) RunFrame() {
 		// Clear HBlank at the start of each scanline
 		e.vdp.SetHBlank(false)
 
-		// Update VDP scanline state and check for interrupts
+		// Update VDP scanline state. The interrupts it reports are raised
+		// later in the line: H-int at the end of the display area and V-int
+		// vIntDelayCycles after that (vdp_reference.md section 16).
 		vInt, hInt := e.vdp.StartScanline(i)
-		if vInt {
-			e.m68k.RequestInterrupt(6, nil)
-			e.vdp.AcknowledgeVInt()
-		}
-		if hInt {
-			e.m68k.RequestInterrupt(4, nil)
-		}
 
 		// Z80 V-blank interrupt: independent of VDP V-int enable.
 		// On real hardware the Z80 INT is tied to the VDP V-blank output.
@@ -145,27 +153,22 @@ func (e *Emulator) RunFrame() {
 		z80Cycles := e.z80Disp.Next()
 
 		// Initialize VDP scanline cycle tracking before M68K runs
-		e.vdp.BeginScanline(e.m68k.Cycles(), m68kCycles)
+		e.lineStartCycle = e.m68k.Cycles()
+		e.vdp.BeginScanline(e.lineStartCycle, m68kCycles)
 
-		// Run M68K for this scanline using budget-based execution
-		budget := m68kCycles
-		for budget > 0 {
-			consumed := e.m68k.StepCycles(budget)
-			if consumed == 0 {
-				break // CPU halted (double bus fault)
-			}
-			budget -= consumed
-			if stall := e.vdp.DMAStallCycles(); stall > 0 {
-				e.m68k.AddCycles(uint64(stall))
-				budget -= stall
-			}
-			// Check for VDP register-triggered interrupts (e.g., enabling
-			// V-int while V-int is pending asserts the interrupt line).
-			if level := e.vdp.TakeAssertedInterrupt(); level > 0 {
-				e.m68k.RequestInterrupt(level, nil)
-			}
+		hIntAt := min(displayEndMCLK/mclkPerM68KCycle, m68kCycles)
+		vIntAt := min(hIntAt+e.vIntDelayCycles, m68kCycles)
+
+		ran := e.runM68K(0, hIntAt)
+		if hInt {
+			e.vdp.RaiseHInt()
 		}
-		scanlineCycles := m68kCycles - budget
+		ran = e.runM68K(ran, vIntAt)
+		if vInt {
+			e.vdp.RaiseVInt()
+		}
+		ran = e.runM68K(ran, m68kCycles)
+		scanlineCycles := min(ran, m68kCycles)
 
 		// Update H counter based on where we ended up in the scanline
 		e.vdp.UpdateHCounter(scanlineCycles, m68kCycles)
@@ -185,6 +188,8 @@ func (e *Emulator) RunFrame() {
 		// the bus, so the Z80 must not start executing until the bus is free.
 		if e.bus.z80Reset && !e.bus.z80BusRequested {
 			budget := z80Cycles
+			e.z80Active = true
+			e.z80LineCycles = 0
 			for budget > 0 {
 				// While INT is pending, check each step for acknowledgment
 				// by watching for IFF1 to transition from true to false.
@@ -198,12 +203,14 @@ func (e *Emulator) RunFrame() {
 					break // Z80 halted
 				}
 				budget -= consumed
+				e.z80LineCycles = z80Cycles - budget
 
 				if e.z80IntPending && prevIFF1 && !e.z80.Registers().IFF1 {
 					e.z80IntPending = false
 					e.z80.INT(false, 0xFF)
 				}
 			}
+			e.z80Active = false
 		}
 
 		// Render active scanlines
@@ -217,6 +224,38 @@ func (e *Emulator) RunFrame() {
 	}
 
 	e.mixAudio()
+}
+
+// ymClock returns the time of the current YM2612 access in 68K cycles:
+// the 68K cycle count, or for a Z80 access the scanline start plus the
+// Z80 cycles run in the line (the Z80 clock is master/15, the 68K
+// master/7).
+func (e *Emulator) ymClock() uint64 {
+	if e.z80Active {
+		return e.lineStartCycle + uint64(e.z80LineCycles)*15/7
+	}
+	return e.m68k.Cycles()
+}
+
+// runM68K runs the 68000 from ran cycles into the scanline until target,
+// charging DMA stalls. The VDP interrupt level is driven onto the 68K
+// before every instruction, so register writes and acknowledges take
+// effect at once. It returns the cycles run into the scanline, which can
+// pass target by the last instruction or stall.
+func (e *Emulator) runM68K(ran, target int) int {
+	for ran < target {
+		e.m68k.SetIPL(e.vdp.IPL(), nil)
+		consumed := e.m68k.StepCycles(target - ran)
+		if consumed == 0 {
+			break // CPU halted (double bus fault)
+		}
+		ran += consumed
+		if stall := e.vdp.DMAStallCycles(); stall > 0 {
+			e.m68k.AddCycles(uint64(stall))
+			ran += stall
+		}
+	}
+	return ran
 }
 
 // SetInput unpacks a button bitmask and sets controller state for the given player.

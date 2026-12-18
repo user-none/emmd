@@ -226,6 +226,18 @@ The 68K requests and releases the Z80 bus through this register.
 After writing $0100, the Z80 finishes its current instruction before granting
 the bus. The 68K must poll the register until bit 0 reads 0.
 
+**Other bits:** Sega documents only bit 0 (bit 8 of a word read). The other
+bits are not driven by the register and are not documented. Software is
+expected to test only bit 0, but some retail code tests the whole byte:
+Double Dragon (USA, Europe) and Super Off Road (USA, Europe) (Accolade) poll
+with `tst.b $A11100` / `beq`, which loops while the byte is 0. If the other
+bits read 0 these games never leave the loop once the bus is granted; they
+run on hardware, so those bits are not 0 there. The undriven lines hold the
+last value on the data bus, which for these loops is the instruction word
+the 68K prefetched after the `tst`. Reads therefore return that word (the
+word at the address after the current instruction) with bit 0 (bit 8 of the
+word) replaced by the bus grant state.
+
 ### 4.2 RESET Register ($A11200)
 
 | Operation | Value (word) | Value (byte to $A11200) | Effect |
@@ -949,6 +961,10 @@ The Z80 clock equals the NTSC color subcarrier frequency. The 68K clock is
 master / 7 because the MC68000P8 is rated for 8 MHz maximum, and dividing by 7
 stays under that limit.
 
+The VDP pixel clock rows are not given in Sega's manuals (Genesis Software
+Manual, Complement, Sega Technical Overview, Japanese manuals) and need
+validation; see `vdp_reference.md` section 1.
+
 ### 10.3 Scanline and Frame Timing
 
 | Parameter | NTSC | PAL |
@@ -969,6 +985,10 @@ mode. The Genesis Software Manual prints 312 PAL lines per frame with 98 or 82
 retrace lines, which do not sum to 312; its DMA section gives 87 (V28) and 71
 (V30) PAL blanking lines and the Complement gives V-blank periods of about
 5.6 ms and 4.6 ms. The 313-line total above matches the PAL frame rate.
+
+For NTSC the Genesis Software Manual's raster table gives 38 retrace lines,
+while its DMA summary says there are 36 scan lines during VBLANK; the 38 above
+follows the raster table and the 262-line total.
 
 ### 10.4 Region Detection
 

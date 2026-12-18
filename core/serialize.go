@@ -40,11 +40,13 @@ const (
 	// rejects a file whose version is greater (written by a newer emmd).
 	// Raised when fields are added; older files lack the new fields,
 	// which read as zero values on load.
-	stateVersion = uint32(3)
+	stateVersion = uint32(4)
 
 	// stateMinVersion is the oldest version Deserialize accepts. Raised
 	// only when a format change drops compatibility with older files.
-	stateMinVersion = uint32(3)
+	// Version 4 removed the VDP assertedIntLevel field and changed the
+	// YM2612 busy end from native samples to 68K cycles.
+	stateMinVersion = uint32(4)
 
 	// stateLegacyMagic starts the fixed-offset format used before
 	// version 3, which is no longer supported.

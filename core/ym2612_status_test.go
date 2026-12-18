@@ -40,90 +40,94 @@ func TestYM2612_BusyFlag_SetOnPort3DataWrite(t *testing.T) {
 	}
 }
 
-func TestYM2612_BusyFlag_NotSetOnAddressWrite(t *testing.T) {
+// newClockedYM2612 returns a YM2612 whose time in 68K cycles is *now.
+func newClockedYM2612(now *uint64) *YM2612 {
 	y := NewYM2612(7670454, 48000)
-
-	// Address latch only (port 0) - should NOT set busy
-	y.WritePort(0, 0x2A)
-
-	status := y.ReadPort(0)
-	if status&0x80 != 0 {
-		t.Errorf("expected no busy flag after address latch write, got 0x%02X", status)
-	}
+	y.SetClock(func() uint64 { return *now })
+	return y
 }
 
-func TestYM2612_BusyFlag_NotSetOnPort2AddressWrite(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+// checkBusyWindow checks that the busy flag is set from the current time up
+// to cycles-1 later and clear at cycles later.
+func checkBusyWindow(t *testing.T, y *YM2612, now *uint64, cycles uint64, what string) {
+	t.Helper()
+	start := *now
+	*now = start + cycles - 1
+	if y.ReadPort(0)&0x80 == 0 {
+		t.Errorf("%s: busy clear at +%d cycles, want set until +%d", what, cycles-1, cycles)
+	}
+	*now = start + cycles
+	if y.ReadPort(0)&0x80 != 0 {
+		t.Errorf("%s: busy set at +%d cycles, want clear", what, cycles)
+	}
+	*now = start
+}
 
-	// Address latch only (port 2) - should NOT set busy
+// The busy times follow ym2612_reference.md, Write Wait Times.
+
+func TestYM2612_BusyFlag_AddressWrite(t *testing.T) {
+	now := uint64(1000)
+	y := newClockedYM2612(&now)
+	y.WritePort(0, 0x2A)
+	checkBusyWindow(t, y, &now, busyAddressCycles, "port 0 address")
+
+	y = newClockedYM2612(&now)
 	y.WritePort(2, 0x30)
-
-	status := y.ReadPort(0)
-	if status&0x80 != 0 {
-		t.Errorf("expected no busy flag after port 2 address write, got 0x%02X", status)
-	}
+	checkBusyWindow(t, y, &now, busyAddressCycles, "port 2 address")
 }
 
-func TestYM2612_BusyFlag_ClearsAfterDuration(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-
-	// Set busy
+func TestYM2612_BusyFlag_DataWrite(t *testing.T) {
+	now := uint64(1000)
+	y := newClockedYM2612(&now)
 	y.WritePort(0, 0x2A)
+	now += 100
 	y.WritePort(1, 0x80)
+	checkBusyWindow(t, y, &now, busyDataCycles, "data $2A")
 
-	// Advance past busy duration (2 native samples)
-	advanceNativeSamples(y, busyDuration)
-
-	status := y.ReadPort(0)
-	if status&0x80 != 0 {
-		t.Errorf("expected busy flag cleared after %d native samples, got 0x%02X", busyDuration, status)
-	}
+	y.WritePort(2, 0x9E)
+	now += 100
+	y.WritePort(3, 0x00)
+	checkBusyWindow(t, y, &now, busyDataCycles, "data $9E")
 }
 
-func TestYM2612_BusyFlag_StillSetDuringDuration(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+func TestYM2612_BusyFlag_ChannelDataWrite(t *testing.T) {
+	now := uint64(1000)
+	y := newClockedYM2612(&now)
+	y.WritePort(0, 0xA4)
+	now += 100
+	y.WritePort(1, 0x22)
+	checkBusyWindow(t, y, &now, busyChannelCycles, "data $A4")
 
-	// Set busy
-	y.WritePort(0, 0x2A)
-	y.WritePort(1, 0x80)
-
-	// Advance only 1 native sample (busy duration is 2)
-	advanceNativeSamples(y, 1)
-
-	status := y.ReadPort(0)
-	if status&0x80 == 0 {
-		t.Errorf("expected busy flag still set after 1 native sample, got 0x%02X", status)
-	}
+	y.WritePort(2, 0xB6)
+	now += 100
+	y.WritePort(3, 0xC0)
+	checkBusyWindow(t, y, &now, busyChannelCycles, "data $B6")
 }
 
 func TestYM2612_BusyFlag_MultipleWritesExtend(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-
-	// First write sets busy
+	now := uint64(1000)
+	y := newClockedYM2612(&now)
 	y.WritePort(0, 0x2A)
+	now += 100
 	y.WritePort(1, 0x80)
+	now += 50
+	y.WritePort(1, 0x40) // second data write restarts the window
+	checkBusyWindow(t, y, &now, busyDataCycles, "second data write")
+}
 
-	// Advance 1 sample
-	advanceNativeSamples(y, 1)
-
-	// Second write should extend busy window
+// TestYM2612_BusyFlag_SampleClock checks the fallback time without a clock:
+// native samples of 144 68K cycles each.
+func TestYM2612_BusyFlag_SampleClock(t *testing.T) {
+	y := NewYM2612(7670454, 48000)
 	y.WritePort(0, 0x2A)
-	y.WritePort(1, 0x40)
-
-	// Advance 1 more sample - should still be busy (second write reset the window)
 	advanceNativeSamples(y, 1)
-
-	status := y.ReadPort(0)
-	if status&0x80 == 0 {
-		t.Errorf("expected busy flag still set after second write, got 0x%02X", status)
+	y.WritePort(1, 0x80)
+	if y.ReadPort(0)&0x80 == 0 {
+		t.Error("busy clear right after a data write")
 	}
-
-	// Advance past the second write's busy window
-	advanceNativeSamples(y, busyDuration)
-
-	status = y.ReadPort(0)
-	if status&0x80 != 0 {
-		t.Errorf("expected busy flag cleared after full duration, got 0x%02X", status)
+	advanceNativeSamples(y, 1)
+	if status := y.ReadPort(0); status&0x80 != 0 {
+		t.Errorf("busy set one native sample (144 cycles) after a data write, got 0x%02X", status)
 	}
 }
 
@@ -273,8 +277,9 @@ func TestYM2612_BusyAndTimerCombined(t *testing.T) {
 		t.Errorf("expected busy flag set immediately after register write, got 0x%02X", status)
 	}
 
-	// Advance past busy but not long enough for timer overflow
-	advanceNativeSamples(y, busyDuration)
+	// Advance past busy (one native sample is 144 cycles) but not long
+	// enough for timer overflow
+	advanceNativeSamples(y, 1)
 
 	status = y.ReadPort(0)
 	if status&0x80 != 0 {

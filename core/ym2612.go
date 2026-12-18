@@ -20,7 +20,14 @@ const (
 
 // Status port timing constants
 const (
-	busyDuration        = 2     // ~32 internal cycles ~= 2 native samples
+	// Busy time after a write, in master clock (68K) cycles
+	// (ym2612_reference.md, Write Wait Times).
+	busyAddressCycles = 17 // address write
+	busyDataCycles    = 83 // data write to $21-$9E
+	busyChannelCycles = 47 // data write to $A0-$B6
+
+	// m68kCyclesPerSample is the master clock cycles per native sample.
+	m68kCyclesPerSample = 144
 	statusDecayDuration = 13300 // ~250ms at ~53kHz native rate
 )
 
@@ -127,7 +134,11 @@ type YM2612 struct {
 	nativeSampleCount uint64 // Cumulative native sample counter (for busy/status timing)
 
 	// Busy flag
-	busyUntil uint64 // Native sample count when busy flag clears
+	busyUntil uint64 // 68K cycle at which the busy flag clears
+
+	// clock returns the current time in 68K cycles. When nil, time is
+	// taken from the native sample count.
+	clock func() uint64
 
 	// Status port caching (discrete YM2612: ports 1/3 return last status)
 	lastStatus       uint8  // Last value returned by port 0/2 read
@@ -167,7 +178,7 @@ func (y *YM2612) ReadPort(port uint8) uint8 {
 		if y.timerBOver {
 			status |= 0x02
 		}
-		if y.nativeSampleCount < y.busyUntil {
+		if y.now() < y.busyUntil {
 			status |= 0x80
 		}
 		// Cache for port 1/3 reads
@@ -191,15 +202,39 @@ func (y *YM2612) WritePort(port uint8, val uint8) {
 	switch port {
 	case 0:
 		y.addrLatch[0] = val
+		y.busyUntil = y.now() + busyAddressCycles
 	case 1:
 		y.writeRegister(0, y.addrLatch[0], val)
-		y.busyUntil = y.nativeSampleCount + busyDuration
+		y.busyUntil = y.now() + dataBusyCycles(y.addrLatch[0])
 	case 2:
 		y.addrLatch[1] = val
+		y.busyUntil = y.now() + busyAddressCycles
 	case 3:
 		y.writeRegister(1, y.addrLatch[1], val)
-		y.busyUntil = y.nativeSampleCount + busyDuration
+		y.busyUntil = y.now() + dataBusyCycles(y.addrLatch[1])
 	}
+}
+
+// SetClock sets the function that returns the current time in 68K
+// cycles, used for the busy flag.
+func (y *YM2612) SetClock(clock func() uint64) {
+	y.clock = clock
+}
+
+// now returns the current time in 68K cycles.
+func (y *YM2612) now() uint64 {
+	if y.clock != nil {
+		return y.clock()
+	}
+	return y.nativeSampleCount * m68kCyclesPerSample
+}
+
+// dataBusyCycles returns the busy time after a data write to reg.
+func dataBusyCycles(reg uint8) uint64 {
+	if reg >= 0xA0 {
+		return busyChannelCycles
+	}
+	return busyDataCycles
 }
 
 // writeRegister dispatches a register write to the appropriate handler.
