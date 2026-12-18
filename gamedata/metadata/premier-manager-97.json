@@ -1,0 +1,110 @@
+{
+  "title": "Premier Manager 97",
+  "category": "Games",
+  "developer": "Gremlin Interactive",
+  "genres": [
+    "Construction and Management Simulation",
+    "Sports"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1280-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK-1280-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-10-31"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "fccbf69b",
+          "md5": "69f31849f904350bbf05c9b453528643",
+          "sha1": "e2df3b48170e1a7bde46af2adbf939803e267e13",
+          "sha256": "c8327869bb987a03512c5a72a0586ca8eab25e8ee2c19afe1b542fdc56050f2d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Premier Manager 97 (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Based on the most popular management sim of all time... You make the decisions that will take your team to the top of the Premier division.\n\nComplete with all the 1996/97 season's statistics integrated into the game.\n\nWith nearly 1500 players from all four professional leagues, battery back-up to track your success, an animated scoreboard that gives highlights of the matches, rolling on-screen commentary, and atmospheric in-game graphics - find out if you've got what it takes to become a Premier manager."
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "MK-1280-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d14d79e6",
+          "md5": "2dd93baecc45de3bfb9d8f43efb8101b",
+          "sha1": "22b3c08644077a4ecfba2c679cf0200ef727d113",
+          "sha256": "7e94e79c8f0b805bd5447bebcb953162c4a31a132d570dd35c05deb0b6ed48b1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Premier Manager 97 (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

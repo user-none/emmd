@@ -1,0 +1,67 @@
+{
+  "title": "Toxic Crusaders",
+  "category": "Games",
+  "developer": "Infogrames",
+  "genres": [
+    "Beat 'em Up",
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1037-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1037"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "11fd46ce",
+          "md5": "a926370d03e278f76c26c868b909fd36",
+          "sha1": "fd83f309b6d4261f0c98ba97a8627cfb5212093b",
+          "sha256": "9a673f428df297ef45a827aead3f896a9dee2ac18ecba7c9a3601348c070a7b9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Toxic Crusaders (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Get Down and Dirty!\n\nToxie and his pals fight the slime of the century! Gangs of Radiation Rangers, sent to Earth to annihilate the Toxic Crusaders, are readying the planet for a takeover by alien Smogulans. Tromaville is up to its trash-can lids in glowing gunk! The nuclear superheroes wage a clean-up war and accidentally board the Smogulan spacecraft. They end up battling for their lives on the most polluted planet in the universe!\n\nHop on Toxie's mop totin' Atomic Crusader-Skater and bash the noxious bad guys! Zip through ooze on radioactive skates. Toss barrels of toxic muck. Leap rivers of steaming sewage. Grab the enemy Attack-Copter and flatten the Mutant Pollutants!\n\nNozone spins on his wheelie foot and spits proton globs. Sludge-licking Junkyard punches, spin jumps, and whips out his whirling tongue. Toxie's pal Bloobie bops alongside, chomping the slime-spreaders and outer-space scum. Get ready for 6 blazing levels of nuclear action and the final meltdown in Czar Zoster's putrid palace!"
+        }
+      ]
+    }
+  ]
+}

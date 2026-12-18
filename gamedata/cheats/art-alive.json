@@ -1,0 +1,24 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "different sound effect",
+          "code": "ACWA-AAAA"
+        },
+        {
+          "name": "no cursor when drawing",
+          "code": "AAJA-AASY"
+        },
+        {
+          "name": "no music or sound effects",
+          "code": "ACWA-AAAE\nACYA-AA62"
+        },
+        {
+          "name": "no music when drawing with a pencil",
+          "code": "ACTA-AA6J"
+        }
+      ]
+    }
+  ]
+}

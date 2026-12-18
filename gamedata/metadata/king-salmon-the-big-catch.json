@@ -1,0 +1,210 @@
+{
+  "title": "King Salmon: The Big Catch",
+  "category": "Games",
+  "developer": "HOT-B",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2077
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-23026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-23026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "VIC Tokai"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "f516e7d9",
+          "md5": "0423ebd4abb1da95f758dba60231a00f",
+          "sha1": "c2d8e2c569a2c275677ae85094e0dfad7fdf680e",
+          "sha256": "df98ca84da4eff50b11bcfd5e2a9bfed79a18d26c84632243f57690a6816ad42",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "King Salmon - The Big Catch (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "In this realistic fishing simulation you'll need to be crafty, cunning, and quick on your seat, especially when you set the hook. These babies aren't dubbed king for nothing, they'll fight to the death, and if you're not good you'll never land a catch. Enter the ultimate fishing derby or drop your line for fun. King Salmon promises to be the catch of your life; hook, line, and sinker!\n\n- Realistic Chinook fishing environments\n- Special password memory game resume\n- Player selectable equipment options\n- Leisure & Championship modes"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-28053-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "キングサーモン"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "King Salmon"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-28053"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "HOT-B"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-09-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "2cfc9f61",
+          "md5": "2dc2cfd8db571f7edfb1d7ac1281fbc7",
+          "sha1": "62bea17b1e9152bde2355deb98347a802518d08d",
+          "sha256": "5a4aa1a4e7eb35087e8011316ba5605630e8090bcf0509e06b6cfc0624a7ce3d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "King Salmon (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "スポーツフィッシングの神髄がここにある。\n\n北の大地を悠然と流れる大河をサーモントローリングのボートが行く。釣り人は、静かにルアーを流しながら、今日の釣果に想いを馳せる。瞬間、静寂を破ってロッドがしなり、狂ったように水中に消えてゆくラインが、長く激しい戦いの幕明けを告げた………\n\nスポーツフィッシングの興奮と爽快感が甦る。釣りシミュレーション10年のノウハウが生んだ究極のフィッシングゲーム「キングサーモン」ついに登場。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The Essence of Sport Fishing Is Here.\n\nA salmon trolling boat makes its way along a great river flowing serenely across the northern land. The angler quietly lets the lure drift, thinking about the day's catch. Suddenly the silence is broken as the rod bends, and the line vanishing madly into the water announces the dawn of a long and fierce battle...\n\nThe excitement and thrill of sport fishing come alive. Born from ten years of fishing simulation know-how, the ultimate fishing game \"King Salmon\" has finally arrived."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,278 @@
+{
+  "title": "Ayrton Senna's Super Monaco GP II",
+  "category": "Games",
+  "developer": "Sega CS3",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "XE-1 AP"
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.7961
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        },
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 41
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001135-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1135"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "eac8ded6",
+          "md5": "fad33d8300f3af2e1c81d74e2f37b688",
+          "sha1": "1ee87744d86c4bdd4958cc70d77538351aa206e6",
+          "sha256": "c02206602e00dd8e9b6c38943b8a3be41e37d2d21c1768cf342900bce11ab4f0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ayrton Senna's Super Monaco GP II (USA) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Strap yourself into the cockpit and get ready for video racing action like you've never experienced! Ayrton Senna's Super Monaco GP II brings you the fearsome speeds, demanding courses and hot competition of real Formula 1 racing!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "27913ead",
+          "md5": "fb537368594ecc81f4624427c62d0464",
+          "sha1": "1ee66611f7579ed47965a2fdaa1a4e2158d17236",
+          "sha256": "f36306fdca2b1083ad32ecca2ee3082dfed7f8052a1ce10bcc4d3b353af8faa5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ayrton Senna's Super Monaco GP II (USA) (En,Ja) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00005514-00",
+      "regions": [
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アイルトン・セナ スーパーモナコＧＰ II"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5514"
+        },
+        {
+          "region": "eu",
+          "number": "1135"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-07-17"
+        },
+        {
+          "region": "eu",
+          "date": "1992-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "60af0f76",
+          "md5": "7c31d87425e486b54ee972f7525e6c34",
+          "sha1": "373fb1744170a114ef99802db987bc9aae009032",
+          "sha256": "3a1fdc1bd379b5f60cbd7776756b1a89b145f6bffef55973b4df9ade63f5c689",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ayrton Senna's Super Monaco GP II (Japan, Europe) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Strap yourself into the cockpit and get ready for video racing action like you've never experienced! Ayrton Senna's Super Monaco GP II brings you the fearsome speeds, demanding courses and hot competition of real Formula 1 racing!"
+        }
+      ]
+    }
+  ]
+}

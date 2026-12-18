@@ -1,0 +1,201 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "G-004102-00"
+      ],
+      "code": "AJBT-AAFR"
+    },
+    {
+      "ids": [
+        "MK-01067-00"
+      ],
+      "code": "AJBT-AA7C"
+    },
+    {
+      "ids": [
+        "MK-1067-00"
+      ],
+      "code": "AJBT-AA6R"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "G-004102-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enabled Stage Select/Selection Languages In Options",
+          "code": "DDHA-AA36\nNMHA-AA8T"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AKMA-CA86"
+        },
+        {
+          "name": "Infinite Balloon",
+          "code": "AJXA-CA68"
+        },
+        {
+          "name": "Infinite Golds",
+          "code": "AVRA-CA4Y"
+        },
+        {
+          "name": "Infinite Jewels (Health)",
+          "code": "AC0T-AAF0\nAL1T-AA30"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKET-CA8R"
+        },
+        {
+          "name": "Infinite m Continue",
+          "code": "AKMT-CA6R"
+        },
+        {
+          "name": "Infinite Magic Power-Up After The Death",
+          "code": "AL2A-EA3C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R00T-A6YC"
+        },
+        {
+          "name": "Keep Gold Rings After The Death",
+          "code": "AL2A-EA9A"
+        },
+        {
+          "name": "Keep Shake After The Death",
+          "code": "AKJT-AA8G"
+        },
+        {
+          "name": "Keep Silver Rings After The Death",
+          "code": "AL2A-EA9J"
+        },
+        {
+          "name": "Keep Three Silver Rings After Touching Enemies",
+          "code": "AKJA-CA6E"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-01067-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enabled Cheat Code Stage Select/Selection Languages In Options",
+          "code": "DDHA-AA2J\nNMHA-AA66"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AKMA-CA7J"
+        },
+        {
+          "name": "Infinite Balloons",
+          "code": "AJXA-CA5L"
+        },
+        {
+          "name": "Infinite Golds",
+          "code": "AVRA-CA3A"
+        },
+        {
+          "name": "Infinite Jewels (Health)",
+          "code": "AC0T-AAFN\nAL1T-AA3N"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKET-CA64"
+        },
+        {
+          "name": "Infinite m Continue",
+          "code": "AKMT-CA44"
+        },
+        {
+          "name": "Infinite Magic Power-Up After The Death",
+          "code": "AL1T-EA9Y"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R00T-A6X2"
+        },
+        {
+          "name": "Keep Gold Rings After The Death",
+          "code": "AL2A-EA70"
+        },
+        {
+          "name": "Keep Silver Rings After The Death",
+          "code": "AL2A-EA78"
+        },
+        {
+          "name": "Keep Three Silver Rings After Touching Enemies",
+          "code": "AKJA-CA4T"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1067-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enabled Stage Select/Selection Languages In Options",
+          "code": "DDGT-AA9C\nNMHA-AA50"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AKNA-CA4L"
+        },
+        {
+          "name": "Infinite Balloons",
+          "code": "AJYA-CA28"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AL0T-AA6J"
+        },
+        {
+          "name": "Infinite Golds",
+          "code": "AVRT-CA8C"
+        },
+        {
+          "name": "Infinite Jewels (Health)",
+          "code": "AC0T-AAEJ\nAL1T-AA2J"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKFT-CA6E"
+        },
+        {
+          "name": "Infinite m Continue",
+          "code": "AKNA-CA96"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AAXA-CN7E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R00T-A6WY"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R00T-A6YJ"
+        },
+        {
+          "name": "Keep Orange Flowers After The Death",
+          "code": "AL3T-EA54"
+        },
+        {
+          "name": "Keep Three White Flowers After Touching Enemies",
+          "code": "AKJT-CA9W"
+        },
+        {
+          "name": "Keep White Flowers After The Death",
+          "code": "AL3T-EA6C"
+        }
+      ]
+    }
+  ]
+}

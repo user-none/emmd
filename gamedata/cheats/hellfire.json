@@ -1,0 +1,137 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Disable Debug Invincibility",
+          "code": "FF0001:0010"
+        },
+        {
+          "name": "Enable Debug Invincibility",
+          "code": "FF0001:0018"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1137-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Debug Invincibility",
+          "code": "GAYT-AA44"
+        },
+        {
+          "name": "Infinite Hellfire Missiles",
+          "code": "ATZA-AA9E"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1137-00",
+        "T-35036-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Invincibility",
+          "code": "DADA-AA8A\nDADA-AA5E\nBADA-AA60"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-25073-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Debug Invincibility",
+          "code": "GAZT-AA32"
+        },
+        {
+          "name": "Invincibility",
+          "code": "DADA-AA8G\nDADA-AA5L\nBADA-AA66"
+        },
+        {
+          "name": "Pause the game, press C, then unpause for Debug menu",
+          "code": "AANA-BE5C"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-35036-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Debug Invincibility",
+          "code": "GAYT-AA5E"
+        },
+        {
+          "name": "First power-up item gives max power",
+          "code": "SEXA-BATW"
+        },
+        {
+          "name": "First power-up item worth more",
+          "code": "SEXA-BNTW"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "ATMA-AA7R"
+        },
+        {
+          "name": "Infinite Hellfire missiles",
+          "code": "ATZA-AA9R"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "ATYA-AA4J"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RY1A-A60Y"
+        },
+        {
+          "name": "Power-Up Completely When You Collect Your First \"P\"",
+          "code": "9TXA-BGKN\nAYXA-AABR"
+        },
+        {
+          "name": "Start with 1 player instead of 3",
+          "code": "AERA-AABR"
+        },
+        {
+          "name": "Start with 25 players",
+          "code": "DERA-AABR"
+        },
+        {
+          "name": "Start with 4 missiles",
+          "code": "ATLA-BA9A"
+        },
+        {
+          "name": "Start with 50 players",
+          "code": "GJRA-AABR"
+        },
+        {
+          "name": "Start with 6 missiles",
+          "code": "A2LA-BA9A"
+        },
+        {
+          "name": "Start with 8 missiles",
+          "code": "BALA-BA9A"
+        },
+        {
+          "name": "Start with 8 players",
+          "code": "BARA-AABR"
+        },
+        {
+          "name": "Start with 99 players",
+          "code": "NNRA-AABR"
+        },
+        {
+          "name": "Start with no missiles instead of 2",
+          "code": "AALA-BA9A"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Gambler Jiko Chuushinha: Katayama Masayuki no Mahjong Doujou",
+  "category": "Games",
+  "developer": "Yellow Horn",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.2081
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-45013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ぎゅわんぶらあ自己中心派 片山まさゆきの麻雀道場"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-45013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Game Arts"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-12-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "05650b7a",
+          "md5": "86fb848b069890ad3337fd66a75f86e7",
+          "sha1": "42814f8921f42c023c1fff433a2e9399aaff5d2e",
+          "sha256": "b4e3010da4e74b65288185dae5c59ea504ead9551f3fe5d53ecbd6800c381cee",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gambler Jiko Chuushinha - Katayama Masayuki no Mahjong Doujou (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "MDだけのキャラクタが8人登場 21人のメンツが君を待つ!!\n\n- 学園ドラマ麻雀『クラス対抗戦』:ゲームアーツのオリジナルストーリー.四暗高校に転校してきた豊臣君を待ち受ける数々のライバル達!文句がある奴は麻雀で勝負だ!!\n- 麻雀上達のテキスト『麻雀道場』\n- 好きなキャラクタと対戦できる『フリー対戦』"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "8 Characters Exclusive to the MD Appear. 21 Opponents Await You!!\n\n- School drama mahjong \"Class Tournament\": An original story by Game Arts. Many rivals lie in wait for Toyotomi, who has just transferred to Suuankou High School! Anyone with a complaint, settle it with mahjong!!\n- Mahjong improvement text \"Mahjong Dojo\"\n- \"Free Match\" lets you play against your favorite characters"
+        }
+      ]
+    }
+  ]
+}

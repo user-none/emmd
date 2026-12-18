@@ -1,0 +1,187 @@
+{
+  "title": "Deadly Moves",
+  "category": "Games",
+  "developer": "System Vision",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        },
+        {
+          "score": 75
+        },
+        {
+          "score": 79
+        },
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.022
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-33033-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-33046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Kaneko USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "35cbd237",
+          "md5": "208652cf1e1f77405cf3e854f009d2b8",
+          "sha1": "8733d179292d4dc5c3513459539d96484b6d018f",
+          "sha256": "b0009d923b85c8bc687d6195ceea7d7e0fe8ade221e2f6902cc29d72347cfd53",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Deadly Moves (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Move Over Masters, a New Champion Is Kicking In!\n\nThis exciting action adventure game recreates the fury and explosiveness of international boxing. You take no prisoners. It's a deadly fight for life and the championship in an eight series match. Set against international backdrops, you're pitted against eight of the most deadly Masters of the Martial Arts. Each master fights with their own special weapons and fighting techniques. You must kick, punch and jump to victory. The action is deadly. Make the right move and you advance to the next match. Make the wrong move and you move over. This exciting video battle features three dimensional screens, high quality graphics, special sound and video effects and challenging game play. Enemy masters can be designed for special attacking action. The weather and seasons change during the course of the game for more challenging game action. Make your move now! We challenge you to the fight of your life!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-33033-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "kr",
+          "language": "ko-Latn",
+          "title": "Power Athlete"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Power Athlete"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "パワーアスリート"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-33033"
+        },
+        {
+          "region": "kr",
+          "number": "GM8072JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Kaneko"
+        },
+        {
+          "region": "kr",
+          "name": "Samsung"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-12-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b41b77cf",
+          "md5": "2391922125eed997b77a015135454ebb",
+          "sha1": "d371e339c5d85b69c34007dc514c1adb524dac2a",
+          "sha256": "bf0996b3cfaa4b6844c249d1bcd2e1fea3a4a577afe3d62471efad35e80816f6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Power Athlete (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

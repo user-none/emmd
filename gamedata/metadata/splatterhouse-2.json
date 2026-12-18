@@ -1,0 +1,367 @@
+{
+  "title": "Splatterhouse 2",
+  "category": "Games",
+  "developer": "Now Production",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "M"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 47
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.3071
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14076-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-14076"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Namco Hometek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2d1766e9",
+          "md5": "d0d14e031b6a62c733414e1039a51df3",
+          "sha1": "59ec19ec442989d2738c055b9290661661d13f8f",
+          "sha256": "d1971413ece9b7b8b5de8589c83bb18695710cef31134010fb117ecf85fb3ea7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Splatterhouse 2 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It Begins Again!\n\nYour girlfriend Jennifer is trapped in a living nightmare and it's up to you to save her. The only option is to don the terror mask to transform into a buffed out mayhem machine ready to smash and bash a path to freedom.\n\nUtilize every weapon from your gnarled fist to a roaring chainsaw to conquer legions of oozing zombies and ghastly ghouls. With skill you may last long enough to confront horrible bosses. An iron will and a strong stomach are mandatory.\n\n- Eight levels explore the depths of horror.\n- Eye popping boss encounters.\n- 8 megs of gruesome graphics\n- Wicked weapons."
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-14076-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ed64ce8c",
+          "md5": "73f2bee7480969aba96958bb274e58b0",
+          "sha1": "fd5133bb737e577f9e351cb3b7744c722cbaaa55",
+          "sha256": "5da1c5ccf885c601e028508effb87fd365dae2f1068d109ad703102088c5182b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Splatterhouse 2 (USA) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-14076-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1085408,
+          "crc32": "8188c7f4",
+          "md5": "7cbfbff974f4e7dc61e9fc944a96c2b4",
+          "sha1": "7eef50e3770f44e12b8590beaa8f587675191fe4",
+          "sha256": "21f66bc8be7810aeb26f4dfae1875fb9d24af88bd3572d82a0fe6ba60a60ceeb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Splatterhouse 2 (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1061-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1061"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-10-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2559e03c",
+          "md5": "e82c84434552a2f4d0db073b23cf669c",
+          "sha1": "e01940808006a346b8711a74fbfa173ec872624f",
+          "sha256": "70eff7052836558c05b02c821b2d75ddd1a38113f4154adf37ef16fd0ca0133b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Splatterhouse 2 (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Your girlfriend Jennifer is trapped! To save her you must don the Terror Mask and smash past legions of ghastly creatures. Use weapons from your gnarled fists to a roaring chainsaw to splatter your way through eight gruesome levels of non-stop action!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14143-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スプラッターハウス PART2"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Splatterhouse Part 2"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14143"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Namco"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-08-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "9fb70301",
+          "md5": "ef2dc6223949eaf84f14e270874a5fff",
+          "sha1": "0c33bb0cf3de11f52aec8d90283b831d9d7d37af",
+          "sha256": "5fea1aa4f31491d159de4a85d17a74b3e4a62e95351d3b1dddca28301dea93cd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Splatterhouse Part 2 (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "今、再び地獄への扉が開く！\n\nあの忌まわしい惨劇から３ヶ月、恋人ジェニファーは、生きていたのか!?「隠された館」の秘密に迫るリックと悪霊たちとの間に壮絶な死闘が今再び始まった。スリリングなストーリー展開と、リアルなグラフィックが、あなたの心臓を直撃する。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Now, the door to hell opens once again!\n\nThree months after that cursed tragedy, is his girlfriend Jennifer alive!? A fierce fight to the death has begun once again between Rick, closing in on the secret of the \"hidden mansion\", and the evil spirits. A thrilling story and realistic graphics strike straight at your heart."
+        }
+      ]
+    }
+  ]
+}

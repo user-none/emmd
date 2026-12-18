@@ -1,0 +1,165 @@
+{
+  "title": "Syndicate",
+  "category": "Games",
+  "developer": "Bullfrog Productions",
+  "genres": [
+    "Action",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50906-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "736801"
+        },
+        {
+          "region": "eu",
+          "number": "E236SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994"
+        },
+        {
+          "region": "eu",
+          "date": "1995-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "95bbf87b",
+          "md5": "f8dbf7f08131243c18ed3626b10d2d55",
+          "sha1": "87442ecc50df508d54d241cbd468b41c926b974d",
+          "sha256": "939c16f36d4d5fbd91347745ab47f7784ec85e5ee5b7281ca31447ac3e565241",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Syndicate (USA, Europe) (En,Fr,De)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Mission Briefing\n\nSources indicate that a rival syndicate has developed a dangerous new computer program and our research boys want it.\n\nIn the year 2096, the world is divided into regions controlled by a handful of massive corporations, struggling for dominance.\n\nPrepare yourself for the ultimate corporate takeover.\n\nSyndicate slams you into a dark future where industrial firepower rules."
+        }
+      ]
+    }
+  ]
+}

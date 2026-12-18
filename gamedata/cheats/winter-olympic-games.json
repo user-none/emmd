@@ -1,0 +1,29 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-79096"
+      ],
+      "game_genie": [
+        {
+          "name": "Stops The Timer For Player 1 In The Mogul Event",
+          "code": "AMPA-EA50"
+        },
+        {
+          "name": "Stops The Timer On Downhill, Super G, Giant Slalom, And Slalom Events",
+          "code": "AXCT-EA96"
+        },
+        {
+          "name": "Timer Runs At Half Speed On Downhill, Super G, Giant Slalom, And Slalom Events",
+          "code": "SHCT-FE16"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Ammo (Biathlon)",
+          "code": "FFE65F:0009"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "title": "TNN Bass Tournament of Champions",
+  "category": "Games",
+  "developer": "Imagitec Design",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev 1",
+      "id": "T137056-01",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-137056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "American Softworks"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c83ffa1b",
+          "md5": "92918afc6e6e5a96ff6f34e6d3d37329",
+          "sha1": "f76acb6d5da07377685d42daf1ce4ca53be5d6b9",
+          "sha256": "93357867cf7afdc13360309b6d843b908c7bda59a439a6736dc97a6c87da0003",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "TNN Bass Tournament of Champions (USA) (Rev 1)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Pick out your favorite spot, drop by the Pro Shop and gear up for TNN's Bass Tournament of Champions. It'll take more than luck to catch the big ones! Test your skills and patience as you sound out bass. Choose your lure and cast your line in an honest to goodness bass fishin' experience right in your living room!\n\n- 6 lakes with hundreds of fishing spots\n- 3 action-packed tournaments\n- Choose from a wide assortment of lures and gear\n- True-to-life fishing action in all seasons and weather conditions"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,330 @@
+{
+  "title": "Hellfire",
+  "category": "Games",
+  "developer": "NCS",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.9107
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-35036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "35036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Seismic Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "184018f9",
+          "md5": "dbdc25c40b85e488a1e817557e3e375c",
+          "sha1": "9a91bef8a07f709e1f79f8519da79eac34d1796d",
+          "sha256": "dfeee2d5fb8120c8cf12cecee24f37c55d216cdfc0520af61a8267328bded497",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Hellfire (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Our Galaxy Is Being Devoured by a Dark Force - Super Mech!\n\nOnly you and the power of the ultimate weapon, \"Hellfire\", can save us! But the blinding firepower alone can't save you, you'll need to utilize four weapons with strategy and great prowess! Super Mech is out to eliminate you! Can you save the galaxy?\n\nAwesome features include 4 Mbit ROM, 6 levels, Continue, Selectable Firing Direction, Multiple Endings, and 16-Bit Graphics."
+        }
+      ]
+    },
+    {
+      "label": "Retro-Bit",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-35036-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "barcodes": [
+        "8 49172 01294 3"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ff095325",
+          "md5": "03eabda143dbd1bb87ec66c11d7f7e4f",
+          "sha1": "0a055a653bd78f4a3b21f2077164bb33282e3553",
+          "sha256": "08f4181c156dba476c1215014073d0f2795936369392a1b260d64dcbf0d2fb3c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Hellfire (World) (Retro-Bit)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-35036-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-07-10",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "772cbd90",
+          "md5": "3f51ae5277f9adcca4700d878034126c",
+          "sha1": "97452c8c90ca9f180280138eb41c8da52fdfb32d",
+          "sha256": "292fde4cfc4b98a88db9348a7ef69c104c6045dab883c768b8410cf38f0552df",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Hellfire (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1137-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1137"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "cf30acec",
+          "md5": "26f695adeabca0e2a31eee07ae2057c2",
+          "sha1": "3cee325f4e8d12157b20c4ca7093bf806f5f9148",
+          "sha256": "3af4c029a8f59422d884235a3b0380db419f012f1fa3af3a0a46a952435e4e4c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Hellfire (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Our galaxy is being devoured by Super Mech, an evil force! And only you can save us! Command the ultimate weapon, Hellfire, through six levels of fast action and loads of deadly enemies. You must survive - we're counting on you!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-25073-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ヘルファイアー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-25073"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Masaya"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-09-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "8e5e13ba",
+          "md5": "1e1950f384b6c2320e6d17c381c39d62",
+          "sha1": "17bbf3da65757cad3c7ff82c094e54cc68fd2f73",
+          "sha256": "d37809b2cecc05f612ab60c0c9ac55a12e676c195701aa35271ba275482cc464",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Hellfire (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "包囲網突破\n\n宇宙歴1990年、超機械化帝国ギルドの侵略に連邦軍は壊滅状態に追いこまれた。人々が絶望しかけたころ、ひとりの男が立ち上がった。彼は空母「シルフィード」の若きキャプテン、ランサーだった。彼は自らスペースバトルマシン・ヘルファイアーに乗りこみ、奪われた6つの惑星目指して発進した。これからが本当の戦いなのだ。\n\n- 1P専用設計！\n- メガドラ独自のオプションや強力武器！\n- 大容量4メガROMによる美しいグラフィックとBGM！\n- ゲームセンターで大ヒットした横スクロール・シューティング・ゲームをメガドラ化！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Break Through the Encirclement\n\nSpace Era 1990. The invasion of the super-mechanized empire Guild drove the Federation forces to the brink of annihilation. Just as the people began to despair, one man rose up. He was Lancer, the young captain of the carrier \"Sylphide\". Boarding the space battle machine Hellfire himself, he set out for the 6 stolen planets. The real battle starts now.\n\n- Designed exclusively for 1 player!\n- Options and powerful weapons unique to the Mega Drive!\n- Beautiful graphics and BGM thanks to a large-capacity 4-megabit ROM!\n- The side-scrolling shooting game that was a big hit in arcades, brought to the Mega Drive!"
+        }
+      ]
+    }
+  ]
+}

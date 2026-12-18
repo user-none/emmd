@@ -1,0 +1,58 @@
+{
+  "title": "Mega Anser",
+  "category": "Applications",
+  "developer": "Sega Enterprises",
+  "max_players": 1,
+  "peripherals": [
+    "Mega Modem"
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4508-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "メガアンサー"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "08ece367",
+          "md5": "48577e9f9a9c12499838ca3fa1d396e7",
+          "sha1": "d353e673bd332aa71370fa541e6fd26d918b5a2b",
+          "sha256": "35c6f0ff431c7faf791d8184b6b840a1d3f008ef62066e3c7aa87e8325dae0fa",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega Anser (Japan) (Program)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

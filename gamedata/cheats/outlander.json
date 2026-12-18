@@ -1,0 +1,98 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Car has infinite machine gun ammo.",
+          "code": "ALVA-AA86"
+        },
+        {
+          "name": "Car Has Infinite Maching Gun Ammo",
+          "code": "ALTT-AA62"
+        },
+        {
+          "name": "Car has infinite shotgun ammo.",
+          "code": "ALXA-AA70"
+        },
+        {
+          "name": "Car starts with max machine gun ammo.",
+          "code": "EACA-ALCL"
+        },
+        {
+          "name": "Car starts with max shotgun ammo.",
+          "code": "YACA-AACT"
+        },
+        {
+          "name": "Infinite Gas",
+          "code": "AJ6T-AA5G"
+        },
+        {
+          "name": "Infinite gas.",
+          "code": "A26T-AA4J"
+        },
+        {
+          "name": "Infinite Health (Side View Only)",
+          "code": "AKZT-AA7A"
+        },
+        {
+          "name": "Infinite health (when walking).",
+          "code": "AK0A-AA9E"
+        },
+        {
+          "name": "Infinite nitro (once you have it).",
+          "code": "AJ2A-AA9R"
+        },
+        {
+          "name": "Infinite shotgun ammo when walking",
+          "code": "ABJT-AABA"
+        },
+        {
+          "name": "See stuff the development team wrote while making the game",
+          "code": "AAYT-AAE6"
+        },
+        {
+          "name": "Start a new game with lots of nitro.",
+          "code": "P2CA-BAV2"
+        },
+        {
+          "name": "Start a new game with lots of Surface to Air Missiles (SAMs).",
+          "code": "P2CA-BAVY"
+        },
+        {
+          "name": "Start a new game with the super charger",
+          "code": "P2CA-BJVT"
+        },
+        {
+          "name": "Start a new game with twice as much car health",
+          "code": "92CA-AGC0"
+        },
+        {
+          "name": "Start With Lots Of Nitro, But No Shotgun Ammo",
+          "code": "KACA-AACW"
+        },
+        {
+          "name": "Start With Maximum Shotgun Ammo",
+          "code": "YABT-AACT"
+        },
+        {
+          "name": "Take almost no damage while driving.",
+          "code": "AJ2T-AA4L\nAD1A-AAC0"
+        },
+        {
+          "name": "Take Less Damage While Driving Car",
+          "code": "AJ2A-AA2G"
+        },
+        {
+          "name": "Take less damage while driving car.",
+          "code": "AJ2T-AA4L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite health",
+          "code": "FF0760:01FF"
+        }
+      ]
+    }
+  ]
+}

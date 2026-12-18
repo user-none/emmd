@@ -1,0 +1,139 @@
+{
+  "title": "TaleSpin",
+  "category": "Games",
+  "developer": "Sega",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1034-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1034"
+        },
+        {
+          "region": "eu",
+          "number": "1034"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-11"
+        },
+        {
+          "region": "eu",
+          "date": "1992-12-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "f5c0c8d0",
+          "md5": "2ac0d4208641095358d663b3eb17b397",
+          "sha1": "9b6ab86fea23adb3cfba38b893278d856540c8b8",
+          "sha256": "79fe46431d514aec288e6010b263bc39f5a63c85eb529c147dfeb3987cc7d19b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "TaleSpin (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Fly Full Speed Ahead with Kit and Baloo!\n\nSoar into the wild blue yonder with Kit and Baloo, your madcap buddies. Scramble to win the world's zaniest flying contest ever, in Higher for Hire's famous flying machine, the Sea Duck. The prize: a lucrative air-transport contract and glory for all!\n\nFly in the face of adversity as you compete against Shere Khan. Fend off lowdown high-altitude strikes by Air Pirate Don Karnage. This airborne bully will stop at nothing to see you fail!\n\nYou've got non-stop ground action too. Leap quagmires, ford rivers, and swing from vines through a treacherous jungle. So strap on your goggles, and hang on for dear life as you soar into the wildest adventure in aviation history!\n\n- Travel to 8 exotic locations around the world, picking up cargo along the way.\n- As Kit or Baloo, wing your way through 6 exciting flying scenes!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1035-00",
+      "id_use": "reused",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "b3e0c7e6",
+          "md5": "7726d676edc7b39e05f08489fd3daa61",
+          "sha1": "f961a592684cd331d7c69275ff38606e39a404c8",
+          "sha256": "297bdf4f8e7356637024486d0f8d68fbb23e3f24c02370b751125ec6b9c3f5f8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "TaleSpin (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

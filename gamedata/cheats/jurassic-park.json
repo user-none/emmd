@@ -1,0 +1,506 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1056-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Acid Spitting Dino's Cannot Spit",
+          "code": "EKFA-AA48"
+        },
+        {
+          "name": "Each gas can worth 1/2 normal amount of gas",
+          "code": "AD7A-GTBC"
+        },
+        {
+          "name": "Each gas can worth 2x normal amount of gas",
+          "code": "AD7A-GAKC"
+        },
+        {
+          "name": "Each gas can worth 3/4 normal amount of gas",
+          "code": "AD7A-G2BC"
+        },
+        {
+          "name": "Each Gas Can Worth 3X Normal Amount Of Gas",
+          "code": "AD7A-HAKC"
+        },
+        {
+          "name": "Grant starts on Level 10 [main hall]",
+          "code": "AJMA-JA7G\n9TMA-KGFL\nBEMA-JAFN"
+        },
+        {
+          "name": "Grant starts on Level 11 [main hall]",
+          "code": "AJMA-JA7G\n9TMA-KGFL\nBJMA-JAFN"
+        },
+        {
+          "name": "Grant starts on Level 12 [main hall]",
+          "code": "AJMA-JA7G\n9TMA-KGFL\nBNMA-JAFN"
+        },
+        {
+          "name": "Grant starts on Level 13 [main hall]",
+          "code": "AJMA-JA7G\n9TMA-KGFL\nBTMA-JAFN"
+        },
+        {
+          "name": "Grant starts on Level 2 [power station]",
+          "code": "AJMA-JA7G\n9TMA-KGFL\nAEMA-JAFN"
+        },
+        {
+          "name": "Grant starts on Level 3 [power station]",
+          "code": "AJMA-JA7G\n9TMA-KGFL\nAJMA-JAFN"
+        },
+        {
+          "name": "Grant starts on Level 4 [power station]",
+          "code": "AJMA-JA7G\n9TMA-KGFL\nANMA-JAFN"
+        },
+        {
+          "name": "Grant starts on Level 5 [river]",
+          "code": "AJMA-JA7G\n9TMA-KGFL\nATMA-JAFN"
+        },
+        {
+          "name": "Grant starts on Level 6 [pump station]",
+          "code": "AJMA-JA7G\n9TMA-KGFL\nAYMA-JAFN"
+        },
+        {
+          "name": "Grant starts on Level 7 [canyon]",
+          "code": "AJMA-JA7G\n9TMA-KGFL\nA2MA-JAFN"
+        },
+        {
+          "name": "Grant starts on Level 8 [volcano]",
+          "code": "AJMA-JA7G\n9TMA-KGFL\nA6MA-JAFN"
+        },
+        {
+          "name": "Grant starts on Level 9 [main hall]",
+          "code": "AJMA-JA7G\n9TMA-KGFL\nBAMA-JAFN"
+        },
+        {
+          "name": "Infinite energy",
+          "code": "AVDA-AA24"
+        },
+        {
+          "name": "Infinite gas on the river",
+          "code": "CX1T-GA5C"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AVDA-AA5G"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "BVDA-AA5G"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ABDA-AAAW"
+        },
+        {
+          "name": "Invulnerability",
+          "code": "ADRT-CA2W"
+        },
+        {
+          "name": "Raptor starts on Level 2 [power station]",
+          "code": "B3JA-JAB8"
+        },
+        {
+          "name": "Raptor starts on Level 3 [pump station]",
+          "code": "B7JA-JAB8"
+        },
+        {
+          "name": "Raptor starts on Level 4 [canyon]",
+          "code": "CBJA-JAB8"
+        },
+        {
+          "name": "Raptor starts on Level 5 [main hall]",
+          "code": "CFJA-JAB8"
+        },
+        {
+          "name": "Raptor starts on Level 6 [main hall]",
+          "code": "CKJA-JAB8"
+        },
+        {
+          "name": "Raptor starts on Level 7 [main hall]",
+          "code": "CPJA-JAB8"
+        },
+        {
+          "name": "Raptor starts on Level 8 [main hall]",
+          "code": "CVJA-JAB8"
+        },
+        {
+          "name": "Raptor starts on Level 9 [main hall]",
+          "code": "CZJA-JAB8"
+        },
+        {
+          "name": "Start with 0 blue-banded darts",
+          "code": "ABDA-AAG2"
+        },
+        {
+          "name": "Start with 0 stun gun shots",
+          "code": "ABDA-AAG8"
+        },
+        {
+          "name": "Start with 1 blue-banded dart",
+          "code": "AFDA-AAG2"
+        },
+        {
+          "name": "Start with 1 concussion grenade",
+          "code": "AFDA-AAG2\nA7DA-AAG4"
+        },
+        {
+          "name": "Start with 1 concussion grenade",
+          "code": "AFDA-AAG8\nA7DA-AAHA"
+        },
+        {
+          "name": "Start with 1 flash grenade",
+          "code": "AFDA-AAG2\nAZDA-AAG4"
+        },
+        {
+          "name": "Start with 1 flash grenade",
+          "code": "AFDA-AAG8\nAZDA-AAHA"
+        },
+        {
+          "name": "Start with 1 gas grenade",
+          "code": "AFDA-AAG2\nAVDA-AAG4"
+        },
+        {
+          "name": "Start with 1 gas grenade",
+          "code": "AFDA-AAG8\nAVDA-AAHA"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "AFCT-AAA0"
+        },
+        {
+          "name": "Start with 1 red-banded dart",
+          "code": "AFDA-AAG2\nAKDA-AAG4"
+        },
+        {
+          "name": "Start with 1 red-banded dart",
+          "code": "AFDA-AAG8\nAKDA-AAHA"
+        },
+        {
+          "name": "Start with 1 rocket",
+          "code": "AFDA-AAG2\nA3DA-AAG4"
+        },
+        {
+          "name": "Start with 1 rocket",
+          "code": "AFDA-AAG8\nA3DA-AAHA"
+        },
+        {
+          "name": "Start with 1 stun gun shot",
+          "code": "AFDA-AAG8"
+        },
+        {
+          "name": "Start with 10 blue-banded darts",
+          "code": "BKDA-AAG2"
+        },
+        {
+          "name": "Start with 10 concussion grenades",
+          "code": "BKDA-AAG2\nA7DA-AAG4"
+        },
+        {
+          "name": "Start with 10 concussion grenades",
+          "code": "BKDA-AAG8\nA7DA-AAHA"
+        },
+        {
+          "name": "Start with 10 flash grenades",
+          "code": "BKDA-AAG2\nAZDA-AAG4"
+        },
+        {
+          "name": "Start with 10 flash grenades",
+          "code": "BKDA-AAG8\nAZDA-AAHA"
+        },
+        {
+          "name": "Start with 10 gas grenades",
+          "code": "BKDA-AAG2\nAVDA-AAG4"
+        },
+        {
+          "name": "Start with 10 gas grenades",
+          "code": "BKDA-AAG8\nAVDA-AAHA"
+        },
+        {
+          "name": "Start with 10 red-banded darts",
+          "code": "BKDA-AAG2\nAKDA-AAG4"
+        },
+        {
+          "name": "Start with 10 red-banded darts",
+          "code": "BKDA-AAG8\nAKDA-AAHA"
+        },
+        {
+          "name": "Start with 10 rockets",
+          "code": "BKDA-AAG2\nA3DA-AAG4"
+        },
+        {
+          "name": "Start with 10 rockets",
+          "code": "BKDA-AAG8\nA3DA-AAHA"
+        },
+        {
+          "name": "Start with 10 stun gun shots",
+          "code": "BKDA-AAG8"
+        },
+        {
+          "name": "Start with 15 blue-banded darts",
+          "code": "B7DA-AAG2"
+        },
+        {
+          "name": "Start with 15 concussion grenades",
+          "code": "B7DA-AAG2\nA7DA-AAG4"
+        },
+        {
+          "name": "Start with 15 concussion grenades",
+          "code": "B7DA-AAG8\nA7DA-AAHA"
+        },
+        {
+          "name": "Start with 15 flash grenades",
+          "code": "B7DA-AAG2\nAZDA-AAG4"
+        },
+        {
+          "name": "Start with 15 flash grenades",
+          "code": "B7DA-AAG8\nAZDA-AAHA"
+        },
+        {
+          "name": "Start with 15 gas grenades",
+          "code": "B7DA-AAG2\nAVDA-AAG4"
+        },
+        {
+          "name": "Start with 15 gas grenades",
+          "code": "B7DA-AAG8\nAVDA-AAHA"
+        },
+        {
+          "name": "Start with 15 red-banded darts",
+          "code": "B7DA-AAG2\nAKDA-AAG4"
+        },
+        {
+          "name": "Start with 15 red-banded darts",
+          "code": "B7DA-AAG8\nAKDA-AAHA"
+        },
+        {
+          "name": "Start with 15 rockets",
+          "code": "B7DA-AAG2\nA3DA-AAG4"
+        },
+        {
+          "name": "Start with 15 rockets",
+          "code": "B7DA-AAG8\nA3DA-AAHA"
+        },
+        {
+          "name": "Start with 15 stun gun shots",
+          "code": "B7DA-AAG8"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "AKCT-AAA0"
+        },
+        {
+          "name": "Start with 25% health",
+          "code": "BBCT-AAA8\nBBDA-AAAW"
+        },
+        {
+          "name": "Start with 50 blue-banded darts",
+          "code": "GKDA-AAG2"
+        },
+        {
+          "name": "Start with 50 concussion grenades",
+          "code": "GKDA-AAG2\nA7DA-AAG4"
+        },
+        {
+          "name": "Start with 50 concussion grenades",
+          "code": "GKDA-AAG8\nA7DA-AAHA"
+        },
+        {
+          "name": "Start with 50 flash grenades",
+          "code": "GKDA-AAG2\nAZDA-AAG4"
+        },
+        {
+          "name": "Start with 50 flash grenades",
+          "code": "GKDA-AAG8\nAZDA-AAHA"
+        },
+        {
+          "name": "Start with 50 gas grenades",
+          "code": "GKDA-AAG2\nAVDA-AAG4"
+        },
+        {
+          "name": "Start with 50 gas grenades",
+          "code": "GKDA-AAG8\nAVDA-AAHA"
+        },
+        {
+          "name": "Start with 50 red-banded darts",
+          "code": "GKDA-AAG2\nAKDA-AAG4"
+        },
+        {
+          "name": "Start with 50 red-banded darts",
+          "code": "GKDA-AAG8\nAKDA-AAHA"
+        },
+        {
+          "name": "Start with 50 rockets",
+          "code": "GKDA-AAG2\nA3DA-AAG4"
+        },
+        {
+          "name": "Start with 50 rockets",
+          "code": "GKDA-AAG8\nA3DA-AAHA"
+        },
+        {
+          "name": "Start with 50 stun gun shots",
+          "code": "GKDA-AAG8"
+        },
+        {
+          "name": "Start with 50% health",
+          "code": "CBCT-AAA8\nCBDA-AAAW"
+        },
+        {
+          "name": "Start with 70 blue-banded darts",
+          "code": "J3DA-AAG2"
+        },
+        {
+          "name": "Start with 70 concussion grenades",
+          "code": "J3DA-AAG2\nA7DA-AAG4"
+        },
+        {
+          "name": "Start with 70 concussion grenades",
+          "code": "J3DA-AAG8\nA7DA-AAHA"
+        },
+        {
+          "name": "Start with 70 flash grenades",
+          "code": "J3DA-AAG2\nAZDA-AAG4"
+        },
+        {
+          "name": "Start with 70 flash grenades",
+          "code": "J3DA-AAG8\nAZDA-AAHA"
+        },
+        {
+          "name": "Start with 70 gas grenades",
+          "code": "J3DA-AAG2\nAVDA-AAG4"
+        },
+        {
+          "name": "Start with 70 gas grenades",
+          "code": "J3DA-AAG8\nAVDA-AAHA"
+        },
+        {
+          "name": "Start with 70 red-banded darts",
+          "code": "J3DA-AAG2\nAKDA-AAG4"
+        },
+        {
+          "name": "Start with 70 red-banded darts",
+          "code": "J3DA-AAG8\nAKDA-AAHA"
+        },
+        {
+          "name": "Start with 70 rockets",
+          "code": "J3DA-AAG2\nA3DA-AAG4"
+        },
+        {
+          "name": "Start with 70 rockets",
+          "code": "J3DA-AAG8\nA3DA-AAHA"
+        },
+        {
+          "name": "Start with 70 stun gun shots",
+          "code": "J3DA-AAG8"
+        },
+        {
+          "name": "Start with 75% health",
+          "code": "DBCT-AAA8\nDBDA-AAAW"
+        },
+        {
+          "name": "Start with 99 blue-banded darts",
+          "code": "NPDA-AAG2"
+        },
+        {
+          "name": "Start with 99 concussion grenades",
+          "code": "NPDA-AAG2\nA7DA-AAG4"
+        },
+        {
+          "name": "Start with 99 concussion grenades",
+          "code": "NPDA-AAG8\nA7DA-AAHA"
+        },
+        {
+          "name": "Start with 99 flash grenades",
+          "code": "NPDA-AAG2\nAZDA-AAG4"
+        },
+        {
+          "name": "Start with 99 flash grenades",
+          "code": "NPDA-AAG8\nAZDA-AAHA"
+        },
+        {
+          "name": "Start with 99 gas grenades",
+          "code": "NPDA-AAG2\nAVDA-AAG4"
+        },
+        {
+          "name": "Start with 99 gas grenades",
+          "code": "NPDA-AAG8\nAVDA-AAHA"
+        },
+        {
+          "name": "Start with 99 red-banded darts",
+          "code": "NPDA-AAG2\nAKDA-AAG4"
+        },
+        {
+          "name": "Start with 99 red-banded darts",
+          "code": "NPDA-AAG8\nAKDA-AAHA"
+        },
+        {
+          "name": "Start with 99 rockets",
+          "code": "NPDA-AAG2\nA3DA-AAG4"
+        },
+        {
+          "name": "Start with 99 rockets",
+          "code": "NPDA-AAG8\nA3DA-AAHA"
+        },
+        {
+          "name": "Start with 99 stun gun shots",
+          "code": "NPDA-AAG8"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1056-00"
+      ],
+      "crc32": [
+        "7b31deef"
+      ],
+      "game_genie": [
+        {
+          "name": "Allows free movement anywhere on the screen/map using controller 1",
+          "code": "AJKA-AA2T\nAL4T-JA9T\n1YKA-ARB0\n2NJT-ARE8"
+        },
+        {
+          "name": "Enable Debug Mode Second Controller Enabled",
+          "code": "AJKA-AA2T\nAL4T-JA9W"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health (Grant & Raptor)",
+          "code": "FF0055:0055"
+        },
+        {
+          "name": "Infinite Lives (Grant & Raptor)",
+          "code": "FF0053:0003"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1056-00"
+      ],
+      "crc32": [
+        "7b31deef"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Enabled Cheat Code Debug Mode Second Controller Enabled/Debug Menu. See Note",
+          "code": "AJKA-AA2T\nAL4T-JA9W\nAKMA-JA36"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1056-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "High charge stun gun shot doesn't use as much ammo",
+          "code": "BLEA-8A8L\nBAET-8A5J"
+        }
+      ]
+    }
+  ]
+}

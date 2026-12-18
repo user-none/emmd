@@ -1,0 +1,82 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Fast music",
+          "code": "AAAA-FA5E"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "AJLT-AA3L"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "BC1A-AA9T"
+        },
+        {
+          "name": "Freeze Time On Screen Select Characters",
+          "code": "AWAT-AA34"
+        },
+        {
+          "name": "Hit Anywhere Both Players",
+          "code": "HK7T-CA24"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AW1T-AA6W"
+        },
+        {
+          "name": "Infinite Energy PL1:ROM",
+          "code": "9XPT-MGB2\n2DPT-LAB4\n99PT-LAB6\n99PT-MRB8"
+        },
+        {
+          "name": "Infinite Health, For Player 1 And CPU [this causes that nobody can win]",
+          "code": "ALXT-CA70"
+        },
+        {
+          "name": "Invincibility P1 (Disable Hit Detection)",
+          "code": "R0WT-C6TR\nR0LA-C6VW\nR1EA-C60A\nRZ6T-C6WR\nR0JA-C6WA"
+        },
+        {
+          "name": "No battle music",
+          "code": "AA1T-AAVE"
+        },
+        {
+          "name": "No sound",
+          "code": "AJHA-EASC"
+        },
+        {
+          "name": "Play Zarak On The Story Mode",
+          "code": "MLCA-A02N"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Fake Infinite Health P1",
+          "code": "FF1803:0078\nFF1801:0078"
+        },
+        {
+          "name": "Freeze Time On Screen Select Characters",
+          "code": "FF0301:000A"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "FF2CD5:0002"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF00A1:0063"
+        },
+        {
+          "name": "Take Less Damage P1",
+          "code": "FF17FF:00C0"
+        },
+        {
+          "name": "Take Less Damage P2",
+          "code": "FF18CF:00C0"
+        }
+      ]
+    }
+  ]
+}

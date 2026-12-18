@@ -1,0 +1,633 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-131000"
+      ],
+      "game_genie": [
+        {
+          "name": "1 hit kills most enemies.",
+          "code": "MKNT-EE0G"
+        },
+        {
+          "name": "All chests that give you gold will give you $9,999,999.",
+          "code": "HTVA-AJMT"
+        },
+        {
+          "name": "All your characters have infinite HP",
+          "code": "ATRT-AA3J"
+        },
+        {
+          "name": "Angel feather costs 0 GP instead of 24",
+          "code": "AALT-AAAR"
+        },
+        {
+          "name": "Anywhere you Search in a cave/labyrinth, you'll find a chest. See notes.",
+          "code": "ALBA-AA50"
+        },
+        {
+          "name": "Bronze armor costs 0 GP instead of 3200",
+          "code": "AALA-AAA0"
+        },
+        {
+          "name": "Bronze helm costs 0 GP instead of 1200",
+          "code": "AALA-AAF0"
+        },
+        {
+          "name": "Bronze knife costs 0 GP instead of 100",
+          "code": "AAKA-AABG"
+        },
+        {
+          "name": "Bronze saber costs 0 GP instead of 300",
+          "code": "AAKA-AAD0"
+        },
+        {
+          "name": "Bronze shield costs 0 GP instead of 700",
+          "code": "AALA-AAB8"
+        },
+        {
+          "name": "Can always run from battles.",
+          "code": "ABYA-EA6C"
+        },
+        {
+          "name": "Can buy anything in shops, even if you don't have enough money.",
+          "code": "EABA-EA52"
+        },
+        {
+          "name": "Can buy the Black Box in the Alkemist Shop",
+          "code": "SNAA-FGVC"
+        },
+        {
+          "name": "Can buy the Doom Blade in the Weapon Shop",
+          "code": "D2AA-E0JJ"
+        },
+        {
+          "name": "Can buy the Fire Sword in the Weapon Shop",
+          "code": "D2AA-ELAJ"
+        },
+        {
+          "name": "Can buy the Long Spear in the Weapon Shop",
+          "code": "D2AA-EJJJ"
+        },
+        {
+          "name": "Can buy the Magic Ring in the Alkemist Shop",
+          "code": "PAAA-FGVC"
+        },
+        {
+          "name": "Can buy the Mithril Axe in the Weapon Shop",
+          "code": "D2AA-E4AJ"
+        },
+        {
+          "name": "Can buy the Steel Whip in the Weapon Shop",
+          "code": "D2AA-ERJJ"
+        },
+        {
+          "name": "Chain mail costs 0 GP instead of 1200",
+          "code": "AALA-AAAG"
+        },
+        {
+          "name": "Chests that normally give you $50 will give you $10,000 instead.",
+          "code": "CCBT-ARL6"
+        },
+        {
+          "name": "Chests that normally give you $50 will give you $500 instead.",
+          "code": "8WBT-ACC6"
+        },
+        {
+          "name": "Cloth hood costs 0 GP instead of 120",
+          "code": "AALA-AAD8"
+        },
+        {
+          "name": "Cotton robe costs 0 GP instead of 80",
+          "code": "AAKT-AAFR"
+        },
+        {
+          "name": "Depoison costs 0 GP instead of 15",
+          "code": "AALT-AAAG"
+        },
+        {
+          "name": "Extra items for sale in shops.",
+          "code": "CDYT-AA36"
+        },
+        {
+          "name": "Fur hood costs 0 GP instead of 1030",
+          "code": "AALA-AAER"
+        },
+        {
+          "name": "Fur robe costs 0 GP instead of 450",
+          "code": "AAKT-AAF8"
+        },
+        {
+          "name": "Gauntlet costs 0 GP instead of 120",
+          "code": "AAMA-AAAG"
+        },
+        {
+          "name": "Healer fruit costs 0 GP instead of 100",
+          "code": "AALT-AAE0"
+        },
+        {
+          "name": "Hemp robe costs 0 GP instead of 700",
+          "code": "AAKT-AAG0"
+        },
+        {
+          "name": "Herb costs 0 GP instead of 12",
+          "code": "AALA-AAH8"
+        },
+        {
+          "name": "Iron helm costs 0 GP instead of 3400",
+          "code": "AALA-AAF8"
+        },
+        {
+          "name": "Leather armor costs 0 GP instead of 700",
+          "code": "AAKT-AAH8"
+        },
+        {
+          "name": "Leather helm costs 0 GP instead of 300",
+          "code": "AALA-AAFR"
+        },
+        {
+          "name": "Leather shield costs 0 GP instead of 300",
+          "code": "AALA-AAC0"
+        },
+        {
+          "name": "Madu costs 0 GP instead of 2500",
+          "code": "AALT-AAG8"
+        },
+        {
+          "name": "Main gauche costs 0 GP instead of 900",
+          "code": "AALT-AAG0"
+        },
+        {
+          "name": "Makes the Bronze Knife much stronger.",
+          "code": "JTKA-ABBJ"
+        },
+        {
+          "name": "Makes the Bronze Knife stronger.",
+          "code": "B6KA-ABBJ"
+        },
+        {
+          "name": "Makes the Short Sword much stronger.",
+          "code": "W2KA-ABBT"
+        },
+        {
+          "name": "Makes the Short Sword stronger.",
+          "code": "D2KA-ABBT"
+        },
+        {
+          "name": "No random battles",
+          "code": "AKRT-AA34"
+        },
+        {
+          "name": "Room for the night costs 0 GP instead of 10",
+          "code": "AA0T-EAAT"
+        },
+        {
+          "name": "Short axe costs 0 GP instead of 330",
+          "code": "AAKA-AAFG"
+        },
+        {
+          "name": "Short sword costs 0 GP instead of 200",
+          "code": "AAKA-AABR"
+        },
+        {
+          "name": "Smelling salts costs 0 GP instead of 30",
+          "code": "AALT-AAE8"
+        },
+        {
+          "name": "Start new game with 100 attack points instead of 18",
+          "code": "NT0T-AACN"
+        },
+        {
+          "name": "Start new game with 100 experience points instead of 8",
+          "code": "NT0T-AADN"
+        },
+        {
+          "name": "Start new game with 100 hit points instead of 24",
+          "code": "NT0T-AABY\nNT0T-AACA"
+        },
+        {
+          "name": "Start new game with 100 IQ points instead of 8",
+          "code": "NT0T-AAC8"
+        },
+        {
+          "name": "Start new game with 100 luck points instead of 6",
+          "code": "NT0T-AAC2"
+        },
+        {
+          "name": "Start new game with 100 magic points instead of none",
+          "code": "NT0T-AAB4\nNT0T-AACG"
+        },
+        {
+          "name": "Start new game with 200 magic points",
+          "code": "3A0T-AAB4\n3A0T-AACG"
+        },
+        {
+          "name": "Start new game with 350 defense points and 700 speed points",
+          "code": "1T0T-AECW"
+        },
+        {
+          "name": "Start new game with 400 hit points",
+          "code": "WA0T-ACBY\nWA0T-ACCA"
+        },
+        {
+          "name": "Start new game with 50 defense points instead of 4, and 100 speed points instead of 8",
+          "code": "NT0T-AACW"
+        },
+        {
+          "name": "Start new game with 700 attack points",
+          "code": "1T0T-AECN"
+        },
+        {
+          "name": "Start new game with 700 experience points",
+          "code": "1T0T-AEDN"
+        },
+        {
+          "name": "Start new game with 700 IQ points",
+          "code": "1T0T-AEC8"
+        },
+        {
+          "name": "Start new game with 700 luck points",
+          "code": "1T0T-AEC2"
+        },
+        {
+          "name": "Start new game with 999 hit points",
+          "code": "660T-AGBY\n660T-AGCA"
+        },
+        {
+          "name": "Start With 350 Attack",
+          "code": "M20T-ACCN"
+        },
+        {
+          "name": "Start With 350 Attack",
+          "code": "M20T-ACCR"
+        },
+        {
+          "name": "Start With 350 Attack",
+          "code": "M20T-ACCT"
+        },
+        {
+          "name": "Start With 350 Magic",
+          "code": "M20T-ACCJ"
+        },
+        {
+          "name": "Start With 350 Magic",
+          "code": "M20T-ACCL"
+        },
+        {
+          "name": "Start With 350 Speed",
+          "code": "M20T-ACC0"
+        },
+        {
+          "name": "Start With 350 Speed",
+          "code": "M20T-ACCW"
+        },
+        {
+          "name": "Start With 350 Speed",
+          "code": "M20T-ACCY"
+        },
+        {
+          "name": "Start With Earth Hammer",
+          "code": "SA0T-AAET"
+        },
+        {
+          "name": "Start With Earth Hammer",
+          "code": "SA0T-AAFC"
+        },
+        {
+          "name": "Start With Light Sword",
+          "code": "A60T-AAD0"
+        },
+        {
+          "name": "Start With Magic Mail",
+          "code": "MJ0T-AAE2"
+        },
+        {
+          "name": "Start With Magic Ring",
+          "code": "PA0T-AAER"
+        },
+        {
+          "name": "Start With Magic Ring",
+          "code": "PA0T-AAFA"
+        },
+        {
+          "name": "Start With Mithril Armor",
+          "code": "JE0T-AAD2"
+        },
+        {
+          "name": "Start With Mithril Armor",
+          "code": "JE0T-AAEJ"
+        },
+        {
+          "name": "Start With Mithril Helmet",
+          "code": "L60T-AAD6"
+        },
+        {
+          "name": "Start With Mithril Helmet",
+          "code": "L60T-AAEN"
+        },
+        {
+          "name": "Start With Mithril Hood",
+          "code": "LA0T-AAE6"
+        },
+        {
+          "name": "Start With Mithril Shield",
+          "code": "KE0T-AAD4"
+        },
+        {
+          "name": "Start With Mithril Shield",
+          "code": "KE0T-AAE4"
+        },
+        {
+          "name": "Start With Mithril Shield",
+          "code": "KE0T-AAEL"
+        },
+        {
+          "name": "Start With Steel Whip",
+          "code": "E60T-AAE0"
+        },
+        {
+          "name": "Start With Super Flail",
+          "code": "FJ0T-AAEG"
+        },
+        {
+          "name": "Straw robe costs 0 GP instead of 250",
+          "code": "AAKT-AAGR"
+        },
+        {
+          "name": "Sword costs 0 GP instead of 750",
+          "code": "AAKA-AAB0"
+        },
+        {
+          "name": "The minister gives you 25,000 GP",
+          "code": "ZATA-EC32"
+        },
+        {
+          "name": "The minister gives you 5,000 GP",
+          "code": "VATA-FGB2"
+        },
+        {
+          "name": "The minister gives you 50 GP instead of 200",
+          "code": "GJTA-EAB2"
+        },
+        {
+          "name": "The minister gives you 500 GP",
+          "code": "8TTA-ECB2"
+        },
+        {
+          "name": "Walk thru walls",
+          "code": "RY3A-A6TC"
+        },
+        {
+          "name": "Wisdom seed costs 0 GP instead of 8",
+          "code": "AALT-AAA0"
+        },
+        {
+          "name": "Wooden club costs 0 GP instead of 120",
+          "code": "AAKT-AAA0"
+        },
+        {
+          "name": "Woodstaff costs 0 GP instead of 760",
+          "code": "AAKA-AAGR"
+        },
+        {
+          "name": "Woven hood costs 0 GP instead of 450",
+          "code": "AALA-AAEG"
+        },
+        {
+          "name": "Woven robe costs 0 GP instead of 200",
+          "code": "AAKT-AAF0"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Big Experience Points After Battle",
+          "code": "FF16DF:00FF"
+        },
+        {
+          "name": "Big Experience Points After Battle",
+          "code": "FF16E3:00FF"
+        },
+        {
+          "name": "Big Experience Points After Battle",
+          "code": "FF16E7:00FF"
+        },
+        {
+          "name": "Exp.",
+          "code": "FF16E2:0F00"
+        },
+        {
+          "name": "Exp.",
+          "code": "FF16E6:0F00"
+        },
+        {
+          "name": "Exp. 2",
+          "code": "FF16DE:0F00"
+        },
+        {
+          "name": "High Attack",
+          "code": "FF16C0:0003"
+        },
+        {
+          "name": "High Attack",
+          "code": "FF16C0:03E7"
+        },
+        {
+          "name": "High Attack",
+          "code": "FF16C2:0003"
+        },
+        {
+          "name": "High Attack",
+          "code": "FF16C2:03E7"
+        },
+        {
+          "name": "High Attack",
+          "code": "FF16C4:0003"
+        },
+        {
+          "name": "High Attack",
+          "code": "FF16C4:03E7"
+        },
+        {
+          "name": "High Defense",
+          "code": "FF1500:0003"
+        },
+        {
+          "name": "High Defense",
+          "code": "FF1500:03E7"
+        },
+        {
+          "name": "High Defense",
+          "code": "FF1502:0003"
+        },
+        {
+          "name": "High Defense",
+          "code": "FF1502:03E7"
+        },
+        {
+          "name": "High Defense",
+          "code": "FF1504:0003"
+        },
+        {
+          "name": "High Defense",
+          "code": "FF1504:03E7"
+        },
+        {
+          "name": "High Iq",
+          "code": "FF16D2:0003"
+        },
+        {
+          "name": "High IQ",
+          "code": "FF16D2:03E7"
+        },
+        {
+          "name": "High Iq",
+          "code": "FF16D4:0003"
+        },
+        {
+          "name": "High IQ",
+          "code": "FF16D4:03E7"
+        },
+        {
+          "name": "High Iq",
+          "code": "FF16D6:0001"
+        },
+        {
+          "name": "High IQ",
+          "code": "FF16D6:03E7"
+        },
+        {
+          "name": "High Luck",
+          "code": "FF1518:03E7"
+        },
+        {
+          "name": "High Luck",
+          "code": "FF151A:03E7"
+        },
+        {
+          "name": "High Luck",
+          "code": "FF151C:03E7"
+        },
+        {
+          "name": "High SPD",
+          "code": "FF1514:03E7"
+        },
+        {
+          "name": "High SPD",
+          "code": "FF1516:03E7"
+        },
+        {
+          "name": "High Speed",
+          "code": "FF1512:03E7"
+        },
+        {
+          "name": "High Speed",
+          "code": "FF16C6:0003"
+        },
+        {
+          "name": "High Speed",
+          "code": "FF16C8:0003"
+        },
+        {
+          "name": "High Speed",
+          "code": "FF16CA:0003"
+        },
+        {
+          "name": "HP",
+          "code": "FF16A8:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FF16AA:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FF16AC:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FF16B4:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FF16B6:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FF16B8:03E7"
+        },
+        {
+          "name": "Infinite Peace Spell",
+          "code": "FF1606:0023"
+        },
+        {
+          "name": "Item Code",
+          "code": "FF16EB:005F"
+        },
+        {
+          "name": "Lots Of Money",
+          "code": "FF16A5:00FF"
+        },
+        {
+          "name": "Max-infinite HP",
+          "code": "FF16A8:03E7\nFF16B4:03E7"
+        },
+        {
+          "name": "Max-infinite Hp",
+          "code": "FF16A9:00FF\nFF16B5:00FF"
+        },
+        {
+          "name": "Max-infinite HP",
+          "code": "FF16AA:03E7\nFF16B6:03E7"
+        },
+        {
+          "name": "Max-infinite Hp",
+          "code": "FF16AB:00FF\nFF16B7:00FF"
+        },
+        {
+          "name": "Max-infinite HP",
+          "code": "FF16AC:03E7\nFF16B8:03E7"
+        },
+        {
+          "name": "Max-infinite Hp",
+          "code": "FF16AD:00FF\nFF16B9:00FF"
+        },
+        {
+          "name": "Max-infinite Mp",
+          "code": "FF16AB:00FF\nFF16BD:00FF"
+        },
+        {
+          "name": "Max-infinite MP",
+          "code": "FF16B0:03E7\nFF15BC:03E7"
+        },
+        {
+          "name": "Max-infinite MP",
+          "code": "FF16B2:03E7\nFF16BE:03E7"
+        },
+        {
+          "name": "Max-infinite Mp",
+          "code": "FF16B3:00FF\nFF16BF:00FF"
+        },
+        {
+          "name": "MP",
+          "code": "FF15BC:03E7"
+        },
+        {
+          "name": "MP",
+          "code": "FF16B0:03E7"
+        },
+        {
+          "name": "MP",
+          "code": "FF16B2:03E7"
+        },
+        {
+          "name": "MP",
+          "code": "FF16BE:03E7"
+        },
+        {
+          "name": "No Random Attacks",
+          "code": "FF2008:00FF"
+        }
+      ]
+    }
+  ]
+}

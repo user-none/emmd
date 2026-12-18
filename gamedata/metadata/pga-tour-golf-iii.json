@@ -1,0 +1,145 @@
+{
+  "title": "PGA Tour Golf III",
+  "category": "Games",
+  "developer": "Polygames",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50946-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "742701"
+        },
+        {
+          "region": "eu",
+          "number": "E313SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-12"
+        },
+        {
+          "region": "eu",
+          "date": "1994-11-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "aeb3f65f",
+          "md5": "96b3768461d6fef3c6ffa0a59e8de7b0",
+          "sha1": "702707efcbfe229f6e190f2b6c71b6f53ae9ec36",
+          "sha256": "a28f5ce672e5d75bc7b8b5372ce62afc1fc0d76c1c234afb08e58393855e8000",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "PGA Tour Golf III (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "#1 on the Leaderboard\n\nPGA Tour Golf III lets you compete on the Tour like never before. Realistic digitized Tour pros & swings, 8 TPC courses and stunning-state-of-the-art graphics.\n\nKey Features\n\nReal Pros & More Courses\n- Realistic digitized PGA Tour pros\n- Smooth digitized golf swings of PGA Tour pros\n- 8 Tournament Players Club courses - 4 brand new courses and tournaments\n- 54 player roster plus 10 featured PGA Tour pros\n- Tougher computer opponents\n\nAdvanced Graphics\n- New state-of-the-art graphics\n- New Ball Cursor provides accurate shot control\n- Cool new ball lie perspective\n\nGameplay Features\n- 5 different modes of play: Match, Skins, Stroke, Tournament, and Shootout\n- New statistics - track both course and individual stats\n- New user friendly interface\n- Battery backup lets you save instant replays and stats\n- 1-4 players"
+        }
+      ]
+    }
+  ]
+}

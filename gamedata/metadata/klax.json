@@ -1,0 +1,237 @@
+{
+  "title": "Klax",
+  "category": "Games",
+  "developer": "Tengen",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.7792
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48016-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "301040-0150"
+        },
+        {
+          "region": "eu",
+          "number": "301040-0170"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        },
+        {
+          "region": "eu",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-10"
+        },
+        {
+          "region": "eu",
+          "date": "1992-01"
+        }
+      ],
+      "barcodes": [
+        "0 31763 04050 7"
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "248cd09e",
+          "md5": "3dfce8def728e2e249917307b8e38ca5",
+          "sha1": "b7c07baf74b945549e067405566eeaa6856dd6b1",
+          "sha256": "6a9299ce95830b6399c315e0adf738cd55d344f85224ffbf6836607d10d68231",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Klax (USA, Europe) (Tengen)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "So You've Got Quick Hands. But How Fast Is Your Brain?\n\nKlax - the latest, greatest hit in the arcades - is now available for play on the Genesis! For one or two players, this brainteaser of a game is simple in concept: Catch colored tiles that come down the conveyor belt. Rack up points by arranging them in same-colored stacks or rows. A tic-tac-tile test if you will. Sounds easy? It is... until the tiles come tumbling at you so fast, you'll go nuts trying to catch them all - while figuring out where best to stack them before you run out of room! But no matter how tough Klax gets, the hardest part is pulling yourself away from this fun, fast, and totally mind-boggling game!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-48016-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-06-21",
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "b6b9c758",
+          "md5": "d7326d17c87d94e434ac5b27283ae830",
+          "sha1": "11dda8dd630760dd35c3cddd1375445c75429e1c",
+          "sha256": "93b9c929acff2a1c7d114c9c0cfc2ae7f0f0c0524d4376a00dfcbdeb8c886759",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Klax (USA, Europe) (Tengen) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14063-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "クラックス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14063"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Namco"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-09-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "1afcc1da",
+          "md5": "96ad3cb020f4389a5f2a36884e7344c4",
+          "sha1": "f084f7a3851161523ab7e9cffb2f729563c17643",
+          "sha256": "a0ae038b9c485c9c768dff92169657219ae6f719894f3f9589ca7797f58ba57a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Klax (Japan) (Namco)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ころがるタイルを受けろ並べろ消しまくれ！\n\nある日、地平線の彼方から色とりどりのタイルがなだれを打って転がってきたらどうします!?毎日がパニック状態の本格派アクションパズルゲーム。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Catch the rolling tiles, line them up, and clear them away!\n\nWhat would you do if one day, colorful tiles came tumbling in an avalanche from beyond the horizon!? A full-fledged action puzzle game where every day is a state of panic."
+        }
+      ]
+    }
+  ]
+}

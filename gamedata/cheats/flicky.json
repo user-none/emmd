@@ -1,0 +1,115 @@
+{
+  "master_codes": [
+    {
+      "code": "ATBT-AA4L"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Hi score starts at 0, not 100,000",
+          "code": "AABT-AAFE"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AVCA-CA30"
+        },
+        {
+          "name": "No Enemies (Cats)",
+          "code": "BKVT-CA4T"
+        },
+        {
+          "name": "Only Need To Bring One Chicken To An Exit To Advance To Next Level",
+          "code": "RFET-C6ZW"
+        },
+        {
+          "name": "Press Start on Make Your Movie screen for Round Select",
+          "code": "REVA-C614"
+        },
+        {
+          "name": "Start on round 2",
+          "code": "AJTA-CEAR"
+        },
+        {
+          "name": "Start on round 3",
+          "code": "ANTA-CGAR"
+        },
+        {
+          "name": "Start on round 4",
+          "code": "ATTA-CJAR"
+        },
+        {
+          "name": "Start on round 5",
+          "code": "AYTA-CLAR"
+        },
+        {
+          "name": "Start on round 6",
+          "code": "A2TA-CNAR"
+        },
+        {
+          "name": "Start on round 7",
+          "code": "A6TA-CRAR"
+        },
+        {
+          "name": "Start on round 8",
+          "code": "BATA-CTAR"
+        },
+        {
+          "name": "Start on round 9",
+          "code": "BETA-CWAR"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "AETA-CAAJ"
+        },
+        {
+          "name": "Start with 10 lives",
+          "code": "BJTA-CAAJ"
+        },
+        {
+          "name": "Start with 15 lives",
+          "code": "B6TA-CAAJ"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "AJTA-CAAJ"
+        },
+        {
+          "name": "Start with 20 lives",
+          "code": "CTTA-CAAJ"
+        },
+        {
+          "name": "Start with 4 lives",
+          "code": "ATTA-CAAJ"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "AYTA-CAAJ"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "All Chicks Rescues",
+          "code": "FFD883:0000"
+        },
+        {
+          "name": "Fake Rescued All Chicks In Bonus Round",
+          "code": "FFD28E:0063"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FFD882:0009"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF4494:4E75"
+        },
+        {
+          "name": "Press Start on Make Your Movie screen for Round Select",
+          "code": "FF22FA:4E71"
+        }
+      ]
+    }
+  ]
+}

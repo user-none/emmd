@@ -1,0 +1,100 @@
+{
+  "title": "College Football's National Championship II",
+  "category": "Games",
+  "developer": "BlueSky Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2.5
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1241-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1241"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "65b64413",
+          "md5": "d608a160eda8597113b3cdf92941a048",
+          "sha1": "9609f9934a80dba183dab603ae07f445f02b919d",
+          "sha256": "a4492e7080be18ca5cefac7bdca651414009001cd1d44606b27ddffed2bb784b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "College Football's National Championship II (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "32 College Powerhouses Give You a Chance to Determine the National Champion - On the Field.\n\n- Record Book feature keeps track of your best performances in 19 different categories.\n- Featuring five new teams: Wisconsin, North Carolina, Colorado State, Oregon, and Washington State.\n- New Wishbone Offense\n- Sound effects so intense, you can feel the power behind the hit.\n\nWe Made Sure to Keep the Features You Loved:\n- National Championship Tournament\n- Race for #1 Ranking\n- 11 Game Regular Season\n- Exhibition Game Mode\n- 2 Point Conversions\n- College Playbooks\n- School fight songs, logos and team colors\n- Packed with 32 collegiate powerhouses: Boston College, Illinois, Michigan, Notre Dame, Ohio State, Penn State, Syracuse, Wisconsin, Alabama, Auburn, Clemson, Florida, Florida State, Georgia, Miami, North Carolina, BYU, Colorado, Colorado State, Nebraska, Oklahoma, Tennessee, Texas, Texas A&M, Arizona, California, Oregon, Stanford, UCLA, USC, Washington and Washington State."
+        }
+      ]
+    }
+  ]
+}

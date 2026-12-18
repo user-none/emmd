@@ -1,0 +1,172 @@
+{
+  "title": "Donald in Maui Mallard",
+  "category": "Games",
+  "developer": "Disney Interactive",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "MK-1192-01",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1192-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-11-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "fa5a79f7",
+          "md5": "989ae9c548dbf6ce7243fc27619b67cb",
+          "sha1": "2886da07d36f770d0a8bf00ee840f0b1bbc9a766",
+          "sha256": "80a1a1573dd5cd999044502c53d356816d0857bf6660d26e0098030820d15146",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Donald in Maui Mallard (Europe) (Rev A)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Donald Duck as Maui Mallard must recover the Mojo idol of Shabuhm Shabuhm to save this tropical island. An instant classic from the Disney Interactive Studios."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-239016-00",
+      "regions": [
+        "br"
+      ],
+      "product_numbers": [
+        {
+          "region": "br",
+          "number": "047230"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "br",
+          "name": "Disney Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "br",
+          "date": "1997"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "77772691",
+          "md5": "f8e870b82457981b9a659792717be43f",
+          "sha1": "4296e64e7f1c8f9eea7e32acfcb296e8676f6c40",
+          "sha256": "5ee5cb9dbfdecc1270f254649fe1bdf5205ab3162ea364609bd14ef2723e30d1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Donald in Maui Mallard (Brazil) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "br",
+          "language": "pt",
+          "text": "O poderoso artefato místico \"Shabuhm Shabuhm\" desapareceu misteriosamente.\n\nSe, ao amanhecer da próxima lua cheia, ele não for devolvido ao seu devido lugar, espíritos vudus se erguerão das trevas e destruirão toda ilha.\n\nSomente o Pato Donald, como o detetive particular Maui Mallard, poderá reaver o talismã roubado e restaurar a paz. Esta aventura tropical e a alta qualidade das animações dos estúdios Disney Interactive, fazem deste jogo um verdadeiro clássico dos video games."
+        },
+        {
+          "region": "br",
+          "language": "en",
+          "translated_from": "pt",
+          "text": "The powerful mystical artifact \"Shabuhm Shabuhm\" has mysteriously disappeared.\n\nIf, by the dawn of the next full moon, it is not returned to its proper place, voodoo spirits will rise from the darkness and destroy the whole island.\n\nOnly Donald Duck, as the private detective Maui Mallard, can recover the stolen talisman and restore peace. This tropical adventure and the high quality of the animations from the Disney Interactive studios make this game a true video game classic."
+        }
+      ]
+    }
+  ]
+}

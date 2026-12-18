@@ -1,0 +1,94 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "649607d1"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "ALKT-AA9G"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ALKT-AA9Y"
+        },
+        {
+          "name": "Infinite Granades",
+          "code": "AKHT-AA6R"
+        },
+        {
+          "name": "Infinite Grenades",
+          "code": "RFHT-A6YR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Fake No Health Bosses",
+          "code": "FF02FD:0000"
+        },
+        {
+          "name": "Infinite Ammo P2",
+          "code": "FF51D5:00FF"
+        },
+        {
+          "name": "Infinite Credits (Continues) P1&P2",
+          "code": "FF044F:0009"
+        },
+        {
+          "name": "Infinite Credits - Body Count (Europe) (En,Fr,De,Es,It) (Beta)",
+          "code": "FF044D:0005"
+        },
+        {
+          "name": "Infinite Grenades - Body Count (Europe) (En,Fr,De,Es,It) (Beta)",
+          "code": "FF510F:0005"
+        },
+        {
+          "name": "Infinite Grenades P2",
+          "code": "FF51F9:0063"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Infinite Ammo",
+          "code": "AK6A-AA4W"
+        },
+        {
+          "name": "Infinite Ammo",
+          "code": "AK6A-AA5A"
+        },
+        {
+          "name": "Infinite Ammo - Body Count (Europe) (En,Fr,De,Es,It) (Beta)",
+          "code": "ALAT-AA6G"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "A4LA-AA9W"
+        },
+        {
+          "name": "Infinite Credits - Body Count (Europe) (En,Fr,De,Es,It) (Beta)",
+          "code": "A4SA-AA8Y"
+        },
+        {
+          "name": "Infinite Grenades - Body Count (Europe) (En,Fr,De,Es,It) (Beta)",
+          "code": "AKHA-AA5J"
+        },
+        {
+          "name": "Infinite Hearts - Body Count (Europe) (En,Fr,De,Es,It) (Beta)",
+          "code": "ALRT-AA8J"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Ammo P1",
+          "code": "FF50F7:00FF"
+        }
+      ]
+    }
+  ]
+}

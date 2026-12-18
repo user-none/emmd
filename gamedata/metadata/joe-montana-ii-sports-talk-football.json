@@ -1,0 +1,282 @@
+{
+  "title": "Joe Montana II: Sports Talk Football",
+  "category": "Games",
+  "developer": "BlueSky Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.822
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1209-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ジョー・モンタナII スポーツトークフットボール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1209"
+        },
+        {
+          "region": "jp",
+          "number": "G-4065"
+        },
+        {
+          "region": "eu",
+          "number": "1209"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-11"
+        },
+        {
+          "region": "jp",
+          "date": "1992-01-24"
+        },
+        {
+          "region": "eu",
+          "date": "1992-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f2363a4a",
+          "md5": "00820ca4790d5a9de2c441f895f915ce",
+          "sha1": "3925623fafb79a7e8467e9b6fe70361c147cbfd3",
+          "sha256": "b3bf7888a336d182ad8b6ead5127e05103dac468d20a3e6f06ee0c1aaeb09eed",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Joe Montana II - Sports Talk Football (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "\"Montana breaks free. He's got daylight! He fires it over the middle...annnd... Touchdown!\"\n\nJoe's back - now with simultaneous non-stop play-by-play announcing. \"Man in motion!\" \"San Francisco 23, New York 6!\" Control the action on the field and listen to the running commentary from the broadcast booth. \"He sweeps left...and he's leveled at the 42!\" It's a whole new game of sound and sight.\n\nThe field zooms to a dazzling 6X close-up when the players cross the scrimmage line. You see every slamming interception, flying tackle and smash through the defensive wall! Up close and personal!\n\nTeam up with another guy - you're the quarterback, he's the wide receiver. Call your strategy with over 50 plays in rain/snow, on grass/artificial field. Wide view shows all your receivers at once.\n\n\"He's back to pass... a beauty... First down!\""
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "MK-1209-01",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ジョー・モンタナII スポーツトークフットボール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1209"
+        },
+        {
+          "region": "jp",
+          "number": "G-4065"
+        },
+        {
+          "region": "eu",
+          "number": "1209"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a45da893",
+          "md5": "853ca91d72d5ed10212cbc725dfb914f",
+          "sha1": "ce006ff3b9bcd71fef4591a63a80d887004abe77",
+          "sha256": "6c3b1d6456f2c1d6a5a95d28d3eaa59c0089e232ad1fb01d25204c283ff7849d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Joe Montana II - Sports Talk Football (World) (Rev A)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

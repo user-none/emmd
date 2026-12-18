@@ -1,0 +1,123 @@
+{
+  "master_codes": [
+    {
+      "code": "REBT-A6WG"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Begin Every Level With 1 Life",
+          "code": "AJ6A-AABT\nAE6A-AABY"
+        },
+        {
+          "name": "Begin Every Level With 2 Lives",
+          "code": "AJ6A-AABT\nAJ6A-AABY"
+        },
+        {
+          "name": "Begin Every Level With 5 Lives",
+          "code": "AJ6A-AABT\nAY6A-AABY"
+        },
+        {
+          "name": "Begin Every Level With 7 Lives",
+          "code": "AJ6A-AABT\nA66A-AABY"
+        },
+        {
+          "name": "Begin Every Level With 9 Lives",
+          "code": "AJ6A-AABT\nBE6A-AABY"
+        },
+        {
+          "name": "Big paws worth about 20 instead of 10",
+          "code": "CXWA-CAEG"
+        },
+        {
+          "name": "Big paws worth about 30",
+          "code": "D5WA-CAEG"
+        },
+        {
+          "name": "Infinite cheese puffs on pickup (Except Rally Level)",
+          "code": "AG2A-AAER"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "AWBT-CA8R"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "HF5A-BEXC"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "REMT-A6ZL"
+        },
+        {
+          "name": "Infinite Lives (Except Rally Level)",
+          "code": "AA6T-AAFY"
+        },
+        {
+          "name": "Infinite time",
+          "code": "ABAA-AAAE"
+        },
+        {
+          "name": "Infinite Time And Infinite Lives (Except Rally Level)",
+          "code": "ABAA-AABG"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACXA-AN7Y"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R02T-E6Y4\nR02A-E6W4"
+        },
+        {
+          "name": "Medium paws worth about 15",
+          "code": "B9WA-CAA4"
+        },
+        {
+          "name": "Medium paws worth about 6 instead of 3",
+          "code": "A5WA-CAA4"
+        },
+        {
+          "name": "Small paws worth about 10",
+          "code": "CDVT-CAFR"
+        },
+        {
+          "name": "Small paws worth about 5 instead of 1",
+          "code": "A1VT-CAFR"
+        },
+        {
+          "name": "Start each level with the map piece",
+          "code": "AE5A-AADG"
+        },
+        {
+          "name": "Start with 0 continues",
+          "code": "AA5A-AABG"
+        },
+        {
+          "name": "Start with 5 continues",
+          "code": "AY5A-AABG"
+        },
+        {
+          "name": "Start with 9 continues",
+          "code": "BE5A-AABG"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have 999 Cheese Paws",
+          "code": "FFFB96:0009\nFFFB97:0099"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFFB99:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFFB95:0095"
+        }
+      ]
+    }
+  ]
+}

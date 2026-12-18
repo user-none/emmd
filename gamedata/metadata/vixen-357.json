@@ -1,0 +1,90 @@
+{
+  "title": "Vixen 357",
+  "category": "Games",
+  "developer": "NCS",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.282
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-25133-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ヴィクセン３５７"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-25133"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Masaya"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-10-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3afa2d7b",
+          "md5": "4ad9e56271eb9f5aee6c7c6d05e498b4",
+          "sha1": "460037301df0d67947bd17eddb38a3011896cb43",
+          "sha256": "01deaffd37c276a70d6896f22dd5df03b825dfd15df77b673cddafe72998acfe",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Vixen 357 (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "西暦2396年。\nこれまでの主力兵器であった「SERD」に変わり、極秘に開発された高機動装甲兵「ベクター」。このベクターのパイロットとなるべく訓練を続けていたスラッシュ部隊の基地を襲撃した謎の部隊とは…？隠された謎をめぐり、再び戦いが始まる！\n\n様々なイベントや個性的なキャラクターがストーリーを盛り上げ、数十種類にも及ぶユニットが激戦を繰り広げるSFシミュレーション"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The year 2396.\nReplacing \"SERD\", the main weapon until now, the high-mobility armored soldier \"Vector\" was developed in secret. Who is the mysterious unit that attacked the base of the Slash unit, which had been training to become the Vector's pilots...? The battle begins again over the hidden secret!\n\nA science fiction simulation where diverse events and distinctive characters drive the story, and dozens of kinds of units wage fierce battles."
+        }
+      ]
+    }
+  ]
+}

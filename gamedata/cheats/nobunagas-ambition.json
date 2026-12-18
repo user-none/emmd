@@ -1,0 +1,19 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-76076-00"
+      ],
+      "action_replay": [
+        {
+          "name": "CHRM Maxed At 255",
+          "code": "FF0FFC:00FF"
+        },
+        {
+          "name": "HLTH Maxed At 255",
+          "code": "FF0FFA:00FF"
+        }
+      ]
+    }
+  ]
+}

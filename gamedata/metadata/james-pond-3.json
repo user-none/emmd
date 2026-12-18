@@ -1,0 +1,149 @@
+{
+  "title": "James Pond 3",
+  "category": "Games",
+  "developer": "Millennium Interactive",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50646-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "716601"
+        },
+        {
+          "region": "eu",
+          "number": "E234SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12"
+        },
+        {
+          "region": "eu",
+          "date": "1993-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "26f64b2a",
+          "md5": "0a72b5846ff1766662809318cf000c22",
+          "sha1": "df7fca887e7988e24ab2d08b015c6db2902fe571",
+          "sha256": "8f52e27945b96d6c37fda28c44d39d65d805cc0b58332f9b4a2eb26dff540d29",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "James Pond 3 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Operation Starfish\n\nThe sinister Dr. Maybe is back and only our slickest Special Agent, James Pond, can stop him.\n\n- Explore more than 100 levels of outrageous fun.\n- Use Finnius Frog's special abilities to help James Pond.\n- Win using an ocean of FI5H gadgets: suction boots, the fruit gun, X-ray specs, a thruster unit, spring boots and a clever fruit suit disguise.\n- Fry over 40 different enemies under Dr. Maybe's control and avoid Maybe's mounted guns and missile launchers.\n- Chart your progress on the detailed FI5Hmap.\n- Find lost moon treasures and pieces of a valuable satellite."
+        }
+      ]
+    }
+  ]
+}

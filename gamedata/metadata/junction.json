@@ -1,0 +1,102 @@
+{
+  "title": "Junction",
+  "category": "Games",
+  "developer": "Micronet",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.3898
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-22023-00",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ジャンクション"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-22023"
+        },
+        {
+          "region": "us",
+          "number": "22016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Micronet"
+        },
+        {
+          "region": "jp",
+          "name": "Micronet"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-11-25"
+        },
+        {
+          "region": "us",
+          "date": "1991-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "94cdce8d",
+          "md5": "6d8a871ce4b1e88aecd4d0d50a137e99",
+          "sha1": "7981e5764458f5230184c7b2cf77469e1ed34270",
+          "sha256": "f17e9d740599bfb7c3b1f91af88f2b8ac812f4c4dac74eecf9ea465cab6237bd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Junction (Japan, USA) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "見てたのしい、\nやってやみつきの最高傑作!!\n\nかつて、ゲームセンターで大人気だったコナミの〝キューブリック〟を、マイクロネットが、スーパーアクションゲームに進化させてしまった！\n\nたった１コのブロックを動かすだけで、コースが全く違ったものになっちゃったり、行手をはばむ敵がでてきたり、うれしいアイテムがゾローリでてきたりと、美しいグラフィック、心に残るサウンドと共にバージョンアップ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Fun to watch, addictive to play - the ultimate masterpiece!!\n\nMicronet has evolved Konami's \"Cubelic\", once hugely popular in game centers, into a super action game!\n\nJust by moving a single block, the course can become completely different, enemies appear to block your way, and welcome items come out one after another - all upgraded with beautiful graphics and memorable sound!!"
+        }
+      ]
+    }
+  ]
+}

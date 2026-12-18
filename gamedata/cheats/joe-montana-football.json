@@ -1,0 +1,92 @@
+{
+  "master_codes": [
+    {
+      "code": "ATBT-AA2A",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 timeout per half (team 1)",
+          "code": "AEBT-AAHJ"
+        },
+        {
+          "name": "1 timeout per half (team 2)",
+          "code": "AEBT-AAHR"
+        },
+        {
+          "name": "15 seconds per play instead of 45",
+          "code": "B6VT-AABL"
+        },
+        {
+          "name": "30 seconds per play",
+          "code": "D2VT-AABL"
+        },
+        {
+          "name": "5 timeouts per half (team 1)",
+          "code": "AYBT-AAHJ"
+        },
+        {
+          "name": "5 timeouts per half (team 2)",
+          "code": "AYBT-AAHR"
+        },
+        {
+          "name": "60 seconds per play",
+          "code": "HTVT-AABL"
+        },
+        {
+          "name": "7 timeouts per half (team 1)",
+          "code": "A6BT-AAHJ"
+        },
+        {
+          "name": "7 timeouts per half (team 2)",
+          "code": "A6BT-AAHR"
+        },
+        {
+          "name": "9 timeouts per half (team 1)",
+          "code": "BEBT-AAHJ"
+        },
+        {
+          "name": "9 timeouts per half (team 2)",
+          "code": "BEBT-AAHR"
+        },
+        {
+          "name": "Have 5 plays to get a first down",
+          "code": "A2SA-AAHW"
+        },
+        {
+          "name": "Have 6 plays to get a first down",
+          "code": "A6SA-AAHW"
+        },
+        {
+          "name": "Have 7 plays to get a first down",
+          "code": "BASA-AAHW"
+        },
+        {
+          "name": "Infinite timeouts for both teams",
+          "code": "REGT-A60T"
+        },
+        {
+          "name": "Only have 2 plays to get a first down",
+          "code": "ANSA-AAHW"
+        },
+        {
+          "name": "Only have 3 plays to get a first down",
+          "code": "ATSA-AAHW"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time While Timed Out P1",
+          "code": "FFAD63:0099"
+        },
+        {
+          "name": "Infinite Time-Outs P1",
+          "code": "FFAD89:0063"
+        }
+      ]
+    }
+  ]
+}

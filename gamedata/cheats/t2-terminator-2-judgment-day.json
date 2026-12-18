@@ -1,0 +1,146 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Extra ammo worth 0 rounds",
+          "code": "AAKA-CABW"
+        },
+        {
+          "name": "Extra ammo worth 250 rounds",
+          "code": "9JKA-CABW"
+        },
+        {
+          "name": "Extra ammo worth 50 rounds",
+          "code": "GJKA-CABW"
+        },
+        {
+          "name": "Extra ammo worth 500 rounds",
+          "code": "8TKA-CCBW"
+        },
+        {
+          "name": "Extra ammo worth 999 rounds",
+          "code": "66KA-CGBW"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9X6A-BGEC\n3D6A-AAEE\n996A-AAEG\n456A-A0NJ\nAXFA-AA5N"
+        },
+        {
+          "name": "Infinite energy (except in driving levels)",
+          "code": "9TSA-DGRW\nAASA-CK0Y\n96SA-CAG0\n42SA-C0R2"
+        },
+        {
+          "name": "Infinite energy (on driving levels)",
+          "code": "AXFA-AA5N"
+        },
+        {
+          "name": "Infinite rounds",
+          "code": "ATGT-CA80"
+        },
+        {
+          "name": "Knee kick is much stronger",
+          "code": "A13A-GG0E"
+        },
+        {
+          "name": "Knife throwers don't hurt you",
+          "code": "AD1A-HP0L"
+        },
+        {
+          "name": "Medicine worth 0% [normally 15%]",
+          "code": "AAKA-CADT"
+        },
+        {
+          "name": "Medicine worth 100%",
+          "code": "3AKA-CADT"
+        },
+        {
+          "name": "Medicine worth 50%",
+          "code": "NTKA-CADT"
+        },
+        {
+          "name": "Protection From Explosions",
+          "code": "AJXA-CA98"
+        },
+        {
+          "name": "Protection from gunfire",
+          "code": "BJ6T-CA4E"
+        },
+        {
+          "name": "Skip Intro Screens",
+          "code": "MJET-AA2A"
+        },
+        {
+          "name": "Start on Level 2 (John's Home)",
+          "code": "ALZA-AAHC"
+        },
+        {
+          "name": "Start on Level 3 (Mall)",
+          "code": "AWZA-AAHC"
+        },
+        {
+          "name": "Start on Level 4 (Hospital)",
+          "code": "A4ZA-AAHC"
+        },
+        {
+          "name": "Start on Level 5- (Compound)",
+          "code": "BCZA-AAHC"
+        },
+        {
+          "name": "Start on Level 6- (Dyson's Home)",
+          "code": "BLZA-AAHC"
+        },
+        {
+          "name": "Start with primary power supply at 10%",
+          "code": "ZA7T-DJDE"
+        },
+        {
+          "name": "Start with primary power supply at 25%",
+          "code": "ZA7T-DEME"
+        },
+        {
+          "name": "Start with primary power supply at 50%",
+          "code": "ZA7T-CJ5E"
+        },
+        {
+          "name": "Start with primary power supply at 75%",
+          "code": "ZA7T-DPDE"
+        },
+        {
+          "name": "Start with secondary power supply at 1%",
+          "code": "AL0T-HP0J"
+        },
+        {
+          "name": "Start with secondary power supply at 100%",
+          "code": "3C0T-HP0J"
+        },
+        {
+          "name": "Start with secondary power supply at 25%",
+          "code": "GL0T-HP0J"
+        },
+        {
+          "name": "Start with secondary power supply at 75%",
+          "code": "W40T-HP0J"
+        },
+        {
+          "name": "You can drive thru cars, trucks, etc when in driving levels (AKA no-clip mode)",
+          "code": "ADFT-AA66"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Ammo Rounds (Side Scrolling Levels)",
+          "code": "FF0261:0064"
+        },
+        {
+          "name": "Infinite Energy (Driving Levels)",
+          "code": "FF017D:00FF"
+        },
+        {
+          "name": "Infinite Health (Side Scrolling Levels - Ignore HUD)",
+          "code": "FF2BD6:00FF"
+        }
+      ]
+    }
+  ]
+}

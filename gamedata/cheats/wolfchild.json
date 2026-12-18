@@ -1,0 +1,94 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Can select up to 50 lives in the Option screen",
+          "code": "GBYT-8AGL"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "AL2T-6A3C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ALMT-6A8N"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALLA-6A5A"
+        },
+        {
+          "name": "Infinite Special Weapon",
+          "code": "ALWT-6A3L"
+        },
+        {
+          "name": "Invincibility (can walk thru enemies and enemy fire). See notes.",
+          "code": "A5BA-6A5Y"
+        },
+        {
+          "name": "Jump higher",
+          "code": "TCFA-7X2J"
+        },
+        {
+          "name": "Jump in mid-air (multi jump)",
+          "code": "RGET-6618"
+        },
+        {
+          "name": "Jump much higher",
+          "code": "ACFA-7S2J"
+        },
+        {
+          "name": "Start New Game With The Force Field (Untouchable)",
+          "code": "RGPA-66V4"
+        },
+        {
+          "name": "Start on stage 2",
+          "code": "AF4T-8AF4"
+        },
+        {
+          "name": "Start on stage 3",
+          "code": "AK4T-8AF4"
+        },
+        {
+          "name": "Start on stage 4",
+          "code": "AP4T-8AF4"
+        },
+        {
+          "name": "Start on stage 6",
+          "code": "AV4T-8AF4"
+        },
+        {
+          "name": "Walk thru walls, rocks, trees, spikes, etc. See notes.",
+          "code": "GWEA-6A3G"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy (Life Powerups Won't Turn You To Wolf, Turn To Wolf Before Using This Code)",
+          "code": "FF0675:0012"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF0663:0063"
+        },
+        {
+          "name": "Infinite Smart Bombs",
+          "code": "FF066D:0063"
+        },
+        {
+          "name": "Infinite Special Weapons",
+          "code": "FF0671:001E"
+        },
+        {
+          "name": "Max Energy",
+          "code": "FF0673:0012"
+        },
+        {
+          "name": "Start As Wolf (Don't Collect Life Powerups)",
+          "code": "FF02B5:00FF"
+        }
+      ]
+    }
+  ]
+}

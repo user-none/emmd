@@ -1,0 +1,345 @@
+{
+  "title": "Mystic Defender",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.3942
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001011-00",
+      "regions": [
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "kr",
+          "language": "ko-Latn",
+          "title": "On Dal Jang Goon"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "kr",
+          "number": "GM4022KS"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "kr",
+          "name": "Samsung"
+        }
+      ],
+      "languages": [
+        "ko"
+      ],
+      "release_dates": [
+        {
+          "region": "kr",
+          "date": "1990-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "67ccb1ca",
+          "md5": "c64b982b20075dce0bf6c804dffe983d",
+          "sha1": "821bcb001cb37b22454979973ed68cee36286abc",
+          "sha256": "7db129f380757b447df587ea6979da8c8f1c7ccec3314ca9c8701f7f1933836a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "On Dal Jang Goon (Korea)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001011-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1011"
+        },
+        {
+          "region": "eu",
+          "number": "1011"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1989-12"
+        },
+        {
+          "region": "eu",
+          "date": "1990-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "f9ce1ab8",
+          "md5": "2a3742ce7a8e5d86bdc52b9d47a82788",
+          "sha1": "fd82ea9badc892bfabacaad426f57ba04c6183b1",
+          "sha256": "19c61651983c26ef7e940b88abd82964bda9775806b5c33582baa2090b3e2484",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mystic Defender (USA, Europe) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Azuchi Castle - huge, terrifying, and out of reach! It's the den of the Devil's Disciple and the Emperor of Evil! It's also where the beautiful Alexandra is held prisoner, facing a deadly ordeal. Can you save her?\n\nYou are Yamato, incredible warrior and possessor of Magic. Your journey writhes with danger. Monstrous centipedes and grotesque spiders, frogs, and larvae wait to clutch your body and chew on your head!\n\nCan you take it? Can you stay alive while battling Flying Goblins, Ghostly Bones, and the Six-Faced Phantom? Can you reach the maniac genius Zareth before he steals Alexandra's soul!\n\nBlast your enemies with Magic! Hurl Psycho and Sonic to boggle them. Scorch them with Flame! Pound them to dust with Thunder Dragon! The Castle awaits!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00001011-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1011"
+        },
+        {
+          "region": "eu",
+          "number": "1011"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "50fd5d93",
+          "md5": "780baa7dd2f030f0b1c64897b5d4cc10",
+          "sha1": "aec8aefa11233699eacefdf2cf17d62f68cbdd98",
+          "sha256": "e33e792dd981a173796d59ceaecbe845859e11632cd3e7ff23e3c23e2ee821ea",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mystic Defender (USA, Europe) (En,Ja) (Rev A)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00001011-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "build_date": "1989-09-14",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "5ac0d238",
+          "md5": "47fb52e6716557cab025fa2456c0c01b",
+          "sha1": "1f8eacb1269c22909feb4da187fde67918440b50",
+          "sha256": "540bf47d64a7f0c2bfa2d6e936630943d8cda4ba16e3f50141efdd8093c17382",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mystic Defender (USA, Europe) (En,Ja) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004017-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "孔雀王２ 幻影城"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Kujaku Ou 2: Geneijou"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4017"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-11-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 393216,
+          "crc32": "affd56bc",
+          "md5": "1a42a8226c2581ec4948505c3eef9879",
+          "sha1": "d48ed88269b4ea4c62a85f8607658f9ce566590c",
+          "sha256": "1a916692356ce7e4a06ea099a422f4d077558eb341b3f7e8039f27529c118d9f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Kujaku Ou 2 - Geneijou (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "六道の闇より蘇った魔王・織田信長！\n孔雀の戦いが、いま始まる！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The demon lord Oda Nobunaga, risen from the darkness of the Six Realms!\nKujaku's battle begins now!!"
+        }
+      ]
+    }
+  ]
+}

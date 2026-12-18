@@ -1,0 +1,68 @@
+{
+  "title": "Davis Cup II",
+  "category": "Prototypes",
+  "developer": "Loriciel",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "releases": [
+    {
+      "label": "Proto 1",
+      "content": "proto",
+      "id": "T-49143-00",
+      "id_use": "reused",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-07-10",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "6f4183c0",
+          "md5": "d50db4bc4dfa14e7ec0fa8cf2bb718e9",
+          "sha1": "3c8527d1a01a4c7ab97b2664046f9c11283e3332",
+          "sha256": "7e2f636f170a65f934464b7364a52e122cf02e89b3ef6269d227bd196af6bc7b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Davis Cup II (Europe) (Proto 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Proto 2",
+      "content": "proto",
+      "id": "T-11111-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-07-28",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "76f2bed8",
+          "md5": "c2789976bfa41f1e617589db9043e3a2",
+          "sha1": "5b548c9794a8af0d9fba4d7abfb6ca96a7f01709",
+          "sha256": "80bfdc6cec390223045341116bf8626ea00bcea3ea298d2fd09cd202f744cc5a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Davis Cup II (USA) (Proto 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

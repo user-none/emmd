@@ -1,0 +1,72 @@
+{
+  "title": "Brave Battle Saga: Legend of the Magic Warrior",
+  "category": "Games",
+  "developer": "Never Ending Soft Studio",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Piko Interactive",
+      "content": "final",
+      "distribution": "retail",
+      "id": "MK-XXXXX-XX",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Piko Interactive"
+        },
+        {
+          "region": "eu",
+          "name": "PixelHeart"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "2018-05-01"
+        },
+        {
+          "region": "eu",
+          "date": "2018"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f4554624",
+          "md5": "565b679dc66df1980927279dc20c435c",
+          "sha1": "894250074e295353b0253b7ec6957439583c9aff",
+          "sha256": "3b89962935aadc8ae1b7db5b2556b38c8eff6035920f4bcb2f065d86da92d0ee",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Brave Battle Saga - Legend of the Magic Warrior (USA, Europe) (Piko Interactive) (Unl)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "zh",
+          "text": "天與地的奇幻冒險。\n\n- 即時戰鬥系統\n- 超華麗魔法\n- 扣人心弦的音樂\n- 堅強的卡司"
+        },
+        {
+          "region": "us",
+          "language": "en",
+          "translated_from": "zh",
+          "text": "A fantasy adventure of heaven and earth.\n\n- Real-time battle system\n- Super gorgeous magic\n- Heart-stirring music\n- A strong cast"
+        }
+      ]
+    }
+  ]
+}

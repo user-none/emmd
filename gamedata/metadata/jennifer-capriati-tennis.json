@@ -1,0 +1,281 @@
+{
+  "title": "Jennifer Capriati Tennis",
+  "category": "Games",
+  "developer": "Nihon Telenet",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.6057
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49226-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "49226"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ab2abc8e",
+          "md5": "ea494b132b8efdd4bceac47546835686",
+          "sha1": "8d72ea31c87b1a229098407e9c59a46e65f996a2",
+          "sha256": "abace9153a71e9f333cb059a47bcc4c86057073514265a98c6edd2e5f9c99d8d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jennifer Capriati Tennis (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "1993 Championships\n\nIn 1990, the most heralded rookie tennis player of all time began her career on the pro court. Three years later, with a line of tournament successes behind her, 16-year-old Jennifer Capriati has established herself as a superstar. Now, she invites you to excel at championship tennis. Jennifer has gathered some of the highest ranking tennis players in the world to challenge you in exciting and realistic competition! To become the 1993 Champion, you will need to win four major tournaments: The Sydney Open, The Paris Open, the London Open and the Florida Open. Jennifer, who knows the importance of training, offers you a vigorous training mode to sharpen your technique."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1217-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "GrandSlam: The Tennis Tournament"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1217"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-02-22"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "8c2670de",
+          "md5": "e13cf127daf804edd2bb82a1b3410fd4",
+          "sha1": "4fd5ce8207c4568da07bb28c6ab38a23084c801a",
+          "sha256": "4d5d4d074f3e7426f783aeb0a5c4d8d87cd2efcb30d326a64f41ea96716e9052",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "GrandSlam - The Tennis Tournament (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "The set count is even at two... you have a 6-5 lead in the final set tie-breaker... opponent serves... you blast a passing shot down the line! Victory! Work on your strokes and movement, try a few practice matches, then go for the championship!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49133-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "グランドスラム ザ・テニストーナメント'92"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "GrandSlam: The Tennis Tournament '92"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-49133"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Nihon Telenet"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-06-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "30cf37d0",
+          "md5": "e2a0c5f54432464d7179304c0d5901dc",
+          "sha1": "f51c4332235a9545b86a7b121ba30644c33be098",
+          "sha256": "6af6a966c221944449470ac9bf430066aba53d976a8959fde9a3a0df50610d17",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "GrandSlam - The Tennis Tournament '92 (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "世界の４大トーナメントを制してグランドスラムを目指せ！！\n驚異のハイパフォーマンス・テニスが再現！！\n\n全豪オープン、全仏オープン、全米オープン、そしてウィンブルドン（全英オープン）。世界の強豪がひしめくこのテニスの４大世界選手権を制した者に与えられるのが、栄光の称号“グランドスラム”だ。君は、世界のトッププレイヤーを下して“グランドスラム”に輝くことができるか！？\n\n多彩なモード、抜群の操作感、テニスゲームは遂にここまで進化した！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Conquer the World's 4 Major Tournaments and Aim for the Grand Slam!!\nAmazing High-Performance Tennis Recreated!!\n\nThe Australian Open, the French Open, the US Open, and Wimbledon (the All England Open). The glorious title of \"Grand Slam\" is awarded to the one who conquers these 4 world championships of tennis, where the world's powerhouses crowd together. Can you defeat the world's top players and shine with the \"Grand Slam\"!?\n\nA wide variety of modes and outstanding control - tennis games have finally evolved this far!!"
+        }
+      ]
+    }
+  ]
+}

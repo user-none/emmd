@@ -1,0 +1,190 @@
+{
+  "title": "Gemfire",
+  "category": "Games",
+  "developer": "Koei",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.125
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76036-10",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-76036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3d36135b",
+          "md5": "952ad745fb759b48bfa73a04ec37bb71",
+          "sha1": "98da5fdec3147edb75210ccf662601e502e23c31",
+          "sha256": "f9c4cb88dbc24f51228679e6611f4cb38339ba8dab54a0a719cf2acf00a9c226",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gemfire (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Long, long ago, in the land of Ishmeria, 6 magicians and a dragon were sealed in the gems of the crown Gemfire. With their magic locked inside, the crown held powers to help the people of Ishmeria. But, King Eselred used Gemfire against the people, destroying the towns and fields! In a brave attempt to stop the king, Princess Robyn released the gems from the crown.\n\nNow the spell of Gemfire is broken, and Robyn is locked away in a tower! As Prince or Princess of a noble family, capture the gems and unite them with the crown. You must return peace to Ishmeria!\n\n- Cast magic on the battlefield\n- Consult advisors for strategy\n- Recruit monsters of lore\n- Battery back-up to save games"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76063-10",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ロイヤルブラッド"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Royal Blood"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-76063"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-06-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0e0107f1",
+          "md5": "69f4c1571e21499007fecf4de5d741e3",
+          "sha1": "914f684f085927257020ffaa1ca536ec057e1603",
+          "sha256": "ffdfa9ecb94ebb868aa0488fed5299e2dcf52d09b1e99d96c5914f22b84fadb4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Royal Blood (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "架空の島国「イシュメリア」を舞台に、人間とモンスター達が繰り広げるファンタジックなシミュレーションゲーム。悪の王・エセルレッドを討ち、イシュメリアの平和を取り戻すのだ。「ロイヤルブラッド」と呼ばれる王冠を、6つの宝石を、そして全30の領地を手に入れろ！伝説はいま、物語となって回り始める。\n\nイマジネーションゲームとは？\nジャンルを問わず、あらゆる空想上の世界を舞台に、コンピュータゲームの新しいおもしろさを引出し想像力を刺激するゲームシリーズです。\n\nゲームの特色\n- 多彩なモンスターや妖精たち：ファンタジックな世界を演出するさまざまなモンスターや妖精が登場。ラッキーモンスターとイーブルモンスターの２種類が、ゲームの展開を左右します。また、戦いに参加させることができるものもいます。\n- 不思議な能力を持つ宝石：国王の証となる「6個の宝石」には、それぞれ魔術師が封じ込まれています。宝石の所有者は、稲妻や炎などの特殊攻撃を持つ魔術師を戦闘に参加させることができます。\n- ゲームを導くキャラクターたち：ゲームの進行をサポートする「相談役」がいて、助言を受けることができます。また政治に長けた者、軍事力の高い武者など64人の貴族たちがゲームを彩ります。\n- アニメーションを多用した迫力ある戦い：戦争の場面では、戦闘や移動をアニメーションで表現。雷や炎などでの攻撃も美しいグラフィックで堪能できます。\n- マルチシナリオ・マルチプレイ：全４編のシナリオで構成され、どのシナリオからでも遊べます。また２人で対戦プレイも可能です。\n- オリジナルBGM全19曲。\n- ２ヶ所にデータセーブが可能。（64キロS-RAM内蔵）"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A fantastical simulation game in which humans and monsters clash, set in the fictional island nation of Ishmeria. Defeat the evil King Eselred and restore peace to Ishmeria. Seize the crown known as \"Royal Blood,\" the 6 gems, and all 30 territories! The legend now begins to unfold as a story.\n\nWhat is an Imagination game?\nA game series set in all kinds of imaginary worlds regardless of genre, drawing out new kinds of fun in computer games and stimulating the imagination.\n\nGame features\n- A wide variety of monsters and fairies: All kinds of monsters and fairies appear to bring the fantasy world to life. Two types, Lucky Monsters and Evil Monsters, influence how the game unfolds. Some can also be made to take part in battles.\n- Gems with mysterious powers: A sorcerer is sealed inside each of the \"6 gems\" that are proof of kingship. The owner of a gem can bring into battle a sorcerer with special attacks such as lightning and fire.\n- Characters who guide the game: An \"advisor\" supports your progress through the game and offers counsel. In addition, 64 nobles, including skilled politicians and warriors of great military strength, add color to the game.\n- Intense battles with heavy use of animation: In war scenes, combat and movement are shown with animation. Attacks with lightning, fire and more can be enjoyed in beautiful graphics.\n- Multi-scenario, multiplayer: Made up of 4 scenarios, and you can play from any of them. Two players can also play against each other.\n- 19 original BGM tracks.\n- Data can be saved in 2 slots. (64K S-RAM built in)"
+        }
+      ]
+    }
+  ]
+}

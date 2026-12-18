@@ -1,0 +1,124 @@
+{
+  "master_codes": [
+    {
+      "code": "ATDA-AA6T",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1-min. periods",
+          "code": "AHAT-CGGW"
+        },
+        {
+          "name": "1-pt. shots worth 2",
+          "code": "AK9A-AAFL"
+        },
+        {
+          "name": "1-pt. shots worth 3",
+          "code": "AP9A-AAFL"
+        },
+        {
+          "name": "1-pt. shots worth 4",
+          "code": "AV9A-AAFL"
+        },
+        {
+          "name": "1-pt. shots worth 5",
+          "code": "AZ9A-AAFL"
+        },
+        {
+          "name": "1-pt. shots worth 6",
+          "code": "A39A-AAFL"
+        },
+        {
+          "name": "1-pt. shots worth 7",
+          "code": "A79A-AAFL"
+        },
+        {
+          "name": "1-pt. shots worth 8",
+          "code": "BB9A-AAFL"
+        },
+        {
+          "name": "2-min. periods",
+          "code": "AMAT-CGGW"
+        },
+        {
+          "name": "2-pointers scored a little closer",
+          "code": "YZ9A-AAGT"
+        },
+        {
+          "name": "2-pointers scored a little farther away than the blue line",
+          "code": "CV9A-ACGT"
+        },
+        {
+          "name": "2-pointers scored halfway between blue line and goal",
+          "code": "P39A-AAGT"
+        },
+        {
+          "name": "2-pointers scored very close to goal",
+          "code": "G79A-AAGT"
+        },
+        {
+          "name": "2-pt. shots worth 3",
+          "code": "P39A-BJ0Y"
+        },
+        {
+          "name": "2-pt. shots worth 4",
+          "code": "P39A-BN0Y"
+        },
+        {
+          "name": "2-pt. shots worth 5",
+          "code": "P39A-BT0Y"
+        },
+        {
+          "name": "2-pt. shots worth 6",
+          "code": "P39A-BY0Y"
+        },
+        {
+          "name": "2-pt. shots worth 7",
+          "code": "P39A-B20Y"
+        },
+        {
+          "name": "2-pt. shots worth 8",
+          "code": "P39A-B60Y"
+        },
+        {
+          "name": "2-pt. shots worth 9",
+          "code": "P39A-BA0Y"
+        },
+        {
+          "name": "4-min. periods",
+          "code": "AXAT-CGGW"
+        },
+        {
+          "name": "6-min. periods",
+          "code": "A5AT-CGGW"
+        },
+        {
+          "name": "7-min. periods",
+          "code": "A9AT-CGGW"
+        },
+        {
+          "name": "9-min. periods",
+          "code": "BHAT-CGGW"
+        },
+        {
+          "name": "Infinite timeouts (the option will disappear, but you can still press B for a timeout)",
+          "code": "RFFA-A6V2"
+        },
+        {
+          "name": "Start with final scores from last game played",
+          "code": "AJ5A-AA7C"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Team 2 Score Always 0",
+          "code": "FFBD4F:00"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "title": "Monopoly",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 8,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-89026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-89026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Parker Brothers"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "c10268da",
+          "md5": "40794bbfc3f9a73df5255fe6d10b5107",
+          "sha1": "8ff34d2557270f91e2032cba100cd65eb51129ca",
+          "sha256": "304594f7215f09fbffd5b597336929ffc99fec16fa563bcaca10da0add20fa03",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Monopoly (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Parker Brothers' Real Estate Trading Game\n\nPlay Monopoly - the most popular board game ever - on your Sega System!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-89026-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "dfbcc3fa",
+          "md5": "32ca66e6a43413fbfded7848d876384f",
+          "sha1": "ca808cc27e3acb7c663a8a229aed75cb2407366e",
+          "sha256": "5866db86f5cf07f8664ce20b690032a9a970cc86e7d096d1d2785ea59c0a4251",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Monopoly (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

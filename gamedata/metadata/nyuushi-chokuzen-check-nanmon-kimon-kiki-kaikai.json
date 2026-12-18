@@ -1,0 +1,58 @@
+{
+  "title": "Nyuushi Chokuzen Check: Nanmon Kimon Kiki Kaikai",
+  "category": "Games",
+  "developer": "Sega Digital Communications",
+  "genres": [
+    "Quiz"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-19401J00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "入試直前チェック難問奇問危機解快"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "We Net"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "47aebfcb",
+          "md5": "3e3de31d011e55091943bb6b600846e3",
+          "sha1": "4584c60d02d6f82250f0accd737ea96ec496ca8e",
+          "sha256": "bc33cf1b2c587a01d6231dc9dd7974837a0dbce498ff0a26974a52e2fa37ff82",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Nyuushi Chokuzen Check - Nanmon Kimon Kiki Kaikai (Japan) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "overview": "A one-player quiz game distributed through the Japanese Sega Channel service. As its title suggests, it is built around last-minute checking before school entrance exams."
+}

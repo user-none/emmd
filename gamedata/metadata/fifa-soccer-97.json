@@ -1,0 +1,141 @@
+{
+  "title": "FIFA Soccer 97",
+  "category": "Games",
+  "developer": "Extended Play Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172156-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "7748"
+        },
+        {
+          "region": "eu",
+          "number": "EAY02401051I"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "sv"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-20"
+        },
+        {
+          "region": "eu",
+          "date": "1996-11-22"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "a33d5803",
+          "md5": "f4a8436b5218a201a08401bedbfcd065",
+          "sha1": "2d91cb1c50586723f877cb25a37b5ebcd70d8bcc",
+          "sha256": "58794bcfc03a224e02eb1fda630654f5c46819bc2413093a528308e1727f9ecb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "FIFA Soccer 97 (USA, Europe) (En,Fr,De,Es,It,Sv)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "FIFA Soccer: The World's Most Popular Soccer Game\n\nYou pulled them through 4 exhibitions, 38 league matches and 5 cup games. Tonight, 76,000 chanting soccer disciples have gathered to watch you carry their team to the promised land. You have their faith. Now prove you deserve it.\n\nFeatures\n- New Action: Fast-paced Indoor Mode\n- New Sights: Motion capture technology\n- New Sounds: Realistic stadium noise, chants and sound effects\n- New Modes: Action, arcade & simulation for the soccer aficionado\n- New Look: Stadium and fields with added textures and graphics\n- New Features: Pro, semi pro and Beginner modes, controllable break-aways, better ball placements and more\n- New Stats: Updated statistics for 12 International leagues, 255 teams and over 4,000 players\n- New Feel: More control of players and accurate shot targeting."
+        }
+      ]
+    }
+  ]
+}

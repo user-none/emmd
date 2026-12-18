@@ -1,0 +1,186 @@
+{
+  "title": "Panorama Cotton",
+  "category": "Games",
+  "developer": "Success",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0367
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15103-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "パノラマコットン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15103"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-08-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2621440,
+          "crc32": "9e57d92e",
+          "md5": "422a285546a9755df77da2840fb2c817",
+          "sha1": "63d9b71cfe0b7aaa6913ae06c1f2547d6d2aae5c",
+          "sha256": "b31e7f1cf077698c63556b0daff2b98a2170da0a4fe7b5ac6ac1788b64539902",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Panorama Cotton (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "怪しい妖精シルクをしたがえ、身勝手な魔法使いコットンが、三次元立体ワイドな世界を飛び回る！総天然色カラー“お茶の間射的遊戯”のはじまりはじまり～\n\n轟く雷！唸るワガママ!!弾ける玄米茶!!!\n\n怪しさ全開!!ノンストップスチャラカバトル！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Accompanied by the dubious fairy Silk, the selfish witch Cotton flies around a wide, three-dimensional world! A full natural-color \"living-room shooting game\" begins, begins~\n\nRoaring thunder! Howling selfishness!! Bursting genmaicha!!!\n\nFull-on dubiousness!! A nonstop slapstick battle!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "GM00000000-0",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1993-11-27",
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "54d82f86",
+          "md5": "7988fd0d0d2abe47ada250af652efff0",
+          "sha1": "aa7d052268ef439a3e289379003d7e7d6fc356f2",
+          "sha256": "e6bfa69a499e6040c179069fe0e671f3eaf01c8350eedd6364ea589fccd290e0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Panorama Cotton (Japan) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Strictly Limited Games",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-15XXX-00",
+      "regions": [
+        "us"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Strictly Limited Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "barcodes": [
+        "8 50010 75846 6"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "d70f49c6",
+          "md5": "c35882e2b942535f73b594ee3dd68d4a",
+          "sha1": "19998148fbf0a344f2d12dde872735b5aee65331",
+          "sha256": "54d279a152fd5aba082a41ce15e1ff9a03681d5b224a9e656137d55feb563a0d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Panorama Cotton (USA) (Strictly Limited Games)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "ja",
+          "text": "怪しい妖精シルクをしたがえ、身勝手な魔法使いコットンが、三次元立体ワイドな世界を飛び回る！総天然色カラー“お茶の間射的遊戯”のはじまりはじまり～\n\n轟く雷！唸るワガママ!!弾ける玄米茶!!!\n\n怪しさ全開!!ノンストップスチャラカバトル！"
+        },
+        {
+          "region": "us",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "With the suspicious fairy Silk in tow, the selfish witch Cotton flies around a three-dimensional, wide world! The full natural color \"living-room shooting gallery\" begins, it begins...\n\nRumbling thunder! Roaring selfishness!! Bursting genmaicha!!!\n\nFull-on suspiciousness!! A nonstop slapstick battle!"
+        }
+      ]
+    }
+  ]
+}

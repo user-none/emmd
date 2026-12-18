@@ -1,0 +1,240 @@
+{
+  "title": "Crack Down",
+  "category": "Games",
+  "developer": "HOT-B",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.919
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 65
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-47046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "47046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sage's Creation"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "b9ce9051",
+          "md5": "f0a0a4e19e9f962afb304fbcadd8f101",
+          "sha1": "949cd961a99e9c35388cf6a4db5e866102ed27a2",
+          "sha256": "cc16d4a0ef67e6d1a064e0e68955108790dfd3f023d0013ff550cb60bea7fc94",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Crack Down (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Bad News for the Bad Guys.\n\nIf you like non-stop action and adventure in your video games, then the good news is, you've picked up the right box. This is Crack Down, based on the coin-op game of the same name found in the arcades.\n\nIn it, you're a Special Service Agent assigned to a top-secret Federal mission in the 21st century. Your orders are to re-take control of a heavily guarded facility where artificial life systems are being synthesized. The only problem is that their evil leader wants to use them to take over the world. And they don't like well-armed, unauthorized visitors.\n\nYou have a limited amount of time to set off time bombs at key locations within the compound and try to capture their leader. This isn't too easy when you're greatly out-numbered. Not to mention out-gunned.\n\nThis game has a special two-player simultaneous play mode, where the screen splits into two windows, allowing two players to split up and complete the mission together.\n\nUnfortunately, the bad news is, if you complete your mission, there's gonna be a serious decline in the bad guy population."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4024-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "クラックダウン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4024"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-12-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "538aaa5d",
+          "md5": "45479878d32cd32af5ffa29a6263605c",
+          "sha1": "1082c89920699dbc6f6672c9b0519b3d0f626ba5",
+          "sha256": "efe0c9b73eb10b73dc44b25945ffa0ea3c71840af954e53f3c1cf823187a5f04",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Crack Down (Japan) (En)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4024-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1111"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1991-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "d012a47a",
+          "md5": "d8da9b0ac3f479a339677b2b5a02be8e",
+          "sha1": "7c146c24216bb333eaa3b08e358582e4465b145e",
+          "sha256": "f435572f7f745f8970aafb367e8112cd117ef7dee21054513828befc5e88ee89",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Crack Down (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Ben and Andy, the two top Special Service agents, have accepted a very dangerous assignment - the elimination of Mr. K and his Artificial Life System. Mr. K plans to rid the earth of human life forms using the killer robots he's created, and no one but Ben and Andy can stop him! Help them to infiltrate the chillingly futuristic city, place Clystron bombs and get out before they blow. 'Crack down' on the sinister Mr. K!"
+        }
+      ]
+    }
+  ]
+}

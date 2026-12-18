@@ -1,0 +1,26 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AKNA-AA88"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Away Team Score Always 0 (P2/CPU)",
+          "code": "FFD303:00"
+        },
+        {
+          "name": "Home Team Score Always 0 (P1)",
+          "code": "FFD02D:00"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FFFA64:0059"
+        }
+      ]
+    }
+  ]
+}

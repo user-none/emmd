@@ -1,0 +1,285 @@
+{
+  "sets": [
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "1 hit kills enemies and hazards",
+          "code": "AKSA-CA40"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "BC3T-AA4T"
+        },
+        {
+          "name": "Infinite Time To Decide If You Want To Continue",
+          "code": "AW4T-AA72"
+        },
+        {
+          "name": "Invincibility Lasts 1/2X Normal Time",
+          "code": "ACWA-AEF8"
+        },
+        {
+          "name": "Invincibility Lasts 1/4X Normal Time",
+          "code": "ACWA-ACF8"
+        },
+        {
+          "name": "Invincibility Lasts 16X Normal Time",
+          "code": "ACWA-AAZ8"
+        },
+        {
+          "name": "Invincibility Lasts 2X Normal Time",
+          "code": "ACWA-ATF8"
+        },
+        {
+          "name": "Invincibility Lasts 32X Normal Time",
+          "code": "ACWA-ABF8"
+        },
+        {
+          "name": "Invincibility Lasts 4X Normal Time",
+          "code": "ACWA-BAF8"
+        },
+        {
+          "name": "Invincibility Lasts 8X Normal Time",
+          "code": "ACWA-AAP8"
+        },
+        {
+          "name": "Invincible",
+          "code": "ACSA-AA6T\nRGSA-A6YC\nR00T-A61W"
+        },
+        {
+          "name": "Kill Bosses in one shot",
+          "code": "PC4A-CEVG"
+        },
+        {
+          "name": "Kill Bosses in one shot",
+          "code": "PC6T-CEYA"
+        },
+        {
+          "name": "Never Lose Extra Energy Spitballs When Time Runs Out",
+          "code": "AATT-CAGA"
+        },
+        {
+          "name": "Palace Guards Are Automatically Defeated",
+          "code": "AL7A-CA58"
+        },
+        {
+          "name": "Power Meter Special Weapon Always On Maximum",
+          "code": "AM4A-AA5E"
+        },
+        {
+          "name": "Power Meter special weapon once the charge is always at maximum",
+          "code": "AM2T-AA56"
+        },
+        {
+          "name": "Shoes Last 1/2X Normal Time",
+          "code": "ACWA-AEFN"
+        },
+        {
+          "name": "Shoes Last 1/4X Normal Time",
+          "code": "ACWA-ACFN"
+        },
+        {
+          "name": "Shoes Last 16X Normal Time",
+          "code": "ACWA-AAZN"
+        },
+        {
+          "name": "Shoes Last 2X Normal Time",
+          "code": "ACWA-ATFN"
+        },
+        {
+          "name": "Shoes Last 32X Normal Time",
+          "code": "ACWA-ABFN"
+        },
+        {
+          "name": "Shoes Last 4X Normal Time",
+          "code": "ACWA-BAFN"
+        },
+        {
+          "name": "Shoes Last 8X Normal Time",
+          "code": "ACWA-AAPN"
+        },
+        {
+          "name": "Takes 1 Shot To Kill Palace Guards",
+          "code": "AL7A-CA58\nAG7A-DE56"
+        },
+        {
+          "name": "Takes 10 Shots To Kill Palace Guards",
+          "code": "AL7A-CA58\nCC7A-DE56"
+        },
+        {
+          "name": "Takes 20 Shots To Kill Palace Guards",
+          "code": "AL7A-CA58\nEC7A-DE56"
+        },
+        {
+          "name": "Takes 30 Shots To Kill Palace Guards",
+          "code": "AL7A-CA58\nGC7A-DE56"
+        },
+        {
+          "name": "Takes 5 Shots To Kill Palace Guards",
+          "code": "AL7A-CA58\nA07A-DE56"
+        },
+        {
+          "name": "Takes 50 Shots To Kill Palace Guards",
+          "code": "AL7A-CA58\nLC7A-DE56"
+        },
+        {
+          "name": "Takes 70 Shots To Kill Palace Guards",
+          "code": "AL7A-CA58\nRC7A-DE56"
+        },
+        {
+          "name": "Takes 99 Shots To Kill Palace Guards",
+          "code": "AL7A-CA58\nXG7A-DE56"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "7362c3f4"
+      ],
+      "game_genie": [
+        {
+          "name": "4 Minutes To Complete Round",
+          "code": "9TST-DGJE\nMEST-CGAG"
+        },
+        {
+          "name": "6 Minutes To Complete Round",
+          "code": "9TST-DGJE\nMEST-CLAG"
+        },
+        {
+          "name": "8 Minutes To Complete Round",
+          "code": "9TST-DGJE\nMEST-CRAG"
+        },
+        {
+          "name": "Extra Life For Every 10 Pieces Of Food",
+          "code": "E11A-DAD6"
+        },
+        {
+          "name": "Extra Life For Every 20 Pieces Of Food",
+          "code": "E11A-CAM6"
+        },
+        {
+          "name": "Extra Life For Every 30 Pieces Of Food",
+          "code": "E11A-DAM6"
+        },
+        {
+          "name": "Extra Life For Every 40 Pieces Of Food",
+          "code": "E11A-CAX6"
+        },
+        {
+          "name": "Extra Life For Every 60 Pieces Of Food",
+          "code": "E11A-CA56"
+        },
+        {
+          "name": "Extra Life For Every 70 Pieces Of Food",
+          "code": "E11A-DA56"
+        },
+        {
+          "name": "Extra Life For Every 80 Pieces Of Food",
+          "code": "E11A-CBD6"
+        },
+        {
+          "name": "Extra Life For Every 90 Pieces Of Food",
+          "code": "E11A-DBD6"
+        },
+        {
+          "name": "Extra Life For Every 99 Pieces Of Food",
+          "code": "E11A-DXD6"
+        },
+        {
+          "name": "Extra Life For Every Piece Of Food",
+          "code": "E11A-CCD6"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "ATTT-CA5R"
+        },
+        {
+          "name": "Infinite Time To Complete Each Round",
+          "code": "AATT-CA44"
+        },
+        {
+          "name": "Jump shoes are always active (makes you jump higher)",
+          "code": "RGRT-A6YY"
+        },
+        {
+          "name": "Never Lose Extra Energy Spitballs On Dying",
+          "code": "A2VT-CA74"
+        },
+        {
+          "name": "Select any level",
+          "code": "ALNA-AA3R"
+        },
+        {
+          "name": "Select any weapon",
+          "code": "ALNA-AA7N"
+        },
+        {
+          "name": "Select any weapon, and there are 2 new weapons to choose from",
+          "code": "ALNA-AA7N\nBGNA-AAGE"
+        },
+        {
+          "name": "Slow moon descent when jumping",
+          "code": "ALST-BE44"
+        },
+        {
+          "name": "Super slow moon descent when jumping",
+          "code": "AGST-BE44"
+        },
+        {
+          "name": "Untouchable - You can kill enemies jumping and spitting)))the only drawback cracking sound when you touch the enemy",
+          "code": "R0RT-A6WL"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "High jump",
+          "code": "AACA-B2DR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have Higher Jump (Forces White Running Shoes Ability)",
+          "code": "FF1D25:00A7"
+        },
+        {
+          "name": "Always Invincible (Forces Star Ability)",
+          "code": "FF1D27:00E1"
+        },
+        {
+          "name": "Infinite Time (Alternate - Seconds Digits)",
+          "code": "FF1B83:0058"
+        },
+        {
+          "name": "Unlimited Time",
+          "code": "FF1B63:0059"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "d09b1ef1"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Lives",
+          "code": "ATWT-CA88"
+        },
+        {
+          "name": "Invincibility",
+          "code": "BWST-AA26"
+        },
+        {
+          "name": "Never Lose Invincibility Due To Time (But Still Lose It On Advancing To Next Stage)",
+          "code": "BLVT-AA72"
+        },
+        {
+          "name": "Never Lose Shoes Due To Time (But Still Lose Them On Dying Or Advancing To Next Stage)",
+          "code": "CCVT-AA90"
+        }
+      ]
+    }
+  ]
+}

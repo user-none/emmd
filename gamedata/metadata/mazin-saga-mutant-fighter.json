@@ -1,0 +1,369 @@
+{
+  "title": "Mazin Saga: Mutant Fighter",
+  "category": "Games",
+  "developer": "Almanic",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        },
+        {
+          "score": 82
+        },
+        {
+          "score": 91
+        },
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.0384
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-2303600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-23036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "VIC Tokai"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "1bd9fef1",
+          "md5": "f978463dca8bc6f44f28c665b59965f6",
+          "sha1": "5cb87bb4efc8fa8754e687b62d0fd858e624997d",
+          "sha256": "e16d6807f212a82a56b89346f0a116252adf1f897a8206316e6ae1792477e409",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mazin Saga - Mutant Fighter (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The recent nuclear, bio-chemical warfare has left the Earth's ecosystem spinning out of control, but the environment is not the only victim, nor is it the only unbalanced by-product of the grisly war. All surviving Earth inhabitants have been forced to live beneath the planet in an underground enclave. Meanwhile, every creature that walks the earth or flies its murky skies is a ghastly biological horror, and an integral part of the army of armored biobeasts who form the Steelmask Force.\n\nEarth is not a pretty planet in this the year 1999, but you and all-world hero, Mazinger-Z, might be just what it needs to clean up the mutant scum of the Steelmask Force. Look Garada-K7 dead in the eye as you fight him hand-to-hand in the streets of Tokyo. Slug it out in India in slime-infested catacombs. Fight a mutated dinosaur on the plains of Spain, giant bugs in the concrete jungle of New York, and a horribly familiar foe in Egypt before going on to the ultimate battle with the most hellacious challenge of all.\n\nMutant Fighter puts fighting back where it belongs, in the streets!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-407800",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "マジンサーガ"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Mazin Saga"
+        },
+        {
+          "region": "kr",
+          "language": "ja-Latn",
+          "title": "Mazin Saga"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4078"
+        },
+        {
+          "region": "kr",
+          "number": "GM8078JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "kr",
+          "name": "VIC Tokai"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-02-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "45b3a34b",
+          "md5": "f3ae6147d9ad2d40e781a49c7263f746",
+          "sha1": "bcaf2820f22d4a7bcf6324f288698192996875bd",
+          "sha256": "0bbf1e79f2b46852b85f87ad1bd00825638a316cb04555a5d9d3a18c111c0e33",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mazin Saga (Japan, Korea) (Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "Zの怒りが大地を揺るがす!!\n\n- バイオマシン・ビーストとの巨大化戦闘モード！\n- 豊富なパターンとパーツによる、超興奮のデカキャラバトル。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Z's fury shakes the earth!!\n\n- Giant-size battle mode against the Bio Machine Beasts!\n- Super-thrilling giant character battles with a wealth of patterns and parts."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-407800",
+      "regions": [
+        "asia"
+      ],
+      "titles": [
+        {
+          "region": "asia",
+          "language": "ja-Latn",
+          "title": "Mazin Saga"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "asia",
+          "number": "G-4078"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "asia",
+          "name": "VIC Tokai"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "36459b59",
+          "md5": "a9979ae2dd33c6db2c2bd87a28d5ebde",
+          "sha1": "3509fdf8bd0a589c216a5032eef0c09a51c7a578",
+          "sha256": "4f51781102a17530b2c955c6f82f489c253cbd7a539acbdb85fd8008c92e3f50",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mazin Saga (Asia) (En)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-106900",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Mazin Wars"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1069"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4b07a105",
+          "md5": "f1b8477c6f20e4a4491f01dbc4d869ec",
+          "sha1": "40e48ce531ed013d5a4a6f689e70781df3e0095c",
+          "sha256": "95ebab07907e27094d0f5a4e60b337c28a52cb5dd867abef55b800f7e95ef560",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mazin Wars (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Under siege by the Steelmask Force of Godkaiser Hell, the Earth's inhabitants are struggling for survival. Their only hope is Mazinger-Z, the creation of Professor Kabuto. You and Mazinger-Z must defeat the hordes of biobeasts, or the Earth is doomed!"
+        }
+      ]
+    }
+  ]
+}

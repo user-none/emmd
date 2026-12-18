@@ -1,0 +1,320 @@
+{
+  "title": "F-22 Interceptor: Advanced Tactical Fighter",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Flight Simulator"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9163
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50276-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "F22インターセプター"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20007"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-02-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 786432,
+          "crc32": "fb55c785",
+          "md5": "b89f6bc7f4983ab197d90b24fdcec4dc",
+          "sha1": "a6d0cf179d40ab7844d2a9f8a412a320a0639eec",
+          "sha256": "0e27015d49dd9f207bf3a65cb0757990b6fcb2255354f2b760981a837c93df1a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "F-22 Interceptor - Advanced Tactical Fighter (Japan)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50276-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "701501"
+        },
+        {
+          "region": "eu",
+          "number": "E200SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-09"
+        },
+        {
+          "region": "eu",
+          "date": "1991-11-21"
+        }
+      ],
+      "media": [
+        {
+          "size": 786432,
+          "crc32": "9cf552c2",
+          "md5": "be69f522d81e1ce89ba7842d4216be76",
+          "sha1": "a8fbd68686abcec9b765f47de7704ffbed4ec008",
+          "sha256": "5e8a00e79a8d11e0bf4d7f4808e1f433033b8cffd3729c52d544664ece102384",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "F-22 Interceptor - Advanced Tactical Fighter (USA, Europe) (F-202)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Total Air Superiority\n\nTake command of America's next generation Air Superiority fighter. Experience the real sensation of flight as you battle land, sea, and air targets in a vivid 3-D world! The F-22 Advanced Tactical Fighter has it all!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev 1",
+      "id": "T-50276-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "701501"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "98fae0e1",
+          "md5": "e9833cd1b7d9c1373b187871834c368e",
+          "sha1": "17c88439d9e589e1277d54a24590f6bbf1655b54",
+          "sha256": "3fda7cceddc8cedeecfcc9a745e770816a8a19ad3e37d7e35244e9739d8535de",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "F-22 Interceptor - Advanced Tactical Fighter (USA) (Rev 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-50276-00",
+      "regions": [
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "F-22 Interceptor"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 786432,
+          "crc32": "bd468c42",
+          "md5": "a8b52e44cd74ae947eede94b85b87d07",
+          "sha1": "a43c6a8c54a6f7be55028a68fb0c9047270b1a18",
+          "sha256": "2122641073ee3915a7e04da1bd85d00760a2e527d4be2cdfe192b86b40b0ab61",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "F-22 Interceptor (USA) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-50276-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 786432,
+          "crc32": "d6a880a4",
+          "md5": "b93408e73d5331078b93ab773420b7d8",
+          "sha1": "f104e6fab831fb482b0426bae98f04a65a05f392",
+          "sha256": "d2e40a7eed7f8e255fe9cdf5711d3b1db3d380a8dacc9b23a20aa8edaeaa8a7f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "F-22 Interceptor (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,338 @@
+{
+  "title": "Fatal Fury",
+  "category": "Games",
+  "developer": "Gai Brain",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 89
+        },
+        {
+          "score": 88
+        },
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.7343
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-103016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-103016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Takara"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 1572864,
+          "crc32": "98d49170",
+          "md5": "57f13963c9cfdade16cf8207f8889ee5",
+          "sha1": "48b6277fc73368d8e96ba407a66f908c3bd87c39",
+          "sha256": "3616ab02a6b7301b9c370df58b8b216c185eec52c8f474fe8a29c9a473975ec5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Fatal Fury (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Are You Tough Enough for the Ultimate Fighting Challenge?\n\nOnly the toughest and meanest will survive the King of Fighters Tournament. Battle through South Town as day turns to night. Use your street-fighting skills to beat your opponents. These fighters are tough - some can change shape, and even toss tornadoes or bolts of flame at you. And one can even magically change shape to increase the challenge.\n\nStrike hard until all have been defeated. For only through deadly combat can you be crowned the King of Fighters.\n\n- Huge characters, realistic animation and heart-pounding sound effects\n- Choose from among 9 fighters with dozens of special moves\n- Battle through 6 locations, including pouring rain and more\n- Championship or street fight modes\n- Play against the computer or tackle another player in head-to-head combat"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4100",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "餓狼伝説 宿命の戦い"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Garou Densetsu: Shukumei no Tatakai"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4100"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-04-23"
+        }
+      ],
+      "barcodes": [
+        "4 974365 541002"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7c594e1a",
+          "md5": "99f7a18100100d5a937342e9a7441517",
+          "sha1": "ffa5f831ac933052a44001c2cde97a3e0ac78ae0",
+          "sha256": "f4daa1a8c0fa0b1298515b05496a82266378f7f324c6edd1eb93ad061d8b703f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Garou Densetsu - Shukumei no Tatakai (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "牙をみがけ!!\n\n闘気をたかぶらせろ!!\n\n格闘家たちはそれぞれの思いを胸に一匹の飢えた\"狼\"と化す!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Sharpen your fangs!!\n\nStir up your fighting spirit!!\n\nEach fighter, with their own feelings in their heart, becomes a single hungry \"wolf\"!!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1083-00",
+      "regions": [
+        "eu",
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1083"
+        },
+        {
+          "region": "kr",
+          "number": "GM1293JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "kr",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-05"
+        },
+        {
+          "region": "kr",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "71aa889e",
+          "md5": "e0d332e04a19012c50194ebff346c51e",
+          "sha1": "cf99b7044e3fdf5c2ec76a69c2b7f3b54fa1b2cc",
+          "sha256": "219ac3b2489dc5f90e90017795a34150212cde46aa049d8fcac1a95f5f2234a7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Fatal Fury (Europe, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Choose the character and the place, and take on a friend. Or join one of three heroes and battle eight vicious fighters - from dancers and wrestlers to boxers and martial artists - in the most savage contest ever: The King of Fighters Tournament!"
+        }
+      ]
+    }
+  ]
+}

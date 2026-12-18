@@ -1,0 +1,198 @@
+{
+  "title": "Gargoyles",
+  "category": "Games",
+  "developer": "Disney Interactive",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 7.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-239056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-239056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Buena Vista Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "2d965364",
+          "md5": "182b253e376b3ed4c51be1f87a95aa29",
+          "sha1": "2b76764ca1e5a26e406e42c5f8dbd5b8df915522",
+          "sha256": "35a0f2dd9b35f1cd8487447ffe9c79a391eccd753ba29744bdfa76f8339b4571",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gargoyles (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Gargoyles Rule the Night.\n\nBlast through 1,000 years of gothic adventure with the stone-crushing strength of the legendary Goliath. Challenge armies of ancient Viking Warriors. Smash relentless hordes of 3-D robots in modern-day Manhattan. Your goal - to find and destroy the evil Eye of Odin before it destroys the world.\n\n- Come face to face with giant 3-D Raptorbots, Spiderbots, and vicious Waspbots.\n- Attack in mid-air, forcing your enemies into hand-to-hand aerial combat.\n- Scale mammoth towers of stone. Maneuver upside down as violent winds and enemies try to whip you down.\n- 24-megs of epic gameplay will push you to the wall across 18 stages of nonstop action."
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "T-239056-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-09-25",
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "baf965d0",
+          "md5": "dbdb971fd09df57ea5197204d97c2651",
+          "sha1": "54bb7bb4d9970c03a8795b686443c1a7b0caf5b3",
+          "sha256": "7765c8143a6a679b7fce4c97432b54a71752986376d807b65fd7cc60c6b17519",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gargoyles (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "T-239056-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-10-02",
+      "media": [
+        {
+          "size": 3121224,
+          "crc32": "2fd5e801",
+          "md5": "a68fa5f6e61c4b1bec880ccc722dd0e8",
+          "sha1": "b8994f33c8b1737fb4233d1246c36f740863a16d",
+          "sha256": "b930e3623e2735cf510840eab70c59c504c33f135f6a2b77df82e5c8d317c7ca",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gargoyles (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

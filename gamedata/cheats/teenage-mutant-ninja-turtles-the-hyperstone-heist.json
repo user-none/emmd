@@ -1,0 +1,487 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-95013-00"
+      ],
+      "code": "CTBT-AN4J"
+    },
+    {
+      "ids": [
+        "T-95016-00"
+      ],
+      "code": "EJBT-AA34"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-95013-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Activates stage select",
+          "code": "AB1A-CN7C"
+        },
+        {
+          "name": "Extra Energy - Super Punch",
+          "code": "R1YA-C6W0\nR1YA-C6XT\nR1YA-C6YL\nR1YA-C6ZC"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJDA-EA8N"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "R1DA-C6TR"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AMST-CA9T"
+        },
+        {
+          "name": "Invincible",
+          "code": "RHST-C61Y"
+        },
+        {
+          "name": "Start With 0 Lives, But When You Continue, You'll Have 99 Lives",
+          "code": "AKTA-CA82"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Continues",
+          "code": "FFC027:0009"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95016-00"
+      ],
+      "crc32": [
+        "679c41de",
+        "0f347015"
+      ],
+      "game_genie": [
+        {
+          "name": "1 hit kills Leatherhead (1st boss)",
+          "code": "RESA-G6X8"
+        },
+        {
+          "name": "1 hit kills most enemies",
+          "code": "SXET-BCL4\nDDET-AAC6"
+        },
+        {
+          "name": "1 hit will kill any enemy or boss",
+          "code": "SXET-BCL4\nADET-AJC6"
+        },
+        {
+          "name": "Activates stage select",
+          "code": "AB1T-CN5A"
+        },
+        {
+          "name": "All Characters Flash",
+          "code": "ADST-CS42"
+        },
+        {
+          "name": "All turtles have Leo's weapon",
+          "code": "ASCT-CAYT"
+        },
+        {
+          "name": "All turtles jump fast",
+          "code": "AX6T-CAWW"
+        },
+        {
+          "name": "All Turtles Will Use Bo",
+          "code": "9XCT-DGEL\nAMCT-CAEN\n99CT-CAER\nH1CT-CBYT\nRHCT-C6YW"
+        },
+        {
+          "name": "All Turtles Will Use Nunchakus",
+          "code": "9XCT-DGEL\nAHCT-CAEN\n99CT-CAER\nH1CT-CBYT\nRHCT-C6YW"
+        },
+        {
+          "name": "All Turtles Will Use Sai",
+          "code": "9XCT-DGEL\nASCT-CAEN\n99CT-CAER\nH1CT-CBYT\nRHCT-C6YW"
+        },
+        {
+          "name": "Both players are invincible",
+          "code": "RHST-C6YG"
+        },
+        {
+          "name": "Can select up to 9 continues in the Option menu",
+          "code": "BK5A-CABW"
+        },
+        {
+          "name": "Can select up to 9 lives in the Option menu",
+          "code": "BF4T-CAGN"
+        },
+        {
+          "name": "Deadly attack uses no life points Player 1",
+          "code": "BXYA-CA6L"
+        },
+        {
+          "name": "Deadly attack uses no life points Player 2",
+          "code": "BXYT-CA2G"
+        },
+        {
+          "name": "Donatello can hit anything just by walking",
+          "code": "ASRT-CWWY"
+        },
+        {
+          "name": "Enemys get hit when they get close to Donatello",
+          "code": "AXRT-CAWY"
+        },
+        {
+          "name": "Extra Energy - Super Punch",
+          "code": "R1YA-C6YL\nR1YA-C6ZE\nR1YA-C6Z8\nR1YA-C600"
+        },
+        {
+          "name": "Extra Energy - Super Punch",
+          "code": "R1YT-C6X0\nR1YT-C6YT\nR1YT-C6ZL\nR1YT-C60C"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "9V2A-FDLJ\n972A-EACL\nAF2A-EPWN\nSV2A-EL4R"
+        },
+        {
+          "name": "Hit enemies from anywhere, and pickup items from anywhere",
+          "code": "D31T-EA94"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ATDT-EA6J"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ATDT-EA9G"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AXCT-CA8G"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AXDT-CA3N"
+        },
+        {
+          "name": "Infinite lives player 1",
+          "code": "ADCT-CAGC"
+        },
+        {
+          "name": "Infinite lives player 2",
+          "code": "ADFA-CAB2"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AMST-CA6C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AMTT-CA2T"
+        },
+        {
+          "name": "Invincibility (works on all levels)",
+          "code": "RHTT-C6TY"
+        },
+        {
+          "name": "Invincibility lasts 5x as long when you start each life. See notes.",
+          "code": "6DCT-CCBL"
+        },
+        {
+          "name": "Leo's flying kick is 10x stronger",
+          "code": "FDFA-AABC"
+        },
+        {
+          "name": "One Hit Kills",
+          "code": "RGNA-E6XA\nRHXT-E6WN\nREPT-G60A"
+        },
+        {
+          "name": "P1 Donatello's special attack uses no health",
+          "code": "BMYA-CA78"
+        },
+        {
+          "name": "P1 Michelangelo's special attack uses no health",
+          "code": "BXYA-CA7E"
+        },
+        {
+          "name": "P1 Raphael's special attack uses no health",
+          "code": "BMYA-CA80"
+        },
+        {
+          "name": "P1 Start with 10 lives - 1P game",
+          "code": "RFTT-C6YW\n9VTT-DGNY\nBFTT-CAE0"
+        },
+        {
+          "name": "P1 Start with 100 lives - 1P game",
+          "code": "RFTT-C6YW\n9VTT-DGNY\nXFTT-CAE0"
+        },
+        {
+          "name": "P1 Start with 15 lives - 1P game",
+          "code": "RFTT-C6YW\n9VTT-DGNY\nCVTT-CAE0"
+        },
+        {
+          "name": "P1 Start with 25 lives - 1P game",
+          "code": "RFTT-C6YW\n9VTT-DGNY\nEVTT-CAE0"
+        },
+        {
+          "name": "P1 Start with 5 lives - 1P game",
+          "code": "RFTT-C6YW\n9VTT-DGNY\nAVTT-CAE0"
+        },
+        {
+          "name": "P1 Start with 50 lives - 1P game",
+          "code": "RFTT-C6YW\n9VTT-DGNY\nKFTT-CAE0"
+        },
+        {
+          "name": "P1 Start with 75 lives - 1P game",
+          "code": "RFTT-C6YW\n9VTT-DGNY\nRVTT-CAE0"
+        },
+        {
+          "name": "P2 Donatello's special attack uses no health",
+          "code": "BMYT-CA28"
+        },
+        {
+          "name": "P2 Infinite Health",
+          "code": "ATDT-EA4W"
+        },
+        {
+          "name": "P2 Leonardo's special attack uses no health",
+          "code": "BXYA-CA9R"
+        },
+        {
+          "name": "P2 Raphael's special attack uses no health",
+          "code": "BMYT-CA3Y"
+        },
+        {
+          "name": "Player 1 starts with 1 life instead of 3",
+          "code": "RFWA-C6VA\n9VWA-DGKC\nABWA-CABE"
+        },
+        {
+          "name": "Player 1 starts with 10 lives",
+          "code": "RFWA-C6VA\n9VWA-DGKC\nBFWA-CABE"
+        },
+        {
+          "name": "Player 1 starts with 100 lives",
+          "code": "RFWA-C6VA\n9VWA-DGKC\nXFWA-CABE"
+        },
+        {
+          "name": "Player 1 starts with 25 lives",
+          "code": "RFWA-C6VA\n9VWA-DGKC\nEVWA-CABE"
+        },
+        {
+          "name": "Player 1 starts with 50 lives",
+          "code": "RFWA-C6VA\n9VWA-DGKC\nKFWA-CABE"
+        },
+        {
+          "name": "Player 1 starts with 75 lives",
+          "code": "RFWA-C6VA\n9VWA-DGKC\nRVWA-CABE"
+        },
+        {
+          "name": "Player 2 starts with 1 life instead of 3",
+          "code": "RFWA-C6VL\n9VWA-DGKN\nABWA-CABR"
+        },
+        {
+          "name": "Player 2 starts with 10 lives",
+          "code": "RFWA-C6VL\n9VWA-DGKN\nBFWA-CABR"
+        },
+        {
+          "name": "Player 2 starts with 100 lives",
+          "code": "RFWA-C6VL\n9VWA-DGKN\nXFWA-CABR"
+        },
+        {
+          "name": "Player 2 starts with 25 lives",
+          "code": "RFWA-C6VL\n9VWA-DGKN\nEVWA-CABR"
+        },
+        {
+          "name": "Player 2 starts with 50 lives",
+          "code": "RFWA-C6VL\n9VWA-DGKN\nKFWA-CABR"
+        },
+        {
+          "name": "Player 2 starts with 75 lives",
+          "code": "RFWA-C6VL\n9VWA-DGKN\nRVWA-CABR"
+        },
+        {
+          "name": "Raph's flying kick is 10x stronger",
+          "code": "FDGT-AABC"
+        },
+        {
+          "name": "Raph's flying kick is 3x stronger",
+          "code": "BXGT-AABC"
+        },
+        {
+          "name": "Raphael starts with more Health (as much as Don, but still less than Leo and Mike)",
+          "code": "JDCT-CAC4\nJDET-CAGT"
+        },
+        {
+          "name": "Spin attack pickup (Super Pizza) lasts 3x longer (only for Leo)",
+          "code": "KBNT-EAFW"
+        },
+        {
+          "name": "Spin attack pickup (Super Pizza) lasts 3x longer (only for Raph)",
+          "code": "KBPA-EAD8"
+        },
+        {
+          "name": "Start With ?? Lives Mod (Alternate)",
+          "code": "DBTT-DAE0"
+        },
+        {
+          "name": "Untouchable",
+          "code": "ADST-CPEG"
+        },
+        {
+          "name": "Untouchable",
+          "code": "R1TT-C6T2"
+        },
+        {
+          "name": "You Can Highlight Two Players",
+          "code": "RVHT-C9PN"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95016-00"
+      ],
+      "crc32": [
+        "966d5286"
+      ],
+      "game_genie": [
+        {
+          "name": "All Turtles Will Use Katanas",
+          "code": "9XCT-DGEL\nADCT-CAEN\n99CT-CAER\nH1CT-CBYT\nRHCT-C6YW"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95016-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Be Invulnerable P1 (Can't Move)",
+          "code": "FFC403:001B"
+        },
+        {
+          "name": "Enemies Can't Touch P1",
+          "code": "FFC467:0045"
+        },
+        {
+          "name": "Ghost P1 (Visually)",
+          "code": "FFC465:0045"
+        },
+        {
+          "name": "Ghost P2 (Visually)",
+          "code": "FFC5E5:0045"
+        },
+        {
+          "name": "Hyper P1",
+          "code": "FFC455:0000"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FFC059:0077"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FFC039:0009"
+        },
+        {
+          "name": "P1 Score Always 0",
+          "code": "FFC034:00\nFFC035:00"
+        },
+        {
+          "name": "P2 Score Always 0",
+          "code": "FFC037:00\nFFC038:00"
+        },
+        {
+          "name": "Ride A Glitched Surfboard P1",
+          "code": "FFC20B:0002"
+        },
+        {
+          "name": "Stage Select - Stage 1",
+          "code": "FFC025:00"
+        },
+        {
+          "name": "Stage Select - Stage 10",
+          "code": "FFC025:09"
+        },
+        {
+          "name": "Stage Select - Stage 11",
+          "code": "FFC025:0A"
+        },
+        {
+          "name": "Stage Select - Stage 12",
+          "code": "FFC025:0B"
+        },
+        {
+          "name": "Stage Select - Stage 13",
+          "code": "FFC025:0C"
+        },
+        {
+          "name": "Stage Select - Stage 2",
+          "code": "FFC025:01"
+        },
+        {
+          "name": "Stage Select - Stage 3",
+          "code": "FFC025:02"
+        },
+        {
+          "name": "Stage Select - Stage 4",
+          "code": "FFC025:03"
+        },
+        {
+          "name": "Stage Select - Stage 5",
+          "code": "FFC025:04"
+        },
+        {
+          "name": "Stage Select - Stage 6",
+          "code": "FFC025:05"
+        },
+        {
+          "name": "Stage Select - Stage 7",
+          "code": "FFC025:06"
+        },
+        {
+          "name": "Stage Select - Stage 8",
+          "code": "FFC025:07"
+        },
+        {
+          "name": "Stage Select - Stage 9",
+          "code": "FFC025:08"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95016-00"
+      ],
+      "crc32": [
+        "679c41de"
+      ],
+      "action_replay": [
+        {
+          "name": "Enemies Can't Touch P2",
+          "code": "FFC5E7:0045"
+        },
+        {
+          "name": "Hyper P2",
+          "code": "FFC5D5:0000"
+        },
+        {
+          "name": "Infinite Health P2",
+          "code": "FFC05B:0077"
+        },
+        {
+          "name": "Infinite Lives P2",
+          "code": "FFC03B:0009"
+        },
+        {
+          "name": "No Health Bosses",
+          "code": "FFC759:0000"
+        }
+      ]
+    }
+  ]
+}

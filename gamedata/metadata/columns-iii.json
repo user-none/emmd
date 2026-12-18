@@ -1,0 +1,194 @@
+{
+  "title": "Columns III",
+  "category": "Games",
+  "developer": "Sega CS1",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 5,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.4529
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-23056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-23056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "VIC Tokai"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "dc678f6d",
+          "md5": "441b7e9c9811e22458660eb73975569c",
+          "sha1": "8e52a5d0adbff3b2a15f32e9299b4ffdf35f5541",
+          "sha256": "59cdcb1f0b59825cebaf22f947d7a5165f493246b064697db903be7185dfae67",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Columns III (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Columns has always been fun. But now that you can add Team Player to Columns III it's a party! With multiple playing modes, you can go one-on-one with a friend, mix it up in a three-player simultaneous free-for-all, take on two players yourself, or for a real frenzy, go all out in four-player simultaneous or five-player simultaneous modes. Of course, if you wish, you can still play against the machine."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004801-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "コラムスIII 対決！コラムスワールド"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Columns III: Taiketsu! Columns World"
+        },
+        {
+          "region": "kr",
+          "language": "ja-Latn",
+          "title": "Columns III: Taiketsu! Columns World"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4108"
+        },
+        {
+          "region": "kr",
+          "number": "GM93046JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "kr",
+          "name": "Samsung"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-10-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "cd07462f",
+          "md5": "eeb557cd38ad00d6b4df48585098269a",
+          "sha1": "2e850c2b737098b9926ac0fc9b8b2116fc5aa48a",
+          "sha256": "0fb811832498ac812734a9a6ff6f5038ea655c74db157323414f7bcca85465ad",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Columns III - Taiketsu! Columns World (Japan, Korea) (Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "消せったら消せ！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Clear them, I said clear them!!"
+        }
+      ]
+    }
+  ]
+}

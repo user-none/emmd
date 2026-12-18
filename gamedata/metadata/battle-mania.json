@@ -1,0 +1,136 @@
+{
+  "title": "Battle Mania",
+  "category": "Games",
+  "developer": "VIC Tokai",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.1151
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-23013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バトルマニア"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-23013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "VIC Tokai"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-03-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a76c4a29",
+          "md5": "2857b7730fb7dbc5f7c1ec1a4ba1b0ee",
+          "sha1": "9886dd39cfd8fe505860fc4d0119aacec7484a4e",
+          "sha256": "246e0a8da5d00e054af3fdeca8d54ca713163f9d29bb935336199182a6fe3b51",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Battle Mania (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ガード下からインド洋まで\n正義の味方は花盛り！\n\n危険な仕事を金で請負い、解決する。超Ａ級トラブルシューターの、時に非・合・法…なシューティング。超銃撃少女隊〝バトルマニア〟のマニアとマリアがペアになって撃ちまくり、ド快感ＢＧＭにのってブッ飛ばす美少女シューティング・ギャグ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "From under the railway overpass to the Indian Ocean, champions of justice are in full bloom!\n\nTaking on dangerous jobs for money and getting them done. The sometimes il-le-gal... shooting of super A-class troubleshooters. Mania and Maria of the super gunfighting girl squad \"Battle Mania\" pair up to shoot everything in sight, a pretty-girl shooting gag that blasts away to an ultra-thrilling BGM!!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id_use": "none",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1991-05-28",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "bf0a017f",
+          "md5": "4ed295fa55e62ded8333981ccb7a31a6",
+          "sha1": "5d707ba8dbbfa8ad7a6ec20735e41b2b84941efe",
+          "sha256": "864ae3983cbe9edf83203b1c6ec9b105691c60e0c3e4fc4905c16ce3192be315",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Battle Mania (Japan) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

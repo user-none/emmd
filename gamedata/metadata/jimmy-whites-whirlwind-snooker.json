@@ -1,0 +1,115 @@
+{
+  "title": "Jimmy White's Whirlwind Snooker",
+  "category": "Games",
+  "developer": "Archer MacLean",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Sega Mouse"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70206-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70206-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "0aef5b1f",
+          "md5": "7643bf8341cd0b447da1f5b9284741f7",
+          "sha1": "040c810ccbe6310d369aa147471213d898ec2ad5",
+          "sha256": "5adc2e87910d059b0b317ef693d4ef950d1db3738cea6db9e39d5d9c4b8dfeed",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jimmy White's Whirlwind Snooker (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "For the first time on any console: a fully interactive virtual snooker table. View the action from almost any angle and distance through stunning televisual presentation. Any shot that can be played in the real thing can be played here - and then some! The full rules of snooker are incorporated along with a range of skilled opponents, including a simulation of Jimmy White himself! There's never been anything like it for Mega Drive. Play it to believe it.\n\n- Compatible with the Sega Mouse\n- Over 164 million possible outcomes from any shot.\n- Rotate and zoom in on any ball\n- Use swerve and spin - but chalk that cue!\n- Infinite table settings - every pack is unique\n- Includes match, practice, trick shot and demo modes\n- 4 skill levels\n- Digitised sound effects and applause\n- Table not included"
+        }
+      ]
+    }
+  ]
+}

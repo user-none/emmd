@@ -1,0 +1,184 @@
+{
+  "title": "The Death and Return of Superman",
+  "category": "Games",
+  "developer": "Blizzard Entertainment",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 49
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15186-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-15186"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "982242d3",
+          "md5": "960a409245913c8adf10c4b3ed23ab04",
+          "sha1": "3534d17801bd5756b10a7f8d7d95f3a8d9b74844",
+          "sha256": "7f7687582a5b30c24bb3b4c5ba779c55047cf7d2c33e76d10e31dfa2d0005734",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Death and Return of Superman, The (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "- Brace yourself for a hard-hitting fight to the finish that lets you relive the classic DC comic book series!\n- As Superman, fight for your life against mighty Doomsday, the vile distributor of death and destruction!\n- Then, control the destiny of the four Supermen - each claiming to be the one true Superman!\n- Explode through 10 levels of super-powered battles and fly at furious speeds - until only the real Superman is left standing!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15186-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-81466-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "cfc440e8",
+          "md5": "d14f262f3d9d46df0ed1d9f2bb6c3442",
+          "sha1": "bc23b7c2fc720371a8b7caed1acb3f457315e0a6",
+          "sha256": "2b0d1abb7f841dd4830835bb7e446dca9dc8fcdf3da7206d320d64e2a018d565",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Death and Return of Superman, The (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

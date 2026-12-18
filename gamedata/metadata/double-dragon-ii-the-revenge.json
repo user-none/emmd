@@ -1,0 +1,138 @@
+{
+  "title": "Double Dragon II: The Revenge",
+  "category": "Games",
+  "developer": "Quest",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.0867
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-74023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ダブルドラゴンII ザ・リベンジ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-74023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "PALSOFT"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-12-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a8bfdbd6",
+          "md5": "57169954f90bfef473f4952b9633e57a",
+          "sha1": "68dc151ada307ed0ed34f98873e0be5f65f1b573",
+          "sha256": "6967d219ac0d68f93c2522781537781ae3175e87cb4886196a1569e993592dae",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Double Dragon II - The Revenge (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "うなる双截拳奥義！２人同時プレイ可能！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The roaring secret arts of Sosetsuken! 2-player simultaneous play!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-74023-00",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-10-18",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "e11f8543",
+          "md5": "97290f63b8c41c59813561679dadeb8a",
+          "sha1": "2e9c5ef4db0c0c233eaf38f9b9e77bce49a5544d",
+          "sha256": "e0b041575221aa08822cee573c987a89c1917188238dff9a52d2a7c06a14e319",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Double Dragon II - The Revenge (Japan) (En) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

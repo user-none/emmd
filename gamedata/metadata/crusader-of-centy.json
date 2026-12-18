@@ -1,0 +1,628 @@
+{
+  "title": "Crusader of Centy",
+  "category": "Games",
+  "developer": "Nextech",
+  "genres": [
+    "Action",
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 98
+        },
+        {
+          "score": 92
+        },
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0859
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-144026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-144026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Atlus Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "41858f6f",
+          "md5": "4ead1c30202dbc10ad3e327f69770570",
+          "sha1": "bf2e8d122f4670865bedbc305ef991ee5f52d647",
+          "sha256": "70846fff7a4da8cd8b280b60e7d9c5009c73e968d8cd63a70b630a24705185f5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Crusader of Centy (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Battle Evil From the Dawn of Time\n\nLong ago, before man walked the Earth, there existed foul creatures that survived in the shadows and darkness that permeated the Earth's surface. Eventually, light shot down from the heavens and the creatures who had lived in the darkness for thousands of years were unable to survive. Some managed to find refuge from the light in deep dark caverns extending towards the center of the Earth. There they multiplied, evolved and waited for the day they could return to the Earth's surface and rule once again...\n\nYour name is Corona and it is your fourteenth birthday, by the law of the King you must go out and fight the invading creatures! But using brawn will not be enough. As you search the land for truth, your destiny as a hero begins to unfold. Animal allies will give you new powers and strength. Outwit sorcerers, travel through time and gain valuable knowledge to change the delicate balance of Earth's fate...\n\n- Enormous game with over 40 hours of enchanting game play!\n- Dozens of major and minor characters to interact with!\n- Multiple mind-boggling challenges in every level!\n- Discover the secret combinations of your powerful animal allies!\n- Save all your progress with the battery back-up RAM!\n- Gain new power-ups to increase the potency of your magic sword!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-005536-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "新創世記ラグナセンティ"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shin Souseiki Ragnacenty"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5536"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-06-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "6a3f5ae2",
+          "md5": "d7b8e2b170dcf2bada5a6133973f2daa",
+          "sha1": "e0df9f3cb64beb3ea921653eccdd45aca6abc0aa",
+          "sha256": "c449b5eac9aa5b3b98f54ade997eb5213a26952537b77a3d84b5378ff1c7551a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shin Souseiki Ragnacenty (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "剣をかかげ、運命に立ち向かえ!\n衝撃のMEGAロープレPROJECT第1弾!\n\nモンスターが人間の領域に侵攻しはじめた時代―――一人の少年が14歳の誕生日を迎えた。はじめて剣をもつ喜び、不安…。その思いを胸に、少年は勇者への一歩をふみだした。これから、大いなる運命に導かれることも知らずに…―――。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Raise your sword and face your destiny!\nThe stunning first title of the MEGA RPG PROJECT!\n\nIn an age when monsters had begun to invade the realm of humans - a boy reached his 14th birthday. The joy and the anxiety of holding a sword for the first time... With those feelings in his heart, the boy took his first step toward becoming a hero. Not yet knowing that he would be guided by a great destiny... -"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-005536-01",
+      "regions": [
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "kr",
+          "language": "ko-Latn",
+          "title": "Shin Changsegi: Ragnacenty"
+        },
+        {
+          "region": "kr",
+          "language": "ja-Latn",
+          "title": "Shin Souseiki Ragnacenty"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "kr",
+          "number": "GM94024JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "kr",
+          "name": "Atlus"
+        }
+      ],
+      "languages": [
+        "ko"
+      ],
+      "release_dates": [
+        {
+          "region": "kr",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "77b5b10b",
+          "md5": "3314e363260d38cb1e4303e0bea84aba",
+          "sha1": "40265aae1b43f004434194038d32ca6b4841707d",
+          "sha256": "5f721539a5c417e9c95cf563f5221d10b76a22cf1599cb191c69a3ebe5a75940",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shin Changsegi - Ragnacenty (Korea)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-32023-01",
+      "id_use": "reused",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shin Souseiki Ragnacenty"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "43797455",
+          "md5": "64650a44360d558a710fb05813885174",
+          "sha1": "963f13f74d648c573ced103b2803d15d0a2742e8",
+          "sha256": "85bb72b9d0d6321d98b9668b1debdcf692050263a708fe45d7a9701c19bc62ca",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shin Souseiki Ragnacenty (Japan) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-01182-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Soleil"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1182-05"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "de",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "fr",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "es",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "a30ebdb1",
+          "md5": "49e6bf1adf3dd64dbd984250f340cfee",
+          "sha1": "110a61671b83fe17fba768ab85b535ca1cc6d7ea",
+          "sha256": "68f738232cf01df97237c71e9a079caac24337379c688718727f30978bf68589",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Soleil (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "de",
+          "text": "Ein fantastisches Abenteuerspiel exklusiv für den Europäischen Markt. Ein kleiner Junge begegnet auf einem Jahrmarkt einem Wahrsager, der ihn verzaubert. Nun kann der Junge nicht mehr mit Menschen sprechen, doch er versteht und spricht die Sprache der Tiere. Hier beginnt ein aufregendes Abenteuer, das Sie als den Helden der Geschichte durch die ganze Welt führt. Lernen Sie, wachsen Sie, und ergründen Sie das Geheimnis der Monster, die in dieser Welt leben, obwohl sie nicht hierhergehören.\n\n- Komplett in Deutsch.\n- Über 80 Stunden Spielspaß\n- Speicherbare Spielstände."
+        },
+        {
+          "region": "eu",
+          "language": "en",
+          "translated_from": "de",
+          "text": "A fantastic adventure game exclusive to the European market. At a fair, a little boy meets a fortune teller who puts a spell on him. Now the boy can no longer talk to people, but he understands and speaks the language of the animals. Here begins an exciting adventure that takes you, as the hero of the story, through the whole world. Learn, grow, and uncover the secret of the monsters that live in this world although they do not belong here.\n\n- Completely in German.\n- Over 80 hours of gaming fun\n- Saveable game progress."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-01182-00",
+      "regions": [
+        "de"
+      ],
+      "titles": [
+        {
+          "region": "de",
+          "language": "en",
+          "title": "Soleil"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "de",
+          "number": "1182-18"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "de",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "de",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "332b9ecd",
+          "md5": "c61bf2d959a4f6614554aa85945cb94c",
+          "sha1": "65c8b7ab94b05812d009b4bebda3c49891a6bfbe",
+          "sha256": "1197ac7422a59c14113e46da075971a305092e11e49fc61a90e37bb73d029c8b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Soleil (Germany)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-01182-00",
+      "regions": [
+        "fr"
+      ],
+      "titles": [
+        {
+          "region": "fr",
+          "language": "en",
+          "title": "Soleil"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "fr",
+          "number": "1182-09"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "fr",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "fr"
+      ],
+      "release_dates": [
+        {
+          "region": "fr",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "08dc1ead",
+          "md5": "3e52fb2e8fc33f3a7d4942d3ff718465",
+          "sha1": "7890074018f165eeb1281d81039fb07ccde7d197",
+          "sha256": "5a276d126715b6a1745a7d53da77cf52d0ff6f25b8febc34e2563b6d2b3430e3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Soleil (France)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-01182-00",
+      "regions": [
+        "es"
+      ],
+      "titles": [
+        {
+          "region": "es",
+          "language": "en",
+          "title": "Soleil"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "es",
+          "number": "1182-06"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "es",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "es",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9ed4c323",
+          "md5": "6cbbb5d870ca386075a96bc727068ec2",
+          "sha1": "95ae529cecb7dbca281df25c3c4e7cb8f48d936c",
+          "sha256": "640cb88888919fb5674731d44ce9591432201aee508568c44e3f09d41b2b57d3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Soleil (Spain)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

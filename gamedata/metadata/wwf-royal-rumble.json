@@ -1,0 +1,205 @@
+{
+  "title": "WWF Royal Rumble",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0454
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08119600",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＷＷＦロイヤルランブル"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81196"
+        },
+        {
+          "region": "jp",
+          "number": "T-81043"
+        },
+        {
+          "region": "eu",
+          "number": "T-81196-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-11"
+        },
+        {
+          "region": "jp",
+          "date": "1994-03-25"
+        },
+        {
+          "region": "eu",
+          "date": "1993-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b69dc53e",
+          "md5": "8d83131da5dfe5a1e83e4390e7777064",
+          "sha1": "34e85015b8681ce15ad4777a60c81297ccf718b1",
+          "sha256": "fa8d80b0646fe463bea669c14590ddbfe0a55142ae924098503185b864cc66a4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "WWF Royal Rumble (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "All-New 16-Meg Mayhem!!\n\nIn the ring...out of the ring...out of control! Atomic-drop, headbutt, piledrive and dropkick your way through the most grueling test of wrestling skills ever devised!!\n\n- Royal Rumble: 6-in-the-ring at once!\n- \"No-Holds-Barred Brawl\" with no ref... and no rules!!\n- Choke-holds, eye-gouges and back-breaking chair-slams!!\n- More superstars than ever before - each with his own trademark moves!!\n- Tournament Mania: win the championship belt!\n\nYou may be ready to wrestle... but are you ready to rumble?!!"
+        }
+      ]
+    }
+  ]
+}

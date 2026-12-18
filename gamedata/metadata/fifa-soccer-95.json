@@ -1,0 +1,232 @@
+{
+  "title": "FIFA Soccer 95",
+  "category": "Games",
+  "developer": "Extended Play Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play",
+    "Mega Net 2"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50916-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "738401"
+        },
+        {
+          "region": "eu",
+          "number": "E292SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-10"
+        },
+        {
+          "region": "eu",
+          "date": "1994-11-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b389d036",
+          "md5": "26ac4f884df64349dcf46344db85812b",
+          "sha1": "586f9d0f218cf6bb3388a8610b44b6ebb9538fb5",
+          "sha256": "3a2c8a1485c07c9f876f69d7b51c253b4983665041c9ea64b526759c0b3bebed",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "FIFA Soccer 95 (USA, Europe) (En,Fr,De,Es)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Sound the Air Raid Sirens\n\nIt's an aerial assault - diving headers, bicycle kicks and powerful volleys in front of the net. Enough to make a goalie duck and cover. Faster gameplay and a new design that takes the action off the ground and puts it up in the air. From pinpoint give-and-go passes to calling set plays just outside the box. You've got total control, now you just need to get the ball past the keep.\n\nFeatures\n- Lightning fast gameplay - faster dribbling, faster passing and faster shots than in '94.\n- New player controls - pinpoint passing accuracy, improved shot control, even blazing give-and-gos make FIFA '95 a whole new game.\n- New player artwork and animations - volleys, half volleys and new player artwork make FIFA more lifelike than ever.\n- More aggressive computer opponents - goalies attack breaking forwards to cut off angles. Defenders play tight \"heads-up\" D.\n- Full season league mode - multi game injuries, yellow and red card suspensions and full player stat compilation.\n- Customizable victory celebrations - you're in the crowd with a drum, siren or just wail with a GOOOOALLLLL!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50916-01",
+      "regions": [
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "kr",
+          "number": "GM95003JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "kr",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "kr",
+          "date": "1994"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "012591f9",
+          "md5": "698a2fcf165e8c9bc5166aecf23771d2",
+          "sha1": "ad1202a2e4166f8266d5633b8c5beb59c6cbd005",
+          "sha256": "b6b1f9666adcccbefeb4bd67dbbbc666b96f4aee566bc459ce11b210f30950fe",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "FIFA Soccer 95 (Korea) (En,Fr,De,Es)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "kr",
+          "language": "ko",
+          "text": "경보를 울려라!\n\n그것은 스포츠라기보다는 차라리 폭격이었다 - 다이빙 헤딩 슛, 바이시클 킥, 그리고 골문 앞에서 무섭게 펼쳐지는 발리. 그것은 골키퍼의 넋을 빼앗기에 더 없이 훌륭한 기술들이다. 더욱 빨라진 게임 플레이와 새로운 디자인은 땅에서 뿐만 아니라 공중에서도 펼쳐지는 박력 만점의 축구경기를 만들어 내고 있다. 수비수들을 제치고 공을 주고 받으면서 전진하는 고 난이도의 패스 기술에서부터 셋 플레이화면을 불러들여 작전을 지휘하는 것까지 모든 것이 가능하다. 게임의 모든 것은 마음대로 조종할 수 있는 당신에게 이제 두려울 것이 없다!\n\n새로운 모습\n- 번개처럼 빠르게 펼쳐지는 게임플레이 - FIFA 축구 '94에 비해 더 빨라진 드리블과 더 빨라진 패스 그리고 더 빨라진 슛!\n- 새로운 플레이어 컨트롤 - 정확한 패스능력과 더욱 향상된 슛 컨트롤등이 축구게임의 새로운 지표를 제시하고 있다.\n- 새로운 애니메이션 - 발리와 새로운 플레이어의 모습이 피파 축구를 더더욱 현실적으로 만들고 있다.\n- 더욱 똑똑해진 컴퓨터 - 인공지능을 방불케하는 컴퓨터의 조종 능력의 향상으로 인해 게임의 모든 내용이 흥미롭고 참신하다.\n- 풀 시즌 리그 모드 - 멀티게임, 부상, 레드카드, 플레이어의 성적화면 등 현실과 가장 부합되게 제작된 시스템.\n- 현실적인 사운드 - 조금만 볼륨을 높여도 진짜 실황중인 경기인지 게임인지 분간이 가지 않게 만드는 수천만 관중의 환호성."
+        },
+        {
+          "region": "kr",
+          "language": "en",
+          "translated_from": "ko",
+          "text": "Sound the Alarm!\n\nIt was less a sport than a bombardment - diving headers, bicycle kicks, and volleys unleashed ferociously in front of the goal. These are skills perfectly suited to stealing a goalkeeper's soul. Faster gameplay and a new design create a soccer match full of power that unfolds not only on the ground but in the air as well. Everything is possible, from high-difficulty passing skills that advance the ball while beating defenders and exchanging passes, to calling up the set play screen to direct your tactics. Now there is nothing to fear for you, who can control everything in the game at will!\n\nNew Look\n- Gameplay that unfolds as fast as lightning - faster dribbling, faster passing and faster shots compared to FIFA Soccer '94!\n- New player controls - accurate passing and further improved shot control set a new standard for soccer games.\n- New animations - volleys and new player appearances make FIFA Soccer even more realistic.\n- A smarter computer - improved computer control that rivals artificial intelligence makes everything in the game interesting and fresh.\n- Full season league mode - a system built to match reality as closely as possible, with multi-game play, injuries, red cards and player stat screens.\n- Realistic sound - the cheers of tens of millions of fans that, with the volume turned up just a little, make it impossible to tell whether it is a live match or a game."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+{
+  "title": "Zombies Ate My Neighbors",
+  "category": "Games",
+  "developer": "LucasArts Entertainment",
+  "genres": [
+    "Horror",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95086-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Zombies"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-95056-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "179a1aa2",
+          "md5": "f34c4d65295980bbf7c1c0dde433b154",
+          "sha1": "f0b447196d648b282050a52bdfdd9bf0d8f3d57e",
+          "sha256": "d2d25b6102c9766248e37eab852107d15ac7c87e3325470130e7fe626ee8046f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zombies (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95086-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-95056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2bf3626f",
+          "md5": "de13c6ca3789b58f19df059f2d1a8425",
+          "sha1": "57090434ee3ffb060b33a1dcce91d1108bf60c47",
+          "sha256": "b575e4e13d04c20e2be5aeeceb189f51a7a913ddb02d7b8f14d89c4ba2850845",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zombies Ate My Neighbors (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The neighbors are just dying to meet you!\n\nHey, where's that scary music coming from? Yikes! It's Zombies Ate My Neighbors where you appear in every demented horror flick ever to make you hurl ju-jubes.\n\nWhat? are two wholesome teenage stars doing in a 16-bit game like this?! Trying to save the nice neighbors, cheerleaders and babies from a fate worse than polyester!\n\nWho? could put this slice of suburbia in such goose-pimply hysteria? Zombies, relentless Chainsaw Maniacs, Mummies, Evil Dolls that just won't die, Lizard Men, Blobs, Vampires, Giant Ants, Martians and more.\n\nWill? these crazy kids survive the night? You can fend off the freaks with a virtual candy counter of weapons like uzi squirt guns, exploding soda pop, bazookas, weed wackers and ancient artifacts. Also grab power ups-o-rama like secret potions and bobo clown decoys. Use your victim radar viewer. Does this game ever end?!\n\nWhere? else will they turn up? Find your way through 55 horror-filled levels like a grocery store gone bad, a shopping mall awry, a mysterious island and your own back yard. Don't miss \"Weird Kids on the Block\", \"Mars Needs Cheerleaders\" and \"Dances With Werewolves\".\n\nPlay! Zombies Ate My Neighbors. But don't be surprised if your friends are missing when you hear the sound of the chainsaw hissing!"
+        }
+      ]
+    },
+    {
+      "label": "Limited Run Games",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-95086-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "barcodes": [
+        "8 19976 02640 8"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "583db890",
+          "md5": "42d4c6bb067580665154c81222c23fcb",
+          "sha1": "62bc26db0df31eab4938aa86162be2c55aeb6970",
+          "sha256": "7df03c3258b81c86c01f1870ecd22cf1d00c9afa3545b345c8e5b2250450bec7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zombies Ate My Neighbors (USA) (Limited Run Games)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

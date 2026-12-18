@@ -1,0 +1,108 @@
+{
+  "title": "Dino Dini's Soccer",
+  "category": "Games",
+  "developer": "Dini and Dini Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 62
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70276-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70276-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4608f53a",
+          "md5": "6a492e2983b2bc306eec905411ee24a8",
+          "sha1": "49d4a654dd2f393e43a363ed171e73cd4c8ff4f4",
+          "sha256": "2d6a57dc385f9d34c02b91f96c4b2d3732acbff87609d8de7aa2f639daee211c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dino Dini's Soccer (Europe) (En,Fr,De)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Dino Dini Scores Another Goal!!\n\nFrom the creator of Kick Off - the best-selling series of football games - comes Dino Dini's Soccer, a game so packed full of features and advanced gameplay, you'll still be at it when France kick off the next World Cup!\n\n- Compatible with Sega's 4-player adaptor for play with up to 24 friends\n- Icon-driven menu system\n- 3 different pitch views\n- Choice of arcade, league, friendly or World Cup modes"
+        }
+      ]
+    }
+  ]
+}

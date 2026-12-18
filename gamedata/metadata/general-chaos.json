@@ -1,0 +1,218 @@
+{
+  "title": "General Chaos",
+  "category": "Games",
+  "developer": "Game Refuge",
+  "genres": [
+    "Action",
+    "Strategy"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.7037
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50626-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "714301"
+        },
+        {
+          "region": "eu",
+          "number": "E248SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-08"
+        },
+        {
+          "region": "eu",
+          "date": "1993-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f1ecc4df",
+          "md5": "955622a63dc3b06c13823fb352f50912",
+          "sha1": "aea1dfa67b0e583a3d367a67499948998cb92f56",
+          "sha256": "a603a321352d808867f2959aaa92a0ac94a4ae811c7fa4ea64b1865d203b906d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "General Chaos (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Colossal Destruction and Mayhem\n\nCommand the armies of General Chaos against General Havoc's troops in this multi-player action game of brute strength and awesome firepower.\n\n- 1-4 player head-to-head and cooperative play\n- Over 50 different battlefields\n- 4 squads to choose from: the Assault Team, the Commandos, the Demolition Squad and the Brute Force Troop\n- Brutal hand-to-hand combat\n- 5 unique weapon types: flame throwers, machine guns, bazookas, grenades, and dynamite"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106253-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "大混戦"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "General Chaos Daikonsen"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20025"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-01-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "05cc7369",
+          "md5": "9ff0afe64a5765a1e2bc1f40bcd2e554",
+          "sha1": "9f205fc916df523ec84e0defbd0f1400a495cf8a",
+          "sha256": "b875b4b90b95d38638e9fb1265efcd62caf3286d49ba8667cddeaf3c1b5983e6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "General Chaos Daikonsen (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "兄弟喧嘩は、戦争ドカーンでケリつける!\n\nクレイジーな司令官はキミだ!一度、火がつくと敵を倒すまで、止まらない。一度、はじまると全滅するまで、止まらない。抱腹絶倒、空前絶後の兄弟バトル!……このテンションに、キミは耐えられるか!!\n\n息を呑め!目を見張れ!舌を巻け!\n\n- 行く手を阻む山あり、水あり……さまざまな地形と障害物が待ってるぞ!\n- なんと!!接近戦では、パンチやキックも使えるぞ!\n- 部隊は4つ。戦争オタクな“ならず者”たちをうまく使って、敵部隊を全滅させよう!\n- 武器もいろいろ。その臨場感と破壊力に、キミも戦争オタクに?"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Brothers' quarrels get settled with a big KA-BOOM of war!\n\nYou are the crazy commander! Once the fire is lit, it won't stop until the enemy is defeated. Once it starts, it won't stop until they are wiped out. A side-splitting, unprecedented brothers' battle! ......Can you withstand this tension!!\n\nHold your breath! Open your eyes wide! Be amazed!\n\n- Mountains and water stand in your way...... All kinds of terrain and obstacles are waiting for you!\n- Incredible!! In close combat you can even use punches and kicks!\n- There are 4 squads. Make good use of your war-otaku \"outlaws\" and wipe out the enemy squad!\n- There are all kinds of weapons, too. With their realism and destructive power, will you become a war otaku too?"
+        }
+      ]
+    }
+  ]
+}

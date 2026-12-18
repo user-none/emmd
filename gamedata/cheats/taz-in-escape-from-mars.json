@@ -1,0 +1,142 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enable Debug Menu",
+          "code": "EVCA-AN20"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "AKLB-RA70"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AKLB-RA64"
+        },
+        {
+          "name": "Invincibility",
+          "code": "9XMV-SCG4\nAMMV-RAG6\nHSMV-R308"
+        },
+        {
+          "name": "Jump higher.",
+          "code": "KBZV-RAGE"
+        },
+        {
+          "name": "Jump much higher.",
+          "code": "FKZV-RAGE"
+        },
+        {
+          "name": "Keep power-ups after you die",
+          "code": "AMLB-RA4W"
+        },
+        {
+          "name": "Moon jump.",
+          "code": "CVZV-RAGE"
+        },
+        {
+          "name": "Start level with flame power-up",
+          "code": "AMLB-SJ7C"
+        },
+        {
+          "name": "Start level with rock power-up",
+          "code": "A5LB-SJ7C"
+        },
+        {
+          "name": "Start with 1 continue",
+          "code": "AFLB-RACA"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "ABLB-RABY"
+        },
+        {
+          "name": "Start with 2 continues",
+          "code": "AKLB-RACA"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "AFLB-RABY"
+        },
+        {
+          "name": "Start with 4 continues",
+          "code": "AVLB-RACA"
+        },
+        {
+          "name": "Start with 5 continues",
+          "code": "AZLB-RACA"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "AVLB-RABY"
+        },
+        {
+          "name": "Start with 7 continues",
+          "code": "A7LB-RACA"
+        },
+        {
+          "name": "Start with 7 lives",
+          "code": "A3LB-RABY"
+        },
+        {
+          "name": "Start with 9 continues",
+          "code": "BFLB-RACA"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BBLB-RABY"
+        },
+        {
+          "name": "Start with no continues",
+          "code": "ABLB-RACA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FFCCAC:0017"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFD04F:0009"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Infinite Continues",
+          "code": "FFD04B:0009"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "62009f8c"
+      ],
+      "game_genie": [
+        {
+          "name": "Jump Up Impossible Ledges",
+          "code": "R5BV-4A6R"
+        },
+        {
+          "name": "No one loses any energy-Including enemies",
+          "code": "ALJB-4A9R"
+        },
+        {
+          "name": "Remove Enemies",
+          "code": "FMZV-4A6N"
+        },
+        {
+          "name": "Walk across openings without falling (\"Walk on Air\")",
+          "code": "RGNV-46Y4"
+        },
+        {
+          "name": "Walk Thru Walls",
+          "code": "ADLB-4A6A"
+        }
+      ]
+    }
+  ]
+}

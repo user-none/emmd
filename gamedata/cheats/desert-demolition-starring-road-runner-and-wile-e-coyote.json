@@ -1,0 +1,85 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1062-00"
+      ],
+      "game_genie": [
+        {
+          "name": "ACME Flags Are Worth 2 Points (Instead of Only 1)",
+          "code": "HBWA-PJ0Y"
+        },
+        {
+          "name": "ACME Flags Are Worth 5 Points (Instead of Only 1)",
+          "code": "HBWA-PY0Y"
+        },
+        {
+          "name": "Clock Counts Down Faster",
+          "code": "EACT-NAEL"
+        },
+        {
+          "name": "Clock Counts Down Much Slower (Clock May Look Weird)",
+          "code": "S6CT-NAEL\nFJCT-NAE0"
+        },
+        {
+          "name": "Clock Counts Down Slower",
+          "code": "S6CT-NAEL"
+        },
+        {
+          "name": "Coyote walks much faster (much easier to catch the Roadrunner)",
+          "code": "BC5A-LAH4"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "ATEA-LA86"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AW4A-LA2R"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "C44A-LA2N"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AX9T-LA9A"
+        },
+        {
+          "name": "Infinite Turbo",
+          "code": "AWTT-LA76"
+        },
+        {
+          "name": "Keep Acme Points After The Death",
+          "code": "AXNT-JA7G"
+        },
+        {
+          "name": "Keep Turbo After The Death",
+          "code": "AX9T-LA76"
+        },
+        {
+          "name": "Press A on Title Screen for Debug Menu",
+          "code": "REKA-L6Z2"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lightning Bolt Speed Items",
+          "code": "FF0019:0001"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF0017:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFBD83:0021"
+        },
+        {
+          "name": "Press A on Title Screen for Debug Menu",
+          "code": "FFF7F7:0006"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Cannot Be Tackled",
+          "code": "HD0T-GTA0\nA10T-GVA2\nGD0T-HST4\nAM0T-GA26"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Bypass Salary Cap",
+          "code": "FFEE97:0020"
+        },
+        {
+          "name": "Infinite Points",
+          "code": "FFBE61:0063"
+        },
+        {
+          "name": "Max Break Tackles",
+          "code": "FFBE6D:0063"
+        },
+        {
+          "name": "Max Pass Accuracy",
+          "code": "FFBE69:0063"
+        },
+        {
+          "name": "Max Pass Range",
+          "code": "FFBE6B:0063"
+        },
+        {
+          "name": "Max Scrambling",
+          "code": "FFBE65:0063"
+        },
+        {
+          "name": "Max Speed",
+          "code": "FFBE67:0063"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "title": "Dangerous Seed",
+  "category": "Games",
+  "developer": "Namco",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.6304
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14033-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "デンジャラスシード"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Namco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-12-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a2990031",
+          "md5": "f7125fcd53073459a6b9b4e57ff71257",
+          "sha1": "32b2b1de0947fb713787020679efacffd29ec04e",
+          "sha256": "c562ba9c69c0de947371b92355d97e544f4eee48c02b1f65126274935e0bc774",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dangerous Seed (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "地球侵攻を阻止せよ！最新鋭機「ムーンダイバー」発進!!\n\n異星生物から地球を守る最後のてだては迎撃機「ムーンダイバー」α，β，γ号の３機が合体し，最強のフォーメーションを構成した時，太陽系に戦慄の嵐が・・・！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Stop the invasion of Earth! The newest elite craft \"Moon Diver\" launches!!\n\nThe last means of protecting Earth from the aliens is the interceptor \"Moon Diver\". When the three craft, Alpha, Beta and Gamma, combine to form the strongest formation, a storm of terror sweeps the solar system...!"
+        }
+      ]
+    }
+  ]
+}

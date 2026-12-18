@@ -1,0 +1,240 @@
+{
+  "title": "Super Hang-On",
+  "category": "Games",
+  "developer": "Sega Enterprises",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.3081
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004011-00",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーパーハングオン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4011"
+        },
+        {
+          "region": "us",
+          "number": "1103"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-10-06"
+        },
+        {
+          "region": "us",
+          "date": "1989-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "cb2201a3",
+          "md5": "ff59ca57c4f2a6987042d4f53b5a20a4",
+          "sha1": "ecfd7b3bf4dcbee472ddf2f9cdbe968a05b814e0",
+          "sha256": "9a89a5ad222faf7a1a68f6ad60202f425e359107dd9541e3fcee639652fd1e2d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Hang-On (Japan, USA) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Countdown to excitement, Hang-On's back with two awesome races that are guaranteed to rev your engine. Whether you're racing against time as you beat a path across four continents... Battling guts with an opponent on a specially designed circuit... There's no better thrill than the roar of your pipes as they beat a steady rhythm in sync with your fast-paced driving.\n\nYour driving's got to red-line to beat the pack. And there's more at stake than a checkered flag. There's money, the kind of money that can transform your bike from an ordinary machine into an unbeatable, screaming machine. But that's not all. The glory of victory isn't lost here; during a grueling time trial it's you against the clock, racing for the sheer pleasure of it.\n\nSo grab your helmet, don your leathers and get up your courage, it's time to burn some rubber and become king of the asphalt. When you do, even more daring opportunities await, but first you've gotta prove yourself. Start your engines!"
+        }
+      ]
+    },
+    {
+      "label": "Sega Smash Pack 2",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "00004011-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "7e892199",
+          "md5": "461c88b8dfde1469b8a5fee18d18a05b",
+          "sha1": "25250cd1c8b96ce9b41b4133243646bcdbdce083",
+          "sha256": "e4fdddf19df6cc68c96f81bb28268dd87e6818ddcaf271e618022ab588f634ef",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Hang-On (USA) (En,Ja) (Sega Smash Pack 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "distribution": "channel",
+      "id": "00004011-00",
+      "id_use": "retail",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "build_date": "1989-08-18",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "b6eae5c4",
+          "md5": "8128e0c411b702a907ff29a33d28b6a5",
+          "sha1": "9ec0f37f4bf15797466377bd073cfe50c3afcda3",
+          "sha256": "1b04861e04d6601faaa22a410e8b6f03d15a524529f8c1bb96565ca95dd3193c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Hang-On (Japan, USA) (En,Ja) (Beta) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00004011-01",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1103"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1990-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "3877d107",
+          "md5": "9b5d500a7ce1de56fba9c554bbf9a0b2",
+          "sha1": "e58a8e6c472a34d9ecf3b450137df8a63ec9c791",
+          "sha256": "005979c700e59409817dc042d31aa2f169bfe0f00ba802315cc55938e09b0169",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Hang-On (Europe) (En,Ja) (Rev A)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Countdown to excitement, Hang-On's back with two awesome races that are guaranteed to rev your engine. Whether you're racing against time as you beat a path across four continents... Battling guts with an opponent on a specially designed circuit... There's no better thrill than the roar of your pipes as they beat a steady rhythm in sync with your fast-paced driving."
+        }
+      ]
+    }
+  ]
+}

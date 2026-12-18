@@ -1,0 +1,127 @@
+{
+  "title": "Star Control",
+  "category": "Games",
+  "developer": "Toys for Bob",
+  "genres": [
+    "Action",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "ACLD002-03",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "ACLD002"
+        },
+        {
+          "region": "eu",
+          "number": "ACLD002"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Ballistic"
+        },
+        {
+          "region": "eu",
+          "name": "Ballistic"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-06"
+        },
+        {
+          "region": "eu",
+          "date": "1991-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1572864,
+          "crc32": "8e2bceaf",
+          "md5": "de54c1ae7099b15d6c6ccb31932927b3",
+          "sha1": "108e00cdbcb339834b54fb11819591627fe4b351",
+          "sha256": "70d392b95a0e526e10bb5882ffd3c791d28bbd7603aabb36689b18d79494b03c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Star Control (USA, Europe) (Unl)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Experience Killer Combat in the 27th Century!\n\nYou are the ultimate starship warrior, fighting the most epic space struggle since Star Wars. You must join forces with the Alliance of Free Stars to defend the galaxy against the conquesting armies of the ruthless Ur-Quan Hierarchy. The fate of all humanity is in your hands.\n\n- Furious space combat plus engaging 3-D strategy\n- Engage in 15 explosive space-battle scenarios\n- Play to 5 mega-bits of interstellar sound effects and music."
+        }
+      ]
+    }
+  ]
+}

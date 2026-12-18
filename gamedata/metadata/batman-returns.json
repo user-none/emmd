@@ -1,0 +1,164 @@
+{
+  "title": "Batman Returns",
+  "category": "Games",
+  "developer": "Malibu Interactive",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 52
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 53
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.7812
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1045-00",
+      "regions": [
+        "us",
+        "eu",
+        "jp",
+        "asia"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バットマン・リターンズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1045"
+        },
+        {
+          "region": "eu",
+          "number": "1045"
+        },
+        {
+          "region": "jp",
+          "number": "G-4092"
+        },
+        {
+          "region": "asia",
+          "number": "1045-40"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-10"
+        },
+        {
+          "region": "jp",
+          "date": "1993-02-19"
+        },
+        {
+          "region": "eu",
+          "date": "1992-12-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4a3225c0",
+          "md5": "ae267331cfe46a61f65f3cbd5abcbe72",
+          "sha1": "b173d388485461b9f8b27d299a014d226aef7aa1",
+          "sha256": "17206b13e2899cdc2ed2f52f7215440f5f87af07d6a9d5e9fb2d2f870d7f69c4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Batman Returns (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Live All the Dazzling Action of the Mega-Hit Movie!\n\nLeap with Batman into wild acrobatic battle! The Penguin has Gotham City gripped in his twisted flippers. Track the Dark Knight's most feared enemies through intense search-and-destroy danger!\n\nAttack the deranged Red Triangle Circus Gang with the Caped Crusader's own weapons. Swing on grappling hooks across collapsing rooftops. Pitch deadly Batarangs. Rage down goon-infested streets in the Batmobile. Waylay mobs of street thugs by hurling smoke bombs, wrist-shields and swarms of bats from Batman's Utility Belt.\n\nDodge Catwoman's slashing claws and swinging kick. Duel with the homicidal Juggler. Fight murderous Gargoyles and machine-gun toting clowns. Then slog through poisoned sewers to a heart-stopping face-off in The Penguin's Lair!\n\n- Hunt The Penguin through 7 non-stop cityscapes of bone-wrenching action!\n- Batman swoops through empty air on his winged cape and swings from a bell rope over a bottomless chasm!\n- Body-breaking misfits like Catwoman, the Juggler and the Gargoyles are ready for mass damage!"
+        }
+      ]
+    }
+  ]
+}

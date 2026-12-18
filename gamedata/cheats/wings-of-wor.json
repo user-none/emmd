@@ -1,0 +1,107 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-25076-00"
+      ],
+      "code": "ALAT-AACN"
+    },
+    {
+      "ids": [
+        "T-25093-00"
+      ],
+      "code": "ALAT-AACN"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1030-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "AVEA-CA7G"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKSA-AA58"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "FFCCF5:0009"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1030-00",
+        "T-25093-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Credits",
+          "code": "AKCT-CAEC"
+        },
+        {
+          "name": "Infinite Magic",
+          "code": "ABVA-AAGT\nABXA-AAHT\nABVA-AAAA\nAB1T-AAEJ\nABWA-AAFA"
+        },
+        {
+          "name": "Keep Special Charge of Energy Weapon Power After the Death",
+          "code": "AJTT-CA7Y\nAJTT-CA9R"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-25076-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Lives",
+          "code": "AVSA-AA58"
+        },
+        {
+          "name": "Invincibility",
+          "code": "A3RT-AADC"
+        },
+        {
+          "name": "Invincibility",
+          "code": "DBPT-AN90"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Invincibility",
+          "code": "FFD6CD:0004"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-25076-00",
+        "T-25093-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Invincibility",
+          "code": "ABPT-AA9J"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-25093-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Lives",
+          "code": "ABSA-B2M6"
+        }
+      ]
+    }
+  ]
+}

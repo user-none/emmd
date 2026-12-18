@@ -1,0 +1,263 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-14026-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 hit per vehicle",
+          "code": "AEWT-AAEG\nAGCA-AADW"
+        },
+        {
+          "name": "1 restart credit",
+          "code": "AFKA-AADN"
+        },
+        {
+          "name": "10 hits per vehicle",
+          "code": "BJWT-AAEG\nBLCA-AADW"
+        },
+        {
+          "name": "10 restart credits",
+          "code": "BKKA-AADN"
+        },
+        {
+          "name": "2 hits per vehicle",
+          "code": "AJWT-AAEG\nALCA-AADW"
+        },
+        {
+          "name": "5 restart credits",
+          "code": "AZKA-AADN"
+        },
+        {
+          "name": "Always add 10 missiles on pick-up",
+          "code": "BLKA-AAD2\nBLKA-AAET"
+        },
+        {
+          "name": "Always add 2 missiles on pick-up",
+          "code": "ALKA-AAD2\nALKA-AAET"
+        },
+        {
+          "name": "Always get homing missiles on pick-up",
+          "code": "64KA-AA6R"
+        },
+        {
+          "name": "Always get max missiles on pick-up",
+          "code": "C4KA-AA50"
+        },
+        {
+          "name": "Always have 1 invincibility item",
+          "code": "ATWT-AAEN\nAWBA-AAFJ"
+        },
+        {
+          "name": "Always have 2 invincibility items",
+          "code": "ANWT-AAEN\nARBA-AAFJ"
+        },
+        {
+          "name": "Always have 3 invincibility items",
+          "code": "AJWT-AAEN\nALBA-AAFJ"
+        },
+        {
+          "name": "Always have 4 invincibility items",
+          "code": "AEWT-AAEN\nAGBA-AAFJ"
+        },
+        {
+          "name": "Always have 5 invincibility items",
+          "code": "AAWT-AAEN\nACBA-AAFJ"
+        },
+        {
+          "name": "Always have cross laser weapons",
+          "code": "KTWT-B1C8\nKWCA-B1CT"
+        },
+        {
+          "name": "Always have laser weapons",
+          "code": "4TWT-BZC8\n4WCA-BZCT"
+        },
+        {
+          "name": "Always have wide range weapons",
+          "code": "GJWT-BZC8\nGLCA-BZCT"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "RGJA-A6Y0"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALJT-AA66"
+        },
+        {
+          "name": "Infinite Missiles",
+          "code": "ALNT-AA54"
+        },
+        {
+          "name": "Infinite missiles",
+          "code": "ALNT-AA54\nALNT-AA82"
+        },
+        {
+          "name": "Infinite restart credits",
+          "code": "AJXA-CA6R"
+        },
+        {
+          "name": "Infinite vehicles",
+          "code": "YLJA-AAH8"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACJA-AR6T"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AWJA-AA6Y"
+        },
+        {
+          "name": "No restarts",
+          "code": "ABKA-AADN"
+        },
+        {
+          "name": "Retain weapons on new vehicles",
+          "code": "A4CA-AA4N"
+        },
+        {
+          "name": "Start on 1st day, area 2",
+          "code": "SD4A-BE1L"
+        },
+        {
+          "name": "Start on 1st day, area 3",
+          "code": "SD4A-BJ1L"
+        },
+        {
+          "name": "Start on 1st day, area 4",
+          "code": "SD4A-BN1L"
+        },
+        {
+          "name": "Start on 2nd day, area 1",
+          "code": "SD4A-BT1L"
+        },
+        {
+          "name": "Start on 2nd day, area 2",
+          "code": "SD4A-BY1L"
+        },
+        {
+          "name": "Start on 2nd day, area 3",
+          "code": "SD4A-B21L"
+        },
+        {
+          "name": "Start on 2nd day, area 4",
+          "code": "SD4A-B61L"
+        },
+        {
+          "name": "Start on 3rd day, area 1",
+          "code": "SD4A-BA1L"
+        },
+        {
+          "name": "Start on 3rd day, area 2",
+          "code": "RH4A-A61G\n9X4A-BCSJ\nBH4A-AAHL"
+        },
+        {
+          "name": "Start on 3rd day, area 3",
+          "code": "RH4A-A61G\n9X4A-BCSJ\nBM4A-AAHL"
+        },
+        {
+          "name": "Start on 3rd day, area 4",
+          "code": "RH4A-A61G\n9X4A-BCSJ\nBS4A-AAHL"
+        },
+        {
+          "name": "Start on 4th day, area 1",
+          "code": "RH4A-A61G\n9X4A-BCSJ\nBX4A-AAHL"
+        },
+        {
+          "name": "Start on 4th day, area 2",
+          "code": "RH4A-A61G\n9X4A-BCSJ\nB14A-AAHL"
+        },
+        {
+          "name": "Start on 4th day, area 3",
+          "code": "RH4A-A61G\n9X4A-BCSJ\nB54A-AAHL"
+        },
+        {
+          "name": "Start on 4th day, area 4",
+          "code": "RH4A-A61G\n9X4A-BCSJ\nB94A-AAHL"
+        },
+        {
+          "name": "Start on 5th day, area 1",
+          "code": "RH4A-A61G\n9X4A-BCSJ\nCD4A-AAHL"
+        },
+        {
+          "name": "Start on 5th day, area 2",
+          "code": "RH4A-A61G\n9X4A-BCSJ\nCH4A-AAHL"
+        },
+        {
+          "name": "Start on 5th day, area 3",
+          "code": "RH4A-A61G\n9X4A-BCSJ\nCM4A-AAHL"
+        },
+        {
+          "name": "Start on 5th day, area 4",
+          "code": "RH4A-A61G\n9X4A-BCSJ\nCS4A-AAHL"
+        },
+        {
+          "name": "Start on final day, final area",
+          "code": "RH4A-A61G\n9X4A-BCSJ\nCX4A-AAHL"
+        },
+        {
+          "name": "Start with 1 invincibility item",
+          "code": "ATWT-AAEN"
+        },
+        {
+          "name": "Start with 1 vehicle",
+          "code": "9TWT-BCD8\nAAWT-AAEA"
+        },
+        {
+          "name": "Start with 10 missiles",
+          "code": "BJWT-AAC0"
+        },
+        {
+          "name": "Start with 10 vehicles",
+          "code": "9TWT-BCD8\nBEWT-AAEA"
+        },
+        {
+          "name": "Start with 2 invincibility items",
+          "code": "ANWT-AAEN"
+        },
+        {
+          "name": "Start with 2 missiles",
+          "code": "AJWT-AAC0"
+        },
+        {
+          "name": "Start with 2 vehicles",
+          "code": "9TWT-BCD8\nAEWT-AAEA"
+        },
+        {
+          "name": "Start with 3 invincibility items",
+          "code": "AJWT-AAEN"
+        },
+        {
+          "name": "Start with 4 invincibility items",
+          "code": "AEWT-AAEN"
+        },
+        {
+          "name": "Start with 5 invincibility items",
+          "code": "AAWT-AAEN"
+        },
+        {
+          "name": "Start with cross laser weapons",
+          "code": "KTWT-B1C8"
+        },
+        {
+          "name": "Start with laser weapons",
+          "code": "4TWT-BZC8"
+        },
+        {
+          "name": "Start with max missiles",
+          "code": "0JWT-BXDG"
+        },
+        {
+          "name": "Start with no missiles",
+          "code": "AAWT-AAC0"
+        },
+        {
+          "name": "Start with wide-range weapons",
+          "code": "GJWT-BZC8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,360 @@
+{
+  "title": "Two Crude Dudes",
+  "category": "Games",
+  "developer": "ISCO",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 38
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.3406
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-13026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-13026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Data East USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "721b5744",
+          "md5": "36f90726fa2158885d5265bb4b50c8ee",
+          "sha1": "e8c2faa0de6d370a889426b38538e75c264c4456",
+          "sha256": "ec81bd383a172e61221f84596d3303f8b8c946a417c851d03d75e3eb119bd4b6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Two Crude Dudes (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Cyber-Punk Counterstrike!\n\nThe Year Is 2020: A series of nuclear explosions have leveled the city of New York. The cause; mishandling of plutonium secretly hidden and stored beneath the Statue of Liberty. The government has declared the demolished city a \"Nuclear Zone,\" no one can enter, no one can leave... The Situation: High atop the wasted skyline, a single building towers alone. Inside the most diabolic of organizations has been formed. A twisted scientist has mutated the genetics of hundreds of unwary victims; turning them into the most ferocious fighting machines. Armed to the teeth with the most advanced and even bizarre weapons, their goal is to gain total control over what's left of the devastated metropolis, crushing anyone foolish enough to stand in their way. Your Job: As the most merciless of mercenaries, you have been hired by the government to exterminate the wide-spread infestation of crooks, hoods and dangerous mutants and re-gain control of the \"Big Apple.\" Your Name: \"Two Crude Dudes!\"\n\n- 8 MegaBits of Power in one Cartridge\n- Two-Player Simultaneous Action!\n- Super-Huge Character Graphics\n- Multiple Scrolling Backgrounds\n- Pick-up enemies, cars, tanks - virtually any object!\n- Totally Cool Stereo Sound F/X's and Soundtrack"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-13026-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "58cc023c",
+          "md5": "3f201d36a3620c38a8a440188dee837f",
+          "sha1": "de1326aa947f16ba005d937b0c692a5ebb838ae2",
+          "sha256": "b3808d71cdcdc3163e6694ab12d60dfe9c1999a5edc5f95250d3dd0a8aa4ffa8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Two Crude Dudes (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1141",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1141"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b6d90a10",
+          "md5": "716c52cde8c209d3c3abd54b9d00d132",
+          "sha1": "babf6ec6dac62e7563c4fe9cb278179dc4343ea4",
+          "sha256": "e514782222c6b97a4fc1b8bcea307e1b1910cb1be67daa6979a10adb4cd2432a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Two Crude Dudes (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "The once-grand city of New York, leveled 20 years earlier by a nuclear strike, is once again under siege - this time by a twisted scientist and his mass of mutations. Only Two Crude Dudes can stop the invasion!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-13063-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "クルード バスター"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Crude Buster"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-13063"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Data East"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-02-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "affb4b00",
+          "md5": "1b9cc19019765050293fad86215bead7",
+          "sha1": "9122ef0e920133449266cf437a87a110e0343425",
+          "sha256": "c9dcb1ebaf330da317174b79815689175fe3fd71b40e2b3c009f041f66e582f6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Crude Buster (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "\"荒っぽい奴ら\"が現れた!!\n\n西暦2010年、核爆発の猛威にさらされ、一瞬にして廃虚と化してしまった巨大都市…。\n\n現在、たくましく甦ろうとする都市に覇権を求め黒い影が蠢く…?!都市の復興とともに、凶悪組織の壊滅を目論む政府は、奴らの抹殺を2人の男に依頼した。男たちの名は\"CRUDE BUSTER\"。高額の報酬と引き換えに、どんな\"仕事\"でも引き受けるという、かなり物騒な男たちだ!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The \"rough guys\" have arrived!!\n\nThe year 2010. A giant city, exposed to the fury of a nuclear explosion and reduced to ruins in an instant....\n\nNow, as the city struggles to rise again, dark shadows stir in search of supremacy...?! The government, aiming to rebuild the city and destroy the vicious organization, has asked two men to wipe them out. The men's name is \"Crude Buster\". In exchange for a large reward, they'll take on any \"job\" - they're pretty dangerous guys!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-13063-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Crude Buster"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-11-24",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4ba361a7",
+          "md5": "4528ab579d527c36dedac7b738db4aa3",
+          "sha1": "5a386d3f2dd851339f40f2eec339bb5a09f6c3a5",
+          "sha256": "01c897cc8ec4e7e7f4862de676708404d16e6e4bd27377d8e924636cd9051488",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Two Crude Dudes (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

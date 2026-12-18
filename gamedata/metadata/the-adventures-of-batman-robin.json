@@ -1,0 +1,573 @@
+{
+  "title": "The Adventures of Batman & Robin",
+  "category": "Games",
+  "developer": "Clockwork Tortoise",
+  "genres": [
+    "Beat 'em Up",
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 6.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        },
+        {
+          "score": 79
+        },
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1535-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1535"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-06"
+        }
+      ],
+      "barcodes": [
+        "0 10086 01535 5"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "0caaa4ac",
+          "md5": "5b1bcb3793262d2d0282b49e0c2ee053",
+          "sha1": "1da4b3fc92a6572e70d748ebad346aeb291f89f3",
+          "sha256": "9343edb48b8c6afcf44536875d5430548737599bbc49ea93cc5cf430b18ed0aa",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "From the award winning animated TV series comes the most action-packed Batman adventure yet! The Dark Knight returns with Robin to battle the forces of evil. But wait... the iceman cometh!!! Mr. Freeze is about to unleash his super-powered ice cannon and has teamed up with the most notorious criminals to help him turn Gotham City into a diabolical winter wonderland!\n\n- Revolutionary animation and special effects including incredible scaling and rotation using Sega's new 3-D sprite driver!\n- Nerve-shattering action leaves you begging for more as the Dynamic Duo battle The Joker, Mad Hatter, Two-Face and Mr. Freeze.\n- Two Games in one!!! Fight hand to hand on the streets of Gotham City or take to the skies in the Bat-Glider and Jet-Pack to foil the plans of Mr. Freeze.\n- Go it alone, or bring along a 2nd player and turn up the heat in this non-stop Batman adventure!!!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1535-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1535-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "355e8c39",
+          "md5": "b8f8b29cd48645d09340e4a4cd4b51e0",
+          "sha1": "c08c48236c38263df8ea38a5820d16644bddb1a2",
+          "sha256": "86eb1ca0374f799e9f332985ddd3e9cd268197a51d2c917338046f9230d04765",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "MK-0000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-04-06",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f05cf389",
+          "md5": "253022c18c3ab3812bfbaf8f4bd2498c",
+          "sha1": "bb7ed12f68a7df4956891338d6db0f29acb0f5df",
+          "sha256": "1abca018bbb3f20c4832a6d89951d93b690f449a33afa62bbd506d705b09f142",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-0000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-04-10",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d4f3a070",
+          "md5": "05c161ca53b6ad17637164fac86d26eb",
+          "sha1": "27b06143ca3d31504e75429610acc34be4bbe514",
+          "sha256": "f355dcc8d9bb79c4d34098be24a6d1566683f0590d01d790c3ebac83aa932424",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "MK-0000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-04-11",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b5b5a290",
+          "md5": "d544b5313e1e68815e866677f09bc26f",
+          "sha1": "901fe36018b031ce6a226795ceb7fd868b28ead6",
+          "sha256": "4b6422ef737f285e79643dd34a769f88f51e3fa6e0e465e76a4572acc45d5bd4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (USA) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 4",
+      "content": "beta",
+      "id": "MK-1535-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-04-18",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "6874142b",
+          "md5": "853fd2cc1e8c535480f249733c749ee5",
+          "sha1": "5cb7d30f81de290da7cd5298a38acccb7ab1f9c7",
+          "sha256": "e4acece1b6549f8d354d4a828ea6ed165e2156096cca5dc7f8f75bf2a91bc204",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (USA) (Beta 4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 5",
+      "content": "beta",
+      "id": "MK-1535-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-04-19",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7002da56",
+          "md5": "d09c4d3103a6aa5759b6127b1ed8e2ad",
+          "sha1": "f76e8669934668abfe739c043a40cbf8ed24e78a",
+          "sha256": "463b4ab3caff3af2494b0269c1ddfaf108a10e22eab102a0e0ec93cc661e32e0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (USA) (Beta 5)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 6",
+      "content": "beta",
+      "id": "MK-1535-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-04-21",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "61f02f13",
+          "md5": "4b90d0ff89a5640e50e90436dedfb26b",
+          "sha1": "531973851bb71a589be3544952cf0f7694f8d072",
+          "sha256": "58388a647d23fd378bf49e45c3ce888505913706ef4b82321d18c67fc76cc8b2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (USA) (Beta 6)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 7",
+      "content": "beta",
+      "id": "MK-1535-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-04-22",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "eb8236b2",
+          "md5": "a2fef821af1841a082579e7602eaa53c",
+          "sha1": "97c91de74e744ab0eb52bdcceffb79467a9c5474",
+          "sha256": "652de89cd1f3e6f28fadf53f286216271205d25bb7d7b0c41e3b3495c8733d64",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (USA) (Beta 7)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 8",
+      "content": "beta",
+      "id": "MK-1535-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-04-24",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "253947f8",
+          "md5": "b5ef867544dd0faa22d00e4847a1698d",
+          "sha1": "1dfd9a4fd06cbe6e28b2519e84b303dbe03a9674",
+          "sha256": "da33bd490f17184400dc2d94979fd55d3e56753a27bbf5a24d25eb0bef7e5e9a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (USA) (Beta 8)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 9",
+      "content": "beta",
+      "id": "MK-1535-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-04-26",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "bc79f7ee",
+          "md5": "0979d3dca105909089ee309bcc71ab2a",
+          "sha1": "6160fd2b45be920c68b31e2a88c27a967dde6d84",
+          "sha256": "c3d8e639810dc43f76b5fd68820fdfb0440a585a3ba888f3b58b2a577d4188d3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (USA) (Beta 9)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 10",
+      "content": "beta",
+      "id": "MK-1535-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-04-27",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "fdac8190",
+          "md5": "98c5385580a6967a6aa9c53efa58e1b4",
+          "sha1": "1a2bece0e3f66dcdd44b555ce45deda510b8ca3a",
+          "sha256": "1b8127bbf8b031567cbf495d385c769c70ae89461b9de8a8990cb6340f1f0536",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (USA) (Beta 10)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 11",
+      "content": "beta",
+      "id": "MK-1535-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-04-28",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "27a1524b",
+          "md5": "be190588d8dcee5fdac69ace889146af",
+          "sha1": "2e41a3b9c64d93de1d05c830f6d8471edfc2090c",
+          "sha256": "90c1eb53be60e8a988d9b7b23d4c885c41fc46854ff85a1bb9928059a4e5b6dd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (USA) (Beta 11)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 12",
+      "content": "beta",
+      "id": "MK-1535-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-05-01",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "589aa203",
+          "md5": "35252a13f24bd776b26c6f24e6572f90",
+          "sha1": "10467cc121afd7d74699b3ab6b7243b370c09e47",
+          "sha256": "10b7970555e82320a875c991ecc22328a43bc93c1001d58033a10db27b9cb194",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Adventures of Batman & Robin, The (USA) (Beta 12)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

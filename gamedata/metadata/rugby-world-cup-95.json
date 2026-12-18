@@ -1,0 +1,168 @@
+{
+  "title": "Rugby World Cup 95",
+  "category": "Games",
+  "developer": "Electronic Arts UK",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50956-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "7413"
+        },
+        {
+          "region": "eu",
+          "number": "E312SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "it"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-12"
+        },
+        {
+          "region": "eu",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "61f90a8a",
+          "md5": "639c7a9083aba418f6cd38d7d68eddf0",
+          "sha1": "9b435c82b612e23cb512efaebf4d35b203339e44",
+          "sha256": "6de10199b6ed167278baa98018bff2935210d32eb28f3e2ada07ab2e062ec5ad",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rugby World Cup 95 (USA, Europe) (En,Fr,It)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "These Guys Think Football Players Are Sissies\n\nHe fell for the dummy pass - you're in the clear. One guy to beat. Boom, the fullback flattens you. Next thing you know 15 lunkers create a human mountain over you and are tearing the ball from you with their cleats. No time to cover up, just squirm out and hustle back to your position in the line. No pads, no huddles, no timeouts, no mercy!\n\nFrom the designers of FIFA International Soccer comes the first EA Sports rugby game to combine the hard hitting action of football and the endurance and finesse of soccer. You are on the pitch with the lads trying to kick, ruck, maul, scrum, and dummy your way to the World Cup Finals with one of 30 world class teams.\n\nFeatures\n- Exclusive World Cup license\n- 30 international teams, including 15 World Cup 1995 qualifiers\n- Detailed, realistic player modeling\n- Teams are accurately recreated, featuring: New Zealand (perennial powerhouse), South Africa, Australia (defending World Cup champs), England (World Cup finalist, 1991)\n- TV-style camera angles for the most realistic view\n- Over 2,000 frames of animation\n- Over 100 player moves - diving, jumping, tackling, rucks, scrums, dropkicks, mauls and lineouts\n- 4 Way Play\n- Customized fields - variable weather + field conditions"
+        }
+      ]
+    }
+  ]
+}

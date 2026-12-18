@@ -1,0 +1,155 @@
+{
+  "title": "DEcapAttack",
+  "category": "Games",
+  "developer": "VIC Tokai",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        },
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK1027-00",
+      "regions": [
+        "us",
+        "eu",
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1027"
+        },
+        {
+          "region": "eu",
+          "number": "1027"
+        },
+        {
+          "region": "kr",
+          "number": "GM4043JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-09"
+        },
+        {
+          "region": "eu",
+          "date": "1991-10-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "73dc0dd8",
+          "md5": "283c180cede3352dabec75fff677052e",
+          "sha1": "9665f54a6149d71ea72db9c168755e62cb61649c",
+          "sha256": "c098e27151e4494783e07e7007c59113c9d2616d13c80e74135df5c9781e611e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "DEcapAttack (USA, Europe, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Use your head...both of them\n\nGo ahead...Hurl your head. It's OK...You've got another one. Use it to squelch pop-eyed super-slugs - and lots of other ghouls, goblins and creepy creations. You're Chuck D. Head. And you're beheaded for a bone-chilling adventure.\n\nBoing off a pole. Leap across collapsing log bridges. Bop atop a roving eyeball. Then punch a skull head for extra propulsion. Or start a psychedelic earthquake in Dr. Frank N. Stein's lab.\n\nGhastly creatures prowl Eyeland's body parts. Totem poles bury you alive. Horned beasts lash their tongues. Finally, meet Max D. Cap. And remember: if he spooks you...it's all in your head."
+        }
+      ]
+    }
+  ]
+}

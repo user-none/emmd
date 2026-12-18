@@ -1,0 +1,213 @@
+{
+  "title": "Spot Goes to Hollywood",
+  "category": "Games",
+  "developer": "Eurocom Entertainment Software",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7.5
+        },
+        {
+          "score": 8.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81616-01",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81616"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "bdad1cbc",
+          "md5": "f3c5a2a9eae5cffbdc9f87c20fb492fc",
+          "sha1": "064a384f745eeffee3621d55a0278c133abdbc11",
+          "sha256": "39d87a624067000c8c84e08d88d29f6e9acd70a5ddfd52b7981ab98a9977c5d2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Spot Goes to Hollywood (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Underwater or underground! Pirates or jungle beasts! Flying into the future or hovering in horror! Spot is out to steal the spotlight and win the \"Best Spot\" award. See Spot fly a space craft, swim underwater and even ride a motorcycle through every level of unpredictable movie madness. From danger Spot to hot Spot... it's non-stop Spot!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70326-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70326-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "fbe254ea",
+          "md5": "dd71ff588dbf89c11d7e885cf511d717",
+          "sha1": "be1144c3d9d49dce2d5e1ab598ef0e2b730950b7",
+          "sha256": "1a0d12cffa2f92e41b9a3aeef2f0ea63516d446a9ad7e466350b076ca28fa22c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Spot Goes to Hollywood (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Spot takes a multi-level frolic through Hollywood's greatest film genres in this, his newest and coolest adventure. Swashbuckle as a pirate on the high-seas, explore the exotic jungle, venture into a creepy horror underworld and battle an alien queen in a sci-fi universe! It'll be the greatest blockbuster you've ever played!"
+        }
+      ]
+    }
+  ]
+}

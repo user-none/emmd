@@ -1,0 +1,283 @@
+{
+  "title": "Kid Chameleon",
+  "category": "Games",
+  "developer": "Sega Technical Institute",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.1382
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1010-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1010"
+        },
+        {
+          "region": "eu",
+          "number": "1010"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-03"
+        },
+        {
+          "region": "eu",
+          "date": "1992-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ce36e6cc",
+          "md5": "756e603b6cf9b3ebbb1b0f79d9447e43",
+          "sha1": "28b904000b2863b6760531807760b571f1a5fc1d",
+          "sha256": "bc08b0188fb715ae469806843a8418d4937d2098b66d04227668865b3d4d5baa",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Kid Chameleon (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Wild Side is the newest game in town. All the kids are wild to play it. It's a machine that surrounds you with flame-belching, body-snatching monsters. Step inside and it's just you against the madness. It's fast, dangerous and almost impossible to beat. One other thing - it's a kid-eater!\n\nUntil Kid Chameleon takes charge. He bursts open blocks, finds helmets and - Blam! - he transforms into a brick-smashing Berzerker. Crunch! He's a buzzing Micromax, hacking Maniaxe, or jet-powered Skycutter. By bashing blocks, he builds up superpowers for the monster-mash ahead!\n\nCrabuloids, Skull Chompers, Killer Slime! Kid Chameleon wipes 'em out with hair-raising leaps. He scrambles up walls, skates across ceilings and squeezes through escape holes. With more than 1,850 screens, 103 levels, and loads of secret paths, there's always a way out. And they all lead to the lair of the Elsewhere Evilmeister, Heady Metal!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1010-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Chameleon Kid"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "カメレオンキッド"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4070"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-05-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "50217c80",
+          "md5": "2c1bee0580a7a875cb7fd4ee497b5bfe",
+          "sha1": "237ff4041f3e8ce5047f06f695fb55dca51354b8",
+          "sha256": "48682698280e1d3975855018a51569b9d3f57632ecde86e047a60f7eddae1a57",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Chameleon Kid (Japan) (En)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-1010-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-12-19",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2e1f3aa9",
+          "md5": "302f88a7c366a840422511c69037d36e",
+          "sha1": "b9307bc31c8d90137477315395f8d1a3b7874459",
+          "sha256": "e4456ffaba221121bba3fbe2f645ccd686b6b0e26852d83e109272981f03ec02",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Kid Chameleon (USA, Europe) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

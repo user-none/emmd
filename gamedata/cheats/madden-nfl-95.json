@@ -1,0 +1,270 @@
+{
+  "master_codes": [
+    {
+      "code": "R1GB-Y60J",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "2-Point Conversion is worth 0 points",
+          "code": "AK0T-CA3R"
+        },
+        {
+          "name": "2-Point Conversion is worth 1 point",
+          "code": "GB0T-DEVR"
+        },
+        {
+          "name": "2-Point Conversion is worth 3 points",
+          "code": "GB0T-DNVR"
+        },
+        {
+          "name": "2-Point Conversion is worth 4 points",
+          "code": "GB0T-DTVR"
+        },
+        {
+          "name": "2-Point Conversion is worth 5 points",
+          "code": "GB0T-DYVR"
+        },
+        {
+          "name": "2-Point Conversion is worth 6 points",
+          "code": "GB0T-D2VR"
+        },
+        {
+          "name": "2-Point Conversion is worth 7 points",
+          "code": "GB0T-D6VR"
+        },
+        {
+          "name": "2-Point Conversion is worth 8 points",
+          "code": "GB0T-DAVR"
+        },
+        {
+          "name": "Cannot Be Tackled",
+          "code": "HABA-ETE2\nATBA-EVE4\nNABA-F3Y6\nAJBA-EN68"
+        },
+        {
+          "name": "Each game lasts 1 minute",
+          "code": "B67A-CABT"
+        },
+        {
+          "name": "Each game lasts 10 minutes",
+          "code": "W27A-CABT"
+        },
+        {
+          "name": "Each game lasts 2 hours",
+          "code": "BA7A-CRBT"
+        },
+        {
+          "name": "Each game lasts 30 minutes",
+          "code": "2J7A-CCBT"
+        },
+        {
+          "name": "Each game lasts 4 minutes",
+          "code": "HT7A-CABT"
+        },
+        {
+          "name": "Each game lasts 50 minutes",
+          "code": "727A-CEBT"
+        },
+        {
+          "name": "Each game lasts 90 minutes",
+          "code": "J27A-CLBT"
+        },
+        {
+          "name": "Each game lasts a marathon 5 hours",
+          "code": "WT7A-DCBT"
+        },
+        {
+          "name": "Extra Point is worth 0 points",
+          "code": "AB0A-DE3Y"
+        },
+        {
+          "name": "Extra Point is worth 2 points",
+          "code": "AK0A-DE3Y"
+        },
+        {
+          "name": "Extra Point is worth 3 points",
+          "code": "AP0A-DE3Y"
+        },
+        {
+          "name": "Extra Point is worth 4 points",
+          "code": "AV0A-DE3Y"
+        },
+        {
+          "name": "Extra Point is worth 5 points",
+          "code": "AZ0A-DE3Y"
+        },
+        {
+          "name": "Extra Point is worth 6 points",
+          "code": "A30A-DE3Y"
+        },
+        {
+          "name": "Extra Point is worth 7 points",
+          "code": "A70A-DE3Y"
+        },
+        {
+          "name": "Extra Point is worth 8 points",
+          "code": "BB0A-DE3Y"
+        },
+        {
+          "name": "Field Goal is worth 0 points",
+          "code": "AB0A-DE38"
+        },
+        {
+          "name": "Field Goal is worth 1 point",
+          "code": "AF0A-DE38"
+        },
+        {
+          "name": "Field Goal is worth 2 points",
+          "code": "AK0A-DE38"
+        },
+        {
+          "name": "Field Goal is worth 4 points",
+          "code": "AV0A-DE38"
+        },
+        {
+          "name": "Field Goal is worth 5 points",
+          "code": "AZ0A-DE38"
+        },
+        {
+          "name": "Field Goal is worth 6 points",
+          "code": "A30A-DE38"
+        },
+        {
+          "name": "Field Goal is worth 7 points",
+          "code": "A70A-DE38"
+        },
+        {
+          "name": "Field Goal is worth 8 points",
+          "code": "BB0A-DE38"
+        },
+        {
+          "name": "Infinite timeouts for both players",
+          "code": "AKCA-CA4T"
+        },
+        {
+          "name": "Play clock is reset to 20 seconds after most plays",
+          "code": "CTPT-EADW"
+        },
+        {
+          "name": "Play clock is reset to 30 seconds after most plays",
+          "code": "D2PT-EADW"
+        },
+        {
+          "name": "Play clock is reset to 50 seconds after most plays",
+          "code": "GJPT-EADW"
+        },
+        {
+          "name": "Play clock is reset to 60 seconds after most plays",
+          "code": "HTPT-EADW"
+        },
+        {
+          "name": "Player 1 gets 0 timeouts per half",
+          "code": "AADA-CAER"
+        },
+        {
+          "name": "Player 1 gets 1 timeout per half",
+          "code": "AEDA-CAER"
+        },
+        {
+          "name": "Player 1 gets 2 timeouts per half",
+          "code": "AJDA-CAER"
+        },
+        {
+          "name": "Player 1 gets 4 timeouts per half",
+          "code": "ATDA-CAER"
+        },
+        {
+          "name": "Player 1 gets 5 timeouts per half",
+          "code": "AYDA-CAER"
+        },
+        {
+          "name": "Player 2 gets 0 timeouts per half",
+          "code": "AADA-CAEY"
+        },
+        {
+          "name": "Player 2 gets 1 timeout per half",
+          "code": "AEDA-CAEY"
+        },
+        {
+          "name": "Player 2 gets 2 timeouts per half",
+          "code": "AJDA-CAEY"
+        },
+        {
+          "name": "Player 2 gets 4 timeouts per half",
+          "code": "ATDA-CAEY"
+        },
+        {
+          "name": "Player 2 gets 5 timeouts per half",
+          "code": "AYDA-CAEY"
+        },
+        {
+          "name": "Safety is worth 0 points",
+          "code": "AK0T-CA42"
+        },
+        {
+          "name": "Safety is worth 1 point",
+          "code": "GB0T-DEW2"
+        },
+        {
+          "name": "Safety is worth 3 points",
+          "code": "GB0T-DNW2"
+        },
+        {
+          "name": "Safety is worth 4 points",
+          "code": "GB0T-DTW2"
+        },
+        {
+          "name": "Safety is worth 5 points",
+          "code": "GB0T-DYW2"
+        },
+        {
+          "name": "Safety is worth 6 points",
+          "code": "GB0T-D2W2"
+        },
+        {
+          "name": "Safety is worth 7 points",
+          "code": "GB0T-D6W2"
+        },
+        {
+          "name": "Safety is worth 8 points",
+          "code": "GB0T-DAW2"
+        },
+        {
+          "name": "Touchdown is worth 0 points",
+          "code": "AK0A-CA98"
+        },
+        {
+          "name": "Touchdown is worth 1 point",
+          "code": "GB0A-DE18"
+        },
+        {
+          "name": "Touchdown is worth 2 points",
+          "code": "GB0A-DJ18"
+        },
+        {
+          "name": "Touchdown is worth 3 points",
+          "code": "GB0A-DN18"
+        },
+        {
+          "name": "Touchdown is worth 4 points",
+          "code": "GB0A-DT18"
+        },
+        {
+          "name": "Touchdown is worth 5 points",
+          "code": "GB0A-DY18"
+        },
+        {
+          "name": "Touchdown is worth 7 points",
+          "code": "GB0A-D618"
+        },
+        {
+          "name": "Touchdown is worth 8 points",
+          "code": "GB0A-DA18"
+        }
+      ]
+    }
+  ]
+}

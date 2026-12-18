@@ -1,0 +1,374 @@
+{
+  "title": "Road Rash II",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        },
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9871
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50496-XX",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "714601"
+        },
+        {
+          "region": "eu",
+          "number": "E160SMX1"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12"
+        },
+        {
+          "region": "eu",
+          "date": "1992-12-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7b29c209",
+          "md5": "c04a309f607aaf59f55eb8dad6affa73",
+          "sha1": "6fa6420a2abcf5c2c4620c19b1f2a831996af481",
+          "sha256": "8f7d310ce92832c0e3209ff86650eb983ce8fe81ff0d2dcd12083a44958f41bd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Road Rash II (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Speed and Bleed\n\nRoad Rashing isn't just a sport. It's an attitude! Road Rash II is the ultimate 2 player racing game with a radically unique split screen for distinguishing between racers. Cruising cross-country was never this hairy!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev 1",
+      "id": "T-50496-02",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "714601"
+        },
+        {
+          "region": "eu",
+          "number": "E160SMX1"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0876e992",
+          "md5": "062ed2f4e698bd8c61ebb1ee74a08d2b",
+          "sha1": "9afea43ed627671b50dd4a2abdd043b235414b91",
+          "sha256": "c7a609019b1f052bcee6204a3a09ea77a5150a748de90b51382fedf4df207848",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Road Rash II (USA, Europe) (Rev 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-50496-XX",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c25abd9e",
+          "md5": "b67a30513aa0ba4bc5795815e4df3a7c",
+          "sha1": "873ed46f53fb70898bfd7bbf3af682762dcb58c1",
+          "sha256": "834c49b2feae4f8362c8dcb46586cb4b6a3b5ecf9238d2c768d6ee3da4ab5bd2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Road Rash II (USA) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106143-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ロードラッシュII"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20014"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-07-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "9a5723b6",
+          "md5": "98196408705f4520213ba1e43bef67f2",
+          "sha1": "d89d7707cd4f30eef1fd2fd7e322d760ba8d6786",
+          "sha256": "b6c5215cb3eff6500624ee8a863a33df03dff9f89bea90adb272975d4db46bf5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Road Rash II (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "あいつらが、帰ってきた。\n\n天下の公道でバイクレースを行う荒くれ者たちを人々はロードラッシャーと呼んでいた。しかし、悪名高きラッシャーたちも、ここ数年影をひそめ、騒音公害は、解消されたかのように見えた……。が!人々が安息の日々を取り戻したころ、あの、耳をつんざくバイクの音が再び帰ってきたのだ!!ルール無用のレースに、はたして安息という名のゴールはあるのだろうか?"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "They're back.\n\nPeople called the hooligans who held motorcycle races on the public roads of the land \"Road Rashers\". But for the last few years even the notorious Rashers had gone into hiding, and the noise pollution seemed to have been resolved...... But! Just as people had regained their days of peace, that ear-splitting roar of motorcycles came back again!! In a race where rules are useless, is there really a finish line called peace?"
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-106143-00",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "6cfa9048",
+          "md5": "d248cf93526141751a08d2b7e1097f0c",
+          "sha1": "534db7b1bbe571667fd8df575d5cdf3e7fa72ebb",
+          "sha256": "18efad47f28493b75bff24e3f98803e63568b57d8422cb3ca9539eae887e5101",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Road Rash II (Japan) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

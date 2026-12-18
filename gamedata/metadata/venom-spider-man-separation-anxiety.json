@@ -1,0 +1,145 @@
+{
+  "title": "Venom: Spider-Man: Separation Anxiety",
+  "category": "Games",
+  "developer": "Software Creations",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.5
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 55
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81556-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81596"
+        },
+        {
+          "region": "eu",
+          "number": "T-81596-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11"
+        },
+        {
+          "region": "eu",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "512ade32",
+          "md5": "41d79267b01e983c0956151de10d9646",
+          "sha1": "563b45254c168aa0de0bba8fadd75a2d1e8e094b",
+          "sha256": "52a2bab513f4212e1c3b44ec8f469d6cf3a4900e521619ff721502b15834c761",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Venom - Spider-Man - Separation Anxiety (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Parting is such sweet sorrow! Venom has been violently split from his living costume, spawning five deadly alien Symbiotes. In fierce two-player action, Venom joins forces with his arch-enemy, Spider-Man, to face the new strain of evil brought to life by chilling, computer-rendered graphics. Between the merciless Jury and awesome allies like Ghost Rider and Daredevil, Venom's out to part his Symbiote offspring from their newfound life!"
+        }
+      ]
+    }
+  ]
+}

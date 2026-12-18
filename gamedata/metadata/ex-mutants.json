@@ -1,0 +1,138 @@
+{
+  "title": "Ex-Mutants",
+  "category": "Games",
+  "developer": "Malibu Interactive",
+  "genres": [
+    "Fighting",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1074-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1074"
+        },
+        {
+          "region": "eu",
+          "number": "1074"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12"
+        },
+        {
+          "region": "eu",
+          "date": "1993-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "33b1979f",
+          "md5": "699fdbc714dd0f1c65b91505b6e3c1d4",
+          "sha1": "20b282ff8220291d98853888cfe504692c04e654",
+          "sha256": "7826a95a96109ce57594508a83a5b7c4c265827ffd09ded876610b8dcc9e0936",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ex-Mutants (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Destroy the Mutant Menace!\n\nEarth: 2055\n\nYou and 5 others are Ex-Mutants, reclaimed humans brought back from genetic disaster. Now the Lord Mutant Sluggo wants to destroy you!\n\nFour of your comrades have been captured as bait to lure you into Sluggo's lair. Are you tough enough to save them? Slash and bomb through 11 levels of a wasteland that calls itself Sluggtown.\n\nBe Ackroyd, master of the battle axe, slicing a path through radioactive war zones. As she-warrior Shannon, smash the scourge with nunchakus and homing orbs. This time, you're more than a mere mortal. You're an Ex-Mutant!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-4708601",
+      "id_use": "own",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "6efba291",
+          "md5": "9a743ef04f84479d17e11f85032d318a",
+          "sha1": "a2d0bfa400c42ad52a60d874de6f00a21d654a73",
+          "sha256": "4e68e4aa4796c01d6c4ecf02441bf3af1c619b25bca11ece26827e17ed36aaa9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ex-Mutants (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

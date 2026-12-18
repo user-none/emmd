@@ -1,0 +1,156 @@
+{
+  "title": "Wrestle War",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.316
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 55
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004055-00",
+      "regions": [
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "レッスルウォー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4055"
+        },
+        {
+          "region": "eu",
+          "number": "1206"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-06-28"
+        },
+        {
+          "region": "eu",
+          "date": "1991-11-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "2d162a85",
+          "md5": "276250d5d7309a80973df869e8700e46",
+          "sha1": "1eac51029fd7fb1da1c5546cbd959220244cf3e5",
+          "sha256": "5e01bfabf28a85e3740315cb77718b7f80884b43eddb8409d875a8498b3caa62",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wrestle War (Japan, Europe) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Body Slams and Back Drops, Lariats and Pile Drivers - be a part of the action with Wrestle War from Sega!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00005502-00",
+      "id_use": "reused",
+      "regions": [
+        "jp",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-09",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1cdee87b",
+          "md5": "4f25842f29135ddda34ebd09cfee81f9",
+          "sha1": "65c4815c6271bb7d526d84dac1bf177741e35364",
+          "sha256": "761bbea28a5e4bbe12d018b3446802cabfecbd3a0a0c48c3e36509578c91db6b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wrestle War (Japan, Europe) (En) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "All Hits Are Foul Balls",
+          "code": "A79A-AFHC"
+        },
+        {
+          "name": "All Hits Are Homeruns! (Even Grounders!)",
+          "code": "AK9A-AE9A"
+        },
+        {
+          "name": "All Hits Turn Around In Mid-Air And Head Back Towards Batter!",
+          "code": "CV9A-AA8C"
+        },
+        {
+          "name": "Any Hit Is A Guaranteed Base Hit At Least",
+          "code": "AK9A-AE9C"
+        },
+        {
+          "name": "Any Hit Is A Guaranteed Base Hit At Least (Similar To Above Code -- A Little Glitchy)",
+          "code": "AK9A-AVHA"
+        },
+        {
+          "name": "Enable BADACODEAAAA Password",
+          "code": "JH3T-CJ0T\nJH3T-CC00\nJH3T-CC02"
+        },
+        {
+          "name": "Most Grounders Will Curve Sharply (Instead Of Going Straight)",
+          "code": "AK9A-BR9A"
+        },
+        {
+          "name": "VERY Easy To Hit The Maximum Distance Homeruns (600 Feet)!",
+          "code": "JV9A-BXHA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FF07CA:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FF07CB:00"
+        }
+      ]
+    }
+  ]
+}

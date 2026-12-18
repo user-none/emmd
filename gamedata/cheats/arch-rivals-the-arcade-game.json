@@ -1,0 +1,16 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Home Team Score Always 0",
+          "code": "FF0099:00"
+        },
+        {
+          "name": "Visitor Team Score Always 0",
+          "code": "FF0097:00"
+        }
+      ]
+    }
+  ]
+}

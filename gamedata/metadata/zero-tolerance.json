@@ -1,0 +1,279 @@
+{
+  "title": "Zero Tolerance",
+  "category": "Games",
+  "developer": "Technopop",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "15+"
+    },
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-119146-00",
+      "regions": [
+        "de"
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Accolade"
+        },
+        {
+          "region": "de",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "6fb49ff8",
+          "md5": "f457e76fe6ae2aaad888f3804c18ffd6",
+          "sha1": "c2ea98f595cb477495a9d326ff25d91f3dbfa90b",
+          "sha256": "183bd7ac1780c9148d813714379c7e596833e2c182d3e578a6bb3dc8be532128",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zero Tolerance (Germany) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "de",
+          "language": "en",
+          "text": "You have zero tolerance for the terrorists out there against you. They're in yer face and they have to die. The 1st person perspective gives you no time to prepare - it's kill or be killed. Pick your weapon of destruction from lasers, bazookas, grenades or shotguns, and go kick some aliens. This is a 3-D, adrenaline-pumping, 360-degree total combat experience. You don't just play it, you survive it."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "T-119146-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-119146"
+        },
+        {
+          "region": "eu",
+          "number": "T-119146-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Accolade"
+        },
+        {
+          "region": "eu",
+          "name": "Accolade"
+        },
+        {
+          "region": "de",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-11"
+        },
+        {
+          "region": "eu",
+          "date": "1994-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "23f603f5",
+          "md5": "54427136beee5a270232445bbfd0341f",
+          "sha1": "d6d9733a619ba6be0dd76591d8dec621e4fdc17e",
+          "sha256": "02e98d4dbf68c2279bf1471bfc7df4d6b8dc864435582beea92d2915febd0eeb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zero Tolerance (USA, Europe) (Rev A)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Evercade, GOG",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-119146-01",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "852dd0b5",
+          "md5": "2bcdd81203ccfa70f08e9d0d3bf8a528",
+          "sha1": "0a91c2b49330c5cc8be9c248845567417d0b41cc",
+          "sha256": "bc83ddbbe2bc2977746c59c5748be3cb66a23201cfe31d93864a79bc8c269ab6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zero Tolerance (World) (Evercade, GOG)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Switch",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-119146-01",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "de1f0797",
+          "md5": "9397d9b84bd888dcc022cc2411f2f81f",
+          "sha1": "f31737565359eb55d9c23954783bd0d94458c776",
+          "sha256": "937e50867fb965c97c0233618477d1564f44e9b75d4646425a7a05c77d528b21",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zero Tolerance (World) (Switch)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

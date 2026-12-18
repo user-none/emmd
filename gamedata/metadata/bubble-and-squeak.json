@@ -1,0 +1,201 @@
+{
+  "title": "Bubble and Squeak",
+  "category": "Games",
+  "developer": "Fox Williams",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-01509600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-15096"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "28c4a006",
+          "md5": "316c4eec04d89235978d17d06da33bba",
+          "sha1": "0457b0220c86f58d8249cbd5987f63c5439d460c",
+          "sha256": "fbd7bf71eccf2f654049178440769fe709ae507c5607b809d6e1cc8a6c4d7acd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bubble and Squeak (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The evil Kat of Nine Tails has imprisoned the friendly blue creatures on planet Grool - even chopped off their tails!\n\nOnly Squeak escaped the horrifying, tail-whacking rampage. Though now the blue being has landed in a strange new world - with an even stranger kid named Bubble!\n\nBubble and Squeak must return to Grool and collect enough gems and coins to make the sinister Kat turn tail and run. But they have to work together!\n\nKick Squeak into a spinning frenzy to help Bubble overcome obstacles! Help Squeak give Bubble a lift by tossing him high above danger! Then feed Squeak the magic gumballs and ride piggyback to victory!\n\nBubble and Squeak are poised to pounce on the evil Kat. But alien caverns, snake-infested swamplands and fire-spewing dragons await! And the fur is about to fly!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-01509650",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-15096-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "86151bf1",
+          "md5": "e82e2cb58886f0d62f6fb71ea786fef6",
+          "sha1": "092b21f33991e42f993fb8ee1de1c31553a75f68",
+          "sha256": "e1620451ee4f01bf2ae230bb16f40f3f5af8b0b5a75ffffb8062396b775a6ede",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bubble and Squeak (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "The evil Kat of Nine Tails has imprisoned the friendly blue creatures on planet Grool - even chopped off their tails!\n\nOnly Squeak escaped the horrifying, tail-whacking rampage. Though now the blue being has landed in a strange new world - with an even stranger kid named Bubble!\n\nBubble and Squeak must return to Grool and collect enough gems and coins to make the sinister Kat turn tail and run. But they have to work together!\n\nKick Squeak into a spinning frenzy to help Bubble overcome obstacles! Help Squeak give Bubble a lift by tossing him high above danger! Then feed Squeak the magic gumballs and ride piggyback to victory!\n\nBubble and Squeak are poised to pounce on the evil Kat. But alien caverns, snake-infested swamplands and fire-spewing dragons await! And the fur is about to fly!"
+        }
+      ]
+    }
+  ]
+}

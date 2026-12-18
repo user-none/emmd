@@ -1,0 +1,138 @@
+{
+  "title": "F1 Circus MD",
+  "category": "Games",
+  "developer": "Khaos",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.6331
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-71013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "Ｆ１サーカスＭＤ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-71013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Nihon Bussan"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-12-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "5d30befb",
+          "md5": "211d119a11102a8feccc78e2231a54b5",
+          "sha1": "2efb8d46163e785a57421e726991328024ecd2a7",
+          "sha256": "9e2a69ac596c83f8c02dc30bf6b792f45f8c62aa2e334230d7fc125ab8ec29dc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "F1 Circus MD (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "Ｆ１サーカスは最速のフォーミュラー・カーで世界１５ヵ所を転戦する、耐久レースをも含まれた最も過酷な世界選手権シリーズである。\n\nワールドチャンプを獲れ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The F1 Circus is the most grueling world championship series, in which the fastest formula cars battle their way around 15 locations worldwide, endurance races included.\n\nTake the world championship!"
+        }
+      ]
+    },
+    {
+      "label": "Proto",
+      "content": "proto",
+      "distribution": "channel",
+      "id": "T-71013-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-12-28",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "cd1a1ad8",
+          "md5": "5428986be40a0256182077ae796d169e",
+          "sha1": "a27b8b28b38967248019c66452563262a5238ce6",
+          "sha256": "299766bb20343397e0d6e70a378bf49006f1300ff05af8a5cd1c2472437231e7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "F1 Circus MD (USA) (Proto) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

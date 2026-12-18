@@ -1,0 +1,147 @@
+{
+  "title": "Puzzle & Action: Ichidanto-R",
+  "category": "Games",
+  "developer": "CRI",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 4,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.8734
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4128-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "イチダントア～ル"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4128"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-01-13"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7bdec762",
+          "md5": "a0003ccd281f9cc74aa2ef97fe23c2fc",
+          "sha1": "2e43ea1870dd3352e3c153373507554d97d51edf",
+          "sha256": "5d91b8aba0821e8730e8fc87d9ae8e055249d0c138e14b2efcbb046aac4694e3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Puzzle & Action - Ichidanto-R (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "あの「タントアール」が一段とパワーアップして「イチダントアール」になった!\n\n4コのモードで20本のゲームが楽しめちゃう!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "That \"Tanto-R\" has powered up another notch and become \"Ichidanto-R\"!\n\nEnjoy 20 games across 4 modes!"
+        }
+      ]
+    },
+    {
+      "label": "Sega Ages",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "G-4128-00",
+      "regions": [
+        "jp",
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "8c00dd10",
+          "md5": "15ee1db49894b798155ae60eaa2dd961",
+          "sha1": "aa0861b531398f46de6b3f7eef2e3286a544376b",
+          "sha256": "6b4f98b8bd6e495591eadf50100b7e6f8e22ca85afe0e9fa2b4610f4189c8e5a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Puzzle & Action - Ichidanto-R (World) (Ja) (Sega Ages)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

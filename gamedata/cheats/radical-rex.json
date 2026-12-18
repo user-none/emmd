@@ -1,0 +1,110 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-130026-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Don't fall when walking off ledges (Walk on air). See notes.",
+          "code": "AJLA-4A92"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AM1A-2A44"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ACYT-2AD6"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RY5A-46VG"
+        },
+        {
+          "name": "Invincibility (flashing)",
+          "code": "RE5A-46VL"
+        },
+        {
+          "name": "Invincibility (non flashing)",
+          "code": "RZFT-46X6"
+        },
+        {
+          "name": "Jump higher",
+          "code": "AAMA-5V9C"
+        },
+        {
+          "name": "Jump much higher. See notes.",
+          "code": "AAMA-5P9C"
+        },
+        {
+          "name": "Player 1 starts with 20 lives (Easy difficulty)",
+          "code": "CWZA-2AGT"
+        },
+        {
+          "name": "Player 1 starts with 9 lives (Easy difficulty)",
+          "code": "BGZA-2AGT"
+        },
+        {
+          "name": "Select 2 Players to go to a Level Select screen. Must be a 1 player game.",
+          "code": "JS2T-2ABL"
+        },
+        {
+          "name": "Select Options to go to a Level Select screen",
+          "code": "JS2T-2AAW"
+        },
+        {
+          "name": "Start with max fire power (much longer flame)",
+          "code": "SWZA-3GK8\nA0ZA-2ACA"
+        },
+        {
+          "name": "Start with more fire power (longer flame)",
+          "code": "SWZA-3GK8\nARZA-2ACA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Invincible",
+          "code": "FFFB1D:0010"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-130026-00"
+      ],
+      "crc32": [
+        "0c70b0ff"
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "FFFA25:0015"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AJ5T-4A5C"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-130026-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Lives",
+          "code": "ACZT-2AB2"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RY5A-46TL"
+        }
+      ]
+    }
+  ]
+}

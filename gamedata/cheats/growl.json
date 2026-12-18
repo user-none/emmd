@@ -1,0 +1,168 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-11076-00"
+      ],
+      "code": "ETBT-AA42"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-11076-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Each AK-47 has 0 bursts",
+          "code": "ABPA-GADA"
+        },
+        {
+          "name": "Each AK-47 has 2 bursts",
+          "code": "AKPA-GADA"
+        },
+        {
+          "name": "Each AK-47 has 4 bursts",
+          "code": "AVPA-GADA"
+        },
+        {
+          "name": "Each AK-47 has 6 bursts",
+          "code": "A3PA-GADA"
+        },
+        {
+          "name": "Each AK-47 has infinite bursts",
+          "code": "AXAA-AA5N"
+        },
+        {
+          "name": "Each object picked up is a grenade",
+          "code": "BCHT-B69T"
+        },
+        {
+          "name": "Each object picked up is a knife",
+          "code": "AGHT-B69T"
+        },
+        {
+          "name": "Each object picked up is a pistol",
+          "code": "AWHT-B69T"
+        },
+        {
+          "name": "Each object picked up is a rocket launcher",
+          "code": "A4HT-B69T"
+        },
+        {
+          "name": "Each object picked up is a sword",
+          "code": "ARHT-B69T"
+        },
+        {
+          "name": "Each object picked up is a whip",
+          "code": "A8HT-B69T"
+        },
+        {
+          "name": "Each object picked up is an AK-47",
+          "code": "A0HT-B69T"
+        },
+        {
+          "name": "Each object picked up is an iron bar",
+          "code": "ALHT-B69T"
+        },
+        {
+          "name": "Each object picked up is nothing",
+          "code": "ACHT-B69T"
+        },
+        {
+          "name": "Each pistol has 0 bullets",
+          "code": "ABPA-GAC8"
+        },
+        {
+          "name": "Each pistol has 2 bullets",
+          "code": "AKPA-GAC8"
+        },
+        {
+          "name": "Each pistol has 4 bullets",
+          "code": "AVPA-GAC8"
+        },
+        {
+          "name": "Each pistol has 8 bullets",
+          "code": "BBPA-GAC8"
+        },
+        {
+          "name": "Each pistol has infinite bullets",
+          "code": "AW9T-AA4Y"
+        },
+        {
+          "name": "Each rocket launcher has 0 rockets",
+          "code": "ABPA-GADC"
+        },
+        {
+          "name": "Each rocket launcher has 2 rockets",
+          "code": "AKPA-GADC"
+        },
+        {
+          "name": "Each rocket launcher has 6 rockets",
+          "code": "A3PA-GADC"
+        },
+        {
+          "name": "Each rocket launcher has 8 rockets",
+          "code": "BBPA-GADC"
+        },
+        {
+          "name": "Each rocket launcher has infinite rockets",
+          "code": "AXAT-AA3A"
+        },
+        {
+          "name": "Highlighting Filed Option By Default (Options Menu)",
+          "code": "AYTT-AAEL"
+        },
+        {
+          "name": "Infinite credits",
+          "code": "AVHT-AA6W"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AXXA-CA6C"
+        },
+        {
+          "name": "Infinite energy",
+          "code": "R1XA-C6W2"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ADWT-CR6T"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "FF0857:0009"
+        },
+        {
+          "name": "Infinite Ammo Secondary Weapon",
+          "code": "FF3A29:0008"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Credits",
+          "code": "FF085B:0009"
+        },
+        {
+          "name": "Infinite Time At Continue",
+          "code": "FF0856:0009"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-11153-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time At Continue",
+          "code": "FF0857:0009"
+        }
+      ]
+    }
+  ]
+}

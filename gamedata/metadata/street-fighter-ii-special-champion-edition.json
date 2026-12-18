@@ -1,0 +1,537 @@
+{
+  "title": "Street Fighter II': Special Champion Edition",
+  "category": "Games",
+  "developer": "Capcom",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 96
+        },
+        {
+          "score": 98
+        },
+        {
+          "score": 96
+        },
+        {
+          "score": 99
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 98
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.4276
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-12016,0.0",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-12016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Capcom USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-09-18"
+        }
+      ],
+      "barcodes": [
+        "0 13388 16001 3"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "13fe08a1",
+          "md5": "94c07e0d90ecb7a7745d5eec376b1d61",
+          "sha1": "a5aad1d108046d9388e33247610dafb4c6516e0b",
+          "sha256": "d9224423c80754a4ee945f7348d7478d56a134654a9389e02cd82caab76dddef",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Street Fighter II' - Special Champion Edition (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Smash Into The Next Level!\n\nFrom the corners of the globe come twelve of the toughest fighters to ever prowl the streets. Choose your champion and step into the arena as one of the eight original challengers or as one of the four Grand Masters! Pound your opponent as Balrog and knock them out for the count. Tower over your prey as Sagat and daze them with your awesome Tiger Shot. Slash your opponent with Vega's claw and send them running for cover. Or strike fear into your enemies as M. Bison, the greatest Grand Master of them all!\n\n- Two games in one! Play Champion Edition or the new Hyper mode!\n- 24 Megs of heart-stopping martial arts action!\n- Choose from any of 12 unique fighters. Each with their own unique fighting style and special attacks!\n- Features a new Group Battle Mode. Only for the Sega Genesis!"
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-12016,0.0",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "a81527b7",
+          "md5": "e3b495bfb3cce24a35baa0431d19c0bb",
+          "sha1": "8e808ed1f7429f65d9e8a11db2ff1b4e4f96df7c",
+          "sha256": "3cc2927ce316ba2505afefe67dcd215f775f6220900c7d6eef518bfc824dce54",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Street Fighter II' - Special Champion Edition (USA) (Virtual Console)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-12016,0.0",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-07-30",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7ffa8b23",
+          "md5": "1797c118f0306efbccb420834a588482",
+          "sha1": "de60ef3df5fa3b6881d3ed2ac7b43bc8e93923aa",
+          "sha256": "7374fb995cc85f759898d5d184c1490b307303939037f72bece7801848195ae7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Street Fighter II' - Champion Edition (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1090-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Street Fighter II': Special Champion Edition"
+        },
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Arcade Legends Street Fighter II': Special Champion Edition"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1090"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-10-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "56d41136",
+          "md5": "a04172760031920dd7c37c1080457fa0",
+          "sha1": "2a406e2e4743de98785c85322f858abfb8221ae0",
+          "sha256": "f7723402758d54f9df17cb2f0b2671404aa2d0acbc1479afdec16ae302aaf2a2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Street Fighter II' - Special Champion Edition (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "From the corners of the globe come twelve of the toughest fighters ever to prowl the streets. Pound your opponent as Balrog. Daze them with your awesome Tiger Shot as Sagat! Slash them with Vega's Claw! Choose one of twelve challengers or step into the arena as one of the Grand Masters!"
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "id": "MK-1090-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Street Fighter II': Special Champion Edition"
+        },
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Arcade Legends Street Fighter II': Special Champion Edition"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "ed3f3e20",
+          "md5": "727d88b508e960db9433e81e97603ce1",
+          "sha1": "379a7af5768d5badc348e626712af8c6ea1bff76",
+          "sha256": "88aa8bd461368a2753766effca64da5b9fb2e7e9ee5361d711a66d0ce36a5bf0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Street Fighter II' - Special Champion Edition (Europe) (Virtual Console)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Radica",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "MK-1090-00",
+      "regions": [
+        "world"
+      ],
+      "titles": [
+        {
+          "region": "world",
+          "language": "en",
+          "title": "Arcade Legends Street Fighter II': Special Champion Edition"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "12caa444",
+          "md5": "a205d4aa13a499ab1599c39c277374aa",
+          "sha1": "72ce8622949b64be1a3e90c9817942615e24d416",
+          "sha256": "57de0045324192c15a3a7f6062e4845b83ebbc0607e0fca8dd4249298edda3d0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Arcade Legends Street Fighter II' - Special Champion Edition (World) (Radica)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-12016,0.1",
+      "id_use": "own",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Arcade Legends Street Fighter II': Special Champion Edition"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-03-25",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7bb62db2",
+          "md5": "1d2b70eb229480eb5d4bb79bfbd65e59",
+          "sha1": "c837129d430120a462cf895306dc718665cf9dc6",
+          "sha256": "6d2705a2e159c7b46beb2a9f7cd1c4599ae4467989ee1f29387d9a8bb6099161",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Street Fighter II' - Champion Edition (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-12033,0.0",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ストリートファイターIIダッシュプラス"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Street Fighter II' Plus: Champion Edition"
+        },
+        {
+          "region": "kr",
+          "language": "en",
+          "title": "Street Fighter II' Plus: Champion Edition"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-12033"
+        },
+        {
+          "region": "kr",
+          "number": "GM93038JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Capcom"
+        },
+        {
+          "region": "kr",
+          "name": "Capcom"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-09-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "2e487ee3",
+          "md5": "8828f4691cfbb4b9f2448ee4ca9c2755",
+          "sha1": "0d624f1a34014ead022dd8d5df1134a88eca69bb",
+          "sha256": "ae07a6fd26590571d4bfc73b678e1aa38cb1a1466cf93f3af3714a45cad4bf60",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Street Fighter II' Plus - Champion Edition (Japan, Korea) (Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "真のストリートファイターとしての威信を賭けて…\n\n自らの肉体を限界まで鍛え抜き、精神を研ぎすませ！勝利のみがすべての闘いの火ぶたが、いま、切って落とされた！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Staking your pride as a true Street Fighter...\n\nTrain your body to its limits and sharpen your mind! The battle where victory alone is everything has now begun!"
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-12033,0.0",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Street Fighter II' Plus: Champion Edition"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "95a351f5",
+          "md5": "73e423b24b47abc3edfd6de4ede26541",
+          "sha1": "9d507da08660ef27e45f54a214bea5ae9ee4cd3a",
+          "sha256": "3c5bcae30edc5f411aaeea8252bbbacc5fd7a3e71173852a0cda0e8a0ecafa1f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Street Fighter II' Plus - Champion Edition (Japan) (Virtual Console)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

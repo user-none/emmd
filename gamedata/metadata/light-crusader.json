@@ -1,0 +1,478 @@
+{
+  "title": "Light Crusader",
+  "category": "Games",
+  "developer": "Treasure",
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.25
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.826
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-01187-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1187-05"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-09-22"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "52c7252b",
+          "md5": "20269e49021b8f5d85073453b2e8349e",
+          "sha1": "4352ae7ba1316e4384c4632be80f2fe277443f51",
+          "sha256": "a2da1515880bbd2be5e836f0c66e938c1e156add0146ee40ec6228e7e79a3f7c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Light Crusader (Europe) (En,Fr,De,Es)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-01187-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1187"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-10-25"
+        }
+      ],
+      "barcodes": [
+        "0 10086 01720 5"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "beb715dc",
+          "md5": "2869e0d4ad512a1fbd9b79d6937d9446",
+          "sha1": "df58fbcbede4b9659740b5505641d4cc7dd1b7f8",
+          "sha256": "0d6d7466ce8c9536f36c3a818413974e8c2a7bbb8922cc4d987fc8885becc637",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Light Crusader (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Fight your way through a dungeon of evil! Innocent people are vanishing, victims of horrifying magic. You, a master swordsman, are challenged to save them! Only your sword and razor sharp mind will help you survive the lethal labyrinth, rescue the people and save the kingdom!\n\n- Brutal real-time arcade-style fighting against legions of gruesome and deadly dungeon monsters!\n- Incredible 3-D graphics make the action real!\n- Solve intricate 3-D puzzles or perish!\n- Save up to four games so you can fully explore the expansive playing environment."
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "MK-01187-00",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en",
+        "ja",
+        "fr",
+        "de",
+        "es"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "600e5709",
+          "md5": "4d33352309f278d46e967174490e61b4",
+          "sha1": "a249d61a0002d34686110fd4cd9ff574cc0d5822",
+          "sha256": "36da46ae7c735be29f6a515ae044c7a40de0692d5a45531f546f36c73f96102c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Light Crusader (Europe) (En,Ja,Fr,De,Es) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "MK-01187-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "84390291",
+          "md5": "5c9a2a51cb754884b78b5bc9bb554131",
+          "sha1": "8dd26603a26fd6177d97845748e66fbabf93353f",
+          "sha256": "6238ace8e0d2d3089aa1f4de65fd893d60d9a124bc02b7c3b7e73d9533212a2d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Light Crusader (USA) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-01187-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-06-08",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e350ccfa",
+          "md5": "07f0620dd8ad5d278b7981607da9f504",
+          "sha1": "0bf26dba5324471532db776da1ee4c0c06add1e5",
+          "sha256": "b1b812dee316c925652fe06f0f37ac4237e6838c6bdb1872c06912edf57158c2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Light Crusader (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-005545-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ライトクルセイダー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5545"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-05-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "237076a4",
+          "md5": "53673755ae0c01f8443293e3d846e910",
+          "sha1": "2b8c0931c33c143d41ef7cff6a8dbb9b8351d613",
+          "sha256": "34c439f67a29782a97f4151384ad429566a45767efcc0ff3ee0b7ba7daade4ae",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Light Crusader (Japan) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "地下迷宮で、新たな戦いが始まる。\n\nウォーターフォードの国王に仕える歴戦の剣士、デビッド・ランダー。幾多の戦いで消耗していた彼は、休養を兼ね、隣国のグリーンロッドを訪れた。しかし、久しぶりのグリーンロッドに異変を感じとったデビッドは、即座にウェーデン王を訪ね、そこで行方不明者が続発していることを知る。王に依頼をうけ、事件の真相究明に乗り出したデビッド。やがて彼は、グリーンロッドの地下に迷宮を発見。さらに、この事件に魔法使いギルドが関わっていることをつきとめた。ギルドの狙いとは果たして………?!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "In an underground labyrinth, a new battle begins.\n\nDavid Lander, a veteran swordsman in the service of the King of Waterford. Worn down by countless battles, he visited the neighboring kingdom of Green Row, partly to rest. However, sensing that something was wrong in Green Row, which he had not visited in a long time, David immediately called on King Weeden, and there learned that people had been disappearing one after another. At the King's request, David set out to uncover the truth behind the incidents. Before long, he discovered a labyrinth beneath Green Row. He further determined that a guild of wizards was involved in these incidents. What could the guild's aim be.........?!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-005545-00",
+      "regions": [
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "kr",
+          "number": "GM95004JG"
+        }
+      ],
+      "languages": [
+        "en",
+        "ko"
+      ],
+      "release_dates": [
+        {
+          "region": "kr",
+          "date": "1995-07-22"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "6d0cbcb2",
+          "md5": "8d4fa22fdf9ad5515e37f690c8490152",
+          "sha1": "0f018f95b4933bb5b3b3a91cee8b9a8ecb376942",
+          "sha256": "ac95422e4368f79ea0cac675c96d4e91b27e1d30249f49bdc4ba84cea113ab37",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Light Crusader (Korea) (En,Ko)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "G-005545-00",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f6550938",
+          "md5": "7e3b7318db56ffd148cb35f031baa968",
+          "sha1": "8e283b602ac5215f507b80ef5cab7638ceff58a9",
+          "sha256": "f87595a51c7ab669f4e4f74413c3da0bf8f8d9ed75185f2a0be4be990ff808e5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Light Crusader (Japan) (En,Ja) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

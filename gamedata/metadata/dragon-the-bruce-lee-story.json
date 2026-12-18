@@ -1,0 +1,197 @@
+{
+  "title": "Dragon: The Bruce Lee Story",
+  "category": "Games",
+  "developer": "Acclaim Entertainment",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 3,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81496-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81496"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "efe850e5",
+          "md5": "94ebb9a19bbb7b5749bf07ab3ce8fbb9",
+          "sha1": "01b45b9865282124253264c5f2e3d3338858ff92",
+          "sha256": "e20cd445344585e77a8dd0d094198bb495949a7564259da3a4b3abee62e151a9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dragon - The Bruce Lee Story (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Martial arts action is defined by only one man: Bruce Lee! Now enter the world of Dragon for the ultimate martial arts showdown... authentic, fierce, brutal. It's a jeet kune do fight to the finish with multiple combat modes, deadly weapons and chain-wielding villains. In the end, you must face The Phantom... in a mystical battle for your very soul!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70286-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70286-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-10-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "fdeed51d",
+          "md5": "a279a2fa2317f9081ba02226cce6b1ed",
+          "sha1": "d6fb86d73e1abc7b7f1aecf77a52fa3f759aedb1",
+          "sha256": "39d53da6984fed311400b319af5724b93059300ef76c5a1ec872d1a8083801e3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dragon - The Bruce Lee Story (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Enter the world of Dragon. A place where the martial arts legend Bruce Lee lived for 32 troublesome years. A place where you will encounter a multitude of the smartest and fiercest opponents ever to be seen in a Mega Drive beat-'em-up. At your disposal is a devastating array of over 35 different fighting moves. You will need them...\n\n- Contains three different fighting styles: Mantis, Fighter and Nunchuku.\n- Many secret special moves to discover.\n- Using a Multi Tap, three human opponents can fight to the finish."
+        }
+      ]
+    }
+  ]
+}

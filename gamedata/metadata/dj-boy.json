@@ -1,0 +1,252 @@
+{
+  "title": "DJ Boy",
+  "category": "Games",
+  "developer": "Inter State",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.3839
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 30
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-33016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "33016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Kaneko USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "dc9f02db",
+          "md5": "6aef0333e2b1a495c867577ccf037493",
+          "sha1": "981f0eeffa28210cc55702413305244aaf36d71c",
+          "sha256": "01a6e923b4f5ab75bb54e40b387bfccfba13f2b71e107f654e0a0a1fae0a933e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "DJ Boy (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You're the Roller Game champ, DJ Boy. You're on your way to Cigaretch City to take part in the Roller Game competition! Everybody in Cigaretch City is all excited - except the mean leader of the \"Bad Boyz\" roller team, I.B. Kool. He and his gang will do anything to keep you from winning!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4032-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＤＪボーイ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4032"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-05-19"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "202abaa8",
+          "md5": "ad9540bec43c7584508c14ffdd1ce690",
+          "sha1": "c66b2e00b8a9172a76f5e699730c7d88740b5dd7",
+          "sha256": "83f1e7d041a65352db0e883986db2061ed3b33e072b5e4cbf7d3973112486044",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "DJ Boy (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ぶっち切りのローラーアクション！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Unstoppable roller action!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1139-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1139-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "860e749a",
+          "md5": "99334237bb08083ee70120f54f6973ef",
+          "sha1": "d2f111c240d0165a231c236e9ae6e62e73ca9caa",
+          "sha256": "1fea74cb32058da61800e45e28c5e50c498e5d32209c95e14459a23b0a47e7ab",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "DJ Boy (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "You're the Roller Game champ, DJ Boy. You're on your way to Cigaretch City to take part in the Roller Game competition! Everybody in Cigaretch City is all excited - except the mean leader of the \"Bad Boyz\" roller team, I.B. Kool. He and his gang will do anything to keep you from winning!"
+        }
+      ]
+    }
+  ]
+}

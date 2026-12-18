@@ -1,0 +1,168 @@
+{
+  "title": "Cyberball",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Mega Modem"
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5373
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 52
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004027-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サイバーボール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1109"
+        },
+        {
+          "region": "jp",
+          "number": "G-4027"
+        },
+        {
+          "region": "eu",
+          "number": "1109"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-09"
+        },
+        {
+          "region": "jp",
+          "date": "1990-07-28"
+        },
+        {
+          "region": "eu",
+          "date": "1990-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "76120e96",
+          "md5": "e19be4bcb50e4908c5b9af3bd69caa39",
+          "sha1": "4e459751ced8956326602c581b8b169f8e716545",
+          "sha256": "37a34499efc39c507d172dbea7944b91598bbc07ba3c6b7ad4810bb50df40530",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Cyberball (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "ja",
+          "text": "近未来のフットボールゲーム。キックオフ！"
+        },
+        {
+          "region": "us",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The football game of the near future. Kick off!"
+        }
+      ]
+    }
+  ]
+}

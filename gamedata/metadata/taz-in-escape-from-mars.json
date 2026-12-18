@@ -1,0 +1,513 @@
+{
+  "title": "Taz in Escape from Mars",
+  "category": "Games",
+  "developer": "HeadGames",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 54
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1546-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1546"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "62009f8c",
+          "md5": "6f8c3ca5a9c937eec69784c133d84e1d",
+          "sha1": "7aa9c7b74541d414d81aa61d150803c3b3b1701b",
+          "sha256": "5509454e9032fe2158d6c84a5cad6c74f976e7416315e9bf76e99968b0903588",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Taz in Escape from Mars (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Gggrrrrr!\n\nHot-tempered Taz is kidnapped and caged... in a zoo... on Mars! But Marvin the Martian is messing with the wrong Earthling! Taz is whirling his way outta' there - even if he has to gobble the whole planet!\n\n- This Taz game is better than ever, with all-new moves! Taz whirls upside down, ricochets off walls, drills through rocks, spins in a Taz tornado, and eats, eats, eats!\n- Hot-tempered Taz tangles with Road Runner, Wile E. Coyote, Yosemite Sam and more Looney Tunes stars!!\n- Gigantic levels of interplanetary Taz-tantrums! Taz fights snorting bulls, flying eyeballs, loop-de-loops on a maze of pipes, and rattles up mine shafts. There's even a Mini-Taz and a Jumbo-Taz!\n- Side-splitting cartoon-quality slapstick, super animations and totally radical gameplay!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1546-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1546-50"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-09-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "62100099",
+          "md5": "0cca15206dd1e2eb619d699f2e3f32b5",
+          "sha1": "1edd44d9f9d1d410b6a9ec37647a04d9b50b549e",
+          "sha256": "f9a75a054ca68e31853c363b99436e99714e5221fd1ba7ea6ff8addd5139aca0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Taz in Escape from Mars (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id_use": "none",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-03-09",
+      "media": [
+        {
+          "size": 1939766,
+          "crc32": "e3c2271e",
+          "md5": "0bc8a4f411dfd142799fe3c4a8c1771b",
+          "sha1": "587e57673dfec493231f410677e7b380484bf7d2",
+          "sha256": "48321f750e8ed17c51bc6b48bbb85e25327e6f354b01e1eec96179a64537abc0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Escape from Mars Starring Taz (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-1032-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-04-18",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "bfa776ec",
+          "md5": "2488886aac3803fd65d802ad22274bc5",
+          "sha1": "e35e8019b3a89319fd22dfee444741b955820afd",
+          "sha256": "70ced93187ed30cd802ef631121198e22528acfdbea4cb398c4a475581f743bb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Escape from Mars Starring Taz (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "MK-1032-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-05-09",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "11727086",
+          "md5": "996845de9bc4cbe6dfb5c545baea2af9",
+          "sha1": "a2d00ac89176dc61d4f736a8c65bd7153c184293",
+          "sha256": "953709f665808233639b2bd72f03b8c7b1991aa847d5c8d5d663ca10a2ccb17c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Escape from Mars Starring Taz (USA) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 4",
+      "content": "beta",
+      "id": "MK-1032-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-05-18",
+      "media": [
+        {
+          "size": 759172,
+          "crc32": "6e2666de",
+          "md5": "8f5cf9d95f7d12bbc5013b10e64b4635",
+          "sha1": "c046885fbf4d654b636c0c1ea9fd65acc3b18da3",
+          "sha256": "00c6216ecaf93c87182b088e16b5b765de955038ebda1a434da3f20e0686aa3c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Escape from Mars Starring Taz (USA) (Beta 4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 5",
+      "content": "beta",
+      "id": "MK-1032-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-05-23",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ea344fd2",
+          "md5": "6f3b47b1a5e65f4764006901e4c09d0d",
+          "sha1": "92a7563beb8e4957251d7fff29354f0dc6aa0394",
+          "sha256": "ecaadd5abea52db2b7949edfb5d17f8da88ba643ff5d5b6596fe1b2ae27e677c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Escape from Mars Starring Taz (USA) (Beta 5)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 6",
+      "content": "beta",
+      "id": "MK-1546-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-06-02",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "39f345c2",
+          "md5": "b5ebc410e529697d4f3d3fe0c50d29ea",
+          "sha1": "1ccdb04cea4a0dfc816e8fd9552f77d201504002",
+          "sha256": "43935ba84e31779a4c18a4b23fa7d53440855f51651e5e8db36b47fd288cb8c9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Escape from Mars Starring Taz (USA) (Beta 6)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 7",
+      "content": "beta",
+      "id": "MK-1546-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-06-07",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "3481e709",
+          "md5": "8e5b5bbbfefe97a34bf4c2737ee37e94",
+          "sha1": "5ecc3a4754507410830039e6b27d81b675727d43",
+          "sha256": "c6474106bda8195354891b61ace017121ce616bbf53ef3457ec6e8af65d597a9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Escape from Mars Starring Taz (USA) (Beta 7)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 8",
+      "content": "beta",
+      "id": "MK-1546-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-06-10",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "832f4cb4",
+          "md5": "6ae1f1568fa438a4d3aaf890cc9701a7",
+          "sha1": "48199482c13bcf49461fd5459617e75497fadcf9",
+          "sha256": "41236891facf3375fcfd06587e3d76ebb1c25c1324cec72d4eece08744dc36d0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Escape from Mars Starring Taz (USA) (Beta 8)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 9",
+      "content": "beta",
+      "id": "MK-1546-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-06-14",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "2badb65b",
+          "md5": "1292d0784a3f521602ae8d6e26c5add8",
+          "sha1": "74b701be56a7a7ba286dcf354fbe646d0b9ce73a",
+          "sha256": "40569cc5012597fb3cfecd0b6b8835ffbb75ed53d99974d6742ecf38449f7e19",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Escape from Mars Starring Taz (USA) (Beta 9)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 10",
+      "content": "beta",
+      "id": "MK-1546-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-06-18",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "3c4b1e9c",
+          "md5": "b20af36143737133b6a37b7aeb07192f",
+          "sha1": "b81fe7b3656f859f51f60bd7d368ffc62c8bb615",
+          "sha256": "ab91a2f9ea891af63cfb0fd03a23a2f4048e4c42568cd0fd8d7bd99dcf9236a1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Escape from Mars Starring Taz (USA) (Beta 10)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 11",
+      "content": "beta",
+      "id": "MK-1546-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-06-20",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f00f4203",
+          "md5": "7a40205b30d8780d3d95ea66dffcdc34",
+          "sha1": "de7927962c29477b3bf0392f27e07b44daf185c9",
+          "sha256": "8e94217cd119b905ed1a56df047ad95524df6659d8644e02ef30e4abcf56cf6e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Escape from Mars Starring Taz (USA) (Beta 11)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

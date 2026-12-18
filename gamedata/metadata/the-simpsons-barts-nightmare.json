@@ -1,0 +1,129 @@
+{
+  "title": "The Simpsons: Bart's Nightmare",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 39
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08121602",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81216"
+        },
+        {
+          "region": "eu",
+          "number": "T-81216-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-08"
+        },
+        {
+          "region": "eu",
+          "date": "1993-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "24d7507c",
+          "md5": "f720f63e5eb7e29efa8e652a1652f223",
+          "sha1": "fb95b7fdf12dcf62883dabf65d2bf8ffa83786fc",
+          "sha256": "4340b458674a0f7e0a9614816ef02f17629a39ee3bef2b8fe326689027836c52",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Simpsons, The - Bart's Nightmare (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "I can hear you saying: \"Bart Simpson lost his homework? Suuure. What's his lame excuse this time?\"\n\nHey, I swear, I fell asleep!\n\nWhat a nightmare. Eight levels, each one scarier than the last, with villains like Homer Kong, Momthra, and Barney Gumble riding a pink elephant. I have to collect a page on each level, before I wake up and blow the whole assignment!\n\nYou're my only hope, man."
+        }
+      ]
+    }
+  ]
+}

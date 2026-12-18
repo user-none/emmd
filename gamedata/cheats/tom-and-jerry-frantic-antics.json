@@ -1,0 +1,141 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-112016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enabled Cheat Code - Freeze Time",
+          "code": "ADDT-YA2T"
+        },
+        {
+          "name": "Enabled Cheat Code Invincibility",
+          "code": "AD1T-YA9E"
+        },
+        {
+          "name": "Enabled Cheat Code Invincibility - Tom and Jerry - Frantic Antics (Japan) (En)",
+          "code": "AD2A-YA6E"
+        },
+        {
+          "name": "Enabled Cheat Code View Ending",
+          "code": "A37T-YA92"
+        },
+        {
+          "name": "Enabled Cheat Code View Ending - Tom and Jerry - Frantic Antics (Japan) (En)",
+          "code": "RF7T-Y612"
+        },
+        {
+          "name": "Enabled Cheat Code World Selection",
+          "code": "AB8A-YA2T"
+        },
+        {
+          "name": "Freeze Time - Tom and Jerry - Frantic Antics (Japan) (En)",
+          "code": "AMDT-YA8W"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AMFA-AA5W"
+        },
+        {
+          "name": "Freeze Time Continue - Tom and Jerry - Frantic Antics (Japan) (En)",
+          "code": "AMFT-YA2W"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AMBT-AA5Y"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AM2A-YA2C"
+        },
+        {
+          "name": "Infinite Energy - Tom and Jerry - Frantic Antics (Japan) (En)",
+          "code": "AM2A-YA7C"
+        },
+        {
+          "name": "Infinite footballs",
+          "code": "RHMT-Y6X0"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AMBA-YA6A"
+        },
+        {
+          "name": "Infinite Time (May Need To Switch Off)",
+          "code": "AMDT-YA3W"
+        },
+        {
+          "name": "Infinite Weapon",
+          "code": "AWVA-YA7N"
+        },
+        {
+          "name": "Infinite Weapon - Tom and Jerry - Frantic Antics (Japan) (En)",
+          "code": "R0VA-Y606"
+        },
+        {
+          "name": "Invincibility",
+          "code": "DH1T-YASC"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R11T-Y600"
+        },
+        {
+          "name": "Jump higher",
+          "code": "JDZA-YNHL"
+        },
+        {
+          "name": "Keep Your Fish If You Die",
+          "code": "AMAA-YA66"
+        },
+        {
+          "name": "Start Each Life With Much More Energy",
+          "code": "9S2T-YAFA"
+        },
+        {
+          "name": "Timeout",
+          "code": "2DCT-YALA"
+        },
+        {
+          "name": "Tom is Sleepy And Jerry is Mad",
+          "code": "A1NA-YANC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "FFFC25:000A"
+        },
+        {
+          "name": "Infinite Energy - Tom and Jerry - Frantic Antics (Japan) (En)",
+          "code": "FFCDFD:009F"
+        },
+        {
+          "name": "Infinite Fish Bones",
+          "code": "FFFC29:0009"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFD52F:0081"
+        },
+        {
+          "name": "Infinite Hearts - Tom and Jerry - Frantic Antics (Japan) (En)",
+          "code": "FFFC1B:0003"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFFC1B:0063"
+        },
+        {
+          "name": "Infinite Time (Tens Digit)",
+          "code": "FFFC0F:0009"
+        },
+        {
+          "name": "Keep Fish/Cheese After The Death",
+          "code": "FFFC29:0099"
+        }
+      ]
+    }
+  ]
+}

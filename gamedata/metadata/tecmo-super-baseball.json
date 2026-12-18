@@ -1,0 +1,73 @@
+{
+  "title": "Tecmo Super Baseball",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-36046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-36046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tecmo"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "227a1178",
+          "md5": "c80226c339708c9375e7c207a2b3a9ab",
+          "sha1": "f2ecc7b32cef29f22eb4a21a22be122bd4bad212",
+          "sha256": "938895e38546901657cd5755bc1a63e6f4e2d5edeed687598f8997efc22fe843",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tecmo Super Baseball (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "This is it! The baseball game sports fans have been asking for. Tecmo Super Baseball is up to the minute with real players from the '94 season roster. This game has all of the super statistical features that have made Tecmo sports games famous. So, whether you want to play one game against a friend or a whole season with a group of friends, Tecmo Super Baseball is the logical choice. It's fun, it's fast, it's real baseball... only from Tecmo!!\n\n- A roster of 700 real major league players\n- Team and player statistics\n- Season-saver back-up battery\n- Substitutions and injuries\n- One- or two-player action\n- Tournament-style play\n- Regular, reduced or short season\n- Digitized speech"
+        }
+      ]
+    }
+  ]
+}

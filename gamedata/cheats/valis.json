@@ -1,0 +1,156 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-49083-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite HP",
+          "code": "BCDT-AA2C"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "A2GA-AA66"
+        },
+        {
+          "name": "Infinite MP",
+          "code": "AKEA-AA9Y"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-49196-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Almost invincible",
+          "code": "D4DA-AA3W"
+        },
+        {
+          "name": "Almost invincible",
+          "code": "D4LT-AA6J"
+        },
+        {
+          "name": "Always do the high jump",
+          "code": "AKDA-AA76"
+        },
+        {
+          "name": "Don't fall when you walk off ledges (walk on air)",
+          "code": "RZGT-A6ZT"
+        },
+        {
+          "name": "Enabled Unused Cheat Code? Restore HP/MP",
+          "code": "REET-A614"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "R0DT-A6VE"
+        },
+        {
+          "name": "Infinite HP",
+          "code": "ALDT-AA3C\nAWZA-AA8E\nAKJA-AA5C\nAXRA-CA2R\nAXDT-CA3G"
+        },
+        {
+          "name": "Infinite Hp",
+          "code": "R0MA-A6TT"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJET-AA8G"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJGA-AA66"
+        },
+        {
+          "name": "Infinite Mp",
+          "code": "AK2A-AA52"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AJFA-AA58"
+        },
+        {
+          "name": "Invincibility",
+          "code": "D4DA-AR3W"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0DA-A6VT\nR0ZA-A6XE\nRZJA-A6WR\nR1RA-C6TG\nR1DT-C6TG"
+        },
+        {
+          "name": "Invincible against quake (the magic of the 1st boss)",
+          "code": "R0ZA-A6YY"
+        },
+        {
+          "name": "Jump higher",
+          "code": "6KDA-BA78"
+        },
+        {
+          "name": "Keep power of sword shot after the death",
+          "code": "ATHT-AA8J"
+        },
+        {
+          "name": "Makes the high jump much higher",
+          "code": "53DA-BA70"
+        },
+        {
+          "name": "Move faster when walking",
+          "code": "JBGT-BJ0J\nJBHA-BLVE"
+        },
+        {
+          "name": "Move faster when walking and jumping at the same time (diagonally)",
+          "code": "JBHA-BJYW\nJBHA-BLY8"
+        },
+        {
+          "name": "Pause the game to refill your HP and MP",
+          "code": "BJET-AA76"
+        },
+        {
+          "name": "Slower descent when jumping or falling",
+          "code": "BBGA-AAFT"
+        },
+        {
+          "name": "Start a new game with a stronger sword and shot",
+          "code": "SAHT-BEZJ"
+        },
+        {
+          "name": "Start a new game with all 6 magic spells",
+          "code": "A2JA-AAD6"
+        },
+        {
+          "name": "Super slow descent when jumping or falling",
+          "code": "A3GA-AAFT"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-49196-00"
+      ],
+      "crc32": [
+        "fc962cfc"
+      ],
+      "action_replay": [
+        {
+          "name": "Have All Magic",
+          "code": "FFF45F:0006"
+        },
+        {
+          "name": "Have Full Powered Sword Shot",
+          "code": "FFF455:0003"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFF443:0020"
+        },
+        {
+          "name": "Infinite Magic",
+          "code": "FFF447:0018"
+        }
+      ]
+    }
+  ]
+}

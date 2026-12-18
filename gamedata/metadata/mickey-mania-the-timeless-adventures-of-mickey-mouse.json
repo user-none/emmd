@@ -1,0 +1,366 @@
+{
+  "title": "Mickey Mania: The Timeless Adventures of Mickey Mouse",
+  "category": "Games",
+  "developer": "Traveller's Tales",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.3
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-93156-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-93156"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sony Imagesoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "629e5963",
+          "md5": "965536e24760755413ae316d935710b1",
+          "sha1": "20779867821bab019f63ce42e3067ffafb4fe480",
+          "sha256": "b376adaa4b273eb3c879129a38cbe5b4d43efe9848849e953a015dd2d921ee0f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mickey Mania - The Timeless Adventures of Mickey Mouse (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's the game that's got everyone talking! Join Mickey on this incredible, action-packed journey through 25 graphically stunning levels. It's the greatest game play ever for the greatest Disney character of all-time. You and Mickey will meet a host of hilarious and sometimes formidable characters from six of Mickey's best-loved animated features, including Steamboat Willie, The Mad Doctor, Moose Hunters, Lonesome Ghosts, Mickey and the Beanstalk and The Prince and the Pauper. Through the magic of Disney's animators, these six animated features have been brought to life in the form of an interactive game that's destined to be a family classic in the true Disney tradition.\n\n- First time ever that Disney animators have created animations of Mickey Mouse for a video game.\n- Game features six of Mickey's most beloved animated films... brought to life in the form of an interactive game!\n- Thousands of animated frames recreate the exact look and feel of Mickey's history in animated films."
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "T-113016-50",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-07",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7fc1bdf0",
+          "md5": "9c0038c8184a8f6ab7e72ea0fa3ba319",
+          "sha1": "cd80dcd53c9996744eb94ba8702f84d784e83f34",
+          "sha256": "eb36cfb4c7188484f4fd35b1b6e542f80da8f27f2734bb1cfa4342a8f1cb0a90",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mickey Mania - The Timeless Adventures of Mickey Mouse (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "T-113016-50",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-09",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "bab821f2",
+          "md5": "d752591d162bb9ca29381907b5391151",
+          "sha1": "9a5618d067033b67f77cd24585da9ea3f1e31eeb",
+          "sha256": "d941554369104d3cb8a94678a45e8e977e809fb3af524d4922996e2feeebbdb6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mickey Mania - The Timeless Adventures of Mickey Mouse (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4131-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ミッキーマニア"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4131"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-03-31"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "23180cf7",
+          "md5": "b7f2cb46e00e6eeec726646565d850a7",
+          "sha1": "afe3e1c9267e2a7f0bec5e3e951307ebea7f0b04",
+          "sha256": "15d42d99fb4129325182cfb58e406f7abef4483fced74b62fce0950c35006b56",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mickey Mania - The Timeless Adventures of Mickey Mouse (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ミッキーマウスの映画世界へタイムスリップ!!\n\nミッキーマウスが映画の世界で大活躍! 1928年のデビュー作『蒸気船ウィリー』ほか、ミッキーの名作映画6本をゲーム化! 最高のアクションと絶妙なトリックにミッキーといっしょにチャレンジしてください。\n\nスリリングなアクション!!\n\n巧妙な謎とトリック……"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Time slip into the movie world of Mickey Mouse!!\n\nMickey Mouse takes the spotlight in the world of the movies! His 1928 debut \"Steamboat Willie\" and other classic Mickey films, six in all, made into a game! Take on the finest action and ingenious tricks together with Mickey.\n\nThrilling action!!\n\nClever puzzles and tricks..."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-93216-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Mickey Mania"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-93216-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sony Imagesoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "cb5a8b85",
+          "md5": "118727b2aa80b040c04ecb5be651a137",
+          "sha1": "6bcbf683a5d0e9f67b9ed8f79bc593fab594d84a",
+          "sha256": "9abc1adb9860b382b58d36c25eca9b92f1c70e576110b5eccbda6869a818ed8c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mickey Mania (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "The Timeless Adventures of Mickey Mouse\n\nFeaturing characters created by the legendary Disney Studios, an all action technicolour tale incorporating a myriad of gameplay possibilities that will scroll, rotate and propel you through the magical career of the World's most famous cartoon star."
+        }
+      ]
+    }
+  ]
+}

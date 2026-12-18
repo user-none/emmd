@@ -1,0 +1,179 @@
+{
+  "title": "The Incredible Hulk",
+  "category": "Games",
+  "developer": "Probe Software",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-79106-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-79106"
+        },
+        {
+          "region": "eu",
+          "number": "79106-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "U.S. Gold"
+        },
+        {
+          "region": "eu",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-07"
+        },
+        {
+          "region": "eu",
+          "date": "1994-07-22"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "84a5a2dc",
+          "md5": "9990ea46fa6ca7c2e6aa122991d81167",
+          "sha1": "41247e3166ec42b7cada33615da49e53d48fd809",
+          "sha256": "fbb8a9b5d79b0402e58fcbb3a4b7921209f8edcf319b53222ad4942e764045bc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Incredible Hulk, The (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "As The Incredible Hulk you must defeat The Leader's evil forces. Plans are afoot to produce a destructive biochemical army and The Leader has enlisted the assistance of your deadliest foes - Tyrannus, Absorbing Man, Abomination and Rhino in a quest for world domination! The Leader awaits you!"
+        }
+      ]
+    }
+  ]
+}

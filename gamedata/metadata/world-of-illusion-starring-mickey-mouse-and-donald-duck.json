@@ -1,0 +1,343 @@
+{
+  "title": "World of Illusion Starring Mickey Mouse and Donald Duck",
+  "category": "Games",
+  "developer": "Sega CS2",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        },
+        {
+          "score": 98
+        },
+        {
+          "score": 99
+        },
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.1736
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1070-00",
+      "regions": [
+        "us",
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1070"
+        },
+        {
+          "region": "kr",
+          "number": "GM8074JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-03"
+        }
+      ],
+      "barcodes": [
+        "0 10086 01070 1"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "921ebd1c",
+          "md5": "c2c5a4b990ce72f98b7b7f236e66c022",
+          "sha1": "adb0a2edebb6f978c3217075a2f29003a8b025c6",
+          "sha256": "51e48f9ff8d94ddc9aa6f6d744b3227dc7c4d640ba827e8bfe240d1a31b8b498",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World of Illusion Starring Mickey Mouse and Donald Duck (USA, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Caution: This Box Contains Amazing Magic. Take Home And Open Up For Instant Delight!\n\nAlakazam! Here's classic Disney fun with your favorites, Mickey Mouse and Donald Duck. Transported into a world of wonder, Mickey and Donald must perform amazing feats of magic to defeat a crafty Sorcerer and find their way back home!\n\nPoof! Mickey and Donald defeat evil foes with their enchanted cape as they voyage across the glorious skies on a magic carpet, journey through the gigantic forest and explore the ocean floor safe within a giant bubble.\n\nAnd look - the gang's all here! Minnie Mouse, Daisy Duck, Goofy, Pluto, Clarabelle Cow, Huey, Dewey, and Louie all pop in to join the fun.\n\n- Pursue the Sorcerer through 5 bedazzling levels of illusion.\n- Mickey and Donald team up to brave dizzying chasms, dodge furious floods and explore bottomless mine shafts.\n- Magical passwords let you pick up your game where you left off."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4080-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アイラブミッキー＆ドナルド ふしぎなマジックボックス"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "I Love Mickey and Donald: Fushigi na Magic Box"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4080"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-12-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "cb9ee238",
+          "md5": "edb74bc08734149bf11b7f5b1a184741",
+          "sha1": "c79935fdeb680a1a2e76db1aef2c6897e6ee8e4d",
+          "sha256": "86659f446d1f85d6163a1872ce458680bd5a54afd2ed871bc33b083cca6f9cc7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "I Love Mickey and Donald - Fushigi na Magic Box (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "なにが起こるかわからない！\n\nふしぎなマジックボックスの中に入りこんだミッキーとドナルド。ふたりは暗闇の中へまっさかさま――。たどり着いたところは、ふしぎな、ふしぎな魔法とファンタジーの世界。ふたりのゆかいで楽しい、そしてときには手に汗にぎる、冒険の旅が始まります。\n\nそこはふしぎな魔法の世界！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "You never know what will happen!\n\nMickey and Donald have stepped inside a mysterious magic box. The two of them fall headlong into the darkness... Where they end up is a strange, strange world of magic and fantasy. Their fun and delightful, and at times nail-biting, adventure begins.\n\nIt's a mysterious world of magic!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev 1",
+      "id": "G-4080-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アイラブミッキー＆ドナルド ふしぎなマジックボックス"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "I Love Mickey and Donald: Fushigi na Magic Box"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4080"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "277bdb4c",
+          "md5": "b44c84ad8ffd258d016538a4a6ce4b2a",
+          "sha1": "849f9707ba7c308a2833368c7fdf5960de78acfd",
+          "sha256": "695024b0306123e76c2c8077b1b13efcada9a2533829de7f5592be945cb7d566",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "I Love Mickey and Donald - Fushigi na Magic Box (Japan) (Rev 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1070-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1070"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-12-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "121c6a49",
+          "md5": "c6ba2aa696d90bbcc21aec786877fcee",
+          "sha1": "4b7aa8de517516edd9ee5288124f77238fc9ba6b",
+          "sha256": "fac38073769fe9b74de12bf0a2fe53144b4403f211bd15dca5b3ec1f2c63b028",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World of Illusion Starring Mickey Mouse and Donald Duck (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Alakazam! Here's classic Disney fun with your favourites, Mickey Mouse and Donald Duck. Transported into a world of wonder, Mickey and Donald must perform amazing feats of magic to defeat a crafty Sorcerer and find their way back home!"
+        }
+      ]
+    }
+  ]
+}

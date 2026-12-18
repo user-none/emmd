@@ -1,0 +1,223 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-34016-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "1 Hit Kills Stronger Enemies",
+          "code": "RFZA-A6YW"
+        },
+        {
+          "name": "Each Power-Up Item Is Worth 3X Normal",
+          "code": "LCGA-BNWY"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-34016-00"
+      ],
+      "crc32": [
+        "9c175146"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kills Weaker Enemies",
+          "code": "ABXA-AA7Y"
+        },
+        {
+          "name": "Always Have Shark Beam Weapon",
+          "code": "HV3A-BAKN\nBB3A-AABR\nRF3A-A6VY\nHV3T-BAMG\nBB3T-AADJ"
+        },
+        {
+          "name": "Always Have Super Fire Weapon",
+          "code": "HV3A-BAKN\nCB3A-AABR\nRF3A-A6VY\nHV3T-BAMG\nCB3T-AADJ"
+        },
+        {
+          "name": "Always Have Wide Shot Weapon",
+          "code": "HV3A-BAKN\nAB3A-AABR\nRF3A-A6VY\nHV3T-BAMG\nAB3T-AADJ"
+        },
+        {
+          "name": "Enables \"Berserk\" mode.",
+          "code": "RFGA-A610"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "AK8T-AA4L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACAA-AA2A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACAA-AA3E"
+        },
+        {
+          "name": "Start With 1 Bomb",
+          "code": "AFMT-AAEC"
+        },
+        {
+          "name": "Start With 5 Bombs",
+          "code": "AZMT-AAEC"
+        },
+        {
+          "name": "Start With 7 Bombs",
+          "code": "A7MT-AAEC"
+        },
+        {
+          "name": "Start With 9 Bombs",
+          "code": "BFMT-AAEC"
+        },
+        {
+          "name": "Start With 9 Lives.",
+          "code": "BEHT-AAHC"
+        },
+        {
+          "name": "Start With Max Power",
+          "code": "APMT-AAEA"
+        },
+        {
+          "name": "Start With Max Speed",
+          "code": "C3MT-AAE2"
+        },
+        {
+          "name": "Start With Super Max Speed (Faster than what the game normally allows).",
+          "code": "DVMT-AAE2"
+        },
+        {
+          "name": "Start With Ultra Max Speed (Much faster than what the game normally allows)",
+          "code": "E3MT-AAE2"
+        },
+        {
+          "name": "Super Berserk Mode",
+          "code": "RFGA-A610\nGBGA-AAH4"
+        },
+        {
+          "name": "Ultra Berserk Mode",
+          "code": "RFGA-A610\nJBGA-AAH4"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Credits",
+          "code": "FF025F:0063"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-34016-00"
+      ],
+      "crc32": [
+        "2351ce61"
+      ],
+      "game_genie": [
+        {
+          "name": "Have Max Power After You Lose a Life",
+          "code": "APMT-AACA"
+        },
+        {
+          "name": "Keep Regular Weapon Upgrade After You Lose A Life",
+          "code": "BBMT-AACA"
+        },
+        {
+          "name": "Start With 1 Bomb After Losing A Life",
+          "code": "AFMT-AACC"
+        },
+        {
+          "name": "Start With 5 Bombs After Losing A Life",
+          "code": "AZMT-AACC"
+        },
+        {
+          "name": "Start With 7 Bombs After Losing A Life",
+          "code": "A7MT-AACC"
+        },
+        {
+          "name": "Start With 9 Bombs After Losing A Life",
+          "code": "BFMT-AACC"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-34016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Credits",
+          "code": "ATFA-AA3R"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATEA-AA5J"
+        },
+        {
+          "name": "Pause The Game, Press Up, Then Unpause For Debug Menu",
+          "code": "AAFT-BE4G"
+        },
+        {
+          "name": "Play \"Same! Same! Same!\"",
+          "code": "MJGT-AR8N"
+        },
+        {
+          "name": "Start With 10 Credits",
+          "code": "BEEA-BE2A"
+        },
+        {
+          "name": "Start With 100 Credits",
+          "code": "NNEA-BE2A"
+        },
+        {
+          "name": "Start With 26 Credits",
+          "code": "DEEA-BE2A"
+        },
+        {
+          "name": "Start With 4 Credits",
+          "code": "ANEA-BE2A"
+        },
+        {
+          "name": "Start With 5 Lives",
+          "code": "9TEA-BGKC\nAYEA-AABE"
+        },
+        {
+          "name": "Start With 51 Credits",
+          "code": "GJEA-BE2A"
+        },
+        {
+          "name": "Start With 6 Lives",
+          "code": "9TEA-BGKC\nA2EA-AABE"
+        },
+        {
+          "name": "Start With 7 Lives",
+          "code": "9TEA-BGKC\nA6EA-AABE"
+        },
+        {
+          "name": "Start With 8 Credits",
+          "code": "A6EA-BE2A"
+        },
+        {
+          "name": "Start With 8 Lives",
+          "code": "9TEA-BGKC\nBAEA-AABE"
+        },
+        {
+          "name": "Start With 9 Lives",
+          "code": "9TEA-BGKC\nBEEA-AABE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Bombs",
+          "code": "FF042B:0003"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF0287:0003"
+        }
+      ]
+    }
+  ]
+}

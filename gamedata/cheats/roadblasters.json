@@ -1,0 +1,52 @@
+{
+  "sets": [
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Infinite Fuel Main",
+          "code": "ADGA-AAC6"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "D9GA-AAE0"
+        },
+        {
+          "name": "Infinite Special Weapons",
+          "code": "AC6A-AADA\nAC6T-AAF8\nAC7A-AAAE\nAC7A-AAF2"
+        },
+        {
+          "name": "Infinite Special Weapons",
+          "code": "AC6T-AAFW\nAC7T-AAAT\nAC7T-AAC0\nAC8A-AAAL"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RFYA-A61W\nBC4A-AA5Y\nC44A-AA94"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RFYT-A60L\nBC4T-AA8G\nC45A-AA4N"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Fuel Main",
+          "code": "ADGT-AAF4"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "ec6cd5f0"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FF2A5D:0005"
+        }
+      ]
+    }
+  ]
+}

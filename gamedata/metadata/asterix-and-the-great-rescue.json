@@ -1,0 +1,216 @@
+{
+  "title": "Asterix and the Great Rescue",
+  "category": "Games",
+  "developer": "Core Design",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 55
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1532-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1532"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7f112cd8",
+          "md5": "b93b38d6b5b2280bed4797c882b7ab3b",
+          "sha1": "6d73f37fa31dbcc6a8e9e1590f552e084346088c",
+          "sha256": "d65159bb03f3545736ad37ead4aaa65410d304ff3ac9265e03fd455aee7e2b6c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Asterix and the Great Rescue (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Asterix, the feisty little Gaul from ancient France, lays siege to Caesar! Pal Obelix yearns to yank the Empire's tail, too! Straight from the internationally popular comic books, it's action, magic and trickery as the old-world troopers tromp the Roman legions!\n\n- Crusade across the Empire as Asterix or his barrel-bodied buddy Obelix. Caesar's salad days are over!\n- Clobber the Romans with swift fists! Guzzle mystical potions and make magic that always hits the funny bone!\n- Master 50 zones of mazes, puzzles and comical military might to revenge Asterix's kidnapped pals!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "1532-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1532-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "4735fee6",
+          "md5": "9aad38cfe5a2df30a85d8f9de1138bf4",
+          "sha1": "e6353362ba261f1f8efb31e624250e74e1ca0da1",
+          "sha256": "c7bf42d03b445fc87561e7966e349588603bd1fafa47844e6857431e889fead6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Asterix and the Great Rescue (Europe) (En,Fr,De,Es,It)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Wham!!! Biff!!! Pow!!! Asterix is back in another highly exciting adventure. Yet again Asterix and his good friend Obelix are thrown into an amazing adventure, when they find out that Getafix and Dogmatix have been kidnapped by the Romans. Asterix and Obelix must defeat the Romans and bring their friends back home!"
+        }
+      ]
+    }
+  ]
+}

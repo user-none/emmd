@@ -1,0 +1,284 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50446-00"
+      ],
+      "code": "RH9T-860T",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-50446-00"
+      ],
+      "game_genie": [
+        {
+          "name": "15 yards needed for a first down",
+          "code": "SDLT-AADR"
+        },
+        {
+          "name": "20 yards needed for a first down",
+          "code": "YDLT-AADR"
+        },
+        {
+          "name": "30 yards needed for a first down",
+          "code": "8DLT-AADR"
+        },
+        {
+          "name": "Always first down (never lose possession on downs)",
+          "code": "AMJA-AA22"
+        },
+        {
+          "name": "Always goal-to-go (must get touchdown)",
+          "code": "AMLT-AA5Y"
+        },
+        {
+          "name": "Each quarter lasts 1 minute",
+          "code": "HWLT-CABE"
+        },
+        {
+          "name": "Each quarter lasts 2 minutes",
+          "code": "SCLT-CABE"
+        },
+        {
+          "name": "Each quarter lasts 3 minutes",
+          "code": "0WLT-CABE"
+        },
+        {
+          "name": "Each quarter lasts 30 minutes",
+          "code": "BCLT-CRBE"
+        },
+        {
+          "name": "Each quarter lasts 30 seconds instead of 5 minutes",
+          "code": "D4LT-CABE"
+        },
+        {
+          "name": "Each quarter lasts 60 minutes",
+          "code": "CCLT-C6BE"
+        },
+        {
+          "name": "Extra point worth 0 points",
+          "code": "ADKA-BE40"
+        },
+        {
+          "name": "Extra point worth 2 points",
+          "code": "AMKA-BE40"
+        },
+        {
+          "name": "Extra point worth 3 points",
+          "code": "ASKA-BE40"
+        },
+        {
+          "name": "Extra point worth 4 points",
+          "code": "AXKA-BE40"
+        },
+        {
+          "name": "Extra point worth 5 points",
+          "code": "A1KA-BE40"
+        },
+        {
+          "name": "Extra point worth 6 points",
+          "code": "A5KA-BE40"
+        },
+        {
+          "name": "Extra point worth 7 points",
+          "code": "A9KA-BE40"
+        },
+        {
+          "name": "Extra point worth 8 points",
+          "code": "BDKA-BE40"
+        },
+        {
+          "name": "Field goal worth 0 points",
+          "code": "ADKA-BE5G"
+        },
+        {
+          "name": "Field goal worth 1 point",
+          "code": "AHKA-BE5G"
+        },
+        {
+          "name": "Field goal worth 2 points",
+          "code": "AMKA-BE5G"
+        },
+        {
+          "name": "Field goal worth 4 points",
+          "code": "AXKA-BE5G"
+        },
+        {
+          "name": "Field goal worth 5 points",
+          "code": "A1KA-BE5G"
+        },
+        {
+          "name": "Field goal worth 6 points",
+          "code": "A5KA-BE5G"
+        },
+        {
+          "name": "Field goal worth 7 points",
+          "code": "A9KA-BE5G"
+        },
+        {
+          "name": "Field goal worth 8 points",
+          "code": "BDKA-BE5G"
+        },
+        {
+          "name": "Have 5 plays to get a first down",
+          "code": "A5JA-AAA8"
+        },
+        {
+          "name": "Have 6 plays to get a first down",
+          "code": "A9JA-AAA8"
+        },
+        {
+          "name": "Have 7 plays to get a first down",
+          "code": "BDJA-AAA8"
+        },
+        {
+          "name": "Home team starts with 0 timeouts instead of 3",
+          "code": "ACWA-AAG6"
+        },
+        {
+          "name": "Home team starts with 1 timeout",
+          "code": "AGWA-AAG6"
+        },
+        {
+          "name": "Home team starts with 2 timeouts",
+          "code": "ALWA-AAG6"
+        },
+        {
+          "name": "Home team starts with 5 timeouts",
+          "code": "A0WA-AAG6"
+        },
+        {
+          "name": "Home team starts with 9 timeouts",
+          "code": "BGWA-AAG6"
+        },
+        {
+          "name": "Infinite timeouts for both teams",
+          "code": "RG3T-A6WG"
+        },
+        {
+          "name": "No time limit (game lasts forever)",
+          "code": "CCDA-CA2L"
+        },
+        {
+          "name": "Only have 1 play to get a first down",
+          "code": "AMJA-AAA8"
+        },
+        {
+          "name": "Only have 2 plays to get a first down",
+          "code": "ASJA-AAA8"
+        },
+        {
+          "name": "Only have 3 plays to get a first down",
+          "code": "AXJA-AAA8"
+        },
+        {
+          "name": "Only need 5 yards for a first down",
+          "code": "FDLT-AADR"
+        },
+        {
+          "name": "Play clock frozen (use on 2-player game only)",
+          "code": "ALCT-CA7T"
+        },
+        {
+          "name": "Play clock starts at 35 seconds instead of 45",
+          "code": "ESPT-AAD6"
+        },
+        {
+          "name": "Play clock starts at 60 seconds (use in 2-player mode)",
+          "code": "HXPT-AAD6"
+        },
+        {
+          "name": "Play clock starts at 90 seconds (use in 2-player mode)",
+          "code": "MMPT-AAD6"
+        },
+        {
+          "name": "Safety worth 0 points",
+          "code": "AMLA-AA5W"
+        },
+        {
+          "name": "Safety worth 1 point",
+          "code": "GDLA-BEXW"
+        },
+        {
+          "name": "Safety worth 3 points",
+          "code": "GDLA-BNXW"
+        },
+        {
+          "name": "Safety worth 4 points",
+          "code": "GDLA-BTXW"
+        },
+        {
+          "name": "Safety worth 5 points",
+          "code": "GDLA-BYXW"
+        },
+        {
+          "name": "Safety worth 6 points",
+          "code": "GDLA-B2XW"
+        },
+        {
+          "name": "Safety worth 7 points",
+          "code": "GDLA-B6XW"
+        },
+        {
+          "name": "Safety worth 8 points",
+          "code": "GDLA-BAXW"
+        },
+        {
+          "name": "Touchdown worth 0 points",
+          "code": "AMKT-AA9A"
+        },
+        {
+          "name": "Touchdown worth 1 point",
+          "code": "GDKT-BE1A"
+        },
+        {
+          "name": "Touchdown worth 2 points",
+          "code": "GDKT-BJ1A"
+        },
+        {
+          "name": "Touchdown worth 3 points",
+          "code": "GDKT-BN1A"
+        },
+        {
+          "name": "Touchdown worth 4 points",
+          "code": "GDKT-BT1A"
+        },
+        {
+          "name": "Touchdown worth 5 points",
+          "code": "GDKT-BY1A"
+        },
+        {
+          "name": "Touchdown worth 7 points",
+          "code": "GDKT-B61A"
+        },
+        {
+          "name": "Touchdown worth 8 points",
+          "code": "GDKT-BA1A"
+        },
+        {
+          "name": "Visiting team starts with 0 timeouts instead of 3",
+          "code": "ACWA-AAHC"
+        },
+        {
+          "name": "Visiting team starts with 1 timeout",
+          "code": "AGWA-AAHC"
+        },
+        {
+          "name": "Visiting team starts with 2 timeouts",
+          "code": "ALWA-AAHC"
+        },
+        {
+          "name": "Visiting team starts with 5 timeouts",
+          "code": "A0WA-AAHC"
+        },
+        {
+          "name": "Visiting team starts with 9 timeouts",
+          "code": "BGWA-AAHC"
+        }
+      ]
+    }
+  ]
+}

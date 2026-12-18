@@ -1,0 +1,147 @@
+{
+  "title": "Ultimate QIX",
+  "category": "Games",
+  "developer": "I.T.L",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5508
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-1104600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "11046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Taito America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "d83369d9",
+          "md5": "2de20c45e4d643b7eb96cfba59626a04",
+          "sha1": "400edf467e20f8f43b7f7c8f18f5f46ed54eac86",
+          "sha256": "2c44575be610061fea7b2974824ab9d75d238e4b73eafb67a477a780245f7e7d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ultimate QIX (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "As the long journey through space concluded, the spaceship Monotros was returning home unscathed. The tired crew was anxious to return to their mother star, Volfied!\n\nBut... an unknown alien force had already been there. Shocked and confused, the Monotros crew saw Volfied had been completely annihilated. A life scan of the mother star indicated that the entire population had been terminated! A desperate Monotros crew orbited Volfied for a final time. Suddenly a glimmer of hope emerged. An S.O.S. signal was being transmitted from deep below the surface where the aliens now reigned. There are survivors!\n\nRed Alert! Red Alert! Report to battle stations! Monotros engages the alien aggressors in a desperate attempt to save their mother star! The future of Volfied rests in the hands of Monotros. Activate the rescue mission!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11103",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ヴォルフィード"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Volfied"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-11103"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Taito"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-01-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "b0c5e3f7",
+          "md5": "9746b03a917b3e26f054992c8babc940",
+          "sha1": "7de808400f64dd0e4f468049fff7d29212ea0215",
+          "sha256": "337f4dd8ad6a83a7ba4f62da3fa098ad5fb10de32ec438c6aeec70bf7098e377",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Volfied (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "――一筋の閃光が、魔星を斬り裂く。\n\n白銀の機体が、\n闇の惑星に舞う――。\n天翔ける閃光が、\n闘いの幕をひらく。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "- A single flash of light cleaves the demon star.\n\nA silver-white craft dances over the planet of darkness -.\nA flash soaring through the heavens raises the curtain on battle."
+        }
+      ]
+    }
+  ]
+}

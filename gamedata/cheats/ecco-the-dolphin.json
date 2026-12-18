@@ -1,0 +1,104 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-1042-00"
+      ],
+      "code": "GJBT-AA26"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "G-4106-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Pause the game and press Right for Debug Menu",
+          "code": "A1HT-KAYL\nRHHT-J6Y6"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1042-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Almost infinite breath",
+          "code": "AKRT-JA64"
+        },
+        {
+          "name": "Charging a school of fish restores health completely instead of partially",
+          "code": "HCBT-LAEW"
+        },
+        {
+          "name": "Ecco accelerates faster when using just the directional pad.",
+          "code": "G29A-JA7C"
+        },
+        {
+          "name": "Ecco has a much higher top speed when using just the directional pad.",
+          "code": "931A-JAE2"
+        },
+        {
+          "name": "Ecco swims much faster when using the C button.",
+          "code": "AC9T-K2JY"
+        },
+        {
+          "name": "Invincibility (infinite air, infinite energy).",
+          "code": "RHZT-J6V6"
+        },
+        {
+          "name": "Most Jellyfish And Some Other Enemies Restore Bealth Instead Of Taking It Away",
+          "code": "SW2A-KGPJ\nHC2A-JAFL"
+        },
+        {
+          "name": "Most jellyfish and some other enemies restore breath instead of damaging health",
+          "code": "SW2A-KGPJ\nTC2A-JGFL\nE42A-JAFN"
+        },
+        {
+          "name": "Octopus is fatal",
+          "code": "HAVT-NAFC"
+        },
+        {
+          "name": "Pause the game and press Right for Debug Menu",
+          "code": "AR6T-KAX4\nRG6T-J6YR"
+        },
+        {
+          "name": "Protection from most jellyfish and many other enemies",
+          "code": "AL2A-JA7L"
+        },
+        {
+          "name": "Protection from octopus",
+          "code": "AAVT-NAFC"
+        },
+        {
+          "name": "Protection from spiked shells and some other enemies",
+          "code": "ALZA-JA5Y"
+        },
+        {
+          "name": "Swim through rocks.",
+          "code": "RGJT-J61N"
+        },
+        {
+          "name": "Swim Through Walls",
+          "code": "ACXT-JA60"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Ghost Ecco (Use The D-Pad And C To Move/Swim)",
+          "code": "FFB63F:0011"
+        },
+        {
+          "name": "Health Meter Stays The Same (Official Codes)",
+          "code": "FFB635:0038"
+        },
+        {
+          "name": "Infinite Air",
+          "code": "FFB636:0400"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "title": "Buck Rogers: Countdown to Doomsday",
+  "category": "Games",
+  "developer": "Strategic Simulations",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50286-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "709601"
+        },
+        {
+          "region": "eu",
+          "number": "E196SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-12"
+        },
+        {
+          "region": "eu",
+          "date": "1992-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "44e3bfff",
+          "md5": "f768fbba021636fff3682b9ae116076a",
+          "sha1": "89c39f00745f2a8798fe985ad8ce28411b977f9e",
+          "sha256": "997cbd682bc7c0636302f07219d9152244c8ae06028fd7d91463d35756630ce5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Buck Rogers - Countdown to Doomsday (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Blast into the Future\n\nGreed, pollution, and cosmic war have brought the earth to the brink of destruction. Now you must join forces with rocketjock Buck Rogers on a combat mission to destroy the evil empire's ultimate weapon, the dreaded Doomsday device.\n\n- 2 combat systems: tactical land based and 1st person ship to ship.\n- Elaborate role-playing character generation system with multiple races, professions and skills to choose from.\n- Discover and use over 50 different items - manage inventory in easy to use point & click inventory system.\n- 8 meg and battery back-up - save up to three games!\n- 40 page Hintbook included in the manual with maps!"
+        }
+      ]
+    }
+  ]
+}

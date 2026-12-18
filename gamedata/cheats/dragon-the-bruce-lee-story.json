@@ -1,0 +1,106 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-70286-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Full Chi",
+          "code": "RGNA-A6XA"
+        },
+        {
+          "name": "Disable Bosses",
+          "code": "REWT-A6XT"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJJA-AA40"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Disable Bosses",
+          "code": "FFBBBF:00FF"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-81496-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Full Chi",
+          "code": "RGPT-A6WG"
+        },
+        {
+          "name": "Both players start with 1/2 energy",
+          "code": "AADT-ACBT"
+        },
+        {
+          "name": "Both players start with 1/4 energy",
+          "code": "VADT-AABT"
+        },
+        {
+          "name": "Both players start with 3/4 energy",
+          "code": "VADT-ACBT"
+        },
+        {
+          "name": "Crouching Weak Kick Does More Damage",
+          "code": "978A-TCC4"
+        },
+        {
+          "name": "Crouching Weak Punch Does More Damage",
+          "code": "C38A-V92T"
+        },
+        {
+          "name": "Disable Bosses",
+          "code": "REWT-A60E"
+        },
+        {
+          "name": "Enable Blood (North American version only)",
+          "code": "RF8A-A6VW"
+        },
+        {
+          "name": "Hit Anywhere P1",
+          "code": "9T3A-B1PT\n963A-B97W\nRA3A-ADFY\nRE3A-A6Z0\nPA3A-AAF4"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9TLA-BCJ0\nAALA-AEA2\nA2LA-AFA4"
+        },
+        {
+          "name": "Push A to turn in to the phantom",
+          "code": "AW7A-AA02"
+        },
+        {
+          "name": "Standing Weak Kick Does More Damage",
+          "code": "98AT-TCAR"
+        },
+        {
+          "name": "Standing Weak Punch Does More Damage",
+          "code": "977T-TCEW"
+        },
+        {
+          "name": "Super power",
+          "code": "ACPT-AAA8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Disable Bosses",
+          "code": "FFBBCB:00FF"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FF8206:0200"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FF829D:0040"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "master_codes": [
+    {
+      "code": "AL1A-AA3J",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Always have the Dash ability (hold B while walking)",
+          "code": "BB0A-CA6L"
+        },
+        {
+          "name": "Enable Kakusi Mode Program In Option",
+          "code": "RETT-E6VC"
+        },
+        {
+          "name": "Enables level select, extra lives, etc in Option menu",
+          "code": "A2TT-EA26"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "REHA-E6W0"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AK5A-CA9E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "BCAA-CN7W\nALAA-CR7L"
+        },
+        {
+          "name": "Jump higher",
+          "code": "JB0T-DZ2G"
+        },
+        {
+          "name": "Multi-Jump",
+          "code": "A30A-CA92"
+        },
+        {
+          "name": "Press Up at any time to climb upwards (on level 2 only)",
+          "code": "AJZT-CA56"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RZ0T-C6WN\nRZ1A-C6TC"
+        },
+        {
+          "name": "Water doesn't hurt you in level 3",
+          "code": "BT3T-CA7C"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Kakusi Mode Program In Option",
+          "code": "FFB3FF:0001"
+        },
+        {
+          "name": "Infinite Cheese Paws (Health)",
+          "code": "FFF81E:0005"
+        },
+        {
+          "name": "Infinite White Paws",
+          "code": "FFF821:0099"
+        }
+      ]
+    }
+  ]
+}

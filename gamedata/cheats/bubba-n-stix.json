@@ -1,0 +1,102 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Continue With 25 Lives",
+          "code": "DECT-AAD6"
+        },
+        {
+          "name": "Continue With 9 Lives",
+          "code": "BECT-AAD6"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJCT-AA98"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FFC485:0007"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFC483:0009"
+        },
+        {
+          "name": "Level Select - Alien Forest",
+          "code": "FFC481:00"
+        },
+        {
+          "name": "Level Select - Marine Temple",
+          "code": "FFC481:03"
+        },
+        {
+          "name": "Level Select - The Spaceport",
+          "code": "FFC481:04"
+        },
+        {
+          "name": "Level Select - The Volcano",
+          "code": "FFC481:02"
+        },
+        {
+          "name": "Level Select - Waldo's Starship",
+          "code": "FFC481:01"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AMTT-AA4R"
+        },
+        {
+          "name": "Start With A Lot More Energy",
+          "code": "DDST-AAAJ\nDDVT-AAA8"
+        },
+        {
+          "name": "Start With Mega Energy",
+          "code": "9MST-AAAJ\n9MVT-AAA8"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "d45cb46f"
+      ],
+      "game_genie": [
+        {
+          "name": "Level Select",
+          "code": "AF8T-AAG0"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "d45cb46f"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Start With A Little More Energy",
+          "code": "BHST-AAAJ\nBHVT-AAA8"
+        },
+        {
+          "name": "Start With A Little More Energy",
+          "code": "BHST-AACY\nBHVT-AADL"
+        },
+        {
+          "name": "Start With A Lot More Energy",
+          "code": "DDST-AACY\nDDVT-AADL"
+        },
+        {
+          "name": "Start With Mega Energy",
+          "code": "9MST-AACY\n9MVT-AADL"
+        }
+      ]
+    }
+  ]
+}

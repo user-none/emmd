@@ -1,0 +1,57 @@
+{
+  "title": "Klondike",
+  "category": "Games",
+  "developer": "Skyworks Studios",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-148166-00",
+      "regions": [
+        "us"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-09-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "b8d4e0bd",
+          "md5": "360c6991324e3840afea96fb63e628ad",
+          "sha1": "424511ed1350e40df4c2d02049025c02e5b5e31f",
+          "sha256": "10896047979fad4205c97bc9b27bc6972e21294b780c0b62201605a435f29e17",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Klondike (USA) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "overview": "Klondike is a version of the solitaire card game of the same name. The goal is to build all the cards up into four foundation piles by suit, from Ace to King, as quickly as possible, with a timer tracking each game.\n\nSeven stacks are dealt across the table, and cards are arranged on them in descending order with alternating red and black. The draw deck turns over four cards at a time and can be cycled without limit, only a King may fill an empty space, and the foundations finish automatically once every card is face up. Cards are dragged with an arrow cursor, and the menu offers a new deal, undo and a music toggle. One player."
+}

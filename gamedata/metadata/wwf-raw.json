@@ -1,0 +1,161 @@
+{
+  "title": "WWF RAW",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 58
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-081316-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81316"
+        },
+        {
+          "region": "jp",
+          "number": "T-81316-50"
+        },
+        {
+          "region": "eu",
+          "number": "T-81316-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-11"
+        },
+        {
+          "region": "jp",
+          "date": "1995-12-31"
+        },
+        {
+          "region": "eu",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "fbb1e120",
+          "md5": "3b32cc6423b20288c83b680abd068a1d",
+          "sha1": "0971dc7edbdd1d19e1da153394e3d16a6a67cfd0",
+          "sha256": "325cc0890ef38cd86c3f212c91e4d0ec2138b0a281a681d556e011174c85d8c2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "WWF RAW (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "WWF RAW slams your senses with 24 megs of the most ruthless mat mayhem ever! The hottest WWF superstars, all new superhuman megamoves and more in-and-out-of-the-ring action stand between you and the championship belt. This is WWF RAW... and RAW is war!"
+        }
+      ]
+    }
+  ]
+}

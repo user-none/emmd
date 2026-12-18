@@ -1,0 +1,213 @@
+{
+  "title": "Marsupilami",
+  "category": "Games",
+  "developer": "Apache Software",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 1.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5.5
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1841-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1841"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c76558df",
+          "md5": "9cf141681e68407d1e5279f7a35d6d53",
+          "sha1": "3e761bdbf4ab8cb43d4a8d99e22b7de896884819",
+          "sha256": "519f0dd1088cc96ea9ad66d6d76d1bfd04f2a292e96a30d81be0381e8a2e8fbd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Marsupilami (USA) (En,Fr,De,Es,It)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Marsupilami and his elephant friend, Bonelli have escaped from the circus. Now, they must travel through hazardous terrain to find their way back home. Using his tail, Marsupilami fends off enemies and overcomes obstacles to shepherd Bonelli back to the jungle."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1841-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1841-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-10-27"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e09bbd70",
+          "md5": "7914adf64ff1156c767ae550334c44b5",
+          "sha1": "d2b8358ef261f8b5ad54a58e89f3999312d0cec9",
+          "sha256": "6bfd8f32dcd425fbb97e90a8ab1037a1f2cba7c8be2690d9822028b2012fd9b4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Marsupilami (Europe) (En,Fr,De,Es,It)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

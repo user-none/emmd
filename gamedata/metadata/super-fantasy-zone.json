@@ -1,0 +1,201 @@
+{
+  "title": "Super Fantasy Zone",
+  "category": "Games",
+  "developer": "Sunsoft",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5185
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1142-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1142"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "927975be",
+          "md5": "bd52a3c0097986a473f42dd58279408e",
+          "sha1": "ed4f8a98eed7838d29fa31a6f34d11f6d8887c7f",
+          "sha256": "4810844f80d7e2cbabffec456c0812e77fe53c720834735a603b356e21ffc2d2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Fantasy Zone (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "The Fantasy Zone is once again under siege! Dark Menon is back, and his forces are stronger than ever! Guide Opa-Opa through hosts of creepy creatures and stop the Menons for good!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーパーファンタジーゾーン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-01-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "767780d7",
+          "md5": "f5683f3b2c24cdd7bc6771ea87efeacf",
+          "sha1": "14dc8568205f3b1b89ce14b9412541ce4ae47f91",
+          "sha256": "14a25cd6ab568dff92a1d75666ca7d906510d27af2e1824bc8990bbfb523d607",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Fantasy Zone (Japan) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "前線基地を破壊しろ！\n\nファンタジーカラフルシューティング！\n\n敵をやっつけてお金を貯めたら、ショップでどんどんパワーアップ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Destroy the frontline bases!\n\nA fantasy, colorful shooting game!\n\nBeat enemies and save up money, then power up more and more at the shop!"
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-15023-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d97d913d",
+          "md5": "9ab60ccbb50445109f1acba46be14f50",
+          "sha1": "71d3816e1fd6d49afb64631605dba40cc7f3b5b5",
+          "sha256": "6cc6a73028bc30799248f7f8c3e9974d58727d61f69c75fe8c1dc35e6571cb28",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Fantasy Zone (USA) (En,Ja) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

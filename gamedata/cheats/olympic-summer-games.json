@@ -1,0 +1,72 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-100116-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Time of Day - 01:00",
+          "code": "FFD67E:01"
+        },
+        {
+          "name": "Time of Day - 02:00",
+          "code": "FFD67E:02"
+        },
+        {
+          "name": "Time of Day - 03:00",
+          "code": "FFD67E:03"
+        },
+        {
+          "name": "Time of Day - 04:00",
+          "code": "FFD67E:04"
+        },
+        {
+          "name": "Time of Day - 05:00",
+          "code": "FFD67E:05"
+        },
+        {
+          "name": "Time of Day - 06:00",
+          "code": "FFD67E:06"
+        },
+        {
+          "name": "Time of Day - 07:00",
+          "code": "FFD67E:07"
+        },
+        {
+          "name": "Time of Day - 08:00",
+          "code": "FFD67E:08"
+        },
+        {
+          "name": "Time of Day - 09:00",
+          "code": "FFD67E:09"
+        },
+        {
+          "name": "Time of Day - 10:00",
+          "code": "FFD67E:10"
+        },
+        {
+          "name": "Time of Day - 11:00",
+          "code": "FFD67E:11"
+        },
+        {
+          "name": "Time of Day - 12:00",
+          "code": "FFD67E:12"
+        },
+        {
+          "name": "Time of Day - 13:00",
+          "code": "FFD67E:13"
+        },
+        {
+          "name": "Time of Day - 14:00",
+          "code": "FFD67E:14"
+        },
+        {
+          "name": "Time of Day - 15:00",
+          "code": "FFD67E:15"
+        }
+      ]
+    }
+  ]
+}

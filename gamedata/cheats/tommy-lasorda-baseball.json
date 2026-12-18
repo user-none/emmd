@@ -1,0 +1,309 @@
+{
+  "master_codes": [
+    {
+      "code": "AJBA-AA4A"
+    }
+  ],
+  "sets": [
+    {
+      "crc32": [
+        "55baec6e",
+        "ea13cb1d",
+        "aa3965db"
+      ],
+      "notes": "Changes the game on more than one build with different code at the patched addresses; the build it was made for is unknown.",
+      "game_genie": [
+        {
+          "name": "Any pitch taken is a ball",
+          "code": "HT3A-AA9N"
+        },
+        {
+          "name": "Any pitch taken is a strike",
+          "code": "4A3T-AA3L"
+        },
+        {
+          "name": "Taken strikes do not count",
+          "code": "CJ3T-AN3L\nFA3T-AA36\nFE3T-BA38"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "55baec6e",
+        "aa3965db"
+      ],
+      "game_genie": [
+        {
+          "name": "Any pitch taken is a ball",
+          "code": "HT3T-AA3N"
+        },
+        {
+          "name": "Batter walks on 2 balls",
+          "code": "AJ3T-AAB2"
+        },
+        {
+          "name": "Batter walks on 6 balls",
+          "code": "A23T-AAB2"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "4fb50304"
+      ],
+      "game_genie": [
+        {
+          "name": "Any pitch taken is a strike",
+          "code": "4A3T-AA5L"
+        },
+        {
+          "name": "Batter never walks",
+          "code": "AA3T-AA36"
+        },
+        {
+          "name": "Batter never walks",
+          "code": "AA3T-AA56"
+        },
+        {
+          "name": "Batter walks on 3 balls",
+          "code": "AN3T-AAB2"
+        },
+        {
+          "name": "Batter walks on 5 balls",
+          "code": "AY3T-AAB2"
+        },
+        {
+          "name": "Foul ball after 2 strikes is an out",
+          "code": "9DSA-ACFT"
+        },
+        {
+          "name": "Foul ball after 2 strikes is an out",
+          "code": "9DTT-ACC4"
+        },
+        {
+          "name": "Foul bunt after 2 strikes is not an out",
+          "code": "AXPA-AA4Y"
+        },
+        {
+          "name": "Game starts with player 1 leading 4-0",
+          "code": "AFJT-BA80\n2BJT-ACR2\n9BJT-ACR6\nGKJT-AD9A\n6VJT-AGG8"
+        },
+        {
+          "name": "Game starts with player 1 leading 5-0",
+          "code": "AFJT-BA80\n2BJT-ACR2\n9BJT-ACR6\nGKJT-AD9A\n6BJT-BCR8"
+        },
+        {
+          "name": "Game starts with player 1 leading 6-0",
+          "code": "AFJT-BA80\n2BJT-ACR2\n9BJT-ACR6\nGKJT-AD9A\n3BJT-BCR8"
+        },
+        {
+          "name": "Game starts with player 2 leading 1-0",
+          "code": "AFJT-BA80\n2BJT-ACR2\n9BJT-ACR6\nGKJT-AD9A\n9KJT-BCR8"
+        },
+        {
+          "name": "Game starts with player 2 leading 2-0",
+          "code": "AFJT-BA80\n2BJT-ACR2\n9BJT-ACR6\nGKJT-AD9A\n3KJT-BCR8"
+        },
+        {
+          "name": "Game starts with player 2 leading 3-0",
+          "code": "AFJT-BA80\n2BJT-ACR2\n9BJT-ACR6\nGKJT-AD9A\n73JT-BCR8"
+        },
+        {
+          "name": "Pitches use less energy",
+          "code": "RHST-A6Y8\nAHST-BE7A"
+        },
+        {
+          "name": "Pitches use more energy",
+          "code": "RHST-A6Y8\nA5ST-BE7A"
+        },
+        {
+          "name": "Pitches use much more energy",
+          "code": "RHST-A6Y8\nCDST-BE7A"
+        },
+        {
+          "name": "Pitches use no energy",
+          "code": "BMST-AA7J"
+        },
+        {
+          "name": "Regulation game lasts 1 inning",
+          "code": "AADT-AAGA\nAAEA-AAAC\nACNA-AACR"
+        },
+        {
+          "name": "Regulation game lasts 2 innings",
+          "code": "AEDT-AAGA\nAEEA-AAAC\nAGNA-AACR"
+        },
+        {
+          "name": "Regulation game lasts 3 innings",
+          "code": "AJDT-AAGA\nAJEA-AAAC\nALNA-AACR"
+        },
+        {
+          "name": "Regulation game lasts 5 innings",
+          "code": "ATDT-AAGA\nATEA-AAAC\nAWNA-AACR"
+        },
+        {
+          "name": "Regulation game lasts 7 innings",
+          "code": "A2DT-AAGA\nA2EA-AAAC\nA4NA-AACR"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "ea13cb1d",
+        "4fb50304"
+      ],
+      "game_genie": [
+        {
+          "name": "Batter walks on 2 balls",
+          "code": "AJ3T-AAD2"
+        },
+        {
+          "name": "Batter walks on 6 balls",
+          "code": "A23T-AAD2"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "ea13cb1d"
+      ],
+      "game_genie": [
+        {
+          "name": "Foul bunt after 2 strikes is not an out",
+          "code": "AXMT-AA7L"
+        },
+        {
+          "name": "Game starts with player 1 leading 4-0",
+          "code": "AFJT-BA28\n2BJT-ACKA\n9BJT-ACKE\nGKJT-AD3J\n6VJT-AGBE"
+        },
+        {
+          "name": "Regulation game lasts 1 inning",
+          "code": "AAEA-AAAA\nAAEA-AACC\nACPA-AAHY"
+        },
+        {
+          "name": "Regulation game lasts 2 innings",
+          "code": "AEEA-AAAA\nAEEA-AACC\nAGPA-AAHY"
+        },
+        {
+          "name": "Regulation game lasts 3 innings",
+          "code": "AJEA-AAAA\nAJEA-AACC\nALPA-AAHY"
+        },
+        {
+          "name": "Regulation game lasts 5 innings",
+          "code": "ATEA-AAAA\nATEA-AACC\nAWPA-AAHY"
+        },
+        {
+          "name": "Regulation game lasts 7 innings",
+          "code": "A2EA-AAAA\nA2EA-AACC\nA4PA-AAHY"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "55baec6e"
+      ],
+      "game_genie": [
+        {
+          "name": "Game starts with computer leading 1-0",
+          "code": "AFJT-BA2E\n2BJT-ACJG\n9BJT-ACJL\nGKJT-AD2R\n1KJT-BCJN"
+        },
+        {
+          "name": "Game starts with computer leading 2-0",
+          "code": "AFJT-BA2E\n2BJT-ACJG\n9BJT-ACJL\nGKJT-AD2R\nVKJT-BCJN"
+        },
+        {
+          "name": "Game starts with computer leading 3-0",
+          "code": "AFJT-BA2E\n2BJT-ACJG\n9BJT-ACJL\nGKJT-AD2R\nZ3JT-BCJN"
+        },
+        {
+          "name": "Game starts with player 1 leading 4-0",
+          "code": "AFJT-BA2E\n2BJT-ACJG\n9BJT-ACJL\nGKJT-AD2R\n6VJT-AGAN"
+        },
+        {
+          "name": "Game starts with player 1 leading 5-0",
+          "code": "AFJT-BA2E\n2BJT-ACJG\n9BJT-ACJL\nGKJT-AD2R\nYBJT-BCJN"
+        },
+        {
+          "name": "Game starts with player 1 leading 6-0",
+          "code": "AFJT-BA2E\n2BJT-ACJG\n9BJT-ACJL\nGKJT-AD2R\nVBJT-BCJN"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "55baec6e",
+        "ea13cb1d"
+      ],
+      "notes": "Changes the game on more than one build with different code at the patched addresses; the build it was made for is unknown.",
+      "game_genie": [
+        {
+          "name": "Game starts with player 1 leading 5-0",
+          "code": "AFJT-BA28\n2BJT-ACKA\n9BJT-ACKE\nGKJT-AD3J\nYBJT-BCKG"
+        },
+        {
+          "name": "Game starts with player 1 leading 6-0",
+          "code": "AFJT-BA28\n2BJT-ACKA\n9BJT-ACKE\nGKJT-AD3J\nVBJT-BCKG"
+        },
+        {
+          "name": "Game starts with player 2 leading 1-0",
+          "code": "AFJT-BA28\n2BJT-ACKA\n9BJT-ACKE\nGKJT-AD3J\n1KJT-BCKG"
+        },
+        {
+          "name": "Game starts with player 2 leading 2-0",
+          "code": "AFJT-BA28\n2BJT-ACKA\n9BJT-ACKE\nGKJT-AD3J\nVKJT-BCKG"
+        },
+        {
+          "name": "Game starts with player 2 leading 3-0",
+          "code": "AFJT-BA28\n2BJT-ACKA\n9BJT-ACKE\nGKJT-AD3J\nZ3JT-BCKG"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "aa3965db"
+      ],
+      "game_genie": [
+        {
+          "name": "Pitches use less energy",
+          "code": "RHVA-A6WJ\nAHVA-BE4L"
+        },
+        {
+          "name": "Pitches use more energy",
+          "code": "RHVA-A6WJ\nA5VA-BE4L"
+        },
+        {
+          "name": "Pitches use much more energy",
+          "code": "RHVA-A6WJ\nCDVA-BE4L"
+        },
+        {
+          "name": "Pitches use no energy",
+          "code": "BMVA-AA4W"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "55baec6e",
+        "aa3965db"
+      ],
+      "notes": "Changes the game on more than one build with different code at the patched addresses; the build it was made for is unknown.",
+      "game_genie": [
+        {
+          "name": "Taken strikes do not count",
+          "code": "CJ3A-AN9L\nFA3A-AA96\nFE3A-BA98"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFE133:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FFE135:00"
+        }
+      ]
+    }
+  ]
+}

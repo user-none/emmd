@@ -1,0 +1,70 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Can't Be Blown Up",
+          "code": "AVVT-LA30"
+        },
+        {
+          "name": "Don't Turn To A Frog",
+          "code": "AX4T-2A34"
+        },
+        {
+          "name": "Infinite Bubble Gum",
+          "code": "AMEA-2A9R"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "RGST-L60W"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALTA-LA8A"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AM3T-LA2N"
+        },
+        {
+          "name": "Infinite Seeds",
+          "code": "A21A-4674"
+        },
+        {
+          "name": "Infinite Z's",
+          "code": "AMCT-2A6R"
+        },
+        {
+          "name": "Keep Weapons After Death",
+          "code": "AWTA-LA7T\nAWTA-LA5W"
+        },
+        {
+          "name": "Kill Germs 1 Hit",
+          "code": "FBFA-MYXL"
+        },
+        {
+          "name": "No Knockdowns From Attacks",
+          "code": "AMHT-2A6A"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Bubblegum",
+          "code": "FFC802:0005"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFC673:0001"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFC814:1F1F"
+        },
+        {
+          "name": "Infinite Melon Seeds",
+          "code": "FFC807:0005"
+        }
+      ]
+    }
+  ]
+}

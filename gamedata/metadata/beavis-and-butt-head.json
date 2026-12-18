@@ -1,0 +1,244 @@
+{
+  "title": "Beavis and Butt-Head",
+  "category": "Games",
+  "developer": "Radical Entertainment",
+  "genres": [
+    "Action",
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 41
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-139016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-139016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Viacom New Media"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f5d7b948",
+          "md5": "8e4d7397374cb03528f4c886120dc3e9",
+          "sha1": "9abfbf8c5d07a11f090a151c2801caee251f1599",
+          "sha256": "31ffc43189f892be91e4cba0dda971039a6c52a2d6295b8ace3669c443507567",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Beavis and Butt-Head (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Featuring the Music of GWAR\n\nWe were gonna go to this GWAR concert. Then Anderson's stupid dog like chewed up the tickets. Now you gotta help us find the pieces or somebody's gonna pay for it. Probably Beavis."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-139016-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "81ed5335",
+          "md5": "969ef55c45dd21b6c3dc2222cd0c912c",
+          "sha1": "f9ed871867f543a8d94c47270cd530a5ca410664",
+          "sha256": "dad7723c93054c233bbde8860a786536a57050845214087690a01e96b6841a10",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Beavis and Butt-Head (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-139016-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-139016-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Viacom New Media"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-08-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c7b6435e",
+          "md5": "428f3fd85102f22fc014bc98d32d7851",
+          "sha1": "0d132afbc76589b95a0c617d39122f0715eab2c6",
+          "sha256": "03fd23b788d6bbb1c45d8c889b05b031bba2d32017a1a83c092ecb82edc516fd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Beavis and Butt-Head (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "We were gonna go to this GWAR concert. Then Anderson's stupid dog like chewed up the tickets. Now you gotta help us find the pieces or somebody's gonna pay for it. Probably Beavis."
+        }
+      ]
+    }
+  ]
+}

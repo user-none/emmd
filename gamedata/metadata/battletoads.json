@@ -1,0 +1,221 @@
+{
+  "title": "Battletoads",
+  "category": "Games",
+  "developer": "Arc System Works",
+  "genres": [
+    "Beat 'em Up",
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        },
+        {
+          "score": 96
+        },
+        {
+          "score": 94
+        },
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.3191
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 39
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4074-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バトルトード"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-97026"
+        },
+        {
+          "region": "jp",
+          "number": "G-4074"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "us",
+          "name": "Tradewest"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-03-26"
+        },
+        {
+          "region": "eu",
+          "date": "1993-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "d10e103a",
+          "md5": "f1e299d6eb40e3ecec6460d96e1e4dc9",
+          "sha1": "5ef3c29b6bdd04d24552ab200d0530f647afdb08",
+          "sha256": "3edb61931f60fca54f0b0c6bdf92883a06c558e53f56f02c4a989b859279dc63",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Battletoads (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "ja",
+          "text": "我らが王女を救い出せ！バトルトード\n\n王女は敵艦の中に――さあ、突入だ！孤立無援のカエル戦士、誇り高きバトルトード2人の大冒険が、今始まる。"
+        },
+        {
+          "region": "us",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Rescue our princess! Battletoads\n\nThe princess is inside the enemy ship - now, charge in! The great adventure of two proud Battletoads, frog warriors fighting alone without help, begins now."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "title": "Heavy Nova",
+  "category": "Games",
+  "developer": "Micronet",
+  "genres": [
+    "Fighting",
+    "Platform"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-22053-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "22046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Micronet"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f6b6a9d8",
+          "md5": "74bb344107592feae3372c27e1dc1841",
+          "sha1": "f5bda60615c7436a40b5a31a726099583ed85413",
+          "sha256": "bb9da7daa120e1e8eea1c3584513825d66ed5f8e3783d68f79139f9c2512bc47",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Heavy Nova (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Amazingly Exciting!\nCan you become the \"Heavy Nova\" - the strongest fighter in this whole universe?\n\nThe \"Heavy Dolls\" are the toughest troop in Earth's Armed Forces.\n\nGuide your robot through the training camp of these elite fighting cyborgs.\n\nThere is only one objective - to gain the \"Heavy Nova\" title which is only given to the deadliest warrior in the universe.\n\nCan you defeat all challengers to become the Heavy Nova?\n\nHeavy Nova can be played by one or two players! Try fighting against a friend!"
+        }
+      ]
+    }
+  ]
+}

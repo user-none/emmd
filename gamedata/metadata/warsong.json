@@ -1,0 +1,203 @@
+{
+  "title": "Warsong",
+  "category": "Games",
+  "developer": "Team Career",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5876
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-24046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-24046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Treco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4b680285",
+          "md5": "146996a42ef0cca2578f4d56da2c4206",
+          "sha1": "9b13a85f39b3f4cc31f54077df29bbe812405a08",
+          "sha256": "ce761cd9a714f59ee535bdedfc5503e536d23f16011a91fc738abaee8a4c17af",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Warsong (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Dalsis Empire has laid siege upon the Castle of Baltia to seize the legendary sword Warsong. In a desperate attempt, King Alfador sends his only son, Prince Garett, into the countryside, away from impending death.\n\nNow Garett must rally his allies from across the kingdom, and lead their valiant armies in a battle against the Empire to retrieve the sacred sword!\n\nBut, time is running short!\n\nCommand troops and choose your mission commanders. Unite with loyal allies and charge into campaigns that forge the destiny of a realm. Between you and the path to victory lie dangerous rogues, the steel of Dalsis, and a confrontation in the ultimate showdown against evil!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-24046-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-10-01",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "522642c6",
+          "md5": "224729c46eb827aaecede2365bf45c56",
+          "sha1": "375140685b7622a07005f575cb7128cbea75a1f6",
+          "sha256": "1ae1b2f4a9b4cad8f3d79ba223b39530425aeecd95b6bfea25d5f6685504b0c0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Warsong (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-25103-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ラングリッサー"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Langrisser"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-25103"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Masaya"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-04-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "b6ea5016",
+          "md5": "4759f8db3ee29d85f7087886d813c04b",
+          "sha1": "cc67c5a3b91e706b495eb561a95a038fff72b5da",
+          "sha256": "7333773700d5b2df89048a8215228752eae783a3bb7f06bd6a0501e2a69b6e65",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Langrisser (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "遥かなる時を超え、呪われた剣が、今、解き放たれる。\n\n- 連続した20のシナリオが壮大なストーリーの中にプレイヤーを引き込む。\n- 「指揮官ルール」の採用で、操作の簡略化及びスピードアップを実現。大部隊VS大部隊のシミュレーションを満喫できる。\n- キャラクターが経験によって成長するレベルアップ・クラスチェンジシステム。\n- 8種類以上の魔法や各種の会話・イベントなど、R・P・Gの要素を随所に導入。\n- バックアップメモリー搭載"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Across the distant ages, the cursed sword is now unleashed.\n\n- 20 connected scenarios draw the player into an epic story.\n- The \"Commander Rule\" simplifies and speeds up play. Enjoy simulation battles of large army vs. large army.\n- A level-up and class change system in which characters grow through experience.\n- RPG elements introduced throughout, such as 8 or more types of magic and various conversations and events.\n- Backup memory included"
+        }
+      ]
+    }
+  ]
+}

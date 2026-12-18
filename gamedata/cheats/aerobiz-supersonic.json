@@ -1,0 +1,33 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-76136-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Don't Get Charged For Setting Up New Routes",
+          "code": "AK9T-GA38"
+        },
+        {
+          "name": "Don't Get Charged When You Order New Planes",
+          "code": "AMRT-EA40"
+        },
+        {
+          "name": "Don't Get Charged When You Purchase A Business Venture",
+          "code": "AMNA-AA86"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have Tons of Money",
+          "code": "FF001F:00FF\nFF0020:00FF"
+        },
+        {
+          "name": "Infinite Money",
+          "code": "FF001F:0098\nFF0020:967F"
+        }
+      ]
+    }
+  ]
+}

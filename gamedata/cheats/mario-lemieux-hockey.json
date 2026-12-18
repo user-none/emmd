@@ -1,0 +1,118 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Each Goal Worth 55 Points",
+          "code": "FBZT-BA14"
+        },
+        {
+          "name": "Freeze all penalty timers",
+          "code": "RZVA-C60C"
+        },
+        {
+          "name": "Freeze player 2's first penalty timer",
+          "code": "AVVA-CA8Y"
+        },
+        {
+          "name": "Freeze player 2's second penalty timer",
+          "code": "AVVA-CA92"
+        },
+        {
+          "name": "Freeze timer",
+          "code": "AVVA-CA7T"
+        },
+        {
+          "name": "Player 1 scores 2 for every goal",
+          "code": "FBZT-DJ14"
+        },
+        {
+          "name": "Player 1 scores 3 for every goal",
+          "code": "FBZT-DN14"
+        },
+        {
+          "name": "Player 1 scores 4 for every goal",
+          "code": "FBZT-DT14"
+        },
+        {
+          "name": "Player 1 scores 5 for every goal",
+          "code": "FBZT-DY14"
+        },
+        {
+          "name": "Player 1 scores 6 for every goal",
+          "code": "FBZT-D214"
+        },
+        {
+          "name": "Player 1 scores 7 for every goal",
+          "code": "FBZT-D614"
+        },
+        {
+          "name": "Player 1 scores 8 for every goal",
+          "code": "FBZT-DA14"
+        },
+        {
+          "name": "Player 1 starts with 1 point",
+          "code": "FCKT-DEXT"
+        },
+        {
+          "name": "Player 1 starts with 2 points",
+          "code": "FCKT-DJXT"
+        },
+        {
+          "name": "Player 1 starts with 3 points",
+          "code": "FCKT-DNXT"
+        },
+        {
+          "name": "Player 1 starts with 4 points",
+          "code": "FCKT-DTXT"
+        },
+        {
+          "name": "Player 1 starts with 5 points",
+          "code": "FCKT-DYXT"
+        },
+        {
+          "name": "Player 1 starts with 6 points",
+          "code": "FCKT-D2XT"
+        },
+        {
+          "name": "Player 1 starts with 7 points",
+          "code": "FCKT-D6XT"
+        },
+        {
+          "name": "Player 1 starts with 8 points",
+          "code": "FCKT-DAXT"
+        },
+        {
+          "name": "Start With 55 Points",
+          "code": "FCKT-DGXT"
+        },
+        {
+          "name": "Timer runs 1-1/3x faster",
+          "code": "PBVT-DCTJ"
+        },
+        {
+          "name": "Timer runs 6x faster",
+          "code": "AKVT-CA2N"
+        },
+        {
+          "name": "Timer runs at 1/2 speed",
+          "code": "PBVT-DRTJ"
+        },
+        {
+          "name": "Timer runs at 1/3 speed",
+          "code": "PBVT-DLTJ"
+        },
+        {
+          "name": "Timer runs at 1/6 speed",
+          "code": "PBVT-DGTJ"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "P2 Score Always 0",
+          "code": "FF0B82:00"
+        }
+      ]
+    }
+  ]
+}

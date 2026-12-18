@@ -1,0 +1,92 @@
+{
+  "title": "Fushigi no Umi no Nadia",
+  "category": "Games",
+  "developer": "Namco",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.2393
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14083-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ふしぎの海のナディア"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14083"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Namco"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-03-19"
+        }
+      ],
+      "barcodes": [
+        "4 907892 033078"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4762062a",
+          "md5": "72a68c9a735ce36a83a74e5b3c33554c",
+          "sha1": "bbcd26d5d1f1422051467aacaa835e1f38383f64",
+          "sha256": "8281500efdb93ce6168e37921f774327bda0ea55e8682a5f7c123d72d59e6f9a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Fushigi no Umi no Nadia (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "「君も、ブルーウォーターも、かならず僕が守るから…。」\n\nNHK人気アニメ「ふしぎの海のナディア」が、アドベンチャーゲームに！あなたと謎の美少女ナディアは、宝石「ブルーウォーター」をめぐる奇妙な事件に巻き込まれてしまいます。随所にもりこまれたアニメーション、全編を通して流れる美しいBGMが臨場感を高めます。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "\"I'll protect you, and the Blue Water, no matter what...\"\n\nThe popular NHK anime \"Fushigi no Umi no Nadia\" becomes an adventure game! You and the mysterious beautiful girl Nadia get caught up in a strange incident surrounding the jewel \"Blue Water\". Animation packed in throughout and beautiful BGM flowing through the whole game heighten the sense of being there."
+        }
+      ]
+    }
+  ]
+}

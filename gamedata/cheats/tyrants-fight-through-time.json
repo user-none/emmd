@@ -1,0 +1,24 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-7005600"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Infinite Men",
+          "code": "ATWA-CA6N"
+        },
+        {
+          "name": "Start A New Game With 250 Men (Instead Of Only 100)",
+          "code": "9KRA-CAC8"
+        },
+        {
+          "name": "Start A New Game With 500 Men (Instead Of Only 100)",
+          "code": "8VRA-CCC8"
+        }
+      ]
+    }
+  ]
+}

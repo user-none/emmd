@@ -1,0 +1,92 @@
+{
+  "title": "The Tick",
+  "category": "Games",
+  "developer": "Software Creations of America",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-16102600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-161026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Fox Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "425132f0",
+          "md5": "9927d1daf990e0014846d63559642d82",
+          "sha1": "e0fe77f1d512a753938ce4c5c7c0badb5edfc407",
+          "sha256": "e5a2bb06b7b179b445f18d1475169e26417d986b0f67ff84a378799a18c1463c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tick, The (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's Night In The City, And There's A New Superhero In Town!\n\nAs The Tick, you have powers and abilities unknown to mortal men (After all, you are a 7 foot tall, 400 pound Arachnid). You're strong enough to use the city as your personal gym without a care in the world... until those pesky ninjas, hoods and clowns pick you as their target! It's time to jump into action and destroy these bad guys once and for all!"
+        }
+      ]
+    }
+  ]
+}

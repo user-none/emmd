@@ -1,0 +1,218 @@
+{
+  "title": "Shadow of the Beast",
+  "category": "Games",
+  "developer": "Reflections Interactive",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.5942
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50266-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "709101"
+        },
+        {
+          "region": "eu",
+          "number": "E195SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-11"
+        },
+        {
+          "region": "eu",
+          "date": "1991-12-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "bd385c27",
+          "md5": "ba07d4050b453d68cb2bd7e28fc8f74c",
+          "sha1": "2f6f5165d3aa40213c8020149d5e4b29f86dfba8",
+          "sha256": "200c65b982c94831e3d0e16514d3a06fa0dab9e14e339e50ab18f74cb99c952b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shadow of the Beast (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "There Can Only Be One Master.\n\n- 8 Megs of ultra-compression memory\n- 13 furious levels of arcade action\n- Parallax scrolling and cutting edge Psygnosis artwork\n- Exclusive Roger Dean poster included in package!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-60023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "シャドー･オブ･ザ･ビースト 魔性の掟"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shadow of the Beast: Mashou no Okite"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-60023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Victor Musical Industries"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-03-27"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0cd09d31",
+          "md5": "9cd4a754fcb6793d7470a6fa63903025",
+          "sha1": "6e4bb7fb1a0f642d72cf58376bf2637e0ac6ef50",
+          "sha256": "fcf1ec7b893ba57fc88b70d8420a667b2714c9b635a44bf7307e778578c8b8cf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shadow of the Beast - Mashou no Okite (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "獣でもない。人間でもない。悲しきラプソディーがきこえる・・・・\n\n邪悪なビーストによって、魔性の姿に変えられた男。男は、ビーストを倒し、人間の姿にもどるために立ち上がった。様々な罠、モンスターが待ち受ける呪われた世界から、彼は逃れることができるのだろうか。戦いは、今、始まったばかりだ。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Neither beast. Nor human. A sorrowful rhapsody can be heard...\n\nA man transformed into a demonic form by the evil Beast. The man has risen up to defeat the Beast and return to human form. Can he escape from a cursed world where all manner of traps and monsters lie in wait? The battle has only just begun."
+        }
+      ]
+    }
+  ]
+}

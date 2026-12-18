@@ -1,0 +1,50 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Activates \"debugger\"",
+          "code": "RF2A-A6VY"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FHKA-BHH2"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AL7A-AA46"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AL7A-CAGA"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1KA-A612"
+        },
+        {
+          "name": "Start With 9 Lives",
+          "code": "BE1T-CAGA"
+        },
+        {
+          "name": "The \"ERAD\" (Energy Radiator) will work on ANY surface when used to pull you up",
+          "code": "BC2T-AA4J\nRG3A-A6X2"
+        },
+        {
+          "name": "Walk across any opening without falling (\"walk on air\")",
+          "code": "RHAA-A6T0"
+        },
+        {
+          "name": "Weapon meter is always full.",
+          "code": "ALYT-AA24"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FFF311:007F"
+        }
+      ]
+    }
+  ]
+}

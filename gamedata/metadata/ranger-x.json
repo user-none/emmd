@@ -1,0 +1,358 @@
+{
+  "title": "Ranger X",
+  "category": "Games",
+  "developer": "Gau Entertainment",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 88
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0648
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1076-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1076"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "55915915",
+          "md5": "4e8a318ba7f70b42816fbdafd2624bef",
+          "sha1": "2611c818ecb53edc7d561fce1a349acad6abff4a",
+          "sha256": "2016cea7dbba18ed8b29007bc9c9e60b7996966cac3e6e1f2dac81909a5e4e35",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ranger X (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Part Man... Part Machine... All Hero\n\nEngage in airborne combat with jump jets and weapons of incredible power or link up with your cyber cycle for high speed ground attacks.\n\nEach step inches you closer to your goal and the fight of your life.\n\nYou are Ranger X... A mysterious lone warrior who has risen from the ashes to return peace and justice to a failed society.\n\n- Eight Post-apocalyptic levels of high intensity action\n- Monstrous, Mechanical bosses await your every move\n- Use jump-jets to attack by air or transform into the Super Cyber Cycle and roll to victory!!!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1076-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1076"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b8c04804",
+          "md5": "5f78d072f7e67972227d992d966a4879",
+          "sha1": "53908ee1c47f0d9d49e81fc295379552e2198948",
+          "sha256": "26b7a153121f0d090e2f2e98c9d8752ecfbd6d6aa0cabe556617ba5367329eaf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ranger X (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-004097-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エクスランザー"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Ex-Ranza"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4097"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-05-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "349bb68d",
+          "md5": "604453e2dda349306d573adfba6e6fb7",
+          "sha1": "0006f55e826148cff9e717b582a39a04adf100df",
+          "sha256": "73d0702f0dcc1366cd0289015821405ba1268b8090cf9f44822bfc3155a6e922",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ex-Ranza (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "未来世紀、無敵の戦闘マシンが蘇る。\n\n機兵師団の圧倒的な戦力の前に、平和を願う地球管理局の砂漠の基地は陥落寸前になっていた。残された最後の希望……それは廃墟の中に眠っていた人型戦闘マシン「エクスランザー」、そしてその二機の支援機だけ。総攻撃が始まった瞬間、ケインは操縦桿に手をかけた……。\n\n- 孤独な戦いを助ける強力な支援機\n- 弩派手な武器による痛快なバトル\n- 超高度な敵の動き\n- 通常の2倍の色数を使った美しいグラフィック"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "In a future century, an invincible combat machine is revived.\n\nBefore the overwhelming might of the Mechanized Army, the desert base of the Earth Administration Bureau, which longs for peace, was on the verge of falling. The last remaining hope... was the humanoid combat machine \"Ex-Ranza\", sleeping in the ruins, and its two support craft. The moment the all-out attack began, Kane took hold of the control stick...\n\n- Powerful support craft to aid your lonely battle\n- Exhilarating battles with super-flashy weapons\n- Extremely advanced enemy movement\n- Beautiful graphics using twice the usual number of colors"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-00000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Ex-Ranza"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c642fdf4",
+          "md5": "d47e977300ed8014428974d19e1e39db",
+          "sha1": "f1c883f3bc6343c8a8181261ead3a534520a447f",
+          "sha256": "7190575e533bff363aad751af0b480c7b7af09a4c6d06ce4bba6e04b2d2b5d74",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ex-Ranza (Japan) (En) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

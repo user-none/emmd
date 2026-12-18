@@ -1,0 +1,254 @@
+{
+  "title": "Madden NFL '94",
+  "category": "Games",
+  "developer": "High Score Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.95
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50676-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "714401"
+        },
+        {
+          "region": "eu",
+          "number": "E258SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-11-19"
+        },
+        {
+          "region": "eu",
+          "date": "1993-11-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d14b811b",
+          "md5": "9ca0c88961d110eaef383a0d8e3f22f6",
+          "sha1": "856d68d3e8589df3452096434feef823684d11eb",
+          "sha256": "a3174723796af6ab624d539cdcf2c1b395144bc95e100796193cd62b5200674a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Madden NFL '94 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's a Long Season, Stay Outta My Zone\n\nHe's All Pro tight end. He's big and pretty. Big as a dump truck. Runs like a gazelle. But hey. Come across the middle and I send him to another zip code. C.O.D. Next trip through my zone and he'll remember. It's a long season. - Any strong safety, NFL\n\n16 Game NFL Season, Playoffs & Super Bowl\n\n80 Teams\n- 28 NFL teams updated for 1993-94\n- 38 Super Bowl teams since 1966\n- 12 all time franchises since 1950: Cowboys, Redskins, Giants, Bears, Packers, 49ers, Dolphins, Colts, Steelers, Browns, Raiders, Chiefs\n- 2 All Madden teams\n\nAll New\n- Larger players; new running & tackling animations\n- 16 megs with battery to save season\n- 72 new plays with flipping\n- Reverse angle replay\n- Customize audibles any time\n- \"Bluff mode\" disguises plays\n- 4 way play: 2 on 1, 2 on 2, 3 on 1, or even 4 vs. computer\n- New Madden audio commentary"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106263-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "NFLプロフットボール'94"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "NFL Pro Football '94"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-02-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "96c947f3",
+          "md5": "5b161b01095522b24dd6f9fdb4b97752",
+          "sha1": "62f14b3dd4183352a4d26fc59ce43378f3bd2a71",
+          "sha256": "ba272ab5726f738c12129def22c4ccaaea9a1d478015bbfd0ca003ad1d157c80",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NFL Pro Football '94 (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "現在の人気チームから、伝説の名チームまで、フィールド狭しと駆け回り、ぶつかりあう、迫力じゅうぶんのアメフトゲーム決定版。\n\nレギュラーゲーム、シーズンゲーム、プレイオフなどさまざまなゲームを楽しめます。スーパーサンデー(NFLの決勝戦)の興奮を、味わってください。\n\n- 多彩なフォーメーションに対応。戦略的に作戦を組み立てることが、勝利への近道。\n- アメリカの人気解説者ジョン・マッデンによる解説つき。知らず知らずにアメフト通に。\n- 1966年から1991年まで、リーグで活躍したチームを当時のデータをもとに再現。過去の強豪との対決をあなたの手でキックオフしてみてください。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "From today's popular teams to legendary great teams, they race around the field and collide - the definitive American football game, packed with power.\n\nEnjoy all kinds of games, including regular games, season games and the playoffs. Experience the excitement of the Super Sunday (the NFL championship game).\n\n- Supports a wide variety of formations. Building your plays strategically is the shortcut to victory.\n- With commentary by popular American commentator John Madden. Before you know it, you'll be an American football expert.\n- Teams that played in the league from 1966 to 1991 are recreated based on the data of the time. Kick off against the powerhouses of the past with your own hands."
+        }
+      ]
+    }
+  ]
+}

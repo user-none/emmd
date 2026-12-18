@@ -1,0 +1,153 @@
+{
+  "sets": [
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Always have all weapons, armor, and boots.",
+          "code": "HWBA-BEH2\n98BA-AAH4"
+        },
+        {
+          "name": "Can use any magic, even if you don't have it",
+          "code": "AK6A-AA9Y"
+        },
+        {
+          "name": "Hits Take No Energy",
+          "code": "95TA-B768"
+        },
+        {
+          "name": "Infinite All Magic",
+          "code": "BCBT-AA62"
+        },
+        {
+          "name": "Infinite Elixir",
+          "code": "AJWA-AA68"
+        },
+        {
+          "name": "Infinite Gold",
+          "code": "AJNA-AA56"
+        },
+        {
+          "name": "Infinite Gold",
+          "code": "VENA-A0NC"
+        },
+        {
+          "name": "Infinite Hearts",
+          "code": "AMTA-AA7E"
+        },
+        {
+          "name": "Infinite Medicine, Holly Water, Potion, Ocarina",
+          "code": "AJWA-AA7W"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1RA-A6T4\nR1PT-A6Z2\nR1RA-A6ZL"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1TA-A6X4\nR1TA-A6T2\nR1TT-A6TT"
+        },
+        {
+          "name": "Never die from enemy attacks",
+          "code": "RHTA-A6Z4"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "45a50f96"
+      ],
+      "game_genie": [
+        {
+          "name": "Coins you get from killing enemies are worth a lot more (at least 45).",
+          "code": "HX2T-BB12"
+        },
+        {
+          "name": "Infinite Elixir",
+          "code": "AJWA-AA9W"
+        },
+        {
+          "name": "Makes the Gradius or Knight swords much stronger (can kill enemies with 1 hit).",
+          "code": "94GA-B73A"
+        },
+        {
+          "name": "One hit kills any enemy or boss.",
+          "code": "RFET-A61C"
+        },
+        {
+          "name": "The guy that gives you 3 Fire Storm's at the beginning of the game will give you 12 instead",
+          "code": "ARFA-A2BY"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "0d901482"
+      ],
+      "game_genie": [
+        {
+          "name": "High jump and better traction.",
+          "code": "E4DT-AAWE"
+        },
+        {
+          "name": "Infinite Hearts",
+          "code": "AMRA-AA4E"
+        },
+        {
+          "name": "Invincible",
+          "code": "R1TA-A6WR"
+        },
+        {
+          "name": "Jump in mid-air (multi-jumps).",
+          "code": "RHZT-A6ZY"
+        },
+        {
+          "name": "Start a new game with 8 hearts, and 12 Quake magic.",
+          "code": "BWHA-ATCL"
+        },
+        {
+          "name": "Start a new game with 8 hearts.",
+          "code": "ACHA-ATCL"
+        },
+        {
+          "name": "Super high jump and better traction",
+          "code": "C4DT-AAWE"
+        },
+        {
+          "name": "Walk a little faster",
+          "code": "JCDT-BTCJ"
+        },
+        {
+          "name": "Walk a little faster, and your jumps will have slow moon descent",
+          "code": "BWDT-BTCJ"
+        },
+        {
+          "name": "Walk much faster",
+          "code": "JCDT-AALJ"
+        },
+        {
+          "name": "Walk much faster, and your jumps will have slow moon descent",
+          "code": "BWDT-AALJ"
+        },
+        {
+          "name": "Walk through walls, rocks, etc.",
+          "code": "BA2A-AA4G"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Moedas (Gold)",
+          "code": "FF962F:00FF"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Increase Speed Of Boots And Other Items",
+          "code": "96FA-BTH6"
+        }
+      ]
+    }
+  ]
+}

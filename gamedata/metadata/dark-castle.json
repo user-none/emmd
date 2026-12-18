@@ -1,0 +1,110 @@
+{
+  "title": "Dark Castle",
+  "category": "Games",
+  "developer": "Artech Studios",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 23
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 49
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50096-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "703401"
+        },
+        {
+          "region": "eu",
+          "number": "E177SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-10-16"
+        },
+        {
+          "region": "eu",
+          "date": "1991-10-16"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "0464aca4",
+          "md5": "56965eb7dde9bc22d16ffa72331c0e09",
+          "sha1": "23e1ad9822338362113e55087d60fb9a1674bf8a",
+          "sha256": "c55ddde7b090c8f55c576df249a69f112874315f19bc3ad211e287625a46bc92",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dark Castle (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's Dark! It's Dangerous! It's Downright Devious!\n\nYou've got smarts, a buff bod, and a pocketful of rocks. Now, climb the ramparts of Dark Castle and dethrone the Black Knight. Hosts of nasty creatures protect him. Dispatch these lackeys or the Black Knight will eat your lunch.\n\n- Explore and master 14 different rooms.\n- Outwit the castle zombies, flummox an airborne monkey and confuse a whacked out wizard.\n- Discover healing elixirs and the magic shield to help you on your quest.\n- Go for high scores on three different levels of difficulty.\n- Digitized soundtrack of scary yelps and howls."
+        }
+      ]
+    }
+  ]
+}

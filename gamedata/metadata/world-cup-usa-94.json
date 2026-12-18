@@ -1,0 +1,167 @@
+{
+  "title": "World Cup USA 94",
+  "category": "Games",
+  "developer": "Tiertex",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-79116-00",
+      "regions": [
+        "us",
+        "eu",
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-79126"
+        },
+        {
+          "region": "eu",
+          "number": "79126-05"
+        },
+        {
+          "region": "kr",
+          "number": "GM94012JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "U.S. Gold"
+        },
+        {
+          "region": "eu",
+          "name": "U.S. Gold"
+        },
+        {
+          "region": "kr",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "nl",
+        "pt",
+        "sv"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-06"
+        },
+        {
+          "region": "eu",
+          "date": "1994-06-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0171b47f",
+          "md5": "d97666f8f935e50284026d442d9c5e6e",
+          "sha1": "af0e8fada3db7e746aef2c0070deb19602c6d32a",
+          "sha256": "dc31f825c056f481ae0c1efe9715a7dbb75303a680149013b4064f824812e7aa",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World Cup USA 94 (USA, Europe, Korea) (En,Fr,De,Es,It,Nl,Pt,Sv)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "World Cup USA '94 brings the world's largest single-sport event to the United States. Now you can kick-off against all of the 24 qualifying teams for the 1994 World Cup. Great graphics and abundant play options featured in this, the only officially licensed soccer video game for World Cup USA '94.\n\n- Battery Back-up: Saves Custom Formations, Custom Teams & Custom Tournaments; Lets You Continue Where You Left Off\n- Advanced Mode: Allows Personalized Strategy, Custom Formations, Custom Teams; Exclusive Ball Trap Option for Precise Control\n- Easy Play Mode: With Artificial Intelligence for Novice Players\n- Works with 4 Player Adapters\n- Instant Replay with VCR-like Control\n- 24 Actual World Cup USA '94 Teams\n\nWith all the options this game is easy enough for the beginner or challenging for the expert!"
+        }
+      ]
+    }
+  ]
+}

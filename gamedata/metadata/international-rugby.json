@@ -1,0 +1,96 @@
+{
+  "title": "International Rugby",
+  "category": "Games",
+  "developer": "Tiertex",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 29
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 39
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-88056-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-88056-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Domark"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "d97d1699",
+          "md5": "5cd673ef51cf9326667723ca6a571429",
+          "sha1": "8cea50f668fbfba7dd10244a001172c1e648c352",
+          "sha256": "0673b5e80bf2e23e316e52f58af3f93853f5d87bbd2c84e76f6a428468bb7870",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "International Rugby (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "All the major international tournaments, free flowing fast moving gameplay, team selection with accurate statistics, pitch and weather conditions, intuitive player interface and a host of other features make this the definitive simulation of one of the world's greatest team sports."
+        }
+      ]
+    }
+  ]
+}

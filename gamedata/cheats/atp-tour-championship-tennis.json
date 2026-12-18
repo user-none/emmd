@@ -1,0 +1,33 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1234-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Cpu Never Scores",
+          "code": "9TRA-BGEG\nAARA-AAEJ\n96RA-AAEL\nNERA-AAEN"
+        },
+        {
+          "name": "Debug Menu (Options Menu)",
+          "code": "RERA-C6XY\nRERA-C6Z4"
+        },
+        {
+          "name": "The first one that makes a point wins a game, you or the cpu",
+          "code": "AJAA-CA3J"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "P1 Score Always 0",
+          "code": "FF0060:00"
+        },
+        {
+          "name": "P2 Score Always 0",
+          "code": "FF0061:00"
+        }
+      ]
+    }
+  ]
+}

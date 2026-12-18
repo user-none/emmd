@@ -1,0 +1,65 @@
+{
+  "title": "Trampoline Terror!",
+  "category": "Games",
+  "developer": "NCS",
+  "genres": [
+    "Action",
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-34026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "34026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "DreamWorks"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "aabb349f",
+          "md5": "c4d2c80b3f21748325470667c1caf574",
+          "sha1": "d0dc2acdc17a1e1da25828f7d07d4ba9e3c9bd78",
+          "sha256": "f942ebefcc488a669fe25ae971aa5a9ff47ea1b431934f060a921a2f82a511dd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Trampoline Terror! (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "From space, a menacing fortress appears in the sky. Surrounding it, a \"trampoline\" sidewalk armed with bombs and patrolled by enemy invaders.\n\nYou, the Trampoline Terror, have the guts to fight back! Stealthful observation reveals self-destruct switches planted on 32 strongholds. Triggering each one will be no simple task.\n\nPowerful alien patrols will thwart your efforts, pushing you to the edge... and beyond! And beware the trampolines, whose very structure weakens with your every jump.\n\nOnly your bounding skill and sharp cunning can save the day. So hop to it!"
+        }
+      ]
+    }
+  ]
+}

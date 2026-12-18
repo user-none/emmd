@@ -1,0 +1,84 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "G-4083-00"
+      ],
+      "code": "AJBT-AA4Y"
+    },
+    {
+      "ids": [
+        "MK-1075-00"
+      ],
+      "code": "AJBT-AA4Y"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "G-4083-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enemies self-destruct",
+          "code": "RZPA-A6Z6"
+        },
+        {
+          "name": "Health",
+          "code": "AAPA-AAAR"
+        },
+        {
+          "name": "Infinite Magic",
+          "code": "AKXT-AA9R"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF9EE1:0028"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Coins",
+          "code": "AJWA-AA22"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1075-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Bombs",
+          "code": "AKYA-AA2A"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AKKT-AA8N"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AAPA-AAAE"
+        },
+        {
+          "name": "Invincibility",
+          "code": "EBJA-AN8C"
+        },
+        {
+          "name": "Start With A Much Longer Life-Bar",
+          "code": "9BNA-AADC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Invincibility",
+          "code": "FFAF15:0010"
+        }
+      ]
+    }
+  ]
+}

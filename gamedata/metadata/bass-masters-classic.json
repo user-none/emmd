@@ -1,0 +1,105 @@
+{
+  "title": "Bass Masters Classic",
+  "category": "Games",
+  "developer": "Black Pearl Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2.5
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-100096-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-100096"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Black Pearl Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "cf1ff00a",
+          "md5": "c026339973fb54ec4a54078d2994dd48",
+          "sha1": "62ece2382d37930b84b62e600b1107723fbbc77f",
+          "sha256": "4082d65c4fa481e993fb17075cc304c244eb5fc6991e1cfc1da92ab2fead4e2b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bass Masters Classic (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Welcome Anglers!\n\nWelcome to the BASS Masters Classic. My name is Hank. Think of me as your unofficial host. I'll tell you what you need to know. This tour consists of four 3-day tournaments at four lakes. The first one is at Skull Lake. You'll see my bait shop there and get to know your way around the dock area, but first you'll need to take care of a few things. Check your gear because you're out to get the Big One. This is it, the World Championship! Good luck!"
+        }
+      ]
+    }
+  ]
+}

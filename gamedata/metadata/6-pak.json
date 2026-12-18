@@ -1,0 +1,71 @@
+{
+  "title": "6-Pak",
+  "category": "Games",
+  "developer": "Sega of America",
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1717-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1717"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "1a6f45dc",
+          "md5": "f679801ad655e88e0f5aa0dc679c3b7e",
+          "sha1": "aa276048f010e94020f0c139dcf5829fb9ea6b21",
+          "sha256": "121f7c8be8a4ba1d22d96494835a25973baaacd9ad3f54c1887c4512f994b82e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "6-Pak (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Grab the 6-Pak That'll Quench Your Thirst for Gaming!\n\nSonic The Hedgehog\nThis is it! The original that started it all!\n\nGolden Axe\nRide a flame-spitting monster to victory! Three characters, each with special magic and weapons battle to save the Kingdom!\n\nColumns\nThe brilliant puzzle game that will challenge your mind, not just your trigger finger!\n\nSuper Hang-On\nRed-line your bike and blow away the competition! There's no better thrill than the roar of your pipes as you leave another rider behind, except maybe customizing your bike into an unbeatable racing machine!\n\nStreets of Rage\nThe ultimate in street combat! Three characters, 40 moves and a relentless onslaught of weapon wielding thugs!\n\nRevenge of Shinobi\nUse deadly ninja attacks to defeat the evil Neo Zeed army! If you fail, their beautiful prisoner dies!"
+        }
+      ]
+    }
+  ]
+}

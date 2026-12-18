@@ -1,0 +1,78 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "3 or 2 Shots Kill Bosses",
+          "code": "ALDT-CA88"
+        },
+        {
+          "name": "Enabled Cheat Code Level Select/Infinite 99 time/Press Start On Map Levels",
+          "code": "AKNT-AA68\nAD9T-AA3A"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "ATPA-AA2A"
+        },
+        {
+          "name": "Freeze Time Burning Daffy Duck",
+          "code": "ATAT-CA82"
+        },
+        {
+          "name": "Freeze Time Choose Languages",
+          "code": "AXST-AA8Y"
+        },
+        {
+          "name": "Freeze Time Well Done-Enter Your Name",
+          "code": "RE1T-E61C"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AT4A-EA52"
+        },
+        {
+          "name": "Infinite Controllable Jump",
+          "code": "AASA-CADG\nAASA-CACY"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AT0A-CA6C"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AARA-AABJ"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ADVA-AN9J"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0ET-C60R\nRYRA-C6T4"
+        },
+        {
+          "name": "Walk thru walls",
+          "code": "RYNT-C61C\nRYNA-C6V0"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continue",
+          "code": "FF2DBD:0009"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FF2CDB:0003"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF2CCD:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF2D9F:0099"
+        }
+      ]
+    }
+  ]
+}

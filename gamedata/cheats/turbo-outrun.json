@@ -1,0 +1,30 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Time",
+          "code": "AD6T-AAA0"
+        },
+        {
+          "name": "Infinite Turbo",
+          "code": "AV3T-AA6E"
+        },
+        {
+          "name": "Start The Race With 99 Seconds Instead of 60",
+          "code": "NS6A-AADC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have Turbo Available",
+          "code": "FF9D29:0000"
+        },
+        {
+          "name": "Infinte Time",
+          "code": "FF9EF7:003C"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "title": "Tel-Tel Stadium",
+  "category": "Games",
+  "developer": "Sunsoft",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Mega Modem"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.8451
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＴＥＬ・ＴＥＬスタジアム"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-10-21"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "54cf8c29",
+          "md5": "10de73887a8f42561e9966bdeadf7ad4",
+          "sha1": "2924ed0b4266edddbb981f97acb93bbdf90494e6",
+          "sha256": "f40867c928f782e9a816af9a1a1c2e75be0c4710f9c79bc8f845b0966b487e02",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tel-Tel Stadium (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "君の作戦が勝負をキメる野球シミュレーション!!\n\nキミは、名監督になれるか…？"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A baseball simulation where your strategy decides the game!!\n\nCan you become a great manager...?"
+        }
+      ]
+    }
+  ]
+}

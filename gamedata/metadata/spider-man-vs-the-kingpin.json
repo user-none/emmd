@@ -1,0 +1,103 @@
+{
+  "title": "Spider-Man vs. The Kingpin",
+  "category": "Games",
+  "developer": "Recreational Brainware",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1016-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スパイダーマン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1016"
+        },
+        {
+          "region": "eu",
+          "number": "1016"
+        },
+        {
+          "region": "jp",
+          "number": "G-4058"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-08"
+        },
+        {
+          "region": "eu",
+          "date": "1991-09"
+        },
+        {
+          "region": "jp",
+          "date": "1991-10-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "70ab775f",
+          "md5": "084403af61869de5c98cb00f59072abb",
+          "sha1": "250f7a7301a028450eef2f2a9dcec91f99ecccbd",
+          "sha256": "74a8ec0c28c6399b793ee49b69f4b4ce7205325484414bcf35d6d4dd8825bc8d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Spider-Man vs. The Kingpin (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "24時間以内に爆弾を見つけ、スパイダー・アクションでキングピンの野望を打ち砕け!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Find the bomb within 24 hours, and smash the Kingpin's ambitions with Spider-Action!!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Leader Doesn't Lose Any Morale",
+          "code": "AJ8A-AA2W"
+        },
+        {
+          "name": "Leader's Morale Increases Faster",
+          "code": "FKTA-BA10"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "All 4 Troops Have Infinite Health And Morale",
+          "code": "FFD78E:487D\nFFD7AA:487D\nFFD7C6:487D\nFFD7E2:487D"
+        },
+        {
+          "name": "Infinite Gold",
+          "code": "FFCFAA:270F"
+        },
+        {
+          "name": "Leader Has Infinite Health And Morale",
+          "code": "FFD772:487D"
+        }
+      ]
+    }
+  ]
+}

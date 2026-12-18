@@ -1,0 +1,115 @@
+{
+  "title": "Scooby-Doo Mystery",
+  "category": "Games",
+  "developer": "The Illusions Gaming Company",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 2
+        },
+        {
+          "category": "FunFactor",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 7.5
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81526-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81526"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7bb9dd9b",
+          "md5": "f27ea503631e67c05860926099d97f7a",
+          "sha1": "ccc9542d964de5bdc1e9101620cae40dd98e7127",
+          "sha256": "39f81f829bbc520c13e5a29ed2b965a01917eaede94b5341c729ca505f4f9a97",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Scooby-Doo Mystery (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Scooby-Doo, where are you?\n\nScooby, Shaggy, and the gang are up to their zany tricks again! With ghosts haunting Blake's Hotel and a crazy clown running the Ha-Ha Carnival, you'll have to find all the creepy clues to solve the spooky mystery! Packed with classic Scooby sound effects, terrific Hanna Barbera cartoon animations, and hidden surprises, Scooby-Doo Mystery is a scream!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-70246-00"
+      ],
+      "code": "BJYT-AA4A"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-70246-00"
+      ],
+      "crc32": [
+        "b58ae71d"
+      ],
+      "game_genie": [
+        {
+          "name": "1 hit destroys any building. See notes!",
+          "code": "AM6T-AA3C"
+        },
+        {
+          "name": "1 hit destroys any vehicles, troops, or sand worms. See notes!",
+          "code": "AK0A-JA34"
+        },
+        {
+          "name": "All buildings take no damage. See notes!",
+          "code": "AM6T-AA24"
+        },
+        {
+          "name": "All vehicles and troops take no damage. See notes!",
+          "code": "ACZA-BA2T"
+        },
+        {
+          "name": "All your buildings are invincible",
+          "code": "RH6T-A6TC"
+        },
+        {
+          "name": "All your troops and vehicles are invincible",
+          "code": "RFZT-J61N"
+        },
+        {
+          "name": "Automatically Win Mission 1 (Atreides House Only)",
+          "code": "7Z2A-LGAA"
+        },
+        {
+          "name": "Buildings cannot be fixed-will still use up money if you try to fix them",
+          "code": "ADAA-AAGR"
+        },
+        {
+          "name": "Buildings fixed faster and cheaper than normal",
+          "code": "ADAA-ACGR"
+        },
+        {
+          "name": "Buildings not damaged when layed on rock instead of concrete",
+          "code": "AMZT-AA6R"
+        },
+        {
+          "name": "Can always see the entire map. See notes.",
+          "code": "RF5A-A6ZA\nRF4T-A6WT"
+        },
+        {
+          "name": "Can place your new buildings anywhere on the map. See notes.",
+          "code": "AK8T-EA7Y\nB5YA-AA5C"
+        },
+        {
+          "name": "Construction done faster and cheaper than normal",
+          "code": "A5BA-AA6G"
+        },
+        {
+          "name": "Refinery doesn't use any energy",
+          "code": "AC4A-NAFT"
+        },
+        {
+          "name": "Refinery holds 2000 units (instead of 1005). See notes.",
+          "code": "4C4A-NRFR"
+        },
+        {
+          "name": "Refinery holds 4000 units (instead of 1005). See notes.",
+          "code": "YC4A-N8FR"
+        },
+        {
+          "name": "The blue trikes (Atreides) can attack any target from anywhere on the map, no matter how far away it is. See notes.",
+          "code": "K5AT-NAAG"
+        },
+        {
+          "name": "The blue trikes (Atreides) can take 10x as much damage before they are destroyed",
+          "code": "JDAA-NNGE"
+        },
+        {
+          "name": "The blue trikes (Atreides) can take twice as much damage before they are destroyed",
+          "code": "3DAA-NAGE"
+        },
+        {
+          "name": "The blue trikes (Atreides) cost nothing to build",
+          "code": "ADAA-NAGL"
+        },
+        {
+          "name": "The blue trikes (Atreides) do 100 damage per shot (instead of 8)",
+          "code": "NXAT-NAAJ"
+        },
+        {
+          "name": "The blue trikes (Atreides) do 2000 damage per shot (instead of 8). See notes.",
+          "code": "4DAT-NRAJ"
+        },
+        {
+          "name": "The blue trikes (Atreides) move faster than normal",
+          "code": "KSAA-NAH0"
+        },
+        {
+          "name": "The blue trikes (Atreides) move very slowly",
+          "code": "AMAA-NAH0"
+        },
+        {
+          "name": "Windtrap produces 5x as much energy",
+          "code": "BW3T-P758"
+        },
+        {
+          "name": "Windtrap produces twice as much energy",
+          "code": "HC3T-P958"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-70246-00"
+      ],
+      "crc32": [
+        "4dea40ba",
+        "b58ae71d"
+      ],
+      "game_genie": [
+        {
+          "name": "Harvester only has to collect 1/4 as much spice before it returns with a full load. See notes.",
+          "code": "DFPT-JACA"
+        },
+        {
+          "name": "Harvester only has to collect half as much spice before it returns with a full load. See notes.",
+          "code": "GKPT-JACA"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-70246-00"
+      ],
+      "crc32": [
+        "b58ae71d",
+        "39790728"
+      ],
+      "action_replay": [
+        {
+          "name": "Have Lots of Money",
+          "code": "FFD6C2:00FF"
+        },
+        {
+          "name": "Have Lots of Money",
+          "code": "FFD6C3:00FF"
+        },
+        {
+          "name": "Have Maxed Out Money",
+          "code": "FFD6C2:00FF\nFFD6C2:00FF"
+        },
+        {
+          "name": "Have Maxed Out Money",
+          "code": "FFD6C2:00FF\nFFD6C3:00FF"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-70246-00"
+      ],
+      "crc32": [
+        "4dea40ba"
+      ],
+      "game_genie": [
+        {
+          "name": "Show credits",
+          "code": "BK0T-DA2C"
+        },
+        {
+          "name": "Start on Scenario 2",
+          "code": "AK0T-DA2C"
+        },
+        {
+          "name": "Start on Scenario 3",
+          "code": "AP0T-DA2C"
+        },
+        {
+          "name": "Start on Scenario 4",
+          "code": "AV0T-DA2C"
+        },
+        {
+          "name": "Start on Scenario 5",
+          "code": "AZ0T-DA2C"
+        },
+        {
+          "name": "Start on Scenario 6",
+          "code": "A30T-DA2C"
+        },
+        {
+          "name": "Start on Scenario 7",
+          "code": "A70T-DA2C"
+        },
+        {
+          "name": "Start on Scenario 8",
+          "code": "BB0T-DA2C"
+        },
+        {
+          "name": "Start on Scenario 9",
+          "code": "BF0T-DA2C"
+        }
+      ]
+    }
+  ]
+}

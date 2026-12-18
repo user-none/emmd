@@ -1,0 +1,109 @@
+{
+  "title": "Jerry Glanville's Pigskin Footbrawl",
+  "category": "Games",
+  "developer": "Developer Resources",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-56056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-56056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "RazorSoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e7f48d30",
+          "md5": "de6153f3bb6a8888cbcb05fb56824c9c",
+          "sha1": "fbcd0e7cb8dfc327b6d019afbdde9728f656957a",
+          "sha256": "3459ebaf40c6a2682febfc42d302092ef7e8d05f42f2e8c4541e5ae33455cd93",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jerry Glanville's Pigskin Footbrawl (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Smash Your Way to the Goal Line... or Just Smash Someone's Face.\n\nCombining the most ruthless elements of American football and a brutal street fight, Jerry Glanville's Pigskin Footbrawl will assault you with a whole new level of sporting mayhem. Spikes, spears and swords are essential gear as you suit up for the world's #1 selling sports arcade hit.\n\n- One or two player simultaneous.\n- Pro and beginner levels.\n- 16-bit brutality, 8 megabits of pain.\n- Play a full team, or two on two.\n- Normal or Bad Attitude modes."
+        }
+      ]
+    }
+  ]
+}

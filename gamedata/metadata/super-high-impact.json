@@ -1,0 +1,113 @@
+{
+  "title": "Super High Impact",
+  "category": "Games",
+  "developer": "Iguana Entertainment",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        },
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-8114600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81146"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Arena Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b870c2f7",
+          "md5": "a4664d206773778758676540f3b4da02",
+          "sha1": "a5ce32a8e96d39424d4377c45befa6fd8389b941",
+          "sha256": "c24e51da35c32b1225189985e306ffc39e764dbeea68a0ad973aec5f7ca7900a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super High Impact (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "This isn't just football; it's Super High Impact!! It's all the fast-paced action of the bone-crunching arcade smash! Quick-Action play selections get you into the action before you can say \"Wicked Hit\"!\n\nChoose from 18 hard-charging teams and over 30 plays, from a red-dog blitz to a never-say-die superfly. \"Yer Toast\" if the Hit-O-Meter rates your tackle \"Dweeb\", but you can settle the score the ol' fashioned way with an all-out team brawl.\n\nWhen you're tired of watching football from the sidelines... get into the button-pounding arcade action of Super High Impact!!!"
+        }
+      ]
+    }
+  ]
+}

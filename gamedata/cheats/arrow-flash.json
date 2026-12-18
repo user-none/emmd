@@ -1,0 +1,192 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "4d89e66b"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Shot Destroy All Enemies And Bosses",
+          "code": "A5LA-AA3C"
+        },
+        {
+          "name": "Infinite Af",
+          "code": "AW7A-AA3T"
+        },
+        {
+          "name": "Infinite arrow force shots (no effect in charge mode)",
+          "code": "R07A-A6VT"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AVLT-AA4E"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "RFLT-A6WA"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACGA-AN36\nACGA-AR42"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ALGA-AA36"
+        },
+        {
+          "name": "Robot arrow flash lasts 2x as long as normal",
+          "code": "CG7A-BJV8"
+        },
+        {
+          "name": "Robot arrow flash lasts 3x as long as normal",
+          "code": "CG7A-BNV8"
+        },
+        {
+          "name": "Robot arrow flash lasts 4x as long as normal",
+          "code": "CG7A-BTV8"
+        },
+        {
+          "name": "Robot arrow flash lasts 6x as long as normal",
+          "code": "CG7A-B2V8"
+        },
+        {
+          "name": "Robot arrow flash lasts 8x as long as normal",
+          "code": "CG7A-BAV8"
+        },
+        {
+          "name": "Start with 1 arrow force shots (no effect in charge mode)",
+          "code": "AGWT-AAGR"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "9WET-AGSG\nAGET-AAHJ"
+        },
+        {
+          "name": "Start with 10 lives",
+          "code": "9WET-AGSG\nCCET-AAHJ"
+        },
+        {
+          "name": "Start with 100 lives",
+          "code": "9WET-AGSG\nXLET-AAHJ"
+        },
+        {
+          "name": "Start with 12 arrow force shots (no effect in charge mode)",
+          "code": "BWWT-AAGR"
+        },
+        {
+          "name": "Start with 15 lives",
+          "code": "9WET-AGSG\nC0ET-AAHJ"
+        },
+        {
+          "name": "Start with 16 arrow force shots (no effect in charge mode)",
+          "code": "CCWT-AAGR"
+        },
+        {
+          "name": "Start with 2 arrow force shots (no effect in charge mode)",
+          "code": "ALWT-AAGR"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "9WET-AGSG\nALET-AAHJ"
+        },
+        {
+          "name": "Start with 20 lives",
+          "code": "9WET-AGSG\nECET-AAHJ"
+        },
+        {
+          "name": "Start with 25 lives",
+          "code": "9WET-AGSG\nE0ET-AAHJ"
+        },
+        {
+          "name": "Start with 50 lives",
+          "code": "9WET-AGSG\nLCET-AAHJ"
+        },
+        {
+          "name": "Start with 6 arrow force shots (no effect in charge mode)",
+          "code": "A4WT-AAGR"
+        },
+        {
+          "name": "Start with 75 lives",
+          "code": "9WET-AGSG\nR0ET-AAHJ"
+        },
+        {
+          "name": "Start with 8 arrow force shots (no effect in charge mode)",
+          "code": "BCWT-AAGR"
+        },
+        {
+          "name": "Start with no arrow force shots (no effect in charge mode)",
+          "code": "ACWT-AAGR"
+        },
+        {
+          "name": "Ten Special Weapons Per Life",
+          "code": "BLWT-AAGR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continue",
+          "code": "FF54E5:0003"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Start on stage 2",
+          "code": "AJCA-AAB2"
+        },
+        {
+          "name": "Start on stage 3",
+          "code": "ANCA-AAB2"
+        },
+        {
+          "name": "Start on stage 4",
+          "code": "ATCA-AAB2"
+        },
+        {
+          "name": "Start on stage 5",
+          "code": "AYCA-AAB2"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1 Shot Destroy Bosses",
+          "code": "FF3321:0000"
+        },
+        {
+          "name": "Infinite Arrow Flashes",
+          "code": "FF3303:000F"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFC069:0003"
+        },
+        {
+          "name": "Invincible Against Most Enemies",
+          "code": "FF17D1:0002"
+        },
+        {
+          "name": "Rapid-Fire Arrow Flashes, Regular Gun",
+          "code": "FF32CF:0004"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Can Select 1 Through 8 Lives In Options",
+          "code": "RGSA-A60E\nAGSA-AAHA\nACSA-AAGL\nBCSA-AAGW"
+        },
+        {
+          "name": "Can Select 1 Through 8 Lives In Options",
+          "code": "RGST-A6XL\nAGST-AAEG\nACST-AADT\nBCST-AAD2"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AKMT-AA40"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "title": "The Lion King",
+  "category": "Games",
+  "developer": "Disney Software",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.3636
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70316-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ライオンキング"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-70316"
+        },
+        {
+          "region": "jp",
+          "number": "T-70083"
+        },
+        {
+          "region": "eu",
+          "number": "T-70316-05"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Interactive Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        },
+        {
+          "region": "jp",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-11"
+        },
+        {
+          "region": "jp",
+          "date": "1994-12-09"
+        },
+        {
+          "region": "eu",
+          "date": "1994-11-04"
+        }
+      ],
+      "barcodes": [
+        "5 028587 020018"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "5696a5bc",
+          "md5": "e37bf6813648ec5e8bdbd2f7070010f8",
+          "sha1": "24cbe4e75ec10e8e0ffbdb400cf86ecb072d4da9",
+          "sha256": "e112d181189304b2d2900bdc0d6d615211d547a544121921878c199e412170f5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lion King, The (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You think you want to be King? Get real. You're starting life as Simba, the cub. To survive and grow into a powerful adult lion, you must perfect your savage pounce, reckless roar and master fighting with all four paws. If you survive the challenge, you'll grow into a strong, ferocious adult lion.\n\nSo prepare to scrap with hyenas. Blast through an elephant graveyard. Battle an in-your-face stampede of trampling wildebeests. And you'd better quit hanging with slackers like Timon and Pumbaa, unless you want to be scarfing bugs the rest of your life!\n\nAre you sure you want to be King? Then it's time to cut loose in the deadliest one-on-one brawl ever. Defeat your evil Uncle Scar. Recapture the Pridelands. And reclaim your rightful place in the Circle of Life.\n\n- A radical variety of gameplay that follows the adventures of the hit movie The Lion King through 10 levels of action, puzzles and combat.\n- Fast, super smooth, movie-like animation, hand-drawn by top Disney animators and packed with the latest Digicel technology in a 24-meg cartridge.\n- All 9 music selections from the movie, including \"The Circle of Life,\" \"Just Can't Wait to Be King\" and \"Can You Feel the Love Tonight?,\" composed by Elton John and Tim Rice.\n- Able to control four characters: young Simba, adult Simba, Timon and Pumbaa."
+        }
+      ]
+    },
+    {
+      "label": "Disney Classic Games",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-70316-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "5d4287e6",
+          "md5": "81a801695c3712ab537bb5fe0fcd8329",
+          "sha1": "7d1803ec0020dc4c480206a4ff21f2f42ebeadde",
+          "sha256": "4f4a00514e147a1c22135ac11e9854d6005757feb8c7db1f63d30bdc9428ac04",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lion King, The (World) (Disney Classic Games)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "T-70316-00",
+      "id_use": "retail",
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "4381eab2",
+          "md5": "2879eafd65af0f5b261ea2d274527c11",
+          "sha1": "3ab9e47923a0962615ed93209d1fcaf0e1fdf4f6",
+          "sha256": "1a2c38bf2735981ae696b1ba6bc92c465e2815b5ccadcf5ab90374c245b7288e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lion King, The (World) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Demo",
+      "content": "demo",
+      "id": "T-70316-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "5889eaef",
+          "md5": "be52f596dd8d03fcfdb5d113d0c61876",
+          "sha1": "887640e2c8fa2d92e37032b26e223c4f041b640b",
+          "sha256": "a464a9b678729ecae521e536b774823e9d376397a03bbe67549fbb85cf066059",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lion King, The (USA) (Demo)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

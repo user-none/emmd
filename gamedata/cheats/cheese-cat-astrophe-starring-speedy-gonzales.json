@@ -1,0 +1,63 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Chilli",
+          "code": "AMFA-AA38"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AMJA-AA22"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AWGT-CA3N"
+        },
+        {
+          "name": "Infinite Weapon",
+          "code": "AK9A-CA6L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AB7T-CN5T"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0JB-26WE\nR0NB-260G\nR0MV-261Y\nR0LB-26WY\nR0PB-26Z8\nR0RV-26WN\nR0KB-26YN\nR0KB-26XJ\nR1GV-260A\nR1GB-26XC\nR06B-26TT\nR1KB-26Z6\nR1JB-26Y6\nR06V-26W6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Cannot Be Touched",
+          "code": "FFF96F:002A"
+        },
+        {
+          "name": "Hat Disappears After Going Forward",
+          "code": "FFFDC7:000A"
+        },
+        {
+          "name": "No Charge Dash",
+          "code": "FFF94D:00FF"
+        },
+        {
+          "name": "Super Long Jump",
+          "code": "FFF961:0002"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FFE4AD:0009"
+        },
+        {
+          "name": "Infinite Yellow Hats",
+          "code": "FFE4AB:0009"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,235 @@
+{
+  "title": "Truxton",
+  "category": "Games",
+  "developer": "Toaplan",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.6241
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 46
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4020-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1012"
+        },
+        {
+          "region": "jp",
+          "number": "G-4020"
+        },
+        {
+          "region": "eu",
+          "number": "1012"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1989-12"
+        },
+        {
+          "region": "jp",
+          "date": "1989-12-09"
+        },
+        {
+          "region": "eu",
+          "date": "1990-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "5bd0882d",
+          "md5": "75a42b19e5503c72b21018699314db0b",
+          "sha1": "90039844478e7cb99951fdff1979c3bda04d080a",
+          "sha256": "ea2ac534bf14ac6e75100ec29429db29e77b3f3ca80134def14a35c0eb0d387c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Truxton (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "ja",
+          "text": "飛び交うレーザー、迫力の爆弾!\nこれが究極のシューティングだ!!"
+        },
+        {
+          "region": "us",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Lasers flying everywhere, and powerful bombs!\nThis is the ultimate shooting game!!"
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini 2, Genesis Mini 2",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "G-4020-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "32827eed",
+          "md5": "264d4cffe87ded2478a0aabd76c9e3b6",
+          "sha1": "58f5c1e695a6a5ff76eeba5994d87dcc17393075",
+          "sha256": "155f363930e5d1f8244fcea7a15c2c75d8db39c988dda60305439b8452f7b28e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Truxton (World) (Arcade Audio) (Mega Drive Mini 2, Genesis Mini 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retro-Bit",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "G-4020-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "barcodes": [
+        "8 49172 01293 6"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a6b7de3c",
+          "md5": "cd0b9a42fe596605ddef0fb92c4252ed",
+          "sha1": "d17cec1b71125a8e18d39bc124c1086a9d9f997d",
+          "sha256": "3dff18913cd930ec629adbc699fb7cc0d79cc6c053c8b9b9cc50fdc736947343",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Truxton (World) (Retro-Bit)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

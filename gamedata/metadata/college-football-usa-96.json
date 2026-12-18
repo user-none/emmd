@@ -1,0 +1,137 @@
+{
+  "title": "College Football USA 96",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "7491"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-07-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b9075385",
+          "md5": "f54889e7ce17227d398669f9f4e7881d",
+          "sha1": "3079bdc5f2d29dcf3798f899a3098736cdc2cd88",
+          "sha256": "321e1098c09724b5ce1be7c6a27a0ccf7b4b5a2f2d5fb8ad5e99c9d17d951123",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "College Football USA 96 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "All 108 Division 1A Teams - 4 Bowls\n\nFrom the creators of Bill Walsh College Football comes the ultimate college football experience!\n\nReal College Ball\n- New Passing Mode - 5 receivers to pick from on passing plays\n- Traditional college plays: Student Body Right, Wishbone Option, Flanker Streak.\n- Substitutions at every position/formation\n- 45 player rosters - each player individually rated\n- Injuries\n- More penalties, including Offensive Pass Interference, Holding, Facemasking, Roughing the Passer/Kicker, Personal Fouls\n\nDepth Chart\n- 108 Division 1A teams\n- 4 Bowl Games: Fiesta, Rose, Nokia Sugar and FedEx Orange.\n- 7 Big Time Conferences: ACC, WAC, SEC, SWC, Big 8, Big East, PAC-10\n- National Championship - Bowls or Playoffs\n- Team and player stats\n- All new player art & animations\n- Custom Tournament Mode for 4-16 players\n- All time user records\n- MVP Trophy"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-172046-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-06-21",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e70bd01d",
+          "md5": "0cb89f460eb735d2f9e08659c227157a",
+          "sha1": "5438ba1baa3400c73905e25fdfe9d504c3604d5a",
+          "sha256": "a6c36a7e45ed208b6f0adc63806c578b59303beb7ce9406cf3df813f5b71fa67",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "College Football USA 96 (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

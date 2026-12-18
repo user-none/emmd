@@ -1,0 +1,67 @@
+{
+  "title": "Les Schtroumpfs Autour du Monde",
+  "category": "Games",
+  "developer": "Virtual Studio",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-151046-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-151046-09"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Infogrames"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b28bdd69",
+          "md5": "2c6b31e67e9310a9a6fffc5408f85d9c",
+          "sha1": "b4368369e1d5b9a60bc565fe09a9c5fff6b79fd4",
+          "sha256": "a87c5833e34b248a35e77da9b5abae506bc7e5d9eacd47aa4562d6f25b97d0a2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Schtroumpfs Autour du Monde, Les (Europe) (En,Fr,De,Es)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Inquisitive Smurf and Smurfette have broken the magic crystal and now they are being taken off to various parts of the world. Collect all the crystals to be found along your route. To reveal them, brave the sea-lions of the North Pole, the Indians of America, and the octopuses of the deep... Only after you have smurfed all these challenges and many others will you be able to return to the village..."
+        }
+      ]
+    }
+  ]
+}

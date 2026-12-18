@@ -1,0 +1,87 @@
+{
+  "master_codes": [
+    {
+      "code": "RECA-A6TL"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "EXP x128",
+          "code": "FXCT-DACY\nK9CT-CAC0\nVDCT-C942"
+        },
+        {
+          "name": "EXP x16",
+          "code": "FXCT-DACY\nK9CT-CAC0\nVDCT-CX42"
+        },
+        {
+          "name": "EXP x2",
+          "code": "FXCT-DACY\nK9CT-CAC0\nVDCT-CH42"
+        },
+        {
+          "name": "EXP x256",
+          "code": "FXCT-DACY\nK9CT-CAC0\nVDCT-CD42"
+        },
+        {
+          "name": "EXP x32",
+          "code": "FXCT-DACY\nK9CT-CAC0\nVDCT-C142"
+        },
+        {
+          "name": "EXP x4",
+          "code": "FXCT-DACY\nK9CT-CAC0\nVDCT-CM42"
+        },
+        {
+          "name": "EXP x64",
+          "code": "FXCT-DACY\nK9CT-CAC0\nVDCT-C542"
+        },
+        {
+          "name": "EXP x8",
+          "code": "FXCT-DACY\nK9CT-CAC0\nVDCT-CS42"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "AK5A-CA7C"
+        },
+        {
+          "name": "Infinite Keys",
+          "code": "AK5T-CA58"
+        },
+        {
+          "name": "Infinite Life",
+          "code": "AKTT-CA72"
+        },
+        {
+          "name": "Infinite Medical Herb",
+          "code": "AMXA-AA8J"
+        },
+        {
+          "name": "Infinite MP",
+          "code": "AK2T-CA6C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZTA-C6T4\nR1XT-C60A"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Bombs",
+          "code": "FFF13D:0001"
+        },
+        {
+          "name": "Infinite Full Life",
+          "code": "FFF110:9000"
+        },
+        {
+          "name": "Infinite Medical Herb",
+          "code": "FFF13B:0001"
+        },
+        {
+          "name": "Infinite MP",
+          "code": "FFF17F:0014"
+        }
+      ]
+    }
+  ]
+}

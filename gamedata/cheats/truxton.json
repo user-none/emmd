@@ -1,0 +1,50 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Bombs",
+          "code": "ATTA-AA8L"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATLT-AA6T"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AJCT-AAHL"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "All \"Ps\" - Full Weapon Power 2",
+          "code": "FF003B:000A"
+        },
+        {
+          "name": "Begin With Over 400 Ships",
+          "code": "000A86:1040"
+        },
+        {
+          "name": "Begin With Over 4000 Bombs",
+          "code": "000AB4:1040"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF004F:0006"
+        },
+        {
+          "name": "Infinite Truxton Bombs",
+          "code": "FF0051:000A"
+        },
+        {
+          "name": "Invincible 3",
+          "code": "FF00C8:0080"
+        },
+        {
+          "name": "Truxton Beam 4",
+          "code": "FF00D1:0010"
+        }
+      ]
+    }
+  ]
+}

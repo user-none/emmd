@@ -1,0 +1,110 @@
+{
+  "title": "Aa Harimanada",
+  "category": "Games",
+  "developer": "Megasoft",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.2238
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-40861.00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ああ播磨灘"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4086"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-09-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "065f6021",
+          "md5": "009c279b77b890c7b197667d254cc362",
+          "sha1": "fcc4b27aaaea0439fb256f40fb79c823d90a9d88",
+          "sha256": "5e8628add0c73b852441c1885c14d175e8597108e81f7ffcc52ae7f4cc824f39",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Aa Harimanada (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "遊ぶと強くなる横綱ゲーム"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A yokozuna game that gets stronger the more you play"
+        }
+      ]
+    }
+  ]
+}

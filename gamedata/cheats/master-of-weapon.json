@@ -1,0 +1,66 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "AXMT-AA6G"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AXNA-AA5W"
+        },
+        {
+          "name": "Infinite Guide",
+          "code": "AT7A-AA88"
+        },
+        {
+          "name": "Infinite H-Bomb",
+          "code": "AT5T-AA34"
+        },
+        {
+          "name": "Infinite Laser",
+          "code": "AT4T-AA58"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AXKA-AA2G"
+        },
+        {
+          "name": "Infinite Pier",
+          "code": "AT6T-AA2G"
+        },
+        {
+          "name": "Infinite Wide",
+          "code": "AT6T-AA6R"
+        },
+        {
+          "name": "Invincibility (alternate)",
+          "code": "AA2A-AA4T"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "FF0FE5:0009"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "FF102B:0003"
+        },
+        {
+          "name": "Infinite H-Bomb",
+          "code": "FF0069:0001"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF1029:0009"
+        },
+        {
+          "name": "Infinite Pier",
+          "code": "FF0FF7:0004"
+        }
+      ]
+    }
+  ]
+}

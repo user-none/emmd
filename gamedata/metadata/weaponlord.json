@@ -1,0 +1,129 @@
+{
+  "title": "WeaponLord",
+  "category": "Games",
+  "developer": "Visual Concepts Entertainment",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad",
+    "XB∀ND"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14136-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-14136"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Namco Hometek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "b9895365",
+          "md5": "a6c278bd20a91b98cbbda5ec19bb1f5e",
+          "sha1": "04128e3859d6eca6e044f456f8b0d06b63e3fb0c",
+          "sha256": "b89164fb2115096f3f428a36beddb39536256866e847be7e265fd9ceea35c6d9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "WeaponLord (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Combat With a Cutting Edge\n\nEnter a harsh medieval world and battle for your life against seven savage barbarians - all armed, all dangerous, all fighting to be the ultimate bad-#@&, the WeaponLord. But to win the DemonLord's tournament and fulfill the prophecy of the Warrior's Moon, you must defeat the biggest, baddest, most skilled killers ever seen in a Genesis fighting game.\n\n- Weapon combat that redefines blocking, attacking, and strategy\n- 10 special moves per character including frenzies and death strikes\n- Devastating new combo system featuring death combos\n- Huge, unbelievable ripped warriors with an axe to grind\n- Story, Arcade and Versus modes"
+        }
+      ]
+    }
+  ]
+}

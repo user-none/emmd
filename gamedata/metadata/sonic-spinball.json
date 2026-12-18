@@ -1,0 +1,448 @@
+{
+  "title": "Sonic Spinball",
+  "category": "Games",
+  "developer": "Sega Technical Institute",
+  "genres": [
+    "Pinball"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        },
+        {
+          "score": 74
+        },
+        {
+          "score": 68
+        },
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.25
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.5981
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1537-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1537"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-11-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "aea0786d",
+          "md5": "800c7c12bc1eae7ddb61186875b29733",
+          "sha1": "f61a568314133b60de82ac162b5b52473adc9e1c",
+          "sha256": "85e08b7f61a89be3ea2987ca54ba91b92e51a3875ffabd459cce28fa1b2d47d6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic Spinball (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1537-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1537"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-11-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "677206cb",
+          "md5": "841e347b30a6e298ee2b0c722f19fe74",
+          "sha1": "24bf6342b98c09775089c9f39cfb2f6fbe7806f7",
+          "sha256": "d64c3c6c8439e5e5fb899122025321bb3f33c7d343facfc21b93f0c62ca2dc16",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic Spinball (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Sonic The Hedgehog spins into pinball pandemonium! Dr. Robotnik's latest robot-creation factory is the Veg-O-Fortress, a volcanic island fueled by the Chaos Emeralds and protected by the Pinball Defense System!\n\n- Strap on your Power Sneakers for all-new Sonic moves! Sonic rockets into space, spring launches from levers and balls up for a high-altitude bounce!\n- Multi-round zones of wild Sonic action through glittering caverns, oozing toxic pools and boiling lava pits!\n- Up to 4 players can fight a whole new generation of evil enemies including Roboheads, jet-propelled Krondors and the Buzz Bombers!"
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "MK-1537-00",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2c828e46",
+          "md5": "81b12228005b3af373574f89ab92fe66",
+          "sha1": "18efc8ed1b5deac3c9d763242e555f479606839b",
+          "sha256": "8cc844cd9c1e117f3ad0beb035724d6b5f3762c3cab540347808006996634074",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic Spinball (Europe) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "MK-1537-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-06-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "82c55a36",
+          "md5": "3597c4d816515e406bbbad090114577b",
+          "sha1": "dffa4d4a996c9bf757c48584b933e16944eff86c",
+          "sha256": "1caa24ee491b855d4f686119cc4370afdda8fe0ffcdb6374b61283e4612a4dd9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic Spinball (USA) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id_use": "none",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-08",
+      "media": [
+        {
+          "size": 1310720,
+          "crc32": "b1524979",
+          "md5": "693395f3acb238994641ae09562e8fee",
+          "sha1": "b426457e5b440ed33ee1756bc6dad2bdcd0c0d9f",
+          "sha256": "b12dd94b7a71dd14d415fe996398cc2855ad11428dee90fb14c62a5f60065a2b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic Spinball (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1537-00",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-09-17",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c203c557",
+          "md5": "5c8462f885aabd7c7921dc029ee62d49",
+          "sha1": "1b17e659f8a18656c36b8e26cc997c0d8312761b",
+          "sha256": "3a60d69ba6c290f553deb893bf29adf63300befc2582756b69b93fe974db51a5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic Spinball (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id_use": "none",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-10",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e9960371",
+          "md5": "3fb84c8a3dcc64af079e4c37cd2ec8e0",
+          "sha1": "8f372e3552e309d3462adeb700242b251f59def1",
+          "sha256": "4f516a92cb3f43fa84311b736c9152fed33a46afe0fc4812171330b49730fa0d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic Spinball (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4112-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ソニック・スピンボール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4112"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-12-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "acd08ce8",
+          "md5": "3a12dc6b4f41681e0dc0ae3b2f894b4f",
+          "sha1": "43b2fdac9c747d6f6a629347c589599074408cd9",
+          "sha256": "38aeb261e78410fa8efddecd71f6196f77fb348f3ec280bfb9fd22ae5207a3e8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic Spinball (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "あのソニックがピンボールになって大暴れ!! とってもアメリカンな感覚に、キミはどこまでついていけるかな?"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Sonic Spinball from U.S.A.\n\nThat Sonic becomes a pinball and goes on a rampage!! How far can you keep up with this very American feel?\n\nSONIC SPINBALL from U.S.A."
+        }
+      ]
+    }
+  ]
+}

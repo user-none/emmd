@@ -1,0 +1,46 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Always Win The Race",
+          "code": "RGEA-A61E\nRGET-A6TY"
+        },
+        {
+          "name": "Freeze All Cars",
+          "code": "ALGT-AA5W"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "ABRT-AN2T"
+        },
+        {
+          "name": "Infinite Fuel",
+          "code": "AKWT-AA52"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Fake? Always In 1st",
+          "code": "FFA367:0001"
+        },
+        {
+          "name": "Have Excellent Acceleration P1",
+          "code": "FFA397:0004\nFFA399:0004"
+        },
+        {
+          "name": "Low Timer (Micro-Seconds)",
+          "code": "FFA1CF:0000"
+        },
+        {
+          "name": "Low Timer (Minutes)",
+          "code": "FFA1CD:0000"
+        },
+        {
+          "name": "Low Timer (Seconds)",
+          "code": "FFA1CE:0000"
+        }
+      ]
+    }
+  ]
+}

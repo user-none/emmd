@@ -1,0 +1,157 @@
+{
+  "title": "James Pond: Underwater Agent",
+  "category": "Games",
+  "developer": "Millennium Interactive",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        },
+        {
+          "category": "Challenge",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50126-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "705301"
+        },
+        {
+          "region": "eu",
+          "number": "E174SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-04"
+        },
+        {
+          "region": "eu",
+          "date": "1991-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "d0e7b466",
+          "md5": "aacf7533fd8e45b95321a57b01fb3ac8",
+          "sha1": "b4e1c945c3ccea2e76b296d6694c0931a1ec1310",
+          "sha256": "4c698772a7f3465fec7e1df0941bc1fc7fed01e6ef2e0372baba3830bf27ab24",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "James Pond - Underwater Agent (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Name Is Pond... James Pond\n\nBritish Secret Service\n- Name: James Pond\n- Agent ID: Double Bubble 7\n- Birthplace: Wales, Great Britain\n- Weapon: Bubble Gun (with silencer)\n- Mission: Save the Oceans\n\nWhen the world's oceans are threatened, there's only one fish with the guts to save the day. From plugging oil tankers and retrieving radioactive waste to rescuing a mermaid or two, no mission is too dangerous. He's fearless, he's daring, he's ozone friendly."
+        }
+      ]
+    }
+  ]
+}

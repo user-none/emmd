@@ -1,0 +1,89 @@
+{
+  "title": "The NewZealand Story",
+  "category": "Games",
+  "developer": "Taito",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.7512
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ザ・ニュージーランド・ストーリー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-11013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Taito"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-03-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1c77ad21",
+          "md5": "4738aa21d4c239fbbd01a25d378b91d3",
+          "sha1": "07b75c12667c6c5620aa9143b4c5f35b76b15418",
+          "sha256": "1aa62064032b6a5d3a14af608a1f15602b778d848b2b674c5baf199cd2f39218",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NewZealand Story, The (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "楽園の平和を取り戻せ!きみが作る冒険ストーリー。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Restore peace to paradise! An adventure story that you create."
+        }
+      ]
+    }
+  ]
+}

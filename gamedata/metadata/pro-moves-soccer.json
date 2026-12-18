@@ -1,0 +1,119 @@
+{
+  "title": "Pro Moves Soccer",
+  "category": "Games",
+  "developer": "BGS & ZAT Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2.5
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-021016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-21016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "ASCII Entertainment Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "707017e5",
+          "md5": "3aba3d30118d7ff24f7dc4041247efd6",
+          "sha1": "59b47ce071b38eb740a916c42b256af77e2e7a61",
+          "sha256": "4f865447149219673e0c5630f37028461c6de05016d34fa17a67d8577da82259",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pro Moves Soccer (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Make All the Right Moves\n\nNo other game gives you this much instant access to the best moves in soccer. It's total ground control - not just running and passing. Brutal slide tackles. Precision high kicks. Dramatic headers and rainbow kicks. All with a flick of your three-button or six-button controller.\n\nThe Ultimate in Realism & Control\n- Challenge or play on 32 international teams.\n- Play single matches and multi-round tournaments.\n- Create your own team - down to the shirt stripes.\n- Adjust rules, time, weather, and field controls.\n- Hear real referee and announcer voices.\n- Includes player & game stats and instant replay.\n\nYou Control the Pro Moves\n- Rainbow kick\n- Head shot\n- High kick\n- Slide tackle\n- Holding\n- No-look passes\n- Burst speed\n- Corner kick\n- Penalty kick & even throw-ins"
+        }
+      ]
+    }
+  ]
+}

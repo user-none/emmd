@@ -1,0 +1,107 @@
+{
+  "title": "Gunship",
+  "category": "Games",
+  "developer": "Probe Software",
+  "genres": [
+    "Flight Simulator",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 11
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 40
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 49
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 30
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-79086-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "79086-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "da1440c9",
+          "md5": "b4fe88cb2842314c9b9169d2f393d514",
+          "sha1": "3820eac00b888b17c02f271fab5fd08af99d5ef9",
+          "sha256": "b008d46d7337d6bc2fa97e8392c0aff446ded8e158108d23450c62521eb0cb6c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gunship (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Gunship puts you in control of the US Army's sophisticated helicopter, the Apache AH-64A. Don your helmet and grab the controls for you must fight your way through 4 theatres of combat around the world in which the enemy are determined to make sure you fail!"
+        }
+      ]
+    }
+  ]
+}

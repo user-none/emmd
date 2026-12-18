@@ -1,0 +1,261 @@
+{
+  "title": "Mighty Morphin Power Rangers: The Movie",
+  "category": "Games",
+  "developer": "SIMS",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 42
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 62
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 47
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1578-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1578"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-06-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "aa941cbc",
+          "md5": "bbf3c7bfad1e2110da1469c711949709",
+          "sha1": "866d7ccc204e45d188594dde99c2ea836912a136",
+          "sha256": "294cb78bfc5fff2d1652d1e2568610e3ca8fe770e37ea83d1fa48e5aefde4633",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mighty Morphin Power Rangers - The Movie (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "After six thousand years in exile, Ivan Ooze returns to Earth to launch a new reign of terror. Can the Power Rangers save the universe from the evil Ivan Ooze before he brainwashes everyone? See the movie and play the game!\n\n- Choose from all six Power Rangers: Tommy (White), Kimberly (Pink), Billy (Blue), Aisha (Yellow), Adam (Black), and Rocky (Red).\n- Each Power Ranger has his or her own unique moves and power plays - plus extraordinary new powers!\n- All the new enemies straight from the movie and the TV series!\n- One or two-player games for hours of fighting-action-packed combat!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1578-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1578-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-08-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "254a4972",
+          "md5": "26fc4c87e79f3c30893012418df74a2d",
+          "sha1": "b3d105d9f7a8d2fd92015e1ac98d13a4094de5ef",
+          "sha256": "aedc494ffa0e4f4b7b22a35599e3820171bc7670d958d89ed7f9dedca80407fd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mighty Morphin Power Rangers - The Movie (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "T-133037-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-07-13",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "227bf7fd",
+          "md5": "38caec28e34d73c7e4f8ebccd38f548a",
+          "sha1": "ee3b33ab836ae27bf2a89c602206661f0b557f2e",
+          "sha256": "e846f0cf4a6865e26ba4ecd3e5a75fcf52bfb98adadace0f4b1e80842ac6ff62",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mighty Morphin Power Rangers - The Movie (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-1578-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-07-17",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "579de657",
+          "md5": "d5bb474e4938064a3bdb999f2db93614",
+          "sha1": "480cdadf79d884319daf0d23a062555e816187ff",
+          "sha256": "715ea3ca4d29f2d9485247fb2087412345494527ac3b0d635a3efb3c5b07afea",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mighty Morphin Power Rangers - The Movie (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "MK-157800",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-07-22",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c2ca3a8b",
+          "md5": "0e3c6f85e7406a31dd8f48aae407069a",
+          "sha1": "a10a3ca13c57030b411752231da7be2c1a6e81e6",
+          "sha256": "d4d6d1c5da0ed6f29f25d202a5f4364ce813f0f8e861a9457f4c8242b4809f4b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mighty Morphin Power Rangers - The Movie (USA) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 4",
+      "content": "beta",
+      "id": "MK-1578-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-07-24",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "3429fa3a",
+          "md5": "5ff5ece053c19c3611426567403e8d61",
+          "sha1": "7a567082b0314d3e8d677d07b8bccaf307c8c9c2",
+          "sha256": "3b2cf0e4f0aaa77c0adeea0f106f74c9f56c970d4990b06dd699bfa1da9099af",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mighty Morphin Power Rangers - The Movie (USA) (Beta 4)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

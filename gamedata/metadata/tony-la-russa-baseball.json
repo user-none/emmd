@@ -1,0 +1,114 @@
+{
+  "title": "Tony La Russa Baseball",
+  "category": "Games",
+  "developer": "Stormfront Studios",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 65
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50546-01",
+      "regions": [
+        "us",
+        "au"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "713701"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "au",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "24629c78",
+          "md5": "d595b465412a92100dc52aa105196835",
+          "sha1": "0e3f7ebf8661cac9bd7a0c5af64f260e7b5f0a0b",
+          "sha256": "62902f5026e2f5fdebb2cc1b9d57caa0114ec6946ad871730928b5a5ebdb92dc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tony La Russa Baseball (USA, Australia)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "At Last, Real Baseball Strategy for Real Baseball Fans.\n\nMatch wits with the major league manager of the year Tony La Russa in the most realistic baseball simulation ever created for the Sega Genesis. Pull your infield in, play your outfield at the warning track, send in a pinch hitter to dig in and crank that hanging curve into another time zone!\n\nThe Most Realistic Baseball Action Available on the Sega\n- Simulate a 162 game season\n- Compile player statistics and save team standings.\n- Over 500 real major leaguers with 1992 stats!\n- Detailed individual player statistics - over 14 accurate performance ratings.\n- Create your own all star team from the complete rosters of the major leagues!\n- Watch, manage or take full control and play every game of the season."
+        }
+      ]
+    }
+  ]
+}

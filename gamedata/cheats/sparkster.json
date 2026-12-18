@@ -1,0 +1,111 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-95166-00"
+      ],
+      "code": "A2NT-AA8E"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-95166-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Full Rocket Bar",
+          "code": "FFD2D6:0080"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFD2A2:000A"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFAD38:0009"
+        },
+        {
+          "name": "Invincible",
+          "code": "FFD280:8400"
+        },
+        {
+          "name": "Max Blue Crystals",
+          "code": "FFAD5A:0099"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95166-00"
+      ],
+      "crc32": [
+        "6bdb14ed"
+      ],
+      "game_genie": [
+        {
+          "name": "High Jump",
+          "code": "ABDA-AAJN"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AKAT-AA76"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AKAT-AA8J"
+        },
+        {
+          "name": "Infinite Energy (Hearts)",
+          "code": "FBAT-BE0A"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKST-AA54"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKST-AA6C"
+        },
+        {
+          "name": "Jet Fuel Recharges Much Faster",
+          "code": "FA1A-BAWT"
+        },
+        {
+          "name": "Moon Jump",
+          "code": "ABDA-AYAN"
+        },
+        {
+          "name": "Start With More Energy",
+          "code": "93PA-AAET\n93ST-AACE"
+        },
+        {
+          "name": "Super high jump.",
+          "code": "ABDA-BAAN"
+        },
+        {
+          "name": "Untouchable/Invincibility",
+          "code": "RZMT-W6XG\nRZNT-W6V0\nR03T-06Y4\nR1CA-06V6\nR1ET-06YA\nR1FT-06VN\nRY2T-A6YR\nR1PA-06XL\nR1TA-06VG\nR1MT-06YY\nR1NA-06VY\nRY2A-A602\nRY3T-A6TL\nR1AA-W6WY\nR19T-06TW\nRYAT-26TJ\nRYLA-26VA\nRYDT-26VN\nRYJT-26YC\nRYET-26TJ\nRYVA-26Z0\nRYTT-26VY\nRYXT-26ZW\nRYWA-260N\nRYTA-26Y4\nRYNT-26T4\nRY0A-26VC\nRZAT-2606\nRZBT-2600\nRZNT-W6WW\nRZ7A-06WJ"
+        },
+        {
+          "name": "Untouchable/Invincibility",
+          "code": "RZMT-W6XG\nRZNT-W6V0\nR03T-06Y4\nR1CA-06V6\nR1ET-06YA\nR1FT-06VN\nRY2T-A6YR\nR1PA-06XL\nR1TA-06VG\nR1MT-06YY\nR1NA-06VY\nRY2A-A602\nRY3T-A6TL\nR1AA-W6WY\nR19T-06TW\nRYAT-26TJ\nRYLA-26VA\nRYDT-26VN\nRYJT-26YC\nRYET-26TJ\nRYVA-26Z0\nRZ2A-Y60R\nRYTT-26VY\nRYXT-26ZW\nRYWA-260N\nRYTA-26Y4\nRYNT-26T4\nRY0A-26VC\nRZAT-2606\nRZBT-2600\nRZNT-W6WW\nRZ7A-06WJ"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95166-00"
+      ],
+      "crc32": [
+        "d63e9f2d"
+      ],
+      "game_genie": [
+        {
+          "name": "Invincibility",
+          "code": "BT6A-AA2J"
+        }
+      ]
+    }
+  ]
+}

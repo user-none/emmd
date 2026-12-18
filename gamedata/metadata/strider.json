@@ -1,0 +1,377 @@
+{
+  "title": "Strider",
+  "category": "Games",
+  "developer": "Sega R&D 6",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2787
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001112-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1112"
+        },
+        {
+          "region": "eu",
+          "number": "1112"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-11"
+        },
+        {
+          "region": "eu",
+          "date": "1991-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b9d099a4",
+          "md5": "fcab622a6e56f7e9b1e0907ab5a630df",
+          "sha1": "26fe42d13a01c8789bbad722ebac05b8a829eb37",
+          "sha256": "ff8833e0141c6f8f98b718f7c427ba621ea158c2d35042ba53821d26aa612d86",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Strider (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Take on all the explosive action of the arcade hit! You're Strider, a crunching hulk of muscle with a grappling hook and laser sword. You're in a future land of backward time, and its evil Master is taunting you with defeat.\n\nCan you survive eight Mega of incredible danger? Hang-glide into the citadel, then clang your hook into metal to stiff-arm up to safety. Stay alive by slashing armies, winged robots, and prehistoric monsters into shuddering heaps!\n\nBattle alluring Amazones who sling vicious boomerangs and drum out a war chant to turn your mind manic. Slide, duck, and cartwheel past lasers, spikes, and bombs. Screech to a halt in the face of giant metal monkeys and centipedes.\n\nFeel your biceps burst as you grapple with snarling musclemen. Cling to battleship bulkheads. Leap from Tyrannosaurus Rex. It's Strider. The Master awaits."
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "00001112-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a28b2ec7",
+          "md5": "a3fd696520629671b0dac8681ed116ab",
+          "sha1": "00af83535067c25073f125e489735e49e16f6256",
+          "sha256": "f028bff7ca769571f93f914d6441eea3e3132db779f10c7b34ba126ce8116023",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Strider (USA) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "id": "00001112-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "5b96a532",
+          "md5": "1f7b353c9591c71aaf786d20d1cb43f5",
+          "sha1": "aa7987b642507ca78ae6d9fd191cd3087dc7864d",
+          "sha256": "210cc96a15c752f477bc169d8d93d46392668464c1f5ed59dc7027f60c53af6c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Strider (USA, Europe) (Virtual Console)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004037-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ストライダー飛竜"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Strider Hiryuu"
+        },
+        {
+          "region": "kr",
+          "language": "ja-Latn",
+          "title": "Strider Hiryuu"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4037"
+        },
+        {
+          "region": "kr",
+          "number": "GM8060JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "kr",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-09-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "859173f2",
+          "md5": "46ab937c360932b8ad31a866fb9a2c7a",
+          "sha1": "4198030057a1a0479b382fc2d69cfe32a523fa32",
+          "sha256": "294d0880f29d5f8edcc36a04120d5d0a3aa632149cc282a6bbb61ff1260b4563",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Strider Hiryuu (Japan, Korea) (Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "輝けサイファー、闇を切れ飛竜！\nグランド・マスターの野望を砕け！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Shine, Cypher! Cut through the darkness, Hiryu!\nCrush the Grand Master's ambitions!"
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "revision": "Rev A",
+      "id": "00004037-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Strider Hiryuu"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f38c0ed3",
+          "md5": "5e47dc4ed6fbfba39dcc6572ea17b410",
+          "sha1": "593565c58d13bf68a6a9820214309e43508be2ad",
+          "sha256": "31f3fb07680335a2458997830fa7304458247a2d7d98d037b029e02c36e966b0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Strider Hiryuu (Japan) (Rev A) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "revision": "Rev A",
+      "id": "00004037-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Strider Hiryuu"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "62b2fd97",
+          "md5": "6607372220b6785dc31c54bbb218ace5",
+          "sha1": "54a64e1572f539d217ddb15008bf6f94f1b42042",
+          "sha256": "c3ac3e8be2197a0e45a76d3fe3534f42ded9d42ac5fc4f1e4d9168edabdd99f6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Strider Hiryuu (Japan) (Rev A) (Virtual Console)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

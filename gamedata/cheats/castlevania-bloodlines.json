@@ -1,0 +1,844 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-95043-00"
+      ],
+      "code": "EABT-AA38"
+    },
+    {
+      "ids": [
+        "T-95076-00"
+      ],
+      "code": "CTBT-AA4L"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-95043-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Continues",
+          "code": "AXJA-AA44"
+        },
+        {
+          "name": "Infinite Gems",
+          "code": "RG5T-C6YA"
+        },
+        {
+          "name": "Infinite HP",
+          "code": "REST-C6WG"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AA0A-DA3C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYYT-G604\nRYLA-G6WC\nRY2T-C6ZJ"
+        },
+        {
+          "name": "Multi-Jump - Eric",
+          "code": "AYNT-CAGL\nJTNT-DRGN\nHAMT-LTCE\nATMT-LACG\nNEMT-MBCJ\nA2MT-LR4L\n9EMT-L6WN\nAEMT-LACR\nPTMT-MYCT\n9EMT-L6WW\nAEMT-LACY\nAJMT-LCW0"
+        },
+        {
+          "name": "Multi-Jump - John",
+          "code": "AYET-CAEJ\nGAET-DREL\nHAMT-LTBT\nATMT-LABW\nNEMT-MBBY\nA2MT-LR30\n9EMT-L6V2\nAEMT-LAB4\nHAMT-LYB6\n9EMT-L6V8\nAEMT-LACA\n22MT-M2LC"
+        },
+        {
+          "name": "No Knockback From Getting Hit",
+          "code": "AAZA-CAEC\nJTYA-CAFJ\nJTYA-CAFT"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Gems",
+          "code": "FFFB0E:0909"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95076-00"
+      ],
+      "crc32": [
+        "fb1ea6df",
+        "e949fbe5",
+        "2e8597f2"
+      ],
+      "game_genie": [
+        {
+          "name": "All Subweapon Pickups Are Level 1 Axes",
+          "code": "ALBA-DE7N"
+        },
+        {
+          "name": "All Subweapon Pickups Are Level 1 Boomerangs",
+          "code": "ARBA-DE7N"
+        },
+        {
+          "name": "All Subweapon Pickups Are Level 1 Holy Water",
+          "code": "AGBA-DE7N"
+        },
+        {
+          "name": "All Subweapon Pickups Are Level 2 Axes",
+          "code": "A0BA-DE7N"
+        },
+        {
+          "name": "All Subweapon Pickups Are Level 2 Boomerangs",
+          "code": "A4BA-DE7N"
+        },
+        {
+          "name": "All Subweapon Pickups Are Level 2 Holy Water",
+          "code": "AWBA-DE7N"
+        },
+        {
+          "name": "All Subweapon Pickups Are Level 3 Thunderbolts",
+          "code": "BCBA-DE7N"
+        },
+        {
+          "name": "All Subweapon Pickups Are Level 3 Water Dragons",
+          "code": "A8BA-DE7N"
+        },
+        {
+          "name": "Begin each life with 16 gems",
+          "code": "C4ET-BN30"
+        },
+        {
+          "name": "Begin each life with 25 gems",
+          "code": "E0ET-BN30"
+        },
+        {
+          "name": "Begin each life with 50 gems",
+          "code": "LCET-BN30"
+        },
+        {
+          "name": "Begin each life with 75 gems",
+          "code": "R0ET-BN30"
+        },
+        {
+          "name": "Begin each life with 8 gems",
+          "code": "BCET-BN30"
+        },
+        {
+          "name": "Begin each life with 99 gems",
+          "code": "XGET-BN30"
+        },
+        {
+          "name": "Blue gems worth 0",
+          "code": "AB6A-CAGJ"
+        },
+        {
+          "name": "Blue gems worth 10",
+          "code": "CB6A-CAGJ"
+        },
+        {
+          "name": "Blue gems worth 20",
+          "code": "EB6A-CAGJ"
+        },
+        {
+          "name": "Blue gems worth 30",
+          "code": "GB6A-CAGJ"
+        },
+        {
+          "name": "Blue gems worth 40",
+          "code": "JB6A-CAGJ"
+        },
+        {
+          "name": "Blue gems worth 50",
+          "code": "LB6A-CAGJ"
+        },
+        {
+          "name": "Blue gems worth 8",
+          "code": "BB6A-CAGJ"
+        },
+        {
+          "name": "Continue a Password Game With ?? Lives",
+          "code": "9VCT-BCRC\nAZCT-AAGE"
+        },
+        {
+          "name": "Don't lose super items (seeker orb/super holy water) when damaged",
+          "code": "AJYA-CA32"
+        },
+        {
+          "name": "Don't lose super weapon when damaged",
+          "code": "ANXT-CAHY"
+        },
+        {
+          "name": "Enable Expert And 9 Lives in Options",
+          "code": "RHNA-A6V8\nRHNA-A60G"
+        },
+        {
+          "name": "Enables 9 Lives In Option Screen",
+          "code": "AMNA-AN8G"
+        },
+        {
+          "name": "Enables Easy Difficulty During Gameplay",
+          "code": "9WET-BGK2\nACET-AAB4"
+        },
+        {
+          "name": "Enables Expert Difficulty During Gameplay, Not In The Options Screen",
+          "code": "9WET-BGK2\nARET-AAB4"
+        },
+        {
+          "name": "Enables Expert Difficulty In Option Screen",
+          "code": "AMNA-AN38"
+        },
+        {
+          "name": "Go into options and set BGM to 05 and SE to 073 to enable the original Castlevania music when you collect the super whip",
+          "code": "9XBA-BGJ8\nAHBA-AABA"
+        },
+        {
+          "name": "High Jump",
+          "code": "AA9T-CYRJ"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "AJYA-GA5G"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AXJA-AA56"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AXJA-AA5N"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ATST-CA6A"
+        },
+        {
+          "name": "Infinite Gems",
+          "code": "RG5T-C6ZG"
+        },
+        {
+          "name": "Infinite HP",
+          "code": "REST-C6XY"
+        },
+        {
+          "name": "Infinite Jewels",
+          "code": "AW5T-CA72"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AA0A-DA42"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AA0A-DA48"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AT0A-CA5E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "B2XA-CA48"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYZA-G6TG\nRYLA-G6XR\nRY2T-C608"
+        },
+        {
+          "name": "John Starts Each Life With The Super Whip",
+          "code": "9XBA-BGJ8"
+        },
+        {
+          "name": "Keep current item after dying",
+          "code": "AWEA-AA98"
+        },
+        {
+          "name": "Keep current number of gems after dying",
+          "code": "AWET-AA5E"
+        },
+        {
+          "name": "Level select",
+          "code": "DCET-B16A"
+        },
+        {
+          "name": "Meat Power-Up Always Fully Heals",
+          "code": "0B8A-D960"
+        },
+        {
+          "name": "Meat Power-Up Heals 1/4 Of Total Health",
+          "code": "7V8A-D960"
+        },
+        {
+          "name": "Meat Power-Up Heals 3/4 Of Total Health",
+          "code": "2V8A-D960"
+        },
+        {
+          "name": "Multi-Jump - Eric",
+          "code": "AYNT-CAH2\n2TNT-DEH4\nHAKA-LTGE\nATKA-LAGG\nNEKA-MBGJ\nA2KA-LR8L\n9EKA-L60N\nAEKA-LAGR\nXJKA-MYGT\n9EKA-L60W\nAEKA-LAGY\nH2KA-LC00"
+        },
+        {
+          "name": "Multi-Jump - Eric",
+          "code": "AYNT-CAHW\nRTNT-DRHY\nHAMT-LTDY\nATMT-LAD0\nNEMT-MBD2\nA2MT-LR54\n9EMT-L6X6\nAEMT-LAD8\nWTMT-MYEA\n9EMT-L6YC\nAEMT-LAEE\nHAMT-LCYG"
+        },
+        {
+          "name": "Multi-Jump - John",
+          "code": "AYET-CAFT\nNAET-DRFW\nHAMT-LTDA\nATMT-LADC\nNEMT-MBDE\nA2MT-LR5G\n9EMT-L6XJ\nAEMT-LADL\nNAMT-LYDN\n9EMT-L6XR\nAEMT-LADT\n9TMT-M2MW"
+        },
+        {
+          "name": "No items use up any gems when used",
+          "code": "RG5T-C6Z0"
+        },
+        {
+          "name": "No Knockback From Getting Hit",
+          "code": "AAZA-CAF2\nJTYA-CAG8\nJTYA-CAHG"
+        },
+        {
+          "name": "No Knockback From Getting Hit",
+          "code": "AAZA-CAF8\nJTYA-CAHE\nJTYA-CAHN"
+        },
+        {
+          "name": "Protection from most hazards (Not falls)",
+          "code": "REST-C6XR"
+        },
+        {
+          "name": "Red gems are worth 0",
+          "code": "AB5T-CAE2"
+        },
+        {
+          "name": "Red gems worth 10",
+          "code": "CB5T-CAE2"
+        },
+        {
+          "name": "Red gems worth 2",
+          "code": "AK5T-CAE2"
+        },
+        {
+          "name": "Red gems worth 20",
+          "code": "EB5T-CAE2"
+        },
+        {
+          "name": "Red gems worth 3",
+          "code": "AP5T-CAE2"
+        },
+        {
+          "name": "Red gems worth 30",
+          "code": "GB5T-CAE2"
+        },
+        {
+          "name": "Red gems worth 4",
+          "code": "AV5T-CAE2"
+        },
+        {
+          "name": "Red gems worth 5",
+          "code": "AZ5T-CAE2"
+        },
+        {
+          "name": "Start Each Life With 1/2 Health",
+          "code": "FCET-AABT"
+        },
+        {
+          "name": "Start Each Life With 1/4 Health",
+          "code": "CWET-AABT"
+        },
+        {
+          "name": "Start Each Life With 3/4 Health",
+          "code": "HWET-AABT"
+        },
+        {
+          "name": "Start on level 1-10",
+          "code": "9T6T-BGJ2\nBT6T-AAA4"
+        },
+        {
+          "name": "Start on level 1-11",
+          "code": "9T6T-BGJ2\nBY6T-AAA4"
+        },
+        {
+          "name": "Start on level 1-2",
+          "code": "9T6T-BGJ2\nAE6T-AAA4"
+        },
+        {
+          "name": "Start on level 1-3",
+          "code": "9T6T-BGJ2\nAJ6T-AAA4"
+        },
+        {
+          "name": "Start on level 1-4",
+          "code": "9T6T-BGJ2\nAN6T-AAA4"
+        },
+        {
+          "name": "Start on level 1-5",
+          "code": "9T6T-BGJ2\nA66T-AAA4"
+        },
+        {
+          "name": "Start on level 1-6",
+          "code": "9T6T-BGJ2\nBA6T-AAA4"
+        },
+        {
+          "name": "Start on level 1-6 Part 2",
+          "code": "9T6T-BGJ2\nGN6T-AAA4"
+        },
+        {
+          "name": "Start on level 1-7",
+          "code": "9T6T-BGJ2\nBE6T-AAA4"
+        },
+        {
+          "name": "Start on level 1-8",
+          "code": "9T6T-BGJ2\nBJ6T-AAA4"
+        },
+        {
+          "name": "Start on level 1-9",
+          "code": "9T6T-BGJ2\nBN6T-AAA4"
+        },
+        {
+          "name": "Start on level 2-1",
+          "code": "9T6T-BGJ2\nCE6T-AAA4"
+        },
+        {
+          "name": "Start on level 2-2",
+          "code": "9T6T-BGJ2\nCJ6T-AAA4"
+        },
+        {
+          "name": "Start on level 2-3",
+          "code": "9T6T-BGJ2\nCN6T-AAA4"
+        },
+        {
+          "name": "Start on level 2-4",
+          "code": "9T6T-BGJ2\nCY6T-AAA4"
+        },
+        {
+          "name": "Start on level 2-5",
+          "code": "9T6T-BGJ2\nC66T-AAA4"
+        },
+        {
+          "name": "Start on level 2-6",
+          "code": "9T6T-BGJ2\nDE6T-AAA4"
+        },
+        {
+          "name": "Start on level 2-7",
+          "code": "9T6T-BGJ2\nDA6T-AAA4"
+        },
+        {
+          "name": "Start on level 3-1",
+          "code": "9T6T-BGJ2\nDJ6T-AAA4"
+        },
+        {
+          "name": "Start on level 3-2",
+          "code": "9T6T-BGJ2\nDN6T-AAA4"
+        },
+        {
+          "name": "Start on level 3-3",
+          "code": "9T6T-BGJ2\nD66T-AAA4"
+        },
+        {
+          "name": "Start On Level 3-4",
+          "code": "9T6T-BGJ2\nGE6T-AAA4"
+        },
+        {
+          "name": "Start on level 3-4 (Alternate Route)",
+          "code": "9T6T-BGJ2\nJA6T-AAA4"
+        },
+        {
+          "name": "Start On Level 3-5",
+          "code": "9T6T-BGJ2\nDT6T-AAA4"
+        },
+        {
+          "name": "Start on level 3-6",
+          "code": "9T6T-BGJ2\nGJ6T-AAA4"
+        },
+        {
+          "name": "Start on level 3-7",
+          "code": "9T6T-BGJ2\nD26T-AAA4"
+        },
+        {
+          "name": "Start on level 3-8",
+          "code": "9T6T-BGJ2\nET6T-AAA4"
+        },
+        {
+          "name": "Start on level 3-9",
+          "code": "9T6T-BGJ2\nDY6T-AAA4"
+        },
+        {
+          "name": "Start on level 4-1",
+          "code": "9T6T-BGJ2\nEA6T-AAA4"
+        },
+        {
+          "name": "Start On Level 4-10",
+          "code": "9T6T-BGJ2\nFY6T-AAA4"
+        },
+        {
+          "name": "Start on level 4-11",
+          "code": "9T6T-BGJ2\nF26T-AAA4"
+        },
+        {
+          "name": "Start On Level 4-2",
+          "code": "9T6T-BGJ2\nEE6T-AAA4"
+        },
+        {
+          "name": "Start On Level 4-3",
+          "code": "9T6T-BGJ2\nEJ6T-AAA4"
+        },
+        {
+          "name": "Start On Level 4-4",
+          "code": "9T6T-BGJ2\nEN6T-AAA4"
+        },
+        {
+          "name": "Start on level 4-5",
+          "code": "9T6T-BGJ2\nFE6T-AAA4"
+        },
+        {
+          "name": "Start on level 4-6",
+          "code": "9T6T-BGJ2\nFJ6T-AAA4"
+        },
+        {
+          "name": "Start on level 4-7",
+          "code": "9T6T-BGJ2\nKA6T-AAA4"
+        },
+        {
+          "name": "Start on level 4-8",
+          "code": "9T6T-BGJ2\nGY6T-AAA4"
+        },
+        {
+          "name": "Start on level 4-9",
+          "code": "9T6T-BGJ2\nFT6T-AAA4"
+        },
+        {
+          "name": "Start on level 5-1",
+          "code": "9T6T-BGJ2\nG26T-AAA4"
+        },
+        {
+          "name": "Start on level 5-2",
+          "code": "9T6T-BGJ2\nG66T-AAA4"
+        },
+        {
+          "name": "Start On Level 5-2 (Alternate Route)",
+          "code": "9T6T-BGJ2\nJ26T-AAA4"
+        },
+        {
+          "name": "Start on level 5-3",
+          "code": "9T6T-BGJ2\nHA6T-AAA4"
+        },
+        {
+          "name": "Start on level 5-4",
+          "code": "9T6T-BGJ2\nHE6T-AAA4"
+        },
+        {
+          "name": "Start on level 5-5",
+          "code": "9T6T-BGJ2\nHT6T-AAA4"
+        },
+        {
+          "name": "Start on level 5-6",
+          "code": "9T6T-BGJ2\nJ66T-AAA4"
+        },
+        {
+          "name": "Start on level 5-7",
+          "code": "9T6T-BGJ2\nH26T-AAA4"
+        },
+        {
+          "name": "Start on level 5-8",
+          "code": "9T6T-BGJ2\nH66T-AAA4"
+        },
+        {
+          "name": "Start on level 6-1",
+          "code": "9T6T-BGJ2\nJJ6T-AAA4"
+        },
+        {
+          "name": "Start on level 6-10",
+          "code": "9T6T-BGJ2\nK26T-AAA4"
+        },
+        {
+          "name": "Start on level 6-11",
+          "code": "9T6T-BGJ2\nGA6T-AAA4"
+        },
+        {
+          "name": "Start on level 6-2",
+          "code": "9T6T-BGJ2\nJN6T-AAA4"
+        },
+        {
+          "name": "Start on level 6-3",
+          "code": "9T6T-BGJ2\nJY6T-AAA4"
+        },
+        {
+          "name": "Start on level 6-4",
+          "code": "9T6T-BGJ2\nJT6T-AAA4"
+        },
+        {
+          "name": "Start on level 6-5",
+          "code": "9T6T-BGJ2\nE66T-AAA4"
+        },
+        {
+          "name": "Start on level 6-6",
+          "code": "9T6T-BGJ2\nC26T-AAA4"
+        },
+        {
+          "name": "Start on level 6-7",
+          "code": "9T6T-BGJ2\nFA6T-AAA4"
+        },
+        {
+          "name": "Start on level 6-8",
+          "code": "9T6T-BGJ2\nEY6T-AAA4"
+        },
+        {
+          "name": "Start on level 6-9",
+          "code": "9T6T-BGJ2\nKY6T-AAA4"
+        },
+        {
+          "name": "Start with 1 continue",
+          "code": "AE6T-ACCW"
+        },
+        {
+          "name": "Start with 10 lives (Do not change menu option)",
+          "code": "ARFA-AWAR"
+        },
+        {
+          "name": "Start with 100 lives (Do not change menu option)",
+          "code": "ARFA-BXAR"
+        },
+        {
+          "name": "Start with 11 lives (Do not change menu option)",
+          "code": "ARFA-BAAR"
+        },
+        {
+          "name": "Start with 26 lives (Do not change menu option)",
+          "code": "ARFA-ALJR"
+        },
+        {
+          "name": "Start with 3 continues",
+          "code": "AN6T-AGCW"
+        },
+        {
+          "name": "Start with 5 continues",
+          "code": "AY6T-ALCW"
+        },
+        {
+          "name": "Start with 51 lives (Do not change menu option)",
+          "code": "ARFA-BATR"
+        },
+        {
+          "name": "Start with 7 continues",
+          "code": "A66T-ARCW"
+        },
+        {
+          "name": "Start with 7 lives (Do not change menu option)",
+          "code": "ARFA-ANAR"
+        },
+        {
+          "name": "Start with 76 lives (Do not change menu option)",
+          "code": "ARFA-BL2R"
+        },
+        {
+          "name": "Start with 8 lives (Do not change menu option)",
+          "code": "ARFA-ARAR"
+        },
+        {
+          "name": "Start with 9 continues",
+          "code": "BE6T-AWCW"
+        },
+        {
+          "name": "Start with 9 lives (Do not change menu option)",
+          "code": "ARFA-ATAR"
+        },
+        {
+          "name": "Super High Jump",
+          "code": "AA9T-D2GJ"
+        },
+        {
+          "name": "Take Less Damage",
+          "code": "JEST-DWXR"
+        },
+        {
+          "name": "Up and Over",
+          "code": "RZJA-C6WJ"
+        },
+        {
+          "name": "Using axe costs 2 gems",
+          "code": "AG6A-CEAY"
+        },
+        {
+          "name": "Using axe doesn't cost any gems",
+          "code": "AG6A-CAAY"
+        },
+        {
+          "name": "Using boomerang costs 2 gems",
+          "code": "AL6A-CCAY"
+        },
+        {
+          "name": "Using boomerang doesn't cost any gems",
+          "code": "AC6A-CCAY"
+        },
+        {
+          "name": "Using holy water costs 2 gems",
+          "code": "AL6A-CAAW"
+        },
+        {
+          "name": "Using holy water doesn't cost any gems",
+          "code": "AC6A-CAAW"
+        },
+        {
+          "name": "Using seeker orb costs 4 gems instead of 8",
+          "code": "AW6A-CJA2"
+        },
+        {
+          "name": "Using seeker orb doesn't cost any gems",
+          "code": "AC6A-CJA2"
+        },
+        {
+          "name": "Using stronger (Up+C) holy water doesn't cost any gems",
+          "code": "AW6A-CAA0"
+        },
+        {
+          "name": "Using stronger axe doesn't cost any gems",
+          "code": "AC6A-CJA0"
+        },
+        {
+          "name": "Using stronger boomerang doesn't cost any gems",
+          "code": "BC6A-CAA2"
+        },
+        {
+          "name": "Using super holy water costs 4 gems instead of 8",
+          "code": "AC6A-CJA4"
+        },
+        {
+          "name": "Using super holy water doesn't cost any gems",
+          "code": "AC6A-CAA4"
+        },
+        {
+          "name": "Walk Through Walls",
+          "code": "RZET-C6X4"
+        },
+        {
+          "name": "Weapon Power-ups Instantly Take You To Maximum Level",
+          "code": "JB7A-DNXA"
+        },
+        {
+          "name": "Weapon Power-ups Worth 2x As Much (Maximum normal level)",
+          "code": "JB7A-DJXA"
+        },
+        {
+          "name": "Whip Will Always Grab/Grapple On To Something Even If There's Nothing Above You",
+          "code": "E32A-CA9R"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95076-00"
+      ],
+      "crc32": [
+        "4dd4e4a5"
+      ],
+      "game_genie": [
+        {
+          "name": "Always restart on the last level (even if you choose END)",
+          "code": "A26T-AA22"
+        },
+        {
+          "name": "High jump",
+          "code": "AA9T-CYRR"
+        },
+        {
+          "name": "Invincibility",
+          "code": "CJXA-CR5E"
+        },
+        {
+          "name": "Keep current weapon level after dying",
+          "code": "AWET-AA2E"
+        },
+        {
+          "name": "Multi-Jump - John",
+          "code": "AYET-CAF0\n0AET-DEF2\nHAKA-LTFT\nATKA-LAFW\nNEKA-MBFY\nA2KA-LR70\n9EKA-L6Z2\nAEKA-LAF4\nN2KA-LYF6\n9EKA-L6Z8\nAEKA-LAGA\nAJKA-M4RC"
+        },
+        {
+          "name": "Super High Jump",
+          "code": "AA9T-D2GR"
+        },
+        {
+          "name": "Walking Into A Wall Will Automatically Teleport You To The Walkway Above",
+          "code": "BBLT-CA60\nBBLA-CA82"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95076-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Automatically enables Original Music cheat",
+          "code": "AACA-ALDL\nRNCA-AADN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Auto Selected 9 Lives",
+          "code": "FFFB15:0005"
+        },
+        {
+          "name": "Auto Selected Expert Game Level",
+          "code": "FFFB13:0003"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FF9C11:007F"
+        },
+        {
+          "name": "Infinite Jewels",
+          "code": "FFFB0E:9999"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFFB2F:0002"
+        },
+        {
+          "name": "Level's objects/enemies from other level",
+          "code": "FF9123:0021"
+        },
+        {
+          "name": "Player's X coord",
+          "code": "FFB319:0030"
+        },
+        {
+          "name": "Player's Y coord",
+          "code": "FFB31D:0030"
+        },
+        {
+          "name": "Scene change",
+          "code": "FF9003:0004"
+        },
+        {
+          "name": "Sub-Weapon - Axe",
+          "code": "FF9C1F:02"
+        },
+        {
+          "name": "Sub-Weapon - Boomerang",
+          "code": "FF9C1F:03"
+        },
+        {
+          "name": "Sub-Weapon - Holy Water",
+          "code": "FF9C1F:01"
+        },
+        {
+          "name": "Switch F/X On For Levitate Jump",
+          "code": "FFB36F:00FE"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95076-00"
+      ],
+      "crc32": [
+        "fb1ea6df"
+      ],
+      "action_replay": [
+        {
+          "name": "Demo mode",
+          "code": "FFFB31:0002"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "FFFB0D:0003"
+        },
+        {
+          "name": "Set Boss Health To Zero",
+          "code": "FFE8D5:0000"
+        }
+      ]
+    }
+  ]
+}

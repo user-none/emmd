@@ -11,21 +11,21 @@ import (
 	"github.com/user-none/eblitui/desktop/content"
 )
 
-// metadataDir is the directory in Metadata holding one
-// <product number>.json file per title.
+// metadataDir is the directory in Metadata holding one <game key>.json
+// file per title.
 const metadataDir = "metadata"
 
-// cheatsDir is the directory in Cheats holding one <product number>.json
-// file per title.
+// cheatsDir is the directory in Cheats holding one <game key>.json file
+// per title.
 const cheatsDir = "cheats"
 
 // MetadataSource supplies the embedded game metadata to the desktop UI.
 type MetadataSource struct{}
 
-// GameMetadata decodes the embedded entry named by the product number,
-// returning false when there is no entry or it cannot be decoded.
-func (MetadataSource) GameMetadata(serial string) (content.GameMetadata, bool) {
-	data, err := fs.ReadFile(Metadata, metadataDir+"/"+serial+".json")
+// GameMetadata decodes the embedded entry named by the game key, returning
+// false when there is no entry or it cannot be decoded.
+func (MetadataSource) GameMetadata(key string) (content.GameMetadata, bool) {
+	data, err := fs.ReadFile(Metadata, metadataDir+"/"+key+".json")
 	if err != nil {
 		return content.GameMetadata{}, false
 	}
@@ -37,7 +37,7 @@ func (MetadataSource) GameMetadata(serial string) (content.GameMetadata, bool) {
 }
 
 // AllGameMetadata decodes every embedded entry into a new map keyed by
-// product number, skipping any entry that cannot be decoded.
+// game key, skipping any entry that cannot be decoded.
 func (s MetadataSource) AllGameMetadata() map[string]content.GameMetadata {
 	entries, err := fs.ReadDir(Metadata, metadataDir)
 	if err != nil {
@@ -45,12 +45,12 @@ func (s MetadataSource) AllGameMetadata() map[string]content.GameMetadata {
 	}
 	all := make(map[string]content.GameMetadata, len(entries))
 	for _, e := range entries {
-		serial, ok := strings.CutSuffix(e.Name(), ".json")
+		key, ok := strings.CutSuffix(e.Name(), ".json")
 		if !ok || e.IsDir() {
 			continue
 		}
-		if m, ok := s.GameMetadata(serial); ok {
-			all[serial] = m
+		if m, ok := s.GameMetadata(key); ok {
+			all[key] = m
 		}
 	}
 	return all
@@ -59,10 +59,10 @@ func (s MetadataSource) AllGameMetadata() map[string]content.GameMetadata {
 // CheatsSource supplies the embedded cheats to the desktop UI.
 type CheatsSource struct{}
 
-// GameCheats decodes the embedded entry named by the product number,
-// returning false when there is no entry or it cannot be decoded.
-func (CheatsSource) GameCheats(serial string) (content.GameCheats, bool) {
-	data, err := fs.ReadFile(Cheats, cheatsDir+"/"+serial+".json")
+// GameCheats decodes the embedded entry named by the game key, returning
+// false when there is no entry or it cannot be decoded.
+func (CheatsSource) GameCheats(key string) (content.GameCheats, bool) {
+	data, err := fs.ReadFile(Cheats, cheatsDir+"/"+key+".json")
 	if err != nil {
 		return content.GameCheats{}, false
 	}

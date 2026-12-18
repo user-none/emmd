@@ -1,0 +1,444 @@
+{
+  "title": "Shining Force II",
+  "category": "Games",
+  "developer": "Sonic! Software Planning",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.25
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.4148
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1315-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1315-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "83cb46d1",
+          "md5": "7b17318e42b908e90ab20dd795825d73",
+          "sha1": "a2ba86f4d756f98886f8f9a56f20cbf8c3b2945e",
+          "sha256": "3802900c87d0c62cfd0f75f9922f16713f30c7616843af6c946995451040234c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force II (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1315-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1315"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "4815e075",
+          "md5": "6473b1505334ef5620d13191c18251fe",
+          "sha1": "22defc2e8e6c1dbb20421b906796538725b3d893",
+          "sha256": "9adf662d09881f58ec37d174ab01e87a7fcfb24700b5f84b26c0cd4f351509e9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force II (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "In the eerie Cave of the Past, a mischievous thief tampers with the mystical Stones of Light and Dark. The Stones once imprisoned the Evil of All Ages. Now the deadly Zeon is unleashed. His rage will hurl the galaxy into eternal darkness - unless the Shining Force can stop him!\n\n- The legendary epic resumes with an entirely new story, awesome cinematic battle sequences and incredible monsters!\n- Build an awesome 12-member strike force from over 20 characters and develop them into fiercer, stronger, more magical warriors!\n- Experience superb fantasy-style graphics in a mega-powerful game platform!"
+        }
+      ]
+    },
+    {
+      "label": "Switch Online",
+      "content": "final",
+      "distribution": "channel",
+      "id": "MK-1315-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d677edd1",
+          "md5": "3456cd758988ffb5760ed89ac206cfdb",
+          "sha1": "50f91bd1a5f02337cb61bb14a1f9fd22c54aa598",
+          "sha256": "4d8eb060a4a76dc919d303f14f78c366b863f4ddd71f73831e3a7a6d9897b047",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force II (USA, Europe) (Switch Online)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "MK-1315-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-04-04",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "5843670c",
+          "md5": "ab2ff62e395effc492b88ebbb25576bd",
+          "sha1": "cd98c45ec170ce72fabe2237cc55dc4f0b6aa884",
+          "sha256": "5698f52a7b5a2c5e57b7a876f7b35553ad4bfb758a6ac9feea62c6c6773a15c5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force II (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "MK-1315-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-06-07",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "03b68bba",
+          "md5": "610a9531f384804b4759003ec8b9f4ac",
+          "sha1": "caeb48ed31991614c21121bf7d7a899aea946a81",
+          "sha256": "bfb8fb0963894e7c5ece1203cc44cd7a86a35360e9189426e4d9873793014699",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force II (USA) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-1315-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d2056aa8",
+          "md5": "25e9b84b217ea328b4b544e93da40317",
+          "sha1": "9b508dfc3806697c10a26a8aa07b1b7f1ccc8095",
+          "sha256": "6eb5b8e918c3de187cd798397ef790255c3db662826ab4c48cf93b5bde6d4c74",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force II (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-552100",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "シャイニング・フォースII 『古えの封印』"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shining Force II: Inishie no Fuuin"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5521"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-10-01"
+        }
+      ],
+      "barcodes": [
+        "4 974365 555214"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "0288f3e1",
+          "md5": "3ba871d87f35feefcadfa9d4a2c06d13",
+          "sha1": "8e1f1a510af4d43716d9ee34d47becf907dec147",
+          "sha256": "b925c8a3cd8650797429d4af0fba3937dafd5151f0425fe9439a3cc45aabcc78",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force II - Inishie no Fuuin (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "新たなる敵・魔族に光の軍勢たちが立ち向かう!\n\n平和な王国グランシールにそびえたつ「古えの塔」。この塔の封印が解かれたとき、グランシール中に不吉な雷鳴が鳴り響いた…。今度の敵は、悪魔ゼオン率いる魔族たち。白熱のタクティカルバトルで、光の軍勢たちと共に魔族の脅威に立ちむかえ!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The forces of light stand against a new enemy, the devils!\n\nThe \"Ancient Tower\" rises over the peaceful kingdom of Granseal. When the seal of this tower was broken, ominous thunder rang out across all of Granseal... This time the enemy is the devil clan led by the demon Zeon. In intense tactical battles, stand against the devil threat together with the forces of light!"
+        }
+      ]
+    },
+    {
+      "label": "Switch Online",
+      "content": "final",
+      "distribution": "channel",
+      "id": "G-552100",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shining Force II: Inishie no Fuuin"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "78d4640a",
+          "md5": "a467df6b37471ecb680c51ce82042106",
+          "sha1": "13ac16bfe779ad4db5e277c6a5a6cac83025b572",
+          "sha256": "016d7ddbb042957329616fd6ee9aaf7b73be2d204a734fc8e3f24a97588ed563",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force II - Inishie no Fuuin (Japan) (Switch Online)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

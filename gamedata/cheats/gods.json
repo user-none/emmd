@@ -1,0 +1,76 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-119036-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Enabled Password Code Infinite Energy",
+          "code": "RETA-A60R"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJ9A-AA3J"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJ0A-AA7E"
+        },
+        {
+          "name": "Unvincibility (Disable Hit Detection)",
+          "code": "RY7A-A6W4\nR08A-A61R\nR0KT-A6YC\nRZTT-A6XL\nRZSA-A6ZJ\nR0KT-A6VA"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T87016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enabled Password Code Infinite Energy",
+          "code": "RETA-A6ZY"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJ9A-AA2R"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AL8T-AA4A\nAJ7A-AA4E\nALKT-AA70"
+        },
+        {
+          "name": "Infinite Energy - Gods (USA) (Beta)",
+          "code": "AL8T-AA5N\nAJ7A-AA46\nALKT-AA9C"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJ0A-AA6L"
+        },
+        {
+          "name": "Infinite Lives - Gods (USA) (Beta)",
+          "code": "AJ0A-AA6Y"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RY7A-A6WA\nR08A-A600\nR0KT-A6XL\nRZTT-A6WW\nRZSA-A6YT\nR0KT-A6TJ"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection) - Gods (USA) (Beta)",
+          "code": "RY7A-A6W2\nR08T-A6TC\nR0KT-A6Y0\nRZTT-A6X8\nRZSA-A6Z6\nR0KT-A6VY"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enabled Password Code Infinite Energy",
+          "code": "FFEF11:00FF"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FFF1B7:0010"
+        }
+      ]
+    }
+  ]
+}

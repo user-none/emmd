@@ -1,0 +1,184 @@
+{
+  "title": "Monster World IV",
+  "category": "Games",
+  "developer": "Westone",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.7525
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-5519-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "モンスターワールドIV"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5519"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-04-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "36a3aaa4",
+          "md5": "4bbdae4e4c1e0ae2de3c49dc34f61d5c",
+          "sha1": "46ba5e8775a2223fe5056f54555d9caa7d04f4e1",
+          "sha256": "3796f407ae0bf3b74bbe53335adf57f295f0bf53ef7d82b603ac73350eac8cae",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Monster World IV (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "モンスターワールドにしのびよる魔手!\n時は流れ、あらたな伝説がはじまった…\n\n今、一人の少女が、戦士となるべく試練の旅に出る。その名はアーシャ。旅立ちの日、アーシャは不思議な声をきいた。「たすけて…」だれかが助けをもとめている…? けれども、そのとき彼女はまだ気づかない。これから自分が、どんなに大きな使命を果たさねばならないのか…\n\nいにしえの言い伝えがよみがえろうとしている…"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "An evil hand creeps over Monster World!\nTime has passed, and a new legend has begun...\n\nNow, a single girl sets out on a journey of trials to become a warrior. Her name is Asha. On the day she set out, Asha heard a mysterious voice. \"Help me...\" Is someone asking for help...? But at that time she did not yet realize how great a mission she would have to fulfill...\n\nAn ancient legend is about to come back to life..."
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "id": "G-9999-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "af050c46",
+          "md5": "2640c0b879dd52db3e328c14c36095f0",
+          "sha1": "6c90e14b6dd1ce6fc33f74dc624edc2e00fc5038",
+          "sha256": "6ed8588492f963015ba173cd4fc0cb6a2680bb6374fd930fcad757605dcfd70d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Monster World IV (USA, Europe) (En,Ja) (Virtual Console)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "ja",
+          "text": "モンスターワールドにしのびよる魔手!\n時は流れ、あらたな伝説がはじまった…\n\n今、一人の少女が、戦士となるべく試練の旅に出る。その名はアーシャ。旅立ちの日、アーシャは不思議な声をきいた。「たすけて…」だれかが助けをもとめている…? けれども、そのとき彼女はまだ気づかない。これから自分が、どんなに大きな使命を果たさねばならないのか…\n\nいにしえの言い伝えがよみがえろうとしている…"
+        },
+        {
+          "region": "us",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "An evil hand creeps over Monster World!\nTime has passed, and a new legend has begun...\n\nNow, a single girl sets out on a journey of trials to become a warrior. Her name is Asha. On the day she set out, Asha heard a mysterious voice. \"Help me...\" Is someone asking for help...? But at that time she did not yet realize how great a mission she would have to fulfill...\n\nAn ancient legend is about to come back to life..."
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "G-9999-00",
+      "regions": [
+        "world"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d26a32b6",
+          "md5": "cf4f52d57063cd381977bc02d757737f",
+          "sha1": "7896311b5ccb3cef49d73a0a91f5b4566d6cc92d",
+          "sha256": "4a6957d54c6a7175ed3261431fac421ad0026a79fc904885ce9d117ed967d8ec",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Monster World IV (World) (En,Ja) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

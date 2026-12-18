@@ -1,0 +1,186 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-11056-00"
+      ],
+      "code": "A2BT-AA42",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-11056-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Almost infinite life energy",
+          "code": "AVZA-AA7R"
+        },
+        {
+          "name": "Each Birdman Item Is Worth 2",
+          "code": "SFZT-BJY8"
+        },
+        {
+          "name": "Each Birdman item is worth 4",
+          "code": "SFZT-BTY8"
+        },
+        {
+          "name": "Each Centaur item is worth 2",
+          "code": "SFZT-BJYY"
+        },
+        {
+          "name": "Each Centaur item is worth 4",
+          "code": "SFZT-BTYY"
+        },
+        {
+          "name": "Each Fishman item is worth 2",
+          "code": "SFZT-BJZJ"
+        },
+        {
+          "name": "Each Fishman item is worth 4",
+          "code": "SFZT-BTZJ"
+        },
+        {
+          "name": "Freeze Limit",
+          "code": "AJHA-EA4J"
+        },
+        {
+          "name": "Freeze Time Transfiguration Items",
+          "code": "AJHA-EA7T"
+        },
+        {
+          "name": "Infinite Controllable Jump",
+          "code": "AB6T-AAET"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AV0T-AA58"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "RF0T-A6XN"
+        },
+        {
+          "name": "Infinite Mp",
+          "code": "AALT-F2ME\nNANT-FRTC"
+        },
+        {
+          "name": "Infinite number of transfiguration items once you get one",
+          "code": "REKA-E6W2"
+        },
+        {
+          "name": "Infinite time to complete stage",
+          "code": "REHA-E6TJ"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AB0A-AR9J"
+        },
+        {
+          "name": "Large magic ball worth 500",
+          "code": "GKZT-AAGC"
+        },
+        {
+          "name": "Medium magic ball worth 100",
+          "code": "SFZT-BA0N"
+        },
+        {
+          "name": "One hit and your untouchable",
+          "code": "AB0T-BA9R"
+        },
+        {
+          "name": "Protection against stronger boss hits",
+          "code": "AVZA-AA36"
+        },
+        {
+          "name": "Select up to 9 players on options screen",
+          "code": "BH1T-AACE"
+        },
+        {
+          "name": "Small magic ball worth 80",
+          "code": "SFZT-BA00"
+        },
+        {
+          "name": "Start All Chapters With Timer At 800",
+          "code": "9TGT-FGJR\nEAGT-EGAT"
+        },
+        {
+          "name": "Start chapter 1 timer at 700 instead of 350",
+          "code": "1TVT-EEG4"
+        },
+        {
+          "name": "Start transfiguration timer at 99 instead of 60",
+          "code": "NNHA-EAHN"
+        },
+        {
+          "name": "Stop transfiguration timer",
+          "code": "REHA-E6Y0"
+        },
+        {
+          "name": "Time goes by 2x as fast",
+          "code": "JAHA-FLTJ"
+        },
+        {
+          "name": "Time goes by 4x as fast",
+          "code": "JAHA-FWTJ"
+        },
+        {
+          "name": "Transfiguration timer is 2x as fast",
+          "code": "JAHA-FLY0"
+        },
+        {
+          "name": "Transfiguration timer is 4x as fast",
+          "code": "JAHA-FWY0"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RZZA-A6ZR\nRZZA-A6VT"
+        },
+        {
+          "name": "Walk thru walls",
+          "code": "RZXT-A6VN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Bosses Have No Energy",
+          "code": "FF0319:0000"
+        },
+        {
+          "name": "Enabled Password Code Stage Select/Freeze Time/Full Magic/Tree Units Icons/900 Mp/No Collision",
+          "code": "FF0029:0001"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FF02BD:0035"
+        },
+        {
+          "name": "Infinite Horse Power",
+          "code": "FF02D3:0009"
+        },
+        {
+          "name": "Infinite Limit",
+          "code": "FF0433:005B"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF02BF:0009"
+        },
+        {
+          "name": "Infinite Sword Power",
+          "code": "FF02D7:0009"
+        },
+        {
+          "name": "Infinite Time (Against Bosses)",
+          "code": "FF0311:0059"
+        },
+        {
+          "name": "Infinite Wings Power",
+          "code": "FF02D5:0009"
+        }
+      ]
+    }
+  ]
+}

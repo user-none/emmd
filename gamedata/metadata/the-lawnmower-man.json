@@ -1,0 +1,176 @@
+{
+  "title": "The Lawnmower Man",
+  "category": "Games",
+  "developer": "Teque London",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 65
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-4833600",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-48336"
+        },
+        {
+          "region": "eu",
+          "number": "T-48336-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Time Warner Interactive"
+        },
+        {
+          "region": "eu",
+          "name": "Time Warner Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-11"
+        },
+        {
+          "region": "eu",
+          "date": "1994-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a7cacd59",
+          "md5": "a82335504728f3e160f2ea9fe8e0e969",
+          "sha1": "9e19ac92bc06954985dd97a9a7f55ef87e8c7364",
+          "sha256": "473c96e5aba8cfbdad542fbfe6ad7fde336d46e2e7db86e91842c4b071385f80",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lawnmower Man, The (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Prepare to Enter the Mind-Blowing World of Virtual Reality!\n\nIn the shadowy research agency known as \"The Shop,\" Dr. Angelo has created a monster by using the simple Jobe in his virtual reality intelligence-expanding experiments. Now the superhuman CyberJobe is threatening to dominate the planet by controlling the worldwide computer network!\n\nYou must take the role of Dr. Angelo or his friend Carla and destroy \"The Shop\" before CyberJobe and his cohorts take control. Put your intellect and strength to the test through a variety of 3D, flying, puzzle and platform levels, in the ultimate battle between good and evil!\n\n- Incredible graphics never before seen on the Genesis\n- Based on the hit science fiction movie\n- Multiple play viewpoints: side scrolling and 3D virtual reality simulation\n- Battle in virtual reality as you pilot cyber-crafts"
+        }
+      ]
+    }
+  ]
+}

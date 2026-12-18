@@ -1,0 +1,231 @@
+{
+  "title": "Team USA Basketball",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.2537
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50376-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "714801"
+        },
+        {
+          "region": "eu",
+          "number": "E069SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-08"
+        },
+        {
+          "region": "eu",
+          "date": "1992-10-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a0caf97e",
+          "md5": "e76e5159921402923bf4b16462e9c261",
+          "sha1": "8d8d833dfc88663408bd7cf9fb821608ad2bef3d",
+          "sha256": "962d674c654a1313c40ffc2abaab2e1f25f3f6cebf6a17c8ee4898f5d04f0861",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Team USA Basketball (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "A Team Like This Comes Along Once in a Lifetime\n\n- 10 New Signature Moves\n- 15 International Teams\n- International Rules\n- Special SkyBox Mini-Mural Collector's Cards"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50376-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Dream Team USA"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ドリームチームＵＳＡ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20004"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-12-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e2e21b72",
+          "md5": "af092db5ba7221fc207865448ada05b4",
+          "sha1": "48b36852b31f74d33e00b33df04ae1e9e9b0cb1c",
+          "sha256": "d6b8cf06287bc5a42ce4aee860c6d18d328916ad09df1055b7b10d5691486bc7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dream Team USA (Japan)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

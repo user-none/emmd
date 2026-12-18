@@ -1,0 +1,156 @@
+{
+  "title": "NHL 95",
+  "category": "Games",
+  "developer": "InPlay Sports",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50856-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "719401"
+        },
+        {
+          "region": "eu",
+          "number": "E161SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-09-26"
+        },
+        {
+          "region": "eu",
+          "date": "1994-09-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e8ee917e",
+          "md5": "94d3518a8e592563c78cf4da84d163c8",
+          "sha1": "09e87b076aa4cd6f057a1d65bb50fd889b509b44",
+          "sha256": "1c759b5510cd42a439d1fa1bbb19c0780b29d4983d62c4fcdb5de7e3e8d9d6dd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NHL 95 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "This Is Not Your Ordinary Cup\n\nIt's the Stanley Cup. And only the victors of the grueling NHL season earn the right to have their name engraved on it. That's a whole season of blistering slap shots, board checks, hot rookies and mid-season trades. NHL '95 drops you into the opening face-off staring down the line at 84 relentless games - trying to carve your name on that Cup.\n\nAll New in '95:\n- Full season mode - Compile team and player stats throughout an entire 84 game season.\n- Trade or create players - You're the G.M. Trade players between teams or create your own NHL super-stars with the new create player option.\n- Fake shots, drop passes, defenders \"laying down on D\" - Hot new moves to perfect your NHL Hockey game.\n- Faster gameplay - Increased game speed makes for even more blistering NHL action.\n- All new player animations - New skating, shooting, checking and goalie animations give NHL '95 an even more realistic look and feel.\n- New play modes - Play 2 on 2 \"Jam\" mode with just 4 skaters grinding it out on the ice."
+        }
+      ]
+    }
+  ]
+}

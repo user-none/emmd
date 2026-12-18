@@ -1,0 +1,349 @@
+{
+  "title": "Flashback: The Quest for Identity",
+  "category": "Games",
+  "developer": "Delphine Software International",
+  "genres": [
+    "Action",
+    "Platform",
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 97
+        },
+        {
+          "score": 96
+        },
+        {
+          "score": 92
+        },
+        {
+          "score": 96
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.25
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.4479
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-79066",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-79066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-02-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9fefb1ab",
+          "md5": "385e4e66174a76fd4a05639f24b54562",
+          "sha1": "1a44eb9606088692b8559852e8f7b7c1a1472b6e",
+          "sha256": "2fe54a4d562b6b8d469faddbc775cb7de88a2ec9c30b7143a491fba5aa5fe8b5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Flashback - The Quest for Identity (USA) (En,Fr)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The CD ROM Game in a Cartridge"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15083",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "フラッシュバック"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Flashback"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15083"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-12-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "02fb0747",
+          "md5": "8fa191c0920db05a0e74d49ace265769",
+          "sha1": "4eb372f0da37e343e1b7070b4780fb7c58dac4d8",
+          "sha256": "da4cd143a098d33f98a3347c2ecb7b4433b9a2a9f71a64c974022d83e12fc46c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Flashback (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "銀河連峰調査局の調査員コンラッドは、分子濃度計測スコープによって人間以外の存在がいることを発見。この事実を政府に報告しようとしていた所、誘拐され記憶を消されてしまう。彼らの狙いは何なのか？敵の基地を脱出したコンラッドの運命はいかに?!\n\nエイリアンの魔手から地球へ戻れ！\n\nこのゲームの大きな特徴は、ポリゴンで作られたキャラクターの動きをデータに修正してアニメーションをさせている所です。普段のゲームのキャラクターとは違った非常にリアルで緻密なアクションが可能になり、走る姿や、銃を撃つ姿などまさに人間そのものです。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Conrad, an investigator for the Galactic Federation Bureau of Investigation, discovers the existence of non-humans using a molecular density scope. While trying to report this to the government, he is kidnapped and his memory is erased. What is their aim? What fate awaits Conrad, who has escaped from the enemy base?!\n\nReturn to Earth from the clutches of the aliens!\n\nThe big feature of this game is that the characters are animated by adapting the movements of characters made with polygons into data. This makes possible extremely realistic and detailed action unlike ordinary game characters; the way he runs, the way he fires his gun, is truly human."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-79066-50",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Flashback"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "79066-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-05-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ede60e88",
+          "md5": "afe56361b8bbe014dee830baffa8257d",
+          "sha1": "e9508e7d178d5a6de6a4a78032d97837f37db560",
+          "sha256": "ff8a315882db2bb01fdc876fb5cffb245ae6a999cde063c63ff5ea312e455c67",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Flashback (Europe) (En,Fr)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "2142 AD. Stranded on a bizarre alien planet with your memory artificially erased, you must battle your way back to Earth to stop the invading mutant forces... Flashback... the ultimate test in survival."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "XXXXXXXX-XX",
+      "id_use": "placeholder",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Flashback"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr"
+      ],
+      "build_date": "1992-09-18",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "82095cb6",
+          "md5": "048c86fc053b8e3231d1644d744206b4",
+          "sha1": "3c0b25e090d0c1167714e1a7346a289ffb808b49",
+          "sha256": "b602ab75a688c6fd3c32d391a68cc0b5464d509730102f94c0802ee0b3e08ba3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Flashback (Europe) (En,Fr) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

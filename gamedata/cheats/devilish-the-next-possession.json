@@ -1,0 +1,25 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-47066-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite balls",
+          "code": "AKMT-CA7G"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AJRA-CA8G"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FFE705:0063"
+        }
+      ]
+    }
+  ]
+}

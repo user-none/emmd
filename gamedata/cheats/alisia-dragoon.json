@@ -1,0 +1,139 @@
+{
+  "master_codes": [
+    {
+      "code": "AJBT-AA5C"
+    }
+  ],
+  "sets": [
+    {
+      "crc32": [
+        "d28d5c40"
+      ],
+      "game_genie": [
+        {
+          "name": "Alisia Can Fly",
+          "code": "AV5T-AA5Y"
+        },
+        {
+          "name": "Infinite Maximum Special Energy Weapon Dragon",
+          "code": "WDZT-AGLE"
+        },
+        {
+          "name": "Lightning Never Decreases",
+          "code": "BK6T-AAEJ\nAV7T-AA36"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Cheat mode is automatically activated",
+          "code": "HEBT-BE0N"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Alisia Level 8",
+          "code": "FF001C:0702"
+        },
+        {
+          "name": "Alisia Lightning Level",
+          "code": "FF001D:0007"
+        },
+        {
+          "name": "Alisia Max Health",
+          "code": "FF002D:0018"
+        },
+        {
+          "name": "Ball o' Fire Level 3",
+          "code": "FF0020:0201"
+        },
+        {
+          "name": "Boomerang Lizard Level 3",
+          "code": "FF0020:0203"
+        },
+        {
+          "name": "Dragon Frye Level 3",
+          "code": "FF0020:0200"
+        },
+        {
+          "name": "Infinite Alisia Health",
+          "code": "FF0009:0018"
+        },
+        {
+          "name": "Infinite Dragon Energy",
+          "code": "FF0031:0014"
+        },
+        {
+          "name": "Infinite Energy Alisia",
+          "code": "FF0008:1800"
+        },
+        {
+          "name": "Infinite Energy Partner",
+          "code": "FF0030:1400"
+        },
+        {
+          "name": "Max Dragon Energy",
+          "code": "FF0035:0014"
+        },
+        {
+          "name": "Max Dragon Level",
+          "code": "FF0021:0002"
+        },
+        {
+          "name": "Max Energy Alisia",
+          "code": "FF002C:1800"
+        },
+        {
+          "name": "Max Energy Partner",
+          "code": "FF0034:1400"
+        },
+        {
+          "name": "Thunder Raven Level 3",
+          "code": "FF0020:0202"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "28165bd1",
+        "d28d5c40"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy Alisia",
+          "code": "ATKT-AA94"
+        },
+        {
+          "name": "Infinite Energy Dragon",
+          "code": "NAJA-ADR0"
+        },
+        {
+          "name": "Invincibility Alisia",
+          "code": "RYKT-A614"
+        },
+        {
+          "name": "Invincibility Dragons",
+          "code": "AJJA-AA8L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Start At Level 5",
+          "code": "FF01A3:0005"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "4d476722"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Maximum Special Energy Weapon Alisia",
+          "code": "A36T-AA6G"
+        }
+      ]
+    }
+  ]
+}

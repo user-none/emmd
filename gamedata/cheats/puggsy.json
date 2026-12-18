@@ -1,0 +1,108 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-113016-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Secret Extra Levels On Map",
+          "code": "RGWT-G6W8"
+        },
+        {
+          "name": "Enabled Secret Code Green Puggsy/Infinite Lives",
+          "code": "RG6A-E6WY\nAJDT-AA8C"
+        },
+        {
+          "name": "Infinite Ammo The Gun",
+          "code": "AT9T-GA2R"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AMMT-GA6T"
+        },
+        {
+          "name": "Infinite Energy Against Bosses",
+          "code": "ATPT-GA4C\nAVCA-JA40\nAVBT-JA96\nAVMA-JA64\nAVVA-JA3L\nAV4T-JA64\nAWCT-JA68"
+        },
+        {
+          "name": "Invincibility Against Bosses",
+          "code": "RYPT-G6VC\nRZCA-J6WR\nRZBT-J61Y\nRZMA-J6YW\nRZVA-J6VC\nRZ4T-J6YW\nR0CT-J6Y0"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-113016"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Secret Extra Levels On Map",
+          "code": "RGWT-G60G"
+        },
+        {
+          "name": "Enabled Secret Code Green Puggsy/Infinite Lives",
+          "code": "RG6A-E6YN\nAJDT-AA8C"
+        },
+        {
+          "name": "Infinite Ammo The Gun",
+          "code": "AT9T-GA50"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ADNA-GA2L"
+        },
+        {
+          "name": "Infinite Energy Against Bosses",
+          "code": "ATPT-GA7L\nAVCA-JA8J\nAVCA-JA5R\nAVMT-JA28\nAVVA-JA7R\nAV5A-JA28\nAWDA-JA3C"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATDT-AA8L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ADMT-GA2E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FMFT-EN9N"
+        },
+        {
+          "name": "Invincibility Against Bosses",
+          "code": "RYPT-G6YL\nRZCA-J60A\nRZCA-J6XG\nRZMT-J6T0\nRZVA-J6ZG\nRZ5A-J6T0\nR0DA-J6T4"
+        },
+        {
+          "name": "Jump Higher",
+          "code": "ADPA-F99R"
+        },
+        {
+          "name": "Start with 19 lives",
+          "code": "EABT-AACN"
+        },
+        {
+          "name": "Start with 29 lives",
+          "code": "GABT-AACN"
+        },
+        {
+          "name": "Start with 49 lives",
+          "code": "LABT-AACN"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BEBT-AACN"
+        },
+        {
+          "name": "Start with 98 lives",
+          "code": "XEBT-AACN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FF0866:0009"
+        }
+      ]
+    }
+  ]
+}

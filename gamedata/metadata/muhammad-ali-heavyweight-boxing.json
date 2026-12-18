@@ -1,0 +1,250 @@
+{
+  "title": "Muhammad Ali Heavyweight Boxing",
+  "category": "Games",
+  "developer": "Park Place Productions",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-70096"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b638b6a3",
+          "md5": "8f62e23a55efdc026232c9afaff1d2cd",
+          "sha1": "caad1bc67fd3d7f7add0a230def4a0d5a7f196ef",
+          "sha256": "0f279b19442b111f23c1ccf8bd1a2e5ab73957b59cdf8f3093b7d04162738d79",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Muhammad Ali Heavyweight Boxing (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Muhammad says \"Knock You Out\" in this down-n-dirty fight to the finish for the heavyweight title. You'll finally get your chance to float like a butterfly and sting like a bee with Muhammad Ali's Heavyweight Boxing. You and a friend can take turns trying to fill Ali's gloves. Or if you really think you've got what it takes - you can make the rounds with 9 ruthless opponents before you come face to face with \"The Greatest\" himself. These features will knock you out:\n- Special Collector's Edition Muhammad Ali Sports Card included!\n- Arcade or simulation-style boxing!\n- Digitized sound so real you can feel that blow connect!\n- One or two player simultaneous play!\n- Atmospheric crowd responses!"
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "T-XXXXX-XX",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7b852653",
+          "md5": "985c78dd2d5ccc5a34b39edbac7d38e7",
+          "sha1": "f509c3a49cf18af44da3e4605db8790a1ab70a32",
+          "sha256": "0c6d493c5a6e9754979f716c4de62ac90f549b491923a632d713396be4b46cd7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Muhammad Ali Heavyweight Boxing (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "T-XXXXX-XX",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "be6e8f2b",
+          "md5": "d196af5c44fde9b67d686e030c9f8d01",
+          "sha1": "6998a1868d142059af77f7d16b5ada8143b282c7",
+          "sha256": "ad07794eee1a955142a153050d12a01b8c251f207f65b43069f589f609bb5b3c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Muhammad Ali Heavyweight Boxing (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70096-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70096-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a920c852",
+          "md5": "e484ab1651569c2aae836af60beeaca1",
+          "sha1": "0454f849a87c803f805fb76d1f77d51792a2e92b",
+          "sha256": "f04e1389c06709880ca0dc07296bab77552706a18810deef9fc05ce7fc4cf387",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Muhammad Ali Heavyweight Boxing (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Muhammad Ali: \"Float like a butterfly, sting like a bee, that's the only way you're going to beat me!\"\n\nWith a 360 degree rotating ring, real bone-crunching sounds, atmospheric crowd responses and knockout features Muhammad Ali Heavyweight Boxing is \"The Greatest\"."
+        }
+      ]
+    }
+  ]
+}

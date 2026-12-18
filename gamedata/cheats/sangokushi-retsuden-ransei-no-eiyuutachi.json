@@ -1,0 +1,251 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "G-5504-00"
+      ],
+      "action_replay": [
+        {
+          "name": "255 Power",
+          "code": "FFB5AA:FF00"
+        },
+        {
+          "name": "999 Strength",
+          "code": "FFB24E:03E7\nFFB04E:03E7"
+        },
+        {
+          "name": "999 Strength",
+          "code": "FFB298:03E7\nFFB098:03E7"
+        },
+        {
+          "name": "999 Strength",
+          "code": "FFB2AE:03E7\nFFB0AE:03E7"
+        },
+        {
+          "name": "999 Strength",
+          "code": "FFB2BE:03E7\nFFB0BE:03E7"
+        },
+        {
+          "name": "999 Strength",
+          "code": "FFB2D8:03E7\nFFB0D8:03E7"
+        },
+        {
+          "name": "999 Strength",
+          "code": "FFB2F6:03E7\nFFB0F6:03E7"
+        },
+        {
+          "name": "999 Strength",
+          "code": "FFB312:03E7\nFFB112:03E7"
+        },
+        {
+          "name": "999 Strength",
+          "code": "FFB34A:03E7\nFFB14A:03E7"
+        },
+        {
+          "name": "999 Strength",
+          "code": "FFB398:03E7\nFFB198:03E7"
+        },
+        {
+          "name": "999 Strength",
+          "code": "FFB3AA:03E7\nFFB1AA:03E7"
+        },
+        {
+          "name": "999 Strength",
+          "code": "FFB3B2:03E7\nFFB1B2:03E7"
+        },
+        {
+          "name": "999 Strength",
+          "code": "FFB3BC:03E7\nFFB1BC:03E7"
+        },
+        {
+          "name": "999 Wen Stats",
+          "code": "FFBE4E:03E7"
+        },
+        {
+          "name": "999 Wen Stats",
+          "code": "FFBE98:03E7"
+        },
+        {
+          "name": "999 Wen Stats",
+          "code": "FFBEAE:03E7"
+        },
+        {
+          "name": "999 Wen Stats",
+          "code": "FFBEBE:03E7"
+        },
+        {
+          "name": "999 Wen Stats",
+          "code": "FFBED8:03E7"
+        },
+        {
+          "name": "999 Wen Stats",
+          "code": "FFBEF6:03E7"
+        },
+        {
+          "name": "999 Wen Stats",
+          "code": "FFBF12:03E7"
+        },
+        {
+          "name": "999 Wen Stats",
+          "code": "FFBF4A:03E7"
+        },
+        {
+          "name": "999 Wen Stats",
+          "code": "FFBF98:03E7"
+        },
+        {
+          "name": "999 Wen Stats",
+          "code": "FFBFAA:03E7"
+        },
+        {
+          "name": "999 Wen Stats",
+          "code": "FFBFB2:03E7"
+        },
+        {
+          "name": "999 Wen Stats",
+          "code": "FFBFBC:03E7"
+        },
+        {
+          "name": "999 Wu Stats",
+          "code": "FFC04E:03E7"
+        },
+        {
+          "name": "999 Wu Stats",
+          "code": "FFC098:03E7"
+        },
+        {
+          "name": "999 Wu Stats",
+          "code": "FFC0AE:03E7"
+        },
+        {
+          "name": "999 Wu Stats",
+          "code": "FFC0BE:03E7"
+        },
+        {
+          "name": "999 Wu Stats",
+          "code": "FFC0D8:03E7"
+        },
+        {
+          "name": "999 Wu Stats",
+          "code": "FFC0F6:03E7"
+        },
+        {
+          "name": "999 Wu Stats",
+          "code": "FFC112:03E7"
+        },
+        {
+          "name": "999 Wu Stats",
+          "code": "FFC14A:03E7"
+        },
+        {
+          "name": "999 Wu Stats",
+          "code": "FFC198:03E7"
+        },
+        {
+          "name": "999 Wu Stats",
+          "code": "FFC1AA:03E7"
+        },
+        {
+          "name": "999 Wu Stats",
+          "code": "FFC1B2:03E7"
+        },
+        {
+          "name": "999 Wu Stats",
+          "code": "FFC1BC:03E7"
+        },
+        {
+          "name": "Max Education",
+          "code": "FFC226:6400"
+        },
+        {
+          "name": "Max Education",
+          "code": "FFC24C:6400"
+        },
+        {
+          "name": "Max Education",
+          "code": "FFC26C:6400"
+        },
+        {
+          "name": "Max Education",
+          "code": "FFC27A:6400"
+        },
+        {
+          "name": "Max Education",
+          "code": "FFC288:6400"
+        },
+        {
+          "name": "Max Education",
+          "code": "FFC2CC:6400"
+        },
+        {
+          "name": "Max Education",
+          "code": "FFC4DE:6400"
+        },
+        {
+          "name": "Max Loyalty",
+          "code": "FFC326:6400"
+        },
+        {
+          "name": "Max Loyalty",
+          "code": "FFC34C:6400"
+        },
+        {
+          "name": "Max Loyalty",
+          "code": "FFC36C:6400"
+        },
+        {
+          "name": "Max Loyalty",
+          "code": "FFC388:6400"
+        },
+        {
+          "name": "Max Loyalty",
+          "code": "FFC5DE:6400"
+        },
+        {
+          "name": "Max Soldier",
+          "code": "FFC89E:3A98"
+        },
+        {
+          "name": "Max Soldier",
+          "code": "FFC932:3A98"
+        },
+        {
+          "name": "Max Soldier",
+          "code": "FFC95E:3A98"
+        },
+        {
+          "name": "Max Soldier",
+          "code": "FFC97E:3A98"
+        },
+        {
+          "name": "Max Soldier",
+          "code": "FFC9B2:3A98"
+        },
+        {
+          "name": "Max Soldier",
+          "code": "FFC9EE:3A98"
+        },
+        {
+          "name": "Max Soldier",
+          "code": "FFCA26:3A98"
+        },
+        {
+          "name": "Max Soldier",
+          "code": "FFCB56:3A98"
+        },
+        {
+          "name": "Max Soldier",
+          "code": "FFCB66:3A98"
+        },
+        {
+          "name": "Max Soldier",
+          "code": "FFCB7A:3A98"
+        },
+        {
+          "name": "Max Soldier (15000)",
+          "code": "FFCB32:3A98"
+        }
+      ]
+    }
+  ]
+}

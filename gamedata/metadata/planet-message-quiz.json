@@ -1,0 +1,58 @@
+{
+  "title": "Planet Message Quiz",
+  "category": "Games",
+  "developer": "AstroArts",
+  "genres": [
+    "Quiz"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-19402J-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "プラネットメッセージクイズ"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "We Net"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f466eedd",
+          "md5": "8eb7dcb7253d204eb9949cac72cc5d4d",
+          "sha1": "70788e794dfe38ae2fc3839bcc83f23c0a625776",
+          "sha256": "606d5eeadc76775da970238da0fc01c25733d3d887e99b6050085caf5553473a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Planet Message Quiz (Japan) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "overview": "Planet Message Quiz is a one-player quiz game distributed through the Japanese Sega Channel service."
+}

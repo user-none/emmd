@@ -1,0 +1,255 @@
+{
+  "title": "John Madden Football '92",
+  "category": "Games",
+  "developer": "Park Place Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0517
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 96
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50316-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "705801"
+        },
+        {
+          "region": "eu",
+          "number": "E204SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-12"
+        },
+        {
+          "region": "eu",
+          "date": "1992-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "046e3945",
+          "md5": "b1935fa5d19abf16029fa2e9d4024343",
+          "sha1": "1a4c1dcc2de5018142a770f753ff42667b83e5be",
+          "sha256": "b80b9840ccc6ea1719dee9d278b78064d2a823bea5bc4dc3c27bbe68970f2251",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "John Madden Football '92 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Greatest Play in Football History!\n\nThe tradition continues. The intensity. The passion. All the things that made John Madden Football the best-selling football videogame: On-screen playcalling, IsoVision passing camera, audibles, player ratings.\n\nSpin. Dive. Jump. Hurdle. Cut back. Break tackles. You control the action!\n\nAnd now Madden '92 brings you even tougher opponents. Get away with your big play once, but go back to it too soon and you'll get stuffed - Big Time.\n\nMore challenges in '92!\n- 28 pro teams plus the All-Madden Team\n- New plays: Run & Shoot, 3-4 defense, and more\n- Unique coaching profiles and game plans\n- Smarter opponents adjust to your play calling\n- Quicker, more aggressive defense\n\nOver 20 new features:\n- Score a TD and use Instant Replay to rub it in. (Again.)\n- Choose weather - fair, rain, snow, and wind\n- Play head-to-head or with a teammate\n- Crush the quarterback - knock him out of the game\n- Review pass interference calls - even overturn them!\n- Substitute quarterbacks\n- Bigger variety of audibles"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50316-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "John Madden Football: Pro Football"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "プロフットボール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20001"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-11-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "0460611c",
+          "md5": "27c9f20efbe9cb4fc2156f2490fe07a2",
+          "sha1": "c4cf3681d86861a823fa3e7ffe0cd451fbafcee6",
+          "sha256": "9f02a507658fbb2fcab281ab0eb2db9e6aeb3aaacfd0da023f6f9445ee9930a0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "John Madden Football - Pro Football (Japan) (En)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "title": "Insector X",
+  "category": "Games",
+  "developer": "HOT-B",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.6821
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-28026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "47036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sage's Creation"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "70626304",
+          "md5": "77574085187602bf50dd1167da389f60",
+          "sha1": "4f4ecff167d5ada699b0b1d4b0e547b5ed9964d5",
+          "sha256": "b21a3501da461ea6f42ef5076e0ddc8bfcb792bc89daf440c8d73065ccaa4969",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Insector X (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "They're Gonna Bug Ya... to Death!\n\nCompared to these guys, killer bees are about as scary as a butterfly. In this awesome insect Empire you've got to be a fast gun! No can of bug spray will help you here. These giant mechanized insects mean business. Become too enthralled with the beautiful landscape and your daydreams could become a nightmare!\n\nBecome... Insector X! A moment's delay could be your last!!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-28023-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "インセクターＸ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-28023"
+        },
+        {
+          "region": "kr",
+          "number": "GM4001HG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "HOT-B"
+        },
+        {
+          "region": "kr",
+          "name": "HOT-B"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-09-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "9625c434",
+          "md5": "ae4322417c5827364837d04a2952facb",
+          "sha1": "204351b97aff579853cdba646b427ea299b1eddf",
+          "sha256": "be7bb50951539acb021f7ebe6f9edd00ede8d2824aec0ce03fc0c8acf0b4ae75",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Insector X (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "改造昆虫軍団、襲来！\n\n今、ハイパーリアルが羽化する。\n\n- 全5ROUND、各1～4シーンで構成された、虫の視点による美しい背景。\n- キャラは全て、メカ＋昆虫のリアルタイプ\n- 全曲MDオリジナルBGM\n- ノーマル／スペシャル、2種類の爽快なパワーアップ\n- スペシャルウェポンは切換え自由な空中・地上2系統"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The modified insect army attacks!\n\nNow, hyper-realism emerges from its chrysalis.\n\n- 5 rounds in all, each made up of 1 to 4 scenes, with beautiful backgrounds seen from an insect's point of view.\n- Every character is a realistic mecha + insect type\n- All-original Mega Drive BGM\n- 2 types of exhilarating power-ups: Normal and Special\n- Special weapons in 2 freely switchable systems: air and ground"
+        }
+      ]
+    }
+  ]
+}

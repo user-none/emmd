@@ -1,0 +1,83 @@
+{
+  "master_codes": [
+    {
+      "code": "CTEA-AA86"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Always win the lag contest",
+          "code": "AELT-CAGJ"
+        },
+        {
+          "name": "Easily beat all the CPU opponents. See notes.",
+          "code": "FSGA-CAB2"
+        },
+        {
+          "name": "It's Always your turn. See notes.",
+          "code": "9XVT-BGMY\nAHVT-AAD0"
+        },
+        {
+          "name": "Much Easier To Get \"Max\" Power On Your Shot",
+          "code": "NMGA-CAFJ"
+        },
+        {
+          "name": "Play against C. Hinkle in Story Mode",
+          "code": "A3XT-AAHY"
+        },
+        {
+          "name": "Play against J. Lewis in Story Mode",
+          "code": "AFXT-AAHY"
+        },
+        {
+          "name": "Play against Minnesota Fats in Story Mode",
+          "code": "A7XT-AAHY"
+        },
+        {
+          "name": "Play against P. Garcia in Story Mode",
+          "code": "APXT-AAHY"
+        },
+        {
+          "name": "Play against S. Pickens in Story Mode",
+          "code": "AZXT-AAHY"
+        },
+        {
+          "name": "Play against S. Short in Story Mode",
+          "code": "AVXT-AAHY"
+        },
+        {
+          "name": "Play against S. Wilkins in Story Mode",
+          "code": "AKXT-AAHY"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Player 1's turn",
+          "code": "FFA8EB:0001"
+        },
+        {
+          "name": "Ball numbers are always displayed even during shots",
+          "code": "FFA20B:0002"
+        },
+        {
+          "name": "CPU Tracking Lines Modifier",
+          "code": "FFA20D:000A"
+        },
+        {
+          "name": "Player 1 Tracking Lines Modifier",
+          "code": "FFA20F:000A"
+        },
+        {
+          "name": "Player 2 Tracking Lines Modifier",
+          "code": "FFA211:000A"
+        },
+        {
+          "name": "Shot Power Modifier",
+          "code": "FFAF61:00BE"
+        }
+      ]
+    }
+  ]
+}

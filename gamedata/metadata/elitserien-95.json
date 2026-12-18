@@ -1,0 +1,74 @@
+{
+  "title": "Elitserien 95",
+  "category": "Games",
+  "developer": "High Score Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50976-00",
+      "regions": [
+        "se"
+      ],
+      "product_numbers": [
+        {
+          "region": "se",
+          "number": "E319SMNI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "se",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "sv"
+      ],
+      "release_dates": [
+        {
+          "region": "se",
+          "date": "1994-12-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e10a25c0",
+          "md5": "64c2a99aba71e7796fd12546071592cc",
+          "sha1": "5f2c8303099ce13fe1e5760b7ef598a2967bfa8d",
+          "sha256": "066fb34c670d2fd6263f53a273721cf4321762e9bad8b031ede8be50876d8663",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Elitserien 95 (Sweden)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "se",
+          "language": "sv",
+          "text": "Nu kan DU möta Håkan Loob, Roger Hansson, Tomas Jonsson och alla de andra spelarna i Elitserien. Spela komplett säsongsspel, välj ett lag och för dem hela vägen genom serien till SM-guld. Det snabbaste ishockey-spelet någonsin med total spelarkontroll och nya möjligheter att täcka skott, droppassa, finta samt använda direktskott. Varje spelare är unik och spelar på samma sätt som sin namne i Elitserien. Med skapa och \"trade\" funktionen kan du skaffa dig ett eget drömlag nere på isen.\n\nKan du nå finalen?"
+        },
+        {
+          "region": "se",
+          "language": "en",
+          "translated_from": "sv",
+          "text": "Now YOU can face Hakan Loob, Roger Hansson, Tomas Jonsson and all the other players in Elitserien. Play a complete season, choose a team and lead it all the way through the league to the Swedish championship gold. The fastest ice hockey game ever, with total player control and new ways to block shots, drop pass, deke and use one-timers. Every player is unique and plays the same way as his namesake in Elitserien. With the create and \"trade\" functions you can build your own dream team down on the ice.\n\nCan you make it to the final?"
+        }
+      ]
+    }
+  ]
+}

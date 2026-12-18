@@ -1,0 +1,110 @@
+{
+  "title": "Shura no Mon",
+  "category": "Games",
+  "developer": "SIMS",
+  "genres": [
+    "Adventure",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.7417
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G00004073-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "修羅の門"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4073"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-08-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e19da6e5",
+          "md5": "1290928fba665ced3ac5653b0f16eac7",
+          "sha1": "22b58751fe7320c53a49e7c2c3e72b0500192d58",
+          "sha256": "5a320741ca4e4ecc33b8087179baf0ba0e9b334be02390d31bc3a5cbc23fac67",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shura no Mon (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "一人の男が門をくぐった その門の名は……"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A lone man passed through a gate. The name of that gate is......"
+        }
+      ]
+    }
+  ]
+}

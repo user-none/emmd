@@ -1,0 +1,240 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Jump And 1 Shot Kill Some Enemies And Bosses",
+          "code": "PA5A-AE1E"
+        },
+        {
+          "name": "Alternate Invincibility",
+          "code": "RYET-A6YA"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AA5T-AAEA\nAA5T-AABY\nAA5A-AAHC\nACTA-AAEL"
+        },
+        {
+          "name": "Infinite everything",
+          "code": "SAFA-AA3G"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AT4T-AA86"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AAET-AAEC"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RY5T-A6XY\nRY5T-A6VJ\nRY5A-A60W"
+        },
+        {
+          "name": "Walk across any opening without falling (\"Walk on air\").",
+          "code": "AKCT-AA70"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Invincibility",
+          "code": "FF0249:0010"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Automatically Flick Boogers When Holding Right or Left",
+          "code": "ACFT-AA52"
+        },
+        {
+          "name": "Controllable Jump/Jump In Mid Air",
+          "code": "BRKA-AYH6"
+        },
+        {
+          "name": "High jump",
+          "code": "ZCKA-ACH6"
+        },
+        {
+          "name": "Infinite Boogers",
+          "code": "AD2A-AAFR"
+        },
+        {
+          "name": "Infinite Boogers",
+          "code": "AM2A-AA9G"
+        },
+        {
+          "name": "Infinite Burp",
+          "code": "HH3A-A2H6"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AA5T-AAEA\nAA5T-AABY\nAA5A-AAHC\nACTA-AAER"
+        },
+        {
+          "name": "Infinite Fart",
+          "code": "HH6A-A2H2"
+        },
+        {
+          "name": "Infinite Fire Breathing",
+          "code": "AAVT-CAEA"
+        },
+        {
+          "name": "Infinite Lugies",
+          "code": "AD2T-AAFT"
+        },
+        {
+          "name": "Infinite M",
+          "code": "AM2T-AA7W"
+        },
+        {
+          "name": "Infinite M",
+          "code": "AM2T-AA9J"
+        },
+        {
+          "name": "Infinite Peper Burp/Fart",
+          "code": "HEVT-C2FY"
+        },
+        {
+          "name": "Infinite Pepper Rocket Fart",
+          "code": "HGRA-A2ET"
+        },
+        {
+          "name": "Infinite Pepper Super Burp/Fart",
+          "code": "HEWT-C2CE"
+        },
+        {
+          "name": "Infinite Regular Burps",
+          "code": "AD3A-AAGJ"
+        },
+        {
+          "name": "Infinite Regular Farts",
+          "code": "AD6A-AAGE"
+        },
+        {
+          "name": "Infinite Super Burp",
+          "code": "HH4A-A2B8"
+        },
+        {
+          "name": "Infinite Super Burps",
+          "code": "AD4A-AAAL"
+        },
+        {
+          "name": "Infinite Super Fart",
+          "code": "HH7A-A2CA"
+        },
+        {
+          "name": "Infinite Super Farts",
+          "code": "AD7A-AAAN"
+        },
+        {
+          "name": "Infinite Super Fire Breathing",
+          "code": "AAWT-CAAT"
+        },
+        {
+          "name": "Instantly Beat Stage",
+          "code": "ACGA-AA4N"
+        },
+        {
+          "name": "Keep M After The Death",
+          "code": "HGTT-A2DR"
+        },
+        {
+          "name": "Keep M After The Death",
+          "code": "HGTT-A2FE"
+        },
+        {
+          "name": "Keep M After Touching Enemies",
+          "code": "HGTA-AACJ"
+        },
+        {
+          "name": "Keep M After Touching Enemies",
+          "code": "HGTA-AAD8"
+        },
+        {
+          "name": "Keep Peper After The Death",
+          "code": "HGTT-A2D0"
+        },
+        {
+          "name": "Keep Peper After Touching Enemies",
+          "code": "HGTA-AACT"
+        },
+        {
+          "name": "Keep Pepper After The Death",
+          "code": "HGTT-A2FN"
+        },
+        {
+          "name": "Keep Pepper After Touching Enemies",
+          "code": "HGTA-AAEG"
+        },
+        {
+          "name": "Keep Plungers After The Death",
+          "code": "A4TT-AA48"
+        },
+        {
+          "name": "Keep Plungers After The Death",
+          "code": "A4TT-AA6Y"
+        },
+        {
+          "name": "Mega Jump To Any Height",
+          "code": "BRKT-AYBW"
+        },
+        {
+          "name": "Super high jump",
+          "code": "6WKA-ACH6"
+        },
+        {
+          "name": "Super High Jump",
+          "code": "6WKT-ACBW"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "dbc4340c"
+      ],
+      "game_genie": [
+        {
+          "name": "Debug Movement Mode",
+          "code": "AB0T-AA64"
+        },
+        {
+          "name": "Start a New Game with 25 Lives",
+          "code": "EZLT-CAFR"
+        },
+        {
+          "name": "Start a New Game with 9 Lives",
+          "code": "BFLT-CAFR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Boogers",
+          "code": "FF023C:0032"
+        },
+        {
+          "name": "Infinite Hits",
+          "code": "FF1A3F:0002"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF022E:0099"
+        },
+        {
+          "name": "Infinite Strong Belches/Burps/Farts",
+          "code": "FF023E:0025"
+        },
+        {
+          "name": "Kill Most Enemies Instantly",
+          "code": "FF1A97:0000\nFF1AEF:0000\nFF1B47:0000\nFF1B9F:0000\nFF1BF7:0000"
+        },
+        {
+          "name": "Max Plungers",
+          "code": "FF0232:0099"
+        }
+      ]
+    }
+  ]
+}

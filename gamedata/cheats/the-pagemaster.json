@@ -1,0 +1,148 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1180-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit/Shot Kill Enemies - Pagemaster, The (Europe)",
+          "code": "ATWT-JA60\nA3SA-JA52\nA3SA-JA68"
+        },
+        {
+          "name": "Enabled Cheat Code Skip Levels/Items - Pagemaster, The (Europe)",
+          "code": "AB9A-JA76\nRF8T-J614\nRGJA-E6X0"
+        },
+        {
+          "name": "Infinite Attempts In Bonus Stage - Pagemaster, The (Europe)",
+          "code": "AKFA-NA7N"
+        },
+        {
+          "name": "Infinite Lives - Pagemaster, The (Europe)",
+          "code": "AJGT-JA5Y"
+        },
+        {
+          "name": "Invincibility - Pagemaster, The (Europe)",
+          "code": "RZRA-J61Y\nRYHT-A6ZW\nRZRA-J6Z8"
+        },
+        {
+          "name": "Keep Items After The Death - Pagemaster, The (Europe)",
+          "code": "ALGT-EA7J"
+        },
+        {
+          "name": "Keep Items After Touching Enemies - Pagemaster, The (Europe)",
+          "code": "AKRT-JA56\nAKRT-JA7L\nAKRT-JA4G"
+        },
+        {
+          "name": "Moonjump",
+          "code": "819T-H98T\n819T-H988"
+        },
+        {
+          "name": "Super moonjump",
+          "code": "8D9T-H98T\n8D9T-H988"
+        },
+        {
+          "name": "Take objects anywhere",
+          "code": "AMRT-GA5Y\nAMRT-GA6A\nAMRT-GA6T\nAMRT-GA66"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Keep Keys/Gold Tokens After The Death - For Versions Pagemaster, The (USA) - Pagemaster, The (USA) (Beta) - Pagemaster, The (Europe)",
+          "code": "ALGT-EA7N"
+        },
+        {
+          "name": "Magic Dust Meter Always On Maximum - Pagemaster, The (USA) - Pagemaster, The (Europe)",
+          "code": "ATGT-AA5G"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-161016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit/Shot Kill Enemies",
+          "code": "ATVT-JA92\nA3RA-JA8Y\nA3RA-JA94"
+        },
+        {
+          "name": "1 Hit/Shot Kill Enemies - Pagemaster, The (USA) (Beta)",
+          "code": "ATWA-JA3L\nA3RT-JA2G\nA3RT-JA28"
+        },
+        {
+          "name": "Enabled Cheat Code Skip Levels/Items",
+          "code": "AB8T-JA3G\nRF8A-J6XE\nRGJA-E6X0"
+        },
+        {
+          "name": "Enabled Cheat Code Skip Levels/Level Select/Items - Pagemaster, The (USA) (Beta)",
+          "code": "AB8T-JA4C\nRF8A-J6YA\nRGJA-E6X0"
+        },
+        {
+          "name": "Fox logo music / sound effect / DAC/PCM sample modifier",
+          "code": "HWSA-EJ0N"
+        },
+        {
+          "name": "Infinite Attempts In Bonus Stage",
+          "code": "AKEA-NA8T"
+        },
+        {
+          "name": "Infinite Attempts In Bonus Stage - Pagemaster, The (USA) (Beta)",
+          "code": "AKEA-NA7E"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJFT-JA64"
+        },
+        {
+          "name": "Infinite Lives - Pagemaster, The (USA) (Beta)",
+          "code": "AJFT-JA8N"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZPT-J6V4"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZPT-J6WT\nRYHT-A6ZW\nRZPT-J6T4"
+        },
+        {
+          "name": "Invincibility - Pagemaster, The (USA) (Beta)",
+          "code": "RZPT-J6YC\nRYHT-A6ZJ\nRZPT-J6WN"
+        },
+        {
+          "name": "Keep Items After The Death",
+          "code": "ALGT-EA7J"
+        },
+        {
+          "name": "Keep Items After Toching Enemies - Pagemaster, The (USA) (Beta)",
+          "code": "AKRA-JA2L\nAKRA-JA32\nAKPT-JA8Y"
+        },
+        {
+          "name": "Keep Items After Touching Enemies",
+          "code": "AKPT-JA82\nAKRA-JA2G\nAKPT-JA7C"
+        },
+        {
+          "name": "Magic Dust Meter Always On Maximum - Pagemaster, The (USA) (Beta)",
+          "code": "ATGT-AA40"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1 Hit/Shot Kill Enemies",
+          "code": "FFEF5B:0000"
+        },
+        {
+          "name": "Infinite Attempts In Bonus Stage",
+          "code": "FFFAC3:0003"
+        },
+        {
+          "name": "Magic Dust Meter Always On Maximum",
+          "code": "FF125B:001E"
+        }
+      ]
+    }
+  ]
+}

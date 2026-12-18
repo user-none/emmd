@@ -1,0 +1,89 @@
+{
+  "title": "New 3D Golf Simulation: Waialae no Kiseki",
+  "category": "Games",
+  "developer": "T&E Soft",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.4666
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-5529-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ワイアラエの奇蹟"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5529"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-02-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 1572864,
+          "crc32": "cbe2c1f6",
+          "md5": "c9a1b540491c5a6cf360c7285ae592ae",
+          "sha1": "5d78c5cf3a514275a7df6d9fdbd708584b42e697",
+          "sha256": "58436bbcc98b0d150268b818c6f288fad45c5434bcba1cfbddf45b57d0125a5b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "New 3D Golf Simulation - Waialae no Kiseki (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ハワイアンオープンの開催地として名高い、ワイアラエC.C.を徹底シミュレート。新機能も加わり、面白さ、さらにスケールアップ。\n\n抜けるような青い空、まばゆいほどの白い砂浜。海風に揺れるココヤシの緑。そして遠くにはダイヤモンドヘッドの山並み。ダイナミックな自然に恵まれたゴルフリゾート、ハワイ州オワフ島の名門「ワイアラエ・カントリー・クラブ」。しかしこのコースは、その美しいロケーションとは裏腹にもう一つの顔を持つ。時折吹く強い貿易風と早いグリーンは、挑戦者たちの野望を容易に打ち砕くチャンピオンコースでもある。「ワイアラエ・カントリー・クラブ」はハワイアンオープンの開催地としても有名である。1983年に日本人プロが奇蹟の逆転イーグルでPGAツアー初優勝を成し遂げたあのゴルフ場といえば、思い出される方も多いことだろう。この美しき戦いのステージを、高速3Dプロセッサー[ポリシス]で忠実にシミュレートしたのが「ワイアラエの奇蹟」です。さあ、あなたも奇蹟のショットに挑戦してみませんか。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Waialae Country Club\n\nA thorough simulation of Waialae C.C., renowned as the venue of the Hawaiian Open. With new features added, the fun is scaled up even further.\n\nA clear blue sky, dazzling white sand beaches, the green of coconut palms swaying in the sea breeze, and in the distance, the mountains of Diamond Head. A golf resort blessed with dynamic nature: the prestigious \"Waialae Country Club\" on the island of Oahu, Hawaii. But behind its beautiful location, this course has another face. The strong trade winds that blow from time to time and the fast greens make it a championship course that easily shatters the ambitions of challengers. The \"Waialae Country Club\" is also famous as the venue of the Hawaiian Open. Many will remember it as the golf course where, in 1983, a Japanese pro achieved his first PGA Tour victory with a miraculous come-from-behind eagle. \"Waialae no Kiseki\" faithfully simulates this beautiful battleground with the high-speed 3D processor \"Polysys\". Now, why not try a miracle shot of your own?\n\nWaialae Country Club"
+        }
+      ]
+    }
+  ]
+}

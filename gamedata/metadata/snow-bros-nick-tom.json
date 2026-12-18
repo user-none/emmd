@@ -1,0 +1,109 @@
+{
+  "title": "Snow Bros.: Nick & Tom",
+  "category": "Games",
+  "developer": "Toaplan",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.3733
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48083-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スノーブラザーズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-48083"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-05-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "11b56228",
+          "md5": "bc5d2dadfa64e26d851af8c294c38436",
+          "sha1": "27caf554f48d2e3c9c6745f32dbff231eca66744",
+          "sha256": "f95451a5c0e1511a1c372df0bd49db75a3e3a66f0b6395e3aa562e13a6bc3172",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Snow Bros. - Nick & Tom (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "たたかえ！雪だるま！\n\nさらわれた王女たちを救うべく立ち上がった2人の勇者。かれらこそ、伝説の雪だるま、ニックとトムである。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Fight! Snowmen!\n\nTwo heroes rose up to rescue the kidnapped princesses. They are the legendary snowmen, Nick and Tom."
+        }
+      ]
+    }
+  ]
+}

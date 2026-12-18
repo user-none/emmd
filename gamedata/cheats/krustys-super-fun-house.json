@@ -1,0 +1,325 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-08103600"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Shot Kill Some Enemies",
+          "code": "ACBT-AA82"
+        },
+        {
+          "name": "About 25 seconds to get all tokens in bonus rooms",
+          "code": "LA9T-AACT"
+        },
+        {
+          "name": "About 35 seconds to get all tokens in bonus rooms",
+          "code": "SA9T-AACT"
+        },
+        {
+          "name": "About 55 seconds to get all tokens in bonus rooms",
+          "code": "0T9T-AACT"
+        },
+        {
+          "name": "About 70 seconds to get all tokens in bonus rooms",
+          "code": "8A9T-AACT"
+        },
+        {
+          "name": "Always pick up pies, never superballs",
+          "code": "BBGT-AA6J"
+        },
+        {
+          "name": "Always pick up superballs, never pies",
+          "code": "BBFT-AA3J"
+        },
+        {
+          "name": "Can Exit Rooms Even If You Haven't Killed All The Mice Or Collected All The Stuff. See notes",
+          "code": "AKNT-AA56"
+        },
+        {
+          "name": "Can Walk Into Most Locked Doors. See notes",
+          "code": "ABAT-AA6W"
+        },
+        {
+          "name": "Completing bonus room worth 2 extra lives",
+          "code": "SE8T-BJZ4"
+        },
+        {
+          "name": "Completing bonus room worth 3 extra lives",
+          "code": "SE8T-BNZ4"
+        },
+        {
+          "name": "Completing bonus room worth 4 extra lives",
+          "code": "SE8T-BTZ4"
+        },
+        {
+          "name": "Completing bonus room worth 5 extra lives",
+          "code": "SE8T-BYZ4"
+        },
+        {
+          "name": "Food magic blocks worth 0 health points instead of 35",
+          "code": "ABFA-AAG0"
+        },
+        {
+          "name": "Food magic blocks worth 10 health points",
+          "code": "BKFA-AAG0"
+        },
+        {
+          "name": "Food magic blocks worth 100 health points",
+          "code": "NVFA-AAG0"
+        },
+        {
+          "name": "Food magic blocks worth 20 health points",
+          "code": "CVFA-AAG0"
+        },
+        {
+          "name": "Food magic blocks worth 30 health points",
+          "code": "D3FA-AAG0"
+        },
+        {
+          "name": "Food magic blocks worth 40 health points",
+          "code": "FBFA-AAG0"
+        },
+        {
+          "name": "Food magic blocks worth 50 health points",
+          "code": "GKFA-AAG0"
+        },
+        {
+          "name": "Food magic blocks worth 60 health points",
+          "code": "HVFA-AAG0"
+        },
+        {
+          "name": "Food magic blocks worth 80 health points",
+          "code": "LBFA-AAG0"
+        },
+        {
+          "name": "Food magic blocks worth 90 health points",
+          "code": "MKFA-AAG0"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AWBT-AA2R"
+        },
+        {
+          "name": "Infinite pies and superballs",
+          "code": "AKTT-AA3N"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0BA-A6TY"
+        },
+        {
+          "name": "Invincibility (Can Walk Thru Enemies)",
+          "code": "ACBA-AA24"
+        },
+        {
+          "name": "Invincibility Lasts 4x Longer When Hit",
+          "code": "EBRT-AGEY"
+        },
+        {
+          "name": "Invincibility Lasts 8x Longer When Hit",
+          "code": "JBRT-ANEY"
+        },
+        {
+          "name": "Krusty doll magic blocks worth 0 extra lives",
+          "code": "AVFT-AA8A"
+        },
+        {
+          "name": "Krusty doll magic blocks worth 2 extra lives",
+          "code": "SFFT-BJ0A"
+        },
+        {
+          "name": "Krusty doll magic blocks worth 3 extra lives",
+          "code": "SFFT-BN0A"
+        },
+        {
+          "name": "Krusty doll magic blocks worth 4 extra lives",
+          "code": "SFFT-BT0A"
+        },
+        {
+          "name": "Krusty doll magic blocks worth 5 extra lives",
+          "code": "SFFT-BY0A"
+        },
+        {
+          "name": "Magic blocks are always bags of tricks",
+          "code": "ABFA-AA6J\n23FA-AAEL"
+        },
+        {
+          "name": "Magic blocks are always extra lives",
+          "code": "ABFA-AA6J\nDBFA-ACEL"
+        },
+        {
+          "name": "Magic blocks are always food",
+          "code": "ABFA-AA6J"
+        },
+        {
+          "name": "Magic blocks are always hooters",
+          "code": "ABFA-AA6J\n93FA-AAEL"
+        },
+        {
+          "name": "Magic blocks are always mugs",
+          "code": "ABFA-AA6J\n6BFA-AAEL"
+        },
+        {
+          "name": "Magic blocks are always pies",
+          "code": "ABFA-AA6J\nX3FA-AAEL"
+        },
+        {
+          "name": "Magic blocks are always superballs",
+          "code": "ABFA-AA6J\n93FA-AEEL"
+        },
+        {
+          "name": "Magic blocks give you nothing, but may still open a secret passage",
+          "code": "ABFA-AA6J\nJBFA-ACEL"
+        },
+        {
+          "name": "No lives deducted when you run out of health",
+          "code": "AWBT-AA44"
+        },
+        {
+          "name": "No lives deducted when you use the Last Resort",
+          "code": "AVST-AA6A"
+        },
+        {
+          "name": "Only Have To Clear One Room To Unlock The Final/Bonus Room",
+          "code": "AKNT-AA8R"
+        },
+        {
+          "name": "Pie magic blocks add to total pies",
+          "code": "SFFT-ANBW"
+        },
+        {
+          "name": "Pie magic blocks worth 1 pie",
+          "code": "AFFT-AABY"
+        },
+        {
+          "name": "Pie magic blocks worth 15 pies",
+          "code": "B7FT-AABY"
+        },
+        {
+          "name": "Pie magic blocks worth 20 pies",
+          "code": "CVFT-AABY"
+        },
+        {
+          "name": "Pie magic blocks worth 3 pies",
+          "code": "APFT-AABY"
+        },
+        {
+          "name": "Pie magic blocks worth 30 pies",
+          "code": "D3FT-AABY"
+        },
+        {
+          "name": "Pie magic blocks worth 5 pies",
+          "code": "AZFT-AABY"
+        },
+        {
+          "name": "Pie magic blocks worth 7 pies",
+          "code": "A7FT-AABY"
+        },
+        {
+          "name": "Start anywhere you want--with infinite lives",
+          "code": "RJ4T-AA9L"
+        },
+        {
+          "name": "Start on section 2 with section 1 complete",
+          "code": "CJ4T-AA9L"
+        },
+        {
+          "name": "Start on section 3 with sections 1 and 2 complete",
+          "code": "FJ4T-AA9L"
+        },
+        {
+          "name": "Start on section 4 with sections 1 thru 3 complete",
+          "code": "JJ4T-AA9L"
+        },
+        {
+          "name": "Start on section 5 with sections 1 thru 4 complete",
+          "code": "MJ4T-AA9L"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "AE5T-AAAW"
+        },
+        {
+          "name": "Start with 10 lives",
+          "code": "BJ5T-AAAW"
+        },
+        {
+          "name": "Start with 15 lives",
+          "code": "B65T-AAAW"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "AJ5T-AAAW"
+        },
+        {
+          "name": "Start with 20 lives",
+          "code": "CT5T-AAAW"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "AY5T-AAAW"
+        },
+        {
+          "name": "Superball magic blocks add to total superballs",
+          "code": "SFGT-ANEW"
+        },
+        {
+          "name": "Superball magic blocks worth 1 superball",
+          "code": "AFGT-AAEY"
+        },
+        {
+          "name": "Superball magic blocks worth 10 superballs",
+          "code": "BKGT-AAEY"
+        },
+        {
+          "name": "Superball magic blocks worth 15 superballs",
+          "code": "B7GT-AAEY"
+        },
+        {
+          "name": "Superball magic blocks worth 2 superballs",
+          "code": "AKGT-AAEY"
+        },
+        {
+          "name": "Superball magic blocks worth 20 superballs",
+          "code": "CVGT-AAEY"
+        },
+        {
+          "name": "Superball magic blocks worth 3 superballs",
+          "code": "APGT-AAEY"
+        },
+        {
+          "name": "Superball magic blocks worth 4 superballs",
+          "code": "AVGT-AAEY"
+        },
+        {
+          "name": "Superball magic blocks worth 7 superballs",
+          "code": "A7GT-AAEY"
+        },
+        {
+          "name": "Walk Thru Walls When Walking Left",
+          "code": "RZKA-A6WL"
+        },
+        {
+          "name": "Walk Thru Walls When Walking Right",
+          "code": "RZKT-A60E"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1 Shot Kill Some Enemies",
+          "code": "FF053F:0000"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FF0FF5:0064"
+        },
+        {
+          "name": "Unlimited Men",
+          "code": "FF0FF3:0003"
+        }
+      ]
+    }
+  ]
+}

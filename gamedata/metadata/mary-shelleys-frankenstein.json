@@ -1,0 +1,83 @@
+{
+  "title": "Mary Shelley's Frankenstein",
+  "category": "Games",
+  "developer": "BITS Corporation",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-93086-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-93086"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sony Imagesoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "48993dc3",
+          "md5": "98f3846dc91ffda67929beeaf920f106",
+          "sha1": "2dd34478495a2988fe5839ef7281499f08bf7294",
+          "sha256": "385788dc67444e7d297f67bc8093084ad4d89b4e5d864ac67b6c2ee6e9ad6743",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mary Shelley's Frankenstein (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "From the pages of Mary Shelley's classic novel and the blockbuster film comes your own living nightmare - Mary Shelley's Frankenstein! Brought to life by Dr. Frankenstein, you're plunged into six huge levels of intense action. Dramatically unfolding through a unique \"storyteller\" feature, Mary Shelley's Frankenstein demands that you use both brains and brute strength to defeat a fearsome array of enemies, ranging from leeches and giant spiders to wolves and mounted soldiers. This fantastic world of Gothic horror is brought to life through stunningly realistic graphics and an eerie soundtrack, creating an atmosphere of unrelenting suspense.\n\n- Six huge levels of action from the cholera-infested streets of Ingolstadt to the freezing ice fields of the Arctic\n- Fantastic assortment of bosses including mounted soldiers, giant spiders, leeches and wolves\n- Graphics and music combine to create authentic Gothic atmosphere straight out of Mary Shelley's novel\n- Unique \"storyteller\" feature brings Mary Shelley's classic to life with cinematic intermissions integral to game play and plot progression\n- Innovative game play offers both brains and brawn solutions to defeat enemies\n- All characters based on rotoscoped animations of real actors"
+        }
+      ]
+    }
+  ]
+}

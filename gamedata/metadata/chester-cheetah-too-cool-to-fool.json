@@ -1,0 +1,65 @@
+{
+  "title": "Chester Cheetah: Too Cool to Fool",
+  "category": "Games",
+  "developer": "Inter State",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-33056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-33056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Kaneko USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "250e3ec3",
+          "md5": "3ede93eaa945e70840631a2ad1f71bf6",
+          "sha1": "0e1d659d2b6bae32a25365c6592abf64bde94fe2",
+          "sha256": "bdf292ecd66c3aeb4829f0d2bb85a96b910c2584ffb635323e628089124524e7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Chester Cheetah - Too Cool to Fool (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Only the Cool Can Rule!\n\nPut yourself in his paws. You're a cool cat. So, you would like to be treated like that. But No! You're stuck in a zoo with nothing to do. Mean Eugene, the Zoo Keepin' Fiend has planned an ugly scene. He wants to nail your tail without fail. So, he steals your wheels to cool your heels. Then he hides the parts in the zoo just to fool you. And, that's just the beginning in Eugene's way of winning. But, stay cool and you can rule. Just find your bike and you can go where you like. The rule is cool. Remember a cool cat is just... Too Cool to Fool"
+        }
+      ]
+    }
+  ]
+}

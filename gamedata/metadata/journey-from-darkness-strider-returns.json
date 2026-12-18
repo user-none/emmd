@@ -1,0 +1,167 @@
+{
+  "title": "Journey from Darkness: Strider Returns",
+  "category": "Games",
+  "developer": "Tiertex",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 53
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-79036",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-79036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "42589b79",
+          "md5": "62ccc620d3a721c9040d85aa5d540f86",
+          "sha1": "8febb4aff32f40148f572d54e158f4b791736f55",
+          "sha256": "fbb0a11a9d24434b0602f7cf28d3aa694e12ad36e5aa68a8ee09f9f029ec74c9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Journey from Darkness - Strider Returns (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Whoa! The evil Grand Master and his legions of bad dudes are back for revenge; they're stationed above the earth and ready to wreak havoc and plunge the planet into darkness. But hold on cosmic breath... Don't turn out those lights because this party's not over. Strider's back, and he's not wearing his dancing shoes!\n\nFive Ferocious Levels!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-79036-50",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Strider II"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "79036-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e85e5270",
+          "md5": "479ce05afb9d7491702be248d0bd20f3",
+          "sha1": "c048bf092745654bb60a437ef1543abfd407093c",
+          "sha256": "9df923d7eedada500521dc4ad0f0dceb51ea85d552e441d495e7b0116b7cd215",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Strider II (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Strider, athletic commando and ultimate warrior returns! This time his mission is to cut through 5 hazard-packed levels in order to reach the evil Grand Master and save the Earth from destruction. This time there will be no limits... no mercy... no surrender!"
+        }
+      ]
+    }
+  ]
+}

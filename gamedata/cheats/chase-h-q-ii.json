@@ -1,0 +1,94 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Enable Stage Select in Options Menu",
+          "code": "FFD5A3:0001"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-11106-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Stage Select in Options Menu (Scroll below Exit)",
+          "code": "A3WT-AADN"
+        },
+        {
+          "name": "Enable Stages 4 and 5 in Stage Select",
+          "code": "A3XT-AAGN\nAZXT-AAGG"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AV3T-AA7A"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FTRT-CA50"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "XERT-DXBW"
+        },
+        {
+          "name": "Infinite Turbo",
+          "code": "ATWT-CA60"
+        },
+        {
+          "name": "Start With 6 Turbos",
+          "code": "A3DA-AADA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continues",
+          "code": "FFD04F:0003"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFBC4F:0060"
+        },
+        {
+          "name": "Infinite Turbos",
+          "code": "FFD591:0003"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-11163-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Continues",
+          "code": "AV3T-AA58"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AJRT-CA6G"
+        },
+        {
+          "name": "Infinite Turbo",
+          "code": "AJWT-CA4E"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Fake Infinite Time",
+          "code": "FFBCD1:0057"
+        },
+        {
+          "name": "Good Acceleration P1",
+          "code": "FFBC59:00FF"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFBC4F:0039"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,247 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Shot Kill Enemies/Bosses",
+          "code": "A2CA-AA38"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1131-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Charge Power of Sword Always On Maximum",
+          "code": "AT3T-AA24\nAT3A-AA84"
+        },
+        {
+          "name": "Freeze Time Select - Phelios (Japan)",
+          "code": "A2HT-AA5J"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "ATHT-AA8R"
+        },
+        {
+          "name": "Infinite Life",
+          "code": "AJCT-AA5J"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJ4T-AA88"
+        },
+        {
+          "name": "Infinite Lives - Phelios (Japan)",
+          "code": "AJ5A-AA2C"
+        },
+        {
+          "name": "Infinite Shot Weapon Beam",
+          "code": "AV4A-AA2A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYCA-A618\nRY2T-A6ZW"
+        },
+        {
+          "name": "Invincibility - Phelios (Japan)",
+          "code": "RYCA-A618\nRY2T-A600"
+        },
+        {
+          "name": "Keep Speed UP/All Shots Any Weapons After The Death",
+          "code": "BA4T-AA72\nA3CT-AA3A"
+        },
+        {
+          "name": "Keep Speed UP/All Shots Any Weapons After The Death - Phelios (Japan)",
+          "code": "BA4T-AA86\nA3CT-AA4E"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Freeze Time Select",
+          "code": "A2HT-AA5L"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-14013-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "1 life after continue",
+          "code": "AEJA-AAHG"
+        },
+        {
+          "name": "5 lives after continue",
+          "code": "AYJA-AAHG"
+        },
+        {
+          "name": "7 lives after continue",
+          "code": "A6JA-AAHG"
+        },
+        {
+          "name": "9 lives after continue",
+          "code": "BEJA-AAHG"
+        },
+        {
+          "name": "Infinite credits",
+          "code": "ATHT-AA8R"
+        },
+        {
+          "name": "Infinite Shot Weapon Beam",
+          "code": "AV4A-AA4J"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-14013-00"
+      ],
+      "crc32": [
+        "11c79320",
+        "ff0dcd3c"
+      ],
+      "game_genie": [
+        {
+          "name": "Almost infinite energy",
+          "code": "BTCT-AA5G"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AT5A-AA3E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "CT4A-AN9L"
+        },
+        {
+          "name": "Keep Speed UP/All Shots Any Weapons After The Death",
+          "code": "BA5A-AA2A\nA3CT-AA5J"
+        },
+        {
+          "name": "Once the sword is fully heated up, it stays at full energy almost forever",
+          "code": "AT3T-AA5C\nAT3T-AA3C"
+        },
+        {
+          "name": "Start at chapter 2",
+          "code": "AJPA-AA44\nAEPA-BA42"
+        },
+        {
+          "name": "Start at chapter 3",
+          "code": "AJPA-AA44\nAJPA-BA42"
+        },
+        {
+          "name": "Start at chapter 4",
+          "code": "AJPA-AA44\nANPA-BA42"
+        },
+        {
+          "name": "Start at chapter 5",
+          "code": "AJPA-AA44\nATPA-BA42"
+        },
+        {
+          "name": "Start at chapter 6",
+          "code": "AJPA-AA44\nAYPA-BA42"
+        },
+        {
+          "name": "Start at chapter 7",
+          "code": "AJPA-AA44\nA2PA-BA42"
+        },
+        {
+          "name": "Start with 1 credit",
+          "code": "AEPA-AAGJ"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "AEPA-AAGA"
+        },
+        {
+          "name": "Start with 5 credits",
+          "code": "AYPA-AAGJ"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "AYPA-AAGA"
+        },
+        {
+          "name": "Start with 7 credits",
+          "code": "A6PA-AAGJ"
+        },
+        {
+          "name": "Start with 7 lives",
+          "code": "A6PA-AAGA"
+        },
+        {
+          "name": "Start with 9 credits",
+          "code": "BEPA-AAGJ"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BEPA-AAGA"
+        },
+        {
+          "name": "Sword heats up faster",
+          "code": "SE3T-BJWA"
+        },
+        {
+          "name": "Sword heats up much faster",
+          "code": "SE3T-BAWA"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-14013-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Invincibility",
+          "code": "RYCA-A618\nRY2T-A614"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Shot Weapon Option",
+          "code": "FFF4C3:0001"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFF473:0003"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FFF475:0003"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FFF4DB:0010"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-14013-00"
+      ],
+      "crc32": [
+        "94596174",
+        "14dc2668"
+      ],
+      "game_genie": [
+        {
+          "name": "Each speed-up item worth 2",
+          "code": "SG9A-BT1G"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ATCT-AA5G"
+        }
+      ]
+    }
+  ]
+}

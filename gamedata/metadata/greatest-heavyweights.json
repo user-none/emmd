@@ -1,0 +1,271 @@
+{
+  "title": "Greatest Heavyweights",
+  "category": "Games",
+  "developer": "Sega of America",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Activator"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 58
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.1875
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1228-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1228"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "6e3621d5",
+          "md5": "a2319592a31d22d9ec4501ce4c188152",
+          "sha1": "4ef7aec80003aab0e1d2260b7fc0d22d63d90038",
+          "sha256": "2007029b0fb227feaa7ef2de7e189270e52c81bc291241a4b5130c78993bc7b9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Greatest Heavyweights (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Who's the Greatest Heavyweight Champion of All-Time?!\n\n70 Years of Champions in One Game.\n\n8 World Heavyweight Champs Answer the Bell in this ultimate showdown to decide who's #1.\n\nMuhammad Ali, Jack Dempsey, Joe Frazier, Larry Holmes, Evander Holyfield, Joe Louis, Rocky Marciano, and Floyd Patterson - all in their prime and looking for knockouts!\n\nEach Champion looks and boxes in their signature styles. It's Ali's speed against Marciano's power, Holmes' stinging jab versus Frazier's devastating hook!\n\nKnockout Features:\n- Slo-Mo Instant Replays\n- Realistic 3-Judge Scoring System\n- Build-your-own challenger option\n- 3 Exciting Play Modes: Exhibition, Tournament, Career"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1228-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1228"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-01-21"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9778c181",
+          "md5": "6ba9e256579f0cbfa18abb96acc5b24d",
+          "sha1": "db28d70f9b744004cadd06eb77d6223534f59215",
+          "sha256": "18920dea1147e1cc0fbafc0ee15524627c47f4211eebf14d4eff36d0b4d7e3f8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Greatest Heavyweights (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-5538-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "グレイテストヘビーウェイツ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5539"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-05-27"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7ef8b162",
+          "md5": "8662fc03ecb681fb5a463a2e9bb2ae41",
+          "sha1": "1d5fe812df75e0dc1ff379c563058e078b839a09",
+          "sha256": "c2daef4bb84f6d4e52caf9a28d9f2561642d3b7e749dc62f12a2587ee77d1222",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Greatest Heavyweights (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ボクシングファン待望!! 歴代チャンピオンのドリームマッチが今、歴史を越えてゴング!!\n\nボクシング界の最高峰、ヘビー級。その歴代チャンピオン8人が、今、同じリングに立つ!! うなりをあげるパンチに臆せず、チャンピオンたちに戦いを挑もう!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "What boxing fans have been waiting for!! A dream match of all-time champions - the gong sounds now, across history!!\n\nThe pinnacle of boxing: the heavyweight division. Eight of its all-time champions now stand in the same ring!! Undaunted by roaring punches, challenge the champions to battle!!"
+        }
+      ]
+    }
+  ]
+}

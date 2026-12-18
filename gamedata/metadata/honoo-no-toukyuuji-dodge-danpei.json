@@ -1,0 +1,92 @@
+{
+  "title": "Honoo no Toukyuuji: Dodge Danpei",
+  "category": "Games",
+  "developer": "Sega CS1",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 6,
+  "peripherals": [
+    "Team Player"
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.1255
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "GM_00004076-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "炎の闘球児ドッジ弾平"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4076"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-07-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "630f07c6",
+          "md5": "9b2d173d8f9f666886d62639ead35b4e",
+          "sha1": "ebdf20fd8aaeb3c7ec97302089b3330265118cf0",
+          "sha256": "0d476b9f1c7245d408a2c1a6d22bc0f37e7fe3be9850b7d9c9fac5b18f616511",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Honoo no Toukyuuji - Dodge Danpei (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "唸れ必殺炎のシュート! 倒せ世界の強豪たち!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Roar, deadly flame shot! Defeat the world's strongest teams!!"
+        }
+      ]
+    }
+  ]
+}

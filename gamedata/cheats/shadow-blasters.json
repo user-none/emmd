@@ -1,0 +1,234 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-47016-00"
+      ],
+      "code": "ATBT-AA4G",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-47016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Activates hidden level select screen",
+          "code": "ABNA-AA9N"
+        },
+        {
+          "name": "Always Invincible (flashing)",
+          "code": "AA5T-AAEG"
+        },
+        {
+          "name": "Final boss dies automatically",
+          "code": "AC2T-AAFR"
+        },
+        {
+          "name": "Final boss dies with 1 hit",
+          "code": "AG2T-AAFR"
+        },
+        {
+          "name": "Final boss dies with 5 hits",
+          "code": "A02T-AAFR"
+        },
+        {
+          "name": "Final boss doesn't cause any damage if you touch him",
+          "code": "AL3T-AA5Y"
+        },
+        {
+          "name": "Horatio starts with 1 unit of life",
+          "code": "AECT-EADJ"
+        },
+        {
+          "name": "Horatio starts with 4 units of life",
+          "code": "ATCT-EADJ"
+        },
+        {
+          "name": "Horatio starts with 4 units of power",
+          "code": "ATCT-EADE"
+        },
+        {
+          "name": "Horatio starts with 50 special weapons",
+          "code": "GJCT-EADL"
+        },
+        {
+          "name": "Horatio starts with 9 special weapons",
+          "code": "BECT-EADL"
+        },
+        {
+          "name": "Horatio starts with 9 units of power",
+          "code": "BECT-EADE"
+        },
+        {
+          "name": "Horatio starts with jumping ability of 4",
+          "code": "ANCT-EAC6"
+        },
+        {
+          "name": "Horatio starts with speed of 4",
+          "code": "ANCT-EADA"
+        },
+        {
+          "name": "Infinite Energy Player In Final Battle",
+          "code": "AL8A-AA3G\nAL3T-AA5Y"
+        },
+        {
+          "name": "Infinite special weapons for all warriors",
+          "code": "AKAT-AA7T"
+        },
+        {
+          "name": "Invincibility (Flickering)",
+          "code": "A25T-AA6G"
+        },
+        {
+          "name": "jump farther",
+          "code": "AA8A-AA0L"
+        },
+        {
+          "name": "Leo starts with 1 unit of life",
+          "code": "AECT-EAEN"
+        },
+        {
+          "name": "Leo starts with 4 units of life",
+          "code": "ATCT-EAEN"
+        },
+        {
+          "name": "Leo starts with 4 units of power",
+          "code": "ATCT-EAEJ"
+        },
+        {
+          "name": "Leo starts with 50 special weapons",
+          "code": "GJCT-EAER"
+        },
+        {
+          "name": "Leo starts with 9 special weapons",
+          "code": "BECT-EAER"
+        },
+        {
+          "name": "Leo starts with 9 units of power",
+          "code": "BECT-EAEJ"
+        },
+        {
+          "name": "Leo starts with jumping ability of 4",
+          "code": "ANCT-EAEA"
+        },
+        {
+          "name": "Leo starts with speed of 4",
+          "code": "ANCT-EAEE"
+        },
+        {
+          "name": "Level skip",
+          "code": "A25T-AA6A"
+        },
+        {
+          "name": "Marco starts with 1 unit of life",
+          "code": "AECT-EAE8"
+        },
+        {
+          "name": "Marco starts with 4 units of life instead of 9",
+          "code": "ATCT-EAE8"
+        },
+        {
+          "name": "Marco starts with 4 units of power instead of none",
+          "code": "ATCT-EAE4"
+        },
+        {
+          "name": "Marco starts with 50 special weapons",
+          "code": "GJCT-EAFA"
+        },
+        {
+          "name": "Marco starts with 9 special weapons instead of 1",
+          "code": "BECT-EAFA"
+        },
+        {
+          "name": "Marco starts with 9 units of power",
+          "code": "BECT-EAE4"
+        },
+        {
+          "name": "Marco starts with jumping ability of 4 instead of 1",
+          "code": "ANCT-EAEW"
+        },
+        {
+          "name": "Marco starts with speed of 4 instead of 1",
+          "code": "ANCT-EAE0"
+        },
+        {
+          "name": "Power gauge fills faster when Button A is held down",
+          "code": "PA6A-BT16"
+        },
+        {
+          "name": "Power gauge fills much faster when Button A is held down",
+          "code": "PA6A-BA16"
+        },
+        {
+          "name": "Protection against most enemy hits",
+          "code": "A25T-AA2R"
+        },
+        {
+          "name": "Start the final fight (final boss) with twice as much health",
+          "code": "E42A-AAG4"
+        },
+        {
+          "name": "Stay Invincible When Hit",
+          "code": "AA5T-AAT2"
+        },
+        {
+          "name": "Tiffany starts with 1 unit of life",
+          "code": "AECT-EAD4"
+        },
+        {
+          "name": "Tiffany starts with 4 units of life",
+          "code": "ATCT-EAD4"
+        },
+        {
+          "name": "Tiffany starts with 4 units of power",
+          "code": "ATCT-EAD0"
+        },
+        {
+          "name": "Tiffany starts with 50 special weapons",
+          "code": "GJCT-EAD6"
+        },
+        {
+          "name": "Tiffany starts with 9 special weapons",
+          "code": "BECT-EAD6"
+        },
+        {
+          "name": "Tiffany starts with 9 units of power",
+          "code": "BECT-EAD0"
+        },
+        {
+          "name": "Tiffany starts with jumping ability of 4",
+          "code": "ANCT-EADR"
+        },
+        {
+          "name": "Tiffany starts with speed of 4",
+          "code": "ANCT-EADW"
+        },
+        {
+          "name": "Untouchable",
+          "code": "A23T-AAER\nA23T-AAEY"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Charge-Up Attack (A Button)",
+          "code": "FF0CAD:0063"
+        },
+        {
+          "name": "Infinite Energy Player In Final Battle",
+          "code": "FF10FF:0019"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FF0BFF:0009"
+        },
+        {
+          "name": "Infinite Special Attack (C Button)",
+          "code": "FF0CC3:0009"
+        }
+      ]
+    }
+  ]
+}

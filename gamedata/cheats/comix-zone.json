@@ -1,0 +1,161 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "G-4132-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AT1B-4A6J\nAJ0B-4A28\nAJ2B-4A40\nA22V-4A98\nATZB-4A3T"
+        },
+        {
+          "name": "Level Select in Option in Jukebox press button C in Melody From 1 to 6",
+          "code": "REJB-461R"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RY0V-460R"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1569-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 hit kills enemies.",
+          "code": "HA2A-BAMC"
+        },
+        {
+          "name": "Enemies are easier to kill (you don't have to knock them down as many times).",
+          "code": "RE2A-A6XN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P1",
+          "code": "FFBF02:04FF"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1569-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "1st Enemy - Gravis the Bully becomes Flying Creature",
+          "code": "65EB-J5KT\nESEB-J3VW"
+        },
+        {
+          "name": "1st Enemy - Gravis the Bully becomes Spawn Mutant Queen",
+          "code": "ZDEB-JV3T\n3XEB-KX3W"
+        },
+        {
+          "name": "Ice Tea fully heals player",
+          "code": "963B-4JAC"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ATCV-4A56\nAJBV-4A2W\nAJDV-4A4L\nA2EB-4A9W\nATAV-4A3E"
+        },
+        {
+          "name": "Jump in mid air (multi-jumps).",
+          "code": "REGB-46T0\nA2GB-4A3G"
+        },
+        {
+          "name": "No damage from attacking solid objects",
+          "code": "AJDV-4A4L"
+        },
+        {
+          "name": "No damage from enemies, explosions, hazards, etc.",
+          "code": "AJCV-4A56"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1569-00"
+      ],
+      "crc32": [
+        "2bb02a7d"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "9TCB-5CJW\n96CB-4JAY\nATCB-59J0"
+        },
+        {
+          "name": "Start with 1/2 health",
+          "code": "TBDV-6EB2"
+        },
+        {
+          "name": "Start with 1/4 health",
+          "code": "JBDV-6CB2"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Disable Infinite Health Cheat",
+          "code": "FFBEE7:0000"
+        },
+        {
+          "name": "Enable Infinite Health Cheat",
+          "code": "FFBEE7:00FF"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1569-00"
+      ],
+      "crc32": [
+        "17da0354"
+      ],
+      "game_genie": [
+        {
+          "name": "Start On Episode 1, Section 2",
+          "code": "HVDV-7AAT\nAFDV-6AAW"
+        },
+        {
+          "name": "Start on Episode 2, Section 1",
+          "code": "HVDV-7AAT\nAKDV-6AAW"
+        },
+        {
+          "name": "Start on Episode 2, Section 2",
+          "code": "HVDV-7AAT\nAPDV-6AAW"
+        },
+        {
+          "name": "Start on Episode 3, Section 1",
+          "code": "HVDV-7AAT\nAVDV-6AAW"
+        },
+        {
+          "name": "Start on Episode 3, Section 2",
+          "code": "HVDV-7AAT\nAZDV-6AAW"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1569-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "ATWV-4A6A\nAJVV-4A20\nAJXV-4A4R\nA2YB-4A90\nATTV-4A3J"
+        },
+        {
+          "name": "Level Select in Option in Jukebox press button C in Melody From 1 to 6",
+          "code": "REDV-46ZA"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RYWB-460G"
+        }
+      ]
+    }
+  ]
+}

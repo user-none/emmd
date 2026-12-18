@@ -1,0 +1,247 @@
+{
+  "title": "Castle of Illusion Starring Mickey Mouse",
+  "category": "Games",
+  "developer": "Sega R&D 6",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.3259
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001015-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1015"
+        },
+        {
+          "region": "eu",
+          "number": "1015"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-11-26"
+        },
+        {
+          "region": "eu",
+          "date": "1991-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ba4e9fd0",
+          "md5": "24863151abd5baf28c9386d49ffe3c09",
+          "sha1": "4ac3687634a5acc55ac7f156c6de9749158713e4",
+          "sha256": "2d535ff7eda650a64a9093ba6fabf8d5ac87801b898a76b591db41a1c8e47c4f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Castle of Illusion Starring Mickey Mouse (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The search is on! Mickey tackles magnificent lands where fantasy and danger become real. A waterspout whirls Mickey around. A frantic Toyland suddenly flips upside down. To stay on his feet, Mickey runs, leaps, and bounces, slinging apples and marbles at his enemies.\n\nMickey is on the trail of a wicked Witch named Mizrabel, who has kidnapped Minnie. Mickey must find seven gems hidden in the fantastic chambers and underground mazes of Mizrabel's Castle of Illusion and use them to save Minnie.\n\nIn this scary adventure, Mickey must brave chomping Bonefish, vaporous Ghosts, and taunting Bats. He must battle knights and leaping dragons!\n\nWobble with Mickey on floating leaves, but look out for spiders! Venture into a looney library where even the books attack! Then, get ready to challenge your most dangerous foe, evil Witch Mizrabel herself!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G00004042-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アイ ラブ ミッキーマウス ふしぎのお城大冒険"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "I Love Mickey Mouse: Fushigi no Oshiro Daibouken"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4042"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-11-21"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ce8333c6",
+          "md5": "4995ed01f27b27b650a69390cee33a1b",
+          "sha1": "0679162757f375751a677fd05195c9248abc84f0",
+          "sha256": "6865b1e3291febc907ad71d1adcd355982e4b7c790d4a9ae2936ad0b50774d72",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "I Love Mickey Mouse - Fushigi no Oshiro Daibouken (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ミッキーマウスといっしょに、夢と冒険の世界へ!!\n\nたいへん! かわいいミニーが魔女にさらわれた。急げ! ミッキーは魔女の住むふしぎなお城へと足を踏み入れた。そこには、たくさんの敵やさまざまなワナが……。でも勇気を出せば、きっとだいじょうぶ。ミニー、待ってて。必ず助けに行くからね♡みんなの人気者ミッキーが大活躍!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Into a world of dreams and adventure together with Mickey Mouse!!\n\nOh no! Sweet Minnie has been kidnapped by a witch. Hurry! Mickey set foot in the mysterious castle where the witch lives. Inside are lots of enemies and all kinds of traps... But if you find your courage, you'll surely be fine. Minnie, wait for me. I'll definitely come to rescue you! Everyone's favorite, Mickey, takes center stage!"
+        }
+      ]
+    }
+  ]
+}

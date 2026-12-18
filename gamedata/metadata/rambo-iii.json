@@ -1,0 +1,201 @@
+{
+  "title": "Rambo III",
+  "category": "Games",
+  "developer": "Sega Enterprises",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.3855
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00054010-00",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4010"
+        },
+        {
+          "region": "us",
+          "number": "1006"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-10-21"
+        },
+        {
+          "region": "us",
+          "date": "1989-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "2232f03d",
+          "md5": "a5904e2515d2d0a402a83de41bcb4c26",
+          "sha1": "ece53156a43fe14597a44f36a4e65e13cfc6d9d5",
+          "sha256": "cf11359cf1687181384b3c14f24c55c4669c8e73a191dc853874c12fa6c5a1aa",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rambo III (Japan, USA) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Rambo's back! Bow and arrow in hand, machine gun ready for action, Rambo looks bad and means business!\n\nRambo's infiltrated Soviet-occupied Afghanistan to rescue Colonel Trautman, his old leader and friend. Trautman's been captured, and the Russians are viciously interrogating him for vital information. In the meantime, they've deployed troops, tanks, and helicopters to scare off all rescue attempts.\n\nRambo's got to stay hidden while he attacks the enemy, knifing them before they can scream. If he's discovered, he's got machine guns and time bombs to blow them away. He's also got his bow and arrow explosive - in his hands a lethal weapon that can take out a T62-A tank with one shot!\n\nWill Rambo make it through the prison maze before the self-destruct timer blows? Can he destroy the enemy's ammo arsenal before a hand grenade takes him out? Can he annihilate the menacing Hind helicopter in man-to-machine combat?\n\nThrough 6 different battlegrounds of action and danger, Rambo can't let anything stop him from saving the Colonel!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00054010-01",
+      "regions": [
+        "us",
+        "eu",
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1006"
+        },
+        {
+          "region": "eu",
+          "number": "1006"
+        },
+        {
+          "region": "kr",
+          "number": "GM4007JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1990-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "4d47a647",
+          "md5": "d0140fde92f051cde0b986b854f28e99",
+          "sha1": "e337e618653830f84c77789e81724c5fc69888be",
+          "sha256": "4b724b93dcb0cc0c5111f8a3eaba64e136dbc7ce631dbe972ee29160fa73755e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rambo III (USA, Europe, Korea) (En,Ja) (Rev A)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

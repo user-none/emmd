@@ -1,0 +1,168 @@
+{
+  "title": "Fun 'n' Games",
+  "category": "Games",
+  "developer": "Leland Interactive Media",
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Sega Mouse"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 28
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-97056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-97056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tradewest"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b5ae351d",
+          "md5": "61137a2922642fd9c7e4b3ae96a4e3d3",
+          "sha1": "6085d3033edb32c468a63e0db95e5977e6853b48",
+          "sha256": "d249b70d3465f011fcfb2f99d1670927342d88149204299a92a40a294b6a3574",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Fun 'n' Games (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Fun 'n' Games will stretch your imagination in 5 separate \"Fun Zones\" and opens the door to a creative and entertaining clubhouse!\n\nCheck It Out!\n\n- Dynamite Drawing Board! Create your own art with a palette full of Colors, Patterns, Stamps, Animated Objects, Coloring Book Scenes plus many more Fun Tools and Special Effects!\n- Magic Music Machine! Use any of 15 Instruments, 28 Zany Sound Effects, 15 Rhythms and 3 Tempos to compose original songs or rearrange pre-written tunes!\n- Stylin' Stuff! Choose from a closet-full of outrageously styled stuff and outfit your character in something totally radical!\n- Mix 'n' Match! Combine, change and rearrange the heads, bodies & legs of 15 Cool Characters to create thousands of wacky combinations!\n- Arcade Avenue! Have fantastic fun as you work out on any of 3 excellent video mini-games!\n\nFun 'n' Games, with easy to understand Symbols and Help Screens, is designed for all ages! All you need to enter the Fun 'n' Games clubhouse is your imagination... So come on in!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-93126-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Fun 'n Games"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-93126-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sony Electronic Publishing"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "da4ab3cd",
+          "md5": "2ac550b740f6eaa186f8281bcce15db2",
+          "sha1": "3677dfe5450c0800d29cfff31f226389696bfb32",
+          "sha256": "70b93b22fd3646733afcb79bb2c5f5ac2aec01013ce4aa7303eed0686f7bcf0d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Fun 'n Games (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Come and enter the Clubhouse and explore the games, activities, art and music packages. There's loads to do, and the only limit's your imagination! Fun 'n' Games - it's too cool for school!"
+        }
+      ]
+    }
+  ]
+}

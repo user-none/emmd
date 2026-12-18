@@ -1,0 +1,247 @@
+{
+  "title": "Toy Story",
+  "category": "Games",
+  "developer": "Traveller's Tales",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 6.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        },
+        {
+          "score": 87
+        },
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 62
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-239046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-239046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Disney Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11-21"
+        }
+      ],
+      "barcodes": [
+        "0 71272 51106 8"
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "829fe313",
+          "md5": "23dc9770c2044a05c7351cf83a139d74",
+          "sha1": "49be571cd943fd594949c318a0bdbe6263fdd512",
+          "sha256": "6f6557ad20811d377606264a9c616a88ffc72e0299b18dac1cb1f3388566d587",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Toy Story (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "3-D Graphics Blast You to Infinity and Beyond!\n\n- Ride a rampaging Rex through a sea of hostile toys!\n- Defeat squeeze-toy aliens and avoid the evil Claw!\n- Ward off mutant toys with karate-chop Buzz!\n- But whatever you do, don't become dog food!\n\nHumongous characters and sharper-than-life 3-D. All on an outrageous 32 Megs!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-239046-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1193-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Disney Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-03-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "8e89a9f3",
+          "md5": "5992b6171bcbb7d7210b8a67db22f1cd",
+          "sha1": "6e7bb9b191389973922a5ab9978205bb9d2664cc",
+          "sha256": "f00027cdbedb4bcf9baa2444347e5548e6765cba10fcdd62c730f8364fce87dc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Toy Story (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Demo",
+      "content": "demo",
+      "id": "T-239046-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "9321bec1",
+          "md5": "f61a31259e41a28aa5946d2a0e3e3bbf",
+          "sha1": "7932c7de237ca333750b98ff3d2832c5f65be851",
+          "sha256": "93f21f32d29415b1108570c12ac31403931c3744ee6cb99b8ce067028d3e2ab7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Toy Story (USA) (Demo)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

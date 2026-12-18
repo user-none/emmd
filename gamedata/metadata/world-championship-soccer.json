@@ -1,0 +1,348 @@
+{
+  "title": "World Championship Soccer",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.9801
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 45
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004009-01",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4009"
+        },
+        {
+          "region": "us",
+          "number": "1202"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-07-29"
+        },
+        {
+          "region": "us",
+          "date": "1989-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "6363ef45",
+          "md5": "45833513720e70b5fcf23a4e5934fe5e",
+          "sha1": "305468b4f74329a7e4f4aa35bd02289798f6652d",
+          "sha256": "e8f78493c1eba5e04e75e5ba5354158add6278e4a7f478f7029be1ff8e3a6427",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World Championship Soccer (Japan, USA) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "World Championship Soccer kicks-off against an international set of stars for the prized World Championship. To win, you'll move swiftly through the qualifying rounds onto the Final Tournament where only the best are lined up for intense competition.\n\nMaybe you'll meet the teams of France, Italy or England who play with unusual bravado. Long on strategy, they prove worthy contenders against the fiery speed of their Latin counterparts from Mexico, Brazil and Argentina. But nothing beats the determination of China and Japan whose team credo remains, \"Never say die!\". And these are just some of the twenty-four teams, our ol' red, white and blue included, who are ready to kick, dribble and shoot their way to victory.\n\nSo how will you play? Tough offense, strong defense? Only one can win. So lace up your cleats and let's see some smoke on that field."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00004009-02",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4009"
+        },
+        {
+          "region": "us",
+          "number": "1202"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "bf84ede6",
+          "md5": "34d356930dcb13fe02a3ec42b3d8d70e",
+          "sha1": "ef8c106acad9c3b4a5db2cd0d311762491d28392",
+          "sha256": "1d7b9b7b5179a567b86dba009f28f57f1ab918316b8e23514042369d734a1100",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World Championship Soccer (Japan, USA) (En) (Rev A)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev B",
+      "id": "00004009-03",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4009"
+        },
+        {
+          "region": "us",
+          "number": "1202"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "bf272bcb",
+          "md5": "a1647bee0108acba9e2f99daab336c18",
+          "sha1": "9da376f266c98c93ae387bec541c513fec84a0e9",
+          "sha256": "e25ab490722b4264bd6a0e087f49d657aebf070fe52465f1c793e1651e3af598",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World Championship Soccer (Japan, USA) (En) (Rev B)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004009-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ワールドカップサッカー"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "World Cup Soccer"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4009"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-07-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "b01c3d70",
+          "md5": "9ef694ab80344a7cced0d33f9c84a1b5",
+          "sha1": "39bbab6430aad3fa9bf024c4b42387ba4ba3e488",
+          "sha256": "05aa5795b33055a381c6737ccbad3f8ff0c258ef054e5139135ac2c5a2e840f0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World Cup Soccer (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "世界一の栄冠を賭けて\n男たちの熱いドラマが始まる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "With the glory of being the best in the world at stake, a fiery drama of men begins."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004009-05",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "World Cup Italia '90"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1202"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1990-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "dd95f829",
+          "md5": "11e4635d58198b873fdafc65fb6d1229",
+          "sha1": "c233313214418300a39afc446e8426cc11f99c6c",
+          "sha256": "0c34f6bdfcbb1299f31e7a44f48ab56fa72027a129646d52a7356e6d00e321dd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World Cup Italia '90 (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "World Cup Italia '90 kicks off against an international set of stars for the prized World Cup. To win, you'll move swiftly through the qualifying rounds on to the Final Tournament where only the best are lined up for intense competition."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "title": "Road Riot 4WD",
+  "category": "Prototypes",
+  "developer": "Tengen",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "releases": [
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "T-48136-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "10c89166",
+          "md5": "a50543ef16cd674ef9f6a0c8796c98a1",
+          "sha1": "dfba43d985fcfed0bd83588435088114cf16f379",
+          "sha256": "bb85addb605e17877e776d2edcdb71ee82ca1b21e8d4551eddd56788a504360a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Road Riot 4WD (USA) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

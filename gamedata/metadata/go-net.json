@@ -1,0 +1,73 @@
+{
+  "title": "Go Net",
+  "category": "Games",
+  "developer": "Aisystem Tokyo",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Mega Modem"
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "4533",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4533"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "db30f773",
+          "md5": "a4d00b8119cf3a71634ac3396537814e",
+          "sha1": "22502a21b9508b385de32bd7e2c9d304ddcef38b",
+          "sha256": "4d5af65fe83ac3840721127ff84a6ba3b36bd584cb2c8c8f93fbd48f2fe83b09",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Go Net (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "GO-NETは全国ネットワークです。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "GO-NET is a nationwide network."
+        }
+      ]
+    }
+  ]
+}

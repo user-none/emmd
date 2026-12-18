@@ -1,0 +1,186 @@
+{
+  "title": "Dick Tracy",
+  "category": "Games",
+  "developer": "Sega Technical Institute",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.0529
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001014-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ディックトレイシー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1014"
+        },
+        {
+          "region": "jp",
+          "number": "G-4044"
+        },
+        {
+          "region": "eu",
+          "number": "1014"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-02"
+        },
+        {
+          "region": "jp",
+          "date": "1991-03-01"
+        },
+        {
+          "region": "eu",
+          "date": "1991-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ef887533",
+          "md5": "aed96d0a6c77759931d771ef0f6b0778",
+          "sha1": "320e527847ebae79d2686c5a500c5100b080ff98",
+          "sha256": "75897437655d5d22feb2cd5587670462c16837b135144785abf476104d301011",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dick Tracy (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Calling Dick Tracy! Calling Dick Tracy! The mob's got the city by the throat! The next move's yours. You've got to break this crime ring before it breaks you and grapple with the meanest guys around!\n\nYou've got pistols, machine guns, dynamite fists, and the law. The mob's got Molotov cocktails, a trainload of nitro and bad intentions.\n\nShoot it out with the likes of Lips Manlis, Flattop, The Brow, and Pruneface. Hang onto the side of a speeding car in frenzied street gunbattles. Blast 'em in alleys, rail yards, and warehouses. Hit the right targets on the gun range and get more time to fight.\n\nClean up the town's seamy side. Then rip into the racketeers at the Ritz. Blast your way to the final showdown with Big Boy Caprice. Think you're tough? Here's your chance to prove it, Dick Tracy."
+        }
+      ]
+    }
+  ]
+}

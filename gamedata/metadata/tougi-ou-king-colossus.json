@@ -1,0 +1,110 @@
+{
+  "title": "Tougi Ou: King Colossus",
+  "category": "Games",
+  "developer": "Sega CS1",
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5359
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-5513",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "闘技王 キングコロッサス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5513"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-06-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ffe7b3c7",
+          "md5": "7e6b1144fe4f929dff15fd6dca89fc37",
+          "sha1": "92bfb3548ebff18eedebe07751bf2170f95780d7",
+          "sha256": "c318d3e353e51cdcd6633b68dd6f2701d4cabfdcb6d4393ee6a9bfaa97a50194",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tougi Ou - King Colossus (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "闘技場が少年を戦士に変える!!\n\n大ヒット漫画「孔雀王」の作者荻野真総合プロデュースによる壮大なスケールのアクション・ロールプレイングゲーム!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The arena turns a boy into a warrior!!\n\nA grand-scale action role-playing game under the overall production of Makoto Ogino, creator of the hit manga \"Kujaku-Ou\"!!"
+        }
+      ]
+    }
+  ]
+}

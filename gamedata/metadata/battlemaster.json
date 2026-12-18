@@ -1,0 +1,114 @@
+{
+  "title": "Battlemaster",
+  "category": "Games",
+  "developer": "Mirrorsoft",
+  "genres": [
+    "Action",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-69066-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-69066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Arena Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "fd2b35e3",
+          "md5": "52d741f606e1b783443bdecf6185c111",
+          "sha1": "c27ad7070ec068cb2eb13a9e6bdfb3b70e55d4ad",
+          "sha256": "1642a221e5e836fbf95e1a4f863ac07742596fe7763447636499da2f25bdbe48",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Battlemaster (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "A world of dwarves, elves, humans and orcs. Mounted in the crown of each race's king is one of four scattered shards of the Watcher's Tower Gem - which must be returned to its rightful place before the world degenerates into oblivion. Conquer all four races with the army you assemble and lead into battle.\n\n- At least 100 hours to complete the game\n- Over 300 magical items and weapons to find and use\n- More than 2,500 screens make up 50 towns, villages, castles, dungeons and wilderness areas\n- Wizards, thieves, warriors and merchants in each race\n- Hundreds of different monsters to take on\n- Align your troops in one of 18 different military formations\n- Lead your army into combat - and fight your own battles!\n\nIt's a long way back to the Watcher's Tower. So we hope you've got plenty of time.\n\nRole-Playing Action for 1 Player"
+        }
+      ]
+    }
+  ]
+}

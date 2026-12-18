@@ -1,0 +1,563 @@
+{
+  "title": "Contra: Hard Corps",
+  "category": "Games",
+  "developer": "Konami",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        },
+        {
+          "score": 88
+        },
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.3571
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95106-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Probotector"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-95106-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "bc597d48",
+          "md5": "22289fe42b00a5fe5df3299747480fc0",
+          "sha1": "69d905751ffa6a921586767263e45ddeb73333c2",
+          "sha256": "4b4a09723b8eab0d7b8ef9ff3f004f125a4a33031beb60ad1e4e5abd881c923f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Probotector (Europe) (En,Fr,De)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95106-00",
+      "regions": [
+        "us",
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-95106"
+        },
+        {
+          "region": "kr",
+          "number": "GM94017JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Konami"
+        },
+        {
+          "region": "kr",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c579f45e",
+          "md5": "2bd30479556da5c310d8f2a1fe66e8fa",
+          "sha1": "68ea84146105bda91f6056932ff4fb42aa3eb4a7",
+          "sha256": "f8feee8e3f2768bec97419c3b278a87827e248fa4d5ae35a1af46a14366c6856",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Contra - Hard Corps (USA, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Kickin' Cyborg Butt...\n\nThat's what it's all about, dude. Jack into this game of genetic engineering gone bad. Real bad. It's five years after the mother of all wars ended - and things still aren't right. Your job is to fix it.\n\nThe ever-popular Contra series makes its Sega Genesis debut with a pulse-pounding new story line. At 16 megs, Hard Corps pushes the technology to bring you over ten gut-wrenching levels with huge boss characters, great graphics and dynamic sound. Find high-powered weapons such as the homing gun, crush gun, needle laser or mine setter. Do you think you can handle it? Trust me, you can't.\n\nYou still here? Okay, then get ready for the fight of your life. Pick one of the four heroes and begin your search across many dark levels of doom. The ending changes, depending on the paths you choose - but every path crosses boss characters that will blow you away. Literally."
+        }
+      ]
+    },
+    {
+      "label": "Contra Anniversary Collection",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-95106-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Probotector"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "5e42179d",
+          "md5": "ad944a9fa2499391c115282a3b993a91",
+          "sha1": "2c80b040a935dc92d05e37fe79b1a7a6e5f6bbe5",
+          "sha256": "631a274b7fb187f04f30c86947459c161a6c8b68172f1e518cdb1e68735c1ec6",
+          "variant": "60 Hz",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Probotector (Europe) (En,Fr,De) (60 Hz) (Contra Anniversary Collection)"
+            }
+          ]
+        },
+        {
+          "size": 2097152,
+          "crc32": "c14f4e78",
+          "md5": "59b37a7b9936f11eb1eccc0daa715f45",
+          "sha1": "1219efda8064da138bf0649c629828eb1a98f8a0",
+          "sha256": "cdc632a9c3eb3f0371f66edecc87dbe57cf1bf6f080224b4d3ed7b935e8b8783",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Probotector (Europe) (En,Fr,De) (Contra Anniversary Collection)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-95106-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Probotector"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "6ed9e471",
+          "md5": "a46bbf43a8f349cb42eec80199add3fc",
+          "sha1": "e71fb4c18f6e878f2ce8eb6c26c46523b19dbc0e",
+          "sha256": "dc55db650ebe355bcb5ef49c9e232e94185787f21580313dce7b0aabeecbc808",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Probotector (Europe) (En,Fr,De) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Contra Anniversary Collection",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-95106-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "74dded00",
+          "md5": "04e4543a7c1d00fbba8d8365cbd18fa2",
+          "sha1": "a2b264df56b2e024ccbb90d28b29b01d0f94acc1",
+          "sha256": "9e478ceb8f22a62194d4792b4febc80c644e7afe1a533b5d346f9868bbfa6353",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Contra - Hard Corps (USA) (Contra Anniversary Collection)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-95106-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "042a81b0",
+          "md5": "b552ccce25afbafe61c4a9026e6b1190",
+          "sha1": "f9aa7a0e7ec07e0f1512b582c279e378eee7c902",
+          "sha256": "b00aa28dbb291cddc847ad2f4dd13ea2672fa1daa67a40c911d95115c776e4b1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Contra - Hard Corps (USA) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95093-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "魂斗羅 ザ・ハードコア"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Contra: The Hard Corps"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-95093"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-09-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "2ab26380",
+          "md5": "3d94f57af4258416e65197a9da854219",
+          "sha1": "0a9d263490497c85d7010979765c48f98d9927bd",
+          "sha256": "e0ef089f01828bf1d3cd537782ae64ee733d9473263a1313352ddbe3c131a6f5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Contra - The Hard Corps (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "乱射。\n\nノンストップ撃砕アクション\n\n驚異の戦闘能力を誇る精鋭部隊〝魂斗羅〟。凶悪ハイテクロボを相手に、緊迫の銃撃戦の連続。極限まで昂揚した戦闘精神が敵を撃砕する。破壊の美学、ここに極まる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Rapid fire.\n\nNon-stop smashing action\n\n\"Contra,\" an elite unit boasting astonishing combat ability. Facing vicious high-tech robots, it is one tense gunfight after another. A fighting spirit raised to its limit smashes the enemy. The aesthetics of destruction reach their peak here."
+        }
+      ]
+    },
+    {
+      "label": "Contra Anniversary Collection",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-95093-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Contra: The Hard Corps"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f1f4b361",
+          "md5": "05510ac3fd5faf42232a9af15a937709",
+          "sha1": "5cafbb15d304d7514c280f7a4ab41f6e2221b991",
+          "sha256": "e5c876df871675bb86bd5a74917f046c60b3726ff422730f50a62617ad994c6b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Contra - The Hard Corps (Japan) (Contra Anniversary Collection)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-95093-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Contra: The Hard Corps"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "76c211cb",
+          "md5": "18f0bcad4268865b67a4a907e68ab71a",
+          "sha1": "cabe533d9a3ff14ca4bea80794d6b21a114608d2",
+          "sha256": "c3e9d92c4ff08076dc6aafb7b53f742a2f50a524159e4504c3929c41f2d786b7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Contra - The Hard Corps (Japan) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

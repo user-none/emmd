@@ -1,0 +1,145 @@
+{
+  "title": "Daffy Duck in Hollywood",
+  "category": "Games",
+  "developer": "Psionic Systems",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 53
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 56
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK1024-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1094-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "1fdc66b0",
+          "md5": "ad08cffbc0c443086dff8ab4414f18c3",
+          "sha1": "67cc61b724d4ccb94dc2b59cc8ea1b0eb9a8cf4e",
+          "sha256": "25cdc3fd079c46f66a938f9ea3e062a2e7e3082923935948a368d034f4e8b1e1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Daffy Duck in Hollywood (Europe) (En,Fr,De,Es,It)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Super-Hero Daffy Duck P.I. armed with his bubble-gun, sleuths his way around 6 different levels of Hollywood film sets to recover Yosemite Sam's stolen movie awards. Amazing cartoon quality graphics and animation will pull you into Daffy's wacky, quacky adventure."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "XXXXXXXX-XX",
+      "id_use": "placeholder",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-08",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "0eaa4740",
+          "md5": "46c556b4f5eafc2c880fda891820b44b",
+          "sha1": "7d869208846ce10ccf799c581cb09034c81aa3e5",
+          "sha256": "49769ac2006e4f5bff69a50184c7c4bf8a626894593ae9ec9606b7f0e3325d44",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Daffy Duck in Hollywood (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

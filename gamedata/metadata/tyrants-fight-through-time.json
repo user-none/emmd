@@ -1,0 +1,415 @@
+{
+  "title": "Tyrants: Fight Through Time",
+  "category": "Games",
+  "developer": "Sensible Software",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.7653
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-7005600",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Mega-lo-Mania"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70056-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Games"
+        },
+        {
+          "region": "fr",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-04-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2148d56d",
+          "md5": "e622bc3c4a61aacc2efc1fe4c580987f",
+          "sha1": "e861551edabe55181ed1b7260169e953af903b5e",
+          "sha256": "6248a695a4ebf00115ef8f979016263ce6123ee66bf09316a1541f875a023c07",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega-lo-Mania (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-7005600",
+      "regions": [
+        "fr"
+      ],
+      "titles": [
+        {
+          "region": "fr",
+          "language": "fr",
+          "title": "Mega-lo-Mania"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "fr",
+          "number": "T-70056-09"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Games"
+        },
+        {
+          "region": "fr",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "fr"
+      ],
+      "release_dates": [
+        {
+          "region": "fr",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3b3231ed",
+          "md5": "1b06184a4c719b8435f574acdab0183d",
+          "sha1": "1fcfc9ee3bffc25388735782b0cdb829a7e40507",
+          "sha256": "549d901fcd5e048b54015cbf9664d3fad67abdffa0c4e1c1824722d1b0bf7a2f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega-lo-Mania (France)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-7005600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-70056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a744921e",
+          "md5": "b090d74241cd56820b568c319799412b",
+          "sha1": "99ae974fccebfbf6f5a4738e953ad55181144a99",
+          "sha256": "d2e20631f3353fcd6a9d2521e9e753546741e7aeeec76ec48114978ad01c9051",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tyrants - Fight Through Time (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "A planet is born and lacks only its God, could this be you?\n\nEvery world needs a divine ruler eventually. Only this one's got four contenders for the position - and you're one of them. Can you out-battle, outmaneuver, out-invent and basically outscheme three other vicious and conniving opponents to victory? It won't be easy. Any would-be God must start capturing the planet at the dawn of time, progressively overtaking the world through the recent past, the present and finally into the future.\n\nTo battle and build you will need to not only invent weapons, but also mine and gather materials like Solarium and Moron (among many others) to make them! You'll need to effectively allocate your men between inventing, mining, manufacturing, defending and attacking if you're to have any hope of succeeding.\n\nAs you progress through time and technology becomes more advanced, armies can be equipped with mixtures of the weapons you have available. It's possible to send a caveman flying a bi-plane, a WW2 soldier firing a catapult and a Victorian gentleman piloting a jet-fighter!\n\nFeatures\n- 4 megabits of digitized speech recorded by professional radio actors\n- 9 worlds each with 3 levels to conquer including: Caveman, Old Testament, Roman, Norman, Middle Ages, Victorian, WW1, WW2, Modern Man and finally the Mother of all Battles\n- User friendly icon control system and Help function\n- The ability to build castles, factories, mines and laboratories as well as progressively more superior weapons like bows and arrows, cannons, nuclear missiles and flying saucers!\n- Save/Load password system\n- 10 Tech levels"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-7005600",
+      "regions": [
+        "world"
+      ],
+      "titles": [
+        {
+          "region": "world",
+          "language": "en",
+          "title": "Mega-lo-Mania"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f90df2c2",
+          "md5": "798250c56708a3e19bfd518d1a1e4887",
+          "sha1": "dcc6b9d82d9a4174b33a23b9ebcb841183edb199",
+          "sha256": "413bfcbe0b37013143eb36812f46538f0b3d0da2c2ddd263a8b1487a824df87a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega-lo-Mania (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "C-1992101",
+      "id_use": "own",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ab9fed30",
+          "md5": "a4561b736011c91e43c18aa8971cdead",
+          "sha1": "3794cb708b1f54675eb6fb272cfee01e6dbcecc1",
+          "sha256": "0c99461d9787806c53e4ffae0f23a9328de5523e15aafeebe4208e8e3152bfa7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega-lo-Mania (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-6805300",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "メガロマニア"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Mega lo Mania"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-68053"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Ecseco Development"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-04-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a60d8619",
+          "md5": "6d294b1a2c901ae61774754f6f533a34",
+          "sha1": "66e391c69dfbe7329654550ebf4464b4f426c5a0",
+          "sha256": "d95a4a99592ef527e9175ee3f8eaefdb936635f9395738a6755df571b0bbe9df",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega lo Mania (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "シミュレーションゲームの頂点に立った。\n\n- ４人の個性派キャラクターが登場。敵キャラクターもそれぞれ性格が違い、戦闘方法も文明の発達によって次々に変化。１人専用プレイでも、対戦プレイのようなゲーム展開。\n- 領土によって、採掘できる資源が違う。豊富な資源を得られる領土を征服すれば、敵キャラクターより有利な展開になる。\n- なかなか油断できないリアルタイム性。マウス・オペレーションの操作感をパッドで再現した、新タイプ・シミュレーションゲーム。\n- １ステージから文明の進化と共に、強力な兵器が次々に出現。また状況によって敵と同盟の締結・破棄など駆け引きも自由自在。２８ステージまで無限に近い攻略法が存在する。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Standing at the pinnacle of simulation games.\n\n- Four characters with distinct personalities appear. Each enemy character also has a different personality, and their fighting methods change one after another as their civilization develops. Even in single-player play, the game unfolds like versus play.\n- The resources you can mine differ by territory. Conquer territory rich in resources and you gain the advantage over the enemy characters.\n- Real-time play that never lets you drop your guard. A new type of simulation game that recreates the feel of mouse operation on the pad.\n- From stage 1, powerful weapons appear one after another as civilization advances. Depending on the situation, you are also free to maneuver, forming and breaking alliances with enemies. Up to 28 stages, with almost limitless strategies."
+        }
+      ]
+    }
+  ]
+}

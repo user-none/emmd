@@ -1,0 +1,209 @@
+{
+  "master_codes": [
+    {
+      "code": "REBT-A6ZJ"
+    }
+  ],
+  "sets": [
+    {
+      "crc32": [
+        "fdd9a8d2",
+        "e6821fb1"
+      ],
+      "game_genie": [
+        {
+          "name": "Accelerate much faster in high gear",
+          "code": "EVDA-ACC2\nBBDA-AAC4"
+        },
+        {
+          "name": "Accelerate much faster in high gear, with a top speed of 214 mph",
+          "code": "LFDT-ACDY\nBBDT-AAD0"
+        },
+        {
+          "name": "Accelerate much faster in Low and high gear",
+          "code": "1VCT-AAHA\nBBCT-AAHC\nEVDA-ACC2\nBBDA-AAC4"
+        },
+        {
+          "name": "Accelerate much faster in low gear, and have a top speed of 119 mph (in low gear)",
+          "code": "1VCT-AAHA\nBBCT-AAHC"
+        },
+        {
+          "name": "Accelerate much faster in low gear, and have a top speed of 202 mph (in low gear)",
+          "code": "JKCT-ACHA\nBBCT-AAHC"
+        },
+        {
+          "name": "Accelerate much faster in low gear, and have a top speed of 220 mph (in low gear)",
+          "code": "M3CT-ACHA\nBBCT-AAHC"
+        },
+        {
+          "name": "Always burning rubber",
+          "code": "AVBT-AANG\nAVBT-AANJ"
+        },
+        {
+          "name": "Automatically turns on roads",
+          "code": "ABFA-AAPC"
+        },
+        {
+          "name": "Default Control Scheme is the same as the Japanese version",
+          "code": "AAJT-AAD2"
+        },
+        {
+          "name": "Display Debug Codes",
+          "code": "AJSA-AA3R\nAJ2T-AA7E"
+        },
+        {
+          "name": "Display Debug Codes",
+          "code": "AJSA-AA46\nAJ2T-AA88"
+        },
+        {
+          "name": "Enable Infinite Time Cheat",
+          "code": "AA4T-AA6J\nAA4T-AA7C"
+        },
+        {
+          "name": "Enable Infinite Time Cheat",
+          "code": "AA4T-AA8C\nAA4T-AA86"
+        },
+        {
+          "name": "Enable Invincibility Cheat",
+          "code": "RZGT-A610"
+        },
+        {
+          "name": "Have Hyper Difficulty Level Max Speed and Acceleration on non-Hyper Difficulty Levels",
+          "code": "ABCA-AA2J"
+        },
+        {
+          "name": "If you switch in to high gear the game will restart",
+          "code": "ABFA-AAKT"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "RE4T-A6ZJ"
+        },
+        {
+          "name": "Infinite time to complete race",
+          "code": "RY4T-A6ZJ"
+        },
+        {
+          "name": "Instantly stop when using your breaks or switching gears",
+          "code": "ABCT-AANL"
+        },
+        {
+          "name": "No cars",
+          "code": "AAZA-AAS0"
+        },
+        {
+          "name": "Only watch the demo play",
+          "code": "AB0T-AAMY"
+        },
+        {
+          "name": "Start with 60 seconds (hard and normal levels)",
+          "code": "AA2A-ANAY"
+        },
+        {
+          "name": "Start with 99 seconds (hard and normal levels)",
+          "code": "BE2A-AWAY"
+        },
+        {
+          "name": "The light is already blue so you can drive",
+          "code": "ABBA-AADJ"
+        },
+        {
+          "name": "Top speed in low gear is around 202 mph",
+          "code": "JKCT-ACHA"
+        },
+        {
+          "name": "Top speed in low gear is around 220 mph",
+          "code": "M3CT-ACHA"
+        },
+        {
+          "name": "Untouchable",
+          "code": "ABGT-AAHA\nABGT-AAHG"
+        },
+        {
+          "name": "Untouchable",
+          "code": "ABGT-AAHL"
+        },
+        {
+          "name": "Untouchable to obstacles",
+          "code": "ABHA-AAXY"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Enable Hyper Difficulty Level",
+          "code": "AAFT-AA7A"
+        },
+        {
+          "name": "Turn Options Menu into Hyper Options Menu",
+          "code": "AJET-AA68\nAJET-AA8R\nAAFA-AA2E\nAAFT-AA7A"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always drive at 200MPH/320KPH",
+          "code": "FFF03E:0140"
+        },
+        {
+          "name": "Freeze Timer",
+          "code": "FFF11F:0016"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFF130:0909"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "e6821fb1"
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Hyper Difficulty Level",
+          "code": "FFF6AB:0001"
+        },
+        {
+          "name": "Time Set With Last Two Numbers",
+          "code": "FFFE15:0099"
+        },
+        {
+          "name": "Turn Options Menu into Hyper Options Menu",
+          "code": "FFF6AB:0003"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "ee7d9f4a"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Invincibility Cheat",
+          "code": "RZGT-A6XJ"
+        },
+        {
+          "name": "Have Hyper Difficulty Level Max Speed and Acceleration on non-Hyper Difficulty Levels",
+          "code": "ABCA-AA6L"
+        },
+        {
+          "name": "Start with 60 seconds (easy and super easy levels)",
+          "code": "AA2A-ANAR"
+        },
+        {
+          "name": "Start with 60 seconds (pro and super levels)",
+          "code": "AA2A-ANAJ"
+        },
+        {
+          "name": "Start with 99 seconds (easy and super easy levels)",
+          "code": "BE2A-AWAR"
+        },
+        {
+          "name": "Start with 99 seconds (pro and super levels)",
+          "code": "BE2A-AWAJ"
+        }
+      ]
+    }
+  ]
+}

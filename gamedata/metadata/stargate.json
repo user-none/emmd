@@ -1,0 +1,235 @@
+{
+  "title": "Stargate",
+  "category": "Games",
+  "developer": "Probe Software",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.5
+        },
+        {
+          "score": 3.5
+        },
+        {
+          "score": 3.5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 82
+        },
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81396-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81396"
+        },
+        {
+          "region": "eu",
+          "number": "T-81396-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-03"
+        },
+        {
+          "region": "eu",
+          "date": "1995-03-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e587069e",
+          "md5": "b78fa5e007f119440cacc063493b5084",
+          "sha1": "d0843442059c89b11db02615670632fda2b2ee85",
+          "sha256": "ca3376588e0aa4cb4e6a02e6d40b3be424ab02f8bce2a78f111e935d740f9447",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Stargate (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Travel through the StarGate to an intergalactic dimension of non-stop action, danger and adventure! Face a hostile and unknown world in over 30 incredible missions.\n\nFrom the village of Nagada to Ra's pyramid spacecraft, you're armed with an arsenal of weapons and incredible alien fire power. It's up to you to defeat the evil ruler Ra and unlock the mystery of the StarGate!\n\nIt will take you a million light years from home... but can you find your way back?"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "8dc8ab23",
+          "md5": "dc6036850f7ff8c568f2b29a58dee32d",
+          "sha1": "95a0dab802a313281d74fe66b21c7877078c57e9",
+          "sha256": "157306900c5d88376f8d32fc47ba5143488fd0f2f09d0a1e0f1e2508709b5276",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Stargate (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sample",
+      "content": "sample",
+      "id": "T-81396-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "51946ea9",
+          "md5": "5c1856bdac58e3996737260764038047",
+          "sha1": "92bee364d23fc28d9f976037d3420767c4f97d68",
+          "sha256": "b4ae8ea0c37c3bbb1973e4d0ef664883a1f3a3103bb9cbe7eb69de3e45ed4ae0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Stargate (USA, Europe) (Sample) (NGen)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

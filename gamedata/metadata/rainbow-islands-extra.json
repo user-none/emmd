@@ -1,0 +1,90 @@
+{
+  "title": "Rainbow Islands Extra",
+  "category": "Games",
+  "developer": "Aisystem Tokyo",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.8104
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11073-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "レインボーアイランド エキストラ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-11073"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Taito"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-10-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "c74dcb35",
+          "md5": "30682a233a4afba0b0065d0e98b5c6cc",
+          "sha1": "e35fcc88e37d1691cd2572967e1ae193fcd303eb",
+          "sha256": "da764729a95bc31f2e580d8f4222aeec9d7d0e2accece10e02405a02a581d302",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rainbow Islands Extra (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "タイトー・レインボー・アイランド・エキストラ、あのバビーが7つの島を舞台に、大活躍!!新たな謎が、キミの挑戦を待っているぞ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "In Taito's Rainbow Islands Extra, the one and only Bubby goes into action across 7 islands!! New mysteries are waiting for your challenge!!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "title": "NHL 98",
+  "category": "Games",
+  "developer": "High Score Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172176-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "782001"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-10-31"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7b64cd98",
+          "md5": "a2c92c09d420cf7c2d2e55e8777f3a31",
+          "sha1": "6771e9b660bde010cf28656cafb70f69249a3591",
+          "sha256": "ed68ec25c676f7b935414d07657b9721a6ec3b43cecf1bc9dc1d069d0a14e974",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NHL 98 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Ultimate Judge!\n\nRun the ice with the world's best hockey players, execute give-and-go plays, shake the boards with brutal hip checks, fire off blistering one-timers, and vault the wall to change lines on the fly. In the sports gaming world, NHL 98 is the only competition on ice!\n\nNew for 98\n- Three different game speeds\n- Enhanced computer AI\n- Player hot and cold streaks\n- Automatic goalie switching\n- Updated team rosters and player ratings\n- Enhanced penalty awareness including 2 line pass rule\n- More intelligent crowd\n- New coaching menu allowing players to apply different strategies to different lines\n- Hip checks"
+        }
+      ]
+    }
+  ]
+}

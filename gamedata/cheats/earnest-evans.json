@@ -1,0 +1,47 @@
+{
+  "master_codes": [
+    {
+      "code": "AJBT-AA9T"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "ALTA-CA9R"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ACTA-CAH8"
+        },
+        {
+          "name": "Infinite Special Weapon",
+          "code": "ALXA-AA3L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACHT-AN6A"
+        },
+        {
+          "name": "Untouchable",
+          "code": "ACTA-CA9C"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FFA4B1:0040"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FFB629:0010"
+        },
+        {
+          "name": "Unlimited Men",
+          "code": "FFA4AF:0002"
+        }
+      ]
+    }
+  ]
+}

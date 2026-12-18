@@ -1,0 +1,45 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50306-00"
+      ],
+      "code": "R19T-R6Z8",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-48113-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Boot into previously inaccessible Zoom/Rotate Test Menu (Disable code and press Start when finished)",
+          "code": "CJSA-AA2J"
+        },
+        {
+          "name": "Infinite time",
+          "code": "RF4A-A60J"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-50306-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "RGYA-A60C"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have Insane Score P1",
+          "code": "FFB12A:00FF\nFFB12A:00FF"
+        }
+      ]
+    }
+  ]
+}

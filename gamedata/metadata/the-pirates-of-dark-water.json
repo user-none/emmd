@@ -1,0 +1,212 @@
+{
+  "title": "The Pirates of Dark Water",
+  "category": "Games",
+  "developer": "Iguana Entertainment",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 42
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15086-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-15086"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "0c45b9f7",
+          "md5": "625aa64dbb0133e4c6f8fc453941ce75",
+          "sha1": "a95eabc00ed9f4867f394c1e5e03afad0381843b",
+          "sha256": "ae21c40a270bed1e8626c5f7335a95d9f427c177ee611f7ab1f509577c93c942",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pirates of Dark Water, The (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Set sail for a swashbuckling search! The Pirates of Dark Water puts you in the middle of the popular Saturday morning cartoon!\n\nSail from island to island as one of three warrior heroes. Become Ren, the young heir to the throne and leader of the quest. Or choose Tula, the spirited heroine whose skills are as dazzling as her beauty. Or Ioz, the fortune hunting ex-pirate who's ready for action.\n\n- 16 Megs of power make the pulse-pounding excitement more real than ever!\n- Choose from one of three adventure-seeking warriors, each with unique fighting abilities - then change to whichever hero you want at any time to tackle danger head-on!\n- Go for extra treasure not found in the popular cartoon when you uncover the missing piece of Ren's sword!\n\nThe action will be fast and furious, so cast off! And let the hunt begin."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15086-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-15086-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "1bdc1a5e",
+          "md5": "f1126ce7cb33c04b0c941e1fa3a6dcb3",
+          "sha1": "f94e39cedb07408c7cd553232076892cd0eb3daf",
+          "sha256": "c36cade5530d1bb7de17a0a60ae61156e732c8a1269c7d9cabb8455eed86ca07",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pirates of Dark Water, The (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Sail from island to island as one of three warrior heroes. Become Ren, the young heir to the throne and leader of the quest. Or choose Tula, the spirited heroine whose skills are as dazzling as her beauty. Or Loz, the fortune hunting ex-pirate who's ready for action."
+        }
+      ]
+    }
+  ]
+}

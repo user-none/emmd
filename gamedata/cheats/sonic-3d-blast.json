@@ -1,0 +1,135 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Bosses",
+          "code": "PDSA-AEYC\nPB1A-AEYT\nPD6A-AEV2\nPCST-AEXG\nPE0A-CEYT"
+        },
+        {
+          "name": "Always Go To The Special Stage",
+          "code": "DADA-AAAR"
+        },
+        {
+          "name": "Auto Spin Dash",
+          "code": "MA3A-AAAT"
+        },
+        {
+          "name": "Blink 1.5x longer after being hit",
+          "code": "0W5A-CAFC"
+        },
+        {
+          "name": "Blink 2x longer after being hit",
+          "code": "985A-CAFC"
+        },
+        {
+          "name": "Can exit the section/level even if you don't have any Flickies.",
+          "code": "RHGT-A61J"
+        },
+        {
+          "name": "Collect rings from anywhere.",
+          "code": "NLTA-CA3R"
+        },
+        {
+          "name": "Don't fall when you walk off ledges (Walk on air)",
+          "code": "AVAT-AA4T"
+        },
+        {
+          "name": "Don't Lose Rings In Special Stages",
+          "code": "AMJA-CA42"
+        },
+        {
+          "name": "Don't Lose Rings When Hit",
+          "code": "BL5T-CA2W"
+        },
+        {
+          "name": "Freeze Animations",
+          "code": "AJLA-AACG"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATEA-AA5J"
+        },
+        {
+          "name": "Invincibility",
+          "code": "CC5A-CN4L"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R06T-C6Z8\nR07A-C60C\nR0CA-A6YC\nRZ1T-A6YT\nRY6T-A6Y6\nR0RT-A6XW\nR0ET-A6VE\nR16A-A6YG\nRYGT-C6VY\nR06T-C6ZC\nR05A-A61Y\nR0VT-A6T8\nRZ7T-C6YN\nRYSA-C6TL\nRYKA-C6TJ\nRZPT-C6YL"
+        },
+        {
+          "name": "Invisible Sonic, Except For Shadow",
+          "code": "AJNA-AAWT"
+        },
+        {
+          "name": "Keep Flickies After Touching Enemies",
+          "code": "RZSA-A6W4"
+        },
+        {
+          "name": "Level Selection Menu Always Appears At Level Start",
+          "code": "AJNA-AA32"
+        },
+        {
+          "name": "Non-Stop Demo",
+          "code": "AJCA-AABY"
+        },
+        {
+          "name": "Rings worth 2",
+          "code": "SGTT-DJXR\nALTT-CACT"
+        },
+        {
+          "name": "Rings worth 3",
+          "code": "SGTT-DNXR\nARTT-CACT"
+        },
+        {
+          "name": "Rings worth 4",
+          "code": "SGTT-DTXR\nAWTT-CACT"
+        },
+        {
+          "name": "Rings worth 8",
+          "code": "SGTT-DAXR\nBCTT-CACT"
+        },
+        {
+          "name": "Skip Levels",
+          "code": "AADA-AAAE"
+        },
+        {
+          "name": "Sonic does not flash when hit",
+          "code": "HW5A-CA5N"
+        },
+        {
+          "name": "Start with 5 Lives",
+          "code": "REFA-A6TJ\nATFA-AAAN"
+        },
+        {
+          "name": "Start with 7 Lives",
+          "code": "REFA-A6TJ\nA2FA-AAAN"
+        },
+        {
+          "name": "Start with 9 Lives",
+          "code": "REFA-A6TJ\nBAFA-AAAN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have All Chaos Emeralds",
+          "code": "FF4F92:0007"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF0680:0003"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Infinite Rings",
+          "code": "FF0A5A:0064"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,254 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "10 seconds of smoke per canister",
+          "code": "BJJA-CAEY"
+        },
+        {
+          "name": "120 seconds of smoke per canister",
+          "code": "SAJA-CAEY"
+        },
+        {
+          "name": "20 seconds of smoke per canister",
+          "code": "CTJA-CAEY"
+        },
+        {
+          "name": "300 seconds of smoke per canister",
+          "code": "FTJA-CCEY"
+        },
+        {
+          "name": "45 seconds of smoke per canister",
+          "code": "FYJA-CAEY"
+        },
+        {
+          "name": "60 seconds of smoke per canister",
+          "code": "HTJA-CAEY"
+        },
+        {
+          "name": "Ammo Reloads Instantly (Don't Use With AX Rounds)",
+          "code": "SDFT-BWT8"
+        },
+        {
+          "name": "Ammo Reloads Twice As Fast",
+          "code": "SDFT-BLT8"
+        },
+        {
+          "name": "Drive through trees, tanks, etc.",
+          "code": "R0ZA-A6T0"
+        },
+        {
+          "name": "Equipment can't be damaged",
+          "code": "RHNA-A6ZC"
+        },
+        {
+          "name": "Equipment can't be destroyed",
+          "code": "AHNA-BZ7C"
+        },
+        {
+          "name": "Fuel is consumed 2x as fast",
+          "code": "SDMT-BLV0"
+        },
+        {
+          "name": "Fuel is consumed 4x as fast",
+          "code": "SDMT-BWV0"
+        },
+        {
+          "name": "Infinite ammo",
+          "code": "AMFA-AA22"
+        },
+        {
+          "name": "Infinite fuel",
+          "code": "CDMT-AA30"
+        },
+        {
+          "name": "Infinite machine gun rounds",
+          "code": "AMEA-AA66"
+        },
+        {
+          "name": "Infinite smoke",
+          "code": "AJHT-CA9J"
+        },
+        {
+          "name": "Infinite smoke canisters",
+          "code": "AJJA-CA6R"
+        },
+        {
+          "name": "Invincibility And Infinite Ammo",
+          "code": "ALCA-AN6Y"
+        },
+        {
+          "name": "Much higher top speed.",
+          "code": "EC2A-AAH6"
+        },
+        {
+          "name": "Ready Heat Sabot Ax Always At Maximum",
+          "code": "AMFA-AA6L\nAMGT-AA88"
+        },
+        {
+          "name": "Start with 0 machine gun rounds",
+          "code": "ACFT-AAFT"
+        },
+        {
+          "name": "Start with 0 smoke canisters",
+          "code": "ACFT-AAF0"
+        },
+        {
+          "name": "Start with 10 gallons of fuel",
+          "code": "BLFT-AAF6"
+        },
+        {
+          "name": "Start with 10 smoke canisters",
+          "code": "BLFT-AAF0"
+        },
+        {
+          "name": "Start with 100 AX rounds",
+          "code": "NWFT-AAFL"
+        },
+        {
+          "name": "Start with 100 HEAT rounds",
+          "code": "NWFT-AAE8"
+        },
+        {
+          "name": "Start with 100 machine gun rounds",
+          "code": "NWFT-AAFT"
+        },
+        {
+          "name": "Start with 100 rounds of total ammo",
+          "code": "NWGT-AABJ\nNWGT-AACE"
+        },
+        {
+          "name": "Start with 100 Sabot rounds",
+          "code": "NWFT-AAFE"
+        },
+        {
+          "name": "Start with 100 smoke canisters",
+          "code": "NWFT-AAF0"
+        },
+        {
+          "name": "Start with 150 gallons of fuel",
+          "code": "W4FT-AAF6"
+        },
+        {
+          "name": "Start with 150 machine gun rounds",
+          "code": "W4FT-AAFT"
+        },
+        {
+          "name": "Start with 20 AX rounds",
+          "code": "CWFT-AAFL"
+        },
+        {
+          "name": "Start with 20 machine gun rounds",
+          "code": "CWFT-AAFT"
+        },
+        {
+          "name": "Start with 20 Sabot rounds",
+          "code": "CWFT-AAFE"
+        },
+        {
+          "name": "Start with 20 smoke canisters",
+          "code": "CWFT-AAF0"
+        },
+        {
+          "name": "Start with 200 gallons of fuel",
+          "code": "3CFT-AAF6"
+        },
+        {
+          "name": "Start with 200 rounds of total ammo",
+          "code": "3CGT-AABJ\n3CGT-AACE"
+        },
+        {
+          "name": "Start with 25 gallons of fuel",
+          "code": "DGFT-AAF6"
+        },
+        {
+          "name": "Start with 250 machine gun rounds",
+          "code": "9LFT-AAFT"
+        },
+        {
+          "name": "Start with 3 smoke canisters",
+          "code": "ARFT-AAF0"
+        },
+        {
+          "name": "Start with 40 AX rounds",
+          "code": "FCFT-AAFL"
+        },
+        {
+          "name": "Start with 40 HEAT rounds",
+          "code": "FCFT-AAE8"
+        },
+        {
+          "name": "Start with 40 Sabot rounds",
+          "code": "FCFT-AAFE"
+        },
+        {
+          "name": "Start with 50 gallons of fuel",
+          "code": "GLFT-AAF6"
+        },
+        {
+          "name": "Start with 50 machine gun rounds",
+          "code": "GLFT-AAFT"
+        },
+        {
+          "name": "Start with 50 smoke canisters",
+          "code": "GLFT-AAF0"
+        },
+        {
+          "name": "Start with 500 gallons of fuel",
+          "code": "8WFT-ACF6"
+        },
+        {
+          "name": "Start with 500 machine gun rounds",
+          "code": "8WFT-ACFT"
+        },
+        {
+          "name": "Start with 60 AX rounds",
+          "code": "HWFT-AAFL"
+        },
+        {
+          "name": "Start with 60 HEAT rounds",
+          "code": "HWFT-AAE8"
+        },
+        {
+          "name": "Start with 60 rounds of total ammo",
+          "code": "HWGT-AABJ\nHWGT-AACE"
+        },
+        {
+          "name": "Start with 60 Sabot rounds",
+          "code": "HWFT-AAFE"
+        },
+        {
+          "name": "Start with 80 AX rounds",
+          "code": "LCFT-AAFL"
+        },
+        {
+          "name": "Start with 80 HEAT rounds",
+          "code": "LCFT-AAE8"
+        },
+        {
+          "name": "Start with 80 rounds of total ammo",
+          "code": "LCGT-AABJ\nLCGT-AACE"
+        },
+        {
+          "name": "Start with 80 Sabot rounds",
+          "code": "LCFT-AAFE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Max Ax",
+          "code": "FFEC93:0063"
+        },
+        {
+          "name": "Max Heat",
+          "code": "FFEC8F:0063"
+        },
+        {
+          "name": "Max Sabot",
+          "code": "FFEC91:0063"
+        }
+      ]
+    }
+  ]
+}

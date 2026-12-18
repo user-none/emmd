@@ -1,0 +1,63 @@
+{
+  "master_codes": [
+    {
+      "code": "CVEA-AA2W"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Automatically go to the level select screen when you start the game",
+          "code": "AKEA-AA7N"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AJXT-AA34\nA2GT-CA68"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "AKFT-AA6T"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ALHA-AA48"
+        },
+        {
+          "name": "Infinite Energy After Falling Into The Abyss",
+          "code": "AJET-CA36"
+        },
+        {
+          "name": "Infinite L Power of Extra Weapons After Touching Enemies",
+          "code": "ALHA-AA4T"
+        },
+        {
+          "name": "Infinite Magic",
+          "code": "CLMT-AA28"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACHA-AN2W"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0HA-A6TT\nRYFA-C6VA\nRYET-C6V8"
+        },
+        {
+          "name": "Level 2 Power for All Weapons",
+          "code": "HWMT-BANL\nAGMT-AAEN"
+        },
+        {
+          "name": "Level 3 Power for All Weapons",
+          "code": "HWMT-BANL\nALMT-AAEN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF8F29:0004"
+        }
+      ]
+    }
+  ]
+}

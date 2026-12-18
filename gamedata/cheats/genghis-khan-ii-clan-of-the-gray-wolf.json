@@ -1,0 +1,59 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-76066-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Boys/Princes can be appointed General at any age (even zero years old).",
+          "code": "D4WT-EA62"
+        },
+        {
+          "name": "Can hire any units/troops when in the Hire Mercenaries section, no matter which nation you're playing.",
+          "code": "RHNT-E6Z8"
+        },
+        {
+          "name": "Can pick a boy/prince to be General, even if you don't have any boys.",
+          "code": "AWFA-AA7Y"
+        },
+        {
+          "name": "Can select units/troops that you don't have (zero quantity) when forming legions (in the War/Attack section).",
+          "code": "AJ2T-GA7E"
+        },
+        {
+          "name": "Get 1020 labor allocation points instead of 100 (in the Domest section).",
+          "code": "AMDT-EA3E"
+        },
+        {
+          "name": "Girls/Princesses can be married at any age (even zero years old).",
+          "code": "DLXT-EA44"
+        },
+        {
+          "name": "Infinite gold, infinite food, and infinite population recruitment.",
+          "code": "RF0T-A6ZE"
+        },
+        {
+          "name": "Infinite turns/body points (turn code off when your turn is over).",
+          "code": "AB1A-BA2C"
+        },
+        {
+          "name": "Mercenaries are much cheaper to hire (about 93% off the usual price).",
+          "code": "AMNT-EA88"
+        },
+        {
+          "name": "Merchants are always available (in the Market).",
+          "code": "ADRA-EA5E\nEDGA-EA94"
+        },
+        {
+          "name": "Ruler doesn't age (will never die from old age).",
+          "code": "RY3A-E6WG"
+        },
+        {
+          "name": "Start a new game with 10x as much gold ($3,690).",
+          "code": "PMWT-G6DA"
+        }
+      ]
+    }
+  ]
+}

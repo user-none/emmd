@@ -1,0 +1,320 @@
+{
+  "title": "Virtua Fighter 2",
+  "category": "Games",
+  "developer": "Gai Brain",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1845-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1845"
+        },
+        {
+          "region": "eu",
+          "number": "1845-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-21"
+        },
+        {
+          "region": "eu",
+          "date": "1996-11-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "937380f3",
+          "md5": "61b922208e0518a2e127939d374a43cb",
+          "sha1": "c283bf31b646489c2341f8325c52fb8b788a3702",
+          "sha256": "fd2d22e492b31a88b60970f229d46b1196d4a1ddd6c582c0f340bf1c3d69aeba",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Virtua Fighter 2 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The #1 fighting game comes straight from the arcade to Sega Genesis! Play as any of the 8 original Virtua Fighter arcade characters. Vibrant colors and beautiful backgrounds show off the graphic capabilities of Genesis 16 bit processing power!\n\nReady, Fight!\n\n- 8 playable Virtua Fighter characters: Akira, Pai, Jacky, Sarah, Kage, Wolf, Lau or Jeffry.\n- Hundreds of cool arcade fighting moves!\n- Choose between 6 different fighting uniforms per character!"
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "T-103046-00",
+      "id_use": "reused",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1996-08-19",
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "c5ee3974",
+          "md5": "22e5fc66e56aca303c0bb3708026d130",
+          "sha1": "8d9e1739a40cf64adf0b96918028bac9368b2d89",
+          "sha256": "1369cd94800fddcbd98937bec4517046466213f9a23f266ab65ba8e8a572ef96",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Virtua Fighter 2 (USA, Europe) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "T-103046-00",
+      "id_use": "reused",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1996-08-30",
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "6a0f3a7b",
+          "md5": "f61843c457cd2cb8b8ec8158c0264312",
+          "sha1": "b08e11a477694f50bed2e89ee3269f557b041ab1",
+          "sha256": "313c45441edb0c23a9da9d622d6b64ef9b61ee7ae0d5f8cd16c3b3935aaa686b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Virtua Fighter 2 (USA, Europe) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1845-00",
+      "regions": [
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "kr",
+          "number": "GM96002JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "kr",
+          "name": "Samsung"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "kr",
+          "date": "1996"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "a95d0949",
+          "md5": "ad3fb9946f0bf18c73413d0e4d57ddbf",
+          "sha1": "dff095c9c252bf4af5aae52b83bc3c9d243176b7",
+          "sha256": "56fcc642ffb98ef74d8db7860ed4539684b33acde9f44a7763186b7279943661",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Virtua Fighter 2 (Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "kr",
+          "language": "en",
+          "text": "Ready, Fight!\n\nThe #1 fighting game comes straight from the arcade to Sega Genesis! Play as any of the 8 original Virtua Fighter arcade characters. Vibrant colors and beautiful backgrounds show off the graphic capabilities of Genesis 16 bit processing power!\n\n- 8 playable Virtua Fighter characters: Akira, Pai, Jacky, Sarah, Kage, Wolf, Lau or Jeffry.\n- Hundreds of cool arcade fighting moves!\n- Choose between 6 different fighting uniforms per character!"
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "MK-1845-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1996-09-13",
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "fa5bad91",
+          "md5": "95dd47fc67df25d665ba5e48133d6146",
+          "sha1": "b6ae0d56d9fd41df5a577b36fc3717d7399b80fc",
+          "sha256": "8e29e9e70101e374dbcf382b7b9658b3c43a94b4457daa7884325fb47efba77d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Virtua Fighter 2 (USA, Europe) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 4",
+      "content": "beta",
+      "id": "MK-1845-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1996-09-20",
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "af516dad",
+          "md5": "d5888a5762d21f4c7b2fafb840aad86d",
+          "sha1": "740190e416965ab4b63e82a9a4806178d3463fa9",
+          "sha256": "4fd2baa0309357dd5763cc8f3bb4bcb52d57b7493bc2717dab7627cfae52b1a2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Virtua Fighter 2 (USA, Europe) (Beta 4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 5",
+      "content": "beta",
+      "id": "MK-1845-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1996-09-27",
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "95ab6ab6",
+          "md5": "04d9a61224da48a015a760ba4309294a",
+          "sha1": "4375b574ab6c3aa41576a91f5a263196f6ec8fc1",
+          "sha256": "57083227478da1720f45aabddda1f70fd092072dfa9571623a1d74acc83535c6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Virtua Fighter 2 (USA, Europe) (Beta 5)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

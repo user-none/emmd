@@ -1,0 +1,291 @@
+{
+  "title": "Zool: Ninja of the 'Nth' Dimension",
+  "category": "Games",
+  "developer": "Gremlin Graphics Software",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        },
+        {
+          "score": 78
+        },
+        {
+          "score": 80
+        },
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 62
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-83096-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-83096"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "GameTek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "cb2939f1",
+          "md5": "2d28ddb5be02a3b3612ba73ca064edb5",
+          "sha1": "ee016f127b81f1ca25657e8fa47fac0c4ed15c97",
+          "sha256": "363cc6a1b1c19ce3f01a50c36edf0294efd54ac0fdb127d85d94510161e87b85",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zool - Ninja of the 'Nth' Dimension (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Ninja Battles in the \"Nth\" Dimension\n\nAn interstellar dweller is about to hit your Sega Genesis. He's Zool, the defender of the \"Nth\" dimension (your imagination), and a thorn in the side of Krool, his arch enemy. Battle your way through seven worlds and a multitude of Krool's armed and dangerous minions. Keep the gateway to your imagination open. Way weird! Way fun!"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-83096-00",
+      "regions": [
+        "world"
+      ],
+      "titles": [
+        {
+          "region": "world",
+          "language": "en",
+          "title": "Zool"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0f34950e",
+          "md5": "7c17d3177053d278c8c1a61ba6d36c7b",
+          "sha1": "ddcaf9d9f68dcc4775f4b6e21d28097933b750a3",
+          "sha256": "2c9cf77ca794bf38dfdbc3c3e92c8f257787815d0143f8148ec960d1919b643a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zool (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "XXXXXXXX-XX",
+      "id_use": "placeholder",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "bc882082",
+          "md5": "9fa39c1b8e6d86022d7e4c98ac0186f0",
+          "sha1": "15ca0f0f540b64282f01ef266e39d579c3c856c5",
+          "sha256": "9f96775440a1ffcd0eeacd2a393bef8a5e937e8e15f5bd5ba24b1062c39482c3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zool (Europe) (Beta) [b]"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50726-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "E264SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "1ee58b03",
+          "md5": "98a9c42c965a336c2c3e6dca5319d031",
+          "sha1": "cab14f63b7d00b35a11a3a7f60cf231199121dc8",
+          "sha256": "24c20eb995b0b61eb356a0f417299c4dde2efa858491e1cc6f9d576e9f20bd0b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zool - Ninja of the 'Nth' Dimension (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Once every year, the games world is rocked by a game so stunning, so fast, so colourful, so big, so demanding, so mega, so awesome, so varied, so incredible, and so full of fabulous features and unexpected treats, that everybody just looks at it and says \"That's it!\" This year, Zool, the Ninja from the \"Nth\" Dimension, is definitely \"It!\""
+        }
+      ]
+    }
+  ]
+}

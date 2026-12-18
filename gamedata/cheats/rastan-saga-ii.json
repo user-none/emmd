@@ -1,0 +1,57 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-11026-00"
+      ],
+      "code": "AJBA-AA4G"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-11026-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Enemies And Bosses",
+          "code": "A3BA-AA6G"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ALZA-AA6Y"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "HE3A-BETE"
+        },
+        {
+          "name": "Infinite time",
+          "code": "AT2A-AA46"
+        },
+        {
+          "name": "Invincibility",
+          "code": "K43A-AN4C"
+        },
+        {
+          "name": "Start With Mega Time (Over 65,000 Seconds!)",
+          "code": "SE2A-BCW6"
+        },
+        {
+          "name": "Untouchable",
+          "code": "R0ZA-A6YR"
+        },
+        {
+          "name": "Untouchable - Japan Version",
+          "code": "R0YT-A6W0"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time",
+          "code": "FF1F2A:03E7"
+        }
+      ]
+    }
+  ]
+}

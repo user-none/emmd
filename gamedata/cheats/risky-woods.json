@@ -1,0 +1,218 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50466-00"
+      ],
+      "code": "RHST-26WY",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-50466-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kill on Bosses",
+          "code": "A46A-2A86\nEW0T-2A7Y\nAMAA-2A5R"
+        },
+        {
+          "name": "Enabled Secret Code Level Select In Options",
+          "code": "RF6T-W6WL\nRE8A-J6YE"
+        },
+        {
+          "name": "High moon jump with slow descent",
+          "code": "MCDT-2ADJ"
+        },
+        {
+          "name": "Higher moon jump with slow descent",
+          "code": "JCDT-2ADJ"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "RZMT-06TR"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AVLT-0A4J"
+        },
+        {
+          "name": "Invincible (Disable Hit Detection)",
+          "code": "V4PT-2A42\nAWSA-2A2Y\nBWRT-2A84\nELNT-2A8R\nTW7T-2A3R\nEW0T-2A7Y\nFC2T-2A4R"
+        },
+        {
+          "name": "Jump a little higher",
+          "code": "ACDT-3Z3Y"
+        },
+        {
+          "name": "Jump a lot higher",
+          "code": "ACDT-3V3Y"
+        },
+        {
+          "name": "Keep Skull After Using It",
+          "code": "AWYA-0A6G"
+        },
+        {
+          "name": "Link Prize Worth 15 Links",
+          "code": "C0ZT-2AD4"
+        },
+        {
+          "name": "Link Prize Worth 25 Links",
+          "code": "E0ZT-2AD4"
+        },
+        {
+          "name": "Link Prize Worth 5 Links",
+          "code": "A0ZT-2AD4"
+        },
+        {
+          "name": "Much less gravity when walking off ledges and touching enemies",
+          "code": "ECEA-2AFL"
+        },
+        {
+          "name": "No Enemies",
+          "code": "A5ZA-YA7R"
+        },
+        {
+          "name": "Start At Level 10",
+          "code": "AA8A-JA8G\nYA8A-JAGJ"
+        },
+        {
+          "name": "Start At Level 11",
+          "code": "AA8A-JA8G\n0J8A-JAGJ"
+        },
+        {
+          "name": "Start At Level 12",
+          "code": "AA8A-JA8G\n2T8A-JAGJ"
+        },
+        {
+          "name": "Start At Level 2",
+          "code": "CA8A-JA8G"
+        },
+        {
+          "name": "Start At Level 3",
+          "code": "EJ8A-JA8G"
+        },
+        {
+          "name": "Start At Level 4",
+          "code": "GT8A-JA8G"
+        },
+        {
+          "name": "Start At Level 5",
+          "code": "J28A-JA8G"
+        },
+        {
+          "name": "Start At Level 6",
+          "code": "MA8A-JA8G"
+        },
+        {
+          "name": "Start At Level 7",
+          "code": "PJ8A-JA8G"
+        },
+        {
+          "name": "Start At Level 8",
+          "code": "ST8A-JA8G"
+        },
+        {
+          "name": "Start At Level 9",
+          "code": "AA8A-JA8G\nV28A-JAGJ"
+        },
+        {
+          "name": "Start With 1 Life",
+          "code": "BJ8A-JACN"
+        },
+        {
+          "name": "Start With 1 Skull",
+          "code": "ST8A-KGK2\nAE8A-JAB4\nST8A-K736"
+        },
+        {
+          "name": "Start With 10 Links",
+          "code": "ST8A-KGK8\nCA8A-JACA\n0T8A-K74C"
+        },
+        {
+          "name": "Start With 10 Lives",
+          "code": "PY8A-JACN"
+        },
+        {
+          "name": "Start With 15 Links",
+          "code": "ST8A-KGK8\nCY8A-JACA\n0T8A-K74C"
+        },
+        {
+          "name": "Start With 2 Lives",
+          "code": "CY8A-JACN"
+        },
+        {
+          "name": "Start With 2 Skulls",
+          "code": "ST8A-KGK2\nAJ8A-JAB4\nST8A-K736"
+        },
+        {
+          "name": "Start With 25 Links",
+          "code": "ST8A-KGK8\nEY8A-JACA\n0T8A-K74C"
+        },
+        {
+          "name": "Start With 3 Lives",
+          "code": "EA8A-JACN"
+        },
+        {
+          "name": "Start With 3 Skulls",
+          "code": "ST8A-KGK2\nAN8A-JAB4\nST8A-K736"
+        },
+        {
+          "name": "Start With 5 Links",
+          "code": "ST8A-KGK8\nAY8A-JACA\n0T8A-K74C"
+        },
+        {
+          "name": "Start With 5 Skulls",
+          "code": "ST8A-KGK2\nAY8A-JAB4\nST8A-K736"
+        },
+        {
+          "name": "Start With 6 Lives",
+          "code": "JE8A-JACN"
+        },
+        {
+          "name": "Start With 7 Skulls",
+          "code": "ST8A-KGK2\nA68A-JAB4\nST8A-K736"
+        },
+        {
+          "name": "Start With 8 Lives",
+          "code": "L68A-JACN"
+        },
+        {
+          "name": "Start with 9 Minutes instead of 4",
+          "code": "HKKT-1WJ8"
+        },
+        {
+          "name": "Start With 9 Skulls",
+          "code": "ST8A-KGK2\nBE8A-JAB4\nST8A-K736"
+        },
+        {
+          "name": "Start With Gold Armor",
+          "code": "ST8A-KGK8\nRY8A-JACA\n0T8A-K74C"
+        },
+        {
+          "name": "Start With Silver Armor",
+          "code": "ST8A-KGK8\nLA8A-JACA\n0T8A-K74C"
+        },
+        {
+          "name": "Unlimited Time",
+          "code": "AVLT-0A2W"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF11A5:002A"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FF1119:0034"
+        },
+        {
+          "name": "Max Silver Coins",
+          "code": "FF11AF:0036"
+        }
+      ]
+    }
+  ]
+}

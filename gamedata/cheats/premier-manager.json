@@ -1,0 +1,32 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Money (Hundred Thousands Digit)",
+          "code": "FF8CBF:0099"
+        },
+        {
+          "name": "Infinite Money (Hundreds Digit)",
+          "code": "FF8CC3:0099"
+        },
+        {
+          "name": "Infinite Money (Millions Digit)",
+          "code": "FF8CBD:0099"
+        },
+        {
+          "name": "Infinite Money (Ones Digit)",
+          "code": "FF8CC7:0099"
+        },
+        {
+          "name": "Infinite Money (Ten Thousands Digit)",
+          "code": "FF8CC1:0099"
+        },
+        {
+          "name": "Infinite Money (Tens Digit)",
+          "code": "FF8CC5:0099"
+        }
+      ]
+    }
+  ]
+}

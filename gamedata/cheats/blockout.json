@@ -1,0 +1,28 @@
+{
+  "master_codes": [
+    {
+      "code": "R19A-C606",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Cubes Don't Fall Automatically. You Have To Press Start",
+          "code": "AL0T-CA68"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Cubes Don't Fall Automatically. You Have To Press Start",
+          "code": "FF9EF5:000C"
+        },
+        {
+          "name": "Level 100",
+          "code": "FF9EE9:0064"
+        }
+      ]
+    }
+  ]
+}

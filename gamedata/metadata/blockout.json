@@ -1,0 +1,159 @@
+{
+  "title": "Blockout",
+  "category": "Games",
+  "developer": "California Dreams",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.9782
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50106-01",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ブロックアウト"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "705501"
+        },
+        {
+          "region": "jp",
+          "number": "G-4059"
+        },
+        {
+          "region": "eu",
+          "number": "E175SMX"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "eu",
+          "name": "Tec Toy"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-06"
+        },
+        {
+          "region": "jp",
+          "date": "1991-11-01"
+        },
+        {
+          "region": "eu",
+          "date": "1991-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 131072,
+          "crc32": "5e2966f1",
+          "md5": "c324d9a3cbfa530996b6ad202686627b",
+          "sha1": "f6620d3b712f3bd333d0bb355c08cf992af6e12d",
+          "sha256": "10f0473b6affe3be0a5e7e8bbe79bfd8194fa74fe773922d12a70fb8dba17be8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Blockout (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Arcade Action at Home!\n\nFeaturing:\n\n- Unique 3-D perspective - BLOCKOUT releases the power of your 16-bit Genesis\n- 11 difficulty levels: novice to advanced\n- Customize block sets and wells for 750 different starting combinations.\n\nWarning: This game is ruthlessly addicting."
+        }
+      ]
+    }
+  ]
+}

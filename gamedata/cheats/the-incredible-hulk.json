@@ -1,0 +1,174 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Enemies",
+          "code": "A35V-AA3G\nA32B-AA4A\nA31V-AA46\nA4AV-AA9A\nA36V-AA3L\nA4FV-AA66\nA4HV-AA24\nA3YV-AA5G\nA4DV-AA3N"
+        },
+        {
+          "name": "Can perform Super Hulk moves at 10%",
+          "code": "BKJV-AAE6"
+        },
+        {
+          "name": "Can perform Super Hulk moves at 20%",
+          "code": "CVJV-AAE6"
+        },
+        {
+          "name": "Can perform Super Hulk moves at 30%",
+          "code": "D3JV-AAE6"
+        },
+        {
+          "name": "Capsules add three time as much [Hulk only]",
+          "code": "D23B-AAAJ"
+        },
+        {
+          "name": "Capsules add twice as much [Hulk only]",
+          "code": "CT3B-AAAJ"
+        },
+        {
+          "name": "Controllable Jump",
+          "code": "AKMV-AA84"
+        },
+        {
+          "name": "Don't lose health with time when \"Hulked-out\"",
+          "code": "A4YT-8A46"
+        },
+        {
+          "name": "Don't take damage as Hulk/Super-Hulk",
+          "code": "DVPV-AA9Y"
+        },
+        {
+          "name": "Don't take damage when \"Hulked-Out\"",
+          "code": "DVRB-AA6W"
+        },
+        {
+          "name": "Enabled Cheat Code Level Select Menu When Starting A New Game",
+          "code": "ACVT-8N82"
+        },
+        {
+          "name": "Freeze Time In The Battle With The Boss",
+          "code": "A45A-8A32"
+        },
+        {
+          "name": "Freeze Time White Energy In The Mode Of Hulk",
+          "code": "AWYT-8A46"
+        },
+        {
+          "name": "Guns have infinite ammo",
+          "code": "ABRV-AAFN"
+        },
+        {
+          "name": "Hold B For Super Jump",
+          "code": "CPMV-AAGG"
+        },
+        {
+          "name": "Infinite Ammo Weapon In The Mode Of Human",
+          "code": "A3RV-AA7L"
+        },
+        {
+          "name": "Infinite Capsules",
+          "code": "AWYA-8A80"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AVRB-AA2E"
+        },
+        {
+          "name": "Infinite Energy In The Mode of Hulk",
+          "code": "AVRB-AA2E\nAVRB-AA7C\nAJ4B-AA5L"
+        },
+        {
+          "name": "Infinite time to defeat bosses",
+          "code": "AC5A-8AB4"
+        },
+        {
+          "name": "Infinite transformation capsules",
+          "code": "ACYA-8AG2"
+        },
+        {
+          "name": "Invincibility Hulk/Human (Disable Hit Detection)",
+          "code": "RZPV-A61A\nRZPV-A6Z6\nRZRB-A6YC\nRY4B-A6VR\nRZAV-A6ZY\nRZPV-A6W4"
+        },
+        {
+          "name": "Level select screen appears after you start game",
+          "code": "ALVT-8A82"
+        },
+        {
+          "name": "Mostly Untouchable",
+          "code": "RZPV-A60T"
+        },
+        {
+          "name": "No lives lost from falling in water",
+          "code": "ABNB-AAGT"
+        },
+        {
+          "name": "No lives lost from running out of health",
+          "code": "ABDV-AAA6"
+        },
+        {
+          "name": "Regular gamma capsules don't max out at 70% [can Hulk-Out]",
+          "code": "AJ2V-AA64"
+        },
+        {
+          "name": "Start 1st life with 100% health",
+          "code": "PC4A-8AEN"
+        },
+        {
+          "name": "Start 1st life with 75% health",
+          "code": "KR4A-8AEN"
+        },
+        {
+          "name": "Start all lives but 1st with 100% health",
+          "code": "PCXA-8AE8"
+        },
+        {
+          "name": "Start all lives but 1st with 75% health",
+          "code": "KRXA-8AE8"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "AG4A-8AEY"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "AL4A-8AEY"
+        },
+        {
+          "name": "Start with 4 lives",
+          "code": "AW4A-8AEY"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "A04A-8AEY"
+        },
+        {
+          "name": "Start with 7 lives",
+          "code": "A84A-8AEY"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BG4A-8AEY"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Level Select Menu When Starting A New Game",
+          "code": "FF0826:FFFF"
+        },
+        {
+          "name": "Fake Infinite Health",
+          "code": "FF0010:0063"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FF08A4:0063"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF0889:0009"
+        }
+      ]
+    }
+  ]
+}

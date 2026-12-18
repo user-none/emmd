@@ -1,0 +1,30 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Money",
+          "code": "AV7T-EA8A"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have Tons of Money (65 000 Plus)",
+          "code": "FFCDD2:00FF\nFFCDD2:00FF"
+        },
+        {
+          "name": "Have Tons of Money (65 000 Plus)",
+          "code": "FFCDD2:00FF\nFFCDD3:00FF"
+        },
+        {
+          "name": "Infinite Money",
+          "code": "FFCDD2:07D0"
+        },
+        {
+          "name": "Max Money (16 Million Plus) (Read Note)",
+          "code": "FFCDD1:00FF\nFFCDD2:00FF\nFFCDD3:00FF"
+        }
+      ]
+    }
+  ]
+}

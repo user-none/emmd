@@ -1,0 +1,110 @@
+{
+  "title": "Onslaught",
+  "category": "Games",
+  "developer": "Nextgrand",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 47
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "GMACL",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "ACLD004"
+        },
+        {
+          "region": "eu",
+          "number": "ACLD004"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Ballistic"
+        },
+        {
+          "region": "eu",
+          "name": "Ballistic"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-06"
+        },
+        {
+          "region": "eu",
+          "date": "1991-07-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "9f19d6df",
+          "md5": "455e836ca5dd9cb782e7455e584cf65a",
+          "sha1": "dc542ddfa878f2aed3a7fcedc4b0f8d503eb5d70",
+          "sha256": "e288f1b5896a8e833272e869b91566c7ac166a43389e61a8b882282b8413253b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Onslaught (USA, Europe) (Unl)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Enter a Brave New Kingdom of Magic and Might.\n\nYour medieval homeland of Gargore has been ravaged and your family slaughtered. Now you alone must face the bloodthirsty hordes that darken the land.\n\nYour goal? Capture the gleaming Star Flag of each barbarian stronghold and annihilate their armies.\n\nOnly you can stem the black tide. Only you can stop the terrible onslaught.\n\n- Explore an enormous universe. Swamps, forests, mountains, lakes, plains - 256 exotic and varied map locations lead to countless hours of gameplay.\n- Three levels of play. Three tiers of battle. Endless challenge for all skill levels. Engage mighty legions in Field Battles and Castle Sieges, then duel powerful Temple Gods and Wizard Lords.\n- A state-of-the-art arsenal of magic. 7 deadly weapons, 6 mythic scrolls and spells, 10 powerful talismans - all at your disposal to control strength, power and death.\n- Beautifully rendered characters. Dozens of strange and deadly foes including Black Knights, Deathless Horses, Flying Wizards, Murderous Thieves and Lurking Assassins.\n- Multi-layer graphic scrolling. Background layers scroll independently of foreground objects and player animations - creating an uncanny sense of action, movement and reality.\n- Awesome music and sound effects. Features a complete musical score and amazingly-real battle sounds."
+        }
+      ]
+    }
+  ]
+}

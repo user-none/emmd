@@ -1,0 +1,190 @@
+{
+  "title": "Sunset Riders",
+  "category": "Games",
+  "developer": "Konami",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        },
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-95026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ac30c297",
+          "md5": "19cdf861c543f9c9cd9c8b6b70adeb1c",
+          "sha1": "b40ea5b00f477d7b7448447f15b4c571f5e8ff0d",
+          "sha256": "37b3254d63b73d81341069e49909fd8a020cc8fbdb936de34364e19d6722f140",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sunset Riders (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Saddle Up, Cowboy, It's The Good Versus The Bad And Ugly.\n\nDon't you love the hot odor of burnt gunpowder from a six-shooter tickling your nostril hairs? Then strap on your holster and join the posse of sharpshooters who've already ridden to riches in Sunset Riders, now for your Sega Genesis. Complete with the kind of non-stop action and knee slapping yuks as in the arcade version.\n\nYou're a brave bounty hunter pursuing outlaw scum like Simon Greedwell, Paco Loco, and Chief Scalpen. Each bad guy has a big reward on his head. And they're helped by hordes of bandits, gunslingers and horse thieves, so pack loads of lead.\n\nTrack those rotten skunks through an Indian village, on a steaming locomotive, and down the mean streets of lawless Reechforem Gulch. Occasionally, dynamite is at your disposal, as well as weapon power-ups. But cattle stampedes and sneaky traps could end your adventure in a cloud of dust. Oh, and be sure to carry ointment for your saddle sores because you'll ride horseback in a galloping bonus stage filled with handy items. Ultimately, you must make villainous Sir Richard Rose eat sagebrush. Do so and you'll have lots of money and the townsfolk kissing your boots.\n\nIf you're a yellow belly, fellow gun-for-hire Cormano can back you up. Or play the Versus mode where you can use each other for target practice. Be prepared, Sunset Riders has so much explosive action it's like getting too close to the campfire after eating a chuck wagon full of beans."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95026-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-95026-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "0ff33054",
+          "md5": "cc60b5cd7295df626d81a3ecd30c4133",
+          "sha1": "4a4f2cf397ade091e83e07bb3ffc7aa5862aeedd",
+          "sha256": "1283be0cd816324bac672e3ffc7e80c7f75973da8a08c24909fcc29e1ae01a42",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sunset Riders (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

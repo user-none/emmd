@@ -1,0 +1,42 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "9TPT-BCFW\n96PT-AAFY\nYYPT-B7P0"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Fake Infinite Time (Seconds)",
+          "code": "FF399B:003A"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFBB77:00B5"
+        },
+        {
+          "name": "P1 Infinite Health",
+          "code": "FFBEA5:00FF"
+        },
+        {
+          "name": "P1 No Health",
+          "code": "FFBEA5:0000"
+        },
+        {
+          "name": "P2 Infinite Health",
+          "code": "FFBF2F:00FF"
+        },
+        {
+          "name": "P2 No Health",
+          "code": "FFBF2F:0000"
+        },
+        {
+          "name": "Player 2 is Controlled by the CPU",
+          "code": "FFB8B9:0000"
+        }
+      ]
+    }
+  ]
+}

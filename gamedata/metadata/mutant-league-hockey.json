@@ -1,0 +1,185 @@
+{
+  "title": "Mutant League Hockey",
+  "category": "Games",
+  "developer": "New Wave Graphics",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50766-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "722501"
+        },
+        {
+          "region": "eu",
+          "number": "E275SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-05"
+        },
+        {
+          "region": "eu",
+          "date": "1994-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "3529180f",
+          "md5": "6a685a81ae70e8724c376779e3a812e4",
+          "sha1": "84e203c5226bc1913a485804e59c6418e939bd3d",
+          "sha256": "527ac0b1010ab500ee0b9dc6035b0a5c3a66fff189c4308ce1e64e18e886772a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mutant League Hockey (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Hockey with an Attitude\n\nIt's mutated mayhem on the ice in the wildest, goriest, funniest game ever.\n\nCool Mutant Features\n- 23 wild Mutant teams.\n- 23 unique arenas, each with bizarre obstacles like exploding mines and ice pits.\n- Call nasty plays like exploding pucks and rocket pucks.\n- Set the level of gory action, then watch the body parts go flying.\n- Unique rules like bribing refs, funny penalties and 2 point bonus goals.\n- Use wild weapons: axes, sledgehammers and chainsaws.\n- 2 types of nets: Standard and Battle (protected by spikes).\n- Substitute tired goalies with the \"Demon Net\".\n- Play a single game or a whole playoff series with 16 teams (try to win the ML Monster Cup).\n- Instant replay and game statistics features."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "title": "Nigel Mansell's World Championship Racing",
+  "category": "Games",
+  "developer": "Gremlin Graphics Software",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 62
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-83066-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-83066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "GameTek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "6bc57b2c",
+          "md5": "53bae19b3db06e8d1a4de105fe88cbf5",
+          "sha1": "a64b3c8e8ad221cd02d47d551f3492515658ee1d",
+          "sha256": "0f0d42eda3d9b02cab7917db584ee8030c038ae838721cbe1fe5759c60a6963e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Nigel Mansell's World Championship Racing (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Hold on to your engines and pour on the coal as you hit the track with the greatest name in World Championship racing, Nigel Mansell. You're in control. You've got the machine. But, can you handle it? Try rough weather, a mean track and competition that won't quit. Or, go for one-on-one pointers from Mansell and have the track all to yourself while you practice the moves of a master. Then, check in for the big one. And, don't forget your crash helmet."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95186-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-95186-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3fe3d63b",
+          "md5": "de95e934446f5617e09a95fc758afa50",
+          "sha1": "81b6d231998c0dd90caa9325b9cc6e50c6e622bb",
+          "sha256": "987a0e5a7691c3852eb121cc303880ec841d43668dda32b3868aec2fc2ae35ec",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Nigel Mansell's World Championship Racing (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Hit the track with the greatest name in World Championship racing, Nigel Mansell. You're in control. You've got the machine, but can you handle it?"
+        }
+      ]
+    }
+  ]
+}

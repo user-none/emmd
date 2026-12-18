@@ -1,0 +1,200 @@
+{
+  "title": "Andre Agassi Tennis",
+  "category": "Games",
+  "developer": "TecMagik",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 1.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 46
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 35
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-101016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-101016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "TecMagik"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "e755dd51",
+          "md5": "047d17cfd2c2b4528869da29a40f34af",
+          "sha1": "aadf22d36cd745fc35676c07f04df3de579c422c",
+          "sha256": "e186628dd3d8a55d8910eb75e7c31c3fd70499d11ec9256aad902f7e2fba091b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Andre Agassi Tennis (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Put 'em Away From the Baseline\n\nAndre Agassi's explosive smash is yours! Control the court with the Champion's searing baseline attacks. Trade shots with Agassi or sweat out your strategy game against 7 other players with completely unique styles. Rally Agassi's devastating drives and cool mental game for a world-class tennis tournament!\n\n- Play first-time-ever, big-bucks \"Skins\" matches. Stakes double with each cut-throat return. Savvy and killer instinct take it all in one shot.\n- Net-blasting digitized action features Agassi's stunning forehand smash, players lunging for the ball, net rushes, slices and blistering backhands.\n- Voice announcer calls every shot.\n- Play on grass, clay, hard court or the American indoor court."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-08",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "3bbf700d",
+          "md5": "cf1f25d730fc620fe8f1cd12a3b5a276",
+          "sha1": "f4a05902002273788572fcd49502db44e5dff963",
+          "sha256": "f24f0468ced46cb5257a31963cbc65a3e4e383cfae59a6a82bc6f1d74ea3ed9e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Andre Agassi Tennis (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-101016-01",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-101016-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "TecMagik"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "224256c7",
+          "md5": "0d3186e5319dc2d21b14a7a2a59581ee",
+          "sha1": "70fa6185a4ebbbc9a6b2c7428c489ba5303859b0",
+          "sha256": "f3171b9c9dea5b4a9a2bdaec1ac6e39fd71e02fa786001e7e355155b686b1760",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Andre Agassi Tennis (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Put 'em Away From the Baseline\n\nAndre Agassi's explosive forehand is yours! Be Agassi or play against Agassi. For the first time ever, win big cash with the \"skins\" match where stakes double with every return. With 4 courts, 8 exciting players each with different playing styles and an umpire who calls every shot, Andre Agassi Tennis cannot be beaten."
+        }
+      ]
+    }
+  ]
+}

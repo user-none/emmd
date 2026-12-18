@@ -1,0 +1,123 @@
+{
+  "title": "The Lost World: Jurassic Park",
+  "category": "Games",
+  "developer": "Appaloosa Interactive",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1846-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1846"
+        },
+        {
+          "region": "eu",
+          "number": "MK-1846-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-09-16"
+        },
+        {
+          "region": "eu",
+          "date": "1997-10-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "140a284c",
+          "md5": "faa6c4be300016843000cbbed8e94553",
+          "sha1": "25a93bbcfbbe286a36f0b973adf86b0f0f3cfa3f",
+          "sha256": "9dc5c6de99895018c102b558d9a8b0d24e6ce22df2da8e8f0e4bb96e7210bd6f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lost World, The - Jurassic Park (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Something has survived!\n\nThe blockbuster license returns with a vengeance as gamers assume the role of a bounty hunter on an elaborate hunt for the prized dinosaur!\n\n- Explore Isla Sorna alone or bring a friend for explosive 2 player co-operative action!\n- Faceoff against 6 deadly dinosaur species including Velociraptors, Troodons, Dilophosaurs and more!\n- But beware! Hungry dinosaurs aren't the only threat you'll face - between dodging dinos you will also have to fight off heavily armed bandits that have invaded the island!\n- Commandeer awesome vehicles like the offroad cruiser, the hovercraft and more!\n- Massive 32 meg dinosaur action!"
+        }
+      ]
+    }
+  ]
+}

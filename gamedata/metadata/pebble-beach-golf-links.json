@@ -1,0 +1,320 @@
+{
+  "title": "Pebble Beach Golf Links",
+  "category": "Games",
+  "developer": "T&E Soft",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 50
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1231-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1231-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "6cfc7297",
+          "md5": "33ba556c98d908da0481c0a18cd4f7df",
+          "sha1": "53e8e8f11fb9950732409b770b7d9c8dabe85a19",
+          "sha256": "dcbd2407aef78b37145e32e3f37ee9564ba8815794e59e007ea461e40d0b1a7b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pebble Beach Golf Links (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1231-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1231"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "95823c43",
+          "md5": "5d00e3e55b83ad10d4021c75b0030c88",
+          "sha1": "c9971710651056b8211b9bbd68eb5d1569e39e1f",
+          "sha256": "d9a5a1c745515265abc4d8ba6d87da6e567336f0aef56076daa5403747de3f9c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pebble Beach Golf Links (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Challenge the World Famous Pebble Beach Golf Links\n\n18 of the Most Dramatic and Toughest Holes in Golf. Tee it up at the #1 Rated Public Course in America and site of the 1992 U.S. Open.\n\n5 Exciting Golfing Options\n- Practice\n- Stroke Play\n- Skins Game\n- Match Play\n- Tournament Play vs. 48 Top Golfers\n\nBattery Backup Saves Golf Stats\n- Tournament Scores, Longest Drives, Fairways Hit, Greens Hit in Regulation, Putts Per Round, and much more!\n\nIn-Depth Golf Features:\n- Caddie Advice\n- Complete Shot Control - Hit it high or low, draw or fade.\n- Instant Replays\n- Leaderboard\n- Hole Fly-bys"
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "revision": "Rev A",
+      "id": "MK-1231-01",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d124ce9c",
+          "md5": "6e0a90f45aa7c14662f2a8ee4ba55cdc",
+          "sha1": "961d8837ffcd05d5cd43326e2a652c1f6d8ab3ad",
+          "sha256": "46b38f67c6fc19de3684b3c7670117c33b5f3de1fa1ca4b33403e5bd254fe68c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pebble Beach Golf Links (USA) (Rev A) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-5525-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ペブルビーチの波濤"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "New 3D Golf Simulation: Pebble Beach no Hatou"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5525"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-10-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 1572864,
+          "crc32": "96ed2e5d",
+          "md5": "14b6024eaa8cc09dd909ae6a957eedac",
+          "sha1": "dee8430f4f15b4d04e1e3c0cc9d7d7f55ca1ad7b",
+          "sha256": "508391f365b3db49ee4fff99b4dc102c0de7f556b382f1ee2f6626236ae55a3b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "New 3D Golf Simulation - Pebble Beach no Hatou (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "全米オープンの開催地としても有名な、アメリカ西海岸、[ペブルビーチ]を徹底シミュレート。ゴルフゲームの頂点を極めて、ついに登場。\n\nアメリカ西海岸、サンフランシスコから南へ200キロ。カーメル湾を望むモントレー半島に、偉大なるリンクス、ペブルビーチ・ゴルフリンクスはある。誰でもが気軽にプレイできるパブリックコースでありながら、あの「全米オープン」や、\"ザ・クロスビー\"の愛称で親しまれている「ペブルビーチ・ナショナル・プロ・アマ」が開催される本格派コースとして、その知名度は高い。この「ペブルビーチ」を、正式契約を締結し入手した詳細設計図と綿密な現地調査、そして高速3Dプロセッサー[ポリシス]によって忠実にシミュレートしたのがNEW 3D GOLF SIMULATION「ペブルビーチの波濤」です。あたかもペブルビーチでラウンドしているかのような臨場感と3Dゴルフの醍醐味をお楽しみください。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Pebble Beach Golf Links\n\nA thorough simulation of Pebble Beach on the American West Coast, famous as a venue of the U.S. Open. Reaching the pinnacle of golf games, it has finally arrived.\n\nOn the American West Coast, 200 kilometers south of San Francisco, on the Monterey Peninsula overlooking Carmel Bay, lies the great links of Pebble Beach Golf Links. Although it is a public course anyone can play casually, it is renowned as a championship course that hosts the U.S. Open and the \"Pebble Beach National Pro-Am\", affectionately known as \"The Crosby\". New 3D Golf Simulation \"Pebble Beach no Hatou\" faithfully simulates this \"Pebble Beach\" using detailed blueprints obtained under an official contract, careful on-site surveys, and the high-speed 3D processor \"Polysys\". Please enjoy the sense of presence, as if you were playing a round at Pebble Beach, and the true pleasure of 3D golf.\n\nPEBBLE BEACH GOLF LINKS"
+        }
+      ]
+    }
+  ]
+}

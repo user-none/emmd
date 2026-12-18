@@ -1,0 +1,109 @@
+{
+  "title": "Coach K College Basketball",
+  "category": "Games",
+  "developer": "Hitmen Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "752101"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "67c309c6",
+          "md5": "ac51f4585a42cba91d04f667dd1fd60a",
+          "sha1": "8ff5d7a7fcc47f030a3ea69f4534d9c892f58ce2",
+          "sha256": "1b018402f863f18b85a9da73917adfbd9be4b61165b962c82878671a5e6794ae",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Coach K College Basketball (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Hoops Hysteria!\n\nNational Championship Final... down by 2 points, 10 seconds left, the crowd is going crazy... do you penetrate the zone for the power 2 or shoot the 3 for the National title?\n\n32 Top Division I-A Teams for 1994-95\n\nWho's the Greatest of All-Time?\n- UCLA '67\n- UCLA '72\n- NC State '74\n- Indiana '76\n- Michigan State '79\n- Louisville '86\n- UNLV '90\n- Duke '92\n\nAll New Gameplay\n\nStrategy\n- Real collegiate strategy including zone defenses\n- Animated play diagrams\n- Over 50 offensive plays & 14 defensive sets\n- On-the-fly play calling\n- \"Coach K Report\" scouts each team\n- Detailed halftime & game summary\n\nAction\n- All new animations\n- Shatter the backboard with monster dunks!\n- Passing on the run and turbo features let you fast break\n- Dunks, alley oops, blocked dunks and mid-air passes\n- College crowd chants, antics and cheerleaders!\n\nDepth\n- Team, player and user stats are saved all season long - 16 megs plus battery\n- Play in full season, exhibition or tournament mode\n- 32 game season play\n- Customize tournaments - select 4, 8, 16, or 32 teams\n- 4 player action with 4 Way Play adapter\n- Weekly Top 25 poll"
+        }
+      ]
+    }
+  ]
+}

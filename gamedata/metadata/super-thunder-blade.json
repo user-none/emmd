@@ -1,0 +1,173 @@
+{
+  "title": "Super Thunder Blade",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.0673
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004003-01",
+      "regions": [
+        "jp",
+        "us",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーパーサンダーブレード"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4003"
+        },
+        {
+          "region": "us",
+          "number": "1101"
+        },
+        {
+          "region": "eu",
+          "number": "1101"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1989-09-01"
+        },
+        {
+          "region": "jp",
+          "date": "1988-10-29"
+        },
+        {
+          "region": "eu",
+          "date": "1990-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "b13087ee",
+          "md5": "04da37f2a95340243bff72c82d4c7b73",
+          "sha1": "21810b4a309a5b9a70965dd440e9aeed0b6ca4c5",
+          "sha256": "a57fd2b6a054045bef304a8ae71b5ecf043bdb95934d28c6c7ffc89768b79c36",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Thunder Blade (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "バルカンの白い帯が、敵を切り裂く。青いボディーが、砲弾の中に舞う。銀色のローターが、突風に震える。紅蓮の炎が敵を包むとき、青きワルキューレは天を駆ける。スーパーサンダーブレード！飛べ、戦いの空へ！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The white band of the Vulcan cannon slices through the enemy. The blue body dances amid the shellfire. The silver rotor trembles in the gusting wind. When crimson flames engulf the enemy, the blue Valkyrie races across the heavens. Super Thunder Blade! Fly into the skies of battle!!"
+        }
+      ]
+    },
+    {
+      "label": "Launch Cart",
+      "content": "final",
+      "distribution": "bundle",
+      "id": "00004003-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーパーサンダーブレード"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4003"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "8bd77836",
+          "md5": "15268ba530efea609e201df49e9514e2",
+          "sha1": "f40bef7a5a2e414d87335e3e56a2c34fb4f83fca",
+          "sha256": "c5d33c2ee57ce6b47d6f0b7060ddf1d2a4613d6a1949e86277d017046eec39f6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Thunder Blade (Japan) (En) (Launch Cart)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

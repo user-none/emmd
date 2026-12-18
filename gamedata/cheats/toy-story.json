@@ -1,0 +1,187 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "8e89a9f3"
+      ],
+      "game_genie": [
+        {
+          "name": "Enables level skip",
+          "code": "E4TA-CA9T"
+        },
+        {
+          "name": "Hit enemies from anywhere",
+          "code": "F2ZA-AA8E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AAYA-AA8Y"
+        },
+        {
+          "name": "Invulnerability",
+          "code": "G2YA-AA7G"
+        },
+        {
+          "name": "Jump higher (moon jump)",
+          "code": "AART-AAN8"
+        },
+        {
+          "name": "Jump much higher (moon jump)",
+          "code": "AART-BAE8"
+        },
+        {
+          "name": "Skip Levels In the Pause Press A",
+          "code": "REWA-A6WR"
+        },
+        {
+          "name": "Take hats and stars that add life anywhere",
+          "code": "REZT-A6W8\nBJZT-AA5W"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RYYA-A60E"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Infinite battery charge in the Buzz Clip driving level",
+          "code": "ALCA-CA70"
+        },
+        {
+          "name": "Infinite battery charge in the Day-toy-na driving level",
+          "code": "AXPT-RA2R"
+        },
+        {
+          "name": "Infinite battery charge in the Light My Fire driving level",
+          "code": "AKJT-CA38"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "BJDA-AA7A"
+        },
+        {
+          "name": "Options screen music / sound effects / DAC/PCM samples modifier",
+          "code": "AHPT-CAEN"
+        },
+        {
+          "name": "Options screen music / sound effects / DAC/PCM samples modifier",
+          "code": "AHRA-DA96"
+        },
+        {
+          "name": "Play unused song at options screen",
+          "code": "BXPT-CAEN"
+        },
+        {
+          "name": "Play unused song at options screen",
+          "code": "BXRA-DA96"
+        },
+        {
+          "name": "Select 6th additional life hat at options menu",
+          "code": "A50T-CNA2"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Hats (Lives)",
+          "code": "FF04A1:0009"
+        },
+        {
+          "name": "Infinite Yellow Stars (Hits)",
+          "code": "FF04A4:0020"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "829fe313"
+      ],
+      "game_genie": [
+        {
+          "name": "Start on level 10",
+          "code": "BEBT-AAGJ"
+        },
+        {
+          "name": "Start on level 11",
+          "code": "BJBT-AAGJ"
+        },
+        {
+          "name": "Start on level 12",
+          "code": "BNBT-AAGJ"
+        },
+        {
+          "name": "Start on level 13",
+          "code": "BTBT-AAGJ"
+        },
+        {
+          "name": "Start on level 14",
+          "code": "BYBT-AAGJ"
+        },
+        {
+          "name": "Start on level 15",
+          "code": "B2BT-AAGJ"
+        },
+        {
+          "name": "Start on level 16",
+          "code": "B6BT-AAGJ"
+        },
+        {
+          "name": "Start on level 17",
+          "code": "CABT-AAGJ"
+        },
+        {
+          "name": "Start on level 18",
+          "code": "CEBT-AAGJ"
+        },
+        {
+          "name": "Start on level 2",
+          "code": "AEBT-AAGJ"
+        },
+        {
+          "name": "Start on level 3",
+          "code": "AJBT-AAGJ"
+        },
+        {
+          "name": "Start on level 4",
+          "code": "ANBT-AAGJ"
+        },
+        {
+          "name": "Start on level 5",
+          "code": "ATBT-AAGJ"
+        },
+        {
+          "name": "Start on level 6",
+          "code": "AYBT-AAGJ"
+        },
+        {
+          "name": "Start on level 7",
+          "code": "A2BT-AAGJ"
+        },
+        {
+          "name": "Start on level 8",
+          "code": "A6BT-AAGJ"
+        },
+        {
+          "name": "Start on level 9",
+          "code": "BABT-AAGJ"
+        },
+        {
+          "name": "Start With 5 Lives",
+          "code": "ANBT-AAER\nGTDA-AA88"
+        },
+        {
+          "name": "Start With 7 Lives",
+          "code": "AYBT-AAER\nGTDA-AA88"
+        },
+        {
+          "name": "Start With 9 Lives",
+          "code": "A6BT-AAER\nGTDA-AA88"
+        }
+      ]
+    }
+  ]
+}

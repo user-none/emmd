@@ -1,0 +1,109 @@
+{
+  "title": "Shougi no Hoshi",
+  "category": "Games",
+  "developer": "Home Data",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5254
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-67013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "将棋の星"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-67013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Home Data"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-10-31"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "4148f816",
+          "md5": "f523b8886dc72ea54f639baa25423bd6",
+          "sha1": "097fc6e7b7d9152f538d973a1837c09b711bf9d2",
+          "sha256": "5a25484c620bf9317f2ffea58340df78c1d03d921ef0a0bfac9674c8760cc4fb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shougi no Hoshi (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "棋力充実！熱血将棋新登場！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Full of shogi strength! A hot-blooded new shogi game arrives!!"
+        }
+      ]
+    }
+  ]
+}

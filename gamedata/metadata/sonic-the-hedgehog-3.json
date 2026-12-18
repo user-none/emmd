@@ -1,0 +1,443 @@
+{
+  "title": "Sonic The Hedgehog 3",
+  "category": "Games",
+  "developer": "Sonic Team",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 10
+        },
+        {
+          "score": 10
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 93
+        },
+        {
+          "score": 92
+        },
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1079-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Sonic 3"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1079"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-02-24"
+        }
+      ],
+      "barcodes": [
+        "4 974365 610791"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "6a632503",
+          "md5": "ab74fc7f42ce9b4a8f760d12cae69a2a",
+          "sha1": "2ff45bb056ede0f745e52f8d02c54b4ca724ca4c",
+          "sha256": "9a2a9a93cdb906628a9dafe6e0e16b2f5505498be12de46b43e69a60d291fc69",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic 3 (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1079-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ソニック・ザ・ヘッジホッグ 3"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5531"
+        },
+        {
+          "region": "kr",
+          "number": "GM93050JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-05-27"
+        }
+      ],
+      "barcodes": [
+        "4 974365 555313"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f4951d1f",
+          "md5": "eaa77c15fbb36099ee6e6d6015ded368",
+          "sha1": "7b98b21b7274233e962132bc22a7ccdf548c0ddb",
+          "sha256": "f3314b3603fa717cbfecacab3e4b39e03a130d61d058d53fa0acceed17b07012",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 3 (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1079-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1079"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-02-02"
+        }
+      ],
+      "barcodes": [
+        "0 10086 01079 4"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9bc192ce",
+          "md5": "d724ea4dd417fe330c9dcfd955c596b2",
+          "sha1": "75e9c4705259d84112b3e697a6c00a0813d47d71",
+          "sha256": "d6404843c5ba32486f4c8c744acb7e1932069376960d886b1de37969787d3f9c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 3 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "New Attitude! New Enemies!\n\nSwing from vines, launch new attacks, survive deadly traps and summon Tails to airlift Sonic out of danger. Discover hidden rooms and passageways in the mega-sized Zones. Transform into Super Sonic and experience the ultimate in speed and ultra-sonic power. Save your progress using the new Game Save Feature."
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "MK-1079-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ebc0af69",
+          "md5": "d912b4042e29b96fe62ffb08a2fe1174",
+          "sha1": "a4eeec3b3ff2563c03a0036acb9f89815238fd28",
+          "sha256": "426b1d52bd0637d61480dc5cbc7362e1a4e401472e83fbfabe38d8f38d20a708",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 3 (USA) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sonic Classic Collection",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "MK-1079-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "fc0429dd",
+          "md5": "3af1c74639a2586e103caf3a1dcb1f36",
+          "sha1": "7ceb83de0871962fa3cd8fdc0ba8b5dec9a32ca9",
+          "sha256": "471f125ffb940c029100ae8ea0cd80066142e51823dbe7137ceac4647d6f5ed7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 3 (USA) (Sonic Classic Collection)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00001079-00",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-11-03",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e4a16a49",
+          "md5": "05ae03e1049dcfe417d38b031dc696fb",
+          "sha1": "fc87a7b411302a576028b7ccd5911b1f266b59b3",
+          "sha256": "ace6af3187c1c2da4e71a1c24fb81f2529cb25057f093f5cb5389842a90d4abf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 3 (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Proto 1",
+      "content": "proto",
+      "id": "MK-1079-00",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-04-08",
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "59d23df5",
+          "md5": "332e7f919b3f49c05b0a977b25af6c26",
+          "sha1": "5f96ddccff1e95d82201687b939973c642a05394",
+          "sha256": "3d385524cab9379ed62585a98944bdea57681ba783ce57b196b5df363820e042",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 3 Limited Edition (Japan) (En) (Proto 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Proto 2",
+      "content": "proto",
+      "id": "MK-1079-00",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-05-17",
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "766c4b81",
+          "md5": "07b35dcc19166dad91e9487031bfac88",
+          "sha1": "d6012af0f7856476892982e50b3d512d606dcb96",
+          "sha256": "ce7b4d8807512aab4b9aa771654c66a019d1f17b0c9dc96a5ee7ca7fba0c2019",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 3 Limited Edition (Japan) (En) (Proto 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

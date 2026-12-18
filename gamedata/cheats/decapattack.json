@@ -1,0 +1,163 @@
+{
+  "master_codes": [
+    {
+      "code": "AJBT-AA3G"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Allows Chuck To Walk On Lava",
+          "code": "AL2T-EA5G"
+        },
+        {
+          "name": "Almost invincible",
+          "code": "R17T-E60G"
+        },
+        {
+          "name": "Bridge segments don't fall",
+          "code": "AL2T-EA5W"
+        },
+        {
+          "name": "Chuck Is Immune To Enemy Attack",
+          "code": "AM0A-EA68"
+        },
+        {
+          "name": "Enabled Round Select",
+          "code": "RHZA-E6Y8"
+        },
+        {
+          "name": "Enabled Round Select OFF/ON In Options",
+          "code": "RE8A-G6XR\nAJ6T-GA6W\nAXZA-EAE8"
+        },
+        {
+          "name": "Infinite Chucks",
+          "code": "RHZT-E6YJ"
+        },
+        {
+          "name": "Infinite everything",
+          "code": "CX8A-EA5N"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AM8A-EA5N"
+        },
+        {
+          "name": "Invincibility",
+          "code": "GXEA-EN78"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1EA-E618\nR1ET-E6XE"
+        },
+        {
+          "name": "Jump higher",
+          "code": "AC7A-FZ4A"
+        },
+        {
+          "name": "Jump much higher",
+          "code": "AC7A-FV4A"
+        },
+        {
+          "name": "Pause the game to get 20 seconds of invincibility",
+          "code": "96AA-JGG6\n3JAA-JBHA"
+        },
+        {
+          "name": "Pause the game to refill your health. See notes.",
+          "code": "HAAA-KE10\nN6AA-JF12"
+        },
+        {
+          "name": "Removes All Enemies From The Game",
+          "code": "AX0A-EA32"
+        },
+        {
+          "name": "Slow moon descent",
+          "code": "AC7A-EAFT"
+        },
+        {
+          "name": "Start with 1 of everything",
+          "code": "GH7A-FAN2"
+        },
+        {
+          "name": "Start with 4 of everything",
+          "code": "GX7A-FAN2"
+        },
+        {
+          "name": "Start with 6 lives",
+          "code": "G57A-FAPA"
+        },
+        {
+          "name": "Start with 6 of everything",
+          "code": "G57A-FAN2"
+        },
+        {
+          "name": "Use To Skip Through Levels",
+          "code": "AMZT-EA5C"
+        },
+        {
+          "name": "Walk thru walls",
+          "code": "R02A-E6X4"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enabled Round Select",
+          "code": "FFC377:0001"
+        },
+        {
+          "name": "Enabled Round Select OFF/ON In Options",
+          "code": "FFC375:0002"
+        },
+        {
+          "name": "Have Chalet? Item",
+          "code": "FFC277:0031"
+        },
+        {
+          "name": "Infinite B-Coins",
+          "code": "FFC27C:3939"
+        },
+        {
+          "name": "Infinite Blue Marbles",
+          "code": "FFC270:3939"
+        },
+        {
+          "name": "Infinite Green Marbles",
+          "code": "FFC274:3939"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFC267:0004"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFC27E:3939"
+        },
+        {
+          "name": "Infinite M Bottle",
+          "code": "FFC278:3939"
+        },
+        {
+          "name": "Infinite Red Marbles",
+          "code": "FFC26E:3939"
+        },
+        {
+          "name": "Infinite S Bottle",
+          "code": "FFC27A:3939"
+        },
+        {
+          "name": "Infinite Time (Item Usage)",
+          "code": "FFC264:1212"
+        },
+        {
+          "name": "Infinite Yellow Marbles",
+          "code": "FFC272:3939"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF80CD:0010"
+        }
+      ]
+    }
+  ]
+}

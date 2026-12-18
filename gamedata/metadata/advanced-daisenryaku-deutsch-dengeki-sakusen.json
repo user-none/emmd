@@ -1,0 +1,140 @@
+{
+  "title": "Advanced Daisenryaku: Deutsch Dengeki Sakusen",
+  "category": "Games",
+  "developer": "Sega R&D 9",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 4,
+  "peripherals": [
+    "Mega Modem"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.8896
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00005505-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アドバンスド大戦略 ドイツ電撃作戦"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5505"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-06-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e0d5e18a",
+          "md5": "d1c8b8474a9c47c5a2457b9549dee728",
+          "sha1": "842430c0465d810576e75851023929fec873580d",
+          "sha256": "47360b90ee077c2df7bb8f8bb6f46bbea25d7e5b1fd975cdf507c1048d80b062",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Advanced Daisenryaku - Deutsch Dengeki Sakusen (Japan) (Rev A)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "1939年9月1日　0445時\n\nドイツはポーランドに侵攻を開始した。\n\nここに史上最大の、戦略が始まる…。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "September 1, 1939, 0445 hours\n\nGermany began its invasion of Poland.\n\nHere begins the greatest strategy in history..."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1991-03-07",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "6ce17e36",
+          "md5": "f497a6eb25c8bb08a12b85721b997b03",
+          "sha1": "423fdfb037c4a3e6cb97e49bc1cce6f08bd77475",
+          "sha256": "b65fc7d78b78240772670427e4169b6ea2eb3cb2fe5439d52405b392ce68ca1e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Advanced Daisenryaku - Deutsch Dengeki Sakusen (Japan) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

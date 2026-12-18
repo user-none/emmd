@@ -1,0 +1,96 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-49093-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Enemies And Bosses",
+          "code": "ALTA-AA44"
+        },
+        {
+          "name": "Infinite All Drug",
+          "code": "ATNA-AA6R"
+        },
+        {
+          "name": "Infinite Gold",
+          "code": "AK3T-AA72"
+        },
+        {
+          "name": "Infinite Hp",
+          "code": "ALST-AA3Y"
+        },
+        {
+          "name": "Infinite Mp",
+          "code": "AWVT-AA5J\nAWWT-AA4R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0SA-A6VL"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-49186-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Enemies And Bosses",
+          "code": "ALYT-AA6E"
+        },
+        {
+          "name": "Infinite All Tonic",
+          "code": "ATNT-AA3W"
+        },
+        {
+          "name": "Infinite Gold",
+          "code": "AK4A-AA3R"
+        },
+        {
+          "name": "Infinite Hp",
+          "code": "ALYA-AA42"
+        },
+        {
+          "name": "Infinite Mp",
+          "code": "AW0A-AA94\nAW1A-AA9A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0XT-A6TJ"
+        },
+        {
+          "name": "Money Never Decrese",
+          "code": "AV4A-AA3G"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Sadler 999 HP",
+          "code": "FFF226:03E7\nFFF228:03E7"
+        },
+        {
+          "name": "Sadler 999 MP",
+          "code": "FFF22A:03E7\nFFF22C:03E7"
+        },
+        {
+          "name": "Sadler Max AC",
+          "code": "FFF236:03E6"
+        },
+        {
+          "name": "Sadler Max AP",
+          "code": "FFF22E:03E5"
+        },
+        {
+          "name": "Sadler Max Exp",
+          "code": "FFF222:FFFF"
+        },
+        {
+          "name": "Sadler Max Gold",
+          "code": "FFF23E:270F"
+        }
+      ]
+    }
+  ]
+}

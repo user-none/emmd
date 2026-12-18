@@ -1,0 +1,281 @@
+{
+  "title": "Desert Strike: Return to the Gulf",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9843
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50326-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "702201"
+        },
+        {
+          "region": "eu",
+          "number": "E224SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-03"
+        },
+        {
+          "region": "eu",
+          "date": "1992-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "67a9860b",
+          "md5": "6f37f036c8de2bf78d11079cd2424370",
+          "sha1": "d7e7d8c358eb845b84fb08f904cc0b95d0a4053d",
+          "sha256": "deae2e33345244707c62dbc8ed1b087899463e67e217843a4b6c8b4d9c8b47c4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Desert Strike - Return to the Gulf (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Scuds Are Back!!!\n\nWith a fiery blast from your Hellfire missiles you must annihilate a ruthless tyrant's military arsenal. Smoke his private yacht and tear into his air force as you challenge the Madman's forces in a series of surgical strikes. Rip through 27 fiery missions. Force is highly recommended."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106093-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "デザートストライク湾岸作戦"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Desert Strike: Wangan Sakusen"
+        },
+        {
+          "region": "kr",
+          "language": "ja-Latn",
+          "title": "Desert Strike: Wangan Sakusen"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20010"
+        },
+        {
+          "region": "kr",
+          "number": "GM8083JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        },
+        {
+          "region": "kr",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-04-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "1e740145",
+          "md5": "414a548a2ab68a8e4840359c08b24ab9",
+          "sha1": "9e01c6c45670e2950242facfba6c5b79052550ed",
+          "sha256": "408412a4eb180554dd6f90e30ef2d3cd3be00acb1d01b5448362eb10e18bbf2b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Desert Strike - Wangan Sakusen (Japan, Korea) (Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "アメリカ生まれの戦闘シミュレーションゲームの傑作。ついに、日本でも登場。\n\n突如中東に現れたテロリスト。このテロリストは核兵器と同じ威力を持つ化学兵器を楯に世界を征服しようとしていた。世界は恐怖の渦に巻き込まれた。アメリカ大統領はついに、最悪の事態にしか表舞台に登場しない特殊ヘリ部隊のメンバーに出動を命じる。実行しなければならない任務は4つ。失敗は許されない。\n\nシューティングにシミュレーション的要素を取り入れたまったく新しいタイプのゲーム。状況を的確に判断して迅速に行動に移すことが大切。全方向スクロール画面が臨場感を高めてくれる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A masterpiece of American-born combat simulation games. At last, it arrives in Japan too.\n\nTerrorists have suddenly appeared in the Middle East. Using chemical weapons as powerful as nuclear arms as a shield, these terrorists were attempting to conquer the world. The world was swept into a whirlpool of terror. At last, the President of the United States orders into action the members of a special helicopter unit that only takes the stage in the worst of situations. There are four missions that must be carried out. Failure is not an option.\n\nAn entirely new type of game that brings simulation elements into a shooter. Judging the situation accurately and acting swiftly is vital. The all-direction scrolling screen heightens the sense of being there."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "master_codes": [
+    {
+      "code": "R0AV-861N",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Cannot Be Tackled",
+          "code": "HCAA-8TB6\nAWAA-8VB8\n4WAA-91WA\nALAA-8N4C"
+        },
+        {
+          "name": "Enabled Built Date",
+          "code": "RH4T-86Z2"
+        },
+        {
+          "name": "Infinite play clock time (two player mode only)",
+          "code": "ACZA-8AFA"
+        },
+        {
+          "name": "Infinite timeouts",
+          "code": "RHGA-66ZE\nRHGA-66ZG"
+        },
+        {
+          "name": "Safties are worth 0 points",
+          "code": "GD0A-7AXG"
+        },
+        {
+          "name": "Safties are worth 1 point",
+          "code": "GD0A-7EXG"
+        },
+        {
+          "name": "Safties are worth 3 points",
+          "code": "GD0A-7NXG"
+        },
+        {
+          "name": "Safties are worth 4 points",
+          "code": "GD0A-7TXG"
+        },
+        {
+          "name": "Safties are worth 5 points",
+          "code": "GD0A-7YXG"
+        },
+        {
+          "name": "Safties are worth 6 points",
+          "code": "GD0A-72XG"
+        },
+        {
+          "name": "Safties are worth 7 points",
+          "code": "GD0A-76XG"
+        },
+        {
+          "name": "Start with 25 seconds on play clock",
+          "code": "ECNT-8AAG"
+        },
+        {
+          "name": "Start with 35 seconds on play clock",
+          "code": "CCNT-8AA0"
+        },
+        {
+          "name": "Team one starts with 0 time outs",
+          "code": "ACRA-6AGR"
+        },
+        {
+          "name": "Team one starts with 1 time out",
+          "code": "AGRA-6AGR"
+        },
+        {
+          "name": "Team one starts with 5 time outs",
+          "code": "A0RA-6AGR"
+        },
+        {
+          "name": "Team one starts with 9 time outs",
+          "code": "BGRA-6AGR"
+        },
+        {
+          "name": "Team two starts with 0 time outs",
+          "code": "ACRA-6AGY"
+        },
+        {
+          "name": "Team two starts with 1 time out",
+          "code": "AGRA-6AGY"
+        },
+        {
+          "name": "Team two starts with 5 time outs",
+          "code": "A0RA-6AGY"
+        },
+        {
+          "name": "Team two starts with 9 time outs",
+          "code": "BGRA-6AGY"
+        },
+        {
+          "name": "Touchdowns are worth 0 points",
+          "code": "GD0A-7ATR"
+        },
+        {
+          "name": "Touchdowns are worth 1 point",
+          "code": "GD0A-7ETR"
+        },
+        {
+          "name": "Touchdowns are worth 2 points",
+          "code": "GD0A-7JTR"
+        },
+        {
+          "name": "Touchdowns are worth 3 points",
+          "code": "GD0A-7NTR"
+        },
+        {
+          "name": "Touchdowns are worth 4 points",
+          "code": "GD0A-7TTR"
+        },
+        {
+          "name": "Touchdowns are worth 5 points",
+          "code": "GD0A-7YTR"
+        },
+        {
+          "name": "Touchdowns are worth 7 points",
+          "code": "GD0A-76TR"
+        }
+      ]
+    }
+  ]
+}

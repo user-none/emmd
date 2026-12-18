@@ -1,0 +1,245 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-081026-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite cherry bombs after you buy one",
+          "code": "AAXA-BJ5L"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "D2RT-AA6N"
+        },
+        {
+          "name": "Infinite Jump",
+          "code": "AJTT-AA7E"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "A2RT-AA6N"
+        },
+        {
+          "name": "Infinite rockets after you buy one",
+          "code": "AAXA-BJ6J"
+        },
+        {
+          "name": "Infinite spray paint once you get it",
+          "code": "FJ0A-AA2G"
+        },
+        {
+          "name": "Invincible against hits and time [not against falling in quicksand or pits]",
+          "code": "AJRT-AA4N"
+        },
+        {
+          "name": "Invulnerability (Walk Thru Enemies)",
+          "code": "DBSA-EN5Y"
+        },
+        {
+          "name": "Need 1 goal [level 1]",
+          "code": "AH0A-CAGE"
+        },
+        {
+          "name": "Need 1 goal [level 3]",
+          "code": "AERT-EACG"
+        },
+        {
+          "name": "Need 1 goal [level 4]",
+          "code": "AE4A-EAD0"
+        },
+        {
+          "name": "Need 1 goals [level 2]",
+          "code": "AECT-EAA6"
+        },
+        {
+          "name": "Need 10 goals [level 1]",
+          "code": "CD0A-CAGE"
+        },
+        {
+          "name": "Need 10 goals [level 2]",
+          "code": "CACT-EAA6"
+        },
+        {
+          "name": "Need 15 goals [level 1]",
+          "code": "C10A-CAGE"
+        },
+        {
+          "name": "Need 15 goals [level 2]",
+          "code": "CYCT-EAA6"
+        },
+        {
+          "name": "Need 15 goals [level 3]",
+          "code": "CYRT-EACG"
+        },
+        {
+          "name": "Need 2 goals [level 4]",
+          "code": "AJ4A-EAD0"
+        },
+        {
+          "name": "Need 20 goals [level 1]",
+          "code": "ED0A-CAGE"
+        },
+        {
+          "name": "Need 20 goals [level 2]",
+          "code": "EACT-EAA6"
+        },
+        {
+          "name": "Need 20 goals [level 3]",
+          "code": "EART-EACG"
+        },
+        {
+          "name": "Need 3 goals [level 4]",
+          "code": "AN4A-EAD0"
+        },
+        {
+          "name": "Need 30 goals [level 3]",
+          "code": "GART-EACG"
+        },
+        {
+          "name": "Need 4 goals [level 4]",
+          "code": "AT4A-EAD0"
+        },
+        {
+          "name": "Need 5 goals [level 1]",
+          "code": "A10A-CAGE"
+        },
+        {
+          "name": "Need 5 goals [level 2]",
+          "code": "AYCT-EAA6"
+        },
+        {
+          "name": "Need 5 goals [level 3]",
+          "code": "AYRT-EACG"
+        },
+        {
+          "name": "Need 5 goals [level 4]",
+          "code": "AY4A-EAD0"
+        },
+        {
+          "name": "Need 8 goals [level 3]",
+          "code": "FART-EACG"
+        },
+        {
+          "name": "Start on level 2",
+          "code": "AJBT-AADW"
+        },
+        {
+          "name": "Start on level 3",
+          "code": "ANBT-AADW"
+        },
+        {
+          "name": "Start on level 4",
+          "code": "ATBT-AADW"
+        },
+        {
+          "name": "Start on level 5",
+          "code": "AYBT-AADW"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "AEBT-AADG"
+        },
+        {
+          "name": "Start with 4 lives",
+          "code": "ATBT-AADG"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "AYBT-AADG"
+        },
+        {
+          "name": "Start with 6 lives",
+          "code": "A2BT-AADG"
+        },
+        {
+          "name": "Start with 7 lives",
+          "code": "A6BT-AADG"
+        },
+        {
+          "name": "Start with 8 lives",
+          "code": "BABT-AADG"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BEBT-AADG"
+        },
+        {
+          "name": "Stop timer on door puzzle [level 3]",
+          "code": "E3AT-AA68"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RYHA-A6Y8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "All Goals Complete (On Emulator)",
+          "code": "FF01C4:0000"
+        },
+        {
+          "name": "All Goals Done",
+          "code": "FF01C6:0000"
+        },
+        {
+          "name": "Bart Glides Instead of Walks",
+          "code": "FF0209:0008"
+        },
+        {
+          "name": "Cannot Be Touched",
+          "code": "FF0228:0001\nFF0228:0001"
+        },
+        {
+          "name": "Cannot Be Touched",
+          "code": "FF0229:0001\nFF0228:0001"
+        },
+        {
+          "name": "Float",
+          "code": "FF01FF:006E"
+        },
+        {
+          "name": "Infinite Coins",
+          "code": "FF01A3:0063"
+        },
+        {
+          "name": "Infinite Hits",
+          "code": "FF01B5:0003"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF01B4:0009"
+        },
+        {
+          "name": "Infinite Spraypaint",
+          "code": "FF02C7:00FF"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF01C3:0099"
+        },
+        {
+          "name": "Level Select - Level 1",
+          "code": "FF01B7:01"
+        },
+        {
+          "name": "Level Select - Level 2",
+          "code": "FF01B7:02"
+        },
+        {
+          "name": "Level Select - Level 3",
+          "code": "FF01B7:03"
+        },
+        {
+          "name": "Level Select - Level 4",
+          "code": "FF01B7:04"
+        },
+        {
+          "name": "Level Select - Level 5",
+          "code": "FF01B7:05"
+        }
+      ]
+    }
+  ]
+}

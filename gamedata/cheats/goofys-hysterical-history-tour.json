@@ -1,0 +1,59 @@
+{
+  "master_codes": [
+    {
+      "code": "AKDA-RA3N"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Bosses",
+          "code": "ATEA-WA9J"
+        },
+        {
+          "name": "1 Hit Kill Enemies",
+          "code": "AK7T-TA58"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AXZT-0A44"
+        },
+        {
+          "name": "Infinite Controllable Jump + Jump In Mid Air 2 in 1",
+          "code": "AA4T-TABW"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "RYPA-T6W0"
+        },
+        {
+          "name": "Infinite Weapon 1",
+          "code": "AJPA-TA64"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RZ7T-T6TC\nR0FT-T61A\nRYEA-W6V6\nR03T-26YG"
+        },
+        {
+          "name": "Mostly Untouchable",
+          "code": "AB7A-TA5J"
+        },
+        {
+          "name": "Take No Damage",
+          "code": "LAYA-TA8E"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continue",
+          "code": "FF0615:0003"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FF01C3:0005"
+        }
+      ]
+    }
+  ]
+}

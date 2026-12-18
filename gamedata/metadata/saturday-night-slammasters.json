@@ -1,0 +1,165 @@
+{
+  "title": "Saturday Night Slammasters",
+  "category": "Games",
+  "developer": "Capcom",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        },
+        {
+          "score": 83
+        },
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 43
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 65
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-12066-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-12066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Capcom USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "2fb4eaba",
+          "md5": "6531e481e57e9243f492718a88a2419b",
+          "sha1": "7252006bf41e41b92c6261c6722766a1352a6dca",
+          "sha256": "57931d7ead3a222f9fbd49dc37422bc821b8c39c16489bbc4f28656e1b18f52f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Saturday Night Slammasters (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Get Ready To Bust Some Heads!\n\nIt's Saturday night and the Slam Masters have arrived! Ten of the biggest and beefiest wrestlers ever to step into the ring have gathered for one bone-crushing, back-breaking tournament where there are no rules!\n\nStep into the ring and get ready for no-holds-barred wrestling as you bounce your opponents off the ropes and clothesline the fools! Or dare them to take the fight outside the ring where brawls with tables, chairs and bottles are all part of the action. And just when you've got enough muscle, grab a friend and try out the sinister Death Match, where only the ultimate Slam Master can survive the barbed wire ropes and the booby-trapped floor.\n\n- Features 10 unique wrestlers each with their own special attacks like Haggar's Spinning Piledriver, Rasta's Dread Lock Drop and Stingray's Jalapeno Comet\n- All-new Death Match with damage-inflicting barbed wire ropes, tons of weapons and exploding mines outside the ring\n- 32 megs of hard-hitting action for 1 or 2 players"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-12066-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-12066-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Capcom Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "08fa5a3f",
+          "md5": "46cf34781f2edca26059e99d422cdfe3",
+          "sha1": "f67f324165abdf148f80aabb319375dc3a504e17",
+          "sha256": "6c1d2906fcbfb7b67499c7b2007f50dbe4380c2c1c2662755a1ddbbeb2595173",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Saturday Night Slammasters (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

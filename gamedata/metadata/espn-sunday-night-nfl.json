@@ -1,0 +1,122 @@
+{
+  "title": "ESPN Sunday Night NFL",
+  "category": "Games",
+  "developer": "Sony Imagesoft",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2
+        },
+        {
+          "category": "Sound",
+          "score": 1.5
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-093046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-93046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sony Electronic Publishing"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "61e9c309",
+          "md5": "91f55de8b732d69cbada25528cc0ee90",
+          "sha1": "03f8c8805ebd4313c8a7d76b34121339bad33f89",
+          "sha256": "cb4dcf1bd44d9a511bce99dd42ac9509808c3ec74a59d7e6ccb5756fd26b41e1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "ESPN Sunday Night NFL (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "- First time ever full field perspective from one end zone to the other\n- All the details of a real NFL game: speed bursts, spin moves, updated NFL rules including 2-point conversions and more\n- Choose from variable weather conditions, including rain and snow\n- EZ-Cam view zooms in on playing field action\n- Option to play a single game or a full season with battery backup to save your stats\n- Just like an ESPN telecast with realistic stats and commentary from Chris Berman\n\nESPN Sunday Night NFL stands head and shoulder pads above the competition with incredible game play features and an end zone to end zone perspective. Hosted by ESPN's own Chris Berman, this 16-meg game puts you in total control of the action with all 28 NFL teams. You'll feel like you just turned on the TV, but there's one BIG difference...you control the action with lots of incredible plays, play-by-play commentary, plus pre-game, half-time and post-game reports, full season playing options and battery backup for saving your stats. Down on the field, you'll have unprecedented control over your own players. Battle your way through the playoffs and \"you could go all the way\" to the Super Bowl!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-093046-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d13aecdc",
+          "md5": "9b2e640c904adbf43516b214336be834",
+          "sha1": "8eeace9ef641d806afc1eaeafa244a076123b118",
+          "sha256": "796c46294431ec95dffa91e11dfb5bd7419dec59d23230c50d775197089cc7bf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "ESPN Sunday Night NFL (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

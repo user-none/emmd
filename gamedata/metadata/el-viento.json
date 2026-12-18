@@ -1,0 +1,254 @@
+{
+  "title": "El.Viento",
+  "category": "Games",
+  "developer": "Wolf Team",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.3843
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-32063-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エル・ヴィエント"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-32063"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Wolf Team"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-09-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "6091c36e",
+          "md5": "150e774ff1c31a76095a8bddf9975456",
+          "sha1": "564ffd2a40b9bebe30587182a644050de474aa5a",
+          "sha256": "782d575d067065d8bca4c86d74a46b54a036dfa145e4567bd3c243afec1b5af0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "El.Viento (Japan)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-32063-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "49136"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "070a1ceb",
+          "md5": "6ddf640c2c5f91f12487d813b6257114",
+          "sha1": "b53e901725fd6220d8e6d19ef8df42e89e0874db",
+          "sha256": "5041a2589276aad0675f259b4a19aadf489d0751468d1f36bcc0723eefcb2f65",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "El.Viento (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The year is 1928. In a distant galaxy, a monstrous entity watches and waits. Though his purposes are beyond the understanding of mankind, the mighty Hastur lives only to destroy, with the power to easily obliterate an entire planet. On Earth, he is worshipped as a god by a bizarre cult called the Hastur Group, whose evil purpose is simple: to summon Hastur to Earth, so that civilization may be wiped out and a new order begun - an order dictated by the cult of Hastur!\n\nTo summon Hastur, the cult plans to use the newly-built Empire State Building as a sacrificial shrine. The only person alive who can stop them is Annet, a young sorceress from the mountains of Peru, who has telepathically harnessed a portion of Hastur's vast power. She controls the elements of the air, possessing the magic of El Viento... The Wind.\n\nBut the Hastur Group has enlisted the aid of the most dangerous mob of its day: the gangsters of Vincente DeMarco, New York's supreme underworld kingpin. Your battle will be fought in the speakeasies, factories, streets and sewers of New York, against a merciless and deadly horde of thugs and assassins. Prepare yourself to wield the mind-boggling elemental power of El Viento!"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-32063-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "41f0daa6",
+          "md5": "ee06e1e8446d34bc5f4aa4de019f34d3",
+          "sha1": "dc98d0442c8462809d2552f13ab0e204989e5169",
+          "sha256": "978418899f3b4374706608788d8693c38548f2d193c44a290239c3ddfc8243e2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "El.Viento (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retro-Bit",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-32063-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "barcodes": [
+        "8 49172 01514 2"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c1c7b2ac",
+          "md5": "34f2abe8f13ca5a38e52b101a21a91c8",
+          "sha1": "2e78b85a3bd2594188ec66c5c234a869d67d75df",
+          "sha256": "64d9df93b4c2b79445f7a8be99b00182a7fabdd9ad27b12213eb4a18bf98abd9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "El.Viento (World) (Retro-Bit)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

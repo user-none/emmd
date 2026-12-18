@@ -1,0 +1,298 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50016-00"
+      ],
+      "code": "RH9A-R6V2",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-50016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Always first down",
+          "code": "ALHA-AA3W"
+        },
+        {
+          "name": "Always goal-to-go--must get touchdown",
+          "code": "ALJA-AA7R"
+        },
+        {
+          "name": "Each quarter lasts 1 minute",
+          "code": "HTXT-CADL"
+        },
+        {
+          "name": "Each quarter lasts 10 minutes",
+          "code": "MAXT-CEDL"
+        },
+        {
+          "name": "Each quarter lasts 18:20",
+          "code": "NAXT-CJDL"
+        },
+        {
+          "name": "Each quarter lasts 2 minutes",
+          "code": "SAXT-CADL"
+        },
+        {
+          "name": "Each quarter lasts 30 minutes",
+          "code": "BAXT-CRDL"
+        },
+        {
+          "name": "Each quarter lasts 30 seconds",
+          "code": "D2XT-CADL"
+        },
+        {
+          "name": "Extra point worth 0 points",
+          "code": "ACHT-BE5J"
+        },
+        {
+          "name": "Extra point worth 2 points",
+          "code": "ALHT-BE5J"
+        },
+        {
+          "name": "Extra point worth 3 points",
+          "code": "ARHT-BE5J"
+        },
+        {
+          "name": "Extra point worth 4 points",
+          "code": "AWHT-BE5J"
+        },
+        {
+          "name": "Extra point worth 5 points",
+          "code": "A0HT-BE5J"
+        },
+        {
+          "name": "Extra point worth 6 points",
+          "code": "A4HT-BE5J"
+        },
+        {
+          "name": "Extra point worth 7 points",
+          "code": "A8HT-BE5J"
+        },
+        {
+          "name": "Extra point worth 8 points",
+          "code": "BCHT-BE5J"
+        },
+        {
+          "name": "Field goal worth 0 points",
+          "code": "ACHT-BE46"
+        },
+        {
+          "name": "Field goal worth 1 point",
+          "code": "AGHT-BE46"
+        },
+        {
+          "name": "Field goal worth 2 points",
+          "code": "ALHT-BE46"
+        },
+        {
+          "name": "Field goal worth 4 points",
+          "code": "AWHT-BE46"
+        },
+        {
+          "name": "Field goal worth 5 points",
+          "code": "A0HT-BE46"
+        },
+        {
+          "name": "Field goal worth 6 points",
+          "code": "A4HT-BE46"
+        },
+        {
+          "name": "Field goal worth 7 points",
+          "code": "A8HT-BE46"
+        },
+        {
+          "name": "Field goal worth 8 points",
+          "code": "BCHT-BE46"
+        },
+        {
+          "name": "Have 5 plays to get a first down",
+          "code": "A4HA-AAB2"
+        },
+        {
+          "name": "Have 6 plays to get a first down",
+          "code": "A8HA-AAB2"
+        },
+        {
+          "name": "Home team starts with 0 timeouts",
+          "code": "AB4A-AAGE"
+        },
+        {
+          "name": "Home team starts with 1 timeout",
+          "code": "AF4A-AAGE"
+        },
+        {
+          "name": "Home team starts with 2 timeouts",
+          "code": "AK4A-AAGE"
+        },
+        {
+          "name": "Home team starts with 5 timeouts",
+          "code": "AZ4A-AAGE"
+        },
+        {
+          "name": "Home team starts with 9 timeouts",
+          "code": "BF4A-AAGE"
+        },
+        {
+          "name": "Infinite timeouts for both teams",
+          "code": "RF5A-A618"
+        },
+        {
+          "name": "Must get 15 yards for a first down",
+          "code": "SCJA-AAFJ"
+        },
+        {
+          "name": "Must get 20 yards for a first down",
+          "code": "YCJA-AAFJ"
+        },
+        {
+          "name": "Must get 30 yards for a first down",
+          "code": "8CJA-AAFJ"
+        },
+        {
+          "name": "Only get 1 play to get a first down",
+          "code": "ALHA-AAB2"
+        },
+        {
+          "name": "Only get 2 plays to get a first down",
+          "code": "ARHA-AAB2"
+        },
+        {
+          "name": "Only get 3 plays to get a first down",
+          "code": "AWHA-AAB2"
+        },
+        {
+          "name": "Only need 5 yards for a first down",
+          "code": "FCJA-AAFJ"
+        },
+        {
+          "name": "Play clock starts at 60 seconds",
+          "code": "HWKA-AADG"
+        },
+        {
+          "name": "Play clock starts at 90 seconds",
+          "code": "MLKA-AADG"
+        },
+        {
+          "name": "Random Time On Play Clock",
+          "code": "B8KA-AADG"
+        },
+        {
+          "name": "Random time on play clock",
+          "code": "B8KA-AADG\nD4KA-AADG"
+        },
+        {
+          "name": "Random Time On Play Clock",
+          "code": "D4KA-AADG"
+        },
+        {
+          "name": "Safety worth 0 points",
+          "code": "BLJA-AA4E"
+        },
+        {
+          "name": "Safety worth 1 point",
+          "code": "GCJA-BEWE"
+        },
+        {
+          "name": "Safety worth 3 points",
+          "code": "GCJA-BNWE"
+        },
+        {
+          "name": "Safety worth 4 points",
+          "code": "GCJA-BTWE"
+        },
+        {
+          "name": "Safety worth 5 points",
+          "code": "GCJA-BYWE"
+        },
+        {
+          "name": "Safety worth 6 points",
+          "code": "GCJA-B2WE"
+        },
+        {
+          "name": "Safety worth 7 points",
+          "code": "GCJA-B6WE"
+        },
+        {
+          "name": "Safety worth 8 points",
+          "code": "GCJA-BAWE"
+        },
+        {
+          "name": "Touchdown worth 0 points",
+          "code": "ALHT-AA9E"
+        },
+        {
+          "name": "Touchdown worth 1 point",
+          "code": "GCHT-BE1E"
+        },
+        {
+          "name": "Touchdown worth 2 points",
+          "code": "GCHT-BJ1E"
+        },
+        {
+          "name": "Touchdown worth 3 points",
+          "code": "GCHT-BN1E"
+        },
+        {
+          "name": "Touchdown worth 4 points",
+          "code": "GCHT-BT1E"
+        },
+        {
+          "name": "Touchdown worth 5 points",
+          "code": "GCHT-BY1E"
+        },
+        {
+          "name": "Touchdown worth 7 points",
+          "code": "GCHT-B61E"
+        },
+        {
+          "name": "Touchdown worth 8 points",
+          "code": "GCHT-BA1E"
+        },
+        {
+          "name": "Visiting team starts with 0 timeouts",
+          "code": "AB4A-AAGL"
+        },
+        {
+          "name": "Visiting team starts with 1 timeout",
+          "code": "AF4A-AAGL"
+        },
+        {
+          "name": "Visiting team starts with 2 timeouts",
+          "code": "AK4A-AAGL"
+        },
+        {
+          "name": "Visiting team starts with 5 timeouts",
+          "code": "AZ4A-AAGL"
+        },
+        {
+          "name": "Visiting team starts with 9 timeouts",
+          "code": "BF4A-AAGL"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time-Outs P1",
+          "code": "FFAD89:0063"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-50016-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Infinite Time While Timed Out P1",
+          "code": "FFAD63:0099"
+        }
+      ]
+    }
+  ]
+}

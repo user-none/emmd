@@ -1,0 +1,90 @@
+{
+  "title": "Osomatsu-kun Hachamecha Gekijou",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.2947
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004005-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "おそ松くん はちゃめちゃ劇場"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4005"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1988-12-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "2453350c",
+          "md5": "b415c3b6feeed744be6508ba4f62890f",
+          "sha1": "bf82cb1c4d2144bd0e0d45629f346988cc4cc5b2",
+          "sha256": "0e00cdc31140e3fca7e2fb5e671becb94306802905aeb7bf797c6b60f54a2698",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Osomatsu-kun Hachamecha Gekijou (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "たのしさ　はちゃめちゃ大爆発！！\n\nジャンプでかわして、パチンコで攻撃！いじわるイヤミをやっつけて、５人の兄弟たちを助け出せ！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A Wild Explosion of Crazy Fun!!\n\nDodge with a jump and attack with your slingshot! Beat the mean Iyami and rescue your five brothers!!"
+        }
+      ]
+    }
+  ]
+}

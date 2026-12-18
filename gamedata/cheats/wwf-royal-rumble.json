@@ -1,0 +1,206 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "All Characters Stays Down",
+          "code": "AK5T-AA46"
+        },
+        {
+          "name": "Camera Scrolls & Stays To The Right",
+          "code": "YLAA-AFSR"
+        },
+        {
+          "name": "Earthquake",
+          "code": "ACAT-AESC"
+        },
+        {
+          "name": "Earthquake & Turbo Speed",
+          "code": "ACAT-ATSE"
+        },
+        {
+          "name": "Full Grapple Bar Both Players",
+          "code": "HVVT-BANL\nABVT-AEEN"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9W2A-BGGG\nHL2A-AAGJ\n982A-AAGL\n2R2A-BB0N"
+        },
+        {
+          "name": "Infinite Ring Out Time Both Players",
+          "code": "AK5T-AA7N"
+        },
+        {
+          "name": "No Pinfalls",
+          "code": "CFRA-AMEL"
+        },
+        {
+          "name": "P2 Can't Decrease Your Grapple Bar",
+          "code": "AL2T-AA7L"
+        },
+        {
+          "name": "Slow Atomic Drops",
+          "code": "HJLT-A7BW"
+        },
+        {
+          "name": "Slow Bodyslam",
+          "code": "HJLT-A7BE"
+        },
+        {
+          "name": "Slow Choking",
+          "code": "HJLT-A7BT"
+        },
+        {
+          "name": "Slow Clothesline",
+          "code": "HJLT-A7A4"
+        },
+        {
+          "name": "Slow Dropkick",
+          "code": "HJLT-A7A2"
+        },
+        {
+          "name": "Slow Eye Gouges",
+          "code": "HJLT-A7BR"
+        },
+        {
+          "name": "Slow Fling Over Rope / Slow Atomic Drop Over Rope",
+          "code": "HJLT-A7BJ"
+        },
+        {
+          "name": "Slow Grapple",
+          "code": "HJLT-A7A6"
+        },
+        {
+          "name": "Slow Grapple Breaks",
+          "code": "HJLT-A7B0"
+        },
+        {
+          "name": "Slow Headbutt",
+          "code": "HJLT-A7BA"
+        },
+        {
+          "name": "Slow Horizontal Rolls",
+          "code": "HJLT-A7B4"
+        },
+        {
+          "name": "Slow Irish Whip",
+          "code": "HJLT-A7BG"
+        },
+        {
+          "name": "Slow Jump From Turnbuckle / Ref Counts Slowly",
+          "code": "HJLT-A7AG"
+        },
+        {
+          "name": "Slow Kicks / Slow Recovery From Punches / Ref is Slow To Recover When Getting Up",
+          "code": "HJLT-A7AT"
+        },
+        {
+          "name": "Slow Knee Back Breakers",
+          "code": "HJLT-A7BY"
+        },
+        {
+          "name": "Slow Kneedrop",
+          "code": "HJLT-A7A0"
+        },
+        {
+          "name": "Slow Picking Opponent Up",
+          "code": "HJLT-A7BN"
+        },
+        {
+          "name": "Slow Pinfall Kickouts",
+          "code": "HJLT-A7B6"
+        },
+        {
+          "name": "Slow Pinfalls",
+          "code": "HJLT-A7B2"
+        },
+        {
+          "name": "Slow Punches",
+          "code": "HJLT-A7AR"
+        },
+        {
+          "name": "Slow Recovery When Hit With A Kick",
+          "code": "HJLT-A7AW"
+        },
+        {
+          "name": "Slow Splash",
+          "code": "HJLT-A7AY"
+        },
+        {
+          "name": "Slow suplex",
+          "code": "HJLT-A7BC"
+        },
+        {
+          "name": "Slow To Enter & Exit The Ring At The Bottom",
+          "code": "HJLT-A7AN"
+        },
+        {
+          "name": "Slow To Fall Down & To Get Up",
+          "code": "HJLT-A7AA"
+        },
+        {
+          "name": "Slow Vertical Roll",
+          "code": "HJLT-A7AC"
+        },
+        {
+          "name": "Slow When Hit or Stomped On Ground",
+          "code": "HJLT-A7AE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy P1",
+          "code": "FFD0C3:003A"
+        },
+        {
+          "name": "Infinite Energy P2",
+          "code": "FFD0C5:003A"
+        },
+        {
+          "name": "Infinite Ringout Time P1",
+          "code": "FFCC9F:0000"
+        },
+        {
+          "name": "Infinite Ringout Time P2",
+          "code": "FFCCA1:0000"
+        },
+        {
+          "name": "No Energy P1",
+          "code": "FFD0C3:0000"
+        },
+        {
+          "name": "No Energy P2",
+          "code": "FFD0C5:0000"
+        },
+        {
+          "name": "P1 Always Pinned",
+          "code": "FFCCA5:003A"
+        },
+        {
+          "name": "P1 Can't Be Pinned",
+          "code": "FFCCA5:0000"
+        },
+        {
+          "name": "P1 Grapple Bar Full",
+          "code": "FFD15E:0200"
+        },
+        {
+          "name": "P2 Always Pinned",
+          "code": "FFCCA7:003A"
+        },
+        {
+          "name": "P2 Can't Be Pinned",
+          "code": "FFCCA7:0000"
+        },
+        {
+          "name": "P2 Stays Down",
+          "code": "FFD0DC:03FF"
+        },
+        {
+          "name": "Referee Stays Down",
+          "code": "FFD0DE:03FF"
+        }
+      ]
+    }
+  ]
+}

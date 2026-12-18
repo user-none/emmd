@@ -1,0 +1,28 @@
+{
+  "master_codes": [
+    {
+      "code": "R09B-86XJ",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Never Miss A Shot",
+          "code": "N40T-0A52\nHC0T-0THA\nAW0T-0VHC\n900T-17SE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFF97F:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FFF8E7:00"
+        }
+      ]
+    }
+  ]
+}

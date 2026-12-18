@@ -1,0 +1,147 @@
+{
+  "title": "J. League Pro Striker",
+  "category": "Games",
+  "developer": "Sega CS1",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "peripherals": [
+    "Team Player"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.2924
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00005518-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "Ｊリーグプロストライカー"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-04-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ec229156",
+          "md5": "dea9dd7a01d774ccdfe68c835fe55a8a",
+          "sha1": "d3dcc24e50373234988061d3ef56c16d28e580ad",
+          "sha256": "e7467e313572f4a74bf6a6a460de3684c6b48f79df5adbe4b6ee466eb2490177",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "J. League Pro Striker (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "HEAT!\n男たちの熱き戦い“Jリーグ”ついにキックオフ!\n\nSPARK!!\n炸裂するプロストライカーたちの華麗で多彩なアクション!!\n\nEXCITING!!!\nJリーグ・全10チーム選手160人が実名で登場!!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Heat!\nThe men's fiery battle, the \"J. League\", finally kicks off!\n\nSpark!!\nThe dazzling and varied action of explosive pro strikers!!\n\nExciting!!!\nAll 10 J. League teams and 160 players appear under their real names!!!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00005518-03",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "Ｊリーグプロストライカー"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2d5b7a11",
+          "md5": "f5f52249a5dc851864254935e185ea72",
+          "sha1": "1e437182fab2980156b101a53623c3c2f27c3a6c",
+          "sha256": "b7316d0a4b9a094a3322025f8745c12e4cd076f7ffb521372f90a5788cdaba8c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "J. League Pro Striker (Japan) (Rev A)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

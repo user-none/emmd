@@ -1,0 +1,35 @@
+{
+  "master_codes": [
+    {
+      "code": "REBT-A6VL"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Don't Fall in BMX Event",
+          "code": "KVXA-EA2C"
+        },
+        {
+          "name": "Don't Fall in Skate Event",
+          "code": "RY0A-C6WE"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AM6A-CA5A"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Fake Infinite Time",
+          "code": "FFEECE:0039\nFFEECE:0039\nFFEED0:0039"
+        },
+        {
+          "name": "Fake Infinite Time",
+          "code": "FFEECE:0039\nFFEECF:0039\nFFEED0:0039"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "title": "World Class Leaderboard Golf",
+  "category": "Games",
+  "developer": "Access",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-79026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-79026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "53434bab",
+          "md5": "234b983449adfc4368ecdbdaea4e4928",
+          "sha1": "db53b7c661392b8558d0eb1f1dd51c8a0a17fa4e",
+          "sha256": "8d0042b85cd730ceaf3e57aca675991dfa6bf877f01a0fc6cc685d5d9592ed2d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World Class Leaderboard Golf (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Tee it up on some of the world's most famous golf courses. Florida's Doral Country Club, a course so tough, it has made pros think about getting into a new line of work. Cypress Creek, the longest in Texas, this baby challenges even the biggest hitters. Saint Andrews in Scotland, the true granddaddy of them all. And, if that's not enough, there's the custom designed Gauntlet Links, maybe the toughest of the four."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-79026-50",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "World Class Leader Board"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "79026-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "daca01c3",
+          "md5": "d42d8ffe2d83439a41c8606e7eef719c",
+          "sha1": "c307a731763c7f858ef27058b4f46017868749d6",
+          "sha256": "c24b06a4533d8fc042ab78ca8f518d4f875ac358d2568d3cfd3d6ba73d90279b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World Class Leader Board (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Now you have the opportunity to play the same courses that have challenged the world's greatest golfers. World Class Leader Board features 4 of the toughest championship courses, each with 14 exciting competition formats. And because the look and feel are so life-like, if you haven't caught the golfing bug by now then you soon will!"
+        }
+      ]
+    }
+  ]
+}

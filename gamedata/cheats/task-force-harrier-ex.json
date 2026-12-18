@@ -1,0 +1,165 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-24036"
+      ],
+      "game_genie": [
+        {
+          "name": "Access All Options In Options Menu",
+          "code": "BGWT-AAHY"
+        },
+        {
+          "name": "Activate Action Replay For Extra Aircraft",
+          "code": "AJTA-AA4J"
+        },
+        {
+          "name": "Choose Up To 25 Players On Option Screen",
+          "code": "DGWA-AADE\nDGWA-AADW"
+        },
+        {
+          "name": "Enabled Cheat Code Debug Mode In Config. See Note",
+          "code": "ALXA-AA60\nALXA-AA88\nACXA-AA2A\nAJDT-AA7E"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "ALZA-AA36"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "HATT-AYZW"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "RETT-A6ZW"
+        },
+        {
+          "name": "Infinite credits",
+          "code": "AJWT-AA6C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJSA-AA9W"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "HAWA-AY10"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "REWA-A610"
+        },
+        {
+          "name": "Infinite players",
+          "code": "A2WA-AA90"
+        },
+        {
+          "name": "Infinite super bombs",
+          "code": "AJTT-AA7W"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AJSA-AA9J"
+        },
+        {
+          "name": "No decrease in bomb firepower after loss of fighter",
+          "code": "A2WT-AA2R"
+        },
+        {
+          "name": "No decrease in escort firepower after loss of fighter",
+          "code": "A2WT-AA20"
+        },
+        {
+          "name": "No decrease in rocket firepower after loss of fighter",
+          "code": "A2WT-AA2G"
+        },
+        {
+          "name": "Start at stage 10",
+          "code": "BEBT-AADE"
+        },
+        {
+          "name": "Start at stage 11",
+          "code": "BJBT-AADE"
+        },
+        {
+          "name": "Start at stage 12",
+          "code": "BNBT-AADE"
+        },
+        {
+          "name": "Start at stage 2",
+          "code": "AEBT-AADE"
+        },
+        {
+          "name": "Start at stage 3",
+          "code": "AJBT-AADE"
+        },
+        {
+          "name": "Start at stage 4",
+          "code": "ANBT-AADE"
+        },
+        {
+          "name": "Start At Stage 5",
+          "code": "AABT-AADE"
+        },
+        {
+          "name": "Start at stage 5",
+          "code": "ATBT-AADE"
+        },
+        {
+          "name": "Start at stage 6",
+          "code": "AYBT-AADE"
+        },
+        {
+          "name": "Start at stage 7",
+          "code": "A2BT-AADE"
+        },
+        {
+          "name": "Start at stage 8",
+          "code": "A6BT-AADE"
+        },
+        {
+          "name": "Start at stage 9",
+          "code": "BABT-AADE"
+        },
+        {
+          "name": "Start With 10 Credits",
+          "code": "BJBT-AAFL\nBJBT-AAFT"
+        },
+        {
+          "name": "Start With 10 Super Bombs",
+          "code": "BJVT-AABW\nA2VT-AA34"
+        },
+        {
+          "name": "Start With 15 Super Bombs",
+          "code": "B6VT-AABW\nA2VT-AA34"
+        },
+        {
+          "name": "Start With 25 Credits",
+          "code": "DEBT-AAFL\nDEBT-AAFT"
+        },
+        {
+          "name": "Start With 25 Super Bombs",
+          "code": "DEVT-AABW\nA2VT-AA34"
+        },
+        {
+          "name": "Start With 99 Super Bombs",
+          "code": "NNVT-AABW\nA2VT-AA34"
+        },
+        {
+          "name": "The Background Is Black On The Gameplay",
+          "code": "AJZA-AA5L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Keep Extra Aircraft",
+          "code": "FF8106:0001"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "FF8803:0010"
+        }
+      ]
+    }
+  ]
+}

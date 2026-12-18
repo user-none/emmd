@@ -1,0 +1,184 @@
+{
+  "title": "Quad Challenge",
+  "category": "Games",
+  "developer": "Now Production",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.6564
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-14056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Namco Hometek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "74736a80",
+          "md5": "9059e6c9ee0fc3fb80975e6f7c3a935b",
+          "sha1": "c7db4cd8b5dc8c0927824e9ddf1257591305d99a",
+          "sha256": "168ce5e22849e11e446f7086a95d63889bc9f4e775846a48bb19adf27d416fb9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Quad Challenge (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Blazing ATV Action\n\nSaddled on a high-performance all-terrain vehicle, you hear the roar of racing engines and scan the brutal dirt track ahead. The unforgiving clock counts down; Three... strap helmet, Two... rev it up. One... explode from the gate. Slam into high, and torque up to brain-warping speed!\n\nDuring tight cornering, cut hard, shift low, and fan the brakes. You'll feel huge racing tires claw for traction. Control four-wheel drift or you'll spin out. On straightways, you'll hit rises and go airborne. Throttle down to soften your landing.\n\n- Challenge a computer-controlled rival, or compete head-to-head against your buddy.\n- Choose from 9 twisting race tracks on practice mode.\n- Choose from 4 vehicles, each with unique horsepower, handling, and acceleration features.\n- Play the Circuit Championship, a 16 track password race to glory!"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-14056-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 561120,
+          "crc32": "8d46f0fa",
+          "md5": "67ccc569fa16481177859cf4f43c83f4",
+          "sha1": "20f3ec7b53d7dab5d55728ba9241935c26327c5a",
+          "sha256": "3beff7631a2a5887d8060e20f81379974b6e7e7ebcfc37d93c3a3362a7c41dbe",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Quad Challenge (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14113-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "メガトラックス"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "MegaTrax"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14113"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Namco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-08-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a0837741",
+          "md5": "714dde65fbc29189f18a58c4556c8441",
+          "sha1": "9e611f2a70fb2505a661d0906b535c484db99d0b",
+          "sha256": "58dfcf7b96055ff7d0b557db18c56cdb21524041e0db022a00c3e912ac1e90ad",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "MegaTrax (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "カウンタージャンプ！猛烈なクラッシュ！激突するド迫力のオフロードバトル!!\n\nオフロード四輪バギー「ATV」の豪快な対戦バトル！息をのむ瞬間を、２人同時プレイでも味わえるぞ。ジャンプ！ドリフト！ウォッシュボードを飛び越えて、“コングラチュレーション”の声を聞け！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Counter jumps! Fierce crashes! Head-on, hugely powerful off-road battles!!\n\nThrilling head-to-head battles in off-road four-wheel \"ATV\" buggies! You can enjoy the breathtaking moments in 2-player simultaneous play too. Jump! Drift! Fly over the washboards and hear the cry of \"Congratulations\"!"
+        }
+      ]
+    }
+  ]
+}

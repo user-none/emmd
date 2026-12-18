@@ -1,0 +1,354 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-14046-00"
+      ],
+      "code": "AJBT-AA4J"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1052-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AJPA-EA54"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJ1T-CA5T"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RYNT-E6XT\nR13T-A6TG"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Area Select - World 1 Bonus",
+          "code": "FFF60D:07"
+        },
+        {
+          "name": "Area Select - World 1-1",
+          "code": "FFF60D:00"
+        },
+        {
+          "name": "Area Select - World 1-2",
+          "code": "FFF60D:01"
+        },
+        {
+          "name": "Area Select - World 1-3",
+          "code": "FFF60D:02"
+        },
+        {
+          "name": "Area Select - World 1-4",
+          "code": "FFF60D:03"
+        },
+        {
+          "name": "Area Select - World 1-5",
+          "code": "FFF60D:04"
+        },
+        {
+          "name": "Area Select - World 1-6",
+          "code": "FFF60D:05"
+        },
+        {
+          "name": "Area Select - World 1-7",
+          "code": "FFF60D:06"
+        },
+        {
+          "name": "Area Select - World 2 Bonus",
+          "code": "FFF60D:0F"
+        },
+        {
+          "name": "Area Select - World 2-1",
+          "code": "FFF60D:08"
+        },
+        {
+          "name": "Area Select - World 2-2",
+          "code": "FFF60D:09"
+        },
+        {
+          "name": "Area Select - World 2-3",
+          "code": "FFF60D:0A"
+        },
+        {
+          "name": "Area Select - World 2-4",
+          "code": "FFF60D:0B"
+        },
+        {
+          "name": "Area Select - World 2-5",
+          "code": "FFF60D:0C"
+        },
+        {
+          "name": "Area Select - World 2-6",
+          "code": "FFF60D:0D"
+        },
+        {
+          "name": "Area Select - World 2-7",
+          "code": "FFF60D:0E"
+        },
+        {
+          "name": "Area Select - World 3 Bonus",
+          "code": "FFF60D:17"
+        },
+        {
+          "name": "Area Select - World 3-1",
+          "code": "FFF60D:10"
+        },
+        {
+          "name": "Area Select - World 3-2",
+          "code": "FFF60D:11"
+        },
+        {
+          "name": "Area Select - World 3-3",
+          "code": "FFF60D:12"
+        },
+        {
+          "name": "Area Select - World 3-4",
+          "code": "FFF60D:13"
+        },
+        {
+          "name": "Area Select - World 3-5",
+          "code": "FFF60D:14"
+        },
+        {
+          "name": "Area Select - World 3-6",
+          "code": "FFF60D:15"
+        },
+        {
+          "name": "Area Select - World 3-7",
+          "code": "FFF60D:16"
+        },
+        {
+          "name": "Area Select - World 4 Bonus",
+          "code": "FFF60D:1F"
+        },
+        {
+          "name": "Area Select - World 4-1",
+          "code": "FFF60D:18"
+        },
+        {
+          "name": "Area Select - World 4-2",
+          "code": "FFF60D:19"
+        },
+        {
+          "name": "Area Select - World 4-3",
+          "code": "FFF60D:1A"
+        },
+        {
+          "name": "Area Select - World 4-4",
+          "code": "FFF60D:1B"
+        },
+        {
+          "name": "Area Select - World 4-5",
+          "code": "FFF60D:1C"
+        },
+        {
+          "name": "Area Select - World 4-6",
+          "code": "FFF60D:1D"
+        },
+        {
+          "name": "Area Select - World 4-7",
+          "code": "FFF60D:1E"
+        },
+        {
+          "name": "Area Select - World 5-1",
+          "code": "FFF60D:20"
+        },
+        {
+          "name": "Area Select - World 5-2",
+          "code": "FFF60D:21"
+        },
+        {
+          "name": "Have Clone Powerup",
+          "code": "FFF74B:000F"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFF747:0063"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-14046-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Alternate Invincibility",
+          "code": "RYET-E6TL"
+        },
+        {
+          "name": "Infinite lives (Except in battle with Bosses)",
+          "code": "RYSA-C602"
+        },
+        {
+          "name": "Infinite time",
+          "code": "AJNT-CA9C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AMMT-AA46"
+        },
+        {
+          "name": "Partial Invincibility",
+          "code": "AMMT-AA3R"
+        },
+        {
+          "name": "Start on world 1 bonus round",
+          "code": "A8CA-AADC"
+        },
+        {
+          "name": "Start on world 1, area 2",
+          "code": "AGCA-AADC"
+        },
+        {
+          "name": "Start on world 1, area 3",
+          "code": "ALCA-AADC"
+        },
+        {
+          "name": "Start on world 1, area 4",
+          "code": "ARCA-AADC"
+        },
+        {
+          "name": "Start on world 1, area 5",
+          "code": "AWCA-AADC"
+        },
+        {
+          "name": "Start on world 1, area 6",
+          "code": "A0CA-AADC"
+        },
+        {
+          "name": "Start on world 1, area 7",
+          "code": "A4CA-AADC"
+        },
+        {
+          "name": "Start on world 2 bonus round",
+          "code": "B8CA-AADC"
+        },
+        {
+          "name": "Start on world 2, area 1",
+          "code": "BCCA-AADC"
+        },
+        {
+          "name": "Start on world 2, area 2",
+          "code": "BGCA-AADC"
+        },
+        {
+          "name": "Start on world 2, area 3",
+          "code": "BLCA-AADC"
+        },
+        {
+          "name": "Start on world 2, area 4",
+          "code": "BRCA-AADC"
+        },
+        {
+          "name": "Start on world 2, area 5",
+          "code": "BWCA-AADC"
+        },
+        {
+          "name": "Start on world 2, area 6",
+          "code": "B0CA-AADC"
+        },
+        {
+          "name": "Start on world 2, area 7",
+          "code": "B4CA-AADC"
+        },
+        {
+          "name": "Start on world 3 bonus round",
+          "code": "C8CA-AADC"
+        },
+        {
+          "name": "Start on world 3, area 1",
+          "code": "CCCA-AADC"
+        },
+        {
+          "name": "Start on world 3, area 2",
+          "code": "CGCA-AADC"
+        },
+        {
+          "name": "Start on world 3, area 3",
+          "code": "CLCA-AADC"
+        },
+        {
+          "name": "Start on world 3, area 4",
+          "code": "CRCA-AADC"
+        },
+        {
+          "name": "Start on world 3, area 5",
+          "code": "CWCA-AADC"
+        },
+        {
+          "name": "Start on world 3, area 6",
+          "code": "C0CA-AADC"
+        },
+        {
+          "name": "Start on world 3, area 7",
+          "code": "C4CA-AADC"
+        },
+        {
+          "name": "Start on world 4, area 1",
+          "code": "DCCA-AADC"
+        },
+        {
+          "name": "Start on world 4, area 2",
+          "code": "DGCA-AADC"
+        },
+        {
+          "name": "Start on world 4, area 3",
+          "code": "DLCA-AADC"
+        },
+        {
+          "name": "Start on world 4, area 4",
+          "code": "DRCA-AADC"
+        },
+        {
+          "name": "Start on world 4, area 5",
+          "code": "DWCA-AADC"
+        },
+        {
+          "name": "Start on world 4, area 6",
+          "code": "D0CA-AADC"
+        },
+        {
+          "name": "Start on world 4, area 7",
+          "code": "D4CA-AADC"
+        },
+        {
+          "name": "Start on world 5 area 1",
+          "code": "ECCA-AADC"
+        },
+        {
+          "name": "Start on world 5 area 2",
+          "code": "EGCA-AADC"
+        },
+        {
+          "name": "Start with 9 lives instead of 5",
+          "code": "BF7T-AABW"
+        },
+        {
+          "name": "Time goes by 2x as fast",
+          "code": "SANT-DL1C"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RYEA-E602\nR1VA-A6XR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FFF747:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFF788:0035"
+        }
+      ]
+    }
+  ]
+}

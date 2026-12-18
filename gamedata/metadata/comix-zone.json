@@ -1,0 +1,758 @@
+{
+  "title": "Comix Zone",
+  "category": "Games",
+  "developer": "Sega Technical Institute",
+  "genres": [
+    "Action",
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 96
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1569-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1569"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-07"
+        }
+      ],
+      "barcodes": [
+        "0 10086 01569 0"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "17da0354",
+          "md5": "7078e8018ded17f3ce4c70cc8bf74afc",
+          "sha1": "e8747eefdf61172be9da8787ba5be447ec73180f",
+          "sha256": "6b0b00905ee519bf5ad04d6ab598190a7c9c140fffbffb8ae0ed54eca2d1cdf0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Enter the Comix Zone: The First Truly Interactive Comic Book!\n\nPlay as Sketch Turner, a street-wise comic book artist who gets trapped in the comic book world of his own creation.\n\n- Warp into the Comix Zone with all the action and adventure of your favorite comics!\n- Battle panel by panel through full comic book pages drawn by real comic book artists!\n- Sharpen your fighting skills to defeat mutant enemies drawn-in by Mortus, public enemy No.1.\n- Rip up the page with superhero power-ups and tons of intense fighting moves."
+        }
+      ]
+    },
+    {
+      "label": "Sega Smash Pack 2",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "MK-1569-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "2bb02a7d",
+          "md5": "5cc88fa866c76cb24c50ec7019daee7e",
+          "sha1": "5dda903415f34fda6c28c9a7ccb6b15247c97f0f",
+          "sha256": "c82cfc40f403f73497e173f9ad385d4151d1d6bac7af8abe11139bdf6700a9d6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA) (Sega Smash Pack 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "id": "MK-1569-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e45a15f4",
+          "md5": "9bfbbf751196b934dc159cb34fa3494f",
+          "sha1": "2427e7e3932da731eb172ae22ad779c0abfced13",
+          "sha256": "de94bb0ed2e990cb340509333fedbd0fb11e2194318f3697f389fcb608e5ca4a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA) (Virtual Console)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "XXX-XXXX-XX",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-04-04",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "2efcb6ee",
+          "md5": "e68281bee6a4e9620d306b197860a506",
+          "sha1": "af73f6d0d9e54416496a39dbfafc610bf16b3c0c",
+          "sha256": "1e409ca337476040d4b34d00a196f04aabbf94f9a40c175f82ed132f6333d4f3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-10044-00",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-05-26",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "36029a1f",
+          "md5": "ae79228ad03000287fdbec7d5b7a8a10",
+          "sha1": "dbce6c71b1b1c193a57416dd4ccacc876a9e64af",
+          "sha256": "b56d542fe19a29ecee69078c8f96d2007fc59d6883af0fbbcac0e2c589d81b40",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "MK-100044-0",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-05-30",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "a72eca2c",
+          "md5": "194ab49fd071f8e473b8ea36e5d769f7",
+          "sha1": "c751ec1ba09abda3ea3252a3e211383f054a507c",
+          "sha256": "e04740011fa680148b74cd9353524f6431dadf55ad614a0e9454606b6e4ef362",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 4",
+      "content": "beta",
+      "id": "MK-1569-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-06-01",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ba506835",
+          "md5": "c531c9eb84363b1f27b3733808bf265d",
+          "sha1": "45de8279bb10cae44f3485057b29810479f82798",
+          "sha256": "cf32d955253cde9ef336df6ba469693ba446e5df1ff361b80772be5558687f16",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA) (Beta 4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 5",
+      "content": "beta",
+      "id": "MK-1569-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-06-01",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "bbe03cb6",
+          "md5": "af19d9cdbd2afa549df1ac30ddacce5b",
+          "sha1": "4223ee8f7ab2a62532fac57f8933bb52e3dde4d5",
+          "sha256": "3e6f021d061c45fa87759af278e657dbace3ce373ed36c73e0b8cedf647f0d81",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA) (Beta 5)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 6",
+      "content": "beta",
+      "id": "MK-1569-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-06-01",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "413b9a94",
+          "md5": "e0e12c8fc66e81cbfccfd2e0513026c6",
+          "sha1": "aae5dd875e36b9416c8169bdf5dd51e4612e98db",
+          "sha256": "f35eabb997e1b975b85c5c674b63be50acede9d74a82c9f32c377c3192acf949",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA) (Beta 6)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 7",
+      "content": "beta",
+      "id": "MK-1569-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-06-01",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9ae93c9d",
+          "md5": "2de83c5f995d0ae8f02f164872e3bacb",
+          "sha1": "3599c2d52a1edc9876befb2a754be3506959a12b",
+          "sha256": "2d309f7ed83bdfa646de41b45da286a3f86e95f5719d14319780a8417ac395a2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA) (Beta 7)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 8",
+      "content": "beta",
+      "id": "MK-1569-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-06-02",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "1a4abcf3",
+          "md5": "c2e719791369fdb4782710a366683d7e",
+          "sha1": "fa1e69531857d4146497de4ae95957d096bceb20",
+          "sha256": "d729af625841812ab019f9eccaa50f9fc4ad389ad68a6f94cec3b40eb141a91d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA) (Beta 8)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 9",
+      "content": "beta",
+      "id": "MK-1569-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-06-02",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b5f0dae5",
+          "md5": "af84f854f1b8786de2f9a3d2d63c98df",
+          "sha1": "1d8e133a0ce52e4586593beca095ed269f01473e",
+          "sha256": "38df668ef258fed3218b818395d9b312c984dbb262bf595a7471750522225f9f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA) (Beta 9)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 10",
+      "content": "beta",
+      "id": "MK-1569-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-06-03",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "aff32614",
+          "md5": "1e042423d5c4de6305f5fe8db8bc9e73",
+          "sha1": "9cfead71b55cfa48fa6fb66d2d7c6294776fe4ed",
+          "sha256": "dadeec42b22ee1096bcae10c8a9c796ebd80640a4de7089b80fb8aa4f6d5896b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA) (Beta 10)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Demo 3",
+      "content": "demo",
+      "distribution": "channel",
+      "id": "MK-1569-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-06-12",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c77db9e1",
+          "md5": "262f58a1cb1e12393547eafc9ed5ad41",
+          "sha1": "5da563561e3d74f5db672c8694891083db869999",
+          "sha256": "4373f3b0370f62f7c69b4f6ffc09b3fed8ab1352190461fdf86fc0c0fe96d621",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (USA) (Demo 3) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4132-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "コミックスゾーン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4132"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-09-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7a6027b8",
+          "md5": "d92ccdfd14118af824b98997ab639bb7",
+          "sha1": "44f8c2a102971d0afcb0d9bd9081ccf51ff830a9",
+          "sha256": "ec6cee3af3cc7cc6113d1443d5b5c27f18c2506d5ef61a453a42d6655c5e07c4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (Japan) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "愉快!豪快、爽快、もういいかい? ぶっ飛びアメコミ・アクション登場!!\n\nコミックの世界に閉じ込められた哀れなマンガ家ターナー、コマからコマへと大奮闘!! 悪の化身 モータスを倒して現実の世界へ戻るのだ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Fun! Bold, exhilarating - are you ready? A wild American comic action game arrives!!\n\nThe unfortunate comic artist Sketch Turner, trapped in the world of a comic, fights his way from panel to panel!! Defeat Mortus, the incarnation of evil, and return to the real world!!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1569-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1569-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-10-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "1318e923",
+          "md5": "90a9a99f853eb1853be2b725dab758c9",
+          "sha1": "9523cf8e485a3246027f5a02ecbcee3c5ba690f0",
+          "sha256": "6dc7fabf1f99c4bce47f50c34938e8252e245690c024e8a5a90d0a6b71d8dcd0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (Europe) (En,Fr,De,Es)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Enter the Comix Zone...the first truly interactive comic book! Strange events have left Sketch trapped in the pages of his post-apocalyptic comic book, and the drawing pen is in the hands of his most evil creation yet: Mortus. Tear through pages and jump across frames as you fight the mutant masses in your attempt to escape the Comix Zone!"
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "MK-1569-50",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-06-28",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "939efd4c",
+          "md5": "7c03c9d77ecfe04414bbc2b446dd5ce9",
+          "sha1": "62b6f4ac864862bf5360e72f3fb8b45700e4fcfa",
+          "sha256": "2db0a8396cb2a4abc5c1c68b1193ca6bbc48db4bbb27c86741e48ad51b8d5e9b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (Europe) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-1569-50",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-07-12",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e28c89c1",
+          "md5": "126c0243a5daf296e3677af3537100bc",
+          "sha1": "4cf1fb69c8184257664caacaf7bc7a1b4e802b8b",
+          "sha256": "b620d3778293ed00efeb84739240b7cd0da203fcb467d53049077105416657eb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Comix Zone (Europe) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Turn code on to instantly end period during game play",
+          "code": "AKBA-GA3N"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFBC25:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FFBC27:00"
+        }
+      ]
+    }
+  ]
+}

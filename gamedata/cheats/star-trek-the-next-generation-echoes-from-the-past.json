@@ -1,0 +1,101 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1313-00"
+      ],
+      "game_genie": [
+        {
+          "name": "All 4 Of Your Characters Will Have Almost Infinite Health",
+          "code": "ACKA-AYTG"
+        },
+        {
+          "name": "All 4 of Your Characters Will Have Almost Infinite Health",
+          "code": "ACKA-AYVN"
+        },
+        {
+          "name": "Complete Protection From Enemy Attacks [In Ship Battles]",
+          "code": "RG5T-A6YC"
+        },
+        {
+          "name": "Infinite Resources (In Engineering)",
+          "code": "A5WA-RA56\nA5VT-RA60"
+        },
+        {
+          "name": "Infinite Resources [In Engineering]",
+          "code": "A5WA-RA24\nA5WT-RA2A"
+        },
+        {
+          "name": "Invisible",
+          "code": "AJVA-CA8Y"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze A Planetary Enemy In One Spot",
+          "code": "FF59AB:00FF"
+        },
+        {
+          "name": "Infinite Health Character 1",
+          "code": "FF58CA:0300"
+        },
+        {
+          "name": "Infinite Health Character 1",
+          "code": "FF58CB:00FF"
+        },
+        {
+          "name": "Infinite Health Character 2",
+          "code": "FF58FA:0300"
+        },
+        {
+          "name": "Infinite Health Character 2",
+          "code": "FF58FB:00FF"
+        },
+        {
+          "name": "Infinite Health Character 3",
+          "code": "FF592A:0300"
+        },
+        {
+          "name": "Infinite Health Character 3",
+          "code": "FF592B:00FF"
+        },
+        {
+          "name": "Infinite Health Character 4",
+          "code": "FF595A:0300"
+        },
+        {
+          "name": "Infinite Health Character 4",
+          "code": "FF595B:00FF"
+        },
+        {
+          "name": "Infinite Photon",
+          "code": "FF2462:0400"
+        },
+        {
+          "name": "Infinite Photons (In Ship Battles)",
+          "code": "FF2463:00FF"
+        },
+        {
+          "name": "Infinite Shield Power (In Ship Battles)",
+          "code": "FF243B:0000\nFF243D:0000\nFF243F:0000\nFF2441:0000\nFF2443:0000\nFF2445:0000"
+        },
+        {
+          "name": "Infinite Ship Life (In Ship Battles)",
+          "code": "FF2447:0000\nFF2449:0000\nFF244B:0000\nFF244D:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1313-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Infinite Resources",
+          "code": "FF248C:03FF"
+        }
+      ]
+    }
+  ]
+}

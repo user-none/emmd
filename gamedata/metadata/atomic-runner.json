@@ -1,0 +1,241 @@
+{
+  "title": "Atomic Runner",
+  "category": "Games",
+  "developer": "Data East",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0816
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-13073-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-13036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Data East USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0677c210",
+          "md5": "6ddf32102f20c6f91b0d97bb5da5caad",
+          "sha1": "8a6e868fe36f2e5ac01af2557d3798a892e34799",
+          "sha256": "03cf042ee4e0fd90a000e9c880cfffd08d0563016d0fe0fa71644a9edf45c5d8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Atomic Runner (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Atomic Runner races to save the Earth from the onslaught of a xenophobic alien race and their cybernetic robot slaves."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-13073-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Chelnov"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "チェルノブ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-13073"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Data East"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-10-16"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b2fe74d8",
+          "md5": "d769a45255a31638e336f77f33aba822",
+          "sha1": "ac1ae7b38f6498472bc4f072726a4ca069e41204",
+          "sha256": "81e285404a7522d6b5885d9ae10e645740806aa82c32b72fb340562110aa6676",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Chelnov (Japan)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK1140-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1144"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b3c05418",
+          "md5": "b953ab20d7bd508bd15d369339c67256",
+          "sha1": "ab84274bc98a1f8f808bee3f41645884c95cc840",
+          "sha256": "b580c702bace932e4f8548e604dd9d06caf0e96ad89c3b1244d77bd9e0c17e91",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Atomic Runner (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Alien beings who secretly inhabited Earth thousands of years ago are back to claim it as their own! Pull on the Atomic Suit and set your weapons for a race that will take you through searing deserts, deadly caverns and ancient ruins on the way to the ultimate battle!"
+        }
+      ]
+    }
+  ]
+}

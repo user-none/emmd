@@ -1,0 +1,175 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Hit Kills All Enemies And Bosses. See notes",
+          "code": "JBMT-AEV6"
+        },
+        {
+          "name": "Always Get The T-Vulcan The First Time You Capture A Weapon With Your TOZ. See notes",
+          "code": "GB6A-AA3A\nRF6A-A6T4"
+        },
+        {
+          "name": "Break defender lasts forever",
+          "code": "AK4A-AA6N"
+        },
+        {
+          "name": "Combine with \"Start with ? weapon\" Codes to start that weapon with max power",
+          "code": "AJCT-AA8T"
+        },
+        {
+          "name": "Don't lose weapon type or power level when you lose a ship",
+          "code": "DAEA-AA58"
+        },
+        {
+          "name": "Don't Lose Weapon Type When You Lose a Ship",
+          "code": "AJEA-AA6J"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AJFA-AA7G"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "CK2T-AA86\nAK3A-AA4L"
+        },
+        {
+          "name": "Infinite credits",
+          "code": "A2ET-AA98"
+        },
+        {
+          "name": "Infinite ships",
+          "code": "AJEA-AA20"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AV4A-AA40"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZ4A-A6V8"
+        },
+        {
+          "name": "Level Select Cheat Is Activated. See notes",
+          "code": "RECT-A61E"
+        },
+        {
+          "name": "Start with 1 credit instead of 5",
+          "code": "AECT-AAFC"
+        },
+        {
+          "name": "Start with 10 ships",
+          "code": "BECT-AAE6"
+        },
+        {
+          "name": "Start with 2 ships",
+          "code": "AECT-AAE6"
+        },
+        {
+          "name": "Start with 3 credits",
+          "code": "ANCT-AAFC"
+        },
+        {
+          "name": "Start with 3 ships",
+          "code": "AJCT-AAE6"
+        },
+        {
+          "name": "Start with 7 credits",
+          "code": "A6CT-AAFC"
+        },
+        {
+          "name": "Start with 8 ships",
+          "code": "A6CT-AAE6"
+        },
+        {
+          "name": "Start with 9 credits",
+          "code": "BECT-AAFC"
+        },
+        {
+          "name": "Start With A-Bullet",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-A0GE\nBJST-AA74"
+        },
+        {
+          "name": "Start With E-Smash",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-ATGE"
+        },
+        {
+          "name": "Start with F-Formation",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-AWGE\nBJST-AA74"
+        },
+        {
+          "name": "Start With G-Beam",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-AEGE"
+        },
+        {
+          "name": "Start With H-Laser",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-ALGE"
+        },
+        {
+          "name": "Start with H-Missile",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-A6GE\nBJST-AA74"
+        },
+        {
+          "name": "Start With P-Cannon",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-ACGE"
+        },
+        {
+          "name": "Start With Q-Missile",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-A4GE\nBJST-AA74"
+        },
+        {
+          "name": "Start With R-Collider",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-ARGE"
+        },
+        {
+          "name": "Start With S-Laser",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-AGGE"
+        },
+        {
+          "name": "Start With T-Braster",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-A2GE\nBJST-AA74"
+        },
+        {
+          "name": "Start With T-Missile",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-AJGE"
+        },
+        {
+          "name": "Start with T-Vulcan",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-AYGE\nBJST-AA74"
+        },
+        {
+          "name": "Start With V-Laser",
+          "code": "RECT-A60A\n9TCT-BCRC\nAJCT-ANGE"
+        },
+        {
+          "name": "Weapon Select/Weapon Power-up Cheat Activated. See notes",
+          "code": "REDT-A6YE"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "5d8bf68b"
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have Max Speed",
+          "code": "FFF413:0018"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "FFF4CB:0009"
+        },
+        {
+          "name": "Sfx",
+          "code": "FFF4CB:0000"
+        },
+        {
+          "name": "Unlimited Men",
+          "code": "FFF3E1:0004"
+        }
+      ]
+    }
+  ]
+}

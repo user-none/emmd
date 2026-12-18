@@ -1,0 +1,209 @@
+{
+  "title": "OutRun",
+  "category": "Games",
+  "developer": "SIMS",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 49
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9524
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004052-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アウトラン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4052"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-08-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ee7d9f4a",
+          "md5": "66eb83db18506107e3fc8dfeaf7bb031",
+          "sha1": "a94c96ffb53080b2c098be86e715f1dc727be07d",
+          "sha256": "6ccc2bcb2c1991f5b73b242552d68bd8cc7a0fb470224f1f6c69aaf5db04b589",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "OutRun (Japan) (En)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004052-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1125"
+        },
+        {
+          "region": "eu",
+          "number": "1125"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991"
+        },
+        {
+          "region": "eu",
+          "date": "1991-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "fdd9a8d2",
+          "md5": "2c93e520772d4cdc1cf4ad54d2fcb406",
+          "sha1": "95d2055ffd679ab19f0d4ca0af62a0d565bc258e",
+          "sha256": "231f528443989b5a3792c9ff70465a5bcec69267f9ef6e722f3188aafc51941a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "OutRun (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Barrel down the straightaway and bank your way into turns as you master the world's most challenging raceway.\n\nRace at top speeds towards the finish line. Enjoy such realistic features as acceleration, lane changes, diversified terrain, sudden curves, and much more.\n\nOutrun is not just a test of who can drive the fastest, it's also a matter of who can plan the best race strategy and execute it flawlessly. Each race is different and demands a new strategy."
+        }
+      ]
+    },
+    {
+      "label": "Sega Smash Pack",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "00004052-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e6821fb1",
+          "md5": "fc30dc59f474a8722bf94d0e227b06e4",
+          "sha1": "23c69f9c11fdacd719b95106d0c92685c026c9de",
+          "sha256": "97e7ad185a922b7e81a2fd71fb7a8f53a386f66ca818c16bd2345ac95ee7b881",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "OutRun (USA) (Sega Smash Pack)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

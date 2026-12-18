@@ -1,0 +1,109 @@
+{
+  "title": "Dragon Slayer: Eiyuu Densetsu",
+  "category": "Games",
+  "developer": "Sega Falcom",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.7575
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-554200",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ドラゴンスレイヤー英雄伝説"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5542"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-09-16"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "01bc1604",
+          "md5": "442792d738d31b3b7f512ff30b701ba9",
+          "sha1": "f67c9139bbc93f171e274a5cd3fba66480cd8244",
+          "sha256": "556bbab109cffd8bd68e387f0e82490a779eae3b63e8f78590d53ddcce3819db",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dragon Slayer - Eiyuu Densetsu (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "少年は勇者となり、勇者は輝きを増して英雄となる。そして、英雄は新たなる伝説を誕生させる。\n\nファーレーン王国を襲った悲劇から10年……。束の間の平和を取り戻した世界の影で、王位継承者・セリオス王子に忍び寄る陰謀の魔の手! イセルハーサの伝説となる、英雄たちの冒険の旅は、今始まる!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The boy becomes a warrior, and the warrior, shining ever brighter, becomes a hero. And the hero gives birth to a new legend.\n\nTen years since the tragedy that struck the Kingdom of Farlane... In the shadow of a world that has regained a fleeting peace, the evil hand of conspiracy creeps toward Prince Selios, heir to the throne! The adventure of the heroes who will become the legend of Iselhasa begins now!!"
+        }
+      ]
+    }
+  ]
+}

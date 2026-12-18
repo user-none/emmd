@@ -1,0 +1,34 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Jump Kill Final Boss",
+          "code": "BT3A-WA7T"
+        },
+        {
+          "name": "Infinite Items",
+          "code": "AJXT-YA5C\nAJYA-YA4J\nAJ3A-YA80"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time",
+          "code": "FFEE49:00AD"
+        },
+        {
+          "name": "Infinite Attempts",
+          "code": "FFEBF5:0040"
+        },
+        {
+          "name": "Infinite Items",
+          "code": "FFEE11:0008\nFFEE13:0008\nFFEE1D:0008\nFFEE15:0008\nFFEE17:0008"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFEBF3:0003"
+        }
+      ]
+    }
+  ]
+}

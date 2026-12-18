@@ -1,0 +1,90 @@
+{
+  "title": "Nekketsu Koukou Dodgeball-bu: Soccer Hen MD",
+  "category": "Games",
+  "developer": "Aspect",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.3461
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-74033-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "熱血高校ドッジボール部 サッカー編ＭＤ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-74033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "PALSOFT"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-08-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "f49c3a86",
+          "md5": "ff7a9a6fb74a640f40f10dff53e9cf4d",
+          "sha1": "d865b01e58a269400de369fc1fbb3b3e84e1add0",
+          "sha256": "a088325b1072d7e6e35d5f6a6835b0c3105f63f7c60a9dd0d92c20ff4f22e799",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Nekketsu Koukou Dodgeball-bu - Soccer Hen MD (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ko",
+          "text": "열혈고교 피구부와 함께 새로운 축구의 세계를 경험해 보라!!!\n\n식중독으로 몸져 누운 축구부를 대신해서 전국 축구대회에 출전하게 된 「열혈고교 - 피구부」! 혼자서 게임기에 도전해보거나, 친구와 함께 승부도 겨루어 볼 수 있는 이 게임은 한 팀이 6명으로 구성된 색다른 축구 게임이다. 과연 전국축구대회의 우승 트로피는 누구에게 갈 것인가! 한번 도전해 보기 바란다!!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ko",
+          "text": "Experience a new world of soccer with the Hot-Blooded High School Dodgeball Club!!!\n\nTaking the place of the soccer club, laid up in bed with food poisoning, the \"Hot-Blooded High School Dodgeball Club\" enters the national soccer tournament! In this game you can take on the console alone or compete against a friend, and it is an unusual soccer game in which each team is made up of 6 players. Who will win the national soccer tournament trophy? Give it a try!!!"
+        }
+      ]
+    }
+  ]
+}

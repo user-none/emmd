@@ -1,0 +1,99 @@
+{
+  "title": "College Slam",
+  "category": "Games",
+  "developer": "Iguana UK",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81576-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81576"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-02-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "96a42431",
+          "md5": "5481f0cbab22ca071dad31dd3ca4f884",
+          "sha1": "0dbbe740b14077fe8648955f7e17965ea25f382a",
+          "sha256": "52cc1c3e7abed5bb3887fe5a5af96a763a8072faad19a1042a61a2567026d705",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "College Slam (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Welcome to the College Slam arena! The crowd's on their feet... over 40 college teams, cheerleaders... fight songs... all the rivalry... all the madness! There's a wild dunk... the backboard shatters! This is the slammingest hoops action ever... and there's more... head-to-head, tournament, and season-long play! College Slam is gonna take you to school."
+        }
+      ]
+    }
+  ]
+}

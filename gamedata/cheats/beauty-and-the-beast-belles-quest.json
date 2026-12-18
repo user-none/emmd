@@ -1,0 +1,38 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enable Level Select",
+          "code": "RFET-A610"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "WAZA-BRHL"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AC5T-AAA0"
+        },
+        {
+          "name": "Invincibility",
+          "code": "B45A-AN9W"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R04T-A6YT"
+        },
+        {
+          "name": "Untouchable",
+          "code": "CD9T-AA5W"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FF070F:0005"
+        }
+      ]
+    }
+  ]
+}

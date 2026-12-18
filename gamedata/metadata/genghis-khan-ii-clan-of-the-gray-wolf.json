@@ -1,0 +1,196 @@
+{
+  "title": "Genghis Khan II: Clan of the Gray Wolf",
+  "category": "Games",
+  "developer": "Koei",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9111
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76066-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-76066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "87a281ae",
+          "md5": "cf67700c0ef63427307634d2404901fc",
+          "sha1": "4c1151413a261ad271543eeb64f512053f261a35",
+          "sha256": "94efa72e970266710995b489a1d6b88e1a03635a230b41d9a5cd2268757f25d4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Genghis Khan II - Clan of the Gray Wolf (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Unleash Mongol Hordes!\n\nIn an age of conflict, you have been chosen to rule. Military strength, as well as political artistry must be used to build an empire that spans the continents. Legendary sages and warriors will be your companions - or your bitter foes!\n\nLead your knights, samurai and elephants across the blazing sands of Arabia, through the Burmese jungle and into the grassy hills of the British Isles. Cross the Silk Road with Marco Polo and debate policy with Thomas Aquinas. Give the order to attack from the safety of your fortress or march to war at the head of your legions. Be careful to groom a successor and your great dynasty will live on.\n\nSoon all will bow before your might!\n\n- Conquer Mongolia or the entire world\n- Play Genghis Khan, King John, Philip II or any of 12 other world-class rulers\n- Choose from 16 historical military units, including knights, samurai and war elephants"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76103-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "蒼き狼と白き牝鹿 元朝秘史"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Aoki Ookami to Shiroki Mejika: Genchou Hishi"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-76103"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-03-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 1310720,
+          "crc32": "10be1d93",
+          "md5": "9111580bdb40e4ac83a4c3f023b17628",
+          "sha1": "0de0f798f636285da2b4d248f9894bf975b45304",
+          "sha256": "bb5d6eaa1ca79ed37f80011629736f09f3d3fa2f6ec571e5444c947f2949bbc5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Aoki Ookami to Shiroki Mejika - Genchou Hishi (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "史上最大の帝王、チンギス・ハーンの生涯を体験!\n\n草原を駆ける狼が、世界の覇者になる――愛と絆で結ばれた激動の歴史が今、あなたの前に!!\n\n時は中世――あなたはモンゴル全土、そしてユーラシア大陸全土の制覇をめざします。大いなる王、チンギス・ハーンの栄光を体験してください。\n\n- 最大2人までのマルチプレイ\n- シナリオ3編+モンゴル統一後に1編追加\n- ゲームを彩るBGMは全25曲"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Experience the Life of Genghis Khan, the Greatest Emperor in History!\n\nThe wolf that runs across the steppe becomes ruler of the world - a turbulent history bound by love and ties is now before you!!\n\nThe time is the Middle Ages - you aim to conquer all of Mongolia, and then the entire Eurasian continent. Experience the glory of the great king, Genghis Khan.\n\n- Multi-play for up to 2 players\n- 3 scenarios, plus 1 more added after unifying Mongolia\n- 25 BGM tracks to color the game"
+        }
+      ]
+    }
+  ]
+}

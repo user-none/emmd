@@ -1,0 +1,90 @@
+{
+  "title": "J. League Champion Soccer",
+  "category": "Games",
+  "developer": "Krisalis Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 8,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.2178
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-105013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "Ｊリーグチャンピオンサッカー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-105013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Game Arts"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-02-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "453c405e",
+          "md5": "b35d0a4ed54efa6a5c3ef4975aadcd35",
+          "sha1": "c28d8dac0f5582c3c2754342605764ee6e5b8af3",
+          "sha256": "ac99a58935fcadb93c9c27b4899b017379ad4633c7f74d4f078bcf9e09c4c377",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "J. League Champion Soccer (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "エキサイティングJリーグ めざせ得点王!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Exciting J.League - aim to be the top scorer!!"
+        }
+      ]
+    }
+  ]
+}

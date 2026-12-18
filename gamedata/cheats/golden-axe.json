@@ -1,0 +1,237 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "00054018-00"
+      ],
+      "code": "ETFT-AA2G"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "00054018-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 life after continue instead of 3",
+          "code": "AATT-ACHJ"
+        },
+        {
+          "name": "5 lives after continue",
+          "code": "AATT-ALHJ"
+        },
+        {
+          "name": "7 lives after continue",
+          "code": "AATT-ARHJ"
+        },
+        {
+          "name": "9 lives after continue",
+          "code": "AATT-AWHJ"
+        },
+        {
+          "name": "All Enemies Have Books",
+          "code": "HFTA-BAAC"
+        },
+        {
+          "name": "Dragons don't run away when sitting alone",
+          "code": "BTYT-CA6A"
+        },
+        {
+          "name": "Each magic pot worth 2",
+          "code": "FGXA-BJX6"
+        },
+        {
+          "name": "Each magic pot worth 3",
+          "code": "FGXA-BNX6"
+        },
+        {
+          "name": "Enabled Cheat Code Level Select",
+          "code": "AKBA-AAE6"
+        },
+        {
+          "name": "Freeze Time Continue P1",
+          "code": "ATTT-AA3C"
+        },
+        {
+          "name": "Freeze Time Continue P2",
+          "code": "A2TT-AA5E"
+        },
+        {
+          "name": "Freeze Time The Duel",
+          "code": "AKGA-AA2C"
+        },
+        {
+          "name": "Infinite credits",
+          "code": "AJTT-AA8L"
+        },
+        {
+          "name": "Infinite Credits P2",
+          "code": "AJVA-AA24"
+        },
+        {
+          "name": "Infinite hit points",
+          "code": "BB0A-AA8E"
+        },
+        {
+          "name": "Infinite Life Meter (Health) P1/P2",
+          "code": "AK0A-AA8E"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "KB7T-AA4A"
+        },
+        {
+          "name": "Infinite Lives P1/P2",
+          "code": "AK7T-AA4A"
+        },
+        {
+          "name": "Infinite magic",
+          "code": "RF7A-A6WA"
+        },
+        {
+          "name": "Infinite Magic P1/P2",
+          "code": "AV7A-AA4A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AL8T-AA24"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R08T-A6TY\nRY0T-C6VE"
+        },
+        {
+          "name": "Keep Extra Magic From Round To Round P1/P2",
+          "code": "AJYA-AA92"
+        },
+        {
+          "name": "Kill Bosses In One Hit",
+          "code": "PACT-CEXE\nPAKA-CEVL"
+        },
+        {
+          "name": "Kill Enemies In One Hit",
+          "code": "PDZT-AEY4"
+        },
+        {
+          "name": "Lizards Never Run When Get Hit",
+          "code": "AJYT-CA5E"
+        },
+        {
+          "name": "Lizards Never Run When Sleeping",
+          "code": "AAYT-CAD6"
+        },
+        {
+          "name": "Start on stage 2",
+          "code": "SA7A-BEYL"
+        },
+        {
+          "name": "Start on stage 3",
+          "code": "SA7A-BJYL"
+        },
+        {
+          "name": "Start on stage 4",
+          "code": "SA7A-BNYL"
+        },
+        {
+          "name": "Start on stage 5",
+          "code": "SA7A-BTYL"
+        },
+        {
+          "name": "Start on stage 6",
+          "code": "SA7A-BYYL"
+        },
+        {
+          "name": "Start on stage 7",
+          "code": "SA7A-B2YL"
+        },
+        {
+          "name": "Start on stage 8",
+          "code": "SA7A-B6YL"
+        },
+        {
+          "name": "Start with 1 life instead of 3 [1st credit only]",
+          "code": "ABAA-ACFW"
+        },
+        {
+          "name": "Start with 2 credits instead of 4",
+          "code": "AJ6T-BA6T"
+        },
+        {
+          "name": "Start with 2 magic pots instead of 1",
+          "code": "ABAA-AEF2"
+        },
+        {
+          "name": "Start with 4 magic pots",
+          "code": "ABAA-AJF2"
+        },
+        {
+          "name": "Start with 5 lives [1st credit only]",
+          "code": "ABAA-ALFW"
+        },
+        {
+          "name": "Start with 6 credits",
+          "code": "A26T-BA6T"
+        },
+        {
+          "name": "Start with 7 lives [1st credit only]",
+          "code": "ABAA-ARFW"
+        },
+        {
+          "name": "Start with 8 credits",
+          "code": "BA6T-BA6T"
+        },
+        {
+          "name": "Start with 9 lives [1st credit only]",
+          "code": "ABAA-AWFW"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Dummy",
+          "code": "FFFFFF:0000"
+        },
+        {
+          "name": "Invincible (Player 1)",
+          "code": "FFD003:0001"
+        },
+        {
+          "name": "Lizards Never Run When Sleeping",
+          "code": "FFD456:090F"
+        },
+        {
+          "name": "Stage Select - Stage 1",
+          "code": "FFFE2D:00"
+        },
+        {
+          "name": "Stage Select - Stage 2",
+          "code": "FFFE2D:01"
+        },
+        {
+          "name": "Stage Select - Stage 3",
+          "code": "FFFE2D:02"
+        },
+        {
+          "name": "Stage Select - Stage 4",
+          "code": "FFFE2D:03"
+        },
+        {
+          "name": "Stage Select - Stage 5",
+          "code": "FFFE2D:04"
+        },
+        {
+          "name": "Stage Select - Stage 6",
+          "code": "FFFE2D:05"
+        },
+        {
+          "name": "Stage Select - Stage 7",
+          "code": "FFFE2D:06"
+        },
+        {
+          "name": "Stage Select - Stage 8",
+          "code": "FFFE2D:07"
+        }
+      ]
+    }
+  ]
+}

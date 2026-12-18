@@ -1,0 +1,162 @@
+{
+  "title": "Dahna: Megami Tanjou",
+  "category": "Games",
+  "developer": "IGS",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.3636
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "64013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ダーナ 女神誕生"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-64013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "IGS"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-12-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4602584f",
+          "md5": "731b77ec3acab4aaf3b76cd3c8d82a41",
+          "sha1": "da0246a063e6f70933e251b9ae84587fe620d4f0",
+          "sha256": "47852507efd0e4df061149284fc295b811b470dff1a7926ef6ee252da01aabea",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dahna - Megami Tanjou (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "運命の戦いが始まった・・・・・\nそして今、新たなる女神レジェンドが始まろうとしている。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The battle of destiny has begun...\nAnd now, a new goddess legend is about to begin."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "64013-00",
+      "regions": [
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "kr",
+          "language": "ko-Latn",
+          "title": "Daana"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "kr",
+          "number": "GM8031JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "kr",
+          "name": "IGS"
+        }
+      ],
+      "languages": [
+        "ko"
+      ],
+      "release_dates": [
+        {
+          "region": "kr",
+          "date": "1992"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "10829ea1",
+          "md5": "d2c013ff76bf6672e54d0a726a82541e",
+          "sha1": "655486eaf3b197063902224a8f1cc15b664f7637",
+          "sha256": "801f09c2a52bc05a15a94244eb7c478ac1868cf91a38acd76852b1b78b5a4694",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Daana (Korea)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

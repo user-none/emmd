@@ -1,0 +1,39 @@
+{
+  "title": "Jim Power: The Arcade Game",
+  "category": "Prototypes",
+  "developer": "Loriciels",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "6MT-24083-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "1cf3238b",
+          "md5": "4ac093ab296ad0bff229431eb2bc6ea6",
+          "sha1": "38adc1f792b06637e109d4b76fbfbf57623faf3b",
+          "sha256": "19d8f7dc55d13cecdd37c2dc52664c2c60cf2fd0fab819c4a2726500777df712",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jim Power - The Arcade Game (USA) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

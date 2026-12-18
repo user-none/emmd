@@ -1,0 +1,41 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-24096-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Shot Kill Enemies And Bosses",
+          "code": "A29T-6A5T"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATFT-6A86"
+        },
+        {
+          "name": "Infinite Special Attack",
+          "code": "EA2T-6A5N"
+        },
+        {
+          "name": "Invincibility",
+          "code": "HAHT-BTW6\nHAHT-BNXL\nFTHT-AVC8\nF2HT-AVDN"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RY3T-661E"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FF8601:0002"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF882D:0004\nFF882F:0003"
+        }
+      ]
+    }
+  ]
+}

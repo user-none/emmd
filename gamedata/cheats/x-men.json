@@ -1,0 +1,259 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "All enemy hits cause less damage",
+          "code": "PCHA-DC1C"
+        },
+        {
+          "name": "All enemy hits cause much less damage",
+          "code": "PCHA-DW1C"
+        },
+        {
+          "name": "Cyclops jumps higher",
+          "code": "AAJA-A4H4"
+        },
+        {
+          "name": "Cyclops jumps much higher",
+          "code": "AAJA-AWH4"
+        },
+        {
+          "name": "Cyclops Walks On Air",
+          "code": "BVNA-CA4T"
+        },
+        {
+          "name": "Cyclops' Eye Beam can shoot thru walls",
+          "code": "A3LT-CA5G\nC3LT-CA40"
+        },
+        {
+          "name": "Cyclops' Eye-Beam Uses No Mutant Power (Except When You Duck Or Jump)",
+          "code": "ABMT-CAE2\nABNA-CAFA"
+        },
+        {
+          "name": "Cyclops' Optic Blast Uses No Mutant Power",
+          "code": "ABPA-CAC6\nABMA-CAC4"
+        },
+        {
+          "name": "Enable Level Select",
+          "code": "RFAA-E6W8"
+        },
+        {
+          "name": "Faster Intro Screens",
+          "code": "ECFT-EA7T\nAF5T-4BBY\nPLGA-E5DN\nFWKA-EA4J"
+        },
+        {
+          "name": "Gambit Jumps higher",
+          "code": "AAKT-A4FA"
+        },
+        {
+          "name": "Gambit Jumps much higher",
+          "code": "AAKT-AWFA"
+        },
+        {
+          "name": "Gambit Walks On Air",
+          "code": "BBYA-CA6R"
+        },
+        {
+          "name": "Gambit's Lethal Burst Uses No Mutant Power",
+          "code": "AB1A-CAGJ\nAB1T-CAHE"
+        },
+        {
+          "name": "Infinite Back-up Teams",
+          "code": "AW8T-CA42\nBC9T-CA80\nAL7A-CA5W\nBC7T-CA2T"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ALHA-CA9C"
+        },
+        {
+          "name": "Infinite Extra Energy",
+          "code": "AMBA-CA34\nAWJT-CA78"
+        },
+        {
+          "name": "Infinite Mutant Powers",
+          "code": "AV1A-CA8G\nAV1T-CA9C\nBDBA-CA7T\nAKWA-CA4C\nAKWA-CA7J\nALKT-CA4L\nBBET-CA2T\nAKDT-CA9J\nAKMT-CA66\nAKNA-CA7E\nBBPA-CA5C\nBBPT-CA3C\nAKPT-CA9W"
+        },
+        {
+          "name": "Infinite Switching",
+          "code": "ACKA-CA88"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AWLA-CA54"
+        },
+        {
+          "name": "Lets you use Archangel multiple times",
+          "code": "BC9T-CA80"
+        },
+        {
+          "name": "Lets you use Iceman multiple times",
+          "code": "BC7A-CA5W"
+        },
+        {
+          "name": "Lets you use Rogue multiple times",
+          "code": "BC8T-CA42"
+        },
+        {
+          "name": "Lets you use Storm multiple times",
+          "code": "BC7T-CA2T"
+        },
+        {
+          "name": "Mutant power does not regenerate",
+          "code": "ACKT-CAFT"
+        },
+        {
+          "name": "Mutant power regenerates faster",
+          "code": "TCKT-CAFT"
+        },
+        {
+          "name": "Mutant power regenerates much faster",
+          "code": "ACKT-CEFT"
+        },
+        {
+          "name": "Mutant power regenerates to full very quickly",
+          "code": "ACKT-CJFT"
+        },
+        {
+          "name": "Nightcrawler Jump On Any Height",
+          "code": "AAKA-AAD4"
+        },
+        {
+          "name": "Nightcrawler Walks On Air",
+          "code": "CBTA-CA6E"
+        },
+        {
+          "name": "Nightcrawler's Teleport Uses No Mutant Power",
+          "code": "DKWA-CA4C\nDVWA-CA6L"
+        },
+        {
+          "name": "No Enemies",
+          "code": "JLLT-CA2G"
+        },
+        {
+          "name": "No mutant power lost when Wolverine falls",
+          "code": "B5BA-CA7T"
+        },
+        {
+          "name": "Protection from falling off screen (No health lost)",
+          "code": "BDBA-CA34"
+        },
+        {
+          "name": "Protection from spikes",
+          "code": "ACJT-CAGA"
+        },
+        {
+          "name": "Some Enemies Don't Attack You",
+          "code": "E3ZT-AA2C"
+        },
+        {
+          "name": "Speed Up Gameplay",
+          "code": "ABGT-CA9J"
+        },
+        {
+          "name": "Start in Ahab's Future World",
+          "code": "A76T-EAF2"
+        },
+        {
+          "name": "Start in Asteroid M",
+          "code": "BK6T-EAF2"
+        },
+        {
+          "name": "Start in Mojo's Crunch",
+          "code": "BB6T-EAF2"
+        },
+        {
+          "name": "Start in Shi'ar Empire",
+          "code": "AV6T-EAF2"
+        },
+        {
+          "name": "Start inside Excalibur's Lighthouse",
+          "code": "A36T-EAF2"
+        },
+        {
+          "name": "Start on Excalibur's Lighthouse stage",
+          "code": "AZ6T-EAF2"
+        },
+        {
+          "name": "Start part way through Savage Land",
+          "code": "AP6T-EAF2"
+        },
+        {
+          "name": "Starts The Battle Against Juggernaut (Stage 1)",
+          "code": "X7EA-B6GR\n5BEA-ACGT"
+        },
+        {
+          "name": "Starts The Battle Against Zaldane",
+          "code": "MVEA-ALRR\n1BEA-ACGT"
+        },
+        {
+          "name": "Switch X-Men an infinite number of times",
+          "code": "ALKA-CA86"
+        },
+        {
+          "name": "Walk Through Walls",
+          "code": "HVSA-BAMR\nABSA-BB5T"
+        },
+        {
+          "name": "Walk thru walls and rocks when moving Right",
+          "code": "AVTT-AA9A\nDKWT-AA6Y\n42YT-EA82"
+        },
+        {
+          "name": "Wolverine heals himself faster",
+          "code": "P0KT-DAYW"
+        },
+        {
+          "name": "Wolverine heals himself instantly",
+          "code": "RGKT-C6Y4"
+        },
+        {
+          "name": "Wolverine heals himself much faster. See notes.",
+          "code": "AWKT-CAER"
+        },
+        {
+          "name": "Wolverine Jump On Any Height",
+          "code": "AAHT-AAGC"
+        },
+        {
+          "name": "Wolverine Walks On Air",
+          "code": "BBCT-CA5E"
+        },
+        {
+          "name": "Wolverine's claws use no mutant power",
+          "code": "ALKT-CA4L"
+        },
+        {
+          "name": "Wolverine's spin slash uses no extra mutant power",
+          "code": "ABET-CAAE\nABDT-CAG8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FFD62A:0100"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FFD62B:0020"
+        },
+        {
+          "name": "Infinite Mutant Powers",
+          "code": "FFD63A:0400"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Infinite Back-up Teams",
+          "code": "FFD729:0000"
+        },
+        {
+          "name": "Infinite Switching",
+          "code": "FFD63F:0004"
+        }
+      ]
+    }
+  ]
+}

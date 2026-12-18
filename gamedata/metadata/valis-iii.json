@@ -1,0 +1,244 @@
+{
+  "title": "Valis III",
+  "category": "Games",
+  "developer": "Nihon Telenet",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.029
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49086-01",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-49086"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "59a2a368",
+          "md5": "a50202da29099f2c9d8b1c629653a718",
+          "sha1": "bb051779d6c4c68a8a4571177990f7d190696b4a",
+          "sha256": "6404ca8b868d3eaa8939a53ffc8a14e2c53dabdbf80fafcb23f99b5f3beca52a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Valis III (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You are Yuko Ahso, a student in the Human World, called to fulfill your destiny in Dreamland. Your mission is to wield the Sword of Valis to defend Dreamland against attack from the Dark King Glames. Glames seeks more territory to replace his disappearing Dark Kingdom. His powerful Sword of Leethus is the magical counterpart to Yuko's Sword of Valis. Whoever has the pair controls enormous destructive power.\n\nYuko's twin sister, Valna, is the new Queen of Dreamland. Yuko needs Valna and her powerful magic in the battle against Glames, but Valna is trapped in a crystal block. Only with the help of Cham and her fighting spirit can Yuko free her sister. Can Yuko depend on Cham who was born of the Dark Kingdom? Yuko must defeat the evil bosses Garther and Kolilanba before Cham and Valna can help.\n\nYou must evade and destroy Glames and his subordinates. Yuko, Valna and Cham can slide, high-jump and use special attacks with fire, ice and thunder. Increase your power by picking up attack items as you go. But time is running out. The fate of Dreamland hangs in the balance!"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-49086-01",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "8a60468e",
+          "md5": "6549d25af1cf40c18a869f73a19757a4",
+          "sha1": "80dd7740d9fe112e4565add8be32302d484d0996",
+          "sha256": "d6179e60b04f081cf6e1238eb2b218e7fa19d5842d9e143aa5cca5cfe640662c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Valis III (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retro-Bit",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-49086-01",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "5fc96d96",
+          "md5": "149c1f47438118630e106e8e351fcbb3",
+          "sha1": "9fdd01d2fb44bb266608eb8a148a5e0e6cb85696",
+          "sha256": "54a5795d9ee22480318b61e13453028b648e57ebefdbab0ff25a47292dde9a0d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Valis III (World) (Retro-Bit)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49023-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ヴァリスIII"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-49023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Renovation Game"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-03-22"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4d49a166",
+          "md5": "f22adcdb3907b108f4ae96cb65069ca7",
+          "sha1": "640c3d4f341c8a9b19e5deafae33e7742f109e2d",
+          "sha256": "2273099c221afe007e193dc11850909c5cc99c0fb49189ab4a53392602e7b0a2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Valis III (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "噂のドラマティック・アクションゲームがメガドライブに初登場！！\n\nこの世を構成する３つの世界…魔界・夢幻界・そして人間界のバランスが、魔界の王・グラメスの夢幻界侵攻によって崩れようとしていた。魔界の鬼族の娘・チャムは「ヴァリスの剣」を持つ人間界の少女・優子のもとへと飛んだ…。\n\nアクションとドラマ性の融合をめざす「ヴァリス」シリーズの最新作にして最高傑作がビジュアル満載でメガドライブに初登場！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The Much-Talked-About Dramatic Action Game Makes Its Mega Drive Debut!!\n\nThe balance of the three worlds that make up this existence... the Dark World, the Dream World, and the Human World... was about to collapse due to the invasion of the Dream World by Glames, king of the Dark World. Cham, a daughter of the demon clan of the Dark World, flew to Yuko, a girl of the Human World who holds the \"Sword of Valis\"...\n\nThe newest and greatest masterpiece of the \"Valis\" series, which aims to fuse action and drama, makes its Mega Drive debut packed with visuals!!"
+        }
+      ]
+    }
+  ]
+}

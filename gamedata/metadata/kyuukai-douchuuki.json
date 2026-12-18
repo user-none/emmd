@@ -1,0 +1,117 @@
+{
+  "title": "Kyuukai Douchuuki",
+  "category": "Games",
+  "developer": "Namco",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0575
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14103-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "球界道中記"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14103"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Namco"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-07-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "de48dce3",
+          "md5": "5407fbb67cc8664760d073c72c04f392",
+          "sha1": "40e771ace8f89e40d3315be698aa68effd617c5c",
+          "sha256": "e4292f814b540a19393d73895a566bc7a34e2c01deab9f03d90758401b6935b1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Kyuukai Douchuuki (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "たろすけが打つ！投げる！走る！\n\nバッターもピッチャーもみーんなたろすけ。９リーグ41チーム、総勢779人のたろすけが氷の球場、砂漠の球場と、異色の６球場で操りひろげる大熱戦！！\n\nホップするストレート！カーブはまさにブラッシングボール！そして謎の「落ちないフォークボール」とは!?ダイナミック野球の球宴。リアリズム野球の殿堂。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Tarosuke bats! Pitches! Runs!\n\nThe batters and the pitchers are all Tarosuke. 9 leagues and 41 teams, a total of 779 Tarosukes in a fierce battle played out across 6 unusual ballparks, including an ice ballpark and a desert ballpark!!\n\nRising fastballs! Curves that are real brushback pitches! And what is the mysterious \"fork ball that doesn't drop\"!? A feast of dynamic baseball. The hall of fame of realism baseball."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "distribution": "channel",
+      "id": "T-14103-00",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "cccab8ae",
+          "md5": "7d6722c4813f4a8481346a6aa1472b6a",
+          "sha1": "c90592b3a953357ec31d162d6bbb9c7c34043066",
+          "sha256": "0471d5e8be268a981bc3f60611b924e489c593feedb38b9272e940915535b2ee",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Kyuukai Douchuuki (Japan) (Rev 1) (Beta) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

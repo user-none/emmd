@@ -1,0 +1,271 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "355e8c39"
+      ],
+      "game_genie": [
+        {
+          "name": "Always Power Of Weapon",
+          "code": "AJFT-CA2E"
+        },
+        {
+          "name": "Can select the number of lives you start with using the Sound Test number in the Option menu",
+          "code": "BTAT-DP98"
+        },
+        {
+          "name": "Invincibility",
+          "code": "1FCA-A6YT\nAFCA-AAEW\n1VCA-AJEY"
+        },
+        {
+          "name": "Pause the game and press B to advance to next section/level.",
+          "code": "RGRA-A60E"
+        },
+        {
+          "name": "Pause the game and press B to skip to the next section/level",
+          "code": "RGRA-A60L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Timer At Continue Screen",
+          "code": "FFAE23:0064"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Batman Jumps Higher",
+          "code": "TC4T-JAA0"
+        },
+        {
+          "name": "Batman Jumps Much Higher",
+          "code": "0C4T-JAA0"
+        },
+        {
+          "name": "Batman Much Slower Jump Ascent",
+          "code": "AC4T-JGA2"
+        },
+        {
+          "name": "Batman Slower Jump Ascent",
+          "code": "JC4T-JEA2"
+        },
+        {
+          "name": "Batman Walks Faster",
+          "code": "AC4A-JGE0"
+        },
+        {
+          "name": "Batman Walks Much Faster",
+          "code": "AC4A-JJE0"
+        },
+        {
+          "name": "Can select up to 20 credits in the Option menu",
+          "code": "CWNT-JAHT"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "ALJT-JA96"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "ALKA-JA36"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJCA-CA7G"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AJCA-CA6W"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJCA-CA8Y"
+        },
+        {
+          "name": "Jump higher (Batman only)",
+          "code": "S44T-JAC0"
+        },
+        {
+          "name": "Jump much higher (Batman only)",
+          "code": "144T-JAC0"
+        },
+        {
+          "name": "Keep Current Weapon Level after Dying",
+          "code": "AJCA-CA68"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "0caaa4ac"
+      ],
+      "game_genie": [
+        {
+          "name": "Don't fall when you walk off ledges (walk on air)",
+          "code": "A2HA-CA8Y"
+        },
+        {
+          "name": "Game Is Finished",
+          "code": "44ST-AB1A"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJCA-CA5C"
+        },
+        {
+          "name": "Infinite life points",
+          "code": "C2CA-CA5C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "CBCA-AR6R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "REDT-C61T"
+        },
+        {
+          "name": "Robin Jumps Higher",
+          "code": "TDTA-JACW"
+        },
+        {
+          "name": "Robin Jumps Much Higher",
+          "code": "0DTA-JACW"
+        },
+        {
+          "name": "Robin Much Slower Jump Ascent",
+          "code": "ADTA-JGCY"
+        },
+        {
+          "name": "Robin Slower Jump Ascent",
+          "code": "JDTA-JECY"
+        },
+        {
+          "name": "Robin Walks Faster",
+          "code": "ADST-JGGW"
+        },
+        {
+          "name": "Robin Walks Much Faster",
+          "code": "ADST-JJGW"
+        },
+        {
+          "name": "Start on level 1, section 4. Turn codes off after you start the level.",
+          "code": "B4ST-ABJE\nRGST-A60J"
+        },
+        {
+          "name": "Start on level 2, section 1. Turn codes off after you start the level.",
+          "code": "C4ST-ABJE\nRGST-A60J"
+        },
+        {
+          "name": "Start on level 3, section 1. Turn codes off after you start the level.",
+          "code": "F4ST-ABJE\nRGST-A60J"
+        },
+        {
+          "name": "Start on level 3, section 5. Turn codes off after you start the level.",
+          "code": "H4ST-ABJE\nRGST-A60J"
+        },
+        {
+          "name": "Start on level 4, section 3. Turn codes off after you start the level.",
+          "code": "LLST-ABJE\nRGST-A60J"
+        },
+        {
+          "name": "Start with 1 credit",
+          "code": "AGSA-AADT"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "ACSA-AADL"
+        },
+        {
+          "name": "Start with 10 lives",
+          "code": "BGSA-AADL"
+        },
+        {
+          "name": "Start with 9 credits",
+          "code": "BGSA-AADT"
+        },
+        {
+          "name": "Start with Bolo instead of Batarang",
+          "code": "ALSA-AAD0"
+        },
+        {
+          "name": "Start with Shuriken instead of Batarang",
+          "code": "AGSA-AAD0"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RYEA-C6TG"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RYEA-C6WJ"
+        },
+        {
+          "name": "Weapon does not discharge",
+          "code": "AJFA-CA8C"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "AJHA-AA44"
+        },
+        {
+          "name": "Start with weapon at level 6 firepower",
+          "code": "A4SA-AAD6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continues (Both Player)",
+          "code": "FFF64F:0009"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFF654:0100"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FFF657:0009"
+        },
+        {
+          "name": "Infinite Power",
+          "code": "FFF658:2C80"
+        },
+        {
+          "name": "Level select. Has only been tested on Gens.",
+          "code": "FFF602:2100"
+        },
+        {
+          "name": "P1 Portrait Modifier",
+          "code": "FFF674:2011"
+        },
+        {
+          "name": "P2 Portrait Modifier",
+          "code": "FFF6B4:2011"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "355e8c39"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Jump higher (Robin only)",
+          "code": "S5TA-JAEW"
+        },
+        {
+          "name": "Jump much higher (Robin only)",
+          "code": "15TA-JAEW"
+        }
+      ]
+    }
+  ]
+}

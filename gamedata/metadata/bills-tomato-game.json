@@ -1,0 +1,38 @@
+{
+  "title": "Bill's Tomato Game",
+  "category": "Prototypes",
+  "developer": "Tempest Software",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "T-113096-50",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0e1f263f",
+          "md5": "8e1f13ad0742e7b4309ac785f951fb93",
+          "sha1": "bd7abe4b2019f9aac53e8e124433f9f753390f8c",
+          "sha256": "570c61a8fd5350aaad1d5d2da5e7879d4f5903e63d7f21d4892c1eaf0a5d46f0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bill's Tomato Game (USA) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

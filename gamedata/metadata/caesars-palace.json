@@ -1,0 +1,70 @@
+{
+  "title": "Caesars Palace",
+  "category": "Games",
+  "developer": "The Illusions Gaming Company",
+  "genres": [
+    "Casino"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70146-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-70146"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "8fdaa9bb",
+          "md5": "aa6a145ddac88c7376939ec1e39469d1",
+          "sha1": "83c16e539ce332e1d33ab196b84abc1be4beb982",
+          "sha256": "32bcaeca37ddef0ed6f8850f25cb0fe57fe537b545ca780548dc91822553ec3d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Caesars Palace (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Caesars Palace stretches your entertainment dollar to the hilt with more casino gaming action than ever before available for the Genesis! With over 11 games to choose from, you'll experience the pulse-quickening excitement of casino gaming in the world famous Caesars Palace without leaving home.\n\nPlay:\n- Video poker\n- Blackjack\n- Slot machines\n- Roulette\n- Craps\n- Keno\n- Horse racing\n- Scratchers\n\nFeaturing:\n- Special-invitation only VIP tables - Make the big bucks and you may be invited to play with the big boys.\n- One-stop shopping at the ATM machines - Withdraw money, keep track of your winnings and play a scratcher at any of the ATMs scattered throughout the casino.\n- Actual casino to explore - Travel the escalators and peruse the casino to find just the right table or machine.\n- Password feature - Save your prior earnings for future use with this special password feature."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "title": "The Punisher",
+  "category": "Games",
+  "developer": "Capcom",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 2
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.25
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 58
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-12026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-12026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Capcom USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "695cd8b8",
+          "md5": "0711541847d139a7dae88958b68f92ee",
+          "sha1": "4ef2675e728903925a7b865daa75ed66bbe24829",
+          "sha256": "4b84bd9e6813233e97bae16e3fb5924aa2c459710131e9be9f1aa025787ccf27",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Punisher, The (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Evil Can Run, But It Can't Hide!\n\nLeft for dead when his family accidentally stumbled on a Mob hit, Frank Castle refused to die. Fueled by vengeance, he now wages a one-man war on the Mob. A self-appointed judge, jury and executioner, there is no escaping his verdict. The guilty must all face... The Punisher.\n\nPicking up a lead on a Mob front in New York, The Punisher blasts into action. Join him and Nick Fury as they smash their way through the streets to take on the New York underworld. Pound some sense into street punks to gain information or pick up a flame thrower and fry them into submission. Put together the clues and if you're tough enough, you'll track down and pronounce sentence on the most notorious crime lord of them all - The Kingpin!\n\n- 6 Explosive Stages\n- 1 or 2 Player simultaneous play"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-12026-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-12026-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Capcom Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "729edd17",
+          "md5": "e4361688368d9da9550b7e2443377232",
+          "sha1": "d11ec72726498e4608eefc1ef2b8a3cadb025394",
+          "sha256": "39bcecfbe293bc44e60c52fdf39851f23c177b7cb00c66a14d9996da0171c414",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Punisher, The (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

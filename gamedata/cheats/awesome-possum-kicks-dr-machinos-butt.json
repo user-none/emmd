@@ -1,0 +1,49 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-48226-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Enable Secret Options Menu",
+          "code": "FFE897:0001"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-48226-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enabled Cheat Code Secret Options Menu",
+          "code": "RFJT-A6TL\nAKKA-AA28\nRFJA-A602"
+        },
+        {
+          "name": "Invincibility",
+          "code": "CMFA-AA22"
+        },
+        {
+          "name": "Untouchable (prickly plant can still kill)",
+          "code": "R1DA-A6ZR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have Lightning Speed Power-Up",
+          "code": "FFE91D:0096"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFE8DD:000A"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFE8AE:0300"
+        }
+      ]
+    }
+  ]
+}

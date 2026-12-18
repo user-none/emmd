@@ -1,0 +1,38 @@
+{
+  "title": "Wacky Races",
+  "category": "Prototypes",
+  "developer": "Eden Entertainment Software",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "releases": [
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "T-70406-50",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "1b173f09",
+          "md5": "cac7180bd723cdb4056df77a951d7dbd",
+          "sha1": "5f310699e017e0becb4f41e7f00cb86606dbc0ed",
+          "sha256": "31b7d43f915b3453c9105066f7151f8c05db979a9823e4fbb28b5a53800ec0f0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wacky Races (USA) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

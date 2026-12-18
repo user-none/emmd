@@ -1,0 +1,326 @@
+{
+  "title": "Alisia Dragoon",
+  "category": "Games",
+  "developer": "Game Arts",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        },
+        {
+          "score": 84
+        },
+        {
+          "score": 88
+        },
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.2284
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-45033-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1039"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Game Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "28165bd1",
+          "md5": "0028a8f30e471dd14a20bf3e18f7529b",
+          "sha1": "c8a3667631fdbd4d0073e42ada9f7199d09c0cfa",
+          "sha256": "0930b77d0474e99c10690245cac12a6618b6c16420e3575379aba6e715ea797a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alisia Dragoon (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "She's Tough. She's Dangerous. She's... Alisia Dragoon\n\nThe pace is intense. Enemies come at Alisia from everywhere. And nowhere. Battle hordes of crazed barbarians, mow down mobs of poisonous centipedes, and slay squadrons of winged gargoyles. Blast enemies in waves or one by one with multi-directional, auto-targeting laser fire.\n\nRecruit killer companions like the DragonFrye, Ball O'Fire, Thunder Raven and Boomerang Lizard. Use them to hurl blistering boomerangs, fireballs, and electrical attacks. With Alisia's super-tough fighting skills, fry enemies to a crisp. And prove once and for all that you can go hand-to-hand with evil and come out the champion!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-45033-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アリシアドラグーン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-45033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Game Arts"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-04-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4d476722",
+          "md5": "87f6aeedef313d6d9d5126e55514d812",
+          "sha1": "04cf02a0004f2eba16af781dd55b946176bb9dbf",
+          "sha256": "50347db2816ede192057c121b914d4632d7f96c53a48a25dae3a70a73741a3e8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alisia Dragoon (Japan)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-45033-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1039"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Game Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d28d5c40",
+          "md5": "77be06102101759f30b416d80872c8da",
+          "sha1": "69bf7a9ebcb851e0d571f93b26d785ca87621b01",
+          "sha256": "cb4e9c98de5a048ccdddf03bcfa5d8aad678c2399f4c5651075009c59836ffd2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alisia Dragoon (USA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-45033-00",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3a6bf605",
+          "md5": "18465670f6aee7a63344410c31ca0cc4",
+          "sha1": "6cdbaafbc6095f17a79fd78a57d6189c779c3c3f",
+          "sha256": "a46db20aa49256ded03ebabb318ca2dc3d63e123a8ce33d7bd72eca10ef37c02",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alisia Dragoon (Japan) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-45033-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4bfdfe9c",
+          "md5": "651ba2f3cd428a9797da8314bdb5949b",
+          "sha1": "f70985959d9d2cbcdae54f7e8260d3ffc9fefaa1",
+          "sha256": "0fad6ed1eb698d50c2b8b72a86066d4c719e37d53cff3c09523eb463b8f292b0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alisia Dragoon (USA) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

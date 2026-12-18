@@ -1,0 +1,450 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Able to Select All Characters in Hero Mode",
+          "code": "ALHT-CR34\nBCHT-CR8T"
+        },
+        {
+          "name": "all characters turns in to wonder woman",
+          "code": "ATJA-BAS4"
+        },
+        {
+          "name": "all projectile sound like darkseid beam",
+          "code": "ATWA-BA2W"
+        },
+        {
+          "name": "Always a draw",
+          "code": "TJSA-AEL4"
+        },
+        {
+          "name": "Always Draw",
+          "code": "AA7A-ADFT"
+        },
+        {
+          "name": "Both character take less damage",
+          "code": "HAMA-AAG6"
+        },
+        {
+          "name": "Both Characters have Infinite Health",
+          "code": "FTMA-AAR2"
+        },
+        {
+          "name": "Both characters take less damage",
+          "code": "GTMA-AA08"
+        },
+        {
+          "name": "both opponents keep moving when winning",
+          "code": "ATWA-BA02"
+        },
+        {
+          "name": "both opponents keep posing fast when winning",
+          "code": "ATWA-BA1R"
+        },
+        {
+          "name": "both players can grab from anywhere",
+          "code": "ATSA-AAJC"
+        },
+        {
+          "name": "both players can make the game go dark when defeated",
+          "code": "AJ8A-BAD6"
+        },
+        {
+          "name": "Both players can't do there super moves when the player is dizzy",
+          "code": "ATSA-AAJ8"
+        },
+        {
+          "name": "both players can't move",
+          "code": "ATGT-BAAL"
+        },
+        {
+          "name": "both players has turbo controller and can't be pushed back when being punched can't jump high",
+          "code": "A2TT-AA52"
+        },
+        {
+          "name": "both players heavy attack skip animation frames",
+          "code": "AJ8A-BADA"
+        },
+        {
+          "name": "both players invincible to projectiles",
+          "code": "AN6T-CCC0"
+        },
+        {
+          "name": "both players move fast",
+          "code": "ATMT-AASN"
+        },
+        {
+          "name": "both players take less damage",
+          "code": "ATMT-AAAA"
+        },
+        {
+          "name": "can't be frozen",
+          "code": "ATST-AA24"
+        },
+        {
+          "name": "characters dont float when winning or losing",
+          "code": "AGWA-AAS2"
+        },
+        {
+          "name": "characters dont have no animation pose when winning or losing",
+          "code": "AGWA-AATA"
+        },
+        {
+          "name": "characters float higher when winning or losing",
+          "code": "AGWA-AAST"
+        },
+        {
+          "name": "characters keep bouncing off the ground when winning or losing",
+          "code": "AGWA-AATN"
+        },
+        {
+          "name": "characters never pose or win a round",
+          "code": "AGWA-AATJ"
+        },
+        {
+          "name": "Color change",
+          "code": "FEPA-AAZ4"
+        },
+        {
+          "name": "CPU always get dizzy from any attack",
+          "code": "AATT-BA5N"
+        },
+        {
+          "name": "cpu can't get dizzy",
+          "code": "AATT-BALC"
+        },
+        {
+          "name": "cpu can't jump",
+          "code": "ATKT-AA08"
+        },
+        {
+          "name": "Cpu can't jump very high,both players can't do there dizzy moves,cpu recovers from fall",
+          "code": "AAGA-AF1L"
+        },
+        {
+          "name": "CPU can't move or push back when attacked",
+          "code": "A2XT-AA2W"
+        },
+        {
+          "name": "cpu can't throw projectiles or perform there moves",
+          "code": "AAMA-AR3L"
+        },
+        {
+          "name": "CPU Does Not Fight Back",
+          "code": "ATVA-AW4E"
+        },
+        {
+          "name": "CPU does not fight back",
+          "code": "ATVA-BALE"
+        },
+        {
+          "name": "CPU doesn't fight back",
+          "code": "ATGA-BALA"
+        },
+        {
+          "name": "Cpu doesn't get dizzy",
+          "code": "AATT-AAWE"
+        },
+        {
+          "name": "CPU Don't Have No Animation",
+          "code": "2NNA-A5TW"
+        },
+        {
+          "name": "CPU Don't Have No Animation",
+          "code": "AAVA-AAAC"
+        },
+        {
+          "name": "cpu invincible to regular attacks",
+          "code": "AAGA-AA0A"
+        },
+        {
+          "name": "Cpu is stuck",
+          "code": "ATXA-BACC"
+        },
+        {
+          "name": "Cpu super moves doesn't do anything",
+          "code": "ATMA-AAA4"
+        },
+        {
+          "name": "Die and Float Away",
+          "code": "DGWA-AESR"
+        },
+        {
+          "name": "Die and hit the ground hard",
+          "code": "XGWA-AX12"
+        },
+        {
+          "name": "Different Color #1",
+          "code": "GBEA-AWD8"
+        },
+        {
+          "name": "Different Color #2",
+          "code": "GBEA-AWT8"
+        },
+        {
+          "name": "Earthquake mode",
+          "code": "JJRA-AX90"
+        },
+        {
+          "name": "fast intros",
+          "code": "AN9T-BAEJ"
+        },
+        {
+          "name": "Fight the dark clones",
+          "code": "FTMA-AAB2"
+        },
+        {
+          "name": "First Hit Wins",
+          "code": "ANMA-A2R2"
+        },
+        {
+          "name": "First Hit Wins",
+          "code": "GTMA-AA02"
+        },
+        {
+          "name": "flash tornado spin last forever",
+          "code": "A82A-AAZN"
+        },
+        {
+          "name": "flash tornado spin last longer",
+          "code": "ATKA-BA98"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AXGA-CA7C"
+        },
+        {
+          "name": "Game is always paused",
+          "code": "MEGA-AS4R"
+        },
+        {
+          "name": "Hear two different songs at the same time",
+          "code": "AA8A-AALY"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AXGT-CA54"
+        },
+        {
+          "name": "Infinite Health [Player 1]",
+          "code": "ATMA-AAGT"
+        },
+        {
+          "name": "Infinite Health for Player 1",
+          "code": "GTMA-AA0R"
+        },
+        {
+          "name": "infinite time",
+          "code": "A67A-AAD8"
+        },
+        {
+          "name": "instantly die from throws or dizzy moves",
+          "code": "AWVA-AA96"
+        },
+        {
+          "name": "invincible to regular attacks",
+          "code": "ATGA-BA0N"
+        },
+        {
+          "name": "no grabbing",
+          "code": "ATSA-BAAE"
+        },
+        {
+          "name": "no health,timer,picture on top of the gameplay screen",
+          "code": "AJ5A-BA0C\nAJ5A-BA0G"
+        },
+        {
+          "name": "Opponents usually hit themselves",
+          "code": "KTGA-BGGN"
+        },
+        {
+          "name": "P2 is orange",
+          "code": "ATTA-AA26"
+        },
+        {
+          "name": "Play as Cheetah in Hero Mode",
+          "code": "AAJA-AADR"
+        },
+        {
+          "name": "player 1 can teleport fast",
+          "code": "FTJA-AA84\nFTJA-AAR2"
+        },
+        {
+          "name": "Player 1 can't attack",
+          "code": "A2TT-AA58"
+        },
+        {
+          "name": "Player 1 Can't be stun by regular attacks",
+          "code": "AATT-BAZJ"
+        },
+        {
+          "name": "player 1 control changed like batman",
+          "code": "ATJT-BA88\nATJT-BA86"
+        },
+        {
+          "name": "player 1 control changed like darkseid",
+          "code": "DTJT-BA88\nATJT-BA86"
+        },
+        {
+          "name": "player 1 control changed like despero",
+          "code": "CTJT-BA88\nATJT-BA86"
+        },
+        {
+          "name": "player 1 control changed like the flash",
+          "code": "BTJT-BA88\nATJT-BA86"
+        },
+        {
+          "name": "player 1 doesn't get dizzy",
+          "code": "AATT-AAVW"
+        },
+        {
+          "name": "Player 1 have Infinite Health and hit CPU one time",
+          "code": "FTMA-AAP2"
+        },
+        {
+          "name": "Player 1 is at the background",
+          "code": "AAKA-AAAE"
+        },
+        {
+          "name": "Player 1 is invisible",
+          "code": "HAKA-AAA2"
+        },
+        {
+          "name": "player 1 is orange",
+          "code": "ATST-AA1N"
+        },
+        {
+          "name": "Player 2 can't jump",
+          "code": "AALA-AAC4"
+        },
+        {
+          "name": "Player 2 can't use super moves",
+          "code": "AEWA-AAPL"
+        },
+        {
+          "name": "player 2 has no animation",
+          "code": "ANVA-AAAC"
+        },
+        {
+          "name": "players can do the flash super move many times when the opponent is dizzy",
+          "code": "A85A-AAAJ"
+        },
+        {
+          "name": "players can pass through each other",
+          "code": "AJ8T-CAEA"
+        },
+        {
+          "name": "players can pass through each other",
+          "code": "ATKA-AA3R"
+        },
+        {
+          "name": "players can stay dizzy for a long time",
+          "code": "AGTA-AAFG"
+        },
+        {
+          "name": "Slow gameplay",
+          "code": "A27T-AAS2"
+        },
+        {
+          "name": "slow intro",
+          "code": "A7EA-AAAE"
+        },
+        {
+          "name": "Super Moves are easier to do",
+          "code": "RTWA-AAWA"
+        },
+        {
+          "name": "Super Moves Are Easy To Do Now",
+          "code": "RTWA-AAWG"
+        },
+        {
+          "name": "Superman freeze breath only stun players",
+          "code": "AA4T-CAB6"
+        },
+        {
+          "name": "tap any button or direction button for projectiles",
+          "code": "ATWA-BA3N"
+        },
+        {
+          "name": "the camera always move to the right side of the screen",
+          "code": "ATZA-BAZW"
+        },
+        {
+          "name": "the D-pad is reversed",
+          "code": "ATRT-BA38"
+        },
+        {
+          "name": "The Flash keeps doing his tornado spin",
+          "code": "R82T-B8DJ"
+        },
+        {
+          "name": "The Flash Tornado spin can hit players from anywhere",
+          "code": "R82T-B8AN"
+        },
+        {
+          "name": "The Flash Tornado spin can't hit players",
+          "code": "R82T-B8AC"
+        },
+        {
+          "name": "The Flash Tornado spin last forever",
+          "code": "R82T-B8DY"
+        },
+        {
+          "name": "The Flash Tornado spin makes players dizzy when hit",
+          "code": "R82T-B8A6"
+        },
+        {
+          "name": "time run out faster",
+          "code": "A67A-AAD6"
+        },
+        {
+          "name": "Time runs out faster",
+          "code": "AA7A-AAX8"
+        },
+        {
+          "name": "Unlimited time",
+          "code": "BA7A-AAX8"
+        },
+        {
+          "name": "untouchble,cpu can't perform moves",
+          "code": "AAMA-AR3L\nATGA-BA0N"
+        },
+        {
+          "name": "You always win",
+          "code": "ENSA-ASEG"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "FF1C75:0009"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "FF1C79:0003"
+        },
+        {
+          "name": "Infinite Energy P1",
+          "code": "FF119D:0080\nFF11A1:0080"
+        },
+        {
+          "name": "Infinite Energy P2",
+          "code": "FF13FB:0080\nFF13FF:0080"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF1959:0063"
+        },
+        {
+          "name": "No Energy P1",
+          "code": "FF119D:0000\nFF11A1:0000"
+        },
+        {
+          "name": "No Energy P2",
+          "code": "FF13FB:0000\nFF13FF:0000"
+        }
+      ]
+    }
+  ]
+}

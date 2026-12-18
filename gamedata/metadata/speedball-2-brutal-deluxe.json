@@ -1,0 +1,359 @@
+{
+  "title": "Speedball 2: Brutal Deluxe",
+  "category": "Games",
+  "developer": "The Bitmap Brothers",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.4965
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-69026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-69026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Arena Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "9fc340a7",
+          "md5": "ae982c9a1de304ada59b089603c7bd9c",
+          "sha1": "4598f1714fd05e74ab758c09263f7948c8ca1883",
+          "sha256": "45662bada0faceb2a70ad545ab74e698634f8e12259ce2f5168cb34ff57341d7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Speedball 2 - Brutal Deluxe (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's Not About Wins and Losses... It's About Life and Death.\n\nSpeedball: A vicious game of physical dominance, animalistic intimidation and reckless destruction. Strategy is vital to scoring points - but it's brute force that will keep you alive. As the newly assigned player-manager of Brutal Deluxe - perennial cellar-dweller in the 16-team World Speedball League - you alone can direct the greatest team turnaround in WSL history.\n\nIn the front office, you control player trades and roster changes. At the workout gym, you determine how best to develop your team. But your greatest impact will be on the deadly playfield itself. That is... if you dare face the challenge of a real sport.\n\nHot Futuristic Sports Action For 1 or 2 Players!"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-69026-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "13ee48d5",
+          "md5": "992cca7742636d7ee419a785ace5967a",
+          "sha1": "aaa5d1259d3f2fd24157d13a89e727e7b5d05640",
+          "sha256": "59a8634759689cb67d5cc96ba5618e9eba54fa2553d6a0b6f9c1fd6b98102f6c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Speedball 2 - Brutal Deluxe (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "XXXXXXXX-XX",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-06-07",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "13c803b7",
+          "md5": "ba6c09a3dc87d54e8d4234de4e847cff",
+          "sha1": "eac8744a01f946af11a36673c63a4b1df2d0742d",
+          "sha256": "87157d4632621fe933a0505d4475ab16da2f303f9cf13a5cec101e44753dcfd2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Speedball 2 - Brutal Deluxe (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-68023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スピードボール2"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Speedball 2"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-68023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "CRI"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-06-19"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "f5442334",
+          "md5": "9abbd5b0eb5998c758ed5dc603420e23",
+          "sha1": "7da217a45fafb569baee190be6a660af428cf3e5",
+          "sha256": "e993ec42e30c139c8cb7e29a20aca41982ff29d464747bd616f65272efc2f8e4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Speedball 2 (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ＡＤ２１００年。ついに究極のバトルスポーツが誕生した。\n\nいま最もあついスポーツ。それが「スピードボール」だ！リーグ・カップ・ノックアウト。選手たちを育て、トレードをおこなって最強のチームを作り上げろ。２人プレイでさらに燃える白熱のフューチャースポーツ、いま開幕！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "AD 2100. At last, the ultimate battle sport is born.\n\nThe hottest sport of the moment. That is \"Speedball\"! League, cup, knockout. Train your players, make trades, and build the strongest team. The red-hot future sport, even more intense in 2-player play, kicks off now!!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70086-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Speedball 2"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70086-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-10-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "056a6e03",
+          "md5": "8a9e5724ad9e79b70dca3e7cb81c41ce",
+          "sha1": "9c989b31de7de38bc488f825575b7f6c1db9dbee",
+          "sha256": "3179ba680038bc1231f42271531030216e836f93b96bd330ef96ba587405e6dd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Speedball 2 (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Speedball 2. A violent quasi-legal future sport with one rule: slam a solid steel ball into your opponent's goal. The only thing tougher than the brutal blood-sport is the thugs who play it. And they don't come any tougher than Brutal Deluxe, new faces at the bottom of the league, thirsting for blood and hungry for success."
+        }
+      ]
+    }
+  ]
+}

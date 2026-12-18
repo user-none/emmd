@@ -1,0 +1,113 @@
+{
+  "title": "Revolution X",
+  "category": "Games",
+  "developer": "Rage Software",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "15+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2
+        },
+        {
+          "category": "Sound",
+          "score": 1
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 1.5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81566-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81566"
+        },
+        {
+          "region": "eu",
+          "number": "T-81566-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11"
+        },
+        {
+          "region": "eu",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "5fb0c5d4",
+          "md5": "ffc3b73dfe6f1f1817bbd5981a457385",
+          "sha1": "e1c8011ff878c7d99236ddd4008dd284e1c28333",
+          "sha256": "38b8633aee0638ce5dc66052f5506466b6fd67f06694c0b4dcfa06e66f6bc17f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Revolution X (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Shoot-'Em-Up Action Straight from the #1 Arcade Mega-Hit!\n\nHere's the deal... The New Order Nation - a powerful, corrupt alliance is crushing today's youth and destroying all things fun. It's a gruesome regime, under the iron rule of Headmistress Helga, a vicious vamp whose obvious attractions are fatal.\n\nRebel! Reject! Revolt!\n\nSuddenly, America's premier rock band, Aerosmith, is abducted by NON forces. Now it's up to you to stop the destruction... and Music is the Weapon!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,269 @@
+{
+  "title": "Lethal Enforcers",
+  "category": "Games",
+  "developer": "Konami",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "peripherals": [
+    "The Justifier"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-17"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.785
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95096-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-95096"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-06-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "51d9a84a",
+          "md5": "849d73aedfd102fae1adc762bfbb6dcd",
+          "sha1": "309b41c6d4159f4f07fe9a76aca4fc4ddf45de63",
+          "sha256": "7ac1a9deb0d95cc2cffb0f7a47ddd831d4c3cc8f7013969a27665271bd2e9e0d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lethal Enforcers (USA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95096-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-95096-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-10-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ca2bf99d",
+          "md5": "b837e85dc4a002a511ca4f2a33f4e1be",
+          "sha1": "b9cc7ff3c6a50b2624358785bcadd1451e23993e",
+          "sha256": "afb7db0900395cdfdc95f8efb577a9aa815a83f95e36b03f5c702640e36360aa",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lethal Enforcers (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Experience the thrill of an arcade machine in your own home!\n\nAs a street-smart cop you've gotta stamp out crime in the toughest parts of the city and rise through the police ranks as you combat the criminals in bank robberies, high speed car chases, kidnapping and hijacking attempts. Intense digitized action in this top arcade hit conversion is brought to life as you take control of the unique Konami gun inside the pack.\n\nPackage includes unique full-size Justifier gun controller."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-95096-FF",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-08-13",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f4010503",
+          "md5": "d66b3c6eb5f4f4aceb58e62696a2b29a",
+          "sha1": "01a445cf8ed57db1be4bd2aef1107d9e2fbcdb77",
+          "sha256": "451c2c77ee10838c942a26c6090d200bbe72c6e16efb37401e24fc3ea0957718",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lethal Enforcers (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95073-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "リーサルエンフォーサーズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-95073"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-12-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f25f1e49",
+          "md5": "63038691ac82a02290404745bce53b13",
+          "sha1": "14245fccf4d7e5d1dd4ad5f426507516e71e3a06",
+          "sha256": "2a5f5a49e117e38134fb40d09296533688f0e261ded57dc90534a43560c75ffb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lethal Enforcers (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "銃撃戦体験。\n\n実写撮影によるデジタライズ映像と、リボルバー独特のガンアクション、臨場感最高の銃弾装填が、リアルすぎる興奮を生んだ。\n\nアーケードで超ヒット！ゲーム性を完全再現\nゲームシステムに特徴的なリボルバーアクションを採用。弾倉に込められた６発の弾丸は、プレイヤーに高い命中精度を要求する。銃弾を補充するタイミングは、瞬間の緊迫感を演出する。\n\n専用ガン THE JUSTIFIER 1セットが付属\n専用ガンが付属。ガンならではの自由度の高い操作性が、他のガンシューティングでは味わえないリアリティを実現。さらに２Ｐ専用ガン THE JUSTIFIER（別売り）の使用で、アーケードで大人気の２Ｐ同時プレイも可能。\n\n映画を超えるスリリングな疑似体験\n銀行強盗、麻薬取引、ハイジャックなど、組織犯罪現場を急襲。狙撃、人質救出、そしてカーチェイス。スリリングな場面を実写取込みによるリアルな映像で再現する。アクション映画のヒーロー気分を満喫できる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Gunfight Experience.\n\nDigitized footage from live-action filming, gun action unique to a revolver, and bullet reloading with the utmost sense of presence create an excitement that is almost too real.\n\nA Super Hit in the Arcades! Gameplay Fully Reproduced\nAdopts the revolver action that defines the game system. The six bullets loaded in the cylinder demand high accuracy from the player. The timing of reloading creates moments of intense tension.\n\nIncludes One Dedicated Gun, The Justifier\nA dedicated gun is included. The freedom of control only a gun can offer achieves a realism you cannot taste in other gun shooting games. In addition, using a second dedicated gun for player 2, The Justifier (sold separately), makes possible the 2-player simultaneous play that was hugely popular in the arcades.\n\nA Thrilling Simulated Experience Beyond the Movies\nRaid organized crime scenes such as bank robberies, drug deals and hijackings. Sniping, hostage rescues, and car chases. Thrilling scenes are reproduced with realistic images captured from live-action footage. Enjoy the feeling of being an action movie hero to the fullest."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-08802600"
+      ],
+      "code": "CABT-AA3A"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-08802600"
+      ],
+      "crc32": [
+        "59ccabb2"
+      ],
+      "game_genie": [
+        {
+          "name": "Start A New Game With 99 AA-8 Missiles",
+          "code": "NSDT-CAEW"
+        },
+        {
+          "name": "Start A New Game With 99 AS-8 Missiles",
+          "code": "NSDT-CAE8"
+        },
+        {
+          "name": "Start A New Game With Twice As Much Fuel",
+          "code": "6DET-CAAN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite 57mm",
+          "code": "FFC577:0009"
+        },
+        {
+          "name": "Infinite AA-7",
+          "code": "FFC57B:0009"
+        },
+        {
+          "name": "Infinite AA-8",
+          "code": "FFC579:0009"
+        },
+        {
+          "name": "Infinite AS-7",
+          "code": "FFC57F:0009"
+        },
+        {
+          "name": "Infinite AS-8",
+          "code": "FFC57D:0009"
+        },
+        {
+          "name": "Infinite Gun",
+          "code": "FFC575:0009"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-08802600"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Fuel",
+          "code": "RGFA-A6X4"
+        }
+      ]
+    }
+  ]
+}

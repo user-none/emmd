@@ -1,0 +1,261 @@
+{
+  "title": "NHL Hockey",
+  "category": "Games",
+  "developer": "Park Place Production Team",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9814
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50236-00",
+      "regions": [
+        "us"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "2641653f",
+          "md5": "1eb65c531d702935d7d70e070ad2df18",
+          "sha1": "2337ad3c065f46edccf19007d7a5be80a97520d5",
+          "sha256": "6ca62e176425cf27ed4b4b0dcfe0a8813fe994120c88ca803fc8be061e0505ba",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NHL Hockey (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Only Game to Score with the NHL!\n\nIncludes all 22 NHL teams and 2 All-Star teams - each skater modeled on 14 different attributes, such as scoring, skating, aggression, and rink awareness.\n\nAll the fast-paced action of real hockey - superior skating, body checks, and ballistic slap shots.\n\nSlip one past the goalie and you light up the board - it takes sharp skills and skates to succeed in this league!\n\nWatch out! Slashing, holding, and tripping will earn you some time in the penalty box - if the ref sees you!\n\nThis game has all the details down, including instant replay, scouting reports, realistic sounds - booing, cheering, clapping, and dynamic crowd reactions."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50236-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "EA Hockey"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "プロホッケー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20002"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-11-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "9dcdc894",
+          "md5": "48b3ed36d0966f9acc290524527887f0",
+          "sha1": "40166e9c2b40f35ba7d7cf5d07865c824c323757",
+          "sha256": "8043c258b153784fc7384249aaa6fd89371601d6df259477bb4f5d3f9a67fabf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "EA Hockey (Japan) (En)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-50236-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-09-18",
+      "media": [
+        {
+          "size": 523942,
+          "crc32": "010d8735",
+          "md5": "7edad7ed16cdda15ed02047b6791bdbd",
+          "sha1": "cfaf9e405ff76727358a34e8e524d644f1b7d1d7",
+          "sha256": "9d8795515284cb2ccd8813b84534414cae46eedeac506d8fa715743df87676ef",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NHL Hockey (USA) (Rev 1) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50236-50",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "EA Hockey"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "E187SMX"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1991-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "9bfc279c",
+          "md5": "000b06c7cba4588c3cea15d6a9fc6478",
+          "sha1": "118419e596bf07047a18d1828290019fbc4afc45",
+          "sha256": "0a9781674418d24c33e13ef3a3bc65be2c5c247b5272ce9db8e7168aa97efc59",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "EA Hockey (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "The Hottest Game on Ice!\n\nAll the fast-paced action of real hockey - high-speed skating, body checks, ballistic slap shots and fights.\n\nSlashing, holding and tripping will earn you time in the penalty box - if the ref sees you!\n\n22 international teams. Instant replay. Crowds cheer, boo and clap!"
+        }
+      ]
+    }
+  ]
+}

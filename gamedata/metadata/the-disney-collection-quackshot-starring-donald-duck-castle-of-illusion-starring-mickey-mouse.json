@@ -1,0 +1,70 @@
+{
+  "title": "The Disney Collection: QuackShot Starring Donald Duck + Castle of Illusion Starring Mickey Mouse",
+  "category": "Games",
+  "developer": "Sega Europe",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1197-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK1197-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-09-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "adfde883",
+          "md5": "bf36ba0ef9f711d812c224b99cf0542f",
+          "sha1": "991e22d7f258cba94306d16d5dd37172a34da9d3",
+          "sha256": "a2f3a2429db9213f9ae9a9e5937787293502277c81e6955280fb962f317ae7fa",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Disney Collection, The - QuackShot Starring Donald Duck + Castle of Illusion Starring Mickey Mouse (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Castle of Illusion Starring Mickey Mouse\n\nIn Castle of Illusion Mickey is on the trail of a wicked witch who has kidnapped Minnie, and you must find the seven gems in order to defeat the witch's spellbound baddies and save Minnie.\n\nQuackShot Starring Donald Duck\n\nThen join Donald in the quest to find Garuzia's Great Duck Treasure! Travel the continents searching for clues and tools, and pit your wits against the many dangers in store for you."
+        }
+      ]
+    }
+  ]
+}

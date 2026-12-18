@@ -1,0 +1,222 @@
+{
+  "title": "Sword of Sodan",
+  "category": "Games",
+  "developer": "Innerprise Software",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 2.7715
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 55
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 45
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 33
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50076-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ソード オブ ソダン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-10-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "58edb3f3",
+          "md5": "5d5d8d4bfcde93737cdd0bad207a0550",
+          "sha1": "9c17187e3eb0842c5300f69616a58baa86b769e7",
+          "sha256": "bce744ce3102983bd0a9dd890276ebd71395adfd532370b5772ba8c0a2400811",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sword of Sodan (Japan) (En)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50076-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "702601"
+        },
+        {
+          "region": "eu",
+          "number": "E168SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-12"
+        },
+        {
+          "region": "eu",
+          "date": "1991-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "9cb8468f",
+          "md5": "7b5c722bccce6f5301dd90b6d6b17f01",
+          "sha1": "088b81c3bcda86b9803b7e3f8067beb21d1d2553",
+          "sha256": "ee292b7ddac4487f020a3d63c6d8a4600c5133ad84fb0dcce4ad84221453d5a9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sword of Sodan (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Revenge Is Best Written in Blood\n\nFeaturing:\n\n- 7 challenging levels of terror and mayhem\n- Bloodthirsty foes - Fire-breathing Zombies, Warriors with Spikes, Swarms of Demon Insects, Armored Militia\n- Digitized sound effects - hear the screams of your fallen foes\n- Collect magic potions and learn their spells\n- Dual role-playing - battle Zoras' minions as hero or heroine\n- 3-level background and graphics for 3D action"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-50076-01",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "712a5fa0",
+          "md5": "45baefe60c3d5f4da3e88a0c69e6c5af",
+          "sha1": "75d811f180f1d8b889ba7fc9ec578ec8da31670f",
+          "sha256": "31a0e0c94ad10e86674f3000d0991ed8fbdc5bb43fd0b6f6d063b48da5281cc2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sword of Sodan (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

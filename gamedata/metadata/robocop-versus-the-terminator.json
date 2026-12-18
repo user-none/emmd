@@ -1,0 +1,368 @@
+{
+  "title": "RoboCop Versus The Terminator",
+  "category": "Games",
+  "developer": "Virgin Games",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        },
+        {
+          "score": 84
+        },
+        {
+          "score": 89
+        },
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.6
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 44
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70166",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-70166"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "bbad77a4",
+          "md5": "cfc3568cc985f7b73dd5afa69c9f28a4",
+          "sha1": "b67b708006145406f2a8dacb237517ededec359a",
+          "sha256": "9d2290fdd65f7fa7ea96af70abcff2fa1bb7c3f0b9f8ada0f03496d84e81a137",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "RoboCop Versus The Terminator (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "In the crumbling ruins of a world under siege, man-machine meets machine-man as legendary cyborgs clash to decide the fate of the Earth.\n\nAs RoboCop, you must travel across time into a bloody future ruled by the mechanical forces of Skynet.\n\nYou'll face attack from every angle, every moment. An unwavering army of Terminators, robotic dogs, spiders, Endoskeletons and a relentless arsenal of automated weapons await you in this veritable hell on earth.\n\nTo destroy this enemy, free its hostages and finally pierce the dark heart of a killer computer will take something more powerful than plasma rifles and laser guns: the human mind that still burns within you.\n\nBased on the Frank Miller / Walter Simonson million-selling Dark Horse comics series"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-70066-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-04-30",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ecebff29",
+          "md5": "c0ec93faf3415b23fd6863861b0f1520",
+          "sha1": "4d35cdf21f50c1cf73bacc9b8747a9eac1141e46",
+          "sha256": "592f12fd656c4673fcf98bc16f220ec9fe7a399ba95b01411c20023ace03ec5a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "RoboCop Versus The Terminator (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70043-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ロボコップ ＶＳ ターミネーター"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-70043"
+        },
+        {
+          "region": "kr",
+          "number": "GM94009JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-05-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d444e1f0",
+          "md5": "06f90c41aa7cdae56635fdd11da6c0c7",
+          "sha1": "23f5d494e69a737f2026b5c54984d0d8a98f2cb0",
+          "sha256": "a5fa684136f2e3eb8aa6abdd195ecc1d1f508729e26c4268a985fafa2a558869",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "RoboCop Versus The Terminator (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "映画で大人気のロボコップとターミネーターがメガドライブで登場！\n\n近未来、人工頭脳スカイネットにより人間社会は完全に崩壊し、支配されようとしていた。スカイネットの手先として立ちはだかるターミネーターが余りにも強力な為、人類は最終兵器ロボコップを送り込み、最後の決戦に望んだ……。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "RoboCop and the Terminator, hugely popular from the movies, arrive on the Mega Drive!\n\nIn the near future, human society had been completely destroyed by the artificial brain Skynet and was about to be ruled by it. Because the Terminators standing in the way as Skynet's agents were far too powerful, humanity sent in its ultimate weapon, RoboCop, and entered the final decisive battle......"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70216-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70166-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "85a93f8d",
+          "md5": "9d54461f3b0ad92c24dabae0c877cfce",
+          "sha1": "21348f50ccb0031108ce3fb999026688e9bef4ed",
+          "sha256": "c740ccf2a228eca0bed7ed17ed89320697008d29fca5594a4ae388a133dc8776",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "RoboCop Versus The Terminator (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "In the near future, the worlds of RoboCop and The Terminator merge into a single reality. You, as RoboCop, must save mankind by destroying the Skynet super computer in the possible future in which machines rule the Earth and Skynet is supreme.\n\nBased on the Frank Miller/Walter Simonson million-selling Dark Horse comics series."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-70066-00",
+      "id_use": "reused",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-07-27",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "2487049f",
+          "md5": "968d300afc92f858575f2a99fee8f0ec",
+          "sha1": "a1625783cf1b42d808ad4f56dde5ce1b1884218a",
+          "sha256": "d85f146efbe57bec2475c3c5ae1da887802d37f4ada6554b6c9f7141586fc641",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "RoboCop Versus The Terminator (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

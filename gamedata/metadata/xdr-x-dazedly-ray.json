@@ -1,0 +1,89 @@
+{
+  "title": "XDR: X-Dazedly-Ray",
+  "category": "Games",
+  "developer": "Affect",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.0176
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-41013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エックス・ディー・アール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-41013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "UNIPACC"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-08-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ab22d002",
+          "md5": "1d37d9209251feb175ffcf129eaa0131",
+          "sha1": "5c700cd69964645f80a852d308d0f0de22d88f83",
+          "sha256": "0c5b7fc963cd6fdb63e1ee59c4c17ba93c1e6e841c2a243872cfe5067534c714",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "XDR - X-Dazedly-Ray (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "XDRはスーパーエキサイティングなシューティングゲーム。プレーヤーは3モード・3ステップのパワーアップでシューティングの心髄を見る。4メガの大容量で、迫力のボスキャラ出現!個性豊かなグラフィックス、オプション設定でビギナーからゲーマーまで楽しめるゲームバランスとメガドライブならではの機能で君にせまる!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "XDR is a super exciting shooting game. With 3 modes and 3 steps of power-ups, the player will see the very essence of shooting. With a massive 4 megs, powerful boss characters appear! With distinctive graphics, a game balance that lets everyone from beginners to gamers enjoy it through the option settings, and features only the Mega Drive can offer, it closes in on you!!"
+        }
+      ]
+    }
+  ]
+}

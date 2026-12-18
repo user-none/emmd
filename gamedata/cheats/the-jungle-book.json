@@ -1,0 +1,185 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Gems automatically collected",
+          "code": "RHHB-06XN\nRHHB-06XR"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AMHV-0A86"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AMJV-0A54"
+        },
+        {
+          "name": "Pause the game and press A to enable free movement",
+          "code": "AANT-EAFN\nJANT-EAFL"
+        },
+        {
+          "name": "Points auto-increases",
+          "code": "RHGV-06Z4\nRHGV-06ZY"
+        },
+        {
+          "name": "Power menu",
+          "code": "AM6V-0A86"
+        },
+        {
+          "name": "Start with 10 lives",
+          "code": "HHGV-0ACC"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "GHGV-0ACC"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "GXGV-0ACC"
+        },
+        {
+          "name": "Stop the time",
+          "code": "N5JB-0A4C"
+        },
+        {
+          "name": "Untouchable",
+          "code": "R1HV-060J"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "0 Red Gems Remaining",
+          "code": "FFFA47:0030\nFFFA48:0030"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFF4DB:0009"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFFAD4:0033"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFF9BE:0035"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "b9709a99"
+      ],
+      "game_genie": [
+        {
+          "name": "If you fall into the water or into the void you will not die",
+          "code": "AA4V-2A60"
+        },
+        {
+          "name": "Jump higher",
+          "code": "AAZB-3Z7J"
+        },
+        {
+          "name": "Pause the game and press B to access the debug menu",
+          "code": "RF5B-26TE\nAF5B-2AA2"
+        },
+        {
+          "name": "The game auto-completes itself, collecting all mysteries",
+          "code": "AJ1B-2A9E\nAJ1B-2A9R"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "3fb6d92e"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Coconuts",
+          "code": "FFFB10:0009\nFFFB10:0009"
+        },
+        {
+          "name": "Infinite Coconuts",
+          "code": "FFFB10:0009\nFFFB11:0009"
+        },
+        {
+          "name": "Infinite Double Bananas",
+          "code": "FFFB0C:0009\nFFFB0C:0009"
+        },
+        {
+          "name": "Infinite Double Bananas",
+          "code": "FFFB0C:0009\nFFFB0D:0009"
+        },
+        {
+          "name": "Infinite Tribe Mask (ie. Infinite Invulnerability)",
+          "code": "FFFB12:0009\nFFFB12:0009"
+        },
+        {
+          "name": "Infinite Tribe Mask (ie. Infinite Invulnerability)",
+          "code": "FFFB12:0009\nFFFB13:0009"
+        },
+        {
+          "name": "Infinite Wooden Boomerangs",
+          "code": "FFFB0E:0009\nFFFB0E:0009"
+        },
+        {
+          "name": "Infinite Wooden Boomerangs",
+          "code": "FFFB0E:0009\nFFFB0F:0009"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "3fb6d92e",
+        "f48eb5da"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Lives",
+          "code": "AJ5V-2A4L"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJ5V-2A4T"
+        },
+        {
+          "name": "Invincibility",
+          "code": "B3SV-2N2G"
+        },
+        {
+          "name": "Jump In Mid-Air (Multi Jumps)",
+          "code": "BTZB-2A5J"
+        },
+        {
+          "name": "Jump In Mid-Air (Multi Jumps)",
+          "code": "BTZB-2A5R"
+        },
+        {
+          "name": "Jump On Any Height",
+          "code": "AAZB-2ACC"
+        },
+        {
+          "name": "Jump On Any Height",
+          "code": "AAZB-2ACJ"
+        },
+        {
+          "name": "Take objects anywhere",
+          "code": "AKVV-2A2A\nAKVB-2A9G\nAKVB-2A8C\nAKVB-2A7J"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Infinite weapons",
+          "code": "AJYV-2A3E"
+        },
+        {
+          "name": "Weapon",
+          "code": "AJYV-2A28"
+        }
+      ]
+    }
+  ]
+}

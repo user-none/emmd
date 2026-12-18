@@ -1,0 +1,263 @@
+{
+  "title": "Super Baseball 2020",
+  "category": "Games",
+  "developer": "NuFX",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.32
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50636-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "715801"
+        },
+        {
+          "region": "eu",
+          "number": "E253SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-10"
+        },
+        {
+          "region": "eu",
+          "date": "1993-09-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c17acee5",
+          "md5": "ff340542ec290b92e03aa5115ea19c78",
+          "sha1": "a6ea6dcc33d60cf4d3be75b1cc867699811f8b3a",
+          "sha256": "cce642a14ddd0d8b63bd69a52cf98577438450d7ef116eef4db49e0f6cc155e5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Baseball 2020 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "This Game Was Built to Blast!\n\nWelcome to the big leagues of the future! Pitch, hit, run and steal with amazing speed and endurance while you annihilate opposing teams with charged body armor and robotic accuracy.\n\n- Based on the smash hit arcade game!\n- Fastest baseball game on the Genesis.\n- Choose from 12 teams made up of males, females and robots.\n- Power-up your batting ability by up to 40% for humans and 80% for robots.\n- 16-megs of huge graphics with detailed player close-ups.\n- Plays like real baseball, but with unique twists that make it turbo fast and ultra radical."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106273-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "2020年スーパーベースボール"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "2020 Nen Super Baseball"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20027"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-03-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "2bbee127",
+          "md5": "7a07e37da58c5e8c2750ec7a4c1b37e9",
+          "sha1": "3d00178aecd7611c7e4ad09ea07e8436de6a5375",
+          "sha256": "158421089ff076e9da73e501135b1e8f2d930ce4fd8b95bf599d21f40113035c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "2020 Nen Super Baseball (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "スーパーベースボール・コミッショナーは語る。この過激さは、ルールのある、殺しあいだ。\n\n弱体化したベースボール界を蘇らせるために、誕生した『スーパーベースボール』。大胆なルール、最先端のテクノロジーを駆使した強化プロテクターなど、興味は尽きない。あのコミッショナーをして、その、あまりの大胆さのために「ルールある殺し合い」と語らせた、超過激なベースボールが、今日開幕する。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The Super Baseball commissioner speaks: \"This extremeness is killing each other, with rules.\"\n\n\"Super Baseball\" was born to revive the weakened world of baseball. Bold rules, enhanced protectors that make full use of cutting-edge technology and more - the fascination never ends. So bold that even the commissioner himself called it \"killing each other with rules\", ultra-extreme baseball opens today."
+        }
+      ]
+    }
+  ]
+}

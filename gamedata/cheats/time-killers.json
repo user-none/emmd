@@ -1,0 +1,89 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Cpu Never Gets The Round Like Won",
+          "code": "AL5A-GA6C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9T2A-BCFJ\nWN2A-AAFL\nCY2A-A7PN"
+        },
+        {
+          "name": "One Hit Kill Cpu",
+          "code": "9XKT-HCH4\nPDKT-G9S8\nWSKT-GAH6"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Infinite Credits P1",
+          "code": "FF96AD:0099"
+        },
+        {
+          "name": "Infinite Credits P1",
+          "code": "FF96AC:0099"
+        },
+        {
+          "name": "Infinite Credits P2",
+          "code": "FF96AF:0099"
+        },
+        {
+          "name": "Infinite Credits P2",
+          "code": "FF96AE:0099"
+        },
+        {
+          "name": "Infinite Energy P1",
+          "code": "FFAE15:0093"
+        },
+        {
+          "name": "Infinite Energy P1",
+          "code": "FFAE14:0093"
+        },
+        {
+          "name": "Infinite Energy P2",
+          "code": "FFAF69:0093"
+        },
+        {
+          "name": "Infinite Energy P2",
+          "code": "FFAF68:0093"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF9641:000A"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF9640:000A"
+        },
+        {
+          "name": "P1 Wins In Match - 0",
+          "code": "FFAF6D:00"
+        },
+        {
+          "name": "P1 Wins In Match - 1",
+          "code": "FFAF6D:01"
+        },
+        {
+          "name": "P1 Wins In Match - 2",
+          "code": "FFAF6D:02"
+        },
+        {
+          "name": "P2 Wins In Match - 0",
+          "code": "FFAF6F:00"
+        },
+        {
+          "name": "P2 Wins In Match - 1",
+          "code": "FFAF6F:01"
+        },
+        {
+          "name": "P2 Wins In Match - 2",
+          "code": "FFAF6F:02"
+        }
+      ]
+    }
+  ]
+}

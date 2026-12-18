@@ -1,0 +1,149 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-33016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "All coins worth 100",
+          "code": "SHFA-MYWY"
+        },
+        {
+          "name": "All coins worth 160",
+          "code": "SHFA-MAWY"
+        },
+        {
+          "name": "All coins worth 40",
+          "code": "SHFA-MJWY"
+        },
+        {
+          "name": "All coins worth 60",
+          "code": "SHFA-MNWY"
+        },
+        {
+          "name": "All items in the item shop are free",
+          "code": "CKBA-JA8N"
+        },
+        {
+          "name": "All items in the item shop that you can afford are free",
+          "code": "AVBA-JA84"
+        },
+        {
+          "name": "Almost infinite life",
+          "code": "BCZA-JA94"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "AJ6A-NA7A\nET7T-P6PW"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AWZA-JA94"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AT6T-NA4N\nAA6T-NA74"
+        },
+        {
+          "name": "Life meter extended by 1 at end of each round",
+          "code": "SE6T-KEYA"
+        },
+        {
+          "name": "Life meter extended by 3 at end of each round",
+          "code": "SE6T-KNYA"
+        },
+        {
+          "name": "Life meter not extended at end of each round",
+          "code": "AT6T-JA6A"
+        },
+        {
+          "name": "Start with 1 life point in life meter",
+          "code": "AGMT-JADG"
+        },
+        {
+          "name": "Start with 10 life points in life meter",
+          "code": "BLMT-JADG"
+        },
+        {
+          "name": "Start with 2 life points in life meter",
+          "code": "ALMT-JADG"
+        },
+        {
+          "name": "Start with 3 life points in life meter",
+          "code": "ARMT-JADG"
+        },
+        {
+          "name": "Start with 5 life points in life meter",
+          "code": "A0MT-JADG"
+        },
+        {
+          "name": "Start with 6 life points in life meter",
+          "code": "A4MT-JADG"
+        },
+        {
+          "name": "Start with 7 life points in life meter",
+          "code": "A8MT-JADG"
+        },
+        {
+          "name": "Start with 8 life points in life meter",
+          "code": "BCMT-JADG"
+        },
+        {
+          "name": "Start with 9 life points in life meter",
+          "code": "BGMT-JADG"
+        },
+        {
+          "name": "Start with life meter at length of 1",
+          "code": "AGMT-JADR"
+        },
+        {
+          "name": "Start with life meter at length of 10",
+          "code": "BLMT-JADR"
+        },
+        {
+          "name": "Start with life meter at length of 3",
+          "code": "ARMT-JADR"
+        },
+        {
+          "name": "Start with life meter at length of 5",
+          "code": "A0MT-JADR"
+        },
+        {
+          "name": "Start with life meter at length of 6",
+          "code": "A4MT-JADR"
+        },
+        {
+          "name": "Start with life meter at length of 7",
+          "code": "A8MT-JADR"
+        },
+        {
+          "name": "Start with life meter at length of 8",
+          "code": "BCMT-JADR"
+        },
+        {
+          "name": "Start with life meter at length of 9",
+          "code": "BGMT-JADR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FFA189:000A"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFA189:0004"
+        },
+        {
+          "name": "Infinite Money",
+          "code": "FFA198:03E7"
+        },
+        {
+          "name": "Max Energy",
+          "code": "FFA195:000A"
+        }
+      ]
+    }
+  ]
+}

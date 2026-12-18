@@ -1,0 +1,74 @@
+{
+  "title": "Elitserien 96",
+  "category": "Games",
+  "developer": "High Score Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172096-00",
+      "regions": [
+        "se"
+      ],
+      "product_numbers": [
+        {
+          "region": "se",
+          "number": "E362SMNI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "se",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "sv"
+      ],
+      "release_dates": [
+        {
+          "region": "se",
+          "date": "1995-12-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9821d0a3",
+          "md5": "add607e0dd5b9f294bb5a246d8946aed",
+          "sha1": "085fb8e6f0d2ff0f399de5c57eb13d9c9325dbae",
+          "sha256": "f6aa13c269dab69df0eeacae64a199f85836a7775638e167d0fae1be190855ca",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Elitserien 96 (Sweden)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "se",
+          "language": "sv",
+          "text": "Nästa Generation Hockey\n\nHar du drömt om att spela i samma lag som Håkan Loob eller Raimo Helminen? Eller att ditt favoritlag erövrar SM-bucklan varje år? Nu kan detta bli verklighet genom Elitserien '96, uppföljaren till förra årets succespel Elitserien '95, från Electronic Arts.\n\nElitserien '96 är det mest realistiska hockeyspelet någonsin, där du har full kontroll över spelarna och händelserna på rinken. Spelet innehåller en mängd nya finnesser bl a:\n\n- 60% mer animeringar.\n- Klara dig ifrån trängda lägen med \"spin-o-rama\" funktionen.\n- Tre svårighetsgrader.\n- Möjlighet att kasta handskarna och göra upp med en störande motspelare.\n- 5 minutersutvisningar."
+        },
+        {
+          "region": "se",
+          "language": "en",
+          "translated_from": "sv",
+          "text": "Next Generation Hockey\n\nHave you dreamed of playing on the same team as Hakan Loob or Raimo Helminen? Or of your favorite team winning the SM trophy every year? Now this can become reality through Elitserien '96, the follow-up to last year's hit game Elitserien '95, from Electronic Arts.\n\nElitserien '96 is the most realistic hockey game ever, where you have full control over the players and the events on the rink. The game contains a number of new refinements, including:\n\n- 60% more animations.\n- Get out of tight situations with the \"spin-o-rama\" function.\n- Three difficulty levels.\n- The option to drop the gloves and settle things with an annoying opponent.\n- 5 minute penalties."
+        }
+      ]
+    }
+  ]
+}

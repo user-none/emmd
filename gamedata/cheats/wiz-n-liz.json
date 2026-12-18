@@ -1,0 +1,56 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-113026-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AMEA-AA5Y"
+        },
+        {
+          "name": "Infinite Energy For Bosses",
+          "code": "AMGT-EA4Y"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALSA-AA8J"
+        },
+        {
+          "name": "Invincibility For Bosses",
+          "code": "R1GT-E6VG"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-113026"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy For Bosses",
+          "code": "AMGT-EA80"
+        },
+        {
+          "name": "Invincibility For Bosses",
+          "code": "R1GT-E6ZL"
+        },
+        {
+          "name": "Unlimited Lives",
+          "code": "ALSA-AA7A"
+        },
+        {
+          "name": "Unlimited Time",
+          "code": "AMET-AA3A"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Time",
+          "code": "FF3403:0032"
+        }
+      ]
+    }
+  ]
+}

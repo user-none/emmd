@@ -1,0 +1,109 @@
+{
+  "title": "Mario Lemieux Hockey",
+  "category": "Games",
+  "developer": "Alpine Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1210-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1210"
+        },
+        {
+          "region": "eu",
+          "number": "1210"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-12"
+        },
+        {
+          "region": "eu",
+          "date": "1992-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "f664eb6c",
+          "md5": "84e09489bcf97ab325908e449bc9efc5",
+          "sha1": "34cb9c26030c5a0e66dc7de3302bb50633e4dbb6",
+          "sha256": "575584e33ec22ee0986bfe44dd4f76d0b10a02933a32e22233783af44413fa46",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mario Lemieux Hockey (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Check him out...\n\nMario rips towards you. Check him into the glass. Nab the puck. Pass to an open winger for the give-&-go. Then break free at mid-ice to connect. And slam home a 90 mph slapshot.\n\nClose up.\n\nIt's life-sized, gut-tightening action. He steals the puck, turns it up ice. You unload a body-crushing check. He drops his gloves...It's a fight! A jab. An uppercut. A roundhouse. And there's the whistle! Lose, and you chill out in the penalty box.\n\nYou're drafted.\n\nPlay on one of 16 fast and furious teams from Montreal to L.A. Pull from three sets of frontliners. Between periods, flip through 14 pages of hot stats. Major stuff. Major mayhem. After all, you're playing with Mario Lemieux!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "e833067e"
+      ],
+      "game_genie": [
+        {
+          "name": "Get repeat on pick-up of 3-way gun",
+          "code": "GDNT-AA6N"
+        },
+        {
+          "name": "Keep weapons after dying",
+          "code": "H2WT-AA8L"
+        },
+        {
+          "name": "Repeat lasts forever",
+          "code": "RZ8T-A6TR"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "7cd8169e"
+      ],
+      "game_genie": [
+        {
+          "name": "Get repeat on pick-up of 5-way gun",
+          "code": "RHNT-A6Z6"
+        },
+        {
+          "name": "Get repeat on pick-up of fission gun",
+          "code": "KDNT-AA5Y"
+        },
+        {
+          "name": "Get repeat on pick-up of missiles",
+          "code": "DDNT-AA7E"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AJWT-AA70"
+        },
+        {
+          "name": "Infinite Lives The Purchase of Weapons, etc. (Lives are not used)",
+          "code": "AJ0A-AA98"
+        },
+        {
+          "name": "Repeat lasts twice as long",
+          "code": "CDNT-A6GG"
+        },
+        {
+          "name": "Shields cost 2 crystals",
+          "code": "AMNT-AAHC"
+        },
+        {
+          "name": "Shields cost 6 crystals",
+          "code": "A5NT-AAHC"
+        },
+        {
+          "name": "Shields granted for each crystal",
+          "code": "AHNT-AAHC"
+        },
+        {
+          "name": "Shields last 30 seconds",
+          "code": "BCRA-ARBN"
+        },
+        {
+          "name": "Shields last until next level",
+          "code": "98RA-B93N"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Invincibility",
+          "code": "SACA-AE0L\n3JCA-AHGN"
+        },
+        {
+          "name": "Start With 39 Lives",
+          "code": "E6JT-AAEG"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FF803B:0009"
+        }
+      ]
+    }
+  ]
+}

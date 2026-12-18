@@ -1,0 +1,232 @@
+{
+  "title": "Tom Mason's Dinosaurs for Hire",
+  "category": "Games",
+  "developer": "Sega Interactive Development Division",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1050-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1050"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "39351146",
+          "md5": "e4c6cbf1a2ea36404fb69667cd080b4f",
+          "sha1": "d006efbf1d811e018271745925fe00ca6d93f24f",
+          "sha256": "cc4c9a0ce4a3e792eb22f24f6faf1857712ad59313860026d085459bb017b056",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tom Mason's Dinosaurs for Hire (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Dino Dudes with Major Attitudes!\n\nA psycho-dictator unleashes mobs of biogenetic dinosaur freaks. These four Dinosaurs For Hire take on the mission. Blasting through hordes of ninjas and prehistoric beasts the size of skyscrapers.\n\n\"If It Ain't Been Shot, Shoot It!\"\n\n- Archie is the no-nonsense leader of Dinosaurs For Hire. This Tyrannosaurus Rex's philosophy is seek out trouble and eliminate it.\n- Triceratops Lorenzo loves Hawaiian shirts as much as he loves explosions!\n- Reese the Stegosaurus is the team's wild card! Quick to anger, he'll use a cannon to swat a fly."
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "MK-1035-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-03",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3a538d98",
+          "md5": "dfd00ced5a0cf06ad6ce2930707e4b23",
+          "sha1": "001ea3f0648264ef9e206a1ca85bf7d7ef113517",
+          "sha256": "2be5d6fd9e6e8b2cb15532ba6403b34e7f61c63d46c943e0143a557918ac6b2b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tom Mason's Dinosaurs for Hire (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-1050-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-04-26",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "54c77d3e",
+          "md5": "7b38a12a0673b86c542d9d601f3bf6f9",
+          "sha1": "101b97769ddd54e04f6c0c1d46d194fc78cb6f22",
+          "sha256": "7b9797791ba21699fbee2c6e501efabec28ed3cfc14d443cbff9e3ad1232111e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tom Mason's Dinosaurs for Hire (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "MK-1050-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-04-27",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "16000453",
+          "md5": "2c64241c31024f877d30307f0d28f21d",
+          "sha1": "944af2e25e9ab5ecf82fe5da1c55113edeee8709",
+          "sha256": "25fc4933194efe22aa83cc4685ab14ac38353e27b81823a4bf141c96672d86c8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tom Mason's Dinosaurs for Hire (USA) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 4",
+      "content": "beta",
+      "id": "MK-1050-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-05-02",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "8954dee9",
+          "md5": "c6d15f7e64341c1a12fd093108231b1a",
+          "sha1": "2a04b30cf4930631bdb6c031ecd12c23387c278b",
+          "sha256": "a42f34633d7886f9d1f6056498ec0b564f9a7126ca5f539ed4ee8d0fb2ec022e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tom Mason's Dinosaurs for Hire (USA) (Beta 4)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

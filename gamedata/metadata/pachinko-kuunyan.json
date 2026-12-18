@@ -1,0 +1,89 @@
+{
+  "title": "Pachinko Kuunyan",
+  "category": "Games",
+  "developer": "Soft Vision",
+  "genres": [
+    "Casino"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.0625
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-73013-02",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "パチンコクーニャン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-73013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Soft Vision"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-12-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "9d137e7f",
+          "md5": "b6eb8070b6f454eecfefc3663576eac5",
+          "sha1": "84c3395c6dc123737d9da94e0392f3f30be59182",
+          "sha256": "e941e8bab0cced6798bf139c83a10f14789fd8ddab262b928e93d608fcc2115d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pachinko Kuunyan (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "『ＹＯＫＯＨＡＭＡ・パチパチ中華街』\n\nラー油の香りと活気に満ちた、ちょっと変わったパチンコアイランドです。\n\nこの中華街、もとはごく普通の中華街だったのですが、ここに住むある中国人が“パチンコ”に目をつけ、この中華街にパチンコ店をオープンしたのでした。するとどうでしょう。アッという間に大人気。パチンコ店は次々と増え、９店舗にもなりました。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "\"Yokohama Pachi-Pachi Chinatown\"\n\nA slightly unusual pachinko island, full of energy and the aroma of chili oil.\n\nThis Chinatown was originally an ordinary Chinatown, but one Chinese resident took notice of \"pachinko\" and opened a pachinko parlor here. And what do you know? It became hugely popular in no time. Pachinko parlors kept popping up one after another, until there were 9 of them."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Don't lose Fezi-copter when you die or change",
+          "code": "A47T-RA42"
+        },
+        {
+          "name": "Extra life every 10,000 pts. instead of 50,000",
+          "code": "AHTA-RAA2"
+        },
+        {
+          "name": "Extra life every 100,000 pts.",
+          "code": "CDTA-RAA2"
+        },
+        {
+          "name": "Extra life every 250,000 pts.",
+          "code": "E1TA-RAA2"
+        },
+        {
+          "name": "Finding a 1-UP gives you 0 more lives",
+          "code": "AD4A-RACC"
+        },
+        {
+          "name": "Finding a 1-UP gives you 5 more lives",
+          "code": "A14A-RACC"
+        },
+        {
+          "name": "Fly",
+          "code": "AH1A-RAAC"
+        },
+        {
+          "name": "Heart Replenished Every 5 Dollars Instead of 25",
+          "code": "A13T-RAD4"
+        },
+        {
+          "name": "Heart Replenished Every 50 Dollars",
+          "code": "LD3T-RAD4"
+        },
+        {
+          "name": "Heart replenished every 99 dollars",
+          "code": "XH3T-RAD4"
+        },
+        {
+          "name": "Infinite Controllable Jump",
+          "code": "AM1A-RA40\nAM1A-RA32"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "D9ZT-RAEW"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "D90A-RABE"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "RH0A-R6VA"
+        },
+        {
+          "name": "Invincibility",
+          "code": "DDAT-RN5E"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RYAT-T6XW\nR1ZT-R6VW"
+        },
+        {
+          "name": "Invincible!",
+          "code": "A5ZT-RA6T"
+        },
+        {
+          "name": "Jump higher",
+          "code": "SH1A-SCX6"
+        },
+        {
+          "name": "Jump in mid-air (multi-jump)",
+          "code": "RH1A-R61Y"
+        },
+        {
+          "name": "Keep Speed Shoes After Touching Enemies",
+          "code": "AXZT-RA68\nAXZT-RA7E"
+        },
+        {
+          "name": "Keep Weapon Balls After Touching Enemies",
+          "code": "AMZT-RA7R"
+        },
+        {
+          "name": "Keep Weapon Court Sword After Touching Enemies",
+          "code": "AXZT-RA7J"
+        },
+        {
+          "name": "Kill enemies that walk/move on the ground just by touching them (you normally have to jump on them to kill them)",
+          "code": "B2AA-TA8C"
+        },
+        {
+          "name": "Shields last 1/2x normal",
+          "code": "D54A-RAHA"
+        },
+        {
+          "name": "Shields last 1/3x normal",
+          "code": "CX4A-RAHA"
+        },
+        {
+          "name": "Shields last 2x normal",
+          "code": "SD4A-RAHA"
+        },
+        {
+          "name": "Shields last 3x normal",
+          "code": "0X4A-RAHA"
+        },
+        {
+          "name": "Shields last forever",
+          "code": "AXYT-RA48"
+        },
+        {
+          "name": "Start With 1 Heart For The First Life Instead of 2",
+          "code": "AGFA-RABA"
+        },
+        {
+          "name": "Start With 1 Life After Using a Continue Instead of 5",
+          "code": "AFET-TAA2"
+        },
+        {
+          "name": "Start With 1 Life Iin a New Game Instead of 5",
+          "code": "AGET-RAFY"
+        },
+        {
+          "name": "Start With 10 Lives (New Game)",
+          "code": "CCET-RAFY"
+        },
+        {
+          "name": "Start With 10 Lives After Using a Continue",
+          "code": "CBET-TAA2"
+        },
+        {
+          "name": "Start With 3 hearts (1st Life)",
+          "code": "ARFA-RABA"
+        },
+        {
+          "name": "Start With 5 Hearts (1st Life)",
+          "code": "A0FA-RABA"
+        },
+        {
+          "name": "Start With 50 Lives (New game)",
+          "code": "LCET-RAFY"
+        },
+        {
+          "name": "Start with 50 lives after using a continue",
+          "code": "LBET-TAA2"
+        },
+        {
+          "name": "Start With 99 Lives (New game)",
+          "code": "XGET-RAFY"
+        },
+        {
+          "name": "Start with 99 lives after using a continue",
+          "code": "XFET-TAA2"
+        },
+        {
+          "name": "Start with max hearts at 1 instead of 2",
+          "code": "AGFA-RAA2"
+        },
+        {
+          "name": "Start with max hearts at 3",
+          "code": "ARFA-RAA2"
+        },
+        {
+          "name": "Start with max hearts at 5",
+          "code": "A0FA-RAA2"
+        },
+        {
+          "name": "Walks On Air",
+          "code": "DDYT-RA8G"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1 Hit Kill Bosses",
+          "code": "FFC5AF:0000"
+        },
+        {
+          "name": "Infinite Controllable Jump",
+          "code": "FFC69E:FFF0"
+        },
+        {
+          "name": "Infinite Hearts (Hits)",
+          "code": "FFA5D7:0002"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFA5D5:0005"
+        },
+        {
+          "name": "Infinite/Max Money",
+          "code": "FFA5CF:0099"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "master_codes": [
+    {
+      "code": "R19T-R6Z8",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AKTA-AA5A\nAJ6T-AA9E\nAJTT-AA54"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKDT-AA4C"
+        },
+        {
+          "name": "Infinite Potions",
+          "code": "AK7T-AA7G"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RY8T-A6Y4"
+        },
+        {
+          "name": "Unlimited Lives",
+          "code": "E34A-JABG"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FF01C0:00E6"
+        },
+        {
+          "name": "Infinite Lives (Alternate Code)",
+          "code": "FF13AF:0005"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF0A7B:0010"
+        },
+        {
+          "name": "Invincible",
+          "code": "FF13B1:00FF"
+        }
+      ]
+    }
+  ]
+}

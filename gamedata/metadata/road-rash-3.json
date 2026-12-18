@@ -1,0 +1,192 @@
+{
+  "title": "Road Rash 3",
+  "category": "Games",
+  "developer": "Monkey Do Productions",
+  "genres": [
+    "Action",
+    "Racing"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50966-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "734701"
+        },
+        {
+          "region": "eu",
+          "number": "E306SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-03"
+        },
+        {
+          "region": "eu",
+          "date": "1995-03-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "15785956",
+          "md5": "dce9b99a3d692cb4463f9f35d278659b",
+          "sha1": "b2324833bf81223a9626a6060cafc203dd203468",
+          "sha256": "1da6a37c09ab87370334cb26dc0339bee85a6b581d3dc7216dc880a71a52aae6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Road Rash 3 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "150-MPH Bike Brawl"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-7752-1",
+      "id_use": "own",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-11-19",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b6626083",
+          "md5": "e4b400ed10d7573d6e4447492ab8ae2e",
+          "sha1": "2cbba62bc9ab1dc3b3ec18a5eb867643021ac552",
+          "sha256": "ba6e5c7e79626c9a513a2ce9899c25c724df60ecfeafbc0e2da8249f30220bee",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Road Rash 3 (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

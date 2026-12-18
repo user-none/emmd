@@ -1,0 +1,223 @@
+{
+  "title": "Michael Jackson's Moonwalker",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.25
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.1431
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004028-00",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "マイケルジャクソンズ ムーンウォーカー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4028"
+        },
+        {
+          "region": "us",
+          "number": "1013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-08-25"
+        },
+        {
+          "region": "us",
+          "date": "1990-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "6a70791b",
+          "md5": "7baf9fb775ee130bd7a4a779cb3bb612",
+          "sha1": "8960bac2027cdeadb07e535a77597fb783e1433b",
+          "sha256": "1f09b10515bcb95e9624a4ea3103ce76c834fdf0f84f9ba4470a31a657d40657",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Michael Jackson's Moonwalker (Japan, USA) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "\"Michael!\" Katy's voice rings out - you've found her! But more children are still lost! Can you stop the psycho mastermind Mr. Big and his goon squad before they kidnap all the kids?\n\nYou can, if you're Michael Jackson! Moonwalk on muggers, lean on meanies, and pop the punks! Outfight, outjump, outdance! Move like only Michael can, to the beat of Smooth Criminal, Beat It, Billie Jean, and Bad!\n\nNo bad guy can last through Michael's Star Magic! Punch down gangsters in Club 30. Rumble in the streets. Swing, spin, and kick past graveyard ghouls. Chill in the caverns, then sizzle 'em with ultra-tech weapons in Mr. Big's hideout.\n\nExperience the baddest video game ever. Defy physics with Michael's dancing! You never lose your cool. See it and be it - Michael Jackson's Moonwalker!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00004028-01",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "マイケルジャクソンズ ムーンウォーカー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1013"
+        },
+        {
+          "region": "jp",
+          "number": "G-4028"
+        },
+        {
+          "region": "eu",
+          "number": "1013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1991-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "11ce1f9e",
+          "md5": "73b63cac3f15bfe4a7bad170654878a9",
+          "sha1": "70d9b760c87196af364492512104fa18c9d69cce",
+          "sha256": "5d262584ee80aebbe8a83d4b03606d7c1086fc3c03e1cd22d11151d24ba7b9f1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Michael Jackson's Moonwalker (World) (Rev A)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00004017-00",
+      "id_use": "reused",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-04-24",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "dc7ed8c1",
+          "md5": "a72e7aa20c5f5ad49e8f51a79a7e9db6",
+          "sha1": "6ce4ce7af4265d9be6bfe5021eb64839a73fdac6",
+          "sha256": "232aa9e2d15ae585e338ae6add37e021f7a46b8c5c694bfef857f804b7939315",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Michael Jackson's Moonwalker (Japan, USA) (En) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

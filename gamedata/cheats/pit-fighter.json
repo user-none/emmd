@@ -1,0 +1,187 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Hit K.O.s (on all opponents & players)",
+          "code": "WHDT-2MYE"
+        },
+        {
+          "name": "Always Fight Blue Buzz in Grudge Matches",
+          "code": "AK4T-2A5T"
+        },
+        {
+          "name": "Always Grudge Match",
+          "code": "AB7T-3YFE"
+        },
+        {
+          "name": "Always Powered Up",
+          "code": "ACBA-2AHJ"
+        },
+        {
+          "name": "Attacking Your Enemy While He / She is Down Will Drain His / Her Energy Quicker",
+          "code": "PWFT-2CEE"
+        },
+        {
+          "name": "Both players can play as Ty",
+          "code": "HDPT-31BT"
+        },
+        {
+          "name": "Boxes Don't Get Used Up",
+          "code": "R1YA-26XC"
+        },
+        {
+          "name": "Computer always automatically selects Buzz as your fighter",
+          "code": "CMRT-2CNG"
+        },
+        {
+          "name": "Computer selects your fighter 1",
+          "code": "CHRT-2CNG"
+        },
+        {
+          "name": "Computer selects your fighter 2",
+          "code": "C1RT-2CNG"
+        },
+        {
+          "name": "cpu always powered up",
+          "code": "VVJA-3AW6"
+        },
+        {
+          "name": "Cpu Get O.K",
+          "code": "AVGT-3AFT"
+        },
+        {
+          "name": "Cpu Gets O.K",
+          "code": "AVGT-3AFY"
+        },
+        {
+          "name": "Cpu Never Gets Knockdown In Grude Match",
+          "code": "AZKA-3A7E"
+        },
+        {
+          "name": "Evasive moves (Buzz's roll, Kato's flip, & Ty's cartwheel) only goes to the right",
+          "code": "WCHT-2MYE"
+        },
+        {
+          "name": "Evasive moves are unpredicatble (Buzz's roll, Ty's cartwheel, & Kato's flip)",
+          "code": "D8DT-2CM8"
+        },
+        {
+          "name": "Grudge Match opponent is wearing red instead of blue",
+          "code": "AK4T-2A5Y"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "5CFA-2AFJ\n98FA-2AFL\nS4FA-20PN\n9WFA-3GPG"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "RF4A-2602"
+        },
+        {
+          "name": "Infinite Time To Select Fighter",
+          "code": "A1PA-2A1W"
+        },
+        {
+          "name": "Little Time To Select Fighter",
+          "code": "A1PA-2A1N"
+        },
+        {
+          "name": "No opponent for most matches / Instant win",
+          "code": "AK4T-2A5R"
+        },
+        {
+          "name": "Opponents will taunt excessively after knocking you down",
+          "code": "CPLT-2TNW"
+        },
+        {
+          "name": "Play as an alternate Buzz",
+          "code": "ADRT-2PMC"
+        },
+        {
+          "name": "Play as the Bosses",
+          "code": "BMRA-3A3A"
+        },
+        {
+          "name": "Player 1 can only select Buzz / Player 2 can only select Ty",
+          "code": "DHPT-31B2"
+        },
+        {
+          "name": "Player 1's selection screen rapidly scrolls between Kato & Buzz / Player 2 can only choose Ty",
+          "code": "1HPT-35B8"
+        },
+        {
+          "name": "Player 2 joins in automatically",
+          "code": "NCBT-2N2A"
+        },
+        {
+          "name": "Power Pill Lasts Until Death Or End of Match",
+          "code": "ALBA-2A9R"
+        },
+        {
+          "name": "Start With 1 Life",
+          "code": "AFYT-2AAJ"
+        },
+        {
+          "name": "Start With 2 Lives",
+          "code": "AKYT-2AAJ"
+        },
+        {
+          "name": "Start With 3 Lives",
+          "code": "APYT-2AAJ"
+        },
+        {
+          "name": "Start With 5 Lives",
+          "code": "AZYT-2AAJ"
+        },
+        {
+          "name": "Start With 6 Lives",
+          "code": "A3YT-2AAJ"
+        },
+        {
+          "name": "Turbo Controller",
+          "code": "AWBT-3ALC"
+        },
+        {
+          "name": "untouchable",
+          "code": "FCBT-2ADC"
+        },
+        {
+          "name": "When you die your body remains on the floor after you continue",
+          "code": "ADXT-2PTE"
+        },
+        {
+          "name": "You And The Cpu Always Powered Up",
+          "code": "A9DA-3AS4"
+        },
+        {
+          "name": "You can only throw an opponent to the right",
+          "code": "JXLT-3HBR"
+        },
+        {
+          "name": "Your shadow stays in one spot on the floor",
+          "code": "ACAT-2A0E"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FF2B7F:00D8"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "1st Enemy is frozen - Instant win",
+          "code": "FF2D25:0001"
+        },
+        {
+          "name": "2nd Enemy is frozen - Instant win",
+          "code": "FF2DF3:0001"
+        }
+      ]
+    }
+  ]
+}

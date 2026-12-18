@@ -1,0 +1,155 @@
+{
+  "title": "Turbo OutRun",
+  "category": "Games",
+  "developer": "Tiertex",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.1041
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 42
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 31
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001123-00",
+      "regions": [
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ターボアウトラン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4053"
+        },
+        {
+          "region": "eu",
+          "number": "1123"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-03-27"
+        },
+        {
+          "region": "eu",
+          "date": "1992-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "0c661369",
+          "md5": "32fb1f12205e350cfe2bb66616043b59",
+          "sha1": "3e4b9881dde758ef7bb090b39d3556d9bc0d9f1e",
+          "sha256": "2de62cab795be6731021e1e1d369ae512ebb631ad212efb60394485f7acdc186",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Turbo OutRun (Japan, Europe) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "A wild ride across the U.S., from New York to Los Angeles. To make it to L.A., you must overcome extreme climate and terrain changes, the police and your racing rival. Are you up to the challenge?"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00001123-00",
+      "id_use": "retail",
+      "regions": [
+        "jp",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-12-09",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "2a7f2b36",
+          "md5": "2dfece94b43477a87b2c3ac0e74b5cfa",
+          "sha1": "9695c91c42f635e6b3a046ca813d3cbe6d180a83",
+          "sha256": "ed18667cfc2c2d93bc1a443f366a7dd98e0d20825968fee5cd237d3496019cad",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Turbo OutRun (Japan, Europe) (En) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

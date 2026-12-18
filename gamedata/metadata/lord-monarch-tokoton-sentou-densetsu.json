@@ -1,0 +1,113 @@
+{
+  "title": "Lord Monarch: Tokoton Sentou Densetsu",
+  "category": "Games",
+  "developer": "Sega Falcom",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Sega Mouse"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.808
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-005534-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ロードモナーク・とことん戦闘伝説"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5534"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-06-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "238bf5db",
+          "md5": "5e06d2de451ecc57a9a91577bb0dc59c",
+          "sha1": "9b5c71d70de132c8ba6f2adfdeba43077f76ac3e",
+          "sha256": "38f8a0bdfc8a773f09ca4b75514867492e40259cc469860d0ac3f2e2cf13a666",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lord Monarch - Tokoton Sentou Densetsu (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "オリジナルストーリーで楽しめるリアルタイム・シミュレーション!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A real-time simulation you can enjoy with an original story!"
+        }
+      ]
+    }
+  ]
+}

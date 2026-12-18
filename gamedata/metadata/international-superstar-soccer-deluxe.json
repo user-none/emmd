@@ -1,0 +1,106 @@
+{
+  "title": "International Superstar Soccer Deluxe",
+  "category": "Games",
+  "developer": "Factor 5",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 8,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95196-50",
+      "regions": [
+        "eu",
+        "br"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-95196-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Konami"
+        },
+        {
+          "region": "br",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-09"
+        },
+        {
+          "region": "br",
+          "date": "1997-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9bb3b180",
+          "md5": "494d00e7c0a3ee5448e6b82fa091bac8",
+          "sha1": "ccc60352b43f8c3d536267dd05a8f2c0f3b73df6",
+          "sha256": "bcbf3bc1fc9f637af86d95b2c1d784de64a7e7cf61050d4029c8642f357df223",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "International Superstar Soccer Deluxe (Europe, Brazil) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "The most playable soccer game of them all has now arrived for your Megadrive. Realistic sprites with 36 teams featuring recognisable celebrity players. Increased CPU intelligence to challenge beginners and experts alike. Choose from 16 formations, 8 strategies, 20 players and 9 adjustable player skills. Eight way play possible with adaptor."
+        }
+      ]
+    }
+  ]
+}

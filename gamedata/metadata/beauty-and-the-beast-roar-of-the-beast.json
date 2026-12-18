@@ -1,0 +1,118 @@
+{
+  "title": "Beauty and the Beast: Roar of the Beast",
+  "category": "Games",
+  "developer": "Sunsoft",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15116-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-15116"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "13e7b519",
+          "md5": "a1ad9ddac033d6ea7d6ff1fe34aff627",
+          "sha1": "e98c7b232e213a71f79563cf0617caf0b3699cbf",
+          "sha256": "ea1cb1e2832b8a2ea306e48f4aafa76351629b5888b9e82181a2b811d303c075",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Beauty and the Beast - Roar of the Beast (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Unleash the Beast. Now you command all his power and fury - and you'll need every ounce of it. Because unless each battle is won, you'll remain a hideous Beast forever.\n\nFirst, protect your castle from hordes of vile beings - sinister creatures, vicious rats, blood-thirsty spiders! The battle rages through the dark, dusty castle. Then it spills out into the icy forest, as you leap from tree to tree, branch to branch. But watch out! Packs of hungry wolves are on the prowl.\n\nNow face the wrath of angry villagers who've pillaged your castle. Regain your stolen valuables with the help of Lumiere, Cogsworth and Mrs. Potts. Then escape to the castle rooftop - only to confront Gaston in hand-to-hand combat!\n\nSummon all the brute strength you can, because you're in for the fight of your life... and it's going to get ugly."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "title": "The Simpsons: Bart vs. the Space Mutants",
+  "category": "Games",
+  "developer": "Imagineering",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-081026-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81026"
+        },
+        {
+          "region": "eu",
+          "number": "T-81026-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-06"
+        },
+        {
+          "region": "eu",
+          "date": "1992-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "c8620574",
+          "md5": "447ecc45d56903738fb21c0fdce477ab",
+          "sha1": "3cf4447a0a883c78645c6faded28c51e0d8c0d63",
+          "sha256": "5cf5210d842fa30e7362875e6647ac39a32d2618056e54994f2df281622b23a2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Simpsons, The - Bart vs. the Space Mutants (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Hello, fellow humans! Bartholomew J. Simpson here, with important news: Space mutants are invading Springfield!\n\nThat's right, man! A buncha totally gross monsters are taking over the bodies of the people who live here - and they wanna build a weapon that's gonna take over the entire planet!\n\nPretty cool, huh?\n\nAnyway, only I can see 'em 'cause of my X-ray glasses - so I have to stop 'em! I've gotta spraypaint things, get radical on my skateboard, use my slingshot, and generally be a nuisance, man.\n\nSo if you care about this sorry planet, you'll do the right thing. Save the Earth! Buy this game!\n\nThanks, man."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "T-08102601",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81026"
+        },
+        {
+          "region": "eu",
+          "number": "T-81026-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "db70e8ca",
+          "md5": "b87cb990d9238f252a4dd89077aa180e",
+          "sha1": "2d42143c83ec3b4167860520ee0a9030ef563333",
+          "sha256": "3ec68c5b211eec43d1fda14732701c47fa9fdb1b2946536ce804ec8d193f5511",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Simpsons, The - Bart vs. the Space Mutants (USA, Europe) (Rev A)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

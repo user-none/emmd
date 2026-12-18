@@ -1,0 +1,334 @@
+{
+  "title": "Lightening Force: Quest for the Darkstar",
+  "category": "Games",
+  "developer": "Technosoft",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 98
+        },
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.6146
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1143",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1143"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c8f8c0e0",
+          "md5": "bb6b10927e6238206e9a7ba8c7d91a14",
+          "sha1": "ab5bd9ddbfc07d860f44b9c72d098aef2581d1d8",
+          "sha256": "238ce3580bea34ede9ae5fb59263d822ed9400baaee6b402ed3370bebd1203c1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lightening Force - Quest for the Darkstar (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Quest for the Darkstar\n\nYou must lead the battle against the evil Lohun Empire. Their computer system is poised to destroy your Galaxy Federation's defenses. Lead the attack on their heavily defended military planet. Knock out the planet's command center to pave the way for the invasion force.\n\nTake the fight underwater to destroy massive marine battle cruisers. Launch magnetically charged photon blasts at alien bio-machines. Twist through the labyrinthine structure of the enemy's Bio-Base. There you'll meet your final objective, the destructive regenerating computer. Cut loose with the Thunder Sword, your most powerful energy beam, as you battle this ultimate weapon.\n\n- 9 stages of awesome multiple screen graphics and incredibly challenging gameplay\n- Use 10 different weapons systems against colossal enemy warriors"
+        }
+      ]
+    },
+    {
+      "label": "Sega Ages",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "MK-1143",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1572864,
+          "crc32": "ca90ff51",
+          "md5": "177c25937f32342a5e071e500c48c484",
+          "sha1": "9a2dbae344a9f0cf161c211fa1edc52abc5e5915",
+          "sha256": "e80eb3233df8322af0dd7e64c0cc2e9c11536fe77d616551fefc5ba41cadb178",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lightening Force - Quest for the Darkstar (USA) (Sega Ages)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1143-50",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Thunder Force IV"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1143-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-12-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e7e3c05b",
+          "md5": "66cac77bb663a6951c942b0722232a03",
+          "sha1": "ecbc2bfc4f3d8bbd46b398274ed2f5cc3db68454",
+          "sha256": "fb40409520abb5226e0ab58c3b13211d6941631b378c5179a57b3449814a10e4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Thunder Force IV (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "The massive computer supposedly destroyed by the Thunder Force team was only damaged! The Federation is sending a ship to destroy this menace once and for all! The ship is ready. Now all we need is the best pilot in the galaxy!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-18063-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サンダーフォースIV"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Thunder Force IV"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18063"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Technosoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-07-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "8d606480",
+          "md5": "c0c59e835ca2cfba29f4c0f5293986f6",
+          "sha1": "44be21dead3b55f21762a7c5cf640eec0a1769d9",
+          "sha256": "1950560594416d2bba700c05c6ce21591647c59863fa4afe2d10f871f290679d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Thunder Force IV (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "絶賛の嵐を巻き起こしたスーパーSTG「サンダーフォースIII」から2年\n大容量8メガROMを得て、更にハイパワーSTGとして生まれ変わる。\n\n- 2部構成シナリオによる壮大なゲーム展開。\n- 強力なアイテム群を満載、シリーズ最強NEWウェポンも登場！\n- 迫力ある大画面、上下自由スクロールモードを新搭載。\n- 華麗なグラフィックによる衝撃の多重スクロール・シーン！\n- 全ステージを多彩に演出するクリアなサウンド更にステレオ対応の効果音もクオリティアップ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Two years after the super STG \"Thunder Force III\" stirred up a storm of acclaim, it is reborn as an even more high-powered STG with a massive 8 megabit ROM.\n\n- A grand game unfolding through a two-part scenario.\n- Loaded with powerful items, including the series' strongest new weapon!\n- Newly equipped with a powerful large-screen, free vertical scrolling mode.\n- Stunning multi-scrolling scenes with gorgeous graphics!\n- Clear sound giving each stage its own varied atmosphere, plus improved quality stereo sound effects!"
+        }
+      ]
+    },
+    {
+      "label": "Sega Ages",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-18063-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Thunder Force IV"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1572864,
+          "crc32": "311d9d4a",
+          "md5": "b77aa8fd1be05a7d617db95d232a522a",
+          "sha1": "5ad43f7920ec34ee338175f05a00193cdc89cb33",
+          "sha256": "906f8a1c84d57ce875b8d7405e1e348ec66fc70671731c847d751665ebc584fc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Thunder Force IV (Japan) (En) (Sega Ages)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "title": "Barney's Hide & Seek Game",
+  "category": "Games",
+  "developer": "Realtime Associates",
+  "genres": [
+    "Education",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1534-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1534"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-06-01"
+        }
+      ],
+      "barcodes": [
+        "0 10086 01534 8"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "1efa9d53",
+          "md5": "644dcd9ae972b6b63fce63c17d12620d",
+          "sha1": "64ebe54459267efaa400d801fc80be2097a6c60f",
+          "sha256": "7ee0f78843a3f8437e7262fd9a8f172825432be88a41e44a578801423f1a3e8b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Barney's Hide & Seek Game (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Barney is it in a \"super-dee-duper\" adventure! He searches for four friends and Baby Bop on the farm, underwater, and through other playful scenes. Children will love the discovery and fun they have with Barney!\n\n- Barney names favorite things like toys and animals. Children always win and Barney never gets hurt!\n- Hear more than 100 words and 200 familiar phrases like \"I love you!\" in Barney's own voice.\n- Barney helps with counting, matching and problem solving. He shows how to cross streets safely and dispose of trash.\n- Barney has a unique self play feature! When your child stops playing, Barney shows what to do next!"
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "MK-1534-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-06-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 957482,
+          "crc32": "19d9dc81",
+          "md5": "434fbd3020f98201cea85d7e602b5212",
+          "sha1": "405d1abe448e8d24786a5383f62e4e2833af392f",
+          "sha256": "524ee84e866d41c61e227dcbafcc89bb419a4b91e2fcbac8640c8ee51c0f4143",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Barney's Hide & Seek Game (USA) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-106223-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Ball Possession Time",
+          "code": "FF5975:0099"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF5973:0059"
+        },
+        {
+          "name": "P1 Score Always 0",
+          "code": "FF56DB:00"
+        },
+        {
+          "name": "P2 Score Always 0",
+          "code": "FF577B:00"
+        }
+      ]
+    }
+  ]
+}

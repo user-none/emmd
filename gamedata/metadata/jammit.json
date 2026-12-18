@@ -1,0 +1,125 @@
+{
+  "title": "Jammit",
+  "category": "Games",
+  "developer": "GTE ImagiTrek",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70296-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-70296"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d91b52b8",
+          "md5": "946d261192111ed5baaae7c7d917d1be",
+          "sha1": "2f43bfd04f563a67f4a2c8b8e36c541c19913a50",
+          "sha256": "ec2ecedd27a3f82d4437602e8a6b0c4d152cb5cdeca6d7b38b1187abd0bddd11",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jammit (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Okay, here are the rules - there are none! No stats. No squeaky-clean courts, high-priced players or NBA (Nerds and Babies Association) rules. This is Jammit - where you play on the streets and push to the limit. Flaunt it. Man, you look too good. Forget those robots in jerseys. We used digitized players for this game. Taunt it. Tell 'em to back off, pay up or front this. Or shut up and let the ball do your dissin'. Shove it. Hey, you do what it takes to win. And sometimes it takes a jab in the ribs and a push in the back. Pick it. 1 or 2 player action. 3 killer opponents. 8 different 1-on-1 games. Slam it. \"Slam Cam\" lets you show off your dunking moves from the view of the brutalized basket. Keep it. Passwords save your best games. Just in case some fool doubts how good you really are. Face it. You're gonna get a little dirty. And this game's gonna get a lot dirty. Get it? Now Jammit.\n\nFree CD featuring music by Shyheim, College Boyz, Brother Cane, Gilby Clarke, Cracker, The Auteurs"
+        }
+      ]
+    }
+  ]
+}

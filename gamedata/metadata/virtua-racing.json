@@ -1,0 +1,323 @@
+{
+  "title": "Virtua Racing",
+  "category": "Games",
+  "developer": "Sega AM2",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5826
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1229-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1229"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7e1a324a",
+          "md5": "3d4e16e2743d453f206b1c305b12cd27",
+          "sha1": "ff969ae53120cc4e7cb1a8a7e47458f2eb8a2165",
+          "sha256": "291e74f9b4d5a2c0f2b7cbf6f2e0fbf72c16cb6d83b1f58dda78209f9a64c486",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Virtua Racing (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The #1 Arcade Racing Game Now Comes to Genesis!\n\n- New Sega SVP Micro chip technology creates Spectacular 3D polygon graphics and provides incredible speed!\n- 4 Playable Views You Can Change On-The-Fly!\n- 3 Exciting Courses: Beginner, Medium and Expert. Race against the clock, 15 other cars, or previous best times.\n- 2-Player Split Screen Option - race head-to-head against a friend.\n- Select Automatic or a 7 Speed Manual Transmission."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1229-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1229"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-05-27"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9624d4ef",
+          "md5": "f77b8ea51b161c0e2fa9a9caef3ea491",
+          "sha1": "2c3812f8a010571e51269a33a989598787d27c2d",
+          "sha256": "4239e75eb42db439eb68e5a3ced67679598192898db08ca2402d0607621aa891",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Virtua Racing (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1229-00",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "79cadf6e",
+          "md5": "a2f1e7e3bc8f7e5ddc0862135b4c30de",
+          "sha1": "7b20041c3c808125bdd35076932d4ce085286710",
+          "sha256": "a88378a32634bffc2479e81ba6a4db7dcaf8963b407bdf4bf8a0beb9694eb547",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Virtua Racing (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-7001-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バーチャレーシング"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-7001"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-03-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "53a293b5",
+          "md5": "ca12f83dbeb44a134062a1f444e4a90a",
+          "sha1": "0ad38a3ab1cc99edac72184f8ae420e13df5cac6",
+          "sha256": "2dd15dc92d0a80b2589df7802e141737fd78b08e26e8b44c6157bf6bb477f1e7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Virtua Racing (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "4つの視点から、時速300kmの高速バトルを体感!!\n\nカスタム演算チップ「セガ バーチャ プロセッサー」とは?\n\n- 1秒間に9000ポリゴンを表示!\n- メガドライブの12倍の高速演算処理!\n\n「セガ バーチャ プロセッサー」なくしてこのバーチャ レーシングは実現不可能!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Experience high-speed battles at 300 km/h from four viewpoints!!\n\nWhat is the custom processing chip, the \"Sega Virtua Processor\"?\n\n- Displays 9000 polygons per second!\n- High-speed processing 12 times that of the Mega Drive!\n\nWithout the \"Sega Virtua Processor\", this Virtua Racing would be impossible!!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50256-00"
+      ],
+      "code": "R19T-R6ZT",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-106213-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Credits",
+          "code": "AMET-EA2L"
+        },
+        {
+          "name": "Freeze Time Lava",
+          "code": "ALEA-EA7A"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ALNA-EA9T\nALGT-EA56\nRZ6T-E6VA"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AL7A-EA24"
+        },
+        {
+          "name": "Untouchable",
+          "code": "R0NA-E60W\nR0GT-E6XJ"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy (Can Still Die In Lava)",
+          "code": "FFE029:001B"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFE021:0009"
+        },
+        {
+          "name": "Infinite Secondary Weapon",
+          "code": "FF5B49:0046"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-50256-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Enabled Cheat Code Level Select In Options",
+          "code": "RHAA-E6VA\nRHBT-E6VL\nRHAA-E6XG"
+        },
+        {
+          "name": "Freeze Time Lava",
+          "code": "ALCT-EA4T"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "AMCA-EA4C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ALFA-EA3C\nALLT-EA88"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AL5A-EA80\nAMVT-EA64"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RGET-E6YA"
+        },
+        {
+          "name": "The lava doesn't move up.",
+          "code": "ALET-EA38"
+        },
+        {
+          "name": "Untouchable",
+          "code": "R0LT-E60A\nR0FA-E6TR"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-50256-00"
+      ],
+      "crc32": [
+        "21dbb69d"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Secondary Weapon",
+          "code": "FF4B47:004B"
+        }
+      ]
+    }
+  ]
+}

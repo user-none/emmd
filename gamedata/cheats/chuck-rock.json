@@ -1,0 +1,186 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Heart Restores Health Fully",
+          "code": "SG5T-B2T4"
+        },
+        {
+          "name": "Heart Worth Nothing",
+          "code": "AW5T-AA24"
+        },
+        {
+          "name": "Hit enemies from anywhere when you throw a rock (large rocks only)",
+          "code": "RG5A-A6TL"
+        },
+        {
+          "name": "Hit enemies from anywhere with your belly (B button)",
+          "code": "AL4A-AA76"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AXRA-AA3Y"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AECT-EADG"
+        },
+        {
+          "name": "Invincibility",
+          "code": "A5AA-AN8E"
+        },
+        {
+          "name": "Jump higher",
+          "code": "8MDA-B97G"
+        },
+        {
+          "name": "Jump higher (moon jump)",
+          "code": "AC9A-AALT"
+        },
+        {
+          "name": "Less Health On Lives After 1st Life",
+          "code": "ANCT-EAD8"
+        },
+        {
+          "name": "Mega Moon Jump with a very slow landing",
+          "code": "AMAT-AA8L"
+        },
+        {
+          "name": "Protection From Drowning",
+          "code": "AXHA-AA6J"
+        },
+        {
+          "name": "Rocks don't sink in lava/mud/tar",
+          "code": "ADYA-AADN\nAMXT-AA4A"
+        },
+        {
+          "name": "Rocks don't sink in lava/mud/tar, but will disappear after 20 seconds",
+          "code": "ADYA-AADN"
+        },
+        {
+          "name": "Start On Level 1, Zone 2",
+          "code": "AJAT-EABA"
+        },
+        {
+          "name": "Start On Level 1, Zone 3",
+          "code": "ANAT-EABA"
+        },
+        {
+          "name": "Start On Level 1, Zone 4",
+          "code": "ATAT-EABA"
+        },
+        {
+          "name": "Start On Level 1, Zone 5",
+          "code": "AYAT-EABA"
+        },
+        {
+          "name": "Start On Level 2, Zone 1",
+          "code": "AJAT-EAA2"
+        },
+        {
+          "name": "Start On Level 2, Zone 2",
+          "code": "AJAT-EAA2\nAJAT-EABA"
+        },
+        {
+          "name": "Start On Level 2, Zone 3",
+          "code": "AJAT-EAA2\nANAT-EABA"
+        },
+        {
+          "name": "Start On Level 2, Zone 4",
+          "code": "AJAT-EAA2\nATAT-EABA"
+        },
+        {
+          "name": "Start On Level 3, Zone 1",
+          "code": "ANAT-EAA2"
+        },
+        {
+          "name": "Start On Level 3, Zone 2",
+          "code": "ANAT-EAA2\nAJAT-EABA"
+        },
+        {
+          "name": "Start On Level 3, Zone 3",
+          "code": "ANAT-EAA2\nANAT-EABA"
+        },
+        {
+          "name": "Start On Level 4, Zone 1",
+          "code": "ATAT-EAA2"
+        },
+        {
+          "name": "Start On Level 4, Zone 2",
+          "code": "ATAT-EAA2\nAJAT-EABA"
+        },
+        {
+          "name": "Start On Level 4, Zone 3",
+          "code": "ATAT-EAA2\nANAT-EABA"
+        },
+        {
+          "name": "Start On Level 4, Zone 4",
+          "code": "ATAT-EAA2\nATAT-EABA"
+        },
+        {
+          "name": "Start On Level 5, Zone 1",
+          "code": "AYAT-EAA2"
+        },
+        {
+          "name": "Start On Level 5, Zone 2",
+          "code": "AYAT-EAA2\nAJAT-EABA"
+        },
+        {
+          "name": "Start On Level 5, Zone 3",
+          "code": "AYAT-EAA2\nANAT-EABA"
+        },
+        {
+          "name": "Start With 10 Lives",
+          "code": "BEAT-EABW"
+        },
+        {
+          "name": "Start With 2 Lives",
+          "code": "AEAT-EABW"
+        },
+        {
+          "name": "Start With 6 Lives",
+          "code": "AYAT-EABW"
+        },
+        {
+          "name": "Start With 8 Lives",
+          "code": "A6AT-EABW"
+        },
+        {
+          "name": "Start With Less Health On 1st Life",
+          "code": "ANAT-EAEY"
+        },
+        {
+          "name": "Unlimited Health (Alternate)",
+          "code": "B5RA-AA3Y"
+        },
+        {
+          "name": "Unlimited Lives (Alternate)",
+          "code": "BTCT-EA5E"
+        },
+        {
+          "name": "Walk faster (when you're not carrying a rock)",
+          "code": "AR9A-AAC2\nASDT-AADR"
+        },
+        {
+          "name": "Walk faster when you're carrying a large rock",
+          "code": "AR9T-AAE8"
+        },
+        {
+          "name": "Walk normal speed when you're carrying a large rock (you won't slow down)",
+          "code": "AL9T-AAE8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF06D5:0007"
+        },
+        {
+          "name": "Unlimited Lives",
+          "code": "FF06D1:0003"
+        }
+      ]
+    }
+  ]
+}

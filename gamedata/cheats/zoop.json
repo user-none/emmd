@@ -1,0 +1,27 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-13908600"
+      ],
+      "game_genie": [
+        {
+          "name": "Disable Game Over",
+          "code": "BA8A-AA2R"
+        },
+        {
+          "name": "Each Piece You Get Counts As 2",
+          "code": "1BFA-BLZY"
+        },
+        {
+          "name": "Eliminate Any Shape",
+          "code": "HBEA-AA3L"
+        },
+        {
+          "name": "You Only Need 1 Purple Spring To Clear All The Pieces (Instead Of 5)",
+          "code": "AFDT-AAH8"
+        }
+      ]
+    }
+  ]
+}

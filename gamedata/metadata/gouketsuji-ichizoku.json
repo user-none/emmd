@@ -1,0 +1,112 @@
+{
+  "title": "Gouketsuji Ichizoku",
+  "category": "Games",
+  "developer": "Atlus",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2272
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-144013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "豪血寺一族"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-144013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Atlus"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-11-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "abe9c415",
+          "md5": "18ff626a183c188f789d71f17dd739d5",
+          "sha1": "db6b2046e8b6373f141e8c5db68450f2db377dd8",
+          "sha256": "4d2e2e0bea8c42dfa5571e389b89d1e5e5dadf055063642fb0efcb890c5990e7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gouketsuji Ichizoku (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "弱き者〝豪血寺〟の名を語るべからず！\n\n- これが欲しかった！PRACTICE（トレーニング）モード＆カラオケモード!!\n- コンシューマオリジナルのエンディングビジュアル！\n- 2チームに別れて団体戦のバトルロイヤルモード！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The weak shall not speak the name \"Gouketsuji\"!\n\n- This is what you wanted! Practice (training) mode & karaoke mode!!\n- Ending visuals original to the console version!\n- Battle royale mode with team battles split into 2 teams!"
+        }
+      ]
+    }
+  ]
+}

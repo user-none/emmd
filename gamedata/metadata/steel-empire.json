@@ -1,0 +1,300 @@
+{
+  "title": "Steel Empire",
+  "category": "Games",
+  "developer": "HOT-B",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 54
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0763
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-081046-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Empire of Steel"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-80146-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e5517b77",
+          "md5": "65585e683767e2255fbcc0103130b313",
+          "sha1": "00109e6de5b823525b3ba519222fecc4e229f6d1",
+          "sha256": "27b42877991bb62b754b8c5bda16a81936fbcd311371ac7e31c556490baadf69",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Empire of Steel (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-081046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d0e7a0b6",
+          "md5": "9105a05e3e2e0ae261789fdafca676a2",
+          "sha1": "45c0b9d85b4a8053c3f3432828626dae47022634",
+          "sha256": "eeea96d6d6f7e237c1d38f64741b8cc61ce37bae4b0928086ea54c1938af5702",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Steel Empire (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It is the age of steel. Mammoth battleships cruise the skies. Armored locomotives carry cannons the size of railway cars. Invincible fortresses float on air...and military might rules the day. The Motorhead Empire has conquered and enslaved most of the world.\n\nOnly one hope remains... The Republic of Silverhead. Their Z-01 Zeppelin flying ship launches lethal aerial-mines. Their Striker airplane fires armor piercing missiles. Their Lightning Bomb will reduce Motorhead's flame-shooting juggernauts to crumbling hulks of burning metal.\n\nEnter a future that might have been. It's time to wage the war of the Steel Empire!"
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-81046-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "097f6440",
+          "md5": "ae43c175914d53406aec1361caf810db",
+          "sha1": "948c7dbfc37ad5504d9cfd12567a79e6323cc014",
+          "sha256": "eb536ac6c66ce568ea0ec93931da99568f77d11c1339196272c30ee354bfaac6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Steel Empire (USA) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-28033-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "鋼鉄帝国"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Koutetsu Teikoku"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-28033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "HOT-B"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-03-13"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "755d0b8a",
+          "md5": "fb185d5bd814d7d51d3f15c6f20e75f3",
+          "sha1": "7ff88050ae9b2f12afe80432781ba25aa3a15e1c",
+          "sha256": "5a2f5b67a5cf02241cdbc379720a7e3a7d1170cd2411dbc4f3d4e936fb02d246",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Koutetsu Teikoku (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "翔べ！・エトピリカ。愛と希望のために。\n\n- 空想未来科学、その鮮烈なる世界\n- 映像、音、特殊スクロール、すべてが卓越した演出効果\n- RPGのレベルアップシステムを導入！\n- 超快感！・スーパーBOMB\n\n19××年、科学の力によって飛躍的な発展を遂げ、平和と幸福を謳歌する人類に悪の独裁者サウロンの侵略の魔の手が迫る。究極爆弾〝イマミオサンダー〟を搭載し、今、高速戦闘機エトピリカ号が飛び立つ。\n\n～科学未来小説『鋼鉄帝国』−1815年カール・ハインツ・シュティヒより～"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Fly! Etopirika. For love and hope.\n\n- Imaginary future science, a vivid world\n- Visuals, sound, special scrolling - all with outstanding presentation\n- Introduces an RPG level-up system!\n- Super exhilaration! The Super BOMB\n\n19XX. Upon humanity, which has made dramatic progress through the power of science and is enjoying peace and happiness, the evil hand of invasion by the wicked dictator Sauron draws near. Armed with the ultimate bomb, the \"Imamio Thunder\", the high-speed fighter Etopirika now takes off.\n\n- From the science future novel \"Steel Empire\", 1815, by Karl Heinz Stich -"
+        }
+      ]
+    }
+  ]
+}

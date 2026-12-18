@@ -1,0 +1,116 @@
+{
+  "title": "Championship Pro-Am",
+  "category": "Games",
+  "developer": "Rare",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-97046-00",
+      "regions": [
+        "us"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tradewest"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992"
+        }
+      ],
+      "barcodes": [
+        "0 31719 20923 1"
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "b496de28",
+          "md5": "3565daea22cc305dac5950d2c707971e",
+          "sha1": "6e3cc6e97d33890996dcbad9a88b1aef361ca2d9",
+          "sha256": "886635460c971a005111d9467c978f1e1e60833cd6516fa869e68dd81bb9a421",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Championship Pro-Am (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "And the legend lives on... If you're looking for fast and furious racing competition, Championship Pro-Am is your game!\n\nSwerve and screech through 24 exciting levels of racing challenge. The tracks get fierce as water, oil slicks, pop-up walls and 5 nasty competitors try to do you in.\n\nPick up those Turbo, Top Speed and Sticky Tire add-ons to give you that extra edge. And if you're a real hot shot, there are Missiles and Bombs to help even the odds. Pick up Bonus Letters to further enhance your racer.\n\nAre you skilled enough to rack up the points, trophies, and track records it takes to be a Championship Pro-Am racer?"
+        }
+      ]
+    }
+  ]
+}

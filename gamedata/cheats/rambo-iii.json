@@ -1,0 +1,161 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "00054010-00"
+      ],
+      "code": "DAGT-AA8C"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "00054010-00"
+      ],
+      "game_genie": [
+        {
+          "name": "150 Seconds To Escape Prison (Mission 2)",
+          "code": "LCCT-ACGC\nLCCT-ACG8"
+        },
+        {
+          "name": "180 Seconds To Escape Prison (Mission 2)",
+          "code": "TCCT-ACGC\nTCCT-ACG8"
+        },
+        {
+          "name": "240 Seconds To Escape Prison (Mission 2)",
+          "code": "JCCT-AEGC\nJCCT-AEG8"
+        },
+        {
+          "name": "30 seconds to escape prison (mission 2)",
+          "code": "GCCT-AAGC"
+        },
+        {
+          "name": "300 Seconds To Escape Prison (Mission 2)",
+          "code": "ACCT-AGGC\nACCT-AGG8"
+        },
+        {
+          "name": "60 seconds to escape prison (mission 2)",
+          "code": "NCCT-AAGC"
+        },
+        {
+          "name": "90 seconds to escape prison (mission 2)",
+          "code": "WCCT-AAGC"
+        },
+        {
+          "name": "Each A worth 1 arrow",
+          "code": "AGNA-AAHG"
+        },
+        {
+          "name": "Each A worth 10 arrows",
+          "code": "CCNA-AAHG"
+        },
+        {
+          "name": "Each A worth 3 arrows",
+          "code": "ARNA-AAHG"
+        },
+        {
+          "name": "Each A worth 7 arrows",
+          "code": "A8NA-AAHG"
+        },
+        {
+          "name": "Each B worth 1 time bomb",
+          "code": "AGNA-AAGW"
+        },
+        {
+          "name": "Each B worth 10 time bombs",
+          "code": "CCNA-AAGW"
+        },
+        {
+          "name": "Each B worth 5 time bombs",
+          "code": "A0NA-AAGW"
+        },
+        {
+          "name": "Each B worth 7 time bombs",
+          "code": "A8NA-AAGW"
+        },
+        {
+          "name": "Infinite arrows",
+          "code": "ABEA-BE4A"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ABET-AAC4"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "CKET-AA42\nCJ1A-AA22"
+        },
+        {
+          "name": "Infinite lives during bonus battles",
+          "code": "CJ1A-AA22"
+        },
+        {
+          "name": "Infinite lives during missions",
+          "code": "CKET-AA44"
+        },
+        {
+          "name": "Infinite Lives for Bosses",
+          "code": "AA1A-AAA0"
+        },
+        {
+          "name": "Infinite time bombs",
+          "code": "ABEA-BE84"
+        },
+        {
+          "name": "Infinite Weapons",
+          "code": "AKEA-AA44\nAKEA-AA9R"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RZRA-A612"
+        },
+        {
+          "name": "Large Number of Lives",
+          "code": "2AVA-B2NA"
+        },
+        {
+          "name": "Start With 10 Lives",
+          "code": "BEGT-AAH4"
+        },
+        {
+          "name": "Start With 7 Lives",
+          "code": "A2GT-AAH4"
+        },
+        {
+          "name": "Start With 9 Lives",
+          "code": "BAGT-AAH4"
+        },
+        {
+          "name": "Walk Thru Walls, Rocks Trucks, etc",
+          "code": "RZBT-A6W2\nRZBA-A6ZL"
+        },
+        {
+          "name": "Your Arrows Can Shoot Thru Walls, Rocks, etc",
+          "code": "AB6A-AA8L"
+        },
+        {
+          "name": "Your Machine Gun Can Shoot Thru Walls, Rocks, etc",
+          "code": "J35T-AA4T"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Charged Arrows",
+          "code": "FFC02F:0017"
+        },
+        {
+          "name": "Infinite Items",
+          "code": "FFC108:FFFF"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFC103:000A"
+        },
+        {
+          "name": "Invincible",
+          "code": "FFD02D:00FF"
+        }
+      ]
+    }
+  ]
+}

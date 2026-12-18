@@ -1,0 +1,184 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-11066-00"
+      ],
+      "game_genie": [
+        {
+          "name": "All weapons have unlimited capacity",
+          "code": "AAZT-AADN\nABCT-AAD0"
+        },
+        {
+          "name": "Disable Hit Detection (True Invincibility)",
+          "code": "ADPT-AA96"
+        },
+        {
+          "name": "Each bazooka holds 2 rounds",
+          "code": "AKWA-AAGG"
+        },
+        {
+          "name": "Each bazooka holds 5 rounds",
+          "code": "AZWA-AAGG\nAZXA-AAAG\nAZXA-AAAR"
+        },
+        {
+          "name": "Each bazooka holds 9 rounds",
+          "code": "BFWA-AAGG\nBFXA-AAAG\nBFXA-AAAR"
+        },
+        {
+          "name": "Each machine gun holds 10 rounds",
+          "code": "CBWA-AAF8"
+        },
+        {
+          "name": "Each machine gun holds 25 rounds",
+          "code": "EZWA-AAF8"
+        },
+        {
+          "name": "Each machine gun holds 50 rounds",
+          "code": "LBWA-AAF8\nLBXA-AAAC\nLBXA-AAAL"
+        },
+        {
+          "name": "Each machine gun holds 99 rounds",
+          "code": "XFWA-AAF8\nXFXA-AAAC\nXFXA-AAAL"
+        },
+        {
+          "name": "Flame throwers have less fuel",
+          "code": "JZWA-AAGC"
+        },
+        {
+          "name": "Infinite credits",
+          "code": "AC6T-AAEW"
+        },
+        {
+          "name": "Infinite time (most of game)",
+          "code": "AJTA-AA6A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "A2VT-AA3R"
+        },
+        {
+          "name": "Long-game clock starts at 400",
+          "code": "AATA-AJB2"
+        },
+        {
+          "name": "Long-game clock starts at 500",
+          "code": "AATA-ALB2"
+        },
+        {
+          "name": "Long-game clock starts at 750",
+          "code": "LATA-ARB2"
+        },
+        {
+          "name": "Long-game clock starts at 999",
+          "code": "XETA-AWB2"
+        },
+        {
+          "name": "No loss of life if sucked into space",
+          "code": "BBFA-AA46"
+        },
+        {
+          "name": "Normal-game clock starts at 100",
+          "code": "AATA-ACBE"
+        },
+        {
+          "name": "Normal-game clock starts at 200",
+          "code": "AATA-AEBE"
+        },
+        {
+          "name": "Normal-game clock starts at 250",
+          "code": "LATA-AEBE"
+        },
+        {
+          "name": "Start at stage 2",
+          "code": "AJNT-AABT"
+        },
+        {
+          "name": "Start at stage 3",
+          "code": "ANNT-AABT"
+        },
+        {
+          "name": "Start at stage 4",
+          "code": "ATNT-AABT"
+        },
+        {
+          "name": "Start at stage 5",
+          "code": "AYNT-AABT"
+        },
+        {
+          "name": "Start in stage 5 against giant robot",
+          "code": "A2NT-AABT"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "AANT-AADW"
+        },
+        {
+          "name": "Start with 10 credits",
+          "code": "BENT-AAB0\nBENT-AACG"
+        },
+        {
+          "name": "Start with 2 credits",
+          "code": "AENT-AAB0\nAENT-AACG"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "AENT-AADW"
+        },
+        {
+          "name": "Start with 4 credits",
+          "code": "ANNT-AAB0\nANNT-AACG"
+        },
+        {
+          "name": "Start with 4 lives",
+          "code": "ANNT-AADW"
+        },
+        {
+          "name": "Start with 8 credits",
+          "code": "A6NT-AAB0\nA6NT-AACG"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FFB00D:00FF"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFB00B:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFA017:00FF"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-11113-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "EATA-BAPY"
+        },
+        {
+          "name": "Infinite All Weapon",
+          "code": "AAZT-AABG"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "CC1T-B2K0"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "VNVA-BRSA"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "VPBT-BRPG"
+        }
+      ]
+    }
+  ]
+}

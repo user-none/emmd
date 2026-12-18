@@ -1,0 +1,41 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-48146-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "RGWA-G61W"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AWXA-GA24"
+        },
+        {
+          "name": "Infinite Missles",
+          "code": "AWZA-GA86"
+        },
+        {
+          "name": "Start With 9 Lives",
+          "code": "BE4A-GAER"
+        },
+        {
+          "name": "Start with 99 Missles",
+          "code": "NRST-HA6E"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives (Ignore HUD)",
+          "code": "FFED14:0009"
+        },
+        {
+          "name": "Infinite Missiles",
+          "code": "FF0B8D:00FF"
+        }
+      ]
+    }
+  ]
+}

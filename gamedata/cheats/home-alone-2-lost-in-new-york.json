@@ -1,0 +1,38 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "9VMT-BCAE\nNPMT-AAAG\nXFMT-BBAJ"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALCA-CA9E"
+        },
+        {
+          "name": "Pause the game and press A for Debug menu",
+          "code": "BJTA-AA3R"
+        },
+        {
+          "name": "Start With 255 Lives",
+          "code": "96RT-AABT"
+        },
+        {
+          "name": "Start With 3X As Much Energy",
+          "code": "WBYT-CAA2"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF9099:0063"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF9115:0009"
+        }
+      ]
+    }
+  ]
+}

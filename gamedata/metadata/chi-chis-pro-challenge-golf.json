@@ -1,0 +1,170 @@
+{
+  "title": "Chi Chi's Pro Challenge Golf",
+  "category": "Games",
+  "developer": "Soft Machine",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "peripherals": [
+    "Team Player"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.25
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70186-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-70186"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "9c3973a4",
+          "md5": "e1c1be957c542f2e04153b305e7515c5",
+          "sha1": "d5e3a698b780c8f67def5f6df87b94d5419beefc",
+          "sha256": "ab7629bb00ab4fa1c5b22a41a33b2c69937c95b8c05a49c3e9d1ed19953ee70f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Chi Chi's Pro Challenge Golf (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Golf courses beyond your wildest dreams beckon you to set foot upon their fabulous fairways and Chi Chi Rodriguez challenges you to play them all - and beat them. Chi Chi's Pro Challenge Golf has got it all in the bag with the easiest interface you've ever seen in any golf game for the Genesis! With our one-of-a-kind UltraCam, you'll get an aerial overview of the hole layout, revealing any traps or obstacles which may be in the way of your shot. You'll pull off precision shots while playing against over 20 different gutsy opponents with varying levels of mastery and mischief. When you think you're really up to par, challenge PGA World Hall of Famer Chi Chi Rodriguez to a golfing duel you won't forget!\n\n- Line up perfect shots with the special cross-hair feature.\n- An almost endless variety of challenge in matchplay and strokeplay matches.\n- Play with up to four of your friends or choose computer contenders ranging from \"careful\" and \"balanced\" to ruthlessly \"aggressive.\""
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-73043-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "トッププロゴルフ2"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Top Pro Golf 2"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-73043"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Soft Vision"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-06-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b8ce98b3",
+          "md5": "7ce3f395b274e6796e41cd8c5034fe0a",
+          "sha1": "95a8918c98420fdfd59a4cb0be8fd5ec69d3593e",
+          "sha256": "6ffb65e7684d660aaffacfcea63752f2dbfd21a382a8ab078868568469267897",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Top Pro Golf 2 (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "- ＵＳＡとＪＡＰＡＮの２コースで全36ホールのプレイが可能！！\n- ストローク、マッチプレイはもちろんトーナメントへ参加も出来る！！\n- １人から最大４人までのマルチプレイで楽しめる！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "- Play all 36 holes across 2 courses, USA and Japan!!\n- Stroke play and match play, of course, and you can also enter tournaments!!\n- Enjoy multiplayer for 1 to up to 4 players!!"
+        }
+      ]
+    }
+  ]
+}

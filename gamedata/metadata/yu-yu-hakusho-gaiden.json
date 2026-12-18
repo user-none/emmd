@@ -1,0 +1,89 @@
+{
+  "title": "Yu Yu Hakusho Gaiden",
+  "category": "Games",
+  "developer": "Nextech",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.1408
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-5523-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "幽☆遊☆白書 外伝"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5523"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-01-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7dc98176",
+          "md5": "a339561a0d46fee4c2569de0b237a02b",
+          "sha1": "274b86709b509852ca004ceaa244f3ae1d455c50",
+          "sha256": "a225691370c9be1ad44921d1b1f41b257d40288cfb5b4ae7cd7f374e35038814",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Yu Yu Hakusho Gaiden (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "めざせ獄門島、不敗神話を打ち立てるのは君だ!\n\nオリジナルストーリー\n衝撃のアクションバトル"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Head for Gokumon Island - it's you who will build an undefeated legend!\n\nAn original story\nShocking action battles"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "title": "Australian Rugby League",
+  "category": "Games",
+  "developer": "I-Space Interactive",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172106-01",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "E363SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-12-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ac5bc26a",
+          "md5": "29d948108a1c768c20af6796ab9ffc47",
+          "sha1": "b54754180f22d52fc56bab3aeb7a1edd64c13fef",
+          "sha256": "12ef4a6db7bb1fb670aebb1481fbc413cdac41b2a6fde1779a639371aa602c0c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Australian Rugby League (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Hard Running, Hard Tackling, Hard Men\n\nFrom the makers of Rugby World Cup 1995, EA Sports presents all the fast-paced and hard hitting action of professional Rugby League.\n\nFeaturing:\n- 44 Teams including 20 Australian Rugby League Teams and 11 English Teams.\n- 5 different play modes including exhibition and league.\n- Realistic 3D modelled player animations.\n- Authentic Rugby League gameplay with scrums, drop outs and the all important 6 tackles."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-172106-01",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "51117c67",
+          "md5": "d7cb5b40e1b9b083c2506db9e4671764",
+          "sha1": "bb84be50eb4d31dbe601058bf9ea1adaaec1a1b1",
+          "sha256": "56f179d9d58987c54c3d2935686872acafc0e1da9f5709ca06be0e2d4a0f0fe7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Australian Rugby League (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

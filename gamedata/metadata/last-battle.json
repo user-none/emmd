@@ -1,0 +1,138 @@
+{
+  "title": "Last Battle",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.8476
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004012-00",
+      "regions": [
+        "us",
+        "eu",
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "kr",
+          "number": "GM4039JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "kr",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "bbfaad77",
+          "md5": "1164d4b9e1c69c914f68a3f0e126039b",
+          "sha1": "6ebef9c86779040bd2996564caa8631f4c41cf03",
+          "sha256": "d754448b30ba4fc9811cc4ab5a072e55ab3b1d6b25d3ba58b138ba100dd57f7b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Last Battle (USA, Europe, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "In the mood to punch, kick and knock the daylights out of a bunch of wicked thugs? If the answer's \"Yes\", be prepared to receive your own fair share of hard knocks, because these goons are tough.\n\nAnd you'll need brains as well as brawn since an intricate maze of passages leads you closer and closer to victory. Passages which you'll have to find.\n\nYou're Aarzak (pronounced Are-zak), a renegade with a dream to free your people from a life of oppression. A master of Jet-Kwon-Do, the most elite practice of the martial arts; you're about to experience hand-to-hand combat that never lets up. You're swift, you're lethal, you're good.\n\nBut are you good enough to outsmart layers of labyrinths; battalions of beasts; and scores of setbacks? Are you good enough to survive the Last Battle?"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004012-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Hokuto no Ken: Shin Seikimatsu Kyuuseishu Densetsu"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "北斗の拳 新世紀末救世主伝説"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4012"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-07-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1b6585e7",
+          "md5": "f5e327aa603b334fd5713fda10464748",
+          "sha1": "7d489e1087a0816e2091261f6550f42a61474915",
+          "sha256": "3318f7dde3fa54c69b3144a00abe7501c42277609dc0743566f246428180f4a1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Hokuto no Ken - Shin Seikimatsu Kyuuseishu Densetsu (Japan)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

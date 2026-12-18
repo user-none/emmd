@@ -1,0 +1,86 @@
+{
+  "title": "Hit the Ice: VHL: The Official Video Hockey League",
+  "category": "Games",
+  "developer": "Aisystem Tokyo",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        },
+        {
+          "score": 83
+        },
+        {
+          "score": 76
+        },
+        {
+          "score": 81
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11096-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "11096"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Taito America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "85b23606",
+          "md5": "3029a8f36f18414a42e6b4812747dec9",
+          "sha1": "d0eec70787362b415ffdcf09524e0e6cf0f9f910",
+          "sha256": "b19c2f51ac5cf9237ba9ead512d4f4751dfe506036059bad746c8b154b675c09",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Hit the Ice - VHL - The Official Video Hockey League (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Features\n- Play against the computer or another player - even save and resume games.\n- Use the 24 interesting characters to create eight different teams.\n- Customize your setup with the special Options mode.\n- Play features include Supershots, fights and unusual obstacles.\n- Use the \"formation\" option to fine-tune your strategy."
+        }
+      ]
+    }
+  ]
+}

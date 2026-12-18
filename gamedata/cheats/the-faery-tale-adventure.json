@@ -1,0 +1,148 @@
+{
+  "master_codes": [
+    {
+      "code": "R11A-R6WW",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "All items are free even though the price still shows on screen",
+          "code": "A2DA-CA38"
+        },
+        {
+          "name": "Infinite Vitality from enemies (Invincible)",
+          "code": "AC0A-AA8A"
+        },
+        {
+          "name": "Julian starts with 0 bravery points instead of 35",
+          "code": "ABTT-AADE"
+        },
+        {
+          "name": "Julian starts with 0 coins instead of 20",
+          "code": "ABTT-AAD0"
+        },
+        {
+          "name": "Julian starts with 0 kindness points instead of 15",
+          "code": "ABTT-AADT"
+        },
+        {
+          "name": "Julian starts with 0 luck points instead of 20",
+          "code": "ABTT-AADL"
+        },
+        {
+          "name": "Julian starts with 100 bravery points",
+          "code": "NVTT-AADE"
+        },
+        {
+          "name": "Julian starts with 100 coins",
+          "code": "NVTT-AAD0"
+        },
+        {
+          "name": "Julian starts with 300 bravery points",
+          "code": "FVTT-ACDE"
+        },
+        {
+          "name": "Julian starts with 50 bravery points",
+          "code": "GKTT-AADE"
+        },
+        {
+          "name": "Julian starts with 50 kindness points",
+          "code": "GKTT-AADT"
+        },
+        {
+          "name": "Julian starts with 50 luck points",
+          "code": "GKTT-AADL"
+        },
+        {
+          "name": "Julian starts with 500 bravery points",
+          "code": "8VTT-ACDE"
+        },
+        {
+          "name": "Julian starts with 500 coins",
+          "code": "8VTT-ACD0"
+        },
+        {
+          "name": "Julian starts with 99 kindness points",
+          "code": "NPTT-AADT"
+        },
+        {
+          "name": "Julian starts with 99 luck points",
+          "code": "NPTT-AADL"
+        },
+        {
+          "name": "Julian starts with 999 coins",
+          "code": "67TT-AGD0"
+        },
+        {
+          "name": "Julian, Phillip, and Kevin start with 100 vitality points",
+          "code": "NVVT-BA8R"
+        },
+        {
+          "name": "Julian, Phillip, and Kevin start with 50 vitality points",
+          "code": "GKVT-BA8R"
+        },
+        {
+          "name": "Kevin starts with 100 coins instead of 10",
+          "code": "NVTT-AAF0"
+        },
+        {
+          "name": "Kevin starts with 300 bravery points instead of 15",
+          "code": "FVTT-ACFE"
+        },
+        {
+          "name": "Kevin starts with 99 kindness points instead of 35",
+          "code": "NPTT-AAFT"
+        },
+        {
+          "name": "Kevin starts with 99 luck points instead of 20",
+          "code": "NPTT-AAFL"
+        },
+        {
+          "name": "Phillip starts with 100 coins instead of 15",
+          "code": "NVTT-AAEY"
+        },
+        {
+          "name": "Phillip starts with 300 bravery points instead of 20",
+          "code": "FVTT-ACEC"
+        },
+        {
+          "name": "Phillip starts with 99 kindness points instead of 15",
+          "code": "NPTT-AAER"
+        },
+        {
+          "name": "Phillip starts with 99 luck points instead of 35",
+          "code": "NPTT-AAEJ"
+        },
+        {
+          "name": "Swim without losing vitality points",
+          "code": "AJYT-AA9E"
+        },
+        {
+          "name": "Walk thru walls",
+          "code": "A37A-CA3N"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "\"K\" Always 55",
+          "code": "FFF1C3:00FF"
+        },
+        {
+          "name": "\"L\" Always 55",
+          "code": "FFF1C1:00FF"
+        },
+        {
+          "name": "Bravery (?) Always 255",
+          "code": "FFF1BF:00FF"
+        },
+        {
+          "name": "Vitality Always 255",
+          "code": "FFA58F:00FF"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "c1dd1c8e"
+      ],
+      "action_replay": [
+        {
+          "name": "P2 Has 63 Points",
+          "code": "FFF01D:0063"
+        },
+        {
+          "name": "P2 Has No Points",
+          "code": "FFF01D:0000"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "title": "Hurricanes",
+  "category": "Games",
+  "developer": "Arc Developments",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 50
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-079136-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "79136-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "deccc874",
+          "md5": "dd09e0d16f81167cf187b13bf11a9564",
+          "sha1": "87ea7e663a0573f02440f9c5661b1df91b4d3ffb",
+          "sha256": "0e61ae64c745a2c4bef89b391e5709a3c14ab19597a638e1dbb8a8297ce9f701",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Hurricanes (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "So you thought footballs were for playing with...think again! Embark on a roller coaster journey in this platform adventure through eerie mining towns, terrifying temples, deadly forests and infested jungles. All this to reach the stadium - and your only weapon - a football!"
+        }
+      ]
+    }
+  ]
+}

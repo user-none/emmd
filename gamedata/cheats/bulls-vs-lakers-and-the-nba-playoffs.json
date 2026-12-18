@@ -1,0 +1,206 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50366-00"
+      ],
+      "code": "R18A-8608",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-50366-00"
+      ],
+      "game_genie": [
+        {
+          "name": "All 3-pointers worth 6 points",
+          "code": "A30T-AAEA"
+        },
+        {
+          "name": "All 3-pointers worth 9 points",
+          "code": "BF0T-AAEA"
+        },
+        {
+          "name": "All free throws worth 2 points",
+          "code": "AK0T-AAAT"
+        },
+        {
+          "name": "All free throws worth 3 points",
+          "code": "AP0T-AAAT"
+        },
+        {
+          "name": "All free throws worth 6 points",
+          "code": "A30T-AAAT"
+        },
+        {
+          "name": "All free throws worth 9 points",
+          "code": "BF0T-AAAT"
+        },
+        {
+          "name": "Infinite shot clock",
+          "code": "ATHA-AA68"
+        },
+        {
+          "name": "Infinite timeouts for both teams",
+          "code": "REJA-A6TN"
+        },
+        {
+          "name": "Team 1 starts with 1 timeout",
+          "code": "AFFT-CAEL"
+        },
+        {
+          "name": "Team 1 starts with 10 points",
+          "code": "BJCA-AAH8"
+        },
+        {
+          "name": "Team 1 starts with 20 points",
+          "code": "CTCA-AAH8"
+        },
+        {
+          "name": "Team 1 starts with 3 timeouts",
+          "code": "APFT-CAEL"
+        },
+        {
+          "name": "Team 1 starts with 30 points",
+          "code": "D2CA-AAH8"
+        },
+        {
+          "name": "Team 1 starts with 40 points",
+          "code": "FACA-AAH8"
+        },
+        {
+          "name": "Team 1 starts with 50 points",
+          "code": "GJCA-AAH8"
+        },
+        {
+          "name": "Team 1 starts with 7 timeouts",
+          "code": "A7FT-CAEL"
+        },
+        {
+          "name": "Team 1 starts with 9 timeouts",
+          "code": "BFFT-CAEL"
+        },
+        {
+          "name": "Team 1's baskets worth 1 point",
+          "code": "SFBT-DEZ2"
+        },
+        {
+          "name": "Team 1's baskets worth 2 points",
+          "code": "SFBT-DJZ2"
+        },
+        {
+          "name": "Team 1's baskets worth 3 points",
+          "code": "SFBT-DNZ2"
+        },
+        {
+          "name": "Team 1's baskets worth 4 points",
+          "code": "SFBT-DTZ2"
+        },
+        {
+          "name": "Team 1's baskets worth 5 points",
+          "code": "SFBT-DYZ2"
+        },
+        {
+          "name": "Team 1's baskets worth 6 points",
+          "code": "SFBT-D2Z2"
+        },
+        {
+          "name": "Team 1's baskets worth 7 points",
+          "code": "SFBT-D6Z2"
+        },
+        {
+          "name": "Team 1's baskets worth 8 points",
+          "code": "SFBT-DAZ2"
+        },
+        {
+          "name": "Team 2 starts with 1 timeout",
+          "code": "AFFT-CAEW"
+        },
+        {
+          "name": "Team 2 starts with 10 points",
+          "code": "BJCT-AAAG"
+        },
+        {
+          "name": "Team 2 starts with 20 points",
+          "code": "CTCT-AAAG"
+        },
+        {
+          "name": "Team 2 starts with 3 timeouts",
+          "code": "APFT-CAEW"
+        },
+        {
+          "name": "Team 2 starts with 30 points",
+          "code": "D2CT-AAAG"
+        },
+        {
+          "name": "Team 2 starts with 40 points",
+          "code": "FACT-AAAG"
+        },
+        {
+          "name": "Team 2 starts with 50 points",
+          "code": "GJCT-AAAG"
+        },
+        {
+          "name": "Team 2 starts with 7 timeouts",
+          "code": "A7FT-CAEW"
+        },
+        {
+          "name": "Team 2 starts with 9 timeouts",
+          "code": "BFFT-CAEW"
+        },
+        {
+          "name": "Team 2's baskets worth 1 point",
+          "code": "SFBT-DEZR"
+        },
+        {
+          "name": "Team 2's baskets worth 2 points",
+          "code": "SFBT-DJZR"
+        },
+        {
+          "name": "Team 2's baskets worth 3 points",
+          "code": "SFBT-DNZR"
+        },
+        {
+          "name": "Team 2's baskets worth 4 points",
+          "code": "SFBT-DTZR"
+        },
+        {
+          "name": "Team 2's baskets worth 5 points",
+          "code": "SFBT-DYZR"
+        },
+        {
+          "name": "Team 2's baskets worth 6 points",
+          "code": "SFBT-D2ZR"
+        },
+        {
+          "name": "Team 2's baskets worth 7 points",
+          "code": "SFBT-D6ZR"
+        },
+        {
+          "name": "Team 2's baskets worth 8 points",
+          "code": "SFBT-DAZR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Shot Time",
+          "code": "FFA4DB:0099"
+        },
+        {
+          "name": "Infinite Timer (Seconds)",
+          "code": "FFA4D3:0059"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFA4CB:00"
+        },
+        {
+          "name": "Team 2 Score Always 0",
+          "code": "FFA4CD:00"
+        }
+      ]
+    }
+  ]
+}

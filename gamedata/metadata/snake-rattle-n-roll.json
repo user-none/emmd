@@ -1,0 +1,98 @@
+{
+  "title": "Snake Rattle n Roll",
+  "category": "Games",
+  "developer": "Rare",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 57
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1541-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1541-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "543bed30",
+          "md5": "07c019dd98033e0402309f1f484f217c",
+          "sha1": "0773ae487319b68695e9a6c3dcd0223695c02609",
+          "sha256": "26643484b639a10e0f889940a1556acbd8f9bcddb6de5b5a0ff2167104605200",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Snake Rattle n Roll (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Bigfoot's fiendish Footmen have stolen the magic flag from the planet Serpentine! The two brave recruits - Rattle and Roll - have been chosen to battle Bigfoot's army and retrieve the magic flag. 3-D game screens and movement give game play a new level of excitement!"
+        }
+      ]
+    }
+  ]
+}

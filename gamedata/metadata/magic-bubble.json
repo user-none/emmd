@@ -1,0 +1,64 @@
+{
+  "title": "Magic Bubble",
+  "category": "Games",
+  "developer": "C&E",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "4024-00",
+      "regions": [
+        "tw"
+      ],
+      "product_numbers": [
+        {
+          "region": "tw",
+          "number": "G-3011"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "tw",
+          "name": "C&E"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "tw",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "3ec61dc1",
+          "md5": "c6a8ee07c4c7f161c3fc7b18d31b7691",
+          "sha1": "134086c458e20eee1ab614e2df64083942311e8c",
+          "sha256": "81371f416a59390ad3d52d23b7486b3088d85995e5b7b1f9334f532718e3ac97",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Magic Bubble (Taiwan) (En) (Unl)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "tw",
+          "language": "en",
+          "text": "Check out the wild new game that's bubbling up from the bottom of the sea!\n\nThe crisis of the century is taking place at the bottom of the deep, mysterious ocean. Mischievous bubbles of five bright colors refuse to gather together in groups of four or more of the same color in order to release the precious oxygen needed by the creatures at the bottom of the sea. Are you skillful enough to solve this crisis?"
+        }
+      ]
+    }
+  ]
+}

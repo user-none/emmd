@@ -1,0 +1,32 @@
+{
+  "master_codes": [
+    {
+      "code": "RZ7T-8614",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AKVT-AA5N"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Decent Acceleration",
+          "code": "FF7CA2:0019"
+        },
+        {
+          "name": "Great Acceleration",
+          "code": "FF7CA2:0028"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF7CB5:0099"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "title": "A Ressha de Ikou MD",
+  "category": "Games",
+  "developer": "M.N.M Software",
+  "genres": [
+    "Construction and Management Simulation",
+    "Vehicle Simulation"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.7852
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4532-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "A列車で行こうMD"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4532"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-04-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "3d45de4f",
+          "md5": "a4e3e5bd68f166c1ef2aa0baf0f9d7e2",
+          "sha1": "d0d0aaad68978fd15c5857773141ae639de1abc7",
+          "sha256": "212959128b6195029b2a4648bafab60c1fc697f4af2e822d86276109a64b3aa6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "A Ressha de Ikou MD (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "時は19世紀、A国東海岸。新時代の到来を予感して、今まさに全土が興奮している。あなたの野心に、大統領は10万ドルの資金と鉄道王への夢を与えた。その夢をつかみ取るための期限は365日。大陸横断鉄道を完成させ、西海岸の別邸まで大統領列車を無事送り届けなければならない。\n\n熱い思いを胸にあなたは自らA列車に乗り込み、全能力を傾け敏腕をふるう。会社の倒産や列車事故の危機を乗り切り、目指せ大陸横断! 鉄道会社の運命はあなたの手中に……"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The time is the 19th century, on the east coast of the country of A. Sensing the arrival of a new era, the whole land is filled with excitement. In answer to your ambition, the President has given you 100,000 dollars in funds and the dream of becoming a railroad king. The deadline for seizing that dream is 365 days. You must complete the transcontinental railroad and deliver the presidential train safely to his villa on the west coast.\n\nWith burning passion in your heart, you board the A-Train yourself and bring all your skills to bear. Overcome the crises of company bankruptcy and train accidents, and aim to cross the continent! The fate of the railroad company is in your hands..."
+        }
+      ]
+    }
+  ]
+}

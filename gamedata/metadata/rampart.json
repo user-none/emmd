@@ -1,0 +1,152 @@
+{
+  "title": "Rampart",
+  "category": "Games",
+  "developer": "Silicon Sorcery",
+  "genres": [
+    "Action",
+    "Strategy"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.7916
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48106-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "301026-0150"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "9c4dd057",
+          "md5": "d55d86586e11cfe139df6212d42dd2b6",
+          "sha1": "9dd4ee99e2ccf8759446d355584a9cbf685a3d8b",
+          "sha256": "50b8982c3f60ad16c9ab10c8a168bdad09ae1ec984a73a1004f0fc738083750c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rampart (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Warlords and Weaponry in Ancient Times!\n\nA mega-hit in the arcades, Rampart is now available for play on your Genesis! It combines the best of strategy games with awesome graphics and explosive, lightning-fast action. Become a powerful medieval warlord, build huge fortresses and position your cannons. Then, blast away at enemy fortifications and invading armadas. Once the onslaught ends, quickly rebuild and extend the walls of your fortress before the next battle. Plan well, fight fiercely, and above all, don't lose your head. Because you will - if you lose."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48000-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ランパート"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-48053"
+        },
+        {
+          "region": "kr",
+          "number": "GM4080JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Tengen"
+        },
+        {
+          "region": "kr",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-12-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "16ead64c",
+          "md5": "5da90e74fafadf44d628848661e5d68d",
+          "sha1": "15f9284da9b27b2803bc53790b51b9dac5185a09",
+          "sha256": "f84367b89d1b21c328befbd54e528943de842e7a346316a6b5ac2ebcbda375a3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rampart (Japan, Korea) (Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "時は中世 欧州は、大国間の激しい覇権争いに揺れていた……\n\n列強が繰り出す強力無比な艦隊 VS 応戦する勇猛果敢な城の砲兵隊\n\n戦闘は熾烈を極め、戦場は火の海と化した!!\n\n電撃的アクションと絶叫的パズル、そして頭脳的戦略!\n\nかつてない斬新なゲームシステムと未曾有の興奮がここに!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The Time Is the Middle Ages. Europe Was Shaken by a Fierce Struggle for Supremacy Among the Great Powers...\n\nThe matchless fleets sent out by the great powers VS the brave and daring artillery of the castles that fight back\n\nThe battle reaches its fiercest, and the battlefield becomes a sea of fire!!\n\nElectrifying action, screaming puzzles, and brainy strategy!\n\nAn unprecedented, innovative game system and unheard-of excitement are here!!"
+        }
+      ]
+    }
+  ]
+}

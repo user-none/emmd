@@ -1,0 +1,183 @@
+{
+  "title": "Grind Stormer",
+  "category": "Games",
+  "developer": "Toaplan",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.3015
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-048256-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-48256"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7e6bef15",
+          "md5": "0b11fadd7c858144c5b9f890b711b77d",
+          "sha1": "8f93445e2d0b1798f680dda26a3d31f8aee88f01",
+          "sha256": "648ac5ff5763bcfe1121fe7d7b7530ff25207a3069d0f5cfb3b4880e429522db",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Grind Stormer (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "This Awesome Arcade Shoot-'Em-Up Will Blow You Away!\n\nGrind Stormer took the arcades by storm. Now, it's going to blow you away on your Genesis! Fly a powerful spaceship against endless waves of alien tanks and ships. Blast everything in sight as you battle through action-packed levels of ever more deadly enemies. This arcade smash hit features multi-layer scrolling backgrounds, spectacular graphics, animation and sounds. In other words, it's a mind-blowing adrenaline rush of totally addicting fun!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48173-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ヴイ・ファイヴ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "V-V"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-48173"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-03-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ad9d0ec0",
+          "md5": "af4bdc10f0eda16eda979d1353faa04b",
+          "sha1": "ca344521cb5015d142bdbce0eb44cea050b8e86b",
+          "sha256": "fa19bcc59ddbbfb4e592bdbbacfc0ff171857ca99351f55d423ee0bbc1d8331d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "V-V (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "画面を覆いつくす無数の敵弾　でかくて硬くて強いボス　シューティングの王道ここに極まる！\n\nアーケードで大ヒットした縦スクロールシューティングの傑作ヴィファイヴ&海外版ヴィファイヴのグラインドストーマー　パワーアップシステムが違うから、この一本で二本分楽しめる！\n\nこのミッションを遂行できるのは君だけだ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Countless enemy bullets covering the screen. Bosses that are huge, tough and strong. The royal road of shooting games reaches its peak here!\n\nThe vertical-scrolling shooting masterpiece that was a big hit in arcades, V-Five, & its overseas version, Grind Stormer. Their power-up systems are different, so you can enjoy two games' worth in this one!\n\nYou are the only one who can carry out this mission!!"
+        }
+      ]
+    }
+  ]
+}

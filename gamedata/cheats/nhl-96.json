@@ -1,0 +1,44 @@
+{
+  "master_codes": [
+    {
+      "code": "R0JB-66ZE",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "the CPU goalie always keep the puck when he grabs it",
+          "code": "ARDT-CAVG"
+        },
+        {
+          "name": "when the CPU goalie gives the puck to his teamate he starts spinning around with the puck",
+          "code": "ARDT-CAVN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Creation Points",
+          "code": "FF7537:0064"
+        },
+        {
+          "name": "Infinite Time (Minutes)",
+          "code": "FFC4BE:0009"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FFC4BF:001B"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFCAD1:00"
+        },
+        {
+          "name": "Team 2 Score Always 0",
+          "code": "FFC733:00"
+        }
+      ]
+    }
+  ]
+}

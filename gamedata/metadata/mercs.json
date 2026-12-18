@@ -1,0 +1,197 @@
+{
+  "title": "Mercs",
+  "category": "Games",
+  "developer": "Sega CS1",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9834
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 45
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001119-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "戦場の狼II"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1119"
+        },
+        {
+          "region": "jp",
+          "number": "G-4051"
+        },
+        {
+          "region": "eu",
+          "number": "1119"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-10"
+        },
+        {
+          "region": "jp",
+          "date": "1991-09-27"
+        },
+        {
+          "region": "eu",
+          "date": "1991-12-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "16113a72",
+          "md5": "4643f5da530463356ce56fae5c346ddc",
+          "sha1": "ab633913147325190ef13bd10f3ef5b06d3a9e28",
+          "sha256": "f56ddf669afe63920bff1df792773ef4b3c4440b3f1655b1a012f17bb2eef379",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mercs (World) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Terrorists have their job and you've got yours: crush 'em all! They've kidnapped a former President, and the Mercs are going in for the rescue.\n\nPunch through their coastal defenses, snatch enemy weapons and gain firepower. Pick up machine guns, bazookas and heavy artillery as you advance through the smoke of burning metal. Power up a flamethrower, and good-bye, Charlie!\n\nPush through a non-stop barrage of lead, grenades, heatseeking missiles and attack choppers. Hijack tanks and gunboats. Shred 'em with their own weapons. They messed with your country - now you're gonna make 'em scream!"
+        }
+      ]
+    }
+  ]
+}

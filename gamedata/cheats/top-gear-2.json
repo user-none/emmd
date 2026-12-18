@@ -1,0 +1,47 @@
+{
+  "master_codes": [
+    {
+      "code": "ATRT-AA7E"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Always Finish First",
+          "code": "AMVT-AA40"
+        },
+        {
+          "name": "Infinite Nitro",
+          "code": "AMTA-AA8J"
+        },
+        {
+          "name": "Play Unused Song at Title screen",
+          "code": "AZJT-EAHL"
+        },
+        {
+          "name": "Start with max Money",
+          "code": "B6TT-ARMJ"
+        },
+        {
+          "name": "Title Screen Music Modifier",
+          "code": "AFJT-EAHL"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have Lots of Money",
+          "code": "FF2570:00FF\nFF2570:00FF"
+        },
+        {
+          "name": "Have Lots of Money",
+          "code": "FF2570:00FF\nFF2571:00FF"
+        },
+        {
+          "name": "Infinite Money",
+          "code": "FF1B84:270F"
+        }
+      ]
+    }
+  ]
+}

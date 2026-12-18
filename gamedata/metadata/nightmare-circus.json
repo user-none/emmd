@@ -1,0 +1,130 @@
+{
+  "title": "Nightmare Circus",
+  "category": "Games",
+  "developer": "Funcom",
+  "genres": [
+    "Beat 'em Up",
+    "Fighting",
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1575-00",
+      "regions": [
+        "br"
+      ],
+      "product_numbers": [
+        {
+          "region": "br",
+          "number": "051070"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "br",
+          "name": "Tec Toy"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "br",
+          "date": "1996-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "06da3217",
+          "md5": "697fe71f7c6601b80ff486297124d301",
+          "sha1": "3c80ff5ba54abe4702a3bb7d812571d3dc50c00f",
+          "sha256": "224c247ded8b20b43a95860a24032bdceb96b8c92aa1500631828b35d8a6fe17",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Nightmare Circus (Brazil) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "br",
+          "language": "pt",
+          "text": "O maníaco Jester ressuscitou o Parque de diversões Del Diablo das chamas do inferno. Agora, aterrorizantes demônios rondam o parque espalhando medo e destruição onde antigamente existiam crianças e muita diversão.\n\nSomente Raven, um índio nativo com poderes místicos e telepáticos, pode derrotar Jester e seus seguidores neste parque de diversões. Bem diversão não é a palavra mais apropriada para definir este lugar...\n\n- Detone seus inimigos com mais de 100 movimentos: socos, chutes, combos e muitas magias.\n- 4 maneiras diferentes de jogar: participe da aventura sozinho, ou com um parceiro; controle Jester e sua legião do mal ou escolha um dos 18 lutadores e entre num torneio sangrento."
+        },
+        {
+          "region": "br",
+          "language": "en",
+          "translated_from": "pt",
+          "text": "The maniacal Jester has resurrected the Del Diablo amusement park from the flames of hell. Now, terrifying demons roam the park spreading fear and destruction where there once were children and lots of fun.\n\nOnly Raven, a Native American with mystical and telepathic powers, can defeat Jester and his followers in this amusement park. Well, amusement is not the most appropriate word to describe this place...\n\n- Blast your enemies with more than 100 moves: punches, kicks, combos and lots of magic.\n- 4 different ways to play: take part in the adventure alone or with a partner; control Jester and his legion of evil, or choose one of the 18 fighters and enter a bloody tournament."
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "T-000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "br"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "ee96f1b8",
+          "md5": "9d8869bf8dec6223440aaed3af202fa7",
+          "sha1": "c48a0f275a46a4a814a4aa0926c084d27812f5ec",
+          "sha256": "385d3a40a4b2581c1a640d45b9eeb082480788b6e6496c0232ffca94162a6d24",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Nightmare Circus (Brazil) (En) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-1575-00",
+      "id_use": "retail",
+      "regions": [
+        "br"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "31de5a94",
+          "md5": "6e325bc3fe03b2bbcd39e667cf0b567a",
+          "sha1": "61b7d25e15011d379d07a8dad4f8c5bb5f75e29f",
+          "sha256": "d9fb6f758460c2e48bd950fc5026ad5264d7b8643e1e28acc64a6c9a1ff4690a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Nightmare Circus (Brazil) (En) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

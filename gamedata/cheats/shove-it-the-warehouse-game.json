@@ -1,0 +1,64 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-25023-00"
+      ],
+      "code": "CABA-AA38"
+    },
+    {
+      "ids": [
+        "T-25036-00"
+      ],
+      "code": "CABT-AA2G"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-25023-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Stage Select during gameplay (Enable before start of game)",
+          "code": "AA0T-BTYJ"
+        },
+        {
+          "name": "Have 0 Steps Taken",
+          "code": "HTST-BAM6\nAAST-AAD8"
+        },
+        {
+          "name": "Walk Thru Walls",
+          "code": "AEPT-AACG"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Have 0 Steps Taken",
+          "code": "FFF635:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-25036-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Stage Select during gameplay (Enable before start of game)",
+          "code": "AA2T-BT04"
+        },
+        {
+          "name": "Have 0 Steps Taken",
+          "code": "AAVA-BA5C\nAJVA-AA5E"
+        },
+        {
+          "name": "Walk Through Walls",
+          "code": "AERT-AAE4"
+        }
+      ]
+    }
+  ]
+}

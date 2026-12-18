@@ -1,0 +1,238 @@
+{
+  "title": "Mortal Kombat 3",
+  "category": "Games",
+  "developer": "Midway Manufacturing",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Mega Net 2"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "M"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "15+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 96
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-09711600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-97116"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Williams Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-10-13"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "dd638af6",
+          "md5": "4cca5c00ad312409791123258967d216",
+          "sha1": "55cdcba77f7fcd9994e748524d40c98089344160",
+          "sha256": "d43f5fced516838836487b58603e30b0f8d3b1f30d923e20706d7c6bffa7c18b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mortal Kombat 3 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Get Ready for the Fight of Your Life...\n\n- 14 Selectable Fighters - including 8 new characters, 2 new bosses and 1 fighter hidden within the game! Watch out for this dude.\n- 32 Megs - the most ever for a Mortal Kombat game! Image memory increased by 33% for awesome graphic resolution!\n- 12 new 3D-rendered moving backgrounds to keep you jumping!\n- Secret portals that allow you to smash up and down into different backgrounds for the ultimate bi-level battlefield!\n- More fatalities, animalities and babalities!\n- Intense, live-action, fully-digitized fight sequences for the most realistic action you've ever encountered!\n\n...Plunge into the darkness. It's your fight. It's your life. Mortal Kombat 3."
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id_use": "none",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "7ab140e1",
+          "md5": "c7ed32a66bbc2ed2d0ab2da690b178f2",
+          "sha1": "e220766fefc1dacd052724bd705a6ceade12059e",
+          "sha256": "d087691c727536c4b86fd79d47b136a6d1277ea8fced8b882388c617bdc716ae",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mortal Kombat 3 (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81536-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-81536-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-10-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "af6de3e8",
+          "md5": "37bc95d82b0c4550e4c28cd3c7a6190b",
+          "sha1": "7f555d647972fee4e86b66e840848e91082f9c2d",
+          "sha256": "c5ff1167b04d9b0908aafcbe1f233a6611bb92846aa5fde9e532347be2547a3d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mortal Kombat 3 (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Get Ready for the Fight of Your Life...\n\n- 14 Selectable Fighters - including 8 new characters, 2 new bosses and 1 fighter hidden within the game! Watch out for this dude.\n- 32 Megs - the most ever for a Mortal Kombat game! Image memory increased by 33% for awesome graphic resolution!\n- 12 new 3D-rendered moving backgrounds to keep you jumping!\n- Secret portals that allow you to smash up and down into different backgrounds for the ultimate bi-level battlefield!\n- More fatalities, animalities and babalities!\n- Intense, live-action, fully-digitized fight sequences for the most realistic action you've ever encountered!\n\n...Plunge into the darkness. It's your fight. It's your life. Mortal Kombat 3."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "title": "Bulls versus Blazers and the NBA Playoffs",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.2222
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50556-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "720201"
+        },
+        {
+          "region": "eu",
+          "number": "E040SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-02-28"
+        },
+        {
+          "region": "eu",
+          "date": "1993-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d4e4b4e8",
+          "md5": "828f0c64662dec4cad1d973c79ad5823",
+          "sha1": "6db65704e2132c2f6e0501e8481abde7f2c7078d",
+          "sha256": "05bb026d2a0ecbfe4f90208c8691324ff2d7b5dd0a334aabd98a3e586217fd8f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bulls versus Blazers and the NBA Playoffs (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Jam with the Best in the NBA\n\nThe #1 selling Sega basketball game has just been updated for the 1992 season. Now you can play full court, 5-on-5 hoops with the real teams, real players and real signature moves from the 1992 NBA Playoffs. All 16 of the NBA's best teams are here, plus the East and West all-star squads. Throw down some dunks, bomb from the outside or turn up the \"D\". It's showtime!\n\nKey Features\n- New! Create your own all-star teams\n- New! Defensive play-calling for tougher \"D\"\n- New! Complete rosters of all 16 1992 NBA Playoff teams plus the all-star squads.\n- New! More signature moves\n- Exclusive T-meter controls the power and accuracy of free throws\n- Up-to-the-minute game stats available at any time\n- Substitutions for fatigued players\n- Passwords for saving tournament standings\n- EA Sports instant replay"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106173-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "NBAプレイオフ ブルズVSブレイザーズ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "NBA Playoffs: Bulls vs Blazers"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20017"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-07-30"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "eae8c000",
+          "md5": "97e07d6d00662e1d688229233ececddd",
+          "sha1": "66a25cf2d7ddf17dde137e29381202f48456d173",
+          "sha256": "4bbf7c8b29453ebb4915bb3a356ad576594f278817501aee1dc5d555616bb225",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NBA Playoffs - Bulls vs Blazers (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "はやくも日本上陸。\n\n全米で話題独占のゲームが早くも日本上陸。92年度のNBAのデータを忠実に再現した、『NBA PLAYOFFS BULLS VS BLAZERS』。操作性の良さ、リアルなシミュレーション性に加えて、自分のオリジナルチームを作ってNBAのチームと対戦できる、などゲームとしての面白さも倍増。バスケットボールの魅力を存分に満喫してください。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Already landed in Japan.\n\nThe game that is the talk of America has already landed in Japan. \"NBA Playoffs: Bulls vs Blazers\", faithfully recreating the data of the 1992 NBA season. On top of its great controls and realistic simulation, the fun as a game is doubled, with features such as creating your own original team to play against NBA teams. Enjoy the appeal of basketball to the fullest."
+        }
+      ]
+    }
+  ]
+}

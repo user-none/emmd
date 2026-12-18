@@ -1,0 +1,147 @@
+{
+  "title": "Championship Bowling",
+  "category": "Games",
+  "developer": "Soft Machine",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.2307
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-58056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-58056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Mentrix Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1bf92520",
+          "md5": "5923b70dc6740d046ee97cd9e140adf0",
+          "sha1": "ffb469106bc7f475cd89d717035a54cab149c818",
+          "sha256": "bbd125284683f657f1e9cd3821e72533dcb3a2dd08107675e4c0c4584b07e2e6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Championship Bowling (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Championship Bowling by Mentrix offers realistic bowling action. The graphics create the feeling of a real bowling alley including hilarious reactions to your shots. You have the ability to select a variety of options including character, ball weight, regular or special game, single or multi-player mode (for 1 to 4 players)."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-058033-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ブギウギ・ボーリング"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Boogie Woogie Bowling"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-58033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Visco"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-12-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ccf52828",
+          "md5": "ee802b11dcb833e0e8e4bca22a5fcd86",
+          "sha1": "57599254461bf05ac0822c42e0bb223a68d4cd71",
+          "sha256": "fd9cf08d29e42933be61a78b51fba655e5822d2a4a6dedadd4f6534092a2b1a4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Boogie Woogie Bowling (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "最大4人まで楽しめる！メガドライブ初のボーリングゲーム登場！\n\nシンプルな操作性、歯切れの良いテンポ。個性あふれる、4人のキャラクターによるゆかいなアクションの数々……、通常のルールの他に2種の特別ルール・ゲームもあり、もりだくさんで登場だ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Up to 4 players can enjoy it! The first bowling game on the Mega Drive arrives!\n\nSimple controls and a crisp tempo. A whole host of fun actions by 4 characters brimming with personality......, plus 2 kinds of special rule games besides the normal rules - it arrives packed with content!"
+        }
+      ]
+    }
+  ]
+}

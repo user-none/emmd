@@ -1,0 +1,182 @@
+{
+  "title": "Blaster Master 2",
+  "category": "Games",
+  "developer": "Software Creations",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 85
+        },
+        {
+          "score": 78
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15076-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-15076"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c11e4ba1",
+          "md5": "dd38021ff9cb67cfc24a1ad7447e4e3e",
+          "sha1": "20c9b85f543ef8e66a97e6403cf486045f295d48",
+          "sha256": "aee6ed1d7703a59861611d080886b359e3dcee9206cb6addcee39c246bc61772",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Blaster Master 2 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Wreck Reational Vehicle.\n\nMaster Jason's redesigned assault vehicle, S.O.P.H.I.A., to help him recapture his stolen weapons. And blast the vilest of underground vermin - the Mutant boss!\n\n- Exit pod for hand-to-hand combat\n- 360° firing field to conquer evil\n- Powerups make Jason and S.O.P.H.I.A. even more devastating\n- Destroy rock obstacles\n- Hover high above danger\n- Scale piers and platforms\n- Deploy special weapons"
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id_use": "none",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a867f619",
+          "md5": "fbab06de57da037218e2d0a33d0dff19",
+          "sha1": "d9978c408d4eb3029b4c7305da68f6ec6eb7b17b",
+          "sha256": "38f13740640b38a1eb6f87451dd54615b00e7b5690a32f1774b22238729420d6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Blaster Master 2 (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "T-15076-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "08f78c70",
+          "md5": "c20ce14fdebdbdc8eeaa075edf684376",
+          "sha1": "973cd6b8c7d29c9d14ac45631b99fd4ae4ca5713",
+          "sha256": "8f2822c51892a2aa6fccc6ad2e641ee5a38aa6f2c5ffcfeffb12350953b27a8f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Blaster Master 2 (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

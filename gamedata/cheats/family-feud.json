@@ -1,0 +1,22 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time To Answer Question",
+          "code": "AJLA-AA2N"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time To Answer Question",
+          "code": "FFE3AB:0028"
+        },
+        {
+          "name": "Infinite Time To Answer Question",
+          "code": "FFE3AB:00FF"
+        }
+      ]
+    }
+  ]
+}

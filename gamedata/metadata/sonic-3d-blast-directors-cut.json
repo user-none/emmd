@@ -1,0 +1,69 @@
+{
+  "title": "Sonic 3D Blast: Director's Cut",
+  "category": "Games",
+  "developer": "Jon Burton",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "FINAL-01",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Jon Burton"
+        },
+        {
+          "region": "jp",
+          "name": "Jon Burton"
+        },
+        {
+          "region": "eu",
+          "name": "Jon Burton"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "2017-12-23"
+        },
+        {
+          "region": "jp",
+          "date": "2017-12-23"
+        },
+        {
+          "region": "eu",
+          "date": "2017-12-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 4191682,
+          "crc32": "9767e840",
+          "md5": "742dd5c98d143ff6716800dee6a25dc5",
+          "sha1": "4072d34e119e199131b839d338f1fc38e472203a",
+          "sha256": "860b8615a2c09e565efa91716c130289dc13cc801c7aff278d581791c8005fa1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic 3D Blast - Director's Cut (World) (Unl)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

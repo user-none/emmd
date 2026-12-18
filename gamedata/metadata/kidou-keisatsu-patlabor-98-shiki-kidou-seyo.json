@@ -1,0 +1,90 @@
+{
+  "title": "Kidou Keisatsu Patlabor: 98-Shiki Kidou Seyo!",
+  "category": "Games",
+  "developer": "Advance Communication",
+  "genres": [
+    "Adventure",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.9482
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-16013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "機動警察パトレイバー ９８式起動せよ！"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-16013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Ma-Ba"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-10-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "21a0e749",
+          "md5": "aa5d301d95d38b4845fc0a160fd43d29",
+          "sha1": "5595422530e6891042a4a005d11b79af7f09fe9b",
+          "sha256": "da559b568de0b623335a6f5f0f739075e532011677ee147a4e8885a74ab2626a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Kidou Keisatsu Patlabor - 98-Shiki Kidou Seyo! (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "警視庁自慢のレイバー部隊である特殊車輌二課。特車二課こそは君があこがれ続けた部隊。数々の厳しい訓練を乗り越え、今まさに、君が夢にまで見たあの98式AVイングラムに出会えるのだ!が、しかし突然クーデターが発生!あっという間に特車二課は何者かに占拠されてしまった。さあ、東京CITY最大の危機、「オー・マイガーッ!!」"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Special Vehicles Section 2, the pride of the Metropolitan Police Department's Labor units. SV2 is the unit you have always longed to join. Having overcome countless harsh training sessions, you are now finally about to meet the Type 98 AV Ingram you dreamed of! But then, suddenly, a coup d'etat breaks out! In the blink of an eye, SV2 has been occupied by someone. Now, Tokyo City's greatest crisis: \"Oh my gosh!!\""
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "title": "Gadget Twins",
+  "category": "Games",
+  "developer": "Imagitec Design",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-83036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-83036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "GameTek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-08"
+        }
+      ],
+      "barcodes": [
+        "0 43948 00301 6"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7ae5e248",
+          "md5": "6d588eec80c083ee60d06e2bde3ed488",
+          "sha1": "ce565d7df0abee02879b85866de0e1a609729ad8",
+          "sha256": "1f0b6639ce196c035432fee9c0e86a5e65d8c9c3e49daa7ad3da19397c7ccd08",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gadget Twins (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Gadget King's gem has been stolen, Bop and Bump have been summoned to get it back. Follow them on a wild ride through the oceans and the atmosphere in their quest to track down the evil Thump and return the gem to the Gadget Kingdom.\n\nSix levels of the wildest arcade-action ever seen on the Sega Genesis. Use any number of Bop and Bump's strange but effective defenses necessary to defeat their enemies. But watch out, because most of the inhabitants in this world of mechanical madness have a few surprises of their own. GameTek's Gadget Twins is a masterpiece of mechanical mayhem."
+        }
+      ]
+    }
+  ]
+}

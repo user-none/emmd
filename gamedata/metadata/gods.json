@@ -1,0 +1,319 @@
+{
+  "title": "Gods",
+  "category": "Games",
+  "developer": "Graftgold",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        },
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.2105
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T87016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-87016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Mindscape"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "fd234ccd",
+          "md5": "7c3fcd8a86e01e5b542434fd37a49002",
+          "sha1": "bfc84beba074c7dc58b0b4fcac73fffcf0c6b585",
+          "sha256": "f7e577a66ed4d9901cb44ed0620e61439527cfbd854bc4626173b17e30fa6be0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gods (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "A Mythical Battle for the Ultimate Prize: Immortality!\n\nIn a city of doom and despair, lost in the annals of time, there awaits for one fearless soul, the prize humanity has eternally sought: immortality. You are Hercules the Unconquered, the only warrior who can challenge the City of the Gods, and you have the chance to achieve this prize.\n\nBut immortality does not come cheaply. At every level, controlled by four hideous guardians, lunatic beasts attack and attack again. The pursuit is relentless as they conspire to steal your weapons, your treasures, and your very life!\n\n- Use the 15 weapons and 20 potions you find as you explore every level of twelve different worlds.\n- Utilize teleports, trapdoors and moving blocks to outrun and outwit your opponents.\n- Solve puzzles, discover clues, explore hidden rooms, and avoid traps as you seek your goal.\n- Secure the secret of immortality and return to Mount Olympus to take your place among the ranks of the gods!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T87016-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2c06bb64",
+          "md5": "8d08d9aa97bd912870cfe13f9995a25d",
+          "sha1": "dd9c03eaf3160303775ca1bca048101614507203",
+          "sha256": "4addbc01b2739b4a156ba177f28a592863ef74dfa5846c602d1203fd65e2cc6c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gods (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-119036-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-119036-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-11-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "6c415016",
+          "md5": "b4b855462eba7076407a7fa6265b61e4",
+          "sha1": "404bc6e67cd4942615ccb7bd894d780278ec6da7",
+          "sha256": "45b63bec0af6eb05e00b16a54f1df0a776d014f2e825d862e3428067fd5be6aa",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gods (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "As Hercules, step forward to fight for immortality by pushing your intellect to its limits. Explore magnificent temples, lost cities, hidden underworlds and fiendish labyrinths, confronting deviously intelligent adversaries all the way. The entire quest adjusts to your skill level, monitoring your every move to the thumping Bitmap Brothers soundtrack. Experiment wisely, for there are endless ways to conquer each level. Gods; it's all in your mind.\n\n- 4 Multi Level Worlds\n- 15 Weapons\n- Progression Puzzles"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-85013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ゴッズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-85013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "PCM Complete"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-03-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e4f50206",
+          "md5": "020bf924cf6073e52f9df6e70eeaa800",
+          "sha1": "804fd783c6fb7c226fbe4b227ed5c665d668ff57",
+          "sha256": "88580c9a9c759025d2cdec5bd3b32af5265254bb6683e37977fa0ad44f166dcc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gods (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ハイブリッドなグラフィックス&サウンド ギリシャ神話、ヘラクレス伝説をベースに展開するハイパーパズルアクションゲーム!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Hybrid graphics & sound. A hyper puzzle action game unfolding on the basis of Greek mythology and the legend of Heracles!"
+        }
+      ]
+    }
+  ]
+}

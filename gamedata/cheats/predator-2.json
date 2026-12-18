@@ -1,0 +1,62 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Health",
+          "code": "AKGT-AA8C"
+        },
+        {
+          "name": "Infinite Hostages",
+          "code": "AKBT-AA3L"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKDA-AA66"
+        },
+        {
+          "name": "Infinite Predator Disc",
+          "code": "RFFA-A6Z2"
+        },
+        {
+          "name": "Infinite Predator Spear, Predator Net and Bombs",
+          "code": "RFFA-A61L"
+        },
+        {
+          "name": "Infinite Shotgun and Riffle Ammo",
+          "code": "RFFA-A6VC"
+        },
+        {
+          "name": "Infinite Two Cannon Shotgun Ammo",
+          "code": "RFFA-A6X8"
+        },
+        {
+          "name": "Invincibility",
+          "code": "BVGA-AA26"
+        },
+        {
+          "name": "Predator Can't Reach Hostages",
+          "code": "AK8A-AA20\nAK7T-AA94"
+        },
+        {
+          "name": "Predator Can't Reach You",
+          "code": "AK9A-AA5E\nAK9A-AA3W"
+        },
+        {
+          "name": "Predator Never Tries To Kill You",
+          "code": "AKJT-AA6C"
+        },
+        {
+          "name": "Start With 9 Lives",
+          "code": "ABDA-ATEC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Invincibility",
+          "code": "FF1F99:0010"
+        }
+      ]
+    }
+  ]
+}

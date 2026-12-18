@@ -1,0 +1,47 @@
+{
+  "master_codes": [
+    {
+      "code": "AJBT-AA7E"
+    }
+  ],
+  "sets": [
+    {
+      "crc32": [
+        "391866a1"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time Round",
+          "code": "AKET-AA6R"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "effc0fa6"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time Round",
+          "code": "AKFT-AA20"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "AVYT-AA2R"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "AVZA-AA60"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AM2A-AA5Y"
+        },
+        {
+          "name": "One Hit No Energy E",
+          "code": "ABHA-CAE0\nAACT-CAB4\nAAVA-CAFE\nAALA-CABN\nAAPT-CAE8\nAAGT-CAA6\nAAZA-CABW\nAA2A-CAH4\nAA7A-CAHJ"
+        }
+      ]
+    }
+  ]
+}

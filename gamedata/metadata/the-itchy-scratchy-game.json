@@ -1,0 +1,38 @@
+{
+  "title": "The Itchy & Scratchy Game",
+  "category": "Prototypes",
+  "developer": "Bits Studios",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Proto 2",
+      "content": "proto",
+      "id": "T-08128600",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "81b7725d",
+          "md5": "64f51f149825ee44aa36bcbaea55e961",
+          "sha1": "860d9bd7501d59da8304ab284b385afa4def13a0",
+          "sha256": "17ad862c851f8dffd42e31959bd93b5bbf378921b9bdecd622513c5968f8269a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Itchy & Scratchy Game, The (USA) (Proto 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

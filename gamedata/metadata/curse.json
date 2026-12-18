@@ -1,0 +1,138 @@
+{
+  "title": "Curse",
+  "category": "Games",
+  "developer": "Micronet",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.0938
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-22013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "カース"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-22013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Micronet"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-12-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a4fbf9a9",
+          "md5": "513c1a3f2ddd5b8bf705215f820ada72",
+          "sha1": "978780d9575022450d415591f32e1118c7fac5ad",
+          "sha256": "19a79aafe47b1c43a2e5c8689e524c3f589f7d1bf46575fb8b0bebaa4c2ab944",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Curse (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "パルセリア軍急襲！\n\nセネカの森にあふれた動植物は、パルセリア軍の影響で巨大化し、非常に危険な状態になっている。しかしこれらを避けながら敵を撃破しなければ、上空には出ることができない。\n\n森の敵を振りきり超高空へ上昇したバルトアンデルスを、パルセリア軍が見逃すはずはない。さらに強力な攻撃が続く隠れる場所のない空間で、容赦なく襲いかかる巨大竜アノナーガの群れ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The Parselia Army Attacks!\n\nThe plants and animals that fill the forest of Seneca have grown gigantic under the influence of the Parselia army and have become extremely dangerous. But unless you defeat the enemy while avoiding them, you cannot get out into the sky above.\n\nThe Parselia army will never let the Baltanders escape after it shakes off the forest enemies and climbs to extreme altitude. In a space with no place to hide, where ever more powerful attacks continue, a swarm of the giant dragon Anonaga attacks without mercy!"
+        }
+      ]
+    },
+    {
+      "label": "Proto",
+      "content": "proto",
+      "distribution": "channel",
+      "id": "T-37016-00",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-06-26",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "dee8876d",
+          "md5": "9cb8328ffa3cb8b932bbcdd4198ce50b",
+          "sha1": "550dfcbb647c9742f25b25596c41785346815820",
+          "sha256": "fee8d6dbfe04f6e06f42701608c703183239e2cb7ac95559b3b0e9b7f2f53473",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Curse (USA) (Proto) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

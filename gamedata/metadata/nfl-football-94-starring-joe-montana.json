@@ -1,0 +1,218 @@
+{
+  "title": "NFL Football '94 Starring Joe Montana",
+  "category": "Games",
+  "developer": "BlueSky Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9069
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1225-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "NFL Football '94"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "NFLフットボール'94"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5535"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-02-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e490dc4a",
+          "md5": "2a8f14351758e70f46774136879adcbb",
+          "sha1": "a530a93d124ccecfbf54f0534b6d3269026e5988",
+          "sha256": "7dd6784ffd59d8bec8680341586248194f8f979a63d61b6105caeed815ef0c3c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NFL Football '94 (Japan) (En)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1225-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1225"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "0d486ed5",
+          "md5": "0110f6b03e6dd7796b74e8551bb8dce8",
+          "sha1": "ad0150d0c0cabe1ab05e3d6ac4eb7aa4b38a467c",
+          "sha256": "3f85b7d89b77597d8e600c93008b6e29e0a06dad3f688bb768467ed349c41962",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NFL Football '94 Starring Joe Montana (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Now With All the Stars of the NFLPA!\n\nAll 28 NFL Teams and Over 800 Top Players make this The Best Joe Montana Football Game Yet!\n\nNew for '94\n\nAll the stars of the NFLPA are here - Aikman, Cunningham, Young, Elway, Irvin, Seau, Swilling and many more!\n\nSensational New \"Behind the QB\" view gives you a total of 6 different perspectives!\n\nImproved passing game and new speed bursts combine for offensive fireworks!\n\nGreat Features include audibles, screen passes, 360° spins, diving catches, team playbooks, instant replays & more!\n\nFull 16 game '93 season, playoffs, and Super Bowl. Battery backup allows you to keep team standings plus track league leaders in passing, rushing, sacks, etc."
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "MK-1225-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "NFL Football '94"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "2c50ebf6",
+          "md5": "bb610873a9d08a50fe8de19d2de13579",
+          "sha1": "ed1f1e1568819df43c110314da37fcf1b0f41b78",
+          "sha256": "1662f77854c5777999f669cf27de77d9da2566f3a1e2d9e340e92df4162580b4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NFL Football '94 (Japan) (En) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

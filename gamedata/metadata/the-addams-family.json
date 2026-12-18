@@ -1,0 +1,175 @@
+{
+  "title": "The Addams Family",
+  "category": "Games",
+  "developer": "Ocean Software",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 55
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08123600",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81236"
+        },
+        {
+          "region": "eu",
+          "number": "T-81236-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-10"
+        },
+        {
+          "region": "eu",
+          "date": "1993-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "71f58614",
+          "md5": "eba5f964addea18b70336d292a08698d",
+          "sha1": "1cd7ac493a448c7486eefde2300240c3675986a9",
+          "sha256": "674adedc52f71cbe1fb9ebd2cf567ad13d6d0bcf1aeb330c4efb9c165c1356bf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Addams Family, The (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Great Scott, man! The fiendish Abigail Craven has brainwashed Uncle Fester and imprisoned Pugsly, Wednesday and Granny somewhere in the Addams Family Mansion! The house is a maze of scary rooms with bizarre ghouls around every blood-curdling bend - ah, home sweet home! It's up to the sword fighting, golf ball-hurling, Fezi-copter flying Gomez to rescue his family... or they'll face a fate worse than life! So, get ready for the kookiest, ookiest, creepiest, fun ever!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id_use": "none",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2803a5ca",
+          "md5": "f734e0d527d77396ceec2ef754338642",
+          "sha1": "34deb427637d0458ce229b4fe3e55ad7901a0a34",
+          "sha256": "d33b9e32afa7d6bf17280f809e5f4876f6f27e35733d3f366accc0b0e0a1f409",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Addams Family, The (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

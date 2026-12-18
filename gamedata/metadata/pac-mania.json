@@ -1,0 +1,119 @@
+{
+  "title": "Pac-Mania",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48056-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "301018-0150"
+        },
+        {
+          "region": "eu",
+          "number": "301018-0170"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        },
+        {
+          "region": "eu",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-09"
+        },
+        {
+          "region": "eu",
+          "date": "1992-02-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "74bba09b",
+          "md5": "2256f31ff48f93a5e2f1d03f13c0f024",
+          "sha1": "e21546f653607d95f2747305703ddd6bf118f90a",
+          "sha256": "89cda8498fd4c80b6c8a509fe38d03004ee5cc3102545a572ff7564e3b8ff9c7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pac-Mania (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "More Fun Than Ever... Pac-Man in 3-D!\n\nYou know Pac-Man, that world-famous, dot-munchin', maze-runnin' yella fella who's full of fun and frenzy. Now you can play Pac-Man like you've never played before - in spectacular 3-D! In Pac-Mania, everything on the screen comes alive! The lovable ghosts glide through the air. Dots and energizer pellets hang in midair. Pac-Man gets a new power: He can jump up and over ghosts! There's also a Pac Booster feature that lets you move Pac-Man at superspeed. You'll love the new challenging mazes - they come in so many mind-boggling shapes, they'll turn you into a certified Pac-Maniac!"
+        }
+      ]
+    }
+  ]
+}

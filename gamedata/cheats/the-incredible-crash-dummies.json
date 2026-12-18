@@ -1,0 +1,66 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enabled Cheat Code Level Select",
+          "code": "RGST-C604\nAKBA-LA7Y"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "AKET-LA2T"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "AKET-LA4Y"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJ7A-AA3Y"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKFA-LA6R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "DJ0A-AN8L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RY7A-A6TN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1 Hit Kill Bosses",
+          "code": "FF1187:0000"
+        },
+        {
+          "name": "Enabled Cheat Code Level Select",
+          "code": "FF25E9:0002\nFF261F:0002"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FF1145:0004"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF25EB:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF25FB:0039"
+        },
+        {
+          "name": "Infinite Wrenches",
+          "code": "FF25EF:0099"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF0BF7:0010"
+        }
+      ]
+    }
+  ]
+}

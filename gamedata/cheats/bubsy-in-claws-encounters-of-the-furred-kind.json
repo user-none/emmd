@@ -1,0 +1,126 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Each yarn ball worth 10",
+          "code": "BL9V-CAAY"
+        },
+        {
+          "name": "Each yarn ball worth 2",
+          "code": "AL9V-CAAY"
+        },
+        {
+          "name": "Each yarn ball worth 5",
+          "code": "A09V-CAAY"
+        },
+        {
+          "name": "Each yarn crate holds 32",
+          "code": "GK3B-CAHC"
+        },
+        {
+          "name": "Each yarn crate holds 51",
+          "code": "KP3B-CAHC"
+        },
+        {
+          "name": "Each yarn crate holds 99",
+          "code": "XF3B-CAHC"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATRT-8A36"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "RERT-86V4"
+        },
+        {
+          "name": "Infinite time",
+          "code": "ADTA-6AAC"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AXTA-6A2G"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AM8V-GA5C"
+        },
+        {
+          "name": "Invincibility Shield",
+          "code": "AM3A-6A4R"
+        },
+        {
+          "name": "Jump In Midair",
+          "code": "1H7A-66XN\nD97A-6ADR\nAD7A-7B5T\nHH2B-8EAA\nTD2B-9LTC\n992B-8AAE\nLM2B-8AAG\nBM2B-8R2J\n9X2B-9GAL\n9H2B-9LTN\n992B-8AAR\nDX2B-8AAT\nR12B-86TW\n2D2B-9GJY\n992B-8AA0\nDX2B-8AA2\nR12B-86T4"
+        },
+        {
+          "name": "Start on chapter 10",
+          "code": "BTLT-AAAC"
+        },
+        {
+          "name": "Start on chapter 11",
+          "code": "BYLT-AAAC"
+        },
+        {
+          "name": "Start on chapter 12",
+          "code": "B2LT-AAAC"
+        },
+        {
+          "name": "Start on chapter 13",
+          "code": "B6LT-AAAC"
+        },
+        {
+          "name": "Start on chapter 14",
+          "code": "CALT-AAAC"
+        },
+        {
+          "name": "Start on chapter 15",
+          "code": "CELT-AAAC"
+        },
+        {
+          "name": "Start on chapter 16",
+          "code": "CJLT-AAAC"
+        },
+        {
+          "name": "Start on chapter 2",
+          "code": "AELT-AAAC"
+        },
+        {
+          "name": "Start on chapter 3",
+          "code": "AJLT-AAAC"
+        },
+        {
+          "name": "Start on chapter 7",
+          "code": "A2LT-AAAC"
+        },
+        {
+          "name": "Start on chapter 8",
+          "code": "BALT-AAAC"
+        },
+        {
+          "name": "Start on chapter 9",
+          "code": "BJLT-AAAC"
+        },
+        {
+          "name": "Start with 3 lives",
+          "code": "AJXT-AAA2"
+        },
+        {
+          "name": "Start with 66 lives",
+          "code": "KEXT-AAA4"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FF023B:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF00E9:0059"
+        }
+      ]
+    }
+  ]
+}

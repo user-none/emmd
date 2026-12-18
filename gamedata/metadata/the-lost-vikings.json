@@ -1,0 +1,274 @@
+{
+  "title": "The Lost Vikings",
+  "category": "Games",
+  "developer": "Silicon & Synapse",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 3,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-125016-00",
+      "regions": [
+        "us"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Interplay Productions"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7ba49edb",
+          "md5": "a8dcb5476855a83702e2f49ebd4e2d57",
+          "sha1": "f00464c111b57c8b23698760cbd377c3c8cfe712",
+          "sha256": "44cf14ee3ce8b211904ed05facbb419114e3bf99d06f6cfa15c05d15758a573f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lost Vikings, The (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's just another cool day of Nordic seafaring and pillaging when Erik the Swift, Baleog the Fierce and Olaf the Stout are suddenly sucked into an alien spaceship. And only you can help them find their way home. But each mysterious door you help them through throws them into different eras in time - and smack into new enemies!\n\nWill Baleog conquer Elmo the Dinosaur in Prehistoria?\n\nWill Olaf shield himself from the berserker mummies in the Great Pyramids of Egypt?\n\nAnd can Erik outrun the maniacal ripsaw in the Great Factory?\n\nHurry! Only you can get these vanished Vikes out of the grasp of their alien captors and home through the chaotic arcade action.\n\n- 1, 2 or 3 player action\n- Hours of arcade fun with hundreds of puzzles to play and solve\n- Different worlds to explore including Prehistoria, Egypt, The Great Factory, Wacky World and more\n- Over 40 rip-roaring levels to enjoy\n- A jammin' musical score that'll make you want to get up and \"move\"\n- Control the different skills of all 3 Vikings to advance to the next level\n- The three distinct Viking personalities come alive as they talk to each other in humorous cartoon captions\n- Automatic screen saver to prevent static images from burning into your television screen"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev 1",
+      "id": "T-119216-00",
+      "regions": [
+        "us"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Interplay Productions"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "63729b74",
+          "md5": "8335ca918a503047fc9cde6a0b082308",
+          "sha1": "1434551cec6f7a9ca6f7f9a8bb4aad4d89b0e3fb",
+          "sha256": "0d71e903be21b77c9a77ee84d5990fd84a07aa7ec876ff733efbf05497388b83",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lost Vikings, The (USA) (Rev 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70226-500",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70226-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "1f14efc6",
+          "md5": "44752b050421c4e51d1bee96b3fed44e",
+          "sha1": "c977a21d287187c3931202b3501063d71fcaf714",
+          "sha256": "3257917cf1a854ec57888c4a499501811585abd7a929c37acdcd0a4869428562",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lost Vikings, The (Europe) (En,Fr,De)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Three Vikings are lost in time and space. Erik wants to run away. Baleog wants to crack some skulls. Olaf wants to eat. They all want to go home. But they must work together... Discover The Lost Vikings, refreshingly original arcade action with perky puzzles and a sense of humour sharper than a Viking's axe."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id_use": "none",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "17bed25f",
+          "md5": "d23c534b8056b3775cadcd8b5cdc5e04",
+          "sha1": "375eaa9845692db4fdbd0b51985aa0892a8fe425",
+          "sha256": "a536f13d5b74726ddad69e164225a6295a5ad27475c7b4d29bd5511924611e83",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lost Vikings, The (Europe) (En,Fr,De) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

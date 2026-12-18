@@ -1,0 +1,22 @@
+{
+  "master_codes": [
+    {
+      "code": "RFRB-860T",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Always Get A Score of 0 Or 1 For Each Hole",
+          "code": "RE1B-R6ZR"
+        },
+        {
+          "name": "Wind Speed Always Stays The Same",
+          "code": "AMET-YA54\nAMET-YA6C"
+        }
+      ]
+    }
+  ]
+}

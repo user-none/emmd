@@ -1,0 +1,178 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Shot Kill Bosses",
+          "code": "PCKT-AE1J"
+        },
+        {
+          "name": "Enable Level Select",
+          "code": "AL0T-AA2Y"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AL1T-AA9C"
+        },
+        {
+          "name": "Infinite Santa Hats (Health)",
+          "code": "A4KA-AA4W"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ABSA-AN94"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0KA-A6WC"
+        },
+        {
+          "name": "Start With 255 Lives",
+          "code": "99BT-AABY"
+        },
+        {
+          "name": "Start With 99 Lives",
+          "code": "NSBT-AABY"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1 Hit Invincible",
+          "code": "FF0FB1:00FF"
+        },
+        {
+          "name": "Fake Infinite Santa Hats (Health Bar) P1",
+          "code": "FF003B:0007"
+        },
+        {
+          "name": "Infinite Health Santa P1",
+          "code": "FF0FB1:0007"
+        },
+        {
+          "name": "Infinite Presents (Hundred Digit) P1",
+          "code": "FF0065:0009"
+        },
+        {
+          "name": "Infinite Presents (Tens & Ones Digits) P1",
+          "code": "FF0065:0099"
+        },
+        {
+          "name": "Level Select - Level 1",
+          "code": "FF0055:00"
+        },
+        {
+          "name": "Level Select - Level 10",
+          "code": "FF0055:09"
+        },
+        {
+          "name": "Level Select - Level 11",
+          "code": "FF0055:0A"
+        },
+        {
+          "name": "Level Select - Level 12",
+          "code": "FF0055:0B"
+        },
+        {
+          "name": "Level Select - Level 13",
+          "code": "FF0055:0C"
+        },
+        {
+          "name": "Level Select - Level 14",
+          "code": "FF0055:0D"
+        },
+        {
+          "name": "Level Select - Level 15",
+          "code": "FF0055:0E"
+        },
+        {
+          "name": "Level Select - Level 16",
+          "code": "FF0055:0F"
+        },
+        {
+          "name": "Level Select - Level 17",
+          "code": "FF0055:10"
+        },
+        {
+          "name": "Level Select - Level 18",
+          "code": "FF0055:11"
+        },
+        {
+          "name": "Level Select - Level 19",
+          "code": "FF0055:12"
+        },
+        {
+          "name": "Level Select - Level 2",
+          "code": "FF0055:01"
+        },
+        {
+          "name": "Level Select - Level 20",
+          "code": "FF0055:13"
+        },
+        {
+          "name": "Level Select - Level 21",
+          "code": "FF0055:14"
+        },
+        {
+          "name": "Level Select - Level 22",
+          "code": "FF0055:15"
+        },
+        {
+          "name": "Level Select - Level 23",
+          "code": "FF0055:16"
+        },
+        {
+          "name": "Level Select - Level 24",
+          "code": "FF0055:17"
+        },
+        {
+          "name": "Level Select - Level 25",
+          "code": "FF0055:18"
+        },
+        {
+          "name": "Level Select - Level 26",
+          "code": "FF0055:19"
+        },
+        {
+          "name": "Level Select - Level 27",
+          "code": "FF0055:1A"
+        },
+        {
+          "name": "Level Select - Level 28",
+          "code": "FF0055:1B"
+        },
+        {
+          "name": "Level Select - Level 29",
+          "code": "FF0055:1C"
+        },
+        {
+          "name": "Level Select - Level 3",
+          "code": "FF0055:02"
+        },
+        {
+          "name": "Level Select - Level 4",
+          "code": "FF0055:03"
+        },
+        {
+          "name": "Level Select - Level 5",
+          "code": "FF0055:04"
+        },
+        {
+          "name": "Level Select - Level 6",
+          "code": "FF0055:05"
+        },
+        {
+          "name": "Level Select - Level 7",
+          "code": "FF0055:06"
+        },
+        {
+          "name": "Level Select - Level 8",
+          "code": "FF0055:07"
+        },
+        {
+          "name": "Level Select - Level 9",
+          "code": "FF0055:08"
+        }
+      ]
+    }
+  ]
+}

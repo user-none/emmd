@@ -1,0 +1,167 @@
+{
+  "title": "Tecmo World Cup",
+  "category": "Games",
+  "developer": "Hertz",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.2551
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-44016",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-44016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "SIMS"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "caf8eb2c",
+          "md5": "246a2c8520d29afa798522fdb332e9fb",
+          "sha1": "53e47c40ac550c334147482610b3465fe9f6a535",
+          "sha256": "6952313c8db17fcc4f71011e18d4cddf4493277f217c568f76db016407d4d62a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tecmo World Cup (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Time to Score Big!\n\nTecmo World Cup offers all the power and drama of professional soccer! Choose from a host of international teams and muscle your way to the top of the ranks! With competitors coming from Algeria to the U.S.A., you'll need to use all of your abilities to become a champion!\n\nSelect your offensive and defensive strategies and begin the bone-jarring, head-banging action! Aim corner kicks, throw-ins, and one-on-one shots at the goal for the true test of your soccer skills! Take on the toughest teams from around the globe and go for Tecmo World Cup!\n\n- Tackle your opponents for a quick steal!\n- 1-Player mode offers matches in professional and exhibition style play!\n- Choose from 24 World Class Teams!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-44023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "テクモワールドカップ'９２"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Tecmo World Cup '92"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-44023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "SIMS"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-01-31"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "5e93c8b0",
+          "md5": "790dacf5df7302f93011e5a8e0f549de",
+          "sha1": "ebab8f8b4f25aae44900d266c674621db2a831d9",
+          "sha256": "6346aa82a543c32c243f44c044692b1244dd17359e68d8cb734934371cca23e2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tecmo World Cup '92 (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ワールドカップの熱狂がいま、シムスからメガドライブで蘇る。\n\nアーケードの超人気サッカー・ゲームが、MDならではのテクニックを駆使して、さらに面白く、さらに劇的に生まれ変わった。\n\n- フィールドを駆け巡るリアルなキャラクター。キミの手でワールドクラスのプレーを再現。\n- 24チーム(ワールドカップ出場24カ国)の中から自分の好きなチームをセレクト。フォーメーションも攻撃型から防御型まで4種類の中から自由に選択。\n- ワールドカップモード。予選リーグを勝ち上がり、16チームによる決勝トーナメントへ。決勝で同点の場合はPK戦で決着。\n- 1Pプレイモード(1試合の練習モード)で、ハイ・テクニックを身につけよう。\n- 2Pプレイモードで、2プレイヤーによる対戦もOK!\n- オプション機能で、難易度や試合時間(ワールドカップを除く)を設定したり、キー操作の変更も可能。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The Frenzy of the World Cup Now Comes Back to Life on the Mega Drive from Sims.\n\nThe hugely popular arcade soccer game has been reborn, making full use of techniques only the MD can offer, to be even more fun and even more dramatic.\n\n- Realistic characters racing across the field. World-class play recreated by your own hands.\n- Select your favorite team from 24 teams (the 24 countries in the World Cup). Freely choose your formation from 4 types, from attacking to defensive.\n- World Cup mode. Win your way through the qualifying league to the 16-team final tournament. Ties in the final are settled by a penalty shootout.\n- Master high technique in 1P play mode (a single-match practice mode).\n- 2P play mode lets two players play against each other too!\n- Option features let you set the difficulty and match time (except World Cup) and change the controls."
+        }
+      ]
+    }
+  ]
+}

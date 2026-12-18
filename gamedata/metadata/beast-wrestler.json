@@ -1,0 +1,229 @@
+{
+  "title": "Beast Wrestler",
+  "category": "Games",
+  "developer": "Riot",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.6081
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49116-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-49116"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0ca5bb64",
+          "md5": "7f4d8c08c1841e71c0d5222791d746ad",
+          "sha1": "b8752043027a6fb9717543b02f42c99759dfd45e",
+          "sha256": "4912f3e05ac9caaaf7d6f96c1205540e3a0929d8243dc9b0468cfc00347b8cac",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Beast Wrestler (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "War of the Manmade Monsters!\n\nLife Science industries of the future have created the world's greatest sports warriors. Averaging 25 feet tall and weighing several tons each, these gigantic wrestlers grapple for the ultimate championship!\n\nControl your own titanic beast and master the various deathblow techniques. Use prize money to beef up your giant or enroll him in battle training events. Work with a Life Science team to create the most powerful fighter ever built by man!\n\n- Choose from a variety of bizarre and mighty Super Beasts!\n- Defeat the domestic champion to take on World-ranked players.\n- 1 or 2 Player earth-shaking, blockbusting action!"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-49116-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "29d0d066",
+          "md5": "a73539808c17b771cedf498c86787516",
+          "sha1": "ab72612aa7109c62465aee19ceb260498f58a750",
+          "sha256": "152184a459a600d77a573f1f2711d015a349feda960f39b0be470ea949bd7a43",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Beast Wrestler (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49053-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ビースト・ウォリアーズ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Beast Warriors"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-49053"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Riot"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-11-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4646c694",
+          "md5": "04a45f4f54f2d953a9a1977eee2ca15e",
+          "sha1": "b504a09e3283716f0f9b0464ea9c20cd40110408",
+          "sha256": "aee2e2598170b36c96b126c76f87355a33d872585a226fbe9965082759deb9cd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Beast Warriors (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "プロレスゲームに新時代到来。遺伝子操作が生み出した龍を操り敵を倒せ！敵との合体とアイテムで龍を強化できるぞ。\n\n自分の龍をうまく操って、プロテスト、国内戦を突破。真の世界チャンピオンをめざそう。試合後にもらえる賞金でアイテムを買ってステータスを上げ、敵との合体で龍を一流選手に育てるんだ。ボタン操作によって、多彩な技を再現。敵を弱らせたあとは、必殺技でイッキにトドメを。\n\n２人プレー可能なマッチモードでは自分の龍がセレクトできるぞ。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A new era arrives for wrestling games. Control a dragon born of genetic engineering and defeat your enemies! You can strengthen your dragon by fusing with enemies and with items.\n\nSkillfully control your dragon to break through the pro test and the national matches, and aim to become the true world champion. Buy items with the prize money you earn after each match to raise your status, and fuse with enemies to raise your dragon into a first-class fighter. Button controls let you pull off a wide variety of moves. Once your opponent is weakened, finish it off in one go with a special move.\n\nIn the two-player Match Mode, you can select your own dragon."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-49053-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Beast Warriors"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-09-13",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e8734e9c",
+          "md5": "384c16a78639f0da26017ae07f0d271c",
+          "sha1": "2a31632b12a33ccb105ca55be2a9f34988d68fc6",
+          "sha256": "a08f50335f1be5d29310a27e37bf4ec103d9e16c2d3ee40708bacefe731f7c5c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Beast Wrestler (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

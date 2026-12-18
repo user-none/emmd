@@ -1,0 +1,295 @@
+{
+  "title": "Earthworm Jim 2",
+  "category": "Games",
+  "developer": "Shiny Entertainment",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 97
+        },
+        {
+          "score": 93
+        },
+        {
+          "score": 98
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-132056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-132056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Playmates Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "d57f8ba7",
+          "md5": "2ed39b147fa5fa67d6d0707f54a5a078",
+          "sha1": "ef7cccfc5eafa32fc6acc71dd9b71693f64eac94",
+          "sha256": "2ad42010f092b7f481bd0079a385e8bc3e856eb29d8977803208d2bda81cf755",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Earthworm Jim 2 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Two Times The Fun! Two Times The Excitement!\n\nTwo times two is four! Too much to list, but keep reading:\n\nFrom Evil the Cat's 'Circus of the Scars' to the planet of Meat, join Jim on a madcap chase across the galaxy. Saving cows, thwarting lawyers and outsmarting Psy-Crow are all in a day's work for Jim. Are you up to the challenge? Can you handle the awesome new weapons? Excellent! Then stop reading this. Take it up to the front counter and try it at home! Trust no one, play it yourself... or eat dirt!\n\nThe Fun Stuff\n- Over 5 new weapons to choose from! Guns, guns, guns, guns!\n- Uses patented Animotion II and Silicon Graphics 3D characters!\n- Untraditional level designs that only Shiny Entertainment is capable of creating!\n- Returning favorite characters; Princess What's-Her-Name, Psy-Crow, Peter Puppy, Bob the Goldfish, and several new villains as well!\n- See Jim in disguise as a blind cave salamander (no, really... we're not kidding on this one!)\n- Whip, run, jump, fly, and Snott swing your way to victory!"
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "T-132056-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-08-09",
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "69e4b38e",
+          "md5": "351255729aa091eaba3d1a6a812678b4",
+          "sha1": "f698549c35265ebbc12a5ea8a7a3a5645e938e0c",
+          "sha256": "4d274718744b2470ccb5be113103da3d54adab02817370cea2fb43f3b9b27c34",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Earthworm Jim 2 (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70446-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70446-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-12-22"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "af235fdf",
+          "md5": "fa52bcb320299c6b51c7f47caa303da8",
+          "sha1": "b8e93ea8b42c688a218b83797e4a18eda659f3e0",
+          "sha256": "96cc5ac2afd6a353f03f41a4e74e8c676ee50432cac43836d6d84788ca8c9416",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Earthworm Jim 2 (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Two Times the Fun! Two Times the Excitement!\n\nFrom Evil the Cat's 'Circus of the Scars' to the planet of Meat, join Jim on a madcap chase across the galaxy. Saving cows, thwarting lawyers and outsmarting Psy-Crow are all in a day's work for Jim. Are you up to the challenge? Can you handle the awesome new weapons? Then stop reading this. Take it up to the front counter and try it at home! Trust no one, play it yourself... or Eat Dirt!\n\nThe Fun Stuff\n- Over 5 new weapons to choose from!\n- Whip, run, jump, fly, and Snott swing your way to victory!\n- Returning favorite characters, Princess What's-Her-Name, Psy-Crow, Peter Puppy, Bob the Goldfish, and several new villains as well!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-132056-50",
+      "id_use": "own",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-08-24",
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "f92a931d",
+          "md5": "eca477883ccd352442e85989051183f2",
+          "sha1": "f2f1b0c79c972e83b9ec67cbb41007434c02aad9",
+          "sha256": "5c66655de587d293eabbbe65b1d17b193101d9b764b02d25fe164774dc58d074",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Earthworm Jim 2 (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

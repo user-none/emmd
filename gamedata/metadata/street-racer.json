@@ -1,0 +1,144 @@
+{
+  "title": "Street Racer",
+  "category": "Games",
+  "developer": "Vivid Image",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 4,
+  "peripherals": [
+    "4 Way Play",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-177016-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-177016-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Ubi Soft Entertainment Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "1a58d5fe",
+          "md5": "c2967c23e72387743911bb28beb6f144",
+          "sha1": "95aa250ea47d14d60da9f0fed5b1aad1ff2c1862",
+          "sha256": "5f65d3570431f6413c4ace844d340d595012f8c62b321eea4d3f0a2abd071fd6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Street Racer (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "It's fast, it's frantic, it's furious, it's the first racing and fighting game for four players... It's Street Racer!"
+        }
+      ]
+    },
+    {
+      "label": "Sample",
+      "content": "sample",
+      "id": "T-177016-50",
+      "id_use": "own",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-03-21",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a439a96e",
+          "md5": "d240289db4df2ac27dfbc204652218c9",
+          "sha1": "674e3c5185923a98bd8e9ae9bc0409d0c6503432",
+          "sha256": "82038243e0da1ad339a777be2424cb3dd954b5ca053e72d3cf091e66383e746e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Street Racer (Europe) (Sample)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

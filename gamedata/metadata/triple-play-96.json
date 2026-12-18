@@ -1,0 +1,110 @@
+{
+  "title": "Triple Play 96",
+  "category": "Games",
+  "developer": "Extended Play Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172026-04",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "738601"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "9e5be31b",
+          "md5": "456d8962ce1caf0921f76c82d1778d7c",
+          "sha1": "427e225dde3eaa7f12e94e50f894f35806ad5544",
+          "sha256": "74da794a0c010210f69ad953af01e0bc4295a8d6c1faff6521b85f2a5678b7ea",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Triple Play 96 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Play Ball!\n\nEA Sports proudly presents Triple Play 96\n\nDetail\n- Updated 95 rosters and schedule\n- Detailed, zoom mode batter/pitcher interface\n- 28 customized stadiums with individual characteristics\n- MLBPA license, every player in the big leagues including Grissom, Piazza, Maddux, and Bonds\n- 24 Meg cart - over 2,500 frames of animation including collisions and diving catches\n- 32K battery - tracks and saves stats in 25 different categories\n- Hot & cold streaks\n- Injuries\n- Mid-season Allstars game based upon performance\n\nOptions\n- Trades\n- Create rookies, veterans, and minor league players\n- Full Season mode - choose between 26, 52, 104, 144 or 162 game schedule\n- 3 difficulty settings\n- 2 batter views: Zoom or Press Box\n- 4 Way Play\n\nControl\n- On-the-fly Manager option\n- Aggressive or conservative plays - you decide\n- Each pitcher has 12 pitches to choose from\n- Multiple batting stances and pitcher deliveries"
+        }
+      ]
+    }
+  ]
+}

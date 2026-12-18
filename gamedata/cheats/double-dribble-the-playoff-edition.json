@@ -1,0 +1,41 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-95126-00"
+      ],
+      "crc32": [
+        "8352b1d0"
+      ],
+      "game_genie": [
+        {
+          "name": "Debug Mode Accessible",
+          "code": "AJYT-AA3G"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95126-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Shot Time",
+          "code": "FF9C9C:0025"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FF9C9A:0049"
+        },
+        {
+          "name": "Team 1 Has A High Score (P1)",
+          "code": "FF9CD7:00FF"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FF9DD7:00"
+        }
+      ]
+    }
+  ]
+}

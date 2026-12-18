@@ -1,0 +1,144 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-93026-01"
+      ],
+      "game_genie": [
+        {
+          "name": "Auto-jump when walking Right",
+          "code": "D56T-CA4Y"
+        },
+        {
+          "name": "Enemies automatically hit",
+          "code": "ACZT-CA86"
+        },
+        {
+          "name": "Enemies can't move",
+          "code": "AC5T-CAKA"
+        },
+        {
+          "name": "Enemies walk fast",
+          "code": "AC5T-CAKY"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "E40A-CA20"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AAZA-AADR"
+        },
+        {
+          "name": "Infinite Fly",
+          "code": "RELT-A600\nA2PA-AA4R\nAJPA-AA6G"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AAZT-AAE8"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AM5A-CA4R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0ZT-C6Z2\nR17A-C6XL"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0ZT-C6ZL\nR17A-C6XL\nR18T-C6W2\nRYAT-E6Z0\nRYAT-E6VW\nR19T-C6W2\nR17A-C6VJ\nR16T-C61R"
+        },
+        {
+          "name": "Take less steps",
+          "code": "AART-AATA"
+        },
+        {
+          "name": "Untouchable To Enemies",
+          "code": "ACZT-CAF0"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1 Hit Kill Some Enemies",
+          "code": "FF8C71:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-93026-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Float in mid-air",
+          "code": "RYMA-A6Y8"
+        },
+        {
+          "name": "Infinite energy",
+          "code": "AJZA-AA5W"
+        },
+        {
+          "name": "Infinite Fly time (once you have it)",
+          "code": "AJPA-AA6N"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AJZT-AA7C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AW0A-CA30"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R00A-C6VJ\nR17A-C61J\nR18T-C600\nRYBA-E6WY\nRYAT-E60T\nR19T-C610\nR18T-C6YE\nR17A-C6XG"
+        },
+        {
+          "name": "Invincibility against spikes when walking",
+          "code": "AX7A-CA9J"
+        },
+        {
+          "name": "Jump higher",
+          "code": "YAHT-AGB8"
+        },
+        {
+          "name": "Jump much higher",
+          "code": "CAHT-ALB8"
+        },
+        {
+          "name": "Slower descent when jumping or falling",
+          "code": "BAMA-BE6Y"
+        },
+        {
+          "name": "Start each life with Fly time. See notes.",
+          "code": "HB1T-BEXC"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BJCA-AAE8"
+        },
+        {
+          "name": "Start with twice as much energy",
+          "code": "AYCA-AAFE"
+        },
+        {
+          "name": "Super slow descent when jumping or falling",
+          "code": "ATMA-BE6Y"
+        },
+        {
+          "name": "Take fly recharge anywhere",
+          "code": "RFFA-C6VJ"
+        },
+        {
+          "name": "Take items anywhere",
+          "code": "ALVT-CA66"
+        },
+        {
+          "name": "Time stopped",
+          "code": "755A-CA8G"
+        }
+      ]
+    }
+  ]
+}

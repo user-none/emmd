@@ -1,0 +1,225 @@
+{
+  "title": "Arcus Odyssey",
+  "category": "Games",
+  "developer": "Wolf Team",
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2925
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-32053-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アークス・オデッセイ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-32053"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Wolf Team"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-06-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "41c5fb4f",
+          "md5": "607de52681638c39c080966b3c7d7f51",
+          "sha1": "8e1a9a9f9ba50bca0a377bd8f795b7c9c1275815",
+          "sha256": "159847500525240f4922fc3f8fc50fd0fc102f490c72ddf5bebbef258251024d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Arcus Odyssey (Japan)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-32053-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "49096"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "bc4d9b20",
+          "md5": "0cb745c9304423250a418552bc871e64",
+          "sha1": "26feaafad8c464ce3fa96912c2a85c7596e5fa4e",
+          "sha256": "3a2086b730f9ab9d673a555e72085c5c32956fca27dea46a8f9640e3a885ae30",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Arcus Odyssey (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Tonight is the night of the thousand years full moon! At this moment, four brave warriors are rushing up a steep, narrow mountain pass to an ancient ruined shrine. There, they will battle the Dark Lords of Castomira, and ultimately confront the Dark Sorceress.\n\nThese warriors have pledged their lives to the troubled king of Arcus to recapture the mighty Sword of Light, which Castomira has stolen - the weapon used by Princess Leaty to defeat Castomira a thousand years before this night. They are Jedda the swordsman, Erin the warrior-maiden, Diana the archer, and Bead the magic-stick fighter.\n\nFirst they must penetrate the dark depths of Castomira's dungeon, a seven-layered labyrinth, and solve its puzzles. Then they will traverse a system of hair-raising traps, protruding swords, attacking plants and stupefying monsters, skillfully avoiding them and learning to use them against the enemy. Along the way, they will find allies who can advise and fight beside them.\n\nTo defeat the enemy, the warriors will call upon their individual magic powers: Jedda will wield his fire magic; Erin will harness the power of the wind; Diana will use her healing rays of light; and Bead will mimic the magic of the dark lords. They must not falter in their quest, or the diabolical Castomira will assume absolute power, and darkness will reign... forever."
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-32053-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "127fbc14",
+          "md5": "b95605cdf1357c57f0352a531e3b4c1f",
+          "sha1": "a10ca2f079a275ddb122a4ae0c30056b6bc01202",
+          "sha256": "ff732d3b1319f12ed328dce0d43b9f10d3b945c7eef96eef86893be853695d2e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Arcus Odyssey (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

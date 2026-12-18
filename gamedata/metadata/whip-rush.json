@@ -1,0 +1,140 @@
+{
+  "title": "Whip Rush",
+  "category": "Games",
+  "developer": "VIC Tokai",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-49016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "7eb6b86b",
+          "md5": "85ec5e2358cc4e8041206bec66d47fe9",
+          "sha1": "f05560b088565c1c32c0039dc7bf58caa5310680",
+          "sha256": "d26b0046ba7c61887ce12163c223cb4f0e30ad98c95784ba62a237c9d1f88e93",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Whip Rush (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It is the 22nd century, and mankind has drained every planet in the solar system of its natural resources. A team of three Alpha-type robot spaceships was sent to the nearest neighboring systems to seek out new sources, mine them, and send the scarce materials back to Earth.\n\nOne day, while the team was investigating the planet called Voltegeus, it suddenly ceased to transmit and could not be contacted. Many years passed without a sign, and the ships were given up for lost. Then, Earth Defense Headquarters received word from Pluto Base of a huge unidentified object approaching our system. An infra-scan probe revealed the three Alpha ships at its core. In the hands of a hostile alien intelligence, the ships had been transformed into a gigantic, heavily-armed, flying fortress - bent on destroying Earth!\n\nThe defenses of Earth have all failed to halt the juggernaut of destruction, and it now threatens to obliterate the planet. In a final desperate bid for survival, all resources have been expended to create one mighty jet fighter: Whip Rush. You must pilot Whip Rush on a noble mission to deliver mankind from certain doom!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id_use": "none",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-01-29",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ff39fc9f",
+          "md5": "c89f68a8fdfbc6523091784c9a0afd9f",
+          "sha1": "05ad0305c0a0b92b3ea2b3419feb995b45518175",
+          "sha256": "ca28e115ea32a97174b95a94038cc5f71eab18831254c79ad53dcddb198ae7e6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Whip Rush (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

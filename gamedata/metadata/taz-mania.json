@@ -1,0 +1,253 @@
+{
+  "title": "Taz-Mania",
+  "category": "Games",
+  "developer": "Recreational Brainware",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.4693
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1032-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "タズマニア"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1032"
+        },
+        {
+          "region": "jp",
+          "number": "G-4089"
+        },
+        {
+          "region": "eu",
+          "number": "1032"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-07"
+        },
+        {
+          "region": "jp",
+          "date": "1992-12-25"
+        },
+        {
+          "region": "eu",
+          "date": "1992-07"
+        }
+      ],
+      "barcodes": [
+        "0 69044 01032 1"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "0e901f45",
+          "md5": "659550d4c9588ff594a927eb173877d2",
+          "sha1": "01875bb6484d44a844f3d3e1ae141864664b73b8",
+          "sha256": "39f6718abb489d182aa5d60c731bcd1da2243e5419d3553373be9b3a7d3cd184",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Taz-Mania (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Taz's Fast-Blast Snack Attack!\n\nWatch Taz's dust! That spinning superstar with the short fuse and gigantic appetite! Taz whirls across Tasmania, hunting for the lost giant seabird egg to make the world's largest omelet!"
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "MK-1032-00",
+      "id_use": "retail",
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1415b80f",
+          "md5": "6604d4fc1cd429a995bb2c33652b68df",
+          "sha1": "31c49bba3d1fb10ebde060bacd47d17857d04404",
+          "sha256": "5028f9d5ab88c5e08bd796d7f48a5d2c8abf6db91994b8956c20be3731852b69",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Taz-Mania (World) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-1032-00",
+      "id_use": "retail",
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "76e10518",
+          "md5": "e2167344a6d50415c3635f05305e1d06",
+          "sha1": "34df0a9b4a97121cfef140f8cdbebee2c66aa863",
+          "sha256": "3a97577288ab00c89e47954b1bfe2e2d76abeab2231319ed27c6932a7631bb84",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Taz-Mania (World) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

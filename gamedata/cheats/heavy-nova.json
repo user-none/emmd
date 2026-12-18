@@ -1,0 +1,98 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 continue",
+          "code": "AE0T-CACJ"
+        },
+        {
+          "name": "9 continues",
+          "code": "BE0T-CACJ"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "ATET-AA4W"
+        },
+        {
+          "name": "Infinite energy (player 1)",
+          "code": "ATHA-AA3N"
+        },
+        {
+          "name": "Infinite energy (player 2 or computer in a 1-player game)",
+          "code": "ATJT-AA60"
+        },
+        {
+          "name": "Infinite power (player 1)",
+          "code": "ATHA-AA4E"
+        },
+        {
+          "name": "Infinite power (player 2 or computer in a 1-player game)",
+          "code": "ATJT-AA7R"
+        },
+        {
+          "name": "Infinite time",
+          "code": "B3AT-AA9R"
+        },
+        {
+          "name": "Invulnerability (Walk Thru Enemies)",
+          "code": "LWKT-AN26"
+        },
+        {
+          "name": "Limit player 2 (or computer in a 1 player game) to power level 6",
+          "code": "AART-ANEA\nAART-ANEG"
+        },
+        {
+          "name": "Limit player 2 (or computer in a 1-player game) power level 4",
+          "code": "AART-AJEA\nAART-AJEG"
+        },
+        {
+          "name": "Limit player 2 (or computer in a 1-player game) to power level 2",
+          "code": "AART-AEEA\nAART-AEEG"
+        },
+        {
+          "name": "No continues",
+          "code": "AA0T-CACJ"
+        },
+        {
+          "name": "Run time down at 1/2x normal speed",
+          "code": "AFAT-AAHJ\nAFAT-AAHW"
+        },
+        {
+          "name": "Run time down at 2x normal speed",
+          "code": "SFAT-BJZW"
+        },
+        {
+          "name": "Run time down at 3x normal speed",
+          "code": "SFAT-BNZW"
+        },
+        {
+          "name": "Run time down at 4x normal speed",
+          "code": "SFAT-BTZW"
+        },
+        {
+          "name": "Run time down at 8x normal speed",
+          "code": "SFAT-BAZW"
+        },
+        {
+          "name": "Start computer at low energy level",
+          "code": "VA1T-DJTJ\n2E1T-DCJL"
+        },
+        {
+          "name": "Untouchable",
+          "code": "R0KT-A6VT"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P1",
+          "code": "FFF027:00FF"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FFCB7D:0010"
+        }
+      ]
+    }
+  ]
+}

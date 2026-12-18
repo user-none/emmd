@@ -1,0 +1,108 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-104066-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "ALWT-AA3Y\nRGTT-A6YJ"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJBA-CA38"
+        },
+        {
+          "name": "Infinite Money",
+          "code": "AK0T-AA6A"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R0TT-A6YG\nR0XT-A6YR"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-124016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Buy everything in shops",
+          "code": "ABJT-AA38"
+        },
+        {
+          "name": "First Char is free",
+          "code": "AK2T-AA46\nAK2T-AA58"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AM9T-AA4N"
+        },
+        {
+          "name": "Infinite Specials",
+          "code": "AM7A-AA50"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R0WA-A6YT"
+        },
+        {
+          "name": "Invincible to shots",
+          "code": "ACSA-AA6J"
+        },
+        {
+          "name": "Invincible to touch enemies",
+          "code": "ALVA-AA30"
+        },
+        {
+          "name": "Second Char is free",
+          "code": "AK3A-AA2R"
+        },
+        {
+          "name": "Start with lots of money",
+          "code": "9V3A-ABY2"
+        },
+        {
+          "name": "Walk thru trees, bushes, etc. See notes.",
+          "code": "GBBA-CA88"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Gentleman is Always Selectable",
+          "code": "FF75F5:0002"
+        },
+        {
+          "name": "Have All Poles Activated (Not Initially Visible; Activate One To Change HUD)",
+          "code": "FF0931:0000"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FF4100:0063"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF004D:0009"
+        },
+        {
+          "name": "Lots of Points P1",
+          "code": "FF0047:00FF"
+        },
+        {
+          "name": "Mercenary is Always Selectable",
+          "code": "FF75FF:0001"
+        },
+        {
+          "name": "Navvie is Always Selectable",
+          "code": "FF75EF:0003"
+        },
+        {
+          "name": "Thug is Always Selectable",
+          "code": "FF75FD:0004"
+        }
+      ]
+    }
+  ]
+}

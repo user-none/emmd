@@ -1,0 +1,26 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Lives",
+          "code": "REEA-A6YL"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZNA-A6TT\nRZNT-A6WN"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RZFT-A6VN\nRZGA-A6VT\nRZGA-A6W4\nRZGA-A6TN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "99 Lives",
+          "code": "FF1009:0063"
+        }
+      ]
+    }
+  ]
+}

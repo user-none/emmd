@@ -1,0 +1,258 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-70013-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AJGA-4A5L"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ATFT-4A72"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AW6A-2A52"
+        },
+        {
+          "name": "Jump On Any Height",
+          "code": "AC8A-2AGG"
+        },
+        {
+          "name": "Untouchable",
+          "code": "R18T-26TA"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-70196-00"
+      ],
+      "crc32": [
+        "f024c1a1"
+      ],
+      "game_genie": [
+        {
+          "name": "10 points needed to get to complete round",
+          "code": "GHGT-3AM4"
+        },
+        {
+          "name": "15 points needed to get to bonus round",
+          "code": "GHGT-3AMT"
+        },
+        {
+          "name": "20 points needed to get to complete round",
+          "code": "GMGT-3AM4"
+        },
+        {
+          "name": "25 points needed to get to bonus round",
+          "code": "GMGT-3AMT"
+        },
+        {
+          "name": "30 points needed to get to complete round",
+          "code": "GSGT-3AM4"
+        },
+        {
+          "name": "35 points needed to get to bonus round",
+          "code": "GSGT-3AMT"
+        },
+        {
+          "name": "40 points needed to get to complete round",
+          "code": "GXGT-3AM4"
+        },
+        {
+          "name": "45 points needed to get to bonus round",
+          "code": "GXGT-3AMT"
+        },
+        {
+          "name": "5 points needed to get to bonus round",
+          "code": "GDGT-3AMT"
+        },
+        {
+          "name": "55 points needed to get to bonus round",
+          "code": "G1GT-3AMT"
+        },
+        {
+          "name": "65 points needed to get to bonus round",
+          "code": "G5GT-3AMT"
+        },
+        {
+          "name": "70 points needed to get to complete round",
+          "code": "G9GT-3AM4"
+        },
+        {
+          "name": "75 points needed to get to bonus round",
+          "code": "G9GT-3AMT"
+        },
+        {
+          "name": "80 points needed to get to complete round",
+          "code": "HDGT-3AM4"
+        },
+        {
+          "name": "95 points needed to get to bonus round",
+          "code": "HHGT-3AMT"
+        },
+        {
+          "name": "Controllable Jump",
+          "code": "AC9T-2AFN"
+        },
+        {
+          "name": "Hit enemies from anywhere",
+          "code": "G5RA-2A3T"
+        },
+        {
+          "name": "Hyper Jump",
+          "code": "ADAA-3M5L"
+        },
+        {
+          "name": "Infinite time to complete round",
+          "code": "REHA-46V8"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ADPA-2N6C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ATGT-4A6L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "HHPA-2Y10"
+        },
+        {
+          "name": "Invincibility",
+          "code": "HHPA-2YXE"
+        },
+        {
+          "name": "Invincibility. You can walk through enemies and collect items",
+          "code": "R19T-26T2"
+        },
+        {
+          "name": "Jump On Any Height",
+          "code": "ADAA-2AB8"
+        },
+        {
+          "name": "Start with 1 health point",
+          "code": "AHGT-2AFJ"
+        },
+        {
+          "name": "Start with 10 lives",
+          "code": "HEET-4AEN"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "GEET-4AEN"
+        },
+        {
+          "name": "Start with 3 health points",
+          "code": "ASGT-2AFJ"
+        },
+        {
+          "name": "Start with 3 lives",
+          "code": "GJET-4AEN"
+        },
+        {
+          "name": "Start with 5 health points",
+          "code": "A1GT-2AFJ"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "GTET-4AEN"
+        },
+        {
+          "name": "Start with 6 lives",
+          "code": "GYET-4AEN"
+        },
+        {
+          "name": "Start with 7 lives",
+          "code": "G2ET-4AEN"
+        },
+        {
+          "name": "Start with 8 lives",
+          "code": "G6ET-4AEN"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "HAET-4AEN"
+        },
+        {
+          "name": "Super Jump",
+          "code": "ADAA-3Z5L"
+        },
+        {
+          "name": "Walking Enemies Fall To Their Death",
+          "code": "AD0A-2A36"
+        },
+        {
+          "name": "Walking/Flying Enemies Cannot Move (Sadly your projectiles also stay in place)",
+          "code": "AD0T-2A3E"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-70196-00"
+      ],
+      "crc32": [
+        "5f09fa41"
+      ],
+      "game_genie": [
+        {
+          "name": "90 points needed to get to complete round",
+          "code": "HHGT-3AM4"
+        },
+        {
+          "name": "Untouchable",
+          "code": "R19T-26ZY"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-70196-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Enemies Can't Touch You",
+          "code": "FFF57F:0053"
+        },
+        {
+          "name": "Freezability Cheat Enabled",
+          "code": "FF0775:00FF"
+        },
+        {
+          "name": "Press C in the Options Menu for Debug Menu",
+          "code": "FF0003:00F2"
+        },
+        {
+          "name": "Semi-Moon Jump/Walk In Air",
+          "code": "FF07AB:008E"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-70196-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Infinite Lives",
+          "code": "AW7T-2A5L"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "RG7T-26XJ"
+        },
+        {
+          "name": "Press A in the Option screen to activate the debug menu (infinite lives, level select, etc)",
+          "code": "AD2T-B98W"
+        }
+      ]
+    }
+  ]
+}

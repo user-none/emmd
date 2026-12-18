@@ -1,0 +1,131 @@
+{
+  "title": "Rolling Thunder 3",
+  "category": "Games",
+  "developer": "Now Production",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        },
+        {
+          "score": 74
+        },
+        {
+          "score": 69
+        },
+        {
+          "score": 67
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14096-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-14096"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Namco Hometek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1572864,
+          "crc32": "64fb13aa",
+          "md5": "a1e062e71e091793ebb09edd4511da77",
+          "sha1": "34c2b5df456a1f8ff35963ca737372e221e89ef6",
+          "sha256": "0102007dd32af00e956d9e413fe674db5a8848da09d3d4900b106a17331ce658",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rolling Thunder 3 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Maximum Firepower!\n\n- 12 packed megs!\n- 10 levels of awesome action!\n- Hot new moves!\n- 9 powerful new weapons!\n- Hidden areas keep the adventure alive!\n- Password support."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "master_codes": [
+    {
+      "code": "AABT-AR28"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite 120mm Ammo",
+          "code": "AC0A-AAD6"
+        },
+        {
+          "name": "Infinite 7.62mm Ammo",
+          "code": "AC1A-AAF8"
+        },
+        {
+          "name": "Infinite Fuel",
+          "code": "ACRA-AABY"
+        },
+        {
+          "name": "Infinite Laser Ammo",
+          "code": "AC0T-AABR"
+        },
+        {
+          "name": "Infinite Smoke Ammo",
+          "code": "AC0T-AAHE"
+        },
+        {
+          "name": "You Can Use The Scope An Infinite Number Of Times [Once You Have It]",
+          "code": "AC1T-AAC8"
+        },
+        {
+          "name": "Your Tank Has Complete Protection From Damage",
+          "code": "ACSA-AAGL"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite 120mm",
+          "code": "FFC3EF:0099"
+        },
+        {
+          "name": "Infinite Laser",
+          "code": "FFC3F3:0099"
+        },
+        {
+          "name": "Infinite Smoke",
+          "code": "FFC3F7:0099"
+        }
+      ]
+    }
+  ]
+}

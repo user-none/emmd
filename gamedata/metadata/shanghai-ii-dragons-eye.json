@@ -1,0 +1,100 @@
+{
+  "title": "Shanghai II: Dragon's Eye",
+  "category": "Games",
+  "developer": "Activision",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Sega Mouse"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-13001600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-130016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Activision"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ebe9e840",
+          "md5": "13d128c626d9024f40390ad2bb7ab3cc",
+          "sha1": "7d6dc54b8943880a5fd26af10364eb943e9724c2",
+          "sha256": "e4ebb85bd51292818d14362c359de9c8c7c1d23e99b7af5a083663e6c656cd19",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shanghai II - Dragon's Eye (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Surrender To A 3000-Year-Old Obsession!\n\nThe ancient fascination of Mah-Jongg meets the cutting edge of video games in the most captivating strategy game to challenge the Western world - Shanghai II: Dragon's Eye.\n\nCalculate Your Moves! Beware the art of maneuver! An intricate ever-changing layout of ancient tiles marked with mysteriously eye-catching designs challenges your every move. Think before you make your move - it could be your last...\n\nClear The Board! Snap off matching pairs until the board is empty. Looks simple enough... but looks can be deceiving. The next tile you need may be buried five deep.\n\nMaster The Tiles! Choose from 13 deceptively simple tile formations and nine unshakably addictive tile sets with surprising animation, exciting sounds and enchanting musical themes. Master the basics, and then confront the ultimate challenge: Dragon's Eye.\n\nSlay The Dragon! Enter a new dimension of an age-old mind game - the tantalizing challenge for masterly Shanghai players. Anticipate your opponent's moves to slay the dragon before he rises to power! The latest twist in the enigmatic puzzle that will demand your attention... and become your obsession. Shanghai II: Dragon's Eye."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "8MeT-130016",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "154aca2d",
+          "md5": "12466c6e0928a3c5583b2e787d7e26aa",
+          "sha1": "89150c5d976870868e2a11b474b4c0f9e2a786a9",
+          "sha256": "3b37a04da21f592eda6c5cafcbdca132102d06496dc33c9c0ed022daba6ff92f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shanghai II - Dragon's Eye (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Toys: Let the Toy Wars begin!",
+  "category": "Games",
+  "developer": "Imagineering",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-8604600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-86046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Absolute Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "cbc9951b",
+          "md5": "608e9d0f19b33749865f809bbe4b9f5c",
+          "sha1": "debc3a571c2c08a731758113550c040dfcda4782",
+          "sha256": "67d7ac84a47750388efff072390b185f7b3088ea77cef92edc243b86d71489ba",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Toys - Let the Toy Wars begin! (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Toy-minate the Enemy!\n\nSomething is very wrong at the Zevo Toy Factory. It used to be a happy place, where people loved to make innocent little toys for kids of all ages.\n\nBut times have changed. Now the evil General Zevo's in charge, and he's manufacturing an army of deadly military weapons disguised as toys that threaten to destroy everything Zevo Toys stands for! Doesn't anyone have the courage to stop this power-hungry madman?\n\nLeslie Zevo does. He's the General's wacky nephew and he's got a trick or two up his sleeve. Armed with hundreds of Good Toys and novelty items that can hold their own against the toughest of toys, Leslie enters into battle.\n\nThe General's computerized forces are everywhere - tracking Leslie's every move through the factory. It all builds up to a spectacular showdown over a miniature Manhattan skyline as Leslie sets his sights on his final target: the General's Command Center itself!\n\n- Hundreds of Good Toys at your command, each with its own special actions!\n- Incredible graphics and animation!"
+        }
+      ]
+    }
+  ]
+}

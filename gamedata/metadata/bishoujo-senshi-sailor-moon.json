@@ -1,0 +1,109 @@
+{
+  "title": "Bishoujo Senshi Sailor Moon",
+  "category": "Games",
+  "developer": "Arc System Works",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5263
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-16043-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "美少女戦士セーラームーン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-16043"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Ma-Ba"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-07-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "5e246938",
+          "md5": "b5365025a46a2781c63e254345268bf1",
+          "sha1": "7565b0b19fb830ded5e90399f552c14c2aacdeb8",
+          "sha256": "c7fa9584c7b79db3c30f74cb064eec422ab8fdbf378cf4036025883449d3dbed",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bishoujo Senshi Sailor Moon (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "わたし、月野うさぎ。じつは、月の王国シルバー・ミレニアムの血をひく5人のセーラー服美少女戦士のひとり、セーラームーンなの。ある日突然、やっつけたダークキングダムが復活する夢を見たの。レイちゃんの占いでは、憎しみエナジーがあいつらを復活させたっていうのよ、エーッ、信じられない。またまた、もう許せないダークキングダム!再び戦うのよ、5人のセーラー戦士たち。メイクアップ!月にかわって、おしおきよ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "I'm Usagi Tsukino. Actually, I'm Sailor Moon, one of the five sailor-suited pretty soldiers who carry the blood of the Moon Kingdom, Silver Millennium. One day, out of nowhere, I had a dream that the Dark Kingdom we defeated was revived. According to Rei's fortune-telling, hatred energy brought them back - what?! I can't believe it. Dark Kingdom, we won't forgive you again! The five Sailor Soldiers fight once more. Make up! In the name of the Moon, I'll punish you!!"
+        }
+      ]
+    }
+  ]
+}

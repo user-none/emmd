@@ -1,0 +1,190 @@
+{
+  "title": "Chakan",
+  "category": "Games",
+  "developer": "Extended Play Productions",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        },
+        {
+          "score": 79
+        },
+        {
+          "score": 83
+        },
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1047-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1047"
+        },
+        {
+          "region": "eu",
+          "number": "1047"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-11"
+        },
+        {
+          "region": "eu",
+          "date": "1993-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "046a48de",
+          "md5": "8844a97b65994de94cf398cf4a3217c3",
+          "sha1": "7eae088f0b15e4bcd9a6a38849df5a20446be548",
+          "sha256": "c4fb268b911c4226d6c7e2ec7bfbe6669b691a14c0ba006c294cad79571f02be",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Chakan (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Forever Man\n\n\"Darkness falls upon the land as I await the return of the visions that have haunted my nights. Many years have passed since my arrogance doomed me to this life I now live, for I am condemned to walk the countryside until I can overcome the visions that keep me from my rest...\n\nI can rely on only my swords and my knowledge of alchemy to release me from these bonds of time.\""
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "MK-1047-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "77b7e85f",
+          "md5": "872395592368d210ae55c7fd5d7077f7",
+          "sha1": "c4fd030560c627908a75acef2de5b908cb9255d6",
+          "sha256": "3a73393238fcc71a0cd1085185c0f0642e493cf8702b5bfb17fe731baa6266f9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Chakan (USA, Europe) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

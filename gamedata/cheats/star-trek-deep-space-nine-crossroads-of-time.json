@@ -1,0 +1,43 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-132016-00"
+      ],
+      "code": "H2DA-AA7N"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-132016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Extra Settings In Options",
+          "code": "RHJA-66Y4"
+        },
+        {
+          "name": "Enable Fully Functional Level Select",
+          "code": "BDJA-6N64\nA5HA-6A9C"
+        },
+        {
+          "name": "High jump (when running).",
+          "code": "AA5A-4ALR"
+        },
+        {
+          "name": "High jump (when standing still).",
+          "code": "AA2T-5THA"
+        },
+        {
+          "name": "Super high jump (when running).",
+          "code": "AA5A-5JCR"
+        },
+        {
+          "name": "Super high jump (when standing still).",
+          "code": "AA2T-42HA"
+        }
+      ]
+    }
+  ]
+}

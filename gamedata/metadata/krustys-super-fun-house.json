@@ -1,0 +1,183 @@
+{
+  "title": "Krusty's Super Fun House",
+  "category": "Games",
+  "developer": "Audiogenic Software",
+  "genres": [
+    "Action",
+    "Platform",
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08103600",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81036"
+        },
+        {
+          "region": "eu",
+          "number": "T-81036-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-06"
+        },
+        {
+          "region": "eu",
+          "date": "1992-12-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "f764005e",
+          "md5": "59ee29408ff043dd4e0a7289f387ec89",
+          "sha1": "ab794df527e9fc5823cc5f08130dc856456980b0",
+          "sha256": "f1b7d81bb930eeadbc8b67c15b647bebc245f1eccde08997c5c7363f57da2276",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Krusty's Super Fun House (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Hey, kids! Give a hoot! Help out your old pal Krusty the Clown! My official Krusty's Fun House is infested with rats! There are over 60 levels in this game, and they're all crawling with the little varmints! I've got my loyal cadets, Bart and Homer Simpson, Sideshow Mel, and Corporal Punishment to guard the rat traps, but I need you to lead the filthy rodents into those traps! Then we blow 'em up! We incinerate 'em! We laser-blast 'em! We electrocute 'em! We Krusterize the little stinkers!!! Hoo boy!\n\nDid I mention the snakes, aliens and the flying pigs? Well, watch out for those riffraff! If you can't Krusterize 'em, at least avoid 'em... they're worse than the #@!*%! rats! Making Krusty's Fun House vermin-free is not a pretty task, kiddy cadets - but someone's gotta do it!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "T-08103601",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81036"
+        },
+        {
+          "region": "eu",
+          "number": "T-81036-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "56976261",
+          "md5": "8bd4d2f51f08380a1ba9ac6cd2070585",
+          "sha1": "6aa026e394dba0e5584c4cf99ad1c166d91f3923",
+          "sha256": "76bbe609888a31aceda6bce08604dd42d19e44b1a073273c60de948b5d792c6f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Krusty's Super Fun House (USA, Europe) (Rev A)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

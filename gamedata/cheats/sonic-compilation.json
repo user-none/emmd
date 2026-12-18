@@ -1,0 +1,113 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1190"
+      ],
+      "game_genie": [
+        {
+          "name": "Aerial View of A Level",
+          "code": "2E6T-BCS6"
+        },
+        {
+          "name": "Begin The Game With 99 Lives",
+          "code": "NN3T-AACL"
+        },
+        {
+          "name": "Begin With Several Hundred Rings On Each Level",
+          "code": "CA3A-AA4C"
+        },
+        {
+          "name": "Dont lose rings when Hit",
+          "code": "ATTA-CA92"
+        },
+        {
+          "name": "Dont lose rings when Hit",
+          "code": "AWRW-AA3R"
+        },
+        {
+          "name": "Gives Sonic Turbo Shoes With Every TV He Breaks",
+          "code": "JLVT-AA48"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "GJ6A-CA7A"
+        },
+        {
+          "name": "Makes Sonic Invulnerable To Enemies, Bullets, And Spikes Until He Picks Up Another Shield",
+          "code": "2E6T-BCHT"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have 224 Rings (Official Code)",
+          "code": "FFFE21:00E0"
+        },
+        {
+          "name": "Enable Super Sonic (All Chaos Emeralds Collected)",
+          "code": "FFFFB0:0007"
+        },
+        {
+          "name": "Hyper Mode (Sonic)",
+          "code": "FFD01E:0000"
+        },
+        {
+          "name": "Hyper Mode P1",
+          "code": "FFB01E:0000"
+        },
+        {
+          "name": "Hyper Mode P2",
+          "code": "FFB05E:0000"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFFE12:0009"
+        },
+        {
+          "name": "Infinite Rings",
+          "code": "FFFE20:00C8"
+        },
+        {
+          "name": "Infinite Time Underwater For Sonic",
+          "code": "FFB028:00FA"
+        },
+        {
+          "name": "Infinite Time Underwater For Tails",
+          "code": "FFB068:00FA"
+        },
+        {
+          "name": "Invincibility (Always Have Shield)",
+          "code": "FFFE2C:0000"
+        },
+        {
+          "name": "Invincibility For Sonic (Enemies Can't Touch You)",
+          "code": "FFB030:00FF"
+        },
+        {
+          "name": "Invincibility For Tails (Enemies Can't Touch You)",
+          "code": "FFB070:00FF"
+        },
+        {
+          "name": "Set Total Time To 0:01",
+          "code": "FFFE24:0000"
+        },
+        {
+          "name": "Switch F/X On For Levitate Jump",
+          "code": "FFD012:00FE"
+        },
+        {
+          "name": "Switch F/X On For Levitate Jump For Sonic",
+          "code": "FFB012:00FE"
+        },
+        {
+          "name": "Switch F/X On For Levitate Jump For Tails",
+          "code": "FFB052:00FE"
+        },
+        {
+          "name": "Unlimited Time",
+          "code": "FFFE24:0007"
+        }
+      ]
+    }
+  ]
+}

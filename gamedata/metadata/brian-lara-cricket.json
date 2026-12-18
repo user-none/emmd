@@ -1,0 +1,157 @@
+{
+  "title": "Brian Lara Cricket",
+  "category": "Games",
+  "developer": "Audiogenic Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-120106-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-120106-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Codemasters"
+        },
+        {
+          "region": "au",
+          "name": "Codemasters"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-05-12"
+        }
+      ],
+      "barcodes": [
+        "5 024866 140170"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "90f5c2b7",
+          "md5": "0d5ebd2b9eef80efdd811df85de96f21",
+          "sha1": "0f4bec98af08027fc034b9801c28bb299a04be35",
+          "sha256": "d52223c45d0c29a00003a9782227b775b66640dbfc92bdb9346565c4f97b8cad",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Brian Lara Cricket (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Brian Lara wrote his name into the record books with a majestic innings of 375 for West Indies, the highest score ever in a test match. Just weeks later, he was again in record-breaking form reaching a phenomenal 501 not out for Warwickshire, the greatest score achieved in first-class cricket.\n\nNow it's your turn to compete against the world's top teams. Whether you play test matches or exciting one-day internationals, you'll have full control over batting, bowling and fielding. Brian Lara Cricket is the most authentic simulation ever.\n\n- 1 - 4 player option\n- Real-time 3D perspective adjustment\n- Save your game using NVR battery back-up\n- Play 1 Day Internationals or Test Matches\n- Spin, swing and fast bowlers\n- Superb digitised sound effects\n- Manual and automatic fielding\n- 3 different skill levels"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-120106-50",
+      "regions": [
+        "au"
+      ],
+      "product_numbers": [
+        {
+          "region": "au",
+          "number": "FCRI03SMC"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Codemasters"
+        },
+        {
+          "region": "au",
+          "name": "Codemasters"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "barcodes": [
+        "5 024866 140170"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "408cf5c3",
+          "md5": "c55721a38b05b969b87f35a9608df887",
+          "sha1": "032eb1a15c95540b392b52ee17eef7eee6ac436d",
+          "sha256": "1b28d7f1a8eb4c43afa06de8ea98290368b6ec00ec0c1c16de27ce33d892a051",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Brian Lara Cricket (Australia)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

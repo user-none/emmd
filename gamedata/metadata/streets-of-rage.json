@@ -1,0 +1,257 @@
+{
+  "title": "Streets of Rage",
+  "category": "Games",
+  "developer": "Sega R&D 6",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9842
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 96
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001019-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ベア・ナックル 怒りの鉄拳"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1019"
+        },
+        {
+          "region": "jp",
+          "number": "G-4050"
+        },
+        {
+          "region": "eu",
+          "number": "1019"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-09-12"
+        },
+        {
+          "region": "jp",
+          "date": "1991-08-02"
+        },
+        {
+          "region": "eu",
+          "date": "1991-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "bff227c6",
+          "md5": "569cfec15813294a8f0cf88cccc8c151",
+          "sha1": "3d74dbc81f3472a5bde45bf265e636a72a314667",
+          "sha256": "dd44f120446654bb91c448762f3e0cd0d9b034f35d0e3266a4dc34402ada95c0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Streets of Rage (World) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Great 2 Player Action!!\n\nAxel, Adam and Blaze - ex-cops, the solution to punk pollution. The city's a war zone, and they're going out two at a time to give the gangs a kick in the guts.\n\nThis is the ultimate in street combat. These city fighters are martial arts maniacs with a battery of 40 individually controllable attacks - including jabs, head butts, and overhead kicks. They're up against a mob of Kung-Fu creeps and axe hurling fiends.\n\nOn the streets it's only two of them against hordes of attacking scum. Slam into pipe-wielding weirdos and bash 'em with their own metal. Throw an uppercut or an elbow smash - these goons keep comin'."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00001019-01",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1019"
+        },
+        {
+          "region": "jp",
+          "number": "G-4050"
+        },
+        {
+          "region": "eu",
+          "number": "1019"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4052e845",
+          "md5": "59a3b22a1899461dceba50d1ade88d3a",
+          "sha1": "731cdf182fe647e4977477ba4dd2e2b46b9b878a",
+          "sha256": "95d7efb98e97f4ffffe68257aef9a855034a36a41b86cf9d332d129f30cb2d4b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Streets of Rage (World) (En,Ja) (Rev A)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

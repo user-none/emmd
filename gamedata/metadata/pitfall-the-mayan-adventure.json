@@ -1,0 +1,248 @@
+{
+  "title": "Pitfall: The Mayan Adventure",
+  "category": "Games",
+  "developer": "Activision",
+  "genres": [
+    "Adventure",
+    "Platform"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 84
+        },
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.25
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-130036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-130036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Activision"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f917e34f",
+          "md5": "6a80d2d34cdfafd03703b0fe76d10399",
+          "sha1": "f2067e7d974f03bf922286241119dac7c0ecabff",
+          "sha256": "e9b1cea140798a4c080e62e921a68a5ed03be6d82610c3466d46e28bbe9626cc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pitfall - The Mayan Adventure (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Harry Jr.\nI've been taken captive by the spirit of an evil Mayan warrior. Need help right away! Continue journey as planned - through the rain forests and mines, past the waterfalls and ruins. But be careful... the Mayan empire is filled with deadly traps and enemies. Think fast and move even faster. Hurry! Time is running out...\nPitfall Harry\n\nSwing from vines, soar off bungees and take a ride in an abandoned mine car as you venture through five action-packed worlds!\n\nWatch out for sinister gargoyles, deadly crocodiles, ghostly skeletons and lethal traps - like fiery pendulums and the wall of tongues!\n\nHidden in the game is the entire original Atari 2600 version of Pitfall!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-130036-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-130036-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Activision"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-12"
+        }
+      ],
+      "barcodes": [
+        "7 35009 70710 9"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c9198e19",
+          "md5": "afb791f94ddec643f4d351530fdf36f0",
+          "sha1": "b7c5f6e5f422c7bb5ec3177328d963c9beace24f",
+          "sha256": "94291309b17697c60e9df215affb98314254b0a4f9a808ff54b041221de34e9c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pitfall - The Mayan Adventure (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "A vast labyrinth of interconnected levels guards the fabulous secrets of the Mayans. Hollywood-produced sound effects and revolutionary animation technology create an intense journey of excitement and discovery. Dare you take it?"
+        }
+      ]
+    }
+  ]
+}

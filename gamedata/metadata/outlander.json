@@ -1,0 +1,117 @@
+{
+  "title": "Outlander",
+  "category": "Games",
+  "developer": "Mindscape",
+  "genres": [
+    "Action",
+    "Racing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-87036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-87036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Mindscape"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "fe6f2350",
+          "md5": "34dcdc7f7c33ce7ef58687a43c5c548f",
+          "sha1": "48b764d85c435ddebba39dc160fd70509b76d94e",
+          "sha256": "142ea9bd8520d2b3f2e6d2d423e2edc9a6b40a79582b10dac640eb95b2186506",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Outlander (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "There's No Way Out...\n\nThere's no turning back. The hopes of the human race are riding on you. You're their only chance at survival. To go forward, you'll have to fight your way in. And then pray you can get out...\n\n- Multiple game sequences include combat driving simulation and hand-to-hand roadside battles.\n- First person behind the wheel perspective with front, rear, left and right views.\n- Dynamic 3-D universe with real-time full-object scaling.\n- Massive arsenal of weapons: Shotgun, machine gun, explosives and car-mounted rocket launcher.\n- Vital supplies to find and use: Water, food, gas, and \"post-apocalypse\" survival equipment.\n- On-screen map tracks your progress across the Wasteland."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-87036-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c5ba7bbf",
+          "md5": "e8c7b444a1cbb0c12683ff2fe22e2b20",
+          "sha1": "3b59fb2bfd94de10fdeec1222f27284bb81217c3",
+          "sha256": "7686f598925fc801f2a1adc92d1a6f27a73811784e4ba3ab5a8c61f81f0761a3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Outlander (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

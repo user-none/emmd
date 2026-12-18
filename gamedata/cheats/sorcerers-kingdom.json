@@ -1,0 +1,35 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-24076-01"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF04BA:270F"
+        },
+        {
+          "name": "Infinite Money",
+          "code": "FF0490:FFFF"
+        },
+        {
+          "name": "Max Defense",
+          "code": "FF4578:03E7"
+        },
+        {
+          "name": "Max Health",
+          "code": "FF04A8:270F\nFF04B6:270F"
+        },
+        {
+          "name": "Max Range",
+          "code": "FF4572:0063"
+        },
+        {
+          "name": "Slot 9 Modifier",
+          "code": "FF0D90:0101"
+        }
+      ]
+    }
+  ]
+}

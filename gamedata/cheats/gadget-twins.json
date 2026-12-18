@@ -1,0 +1,70 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enable Carls Cheat Screen",
+          "code": "AKRT-AA9N"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AWCA-AA3G"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "AWCA-AA9A"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AMET-AA2A"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AMDT-AA2L"
+        },
+        {
+          "name": "Infinite Money",
+          "code": "AM1A-BSXE"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ALST-AA6C"
+        },
+        {
+          "name": "Untouchable",
+          "code": "R0ST-A6YC\nRZ6T-C6TC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1 Hit Kill Bosses",
+          "code": "FF2B39:0000"
+        },
+        {
+          "name": "1 Hit Kill Enemies",
+          "code": "FF24A1:0000"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "FF098B:0009"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "FF03BB:0003"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FF09B5:0028"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF09BD:0009"
+        },
+        {
+          "name": "Infinite Money",
+          "code": "FF09C0:03E7"
+        }
+      ]
+    }
+  ]
+}

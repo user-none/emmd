@@ -1,0 +1,253 @@
+{
+  "master_codes": [
+    {
+      "code": "AJCA-AR5Y"
+    }
+  ],
+  "sets": [
+    {
+      "crc32": [
+        "246f0bda"
+      ],
+      "game_genie": [
+        {
+          "name": "4-bullet box worth 10 rounds",
+          "code": "BK2A-AAAN"
+        },
+        {
+          "name": "4-bullet box worth 100 rounds",
+          "code": "NV2A-AAAN"
+        },
+        {
+          "name": "4-bullet box worth 25 rounds",
+          "code": "DF2A-AAAN"
+        },
+        {
+          "name": "8-bullet box worth 20 rounds",
+          "code": "CV2A-AAA0"
+        },
+        {
+          "name": "8-bullet box worth 200 rounds",
+          "code": "3B2A-AAA0"
+        },
+        {
+          "name": "8-bullet box worth 400 rounds",
+          "code": "WB2A-ACA0"
+        },
+        {
+          "name": "8-bullet box worth 50 rounds",
+          "code": "GK2A-AAA0"
+        },
+        {
+          "name": "Bazooka carries 100 rounds",
+          "code": "NZ2A-AAF4"
+        },
+        {
+          "name": "Bazooka carries 20 rounds",
+          "code": "CZ2A-AAF4"
+        },
+        {
+          "name": "Bazooka carries 5 rounds",
+          "code": "A32A-AAF4"
+        },
+        {
+          "name": "Bazooka carries 50 rounds",
+          "code": "GP2A-AAF4"
+        },
+        {
+          "name": "Bazooka lasts until next stage",
+          "code": "CJYT-AA4N"
+        },
+        {
+          "name": "Begin each stage with 100 rounds of ammo",
+          "code": "NTBT-AAH0"
+        },
+        {
+          "name": "Begin each stage with 250 rounds of ammo",
+          "code": "9JBT-AAH0"
+        },
+        {
+          "name": "Begin each stage with 750 rounds of ammo",
+          "code": "72BT-AEH0"
+        },
+        {
+          "name": "Begin each stage with 999 rounds of ammo",
+          "code": "66BT-AGH0"
+        },
+        {
+          "name": "Each D pick-up worth 2 dynamite punches",
+          "code": "F31T-BJ1W\nAB1T-AA96"
+        },
+        {
+          "name": "Each D pick-up worth 4 dynamite punches",
+          "code": "F31T-BT1W\nAB1T-AA96"
+        },
+        {
+          "name": "Each D pick-up worth 6 dynamite punches",
+          "code": "F31T-B21W\nAB1T-AA96"
+        },
+        {
+          "name": "Each D pick-up worth 8 dynamite punches",
+          "code": "F31T-BA1W\nAB1T-AA96"
+        },
+        {
+          "name": "Enable Super Options",
+          "code": "AJGT-AA2L\nREHT-A61A"
+        },
+        {
+          "name": "Enable Super Options",
+          "code": "AJGT-AA3A\nREHT-A610"
+        },
+        {
+          "name": "First aid restores 1 bar of life gauge",
+          "code": "BB2A-AAC0"
+        },
+        {
+          "name": "First aid restores 5 bars of life gauge",
+          "code": "FB2A-AAC0"
+        },
+        {
+          "name": "First aid restores life gauge to full",
+          "code": "JB2A-AAC0"
+        },
+        {
+          "name": "Flak jacket less protective",
+          "code": "BB2A-AABG"
+        },
+        {
+          "name": "Flak jacket more protective",
+          "code": "EB2A-AABG"
+        },
+        {
+          "name": "Flak jacket much more protective",
+          "code": "NV2A-AABG"
+        },
+        {
+          "name": "Full-auto weapon carries 100 rounds",
+          "code": "NV2A-AACC"
+        },
+        {
+          "name": "Full-auto weapon carries 50 rounds",
+          "code": "GK2A-AACC"
+        },
+        {
+          "name": "Full-auto weapon carries 500 rounds",
+          "code": "8V2A-ACCC"
+        },
+        {
+          "name": "Full-auto weapon lasts until next stage",
+          "code": "BTYA-AA9N"
+        },
+        {
+          "name": "Infinite dynamite punches",
+          "code": "AJWA-AA20"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJWA-AA58"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJWA-AA5W"
+        },
+        {
+          "name": "Infinite machine gun ammo",
+          "code": "AJYT-AA6A"
+        },
+        {
+          "name": "Infinite Special",
+          "code": "AJWA-AA3N"
+        },
+        {
+          "name": "Invincibility",
+          "code": "BJWA-AA5W"
+        },
+        {
+          "name": "Keep ammo when advancing to next stage",
+          "code": "ATNA-AA2A"
+        },
+        {
+          "name": "Magnum pistol carries 100 rounds",
+          "code": "NZ2A-AAE8"
+        },
+        {
+          "name": "Magnum pistol carries 15 rounds",
+          "code": "CB2A-AAE8"
+        },
+        {
+          "name": "Magnum pistol carries 200 rounds",
+          "code": "3F2A-AAE8"
+        },
+        {
+          "name": "Magnum pistol carries 50 rounds",
+          "code": "GP2A-AAE8"
+        },
+        {
+          "name": "Magnum pistol lasts until next stage",
+          "code": "G2YT-AA3J"
+        },
+        {
+          "name": "Start on stage 2",
+          "code": "AJBT-AAG2"
+        },
+        {
+          "name": "Start on stage 3",
+          "code": "ANBT-AAG2"
+        },
+        {
+          "name": "Start on stage 4",
+          "code": "ATBT-AAG2"
+        },
+        {
+          "name": "Start on stage 5",
+          "code": "AYBT-AAG2"
+        },
+        {
+          "name": "Start on stage 6",
+          "code": "A2BT-AAG2"
+        },
+        {
+          "name": "Start on stage 7",
+          "code": "A6BT-AAG2"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1 Hit To Kill Boss",
+          "code": "FFF375:0000"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FFF30D:0063"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Ammo P1",
+          "code": "FFF305:00FF"
+        },
+        {
+          "name": "Infinite Special Attacks P1",
+          "code": "FFF303:0009"
+        },
+        {
+          "name": "Press Button To Activate Special Attack P1 (No Charge Is Required)",
+          "code": "FFF309:0064"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "39d01c8c"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Continue",
+          "code": "AKPT-AA90"
+        }
+      ]
+    }
+  ]
+}

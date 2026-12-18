@@ -1,0 +1,152 @@
+{
+  "title": "TechnoClash",
+  "category": "Games",
+  "developer": "BlueSky Software",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50596-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "712701"
+        },
+        {
+          "region": "eu",
+          "number": "E246SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-08"
+        },
+        {
+          "region": "eu",
+          "date": "1993-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4e65e483",
+          "md5": "4cd30f3ad42b0354659d128bdcd61a6c",
+          "sha1": "686afbd7130fe8487d9126e690bf53800ae953ba",
+          "sha256": "8814df27bfe314a004f61c6e9816c0e02d7e568e7a730f34e530ccc8037eed57",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "TechnoClash (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Wage Magic Against Metal\n\nAs Ronaan, Wizard Prince of the Inner Realm, your task is clear: Defend your world from the techno-scourge unleashed by the Robot Lord. With your loyal bodyguards at your side, you step through an inter-dimensional portal to Earth, a world where the evil of technology runs rampant. Prepare for the ultimate battle between magic and machines - prepare for TechnoClash.\n\n- 9 combat weapons and spells including lightning bolts, fire globes, time bombs, and the mysterious Mondo Major spell...\n- Two bodyguards to choose from: Chazz the fire wizard, and the commando, Faarg.\n- 4 non-combat spells heal you, levitate you, teleport you, and make you invulnerable to enemy attack.\n- Indar, the Hawk of Second Sight gives you a magical bird's-eye view of each battlefield.\n- 7 unique locations with up to nine levels each!\n- Multiple challenges: locate card keys, destroy enemy strongholds, discover portals that take you to unknown places."
+        }
+      ]
+    }
+  ]
+}

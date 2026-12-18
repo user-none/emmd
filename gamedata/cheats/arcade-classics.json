@@ -1,0 +1,46 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "(Centipede) Invincibility",
+          "code": "RY8A-C6W4"
+        },
+        {
+          "name": "(Missile Command) Infinite Missile",
+          "code": "ALMA-AA6Y"
+        },
+        {
+          "name": "(UltraPong) Player 1 Always 0 Wins",
+          "code": "AVZA-CA7L"
+        },
+        {
+          "name": "(UltraPong) Player 2/CPU Always 0 Wins",
+          "code": "AVZA-CA9W"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have Missiles Available (Both Versions)",
+          "code": "FF01BA:0009"
+        },
+        {
+          "name": "Infinite Lives P1 (Original Version)",
+          "code": "FF0B46:0007"
+        },
+        {
+          "name": "Infinite Lives P1 (SEGA Version)",
+          "code": "FF375B:0007"
+        },
+        {
+          "name": "Opponent Score Always 0 (Pong and Hockey)",
+          "code": "FF0006:00"
+        },
+        {
+          "name": "P1 Score Always 0 (Pong and Hockey)",
+          "code": "FF0007:00"
+        }
+      ]
+    }
+  ]
+}

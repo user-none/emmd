@@ -1,0 +1,189 @@
+{
+  "title": "P.T.O.: Pacific Theater of Operations",
+  "category": "Games",
+  "developer": "Koei",
+  "genres": [
+    "Construction and Management Simulation",
+    "Strategy"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.3282
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-76056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d9d4c6e2",
+          "md5": "885b907e33244c9b7c72f00e47291812",
+          "sha1": "41d1d1956104133388b4ea69792fccca8013524a",
+          "sha256": "83dcc7fe025ef6307293e0ad3d8314ac171e131c9d4f9f428114d085f540197a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "P.T.O. - Pacific Theater of Operations (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Bombs Away in the Pacific!\n\nRelive the entire Pacific campaign of WWII. You have the incredible opportunity to command either the Allied or Japanese forces. Challenge history and change the outcome of the great sea and air battles of the day, such as Pearl Harbor, the Battle at Midway and Okinawa!\n\nAssemble warships into fleets and forge a comprehensive battle strategy with land forces. Launch air attacks, dispatch amphibious forces or fire warship artillery to fulfill military objectives. A huge arsenal of warships, planes and new developments such as rockets hold the key to victory.\n\nExperience the complexities and excitement of war operations on the Pacific. Will victory be in your future? Go for it in P.T.O.!\n\n- Command Japanese or Allied forces\n- 16 fleets under your orders\n- 9 scenarios covering the entire war\n- 250 historical ships\n- Historically accurate maps\n- 1 or 2 players\n- 10 difficulty levels"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76073-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "提督の決断"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Teitoku no Ketsudan"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-76073"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-09-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "9b08e4e4",
+          "md5": "6029e93a3d8a1507de330eb6d10caf69",
+          "sha1": "adc4c03636dbd8ca5449a8a66c6a7b7ef281893a",
+          "sha256": "99ad50ef172192f759351361fb93dfeedef7fa8ccd496e97607e3a7485c0edaf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Teitoku no Ketsudan (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "未曽有の超弩級シミュレーション・ウォーゲーム、発動!!\n\n洋上かなたにそびえ立つ雄姿――空母赤城・加賀、そして巨大戦艦大和……彼らを動かすのは提督であるあなたの使命だ。目指すは、太平洋の覇権。勇気ある決断こそが明日を導く。さあ、紺碧の海に勝利の凱歌を!\n\n連合艦隊司令長官となったあなたは、大艦隊を指揮し数々の決戦を繰り広げます。敵艦隊を全滅させるか、全基地を制圧するか? 洋上で展開する本格派シミュレーションゲームの醍醐味をお楽しみください。\n\n- 登場する艦船は約270隻。速度・装甲等のきめ細かなデータと美しいグラフィックでリアルに表現。\n- 太平洋戦争中に活躍した将校が約40名登場。名前の変更も可能。\n- 「ドイツの降伏」「ソ連の参戦」等、豊富な歴史イベント。\n- HEX戦は艦隊決戦、上陸作戦、空爆など実戦を彷彿させる迫力。\n- 9編からなるマルチシナリオ方式、2名まで同時プレイが可能なマルチプレイ方式を採用。\n- コマンドにプルダウンメニュー方式を取り入れ、操作性がアップ。\n- 迫力のオリジナルBGMは全18曲。\n- バッテリーバックアップ付で2ヶ所セーブが可能。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "An Unprecedented, Monumental Simulation War Game Is Launched!!\n\nA majestic figure towering over the distant ocean - the carriers Akagi and Kaga, and the giant battleship Yamato... It is your mission as admiral to command them. Your goal: supremacy over the Pacific. Only courageous decisions lead to tomorrow. Now, raise a song of victory over the deep blue sea!\n\nAs Commander-in-Chief of the Combined Fleet, you command a great fleet and fight battle after decisive battle. Will you annihilate the enemy fleet, or seize every base? Enjoy the true thrill of a full-scale simulation game played out on the open sea.\n\n- About 270 ships appear, realistically portrayed with detailed data such as speed and armor and beautiful graphics.\n- About 40 officers who served in the Pacific War appear. Their names can also be changed.\n- A wealth of historical events, such as \"Germany's Surrender\" and \"The Soviet Union Enters the War\".\n- Hex battles bring the intensity of real combat: fleet engagements, amphibious landings, air raids and more.\n- A multi-scenario system with 9 scenarios, and a multi-play system allowing up to 2 players at once.\n- Pull-down menus for commands improve ease of control.\n- 18 powerful original BGM tracks.\n- Battery backup allows saving in 2 slots."
+        }
+      ]
+    }
+  ]
+}

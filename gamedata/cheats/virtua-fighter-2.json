@@ -1,0 +1,141 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1845-01"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kills Opponent",
+          "code": "AH6T-AAFJ"
+        },
+        {
+          "name": "Hit Anywhere P1",
+          "code": "AJLA-CA5E"
+        },
+        {
+          "name": "Hit Anywhere P2",
+          "code": "AJLA-CA76"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9TLA-BCG8\nRALA-AAHA\n6JLA-B31C"
+        },
+        {
+          "name": "Invincibility P1",
+          "code": "AALA-CA76"
+        },
+        {
+          "name": "Invincibility P2",
+          "code": "AALA-CA5E"
+        },
+        {
+          "name": "It Only Takes Half The Number Of Hits To Kill Your Opponent",
+          "code": "HD6T-AAFJ"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Character P1 - Akira",
+          "code": "FF06C6:00"
+        },
+        {
+          "name": "Character P1 - Dural",
+          "code": "FF06C6:08"
+        },
+        {
+          "name": "Character P1 - Jacky",
+          "code": "FF06C6:07"
+        },
+        {
+          "name": "Character P1 - Jeffry",
+          "code": "FF06C6:04"
+        },
+        {
+          "name": "Character P1 - Kage",
+          "code": "FF06C6:05"
+        },
+        {
+          "name": "Character P1 - Lau",
+          "code": "FF06C6:02"
+        },
+        {
+          "name": "Character P1 - Pai",
+          "code": "FF06C6:01"
+        },
+        {
+          "name": "Character P1 - Sarah",
+          "code": "FF06C6:06"
+        },
+        {
+          "name": "Character P1 - Wolf",
+          "code": "FF06C6:03"
+        },
+        {
+          "name": "Character P2 - Akira",
+          "code": "FF06EB:00"
+        },
+        {
+          "name": "Character P2 - Dural",
+          "code": "FF06EB:08"
+        },
+        {
+          "name": "Character P2 - Jacky",
+          "code": "FF06EB:07"
+        },
+        {
+          "name": "Character P2 - Jeffry",
+          "code": "FF06EB:04"
+        },
+        {
+          "name": "Character P2 - Kage",
+          "code": "FF06EB:05"
+        },
+        {
+          "name": "Character P2 - Lau",
+          "code": "FF06EB:02"
+        },
+        {
+          "name": "Character P2 - Pai",
+          "code": "FF06EB:01"
+        },
+        {
+          "name": "Character P2 - Sarah",
+          "code": "FF06EB:06"
+        },
+        {
+          "name": "Character P2 - Wolf",
+          "code": "FF06EB:03"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FFDCE2:0070"
+        },
+        {
+          "name": "Infinite Time Left (In Match)",
+          "code": "FF021B:0063"
+        },
+        {
+          "name": "Infinite Time To Choose Character (Character Select)",
+          "code": "FF0700:0063"
+        },
+        {
+          "name": "Low Timer For Time Spent Fighting (Micro-Seconds) (In Match)",
+          "code": "FF0214:0000"
+        },
+        {
+          "name": "Low Timer For Time Spent Fighting (Minutes) (In Match)",
+          "code": "FF0212:0000"
+        },
+        {
+          "name": "Low Timer For Time Spent Fighting (Seconds) (In Match)",
+          "code": "FF0213:0000"
+        },
+        {
+          "name": "No Health P2",
+          "code": "FFDEE2:0000"
+        }
+      ]
+    }
+  ]
+}

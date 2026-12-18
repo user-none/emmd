@@ -1,0 +1,363 @@
+{
+  "title": "ToeJam & Earl in Panic on Funkotron",
+  "category": "Games",
+  "developer": "Johnson Voorsanger Productions",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        },
+        {
+          "score": 93
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1043-00",
+      "regions": [
+        "asia"
+      ],
+      "product_numbers": [
+        {
+          "region": "asia",
+          "number": "1043"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e1b36850",
+          "md5": "07195d7d9d9ec075581599b0674a49bb",
+          "sha1": "141af8fd1e5b4ba5118a384771b0d75f40af312f",
+          "sha256": "dc7d3cb4626dead0aa5e5fb5b0d1bb6456f33b76444c639644cdc0ed15c103f6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "ToeJam & Earl in Panic on Funkotron (Asia) (En)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1043-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1043"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-01-21"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "47b0a871",
+          "md5": "4a8ed7605e644b5bf19603ae0e376ed2",
+          "sha1": "ac05701d86ba8957adb8fe0b67d8b4bb51328d98",
+          "sha256": "0dd4944a7d580c9a98c672435585bf383ad6411b98bd4caf556e79d5bbf747a6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "ToeJam & Earl in Panic on Funkotron (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1043-00",
+      "regions": [
+        "de"
+      ],
+      "titles": [
+        {
+          "region": "de",
+          "language": "de",
+          "title": "ToeJam & Earl in Panik auf Funkotron"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "de",
+          "date": "1994"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "4081b9f2",
+          "md5": "cd1d837e8532f3a6be292db9f2a4dfce",
+          "sha1": "9d4e4b358147ab913c3fcff2811558eac7b8b466",
+          "sha256": "99ff1fe71e8bbfb1700b9c5a0dc41550b31a47993057c01b0fa85c777cc2ca1b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "ToeJam & Earl in Panik auf Funkotron (Germany)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1043-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1043"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "aa021bdd",
+          "md5": "7ee9f6a3d28a94d7298bb9813478e504",
+          "sha1": "0ea0da09183eb01d030515beeb40c1427c6e1f07",
+          "sha256": "4e75cc188cf8d8be1f82db60a094453aa2299caeea461cc6a7f2b1ae6fc524e6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "ToeJam & Earl in Panic on Funkotron (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Boyz R back & in worlds of trouble!\n\nToeJam & Earl, the dynamic duo of funk have returned home after much interplanetary partying, but all is not well. Pesky Earthlings hitched a ride on their Rapmaster Rocketship and are now causing havoc all over the once peaceful planet of Funkotron... and TJ&E are to blame!!!\n\n- 17 levels of funkified action, including fungi jumping, arctic sliding and bubble bouncing!\n- Check the scene with the Ultra-cool Funkscan... Hey, what's lurking in the bushes?\n- Everyone into the pool!!! Explore underwater passages to find secret lairs and areas."
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "MK-1043-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d9dfbb5c",
+          "md5": "0177a7ec7ef049b41f4c62e2c9cf2aa8",
+          "sha1": "9959ab08c2f74cbd9009bf784fc0205ce1f7bce1",
+          "sha256": "037343e74fda8b23f7d001382e43055c56dadf7ab974495c107b3653e92af023",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "ToeJam & Earl in Panic on Funkotron (USA) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-08",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c6a1a8dc",
+          "md5": "049084737b7bdcbc1b11d3b3ed5a5468",
+          "sha1": "a9f7a493e3470a2843c632c221e238080eed2de2",
+          "sha256": "978f47da378c98cb3333034ebdf32af7fd6b35e5c31da7b873a5761c41603e5e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "ToeJam & Earl in Panic on Funkotron (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

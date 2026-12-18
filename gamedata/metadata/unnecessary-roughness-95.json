@@ -1,0 +1,74 @@
+{
+  "title": "Unnecessary Roughness '95",
+  "category": "Games",
+  "developer": "Accolade",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-119156-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-119156"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9920e7b7",
+          "md5": "f314fe624d288b4e1228ae759bae1d86",
+          "sha1": "7e100cb56c30498c1fee3867ff3612567287b656",
+          "sha256": "7d99fe9dd35dc5c9a124cefe60204f3c0cc74e81269c57e635e1029dd68274f7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Unnecessary Roughness '95 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "This Game's So Intense, Everything Else Is Unnecessary.\n\nOn any given Sunday, it comes down to one thing: You against the other guy, strength against strength. It's power football and you don't go half way.\n\nYou'll pound the middle with backs like Barry Foster and Jerome Bettis. Stuff the run with guys like Reggie White and Junior Seau. Take Sterling Sharpe and Rod Woodson one-on-one with Tim Brown. You'll spread 'em out with multiple offensive and defensive sets, shut 'em down with all-out blitzes with custom audible calls.\n\nIn this game, you'll play through blind-side sacks, goal line leaps and hits so intense, you'll wonder if it's worth the punishment. But any pro will tell you, the only thing that's unnecessary is losing.\n\n- Over 1,400 NFLPA players give you the feel of real action.\n- Watch the action in 2 view modes, overview and zoom for in-your-face action.\n- Use the high-impact option to push the action to the limits... Just don't get flagged for unnecessary roughness.\n- Digitized player cards give you special stats on over 150 NFLPA stars.\n- Choose season play, exhibition games, playoffs, or the intense 2-minute drill.\n- Save league and championship standings with the memory chip."
+        }
+      ]
+    }
+  ]
+}

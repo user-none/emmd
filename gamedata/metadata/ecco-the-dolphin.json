@@ -1,0 +1,338 @@
+{
+  "title": "Ecco the Dolphin",
+  "category": "Games",
+  "developer": "Novotrade",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 94
+        },
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 97
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.8242
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1042-00",
+      "regions": [
+        "us",
+        "eu",
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1042"
+        },
+        {
+          "region": "eu",
+          "number": "1042"
+        },
+        {
+          "region": "kr",
+          "number": "GM8091JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "kr",
+          "name": "Samsung"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12"
+        },
+        {
+          "region": "eu",
+          "date": "1992"
+        }
+      ],
+      "barcodes": [
+        "0 10086 01042 8",
+        "4 974365 610425"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "45547390",
+          "md5": "18b49fe6ad55975b6021b40b193035f5",
+          "sha1": "2cad130f3118c189d39fd1d46c5c31a5060ce894",
+          "sha256": "48b280520c4f1b36d43a252d4a137443a714f78832e17b729811ac0d28eefef7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ecco the Dolphin (USA, Europe, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You are Ecco, a powerful young dolphin. A mysterious storm has swept your family from the sea. The search to find them will take you through vast underwater realms of treachery, beauty and adventure. Use your sonar to discover hidden caverns and unlock the secrets of crystal glyphs. Charge packs of bloodthirsty sharks. Dive deep... but don't linger too long, because you're a mammal and need air to breathe. In your quest, you'll discover that more than your family's safety is at stake. The fate of the whole world rests on your wits and fins.\n\n- Explore over 25 giant levels of solving puzzles and fighting denizens of the sea.\n- 8 Megs of aquatic excitement with password save.\n- Knife through the waters, flip above the waves, with motions created from real dolphins."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1042-01",
+      "id_use": "placeholder",
+      "regions": [
+        "us",
+        "eu",
+        "kr"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-06-29",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "6fb62649",
+          "md5": "b951ed4208a1fd0a0798acb7ef066030",
+          "sha1": "f6b71b40e185828acf970095bb213ec5ff3cc927",
+          "sha256": "54993b235f5585df586d75e14a99af74db709174c7fadec0056f424da347a435",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ecco the Dolphin (USA, Europe, Korea) (En) (Rev A) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4106-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エコー・ザ・ドルフィン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4106"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-07-30"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "6520304d",
+          "md5": "fdfc181b6f949788f336662dbabf5929",
+          "sha1": "1440fb5821ebb08048f73a0a71ac22e0cdbcf394",
+          "sha256": "fc015b754ca39e5a75f83482c51e16d4d0feba8294a292f7d3d1bb8a546f189a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ecco the Dolphin (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "謎の大竜巻に連れ去られてしまった仲間はどこに?\n仲間の行方を追って大海原で繰り広げられる大冒険\n\n突然現われた大竜巻によって、平和な海が生き物のまったくいない死の海になってしまった。仲間のイルカを助けるため\"エコー\"の冒険が始まった。暗く深い海の底、怖い鮫のいる広い海、そして時を越え、\"エコー\"の冒険は壮大なスケールで繰り広げられる。\n\nこの海の底には新たな発見があるはずだよ!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Where are the friends who were carried off by the mysterious giant tornado?\nA grand adventure across the vast ocean in pursuit of your missing friends\n\nA giant tornado appeared out of nowhere and turned the peaceful sea into a dead sea without a single living creature. To save his fellow dolphins, Ecco's adventure has begun. In the dark, deep ocean floor, in the wide sea full of fearsome sharks, and even across time, Ecco's adventure unfolds on a grand scale.\n\nThere must be new discoveries at the bottom of this sea!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-0000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1993-04-21",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "17e24509",
+          "md5": "fc7352e3ac3c38a851f2d9c1d550be07",
+          "sha1": "2c24350bc21ffa0e6110ab87d475977b69d6c089",
+          "sha256": "cfbc793a41b5b3babf210f7ab2f864950b484b240607208bafef81000fcad7e7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ecco the Dolphin (Japan) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

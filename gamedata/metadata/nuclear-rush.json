@@ -1,0 +1,39 @@
+{
+  "title": "Nuclear Rush",
+  "category": "Prototypes",
+  "developer": "Futurescape Productions",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "MK-1831-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-08-06",
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "a2dd6d09",
+          "md5": "edd6792de71be35d3554f7b51e39cbda",
+          "sha1": "add0677c5dfe566a5841a3c37ee99ae7ee8e62af",
+          "sha256": "93e08be580e8458173ecbbe9febc39c6fe0ca016743c3fe7c0f9f02bfb3ab7ac",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Nuclear Rush (USA) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

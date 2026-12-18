@@ -1,0 +1,38 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "R1ST-A6VL"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AMJT-AA8R\nAXKA-AA7A"
+        },
+        {
+          "name": "Pinocchio has high moon jump with slow descent",
+          "code": "AABA-DTCW"
+        },
+        {
+          "name": "Pinocchio has super high moon jump with slow descent",
+          "code": "AABA-C6CW"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FF8C27:0064"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF8C1D:0009"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "FFE4A1:0010"
+        }
+      ]
+    }
+  ]
+}

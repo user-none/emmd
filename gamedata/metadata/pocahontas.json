@@ -1,0 +1,181 @@
+{
+  "title": "Pocahontas",
+  "category": "Games",
+  "developer": "Funcom",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 7.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-239036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-239036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "6ddd1c6d",
+          "md5": "04d546c82591ce29d7135c0e0fc5fdd2",
+          "sha1": "b57ae70f1d735c8052991053297a0c878f8a9417",
+          "sha256": "abc41905b5c46e9e9a2440b2b23ffcbdf3fcf8da98c1afe159bf28f9e0721587",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pocahontas (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Only You Can Find the Path to Peace.\n\nAs Pocahontas, you must use courage and quick thinking to conquer obstacles and help your animal friends. Can you save a fallen bird, free a trapped deer, and help a baby bear get out of a tree? Each time you succeed, you'll earn a special power - so you can soar, swim, and race through forests, across rivers and over mountains. But hurry. A war is about to begin. And only you can stop it.\n\n- Conquer over 65 thrilling challenges.\n- Explore the Enchanted Glade, the Indian Village and the Settler's Fort.\n- Play along to songs including \"Colors of the Wind\" and \"Just Around the Riverbend.\""
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-239036-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK1194-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-09-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "165e7987",
+          "md5": "3a8c3dacdbb7462397cde4013ae29bc8",
+          "sha1": "5ffcdc3e01151837e707ae225a3a845a8b6d3394",
+          "sha256": "7370a7ea7735add38db7aee6a8cfe401d8327a12f0bb51e22c0e4fcf02cbeeef",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pocahontas (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

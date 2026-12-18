@@ -1,0 +1,70 @@
+{
+  "title": "Sesame Street Counting Cafe",
+  "category": "Games",
+  "developer": "Riedel Software Productions",
+  "genres": [
+    "Education"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50896-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-50896"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0a4f48c3",
+          "md5": "36b04381309d06508ee0f19f58fd2c8c",
+          "sha1": "d5ef2b50cf1a22e07401f6a14c7946df66d8b605",
+          "sha256": "c35100ca51c39dc8ae409e0eeafbe18d1288ec72b545b407de35b531084fe3d4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sesame Street Counting Cafe (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Build Early Math Skills with Your Favorite Sesame Street Characters!\n\nCounting\nThe fun begins when Grover takes an order from the customer at the Counting Cafe. Help him fill the order by guiding him through the kitchen - counting, climbing, and jumping while collecting food items.\n\nAddition/Subtraction\nYour favorite Sesame Street characters add, subtract or magically change the food you've collected. Grover gets a star for each correct order. Be careful or Bert will toss an egg onto Grover's tray and alter the order!\n\nJust for Fun\nWatch out! A mischievous monkey steals Grover's star. Help Grover jump, walk and climb to get his star back!\n\nA Kid's Action Game Combining Early Math Skills and Fun\n- Designed especially for 3 to 6 year olds by Children's Television Workshop\n- Develop math and problem solving skills\n- 15 Sesame Street characters\n- 36 progressively challenging levels of play\n- Two games in one: both math and action activities"
+        }
+      ]
+    }
+  ]
+}

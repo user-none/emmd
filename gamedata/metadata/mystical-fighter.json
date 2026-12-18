@@ -1,0 +1,178 @@
+{
+  "title": "Mystical Fighter",
+  "category": "Games",
+  "developer": "KID",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2362
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11143-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-80016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "DreamWorks"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "b2f2a69b",
+          "md5": "733ba7d7e9f0c81cd1cabcdcbd087a9e",
+          "sha1": "b8a602692e925d7e394afacd3269f2472d03635c",
+          "sha256": "2b358a711f12d0d71f88aa3f1b6d57029e21cc82f23b2ba5b7c46fd9d98990ba",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mystical Fighter (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You're standing at The Gate of Time. Step through and you'll find yourself transported back in time to the Shogun Dynasty. Here you will take up the cause of the Mystical Fighters in a destination known as The Underworld, in their struggle to defeat the Evil Lord Kabuki and save their kingdom. If you're up to the challenge, use your magic and martial arts powers to kick, punch, spin and throw Kabuki's henchmen all over the screen. And if the action of The Underworld streets is too much, double your odds and ask a friend to join you in two-player simultaneous action. But hurry. The key to breaking the Sacred Seal of Kentari separates you from the ultimate showdown with the Evil Lord Kabuki."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11143-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Maou Renjishi"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "魔王連獅子"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-11143"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Taito"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-10-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "24a7f28c",
+          "md5": "b68370715402c795fbeef307cd70f2a5",
+          "sha1": "56253adf20d420233722d428170a646262be226f",
+          "sha256": "2500d6a4d625964fcf00e5181f710fd9ab936d1f5b2408dd396381afe2a19622",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Maou Renjishi (Japan)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

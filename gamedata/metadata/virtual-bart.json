@@ -1,0 +1,154 @@
+{
+  "title": "Virtual Bart",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-8120600",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バーチャルバート"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81206"
+        },
+        {
+          "region": "jp",
+          "number": "T-81103"
+        },
+        {
+          "region": "eu",
+          "number": "T-81206-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-10"
+        },
+        {
+          "region": "jp",
+          "date": "1995-12-31"
+        },
+        {
+          "region": "eu",
+          "date": "1994-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "8db9f378",
+          "md5": "7f3de83f6406cd4ff0894b7d02c73d71",
+          "sha1": "5675fdafb27bb3e23f7d9bf4e74d313e42b26c65",
+          "sha256": "47b72530314b01e316ef4929db5b0bd1cad872156e8ce63b5a82f72981a2b18c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Virtual Bart (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Bart's in a heap of technical trouble - he's stuck in a virtual reality machine!!! Enter the Jurassic era as Dino Bart, and stomp through stone age mayhem. Battle Nelson and the gang in a post apocalyptic Springfield as Doomsday Bart. Deploy your diaper-chute as Baby Bart and hog the spotlight as Pork Factory Pig Bart. Even go for a butt-squeaking thrill-ride down the dangerous Mt. Splashmore and more! Who needs reality, man?"
+        }
+      ]
+    }
+  ]
+}

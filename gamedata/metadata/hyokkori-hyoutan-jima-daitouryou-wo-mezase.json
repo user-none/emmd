@@ -1,0 +1,112 @@
+{
+  "title": "Hyokkori Hyoutan-jima: Daitouryou wo Mezase!",
+  "category": "Games",
+  "developer": "Japan System House",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 4,
+  "peripherals": [
+    "Team Player"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.7272
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "GM_G-4075-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ひょっこりひょうたん島 大統領をめざせ！"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4075"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-08-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "72253bdb",
+          "md5": "f9cb4b00137b533bc137a89d5261f23f",
+          "sha1": "32a73559f84dbab5460bfd1e266acfc8f4391ae4",
+          "sha256": "3400731044c6f0915fb9e8864eefebeb2a6beeab14d3d2e260a6edd966b16148",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Hyokkori Hyoutan-jima - Daitouryou wo Mezase! (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "私の勝利は決まったようなものです。\n\n私たち立候補いたしますわ。\n\n僕も負けないぞ。\n\nがっぽり儲けてやるぜ。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "My victory is as good as decided.\n\nWe are running as candidates.\n\nI won't lose either.\n\nI'm going to rake it in."
+        }
+      ]
+    }
+  ]
+}

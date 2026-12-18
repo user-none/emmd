@@ -1,0 +1,46 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Shot Kill All Enemies And Bosses Throughout The Game. Major Bosses are killed by parts",
+          "code": "BBSA-AA3Y"
+        },
+        {
+          "name": "Always Have S After Touching Enemies",
+          "code": "AJWA-AA94"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "AT3T-AA84"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATVT-AA5R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FAWA-AR72"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have Shield",
+          "code": "FF08AD:0003"
+        },
+        {
+          "name": "Have Spread Shot",
+          "code": "FF0A3F:0001"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "FF0A47:0063"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF08B1:0063"
+        }
+      ]
+    }
+  ]
+}

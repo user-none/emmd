@@ -1,0 +1,204 @@
+{
+  "title": "After Burner II",
+  "category": "Games",
+  "developer": "Dempa Micomsoft",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "XE-1 AP"
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.705
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1104-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1104"
+        },
+        {
+          "region": "eu",
+          "number": "1104"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-09"
+        },
+        {
+          "region": "eu",
+          "date": "1991-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ccafe00e",
+          "md5": "75458e38c278f61c06dabacc744b5fe1",
+          "sha1": "523e4abdf19794a167a347b7eeca79907416e084",
+          "sha256": "f68818ae1a616562e4c7dc77932bbc9f6bc4e42229f5b5d5796d4b2c2cc3f334",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "After Burner II (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You scream off the carrier, there's no time to think! You're caught in a swarm of enemy aircraft and more are dead ahead. They're closing at Mach 5, as your machine guns start blasting.\n\nBurn through a sky of flying metal! Radar-lock on the frontal attackers and respond with missiles. Your enemies are specks on the horizon, then instantly they're in your face, launching even faster missiles!\n\nNothing can prepare you for the incredible speed of the attack. Hit your afterburner! Dive and twist! Throw your plane into a 360 roll as the enemy spins by so close you almost touch wing tips.\n\nDay or night, dog fight or missile duel - the terrifying speed of battle never lets up. The sky shrieks with metal menace. The intercept officer is screaming \"Look out!\""
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-17013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アフターバーナーＩＩ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-17013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Dempa Micomsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-03-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4ff37e66",
+          "md5": "bcb26dc14405b4c909d46626f9eec01f",
+          "sha1": "8f1e6a3e83094e5d0e237d6a1ffcc87171595ea5",
+          "sha256": "a22dace12fe31e25724157b8e6124c29ad5cc990ba46d7971cf404fef16a0d3c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "After Burner II (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "“TOM”\nトップガン魂だ！\n\n西暦199X年、世界勢力はA国とZ国に二分され、冷戦状態が続いていた。A国の海軍にいたキミに極秘指令が下った。その指令とは、敵国の領空を強行突破して、秘密兵器の情報ディスクを軍の秘密研究所に届けるということであった。はたしてキミは、敵防衛線を突破して、無事目的地へたどり着けるだろうか？\n\nいいか“TOM”敵を見失しなったら勝利はない。わかったな。常に逃げ道を頭に入れておけよ。それから6時方向のミサイルは、「バーナー」で引き離せ。F-14XXの最高速度はマッハ3だ。もう一つ、3日後のパーティーには遅れるな。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "\"TOM\" - that's the Top Gun spirit!\n\nThe year is 199X. World power is split between Nation A and Nation Z, locked in a continuing cold war. You, serving in the navy of Nation A, have received a top-secret order: force your way through enemy airspace and deliver a disk of secret weapon data to the military's secret research facility. Can you break through the enemy's defensive lines and reach your destination safely?\n\nListen, \"TOM\". Lose sight of the enemy and there's no victory. Got it? Always keep an escape route in mind. And shake off missiles at six o'clock with the \"burner\". The F-14XX's top speed is Mach 3. One more thing - don't be late for the party in three days."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-50916-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFFA51:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FFFA52:00"
+        },
+        {
+          "name": "Unlock all cheats",
+          "code": "FFE2DA:00FF\nFFE2DA:00FF"
+        },
+        {
+          "name": "Unlock All Cheats",
+          "code": "FFE2DA:00FF\nFFE2DB:00FF"
+        }
+      ]
+    }
+  ]
+}

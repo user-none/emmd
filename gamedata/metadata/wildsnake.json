@@ -1,0 +1,38 @@
+{
+  "title": "WildSnake",
+  "category": "Prototypes",
+  "developer": "Leadfilm",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "releases": [
+    {
+      "label": "Proto 2",
+      "content": "proto",
+      "id": "T-124066-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "0c1a49e5",
+          "md5": "78761c483b557886dc7e6cef754ea765",
+          "sha1": "68241498209c5e1f09ca335aee1b0f55ce19ff6e",
+          "sha256": "5888ab12cdf63bff4cbc4403253cba78546adb1b6fc839c2f7bd1b648e416e72",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "WildSnake (USA) (Proto 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

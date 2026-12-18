@@ -1,0 +1,142 @@
+{
+  "title": "Summer Challenge",
+  "category": "Games",
+  "developer": "MindSpan",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 10,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 51
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "ACLD013-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "ACLD013"
+        },
+        {
+          "region": "eu",
+          "number": "ACLD013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Accolade"
+        },
+        {
+          "region": "eu",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-05"
+        },
+        {
+          "region": "eu",
+          "date": "1993-05-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d7d53dc1",
+          "md5": "be33b158669ede37328255c84df027d7",
+          "sha1": "28d18ba3d2ac3f8fece0bf652e87d491c565b8df",
+          "sha256": "dc4b7a9386f948a7c5bcae10db4d46294d2397ba779986ac7c8e10e408003d0e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Summer Challenge (USA, Europe) (Unl)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "The Ultimate Test of Your Will to Win\n\nThe tension's real. The competition's rough. And only the best will emerge victorious!\n\n- Eight adrenaline pumping events: Kayaking, Pole Vault, 400 Meter Hurdles, Cycling, Javelin, High Jump, Equestrian and Archery.\n- Up to 10 players can compete - the ultimate party game!\n- Two modes of play: practice in the Training Mode, or compete in the Tournament Mode.\n- Instant Replay lets you review your spectacular feats.\n- \"Behind the Athlete\" perspective provides fantastic action views."
+        }
+      ]
+    }
+  ]
+}

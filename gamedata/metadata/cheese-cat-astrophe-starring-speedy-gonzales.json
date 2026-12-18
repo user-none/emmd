@@ -1,0 +1,95 @@
+{
+  "title": "Cheese Cat-Astrophe Starring Speedy Gonzales",
+  "category": "Games",
+  "developer": "Cryo Interactive Entertainment",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 56
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1540-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1540-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-05-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ff634b28",
+          "md5": "a0a6cd7f82d2215ee51baec4bda150c6",
+          "sha1": "12bb0d838c675b34cecc9041d3560fe35145ec39",
+          "sha256": "175439ebc546af15432ba4bb3af3e35d33f3c952d64cfb78fad24ee7a49731c7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Cheese Cat-Astrophe Starring Speedy Gonzales (Europe) (En,Fr,De,Es)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Sylvester's alter-ego, the dastardly Dr Cheesefinger, has \"kitnapped\" the cheese supply and Speedy Gonzales's girlfriend, Carmel. Can this \"speedy-mouse\" outwit the callous cat and rescue the village cheese supply?"
+        }
+      ]
+    }
+  ]
+}

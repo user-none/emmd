@@ -1,0 +1,56 @@
+{
+  "title": "The Miracle Piano Teaching System",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Education",
+    "Music"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "The Miracle Piano Teaching System"
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-87056-00",
+      "regions": [
+        "us"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "The Software Toolworks"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a719542e",
+          "md5": "72b4e2c76751a91726f5e1fb2e8e129f",
+          "sha1": "5141cb7cc03bc087c17cc663ea3cd889e6faa16c",
+          "sha256": "fee69a20b6abf9ffd33da227bb02692fec38c55121a8f876fa7fcb00bdc00afb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Miracle Piano Teaching System, The (USA)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "overview": "The Miracle Piano Teaching System is software for learning to play the piano. It requires the Miracle Piano keyboard, an 88-key pressure-sensitive keyboard with six built-in voices that connects to the console and can also be played on its own. One player."
+}

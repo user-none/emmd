@@ -1,0 +1,109 @@
+{
+  "title": "Pro Quarterback",
+  "category": "Games",
+  "developer": "Tradewest",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        },
+        {
+          "score": 92
+        },
+        {
+          "score": 72
+        },
+        {
+          "score": 77
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-97036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-97036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tradewest"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "cc8b2b69",
+          "md5": "79f5ec87fa555fc89e8f96e9154ce37b",
+          "sha1": "a878d6149a3d5c4ccca7741af45659f753b32ed7",
+          "sha256": "ccb1dc6af110171e2f47bf47915261d03dda23a6c453abc3224c9b104959ce57",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pro Quarterback (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Warning: This Game Is Too Real\n\n- Break the huddle into a dramatic, 3-D perspective down the field!\n- 26 Professional teams, stats track each player's performance, 6 different field conditions and realistic sound! For 1 or 2 players!\n- You select the plays from either side of the ball using the playbook's long list of offensive or defensive plays!\n- Team up with a friend, go head-to-head or play against the computer!\n\nIt Just Doesn't Get Any More Realistic!"
+        }
+      ]
+    }
+  ]
+}

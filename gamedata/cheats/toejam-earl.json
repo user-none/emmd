@@ -1,0 +1,329 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1020-00"
+      ],
+      "game_genie": [
+        {
+          "name": "All items in the mail order shop will show what the item is, instead of question marks.",
+          "code": "RGXA-A6ZT"
+        },
+        {
+          "name": "All items in your inventory will show what the item is, instead of question marks.",
+          "code": "RGWT-A6TC"
+        },
+        {
+          "name": "All monsters are bees",
+          "code": "A38A-DT2Y"
+        },
+        {
+          "name": "All monsters are boogymen [extra hard]",
+          "code": "CB8A-DT2Y"
+        },
+        {
+          "name": "All Monsters Are i-Scream Trucks",
+          "code": "CP8A-DT2Y"
+        },
+        {
+          "name": "All Monsters Are Lemon Aid Stands",
+          "code": "C78A-DT2Y"
+        },
+        {
+          "name": "All monsters are moles [very nasty]",
+          "code": "CK8A-DT2Y"
+        },
+        {
+          "name": "All monsters are Santas",
+          "code": "CV8A-DT2Y"
+        },
+        {
+          "name": "All Monsters Are Ship Parts",
+          "code": "AB8A-DT2Y"
+        },
+        {
+          "name": "All monsters are wahinis",
+          "code": "AZ8A-DT2Y"
+        },
+        {
+          "name": "All other presents last 2x as long",
+          "code": "4B3T-CRAE"
+        },
+        {
+          "name": "Always share presents [even on different levels]",
+          "code": "ALKA-AA4Y"
+        },
+        {
+          "name": "Begins Earl With A Total of 99 Bucks",
+          "code": "NR7T-AAF6"
+        },
+        {
+          "name": "Begins ToeJam With A Total of 99 Bucks",
+          "code": "NR7T-AAE2"
+        },
+        {
+          "name": "Can stand still 3x longer before you fall asleep.",
+          "code": "TTXA-CGAE"
+        },
+        {
+          "name": "Can't Fall Off Pink Bubbles",
+          "code": "RH9T-E6WW"
+        },
+        {
+          "name": "Collect presents from anywhere.",
+          "code": "EKKT-CA8G"
+        },
+        {
+          "name": "Don't drown in the water",
+          "code": "HC8T-AA32"
+        },
+        {
+          "name": "Don't get charged for mail orders (still have to have enough to cover the price).",
+          "code": "ALRA-AA5R"
+        },
+        {
+          "name": "Don't get charged for mail orders (works even if you don't have enough money).",
+          "code": "FLRA-AA4G"
+        },
+        {
+          "name": "Don't uncover any map tiles",
+          "code": "REFT-A6YL"
+        },
+        {
+          "name": "Don't use up presents in inventory",
+          "code": "MWPA-AA5J"
+        },
+        {
+          "name": "Each BUCK found is worth 2 bucks",
+          "code": "GBLA-DJY8"
+        },
+        {
+          "name": "Each BUCK found is worth 5 bucks",
+          "code": "GBLA-DYY8"
+        },
+        {
+          "name": "Faster progression through the ranks",
+          "code": "JC6A-AH6Y"
+        },
+        {
+          "name": "Getting squashed doesn't hurt you",
+          "code": "AL3T-CA6A"
+        },
+        {
+          "name": "Getting youched doesn't hurt you",
+          "code": "CJCA-CA6L"
+        },
+        {
+          "name": "Infinite Coins",
+          "code": "BA2A-CA8L"
+        },
+        {
+          "name": "Infinite Funk Vacuums",
+          "code": "BA3T-CA54"
+        },
+        {
+          "name": "Infinite Funkitude",
+          "code": "BA2A-CA4G"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJ4A-CA9G"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "GC8A-AYZT"
+        },
+        {
+          "name": "Infinite Lives In Most Circumstances",
+          "code": "AL8A-AA7T"
+        },
+        {
+          "name": "Infinite Panic Buttons",
+          "code": "BA3A-CA94"
+        },
+        {
+          "name": "Infinite Super Jars Once You Get Them",
+          "code": "RE3A-C6YY"
+        },
+        {
+          "name": "Infinite Time Under Water",
+          "code": "AJ4A-GA2G"
+        },
+        {
+          "name": "Instant Max Height Jumping On Fungus",
+          "code": "RFJT-G6ZE"
+        },
+        {
+          "name": "Invincibility (enemies walk right thru you).",
+          "code": "E5RT-AA3W"
+        },
+        {
+          "name": "Kill all monsters with one tomato",
+          "code": "1V9A-DCCJ\nAF9A-CACL"
+        },
+        {
+          "name": "Mole ignores you",
+          "code": "HTTT-EA96"
+        },
+        {
+          "name": "No Monsters!",
+          "code": "678A-DT2Y"
+        },
+        {
+          "name": "Santa is easier to sneak up on",
+          "code": "ATXA-EA3Y"
+        },
+        {
+          "name": "See the entire map uncovered on each level",
+          "code": "RF8A-A6T2"
+        },
+        {
+          "name": "Short game",
+          "code": "RH6T-C6VN\nJH6T-DJV4\nTH6T-DRB6"
+        },
+        {
+          "name": "Start On Level 10",
+          "code": "BE8A-CAGT"
+        },
+        {
+          "name": "Start On Level 11",
+          "code": "BJ8A-CAGT"
+        },
+        {
+          "name": "Start On Level 12",
+          "code": "BN8A-CAGT"
+        },
+        {
+          "name": "Start On Level 13",
+          "code": "BT8A-CAGT"
+        },
+        {
+          "name": "Start On Level 14",
+          "code": "BY8A-CAGT"
+        },
+        {
+          "name": "Start On Level 15",
+          "code": "B28A-CAGT"
+        },
+        {
+          "name": "Start On Level 16",
+          "code": "B68A-CAGT"
+        },
+        {
+          "name": "Start On Level 17",
+          "code": "CA8A-CAGT"
+        },
+        {
+          "name": "Start On Level 2",
+          "code": "AE8A-CAGT"
+        },
+        {
+          "name": "Start On Level 3",
+          "code": "AJ8A-CAGT"
+        },
+        {
+          "name": "Start On Level 4",
+          "code": "AN8A-CAGT"
+        },
+        {
+          "name": "Start On Level 5",
+          "code": "AT8A-CAGT"
+        },
+        {
+          "name": "Start On Level 6",
+          "code": "AY8A-CAGT"
+        },
+        {
+          "name": "Start On Level 7",
+          "code": "A28A-CAGT"
+        },
+        {
+          "name": "Start On Level 8",
+          "code": "A68A-CAGT"
+        },
+        {
+          "name": "Start On Level 9",
+          "code": "BA8A-CAGT"
+        },
+        {
+          "name": "Start With 0 Funkitude",
+          "code": "AA2T-CAAE"
+        },
+        {
+          "name": "Start With 20 Funkitude",
+          "code": "CT2T-CAAE"
+        },
+        {
+          "name": "Start With 50 Funkitude",
+          "code": "GJ2T-CAAE"
+        },
+        {
+          "name": "Start With 99 Funkitude",
+          "code": "NN2T-CAAE"
+        },
+        {
+          "name": "Super hi-tops last 2x as long",
+          "code": "5V3T-CLGR"
+        },
+        {
+          "name": "ToeJam and Earl move twice as fast",
+          "code": "TD2A-AEAJ\n6D2A-ACAN"
+        },
+        {
+          "name": "Tomatoes fly like slingshots",
+          "code": "C5AA-CA4T"
+        },
+        {
+          "name": "UN-FALL present always takes you up one level",
+          "code": "HTFA-DBSN\nDEFA-CAHR"
+        },
+        {
+          "name": "Wake up on the first try (after you fall asleep from standing still too long or after reading a school book).",
+          "code": "AEVT-DA7L"
+        },
+        {
+          "name": "Walk anywhere (allows you to walk on water or air).",
+          "code": "A5VA-AA5W"
+        },
+        {
+          "name": "You Can't Get Hurt",
+          "code": "RE5T-C6W8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Easy Access To Level 0",
+          "code": "FF8363:008B"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FFA252:0032"
+        },
+        {
+          "name": "Infinite Health P2",
+          "code": "FFA253:003C"
+        },
+        {
+          "name": "Never Walk Off Edges (Toejam Only)",
+          "code": "FFA2AF:0000"
+        },
+        {
+          "name": "P1 Starts As A Dufus",
+          "code": "FFA24D:0063"
+        },
+        {
+          "name": "P1 Starts As A Peanut",
+          "code": "FFA24D:00E7"
+        },
+        {
+          "name": "P1 Starts As A Poindexter",
+          "code": "FFA24D:009F"
+        },
+        {
+          "name": "Walk Anywhere (Toejam Only)",
+          "code": "FFA26F:00E8"
+        }
+      ]
+    }
+  ]
+}

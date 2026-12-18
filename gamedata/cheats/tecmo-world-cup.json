@@ -1,0 +1,37 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-44023-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Cpu Never Scores",
+          "code": "HBTA-CEVY"
+        },
+        {
+          "name": "Cpu Never Scores",
+          "code": "SAWA-AET4"
+        },
+        {
+          "name": "Infinite Guts",
+          "code": "AMRT-AA54\nAJPT-CA46"
+        },
+        {
+          "name": "Infinite Hp",
+          "code": "BDRT-AA52\nBAPT-CA46"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFF125:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FFF127:00"
+        }
+      ]
+    }
+  ]
+}

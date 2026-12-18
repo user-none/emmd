@@ -1,0 +1,129 @@
+{
+  "title": "The Aquatic Games Starring James Pond and the Aquabats",
+  "category": "Games",
+  "developer": "Millennium Interactive",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 61
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50436-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "716901"
+        },
+        {
+          "region": "eu",
+          "number": "E077SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-09"
+        },
+        {
+          "region": "eu",
+          "date": "1992-10-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "400f4ba7",
+          "md5": "0eec7f8771ca70ad5ace3d46cb4be9d4",
+          "sha1": "3bbd0853099f655cd33b52d32811f8ccb64b0418",
+          "sha256": "2dda22ce8dcbfd8d70d0047dc6b0ba986f5adabc8cae09b451b17d1b6ce7d194",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Aquatic Games Starring James Pond and the Aquabats, The (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Aquatic Games: Events You Won't See on Cable TV.\n\nJames Pond is on a break from baddie bashing to compete in the Aquatic Games in Basselona. Play with Pond's fishy friends as they vie for the coveted Goldfish medal in ten wet and wacky events. Practice all you want and qualify for the Official Games, or play with up to four friends in your own maritime match. Your porpoise - uh...purpose - is to be the first across the finish line, but you'll be hooked long before then!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Mad Stalker: Full Metal Forth",
+  "category": "Games",
+  "developer": "Fill in Café",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "releases": [
+    {
+      "label": "Strictly Limited Games",
+      "content": "final",
+      "distribution": "retail",
+      "id": "00000000-06",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Strictly Limited Games"
+        },
+        {
+          "region": "eu",
+          "name": "Strictly Limited Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "18da06c5",
+          "md5": "984b50a8a940d39b9c7c93c946b61fe3",
+          "sha1": "d6642c377bc9174375840feb77f3d77614ec539c",
+          "sha256": "6e5ee5e86d9d77a3128e2e790fb8f8f8b069733200c2c429b22f5fffa3c14bf8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mad Stalker - Full Metal Forth (USA, Europe) (Strictly Limited Games)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "2142 A.D., Artemis City\n\nA battle ship thought to have been constructed at the end of the war has been discovered by the military. This battle ship is equipped with several hundred \"Slave Gears\", who fall under the military's control.\n\nHowever, the government, wanting to cling to power, put two Slave Gears under the police's control for experimental purposes. These two models were named \"Hound Dog\" and \"Rising Dog\"."
+        }
+      ]
+    },
+    {
+      "label": "Columbus Circle",
+      "content": "final",
+      "distribution": "retail",
+      "id": "MDMFF-BK-05",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "マッド ストーカー フル メタル フォース"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Columbus Circle"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "2020-09-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "64e7f1cd",
+          "md5": "409dffabac473bfab882d9cdbfb9ba03",
+          "sha1": "00eb0bfc2b80038dcd1ccde6ba235af6f5fc515e",
+          "sha256": "946637995fc5781225ef1503112df1f75b36a97f6ba39c371b03f6f23a7f82dd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mad Stalker - Full Metal Forth (Japan) (En) (Columbus Circle)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "2142 A.D., Artemis City\n\nA battle ship thought to have been constructed at the end of the war has been discovered by the military. This battle ship is equipped with several hundred \"Slave Gears\", who fall under the military's control.\n\nHowever, the government, wanting to cling to power, put two Slave Gears under the police's control for experimental purposes. These two models were named \"Hound Dog\" and \"Rising Dog\"."
+        }
+      ]
+    }
+  ]
+}

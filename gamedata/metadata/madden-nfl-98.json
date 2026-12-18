@@ -1,0 +1,74 @@
+{
+  "title": "Madden NFL 98",
+  "category": "Games",
+  "developer": "Tiertex",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172196-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "781601"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "THQ"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-10-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e051ea62",
+          "md5": "e3044f5de786cfa13f2d689e427f62e3",
+          "sha1": "761e0903798a8d0ad9e7ab72e6d2762fc9d366d2",
+          "sha256": "27bdbb05279c52624f77e361e8a2bfb41623f4a63260104d3a89f44c8276adb2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Madden NFL 98 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "NFL Speed and Intensity. Madden-Style\n\nMadden NFL 98 captures everything you love about football. Huge hits. A burst up the middle. Tough play calls. A diving catch in the corner of the endzone. Roster decisions. You'll have to do it all to get to the Super Bowl, because this is the biggest, baddest, most realistic Madden ever.\n\nNew for 98\n- Enhanced computer AI\n- Team hot and cold streaks\n- Replay any of the last 10 Super Bowls\n- Trading Deadlines\n- 3-D rendered graphics and animations\n- Updated uniforms and logos\n- Three difficulty levels: Rookie, Pro, and Madden\n\n- Over 100 Current and All-Time teams\n- Updated NFL Season, Playoffs, and Super Bowl\n- Madden and Summerall in the booth\n- Player Trades\n- Create Players at any position\n- Track Player and Team stats all season\n- Advanced playcalling, multiple sets and formations; call audibles at the line of scrimmage\n- Multiple passing modes\n- Competition-tested Madden gameplay"
+        }
+      ]
+    }
+  ]
+}

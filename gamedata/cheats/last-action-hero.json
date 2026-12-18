@@ -1,0 +1,66 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "ATKA-CA5G"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ACBT-CAHG"
+        },
+        {
+          "name": "Infinite energy",
+          "code": "BCBT-CA9E"
+        },
+        {
+          "name": "Infinite Energy (against all enemies)",
+          "code": "AA3T-CADG\nAA5A-CAET\nAA5T-CAAW"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "BABA-CA5C"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "D6BA-CADE"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0BT-C61E"
+        },
+        {
+          "name": "Replace Copyright Screen with Bits Screen",
+          "code": "C0LT-CAA4\nCYAA-CACY"
+        },
+        {
+          "name": "Start with 15 Lives",
+          "code": "CYCA-CAAJ"
+        },
+        {
+          "name": "Start with 25 Lives",
+          "code": "DECA-CAAJ"
+        },
+        {
+          "name": "Start with 50 Lives",
+          "code": "GJCA-CAAJ"
+        },
+        {
+          "name": "Start with 99 Lives",
+          "code": "NNCA-CAAJ"
+        },
+        {
+          "name": "Untouchable (against all enemies)",
+          "code": "R0BT-C60L\nRY2T-C6WA\nRY2T-C6T2\nRY5A-C6XG\nRY5T-C6TJ"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FF000B:0005"
+        }
+      ]
+    }
+  ]
+}

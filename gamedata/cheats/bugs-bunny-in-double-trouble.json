@@ -1,0 +1,141 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "cec0a0bb"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Cheat Menu",
+          "code": "RF4A-E618"
+        },
+        {
+          "name": "Infinite Weapon Homing Carrot",
+          "code": "AXEA-EA5E"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Cheat Menu",
+          "code": "FFFAC1:0001"
+        },
+        {
+          "name": "Infinite Carrots Conntinue",
+          "code": "FFFA5B:0003"
+        },
+        {
+          "name": "Infinite Weapon Carrot",
+          "code": "FF0137:0009"
+        },
+        {
+          "name": "Infinite Weapon Dynamite",
+          "code": "FF0139:0009"
+        },
+        {
+          "name": "Infinite Weapon Homing Carrots",
+          "code": "FF013B:0009"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "ACNA-EAD8\nACMT-EADT"
+        },
+        {
+          "name": "Freeze Time From The Chase Bull",
+          "code": "ACMT-EAEL"
+        },
+        {
+          "name": "Infinite Carrots Credits",
+          "code": "AX3A-AA4C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ADTT-AAF4\nACFT-EAEN\nACGA-EABJ\nACGA-EAHT"
+        },
+        {
+          "name": "Infinite Energy In Bonus Stage",
+          "code": "A4GA-EA3G"
+        },
+        {
+          "name": "Infinite Energy in Mars",
+          "code": "A4FT-EA6L"
+        },
+        {
+          "name": "Infinite Energy in One code",
+          "code": "A4GA-EA9R"
+        },
+        {
+          "name": "Infinite Energy In Space",
+          "code": "A5TT-AA72"
+        },
+        {
+          "name": "Infinite Keys",
+          "code": "AVEA-CA36"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AWGT-EA2L"
+        },
+        {
+          "name": "Infinite Weapon Carrot",
+          "code": "AXDT-EA9T"
+        },
+        {
+          "name": "Infinite Weapon Dynamite",
+          "code": "AXEA-EA3L"
+        },
+        {
+          "name": "Infinite Weapon Honey Jars and Book",
+          "code": "AXDT-EA70"
+        },
+        {
+          "name": "Infinite Weapon In Space",
+          "code": "AVSA-EA4J"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AWPT-EA2W\nAXVT-AA4Y"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Carrot (Health)",
+          "code": "FF014F:0064"
+        },
+        {
+          "name": "Infinite Honey Jars",
+          "code": "FFF977:0001"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF00FF:0009"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "365305a2"
+      ],
+      "game_genie": [
+        {
+          "name": "Invincibility",
+          "code": "AWPT-EA2W"
+        },
+        {
+          "name": "Start A New Game With 20 Lives",
+          "code": "CXRA-EAGC"
+        },
+        {
+          "name": "Start A New Game With 9 Lives",
+          "code": "BHRA-EAGC"
+        }
+      ]
+    }
+  ]
+}

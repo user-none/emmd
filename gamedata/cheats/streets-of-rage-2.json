@@ -1,0 +1,899 @@
+{
+  "master_codes": [
+    {
+      "code": "AABT-AA4J"
+    }
+  ],
+  "sets": [
+    {
+      "crc32": [
+        "e01fa526"
+      ],
+      "game_genie": [
+        {
+          "name": "1-up worth 2 lives instead of 1",
+          "code": "PKFA-BJ0E"
+        },
+        {
+          "name": "1-up worth 3 lives",
+          "code": "PKFA-BN0E"
+        },
+        {
+          "name": "1-Up Worth 7 Lives",
+          "code": "PKFA-B60E"
+        },
+        {
+          "name": "1-up worth nothing",
+          "code": "AKFA-AA8E"
+        },
+        {
+          "name": "2p axel color",
+          "code": "N4WT-ANHA\n74WT-AYHC\nELWT-AEHE\nZ4WT-ANHG\nPLWT-AEHJ\nE4WT-AAHL\nELWT-ANHN\nACWT-AAHR\nVCWT-AYHT\nJWWT-AJHW\nELWT-AEHY\nVWWT-AAH0\nKCWT-AAH2\n74WT-AAH4\nPWWT-AAH6\nACWT-AAH8"
+        },
+        {
+          "name": "2p blaze color",
+          "code": "N4WT-ANHA\n74WT-A2HC\nELWT-AEHE\nZ4WT-ATHG\nKLWT-AEHJ\nE4WT-AAHL\nNCWT-A2HN\nACWT-ATHR\nZLWT-A6HT\nN4WT-A2HW\nJLWT-ATHY\nN4WT-ANH0\nN4WT-ANH2\n74WT-ATH4\nVWWT-AJH6\nACWT-AAH8"
+        },
+        {
+          "name": "2p max color",
+          "code": "N4WT-ANHA\n74WT-A6HC\nALWT-AAHE\nZ4WT-ANHG\nPLWT-AEHJ\nE4WT-AAHL\nJCWT-ANHN\nECWT-AEHR\nK4WT-AAHT\nBLWT-AAHW\nA4WT-AAHY\nVLWT-ATH0\nJ4WT-AJH2\nNCWT-A2H4\nACWT-ANH6\nACWT-AAH8"
+        },
+        {
+          "name": "2p skate color",
+          "code": "N4WT-ANHA\n74WT-A6HC\nELWT-AEHE\nZ4WT-ANHG\nPLWT-AEHJ\nE4WT-AAHL\nNLWT-A2HN\nELWT-AEHR\nZLWT-A6HT\nN4WT-A2HW\nJLWT-ATHY\nKLWT-AAH0\nELWT-ANH2\n3WWT-A6H4\nVCWT-ATH6\nACWT-AAH8"
+        },
+        {
+          "name": "6 Enemies instead of 5 on single player",
+          "code": "A5XA-AA3L"
+        },
+        {
+          "name": "Abadede Can't Get Free From Grapple Attacks From The Behind",
+          "code": "RY6A-C6XT"
+        },
+        {
+          "name": "Abadede Can't Get Free From Grapple Attacks From The Front",
+          "code": "RY6A-C6T0"
+        },
+        {
+          "name": "Abadede Can't Grapple You, If The Difficulty Level Is Easy Or Very Easy",
+          "code": "AA2A-CA34"
+        },
+        {
+          "name": "Abadede Can't Grapple You, If The Difficulty Level Is Normal Or Hard, Or Hardest, Or Mania",
+          "code": "AA1T-CA62"
+        },
+        {
+          "name": "Activates 9 Lives In Options",
+          "code": "AX6T-AN76"
+        },
+        {
+          "name": "Activates Level Select In Options",
+          "code": "AD8T-AN9A\nAD6A-AR9R"
+        },
+        {
+          "name": "Activates Very East And Mania Difficulties In Options",
+          "code": "AD6T-AR5Y\nAD6T-AR66"
+        },
+        {
+          "name": "All Enemies Have Minimal Health",
+          "code": "ADTT-AAAN"
+        },
+        {
+          "name": "Allows you to choose Sammy as your character",
+          "code": "RF1T-A612\nRF2T-A6WC\nRF2T-A6Y6"
+        },
+        {
+          "name": "Almost Invinciblity",
+          "code": "5BJA-AF24"
+        },
+        {
+          "name": "Apple pick-up restores all energy",
+          "code": "PBFA-AAG6"
+        },
+        {
+          "name": "Apple pick-up restores less energy",
+          "code": "CBFA-AAG6"
+        },
+        {
+          "name": "Apple pick-up restores more energy",
+          "code": "JKFA-AAG6"
+        },
+        {
+          "name": "Apple pick-up worth nothing",
+          "code": "ABFA-AAG6"
+        },
+        {
+          "name": "Axel Looks Like Boss Character Master Code",
+          "code": "D2HA-EAGR"
+        },
+        {
+          "name": "Axel Looks Like Player Character Master Code",
+          "code": "B6HA-EAGR"
+        },
+        {
+          "name": "Axel Walks Faster",
+          "code": "JDAA-AEHN"
+        },
+        {
+          "name": "Axel Walks Much Faster",
+          "code": "JDAA-AGHN"
+        },
+        {
+          "name": "Axel's Grand Uppercut / Bare Knuckle Deal Massive Damage - Forward, Forward, B",
+          "code": "HAWA-AT8Y"
+        },
+        {
+          "name": "Axel's Knee Press Deal Massive Damage [Movelist: Press c or Left+C or Right+C, Then Down+B]",
+          "code": "AJWT-AT44"
+        },
+        {
+          "name": "Axel's Single Punch Deal Massive Damage",
+          "code": "AAWA-AT38"
+        },
+        {
+          "name": "Axel's Special #1 (press A) doesn't hurt him if it was successful.",
+          "code": "AL1A-AA80"
+        },
+        {
+          "name": "Axel's Sprites Changes To Abadede's Sprites",
+          "code": "6JHA-F30T"
+        },
+        {
+          "name": "Axel's Sprites Changes To Axel's Sprites",
+          "code": "S2HA-E3RT"
+        },
+        {
+          "name": "Axel's Sprites Changes To Barbon's Sprites",
+          "code": "32HA-F5RT"
+        },
+        {
+          "name": "Axel's Sprites Changes To Jack's Sprites",
+          "code": "PJHA-FVRT"
+        },
+        {
+          "name": "Axel's Sprites Changes To Mr X's Sprites",
+          "code": "6JHA-E58T"
+        },
+        {
+          "name": "Axel's Sprites Changes To R Bear's Sprites",
+          "code": "YJHA-FF0T"
+        },
+        {
+          "name": "Axel's Sprites Changes To Shiva's Sprites",
+          "code": "LTHA-FK8T"
+        },
+        {
+          "name": "Axel's Sprites Changes To Zamza's Sprites",
+          "code": "82HA-E10T"
+        },
+        {
+          "name": "Axels Special #2 (press Forwards + A) doesn't hurt him.",
+          "code": "AL1T-AA7L"
+        },
+        {
+          "name": "Barbon Can'T Throw You",
+          "code": "ABKT-CA6J"
+        },
+        {
+          "name": "Bear Can't Grapple You",
+          "code": "AAVA-CA72"
+        },
+        {
+          "name": "Bear Doesn't Try To Get Free From Grapple Attacks",
+          "code": "RYWT-C6XR"
+        },
+        {
+          "name": "Blaze looks like Boss character master code",
+          "code": "D2HA-EAFY"
+        },
+        {
+          "name": "Blaze Walks Faster",
+          "code": "TDAA-AEHR"
+        },
+        {
+          "name": "Blaze Walks Much Faster",
+          "code": "TDAA-AGHR"
+        },
+        {
+          "name": "Blaze's Flying Chop Deal Massive Damage [Movelist: Press c or Left+C or Right+C, Then Down+B]",
+          "code": "AJXT-AT3C"
+        },
+        {
+          "name": "Blaze's Single Punch Deal Massive Damage",
+          "code": "AAXA-AT30"
+        },
+        {
+          "name": "Blaze's Special #1 (press A) doesn't hurt her if it was successful.",
+          "code": "AL2A-AA38"
+        },
+        {
+          "name": "Blaze's sprites changes to Abadede's sprites",
+          "code": "6JHA-F3Z0"
+        },
+        {
+          "name": "Blaze's sprites changes to Barbon's sprites",
+          "code": "32HA-F5P0"
+        },
+        {
+          "name": "Blaze's sprites changes to Jack's sprites",
+          "code": "PJHA-FVP0"
+        },
+        {
+          "name": "Blaze's sprites changes to Mr X's sprites",
+          "code": "6JHA-E570"
+        },
+        {
+          "name": "Blaze's sprites changes to R Bear's sprites",
+          "code": "YJHA-FFZ0"
+        },
+        {
+          "name": "Blaze's sprites changes to Shiva's sprites",
+          "code": "LTHA-FK70"
+        },
+        {
+          "name": "Blaze's sprites changes to Zamza's sprites",
+          "code": "82HA-E1Z0"
+        },
+        {
+          "name": "Blaze's Vertical Slash Deal Massive Damage",
+          "code": "L2XA-AT9L"
+        },
+        {
+          "name": "Blazes Special #2 (press Forwards + A) doesn't hurt her.",
+          "code": "AL2T-AA58"
+        },
+        {
+          "name": "Both Players Are Invincible Against Shooting Attacks",
+          "code": "AZFT-AAFA\nABFT-BD7E"
+        },
+        {
+          "name": "Both Players Are Invincible Against The Grappling Attacks Of Their Partners",
+          "code": "AZKA-AAF0"
+        },
+        {
+          "name": "Cash bag worth 10,000",
+          "code": "ABFT-ACAT"
+        },
+        {
+          "name": "Cash bag worth 25,000",
+          "code": "LBFT-AEAT"
+        },
+        {
+          "name": "Cash bag worth 5,000 instead of 1,000",
+          "code": "LBFT-AAAT"
+        },
+        {
+          "name": "Cash bag worth nothing",
+          "code": "ABFT-AAAT"
+        },
+        {
+          "name": "Choose up to 99 players on options screen",
+          "code": "NM6T-AAF0"
+        },
+        {
+          "name": "Clear Stages With No Enemies",
+          "code": "RDST-ARY8"
+        },
+        {
+          "name": "Display number of KO's when pausing (Displayed above player's score)",
+          "code": "C36A-AA4E\nC36A-AA54"
+        },
+        {
+          "name": "Enable \"Bare Knuckle 2\" Title Screen",
+          "code": "ABRA-AAAA"
+        },
+        {
+          "name": "Enable Extra Options",
+          "code": "HD8T-BE06"
+        },
+        {
+          "name": "Enable Extra Options",
+          "code": "HD8T-BE14"
+        },
+        {
+          "name": "Enable Extra Options in Options Menu",
+          "code": "SD8T-BE06"
+        },
+        {
+          "name": "Enable Same Character During Gameplay Character Selection Screen",
+          "code": "C45A-AA3W"
+        },
+        {
+          "name": "Enable Same Character In Main Character Select Screen",
+          "code": "C3ZA-AA9Y"
+        },
+        {
+          "name": "Enemies Are Untouchable",
+          "code": "ABGA-A284"
+        },
+        {
+          "name": "Enemies, Bosses Are Easy To Kill",
+          "code": "A5TT-A42N"
+        },
+        {
+          "name": "Enemies, Bosses Are Hard To Kill",
+          "code": "A5TT-A92N"
+        },
+        {
+          "name": "Enemys Keep Punching You Until You Die",
+          "code": "CBJA-AAG0"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "RF5A-A608"
+        },
+        {
+          "name": "Game always say GO",
+          "code": "BCAT-AA6L"
+        },
+        {
+          "name": "Game never say GO",
+          "code": "BCAT-AA6J"
+        },
+        {
+          "name": "GO blinks fast",
+          "code": "BCAT-AA62"
+        },
+        {
+          "name": "Gold bar worth 1,000 instead of 5,000",
+          "code": "CBFT-AAAY"
+        },
+        {
+          "name": "Gold bar worth 10,000",
+          "code": "ABFT-ACAY"
+        },
+        {
+          "name": "Gold bar worth 20,000",
+          "code": "ABFT-AEAY"
+        },
+        {
+          "name": "Gold bar worth 50,000",
+          "code": "ABFT-ALAY"
+        },
+        {
+          "name": "Gold Bar Worth 999999 Points",
+          "code": "XFFT-BXAY\nXFFT-BXA0"
+        },
+        {
+          "name": "Gold bar worth nothing",
+          "code": "ABFT-AAAY"
+        },
+        {
+          "name": "High Jump. Works On All Characters.",
+          "code": "ADAT-AALE"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "AKGA-AA9R\nAKGT-AA5N\nAKGT-AA50\nAKGT-AA66\nAKGT-AA7G\nAWGT-CA8N"
+        },
+        {
+          "name": "Infinite continues (both players)",
+          "code": "AL7T-AA62"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9V5T-BGSE\nPB5T-AAHG\n975T-AAHJ\nTB5T-A99L"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AK5A-AA86"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AW4A-AN9W"
+        },
+        {
+          "name": "Invincibility From All Attack",
+          "code": "RZHT-A60G\nRZFT-A6ZR"
+        },
+        {
+          "name": "Invincible Against Hits from Partner and Explosions - Both Players",
+          "code": "AZGA-AAGN\nABGA-BD8T"
+        },
+        {
+          "name": "Jet Can't Catch You",
+          "code": "ACWT-CA3J"
+        },
+        {
+          "name": "Jet Can't Get Free From Grapple Attacks",
+          "code": "R0XT-C608"
+        },
+        {
+          "name": "Level Skip",
+          "code": "ACAT-AASC"
+        },
+        {
+          "name": "Makes Non-Scrolling Texts Centered",
+          "code": "RFBA-E6VW"
+        },
+        {
+          "name": "Masive Damage",
+          "code": "HVLA-BAC6\nGBLA-AAC8"
+        },
+        {
+          "name": "Max looks like Boss character master code",
+          "code": "D2HA-EAFN"
+        },
+        {
+          "name": "Max Walks Faster",
+          "code": "ADAA-AEHL"
+        },
+        {
+          "name": "Max Walks Much Faster",
+          "code": "ADAA-AGHL"
+        },
+        {
+          "name": "Max's Elbow Drop Deal Massive Damage - Press c or Left+C or Right+C, Then Down+B",
+          "code": "AJVA-AT94"
+        },
+        {
+          "name": "Max's Single Punch Deal Massive Damage",
+          "code": "AAVA-AT7C"
+        },
+        {
+          "name": "Max's Slide Deal Massive Damage",
+          "code": "AJVA-AT9C"
+        },
+        {
+          "name": "Max's Special #1 (Press A) Doesn't Hurt Him If It Was Successful",
+          "code": "AL2T-AA8L"
+        },
+        {
+          "name": "Max's Special #2 (press Forwards + A) doesn't hurt him.",
+          "code": "AL3A-AA6N"
+        },
+        {
+          "name": "Max's sprites changes to Abadede's sprites",
+          "code": "6JHA-F3ZR"
+        },
+        {
+          "name": "Max's sprites changes to Barbon's sprites",
+          "code": "32HA-F5PR"
+        },
+        {
+          "name": "Max's sprites changes to Mr X's sprites",
+          "code": "6JHA-E57R"
+        },
+        {
+          "name": "Max's sprites changes to R Bear's sprites",
+          "code": "YJHA-FFZR"
+        },
+        {
+          "name": "Max's sprites changes to Shiva's sprites",
+          "code": "LTHA-FK7R"
+        },
+        {
+          "name": "Money Bag Worth 999999 Points",
+          "code": "XFFT-BXAT\nXFFT-BXAW"
+        },
+        {
+          "name": "Ninja Can't Throw You",
+          "code": "AC2A-CA7G"
+        },
+        {
+          "name": "No music",
+          "code": "BCNT-AAR0"
+        },
+        {
+          "name": "Player 1 starts with 4 continues",
+          "code": "AZ1A-AAAE"
+        },
+        {
+          "name": "Player 1 starts with 6 continues",
+          "code": "A71A-AAAE"
+        },
+        {
+          "name": "Player 1 starts with 7 lives",
+          "code": "V30A-BEB6"
+        },
+        {
+          "name": "Player 1 starts with 8 continues",
+          "code": "BF1A-AAAE"
+        },
+        {
+          "name": "Player 1 starts with 9 lives",
+          "code": "LB0A-BEB6"
+        },
+        {
+          "name": "Player 1 starts with no continues",
+          "code": "AF1A-AAAE"
+        },
+        {
+          "name": "Player 2 starts with 1 continue instead of 2",
+          "code": "AK1A-AAC4"
+        },
+        {
+          "name": "Player 2 starts with 4 continues",
+          "code": "AZ1A-AAC4"
+        },
+        {
+          "name": "Player 2 starts with 6 continues",
+          "code": "A71A-AAC4"
+        },
+        {
+          "name": "Player 2 starts with 7 lives",
+          "code": "V30A-BEGL\nV45A-BEAC"
+        },
+        {
+          "name": "Player 2 starts with 8 continues",
+          "code": "BF1A-AAC4"
+        },
+        {
+          "name": "Player 2 starts with 9 lives",
+          "code": "LB0A-BEGL\nLC5A-BEAC"
+        },
+        {
+          "name": "Player 2 starts with no continues",
+          "code": "AF1A-AAC4"
+        },
+        {
+          "name": "Raven Can't Grapple You",
+          "code": "ACMT-CA34"
+        },
+        {
+          "name": "Reduce Hitting Delay",
+          "code": "RFGT-A61R"
+        },
+        {
+          "name": "Roast chicken pick-up restores less energy",
+          "code": "JBFA-AAH8\nPKFA-ANH6\n5VFT-AA2C"
+        },
+        {
+          "name": "Roast chicken pick-up restores much less energy",
+          "code": "EBFA-AAH8\nPKFA-ANH6\n5VFT-AA2C"
+        },
+        {
+          "name": "Roast chicken pick-up worth nothing",
+          "code": "ABFA-AAH8\nPKFA-ANH6\n5VFT-AA2C"
+        },
+        {
+          "name": "Robot Can't Get Free From The Behind Grapple Attack",
+          "code": "R1WA-C6Z6"
+        },
+        {
+          "name": "Robot Can't Get Free From The Front Grapple Attack",
+          "code": "R1WA-C6XG"
+        },
+        {
+          "name": "Shiva Can't Get Free From The Behind Grapple Attack",
+          "code": "RYBA-E6Y8"
+        },
+        {
+          "name": "Shiva Can't Get Free From The Front Grapple Attack",
+          "code": "RYBA-E6WJ"
+        },
+        {
+          "name": "Shiva Can't Grapple You",
+          "code": "AD8A-CA2E"
+        },
+        {
+          "name": "Signal Can't Throw You",
+          "code": "ABYA-CA5Y"
+        },
+        {
+          "name": "Skate's Roller Press Deal Massive Damage",
+          "code": "ATYA-AT6R"
+        },
+        {
+          "name": "Skate's Single Punch Deal Massive Damage",
+          "code": "DNYA-AT3W"
+        },
+        {
+          "name": "Skate's Special #1 (press A) doesn't hurt him if it was successful.",
+          "code": "AL3A-AA9Y"
+        },
+        {
+          "name": "Skates Special #2 (press Forwards + A) doesn't hurt him.",
+          "code": "AL3T-AA86"
+        },
+        {
+          "name": "Start on stage 2 instead of 1",
+          "code": "AK9A-BA6C"
+        },
+        {
+          "name": "Start on stage 3",
+          "code": "AV9A-BA6C"
+        },
+        {
+          "name": "Start on stage 4",
+          "code": "A39A-BA6C"
+        },
+        {
+          "name": "Start on stage 5",
+          "code": "BB9A-BA6C"
+        },
+        {
+          "name": "Start on stage 6",
+          "code": "BK9A-BA6C"
+        },
+        {
+          "name": "Start on stage 7",
+          "code": "BV9A-BA6C"
+        },
+        {
+          "name": "Start on stage 8",
+          "code": "B39A-BA6C"
+        },
+        {
+          "name": "Storm Can't Grapple You",
+          "code": "ADET-CA5N"
+        },
+        {
+          "name": "Super High Jump. Works On All Characters.",
+          "code": "ADAT-BACE"
+        },
+        {
+          "name": "The First Sentence Is Located Directly Under \"Photo\" Prom SoR1",
+          "code": "RE7T-E6WN"
+        },
+        {
+          "name": "The Remake Of Daminmancejin's Code",
+          "code": "RZHT-A6ZW"
+        },
+        {
+          "name": "Throws,bodyslam give you a high score",
+          "code": "2XET-AAAW"
+        },
+        {
+          "name": "Zamza Can't Grapple You From The Front Or Behind",
+          "code": "AB7A-CA8R\nAB7T-CA2A"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Boss health bar size (normal)",
+          "code": "FFF191:000C"
+        },
+        {
+          "name": "Boss lives (4 stars)",
+          "code": "FFF183:0004"
+        },
+        {
+          "name": "Boss Unlimited Health",
+          "code": "FFF181:0068"
+        },
+        {
+          "name": "Infinite Use Of Weapon#1",
+          "code": "FFF773:00FF"
+        },
+        {
+          "name": "Infinite Use Of Weapon#2",
+          "code": "FFF7F3:00FF"
+        },
+        {
+          "name": "Infinite Use Of Weapon#3",
+          "code": "FFF873:00FF"
+        },
+        {
+          "name": "Infinite Use Of Weapon#4",
+          "code": "FFF8F3:00FF"
+        },
+        {
+          "name": "Infinite Use Of Weapon#5",
+          "code": "FFF973:00FF"
+        },
+        {
+          "name": "Infinite Use Of Weapon#6",
+          "code": "FFF9F3:00FF"
+        },
+        {
+          "name": "P2 normal health bar size",
+          "code": "FFF091:000C"
+        },
+        {
+          "name": "P2 Unlimited Health",
+          "code": "FFF081:0068"
+        },
+        {
+          "name": "Player 2 Unlimited Continues",
+          "code": "FFF0A5:000A"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Abadede Can't Get free From Grapple Attacks Using His Counter Attack",
+          "code": "RY2T-C6Z0"
+        },
+        {
+          "name": "Almost Untouchable",
+          "code": "NVJA-A3BA"
+        },
+        {
+          "name": "Enable Same Character In 2P Game",
+          "code": "9ACA-BAVY"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AL7T-AA6L"
+        },
+        {
+          "name": "Infinite lives (both players)",
+          "code": "AW7T-AA6L"
+        },
+        {
+          "name": "It makes loading of the game faster. Master code is necessary",
+          "code": "E2BT-AA3A"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Boss Invincible",
+          "code": "FFF151:0014"
+        },
+        {
+          "name": "Every Non Knockdown Hit Is A Multi Hit Killing Attack",
+          "code": "FFEF49:0001"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFEF81:0068"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFEF83:000A"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFFC3C:005F"
+        },
+        {
+          "name": "Instant Kills Punk #1/Boss",
+          "code": "FFF101:0006"
+        },
+        {
+          "name": "Invincible",
+          "code": "FFEF51:0029"
+        },
+        {
+          "name": "Invincible To All Attacks",
+          "code": "FFEF48:0001"
+        },
+        {
+          "name": "P1 99 Lives",
+          "code": "FFEF83:0099"
+        },
+        {
+          "name": "P1 normal health bar size",
+          "code": "FFEF91:000C"
+        },
+        {
+          "name": "P2 99 Lives",
+          "code": "FFF083:0099"
+        },
+        {
+          "name": "P2 Invincible",
+          "code": "FFF051:0014"
+        },
+        {
+          "name": "Player 1 score increases rapidly",
+          "code": "FFEF01:005B"
+        },
+        {
+          "name": "Player 1 Unlimited Continues",
+          "code": "FFEFA5:000A"
+        },
+        {
+          "name": "Punk#1/Boss Character Modifier",
+          "code": "FFF10D:0008"
+        },
+        {
+          "name": "Punk#2/ Character Modifier",
+          "code": "FFF20D:0008"
+        },
+        {
+          "name": "Punk#3/ Character Modifier",
+          "code": "FFF30D:0008"
+        },
+        {
+          "name": "Punk#4/ Character Modifier",
+          "code": "FFF40D:0008"
+        },
+        {
+          "name": "Punk#5/ Character Modifier",
+          "code": "FFF50D:0008"
+        },
+        {
+          "name": "Select Weapon P1 Master Code 2",
+          "code": "FFEF34:FFFF"
+        },
+        {
+          "name": "Start With 99 Lives",
+          "code": "FFFD07:0063"
+        },
+        {
+          "name": "Starts at Round",
+          "code": "FFFD0F:0000"
+        },
+        {
+          "name": "Unlock Extra Options",
+          "code": "FFA903:0001"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "42e3efdc"
+      ],
+      "game_genie": [
+        {
+          "name": "Axel's Sprites Changes To Blaze's Sprites",
+          "code": "KJHA-FPRT"
+        },
+        {
+          "name": "Axel's Sprites Changes To Max's Sprites",
+          "code": "GAHA-EKRT"
+        },
+        {
+          "name": "Axel's Sprites Changes To Skate's Sprites",
+          "code": "B2HA-F9RT"
+        },
+        {
+          "name": "Both Players Are Invincible Against The Flying Bodies Of Enemies",
+          "code": "AZJT-AAB6\nABJT-BD4A"
+        },
+        {
+          "name": "Game play boss music when saying GO",
+          "code": "BCNT-AAS0"
+        },
+        {
+          "name": "Invinciblile Against Partner's Grapple Attacks - Both Players",
+          "code": "AZKA-AAF0\nABKA-BD74"
+        },
+        {
+          "name": "Max's sprites changes to Jack's sprites",
+          "code": "PJHA-FVPR"
+        },
+        {
+          "name": "Max's sprites changes to Zamza's sprites",
+          "code": "82HA-E1ZR"
+        },
+        {
+          "name": "Player 1 starts with 1 continue instead of 2",
+          "code": "AK1A-AAAE"
+        },
+        {
+          "name": "Skate looks like Boss character master code",
+          "code": "D2HA-EAF2"
+        },
+        {
+          "name": "Skate Looks Like Shiva",
+          "code": "D2HA-EAF2\nLTHA-FK74"
+        },
+        {
+          "name": "Skate Walks Faster",
+          "code": "YDAA-AEHT"
+        },
+        {
+          "name": "Skate Walks Much Faster",
+          "code": "YDAA-AGHT"
+        },
+        {
+          "name": "Skate's sprites changes to Abadede's sprites",
+          "code": "6JHA-F3Z4"
+        },
+        {
+          "name": "Skate's sprites changes to Barbon's sprites",
+          "code": "32HA-F5P4"
+        },
+        {
+          "name": "Skate's sprites changes to Jack's sprites",
+          "code": "PJHA-FVP4"
+        },
+        {
+          "name": "Skate's sprites changes to R Bear's sprites",
+          "code": "YJHA-FFZ4"
+        },
+        {
+          "name": "Skate's sprites changes to Shiva's sprites",
+          "code": "LTHA-FK74"
+        },
+        {
+          "name": "Skate's sprites changes to Zamza's sprites",
+          "code": "82HA-E1Z4"
+        }
+      ]
+    }
+  ]
+}

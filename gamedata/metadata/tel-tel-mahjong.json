@@ -1,0 +1,92 @@
+{
+  "title": "Tel-Tel Mahjong",
+  "category": "Games",
+  "developer": "Sunsoft",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Mega Modem"
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.8229
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15033-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＴＥＬ・ＴＥＬまあじゃん"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-06-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "44817e92",
+          "md5": "5f79e30f35605c9bd513d8565c98d936",
+          "sha1": "8edaec4944c4b9d876601ee5f8921247a5ffe057",
+          "sha256": "a35fd3b211acba4065822ab0163e49fedd206e1168d0f8044b802cebec50e851",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tel-Tel Mahjong (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "遊びの域をはるかにこえた本格的四人打麻雀!!\n\nてごわい雀士たちが、キミを待ちかまえている。さあ、ウデをみがいて挑戦だ!!\n\n- ノーマル・段位戦・テレフォンと３種類の楽しみかた。\n- 初級・中級・上級各８人の個性的な省士たち!!\n- メガモデムを接続すれば、遠く離れた友人と通信対戦ができる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Full-fledged four-player mahjong that goes far beyond mere play!!\n\nTough mahjong players are waiting for you. Now, hone your skills and take the challenge!!\n\n- Three ways to play: normal, ranked matches and telephone.\n- 8 distinctive mahjong players each at beginner, intermediate and advanced levels!!\n- Connect the Mega Modem and you can play head-to-head against faraway friends."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,293 @@
+{
+  "title": "James Bond 007: The Duel",
+  "category": "Games",
+  "developer": "Domark",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        },
+        {
+          "score": 89
+        },
+        {
+          "score": 80
+        },
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.074
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-048156-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-48156"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Domark"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4e614548",
+          "md5": "d7937eee5a0fa4fabb035a2862bcd78d",
+          "sha1": "847de1168bf737ac7faa4f77eb0749738014ed87",
+          "sha256": "f7a4b61338058d771770a04c495fad9accf083a01bda94bc64271fcc69dfcd68",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "James Bond 007 - The Duel (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Become the World's Greatest Secret Agent in the Most Exciting and Deadly Assignment Ever!\n\nYou're no longer just watching James Bond on the big screen.\n\nYou are Bond - jumping into fast and furious action on your TV screen!\n\nA mad Professor plots to take over the world on a remote Caribbean island. He knows you - the famous 007 - are coming, and he's ready for you: hostages to serve as human shields; hundreds of merciless guards; and a cloning machine that can bring all your old arch enemies back to life!\n\nTo help you, Q has managed to plant special weapons all around the island.\n\nYour mission, James, is to rescue the hostages, survive increasingly tough levels against overwhelming odds and stop the crazy Professor.\n\nYou've got the license to kill - and to meet beautiful women.\n\nJust don't forget to save the world!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-088016-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-88016-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Domark"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "291a3e4b",
+          "md5": "b81db9e2ae0f50bfc484e03a2caac95c",
+          "sha1": "e880bfad98d0e6f9b73db63ea85fb0a103b0e1e7",
+          "sha256": "7e7ca106fc85dd50646d8b9113241deae6202ac8ddaaf3d037237245923b2f23",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "James Bond 007 - The Duel (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "James Bond 007 - A name to strike fear in anyone foolish enough to cross him. Now he's back, in a brand new adventure especially for Sega. Four frantic levels of fast and furious action await you! What are you waiting for?"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48073-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "００７・死闘"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "007 Shitou: The Duel"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-48073"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-05-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "aeb4b262",
+          "md5": "83bddf31e7571aefc6add5d00707df9e",
+          "sha1": "7e0de7011a60a1462dc48594f3caa956ff942281",
+          "sha256": "55b39ad2405c4060cc50072c500b877f30a58694ea5a26884f6f2cdd6b7de4bf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "007 Shitou - The Duel (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "映画よりおもしろい！\n\n最新メカ満載の超絶スパイアクション！\n\nファンならずとも見覚えのあるあのメカ、あの殺し屋、あのシーン…\n\nおなじみのテーマ曲にのって007最新作、遂に封切り!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "More fun than the movies!\n\nSuper spy action packed with the latest mecha!\n\nThat mecha, that assassin, that scene... familiar even if you're not a fan.\n\nTo the familiar theme song, the newest 007 finally premieres!!"
+        }
+      ]
+    }
+  ]
+}

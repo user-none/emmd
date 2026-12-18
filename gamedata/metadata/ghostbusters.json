@@ -1,0 +1,218 @@
+{
+  "title": "Ghostbusters",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.7068
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004030-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1007"
+        },
+        {
+          "region": "eu",
+          "number": "1007"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-08"
+        },
+        {
+          "region": "eu",
+          "date": "1990-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "792df93b",
+          "md5": "d73f3b9feac4734e9a391aa211a88159",
+          "sha1": "6fceffee406679c0c8221a8b6cfad447695e99fb",
+          "sha256": "ad18b994e0a38124ab3565709011803ab4acf1e23592bb58473dfb88b999a49f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ghostbusters (USA, Europe) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "If you thought the Ghostbusters went out of business after their last victory - you're wrong! The ghosts are back in town! Peter, Raymond and Egon are back on their feet and ready to save the world. But again ghostbusting requires a lot of money, a lot of equipment and of course, a lot of guts. Are you daring enough to guide the Ghostbusters throughout their mission? Are you determined enough to solve the dreaded mystery of the missing stone tablet?\n\nOnce you step into the world of fiends, there's no turning back! Ghosts, ghouls, goblins - you name it. They all await your arrival. So before you head out, don't forget to stock up on powerful weapons. It's the only way to take control!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00004030-01",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "build_date": "1990-05-01",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4fc33173",
+          "md5": "82a7ff0c2308b00e1919fb959a3e4b58",
+          "sha1": "fab458d2f0b88ca4cd77ca1968228d632419b9d5",
+          "sha256": "623640dcb26fe28c0a7201672990ce1c2d3c30dacc3e2b082dad701880a9905a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ghostbusters (USA, Europe) (En,Ja) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004030-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ゴーストバスターズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4030"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-06-30"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "00419da3",
+          "md5": "270637399377cfe1b926ec5f664471f0",
+          "sha1": "2a1589781fc4aca2c1ba97ec9ecf1acf563b7bfb",
+          "sha256": "db31f9607d502c2d6bdf03e720dc222c3715b4571048da1f93bd08a2ea27a5d2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ghostbusters (Japan) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ゴースト退治ならおまかせ。さあ出動だ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Leave the ghost busting to us. Now, let's roll out!"
+        }
+      ]
+    }
+  ]
+}

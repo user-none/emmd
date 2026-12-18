@@ -1,0 +1,138 @@
+{
+  "title": "T2: Terminator 2: Judgment Day",
+  "category": "Games",
+  "developer": "B.I.T.S.",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5.0
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 15
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 27
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 27
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08117600",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81176"
+        },
+        {
+          "region": "eu",
+          "number": "T-81176-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12"
+        },
+        {
+          "region": "eu",
+          "date": "1993-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2f75e896",
+          "md5": "32f931827159663d6bf27c12949b1875",
+          "sha1": "6144fbb941c1bf0df285f6d13906432c23af2ba6",
+          "sha256": "08ac0f65af6e8ef20e7371327f1fbfd5a2e7c359b65e45cd0a3ccc640ccef2ca",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "T2 - Terminator 2 - Judgment Day (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You are a T-800: living tissue over a metal endoskeleton. It is a T-1000: experimental polymimetic liquid-metal terminator (newer model). Your mission: save John Connor and prevent Judgment Day. Its mission: just the opposite. You're armed with a head-up display, sawed-off shotgun, military issue machine gun and blazing mini-gun. It is virtually indestructible, can \"morph\" into almost any shape and has never failed before.\n\nYou... you don't have a shot, do you? Hasta la vista, baby!!!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "title": "The Hybrid Front",
+  "category": "Games",
+  "developer": "Sega RPG Production",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.7772
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-5541-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ハイブリッド・フロント"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5541"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-07-22"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "a1f1cfe7",
+          "md5": "28a72c6a6840088c4a97670139cae085",
+          "sha1": "ed592c78ef60d91a6c5723d11cd553d3798524e1",
+          "sha256": "ae285c4ce2dab00b5b9e42731c9840da23901430f7182685fad1bdc63378985b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Hybrid Front, The (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "時は未来、地球は少しばかりエラいことになっていた\n\n21世紀以降の資源をめぐる長い戦争の結果、地球は荒れ果てていた。人類は、かつての国家に代わって現れた2つの巨大な組織機構のはざまで統治・管理されている。そうして出てきたのが、はみ出し者の一団\"運び屋\"…。需要と供給の原理のもと、物資を運んで地上を縦横無尽にかけめぐる! これはそんな\"運び屋\"たちの物語である。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The time is the future, and the Earth was in a bit of a mess\n\nAfter long wars over resources from the 21st century onward, the Earth had been laid waste. Humanity is governed and managed between two giant organizations that have replaced the nations of old. Then out came a band of outcasts, the \"Carriers\"... Following the principle of supply and demand, they carry goods and race freely across the land! This is the story of those \"Carriers\"."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00001022-00",
+      "id_use": "reused",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "04f02687",
+          "md5": "98115840ef962964278aca1f7c09426c",
+          "sha1": "b6e72b69a22869f966c52e7d58d146bc48b5eb84",
+          "sha256": "d70d1f112316c8d549cfba37d110af5e0533e60fab478010575dea2533c3c777",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Hybrid Front, The (Japan) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

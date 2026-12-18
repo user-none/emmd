@@ -1,0 +1,146 @@
+{
+  "title": "WWF Super WrestleMania",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        },
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08108600",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81086"
+        },
+        {
+          "region": "eu",
+          "number": "T-81086-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-11"
+        },
+        {
+          "region": "eu",
+          "date": "1992-11-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b929d6c5",
+          "md5": "fc412a1d0487cef78c5f9e0fe90faa2b",
+          "sha1": "a6df2e9887a3f33139e505b5ac739158b987069f",
+          "sha256": "2d9674730086434f8608819cd929a00bce6cc77213b53530b0f78d37362fc427",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "WWF Super WrestleMania (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Charge down to ringside!!! Never before have the WWF Superstars looked so real! They're bigger, mightier and tougher than ever before!\n\nWhether it's One-on-One, Tag Team, grueling 4-on-4 Survivor Series or the Ultimate Tournament Match, you're in command of special moves that give you the power to rock the ring!!!\n\nYou've got the skill and the bone-crushing moves...but do you have the guts to become the next WWF Champion?"
+        }
+      ]
+    }
+  ]
+}

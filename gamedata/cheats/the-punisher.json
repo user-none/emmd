@@ -1,0 +1,182 @@
+{
+  "master_codes": [
+    {
+      "code": "REBT-A6YT",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Nick Fury Starts With 9 Bombs",
+          "code": "BHST-CAHN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have Machine Gun (Nick Fury)",
+          "code": "FF9DA7:0003"
+        },
+        {
+          "name": "Infinite Continue Time",
+          "code": "FF8941:0009"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "695cd8b8"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time Bonus Shooting the Barrels",
+          "code": "AWZA-CA28\nAWZA-CA96\nAWZT-CA84\nAW0A-CA72"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AT0A-CA5L"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "AFZT-BA8W"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "AKMT-AA4R\nAL5A-AA2G"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "AL4T-AA98"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AK8T-CA9J\nAKGA-AA5Y\nAK8T-CA3G"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AV8T-CA9T\nAKGA-AA56\nAK8T-CA3R"
+        },
+        {
+          "name": "Infinite Health (Punisher)",
+          "code": "AB8T-CA9E"
+        },
+        {
+          "name": "Infinite Health (Punisher)",
+          "code": "AB8T-CA9N"
+        },
+        {
+          "name": "Infinite Health Super Kick",
+          "code": "AMSA-AA80"
+        },
+        {
+          "name": "Infinite Health Super Kick",
+          "code": "AMSA-AA8R"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AVDA-AA96"
+        },
+        {
+          "name": "Infinite Nombs",
+          "code": "AKMT-AA4G"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "ATET-AA94"
+        },
+        {
+          "name": "Infinite time.",
+          "code": "ATET-AA74"
+        },
+        {
+          "name": "Infinite Use Weapon",
+          "code": "AK0A-AA68\nAMET-AA6Y\nAMET-AA5E"
+        },
+        {
+          "name": "Infinite Use Weapon",
+          "code": "AK0A-AA7G\nAMET-AA66"
+        },
+        {
+          "name": "Player 1 starts with 9 lives",
+          "code": "BERT-AACW"
+        },
+        {
+          "name": "Start With 9 Bombs After Losing A Life",
+          "code": "BGPT-AACG"
+        },
+        {
+          "name": "The Punisher Starts With 9 Bombs",
+          "code": "BHST-CAHE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have Machine Gun (Punisher)",
+          "code": "FF9DA5:0003"
+        },
+        {
+          "name": "Infinite Blasts (Nick Fury)",
+          "code": "FF8937:0009"
+        },
+        {
+          "name": "Infinite Blasts (Punisher)",
+          "code": "FF8936:0009"
+        },
+        {
+          "name": "Infinite Health (Punisher)",
+          "code": "FFA0D8:0063"
+        },
+        {
+          "name": "Infinite Health (Punisher)",
+          "code": "FFA0D9:0063"
+        },
+        {
+          "name": "Infinite Lives (Punisher)",
+          "code": "FFA141:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF8781:003F"
+        },
+        {
+          "name": "Infinite Weapon Usage (Nick Fury)",
+          "code": "FF9E33:0010"
+        },
+        {
+          "name": "No Health Bosses",
+          "code": "FFA0DD:0000"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "729edd17"
+      ],
+      "game_genie": [
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RZ1T-A60E\nR01T-A6TC\nRZ3T-A6T6\nRZ5A-A6Z8\nRZ4A-A6VL\nR13A-A6ZT\nRZ4T-A6V0"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RZ1T-A6Z6\nR01A-A614\nRZ3T-A6TY\nRZ5A-A6Z0\nRZ4A-A6VC\nR13A-A6ZJ\nRZ4T-A6VR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health (Nick Fury)",
+          "code": "FFA0DB:0063"
+        },
+        {
+          "name": "Infinite Lives (Nick Fury)",
+          "code": "FFA143:0009"
+        },
+        {
+          "name": "No Health Most Enemies",
+          "code": "FFAD0F:0000\nFFA0E1:0000\nFFA0E2:0000\nFFA0E3:0000"
+        }
+      ]
+    }
+  ]
+}

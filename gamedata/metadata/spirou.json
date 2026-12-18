@@ -1,0 +1,119 @@
+{
+  "title": "Spirou",
+  "category": "Games",
+  "developer": "Infogrames",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 57
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-151026-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-151026-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Infogrames"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "6634b130",
+          "md5": "3f16601ded16840139d81068066bf504",
+          "sha1": "5f18db9c85df4eaf4647a0519c9dc966aee583fa",
+          "sha256": "329c4eab7d2dc782883aec4ec5a357ceb38b7e210083f06f3f18c7fa837fd3ba",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Spirou (Europe) (En,Fr,De,Es)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Just as he is about to present his inventions to a scientific research symposium in New York, Count Champignac is kidnapped by Cyanida. This evil robot has but one aim, to rule the world. There's not a moment to lose. Spirou will have to scour the streets, subways and skyscrapers of New York and fly to Palombia, a marshy jungle full of surprises... good and bad..."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-151026-00",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "51bc6c35",
+          "md5": "a3930cbe1db94ec22b808018899f8a22",
+          "sha1": "1b03b04a1d3ae75b51e487dced305c6a729b4fa6",
+          "sha256": "a11aeeadd29b32f152ba2e547018d5181d7d16a0127f34c94f07398ed4923b57",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Spirou (Europe) (En,Fr,De,Es) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "master_codes": [
+    {
+      "code": "RH2B-86T2",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Always have all spells, and infinite use of them",
+          "code": "9V9A-DCC6\n579A-CAC8\nB39A-C9MA"
+        },
+        {
+          "name": "Have infinite use of all spells, even if they're greyed out",
+          "code": "RG2T-A61W"
+        },
+        {
+          "name": "Infinite Ecto",
+          "code": "SD3A-AND6\nEM3A-A9NA"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AM2A-AA9W"
+        },
+        {
+          "name": "Infinite Plasma",
+          "code": "9V9A-DCL6\nKK9A-CAC8\nEV9A-C9MA"
+        },
+        {
+          "name": "Infinite Plasma In One Code",
+          "code": "AM1A-AA4J"
+        },
+        {
+          "name": "Spells (letters) stay longer before they disappear (5 seconds instead of 2 seconds)",
+          "code": "BECA-7732"
+        },
+        {
+          "name": "Start a new game with all 5 spells",
+          "code": "MF6A-AABT"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy Bar/Time",
+          "code": "FFAF25:0045"
+        }
+      ]
+    }
+  ]
+}

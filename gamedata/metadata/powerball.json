@@ -1,0 +1,194 @@
+{
+  "title": "Powerball",
+  "category": "Games",
+  "developer": "Namco",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.3102
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-14036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Namco Hometek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "7adf232f",
+          "md5": "76d1381bbf7e02b8607482ecd23a7dab",
+          "sha1": "217d64da0b09b88dfa3fd91b7fa081ec7a8666e0",
+          "sha256": "436bb06d0632eb4ffb143eb320d47b75d7c10d2ae62feeaec3abd4058f9bb2c0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Powerball (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Smash Into the Future\n\nPowerball - the smash international sport of the future. Rebel Players, who found other sports too tame, invented their own game. One that combined the best sport skills, like lightning speed from martial arts and soccer. And devastating brute force from football and pro wrestling.\n\nYou'll fight for ball control in a futuristic arena. Tackle your opponents and hammer them with spin kicks. Then pass your way to a goal. If you're tough enough, slam it in for a touchdown. But steer off a red-glowing powerball or it'll knock you out!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14043-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "レッスルボール"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Wrestleball"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14043"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Namco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-02-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "d563e07f",
+          "md5": "96ed17f1ecdb413c319d06ee58e3be8d",
+          "sha1": "bb6e6cd4f80ad69265b8c0d16b7581c629fd1770",
+          "sha256": "831abb445950455f768d7aa30baa8d17ae65f0ca6103acc5013f1e579123405e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wrestleball (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "2010年、フットボールが格闘技になった。\n\nサッカー、ラグビー、アメフト等のスポーツが合体！ 選手のくり出す「タックル」は「ドロップキック」や「クロスチョップ」、はたまた過激な空中殺法等々。ボールを奪い、相手陣地に殴り込め！ 前代未聞のネオスポーツゲームの登場だ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "In 2010, football became a combat sport.\n\nSoccer, rugby, American football and other sports combined! The \"tackles\" players unleash include \"drop kicks\", \"cross chops\", and even extreme aerial killer moves and more. Steal the ball and storm into the opponent's territory! An unprecedented neo-sports game is here!"
+        }
+      ]
+    }
+  ]
+}

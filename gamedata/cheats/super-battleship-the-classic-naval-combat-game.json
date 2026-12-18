@@ -1,0 +1,32 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enemies won't shoot at you or move during battle",
+          "code": "ABBT-NA9T"
+        },
+        {
+          "name": "Infinite main gun ammo",
+          "code": "AJ1T-NA62"
+        },
+        {
+          "name": "Infinite missiles",
+          "code": "AJ2T-NA3J"
+        },
+        {
+          "name": "Infinite torpedoes",
+          "code": "AJ5T-NA7N"
+        },
+        {
+          "name": "Light Cruisers start with twice as much ammo (24 shells and 4 missiles)",
+          "code": "AXNT-BTBR"
+        },
+        {
+          "name": "Sink ships with 1 hit",
+          "code": "RF1A-R6YY"
+        }
+      ]
+    }
+  ]
+}

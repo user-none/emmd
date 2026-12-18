@@ -1,0 +1,284 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-11036-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 health bar",
+          "code": "DA9T-AA2A"
+        },
+        {
+          "name": "10 health bars",
+          "code": "HA9T-AA2A"
+        },
+        {
+          "name": "Almost infinite shields",
+          "code": "AJ9T-AA60\nBBAT-AA86"
+        },
+        {
+          "name": "Always have Speed-Up",
+          "code": "RFAA-A6VW\nRFAA-A6ZT"
+        },
+        {
+          "name": "Automatically complete missions",
+          "code": "AB7A-AABL"
+        },
+        {
+          "name": "Buster laser has 800 energy",
+          "code": "ABRA-ATBG"
+        },
+        {
+          "name": "enemies are untouchable",
+          "code": "AAWA-AAK8"
+        },
+        {
+          "name": "Enemies don't shoot at you",
+          "code": "ARDT-AASA"
+        },
+        {
+          "name": "enemies have fast animation",
+          "code": "A8AA-AAAJ"
+        },
+        {
+          "name": "enemies have no animation",
+          "code": "A8AA-AAAE"
+        },
+        {
+          "name": "Enemies move 1 at a time",
+          "code": "AB7A-AAAC"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "AJ6T-AA62"
+        },
+        {
+          "name": "Infinite Item",
+          "code": "AVNT-AA80"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AA8T-AA1R"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AT8T-AA9N"
+        },
+        {
+          "name": "Infinite Shield",
+          "code": "AJ9T-AA60"
+        },
+        {
+          "name": "Invincibility against enemy shots",
+          "code": "L2WA-AA9A"
+        },
+        {
+          "name": "Invincibility against enemy shots (alt)",
+          "code": "D29T-AA6Y"
+        },
+        {
+          "name": "invincible",
+          "code": "AAWA-AA80"
+        },
+        {
+          "name": "Level skip",
+          "code": "CA9T-AA2A"
+        },
+        {
+          "name": "no background",
+          "code": "ATJA-AAWJ"
+        },
+        {
+          "name": "One health bar",
+          "code": "AA3A-AAYT"
+        },
+        {
+          "name": "one shot kill 1 row of enemies",
+          "code": "AAWA-AAXR"
+        },
+        {
+          "name": "Start at Final Round: Doriasta",
+          "code": "9T3A-BGMY\n963A-AAD2\nCE3A-AAD0"
+        },
+        {
+          "name": "Start at Round 10: Planet Mars",
+          "code": "9T3A-BGMY\n963A-AAD2\nBE3A-AAD0"
+        },
+        {
+          "name": "Start at Round 11: Planet Mercury",
+          "code": "9T3A-BGMY\n963A-AAD2\nBJ3A-AAD0"
+        },
+        {
+          "name": "Start at Round 12: Planet Aluga",
+          "code": "9T3A-BGMY\n963A-AAD2\nBN3A-AAD0"
+        },
+        {
+          "name": "Start at Round 13: Planet Laia",
+          "code": "9T3A-BGMY\n963A-AAD2\nBT3A-AAD0"
+        },
+        {
+          "name": "Start at Round 14: Planet Bailam",
+          "code": "9T3A-BGMY\n963A-AAD2\nBY3A-AAD0"
+        },
+        {
+          "name": "Start at Round 15: Planet Daruta",
+          "code": "9T3A-BGMY\n963A-AAD2\nB23A-AAD0"
+        },
+        {
+          "name": "Start at Round 16: Planet Lamusa",
+          "code": "9T3A-BGMY\n963A-AAD2\nB63A-AAD0"
+        },
+        {
+          "name": "Start at Round 17: Planet Ikuru",
+          "code": "9T3A-BGMY\n963A-AAD2\nCA3A-AAD0"
+        },
+        {
+          "name": "Start at Round 2: Milky Way",
+          "code": "9T3A-BGMY\n963A-AAD2\nAE3A-AAD0"
+        },
+        {
+          "name": "Start at Round 3: Merutas",
+          "code": "9T3A-BGMY\n963A-AAD2\nAJ3A-AAD0"
+        },
+        {
+          "name": "Start at Round 4: Planet Dufa",
+          "code": "9T3A-BGMY\n963A-AAD2\nAN3A-AAD0"
+        },
+        {
+          "name": "Start at Round 5: Moon",
+          "code": "9T3A-BGMY\n963A-AAD2\nAT3A-AAD0"
+        },
+        {
+          "name": "Start at Round 6: Planet Venus",
+          "code": "9T3A-BGMY\n963A-AAD2\nAY3A-AAD0"
+        },
+        {
+          "name": "Start at Round 7: Planet Solaia",
+          "code": "9T3A-BGMY\n963A-AAD2\nA23A-AAD0"
+        },
+        {
+          "name": "Start at Round 8: Planet Lisubi",
+          "code": "9T3A-BGMY\n963A-AAD2\nA63A-AAD0"
+        },
+        {
+          "name": "Start at Round 9: Planet Guraivas",
+          "code": "9T3A-BGMY\n963A-AAD2\nBA3A-AAD0"
+        },
+        {
+          "name": "Start with 1 shield instead of 5 after continue",
+          "code": "AE6T-AAF8"
+        },
+        {
+          "name": "Start with 1 shield on 1st credit",
+          "code": "AE3A-AAEW"
+        },
+        {
+          "name": "Start with 3 shields after continue",
+          "code": "AN6T-AAF8"
+        },
+        {
+          "name": "Start with 3 shields on 1st credit",
+          "code": "AN3A-AAEW"
+        },
+        {
+          "name": "Start with 7 shields after continue",
+          "code": "A66T-AAF8"
+        },
+        {
+          "name": "Start with 7 shields on 1st credit",
+          "code": "A63A-AAEW"
+        },
+        {
+          "name": "Start with 9 shields after continue",
+          "code": "BE6T-AAF8"
+        },
+        {
+          "name": "Start with 9 shields on 1st credit",
+          "code": "BE3A-AAEW"
+        },
+        {
+          "name": "Super crusher lasts 30 seconds",
+          "code": "GBRA-AABR"
+        },
+        {
+          "name": "Untouchable",
+          "code": "AAWT-AABR"
+        },
+        {
+          "name": "Use homing bombs 40 times",
+          "code": "JBRA-AABE"
+        },
+        {
+          "name": "Use hyper laser 9 times",
+          "code": "BFRA-AABC"
+        },
+        {
+          "name": "your ship is invisible",
+          "code": "AA9A-AAAT"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Item",
+          "code": "FF05F7:0009"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Credits (Continues)",
+          "code": "FF04CB:0009"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF05C3:0009"
+        },
+        {
+          "name": "Infinite Shields",
+          "code": "FF05C5:0009"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-11053-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Always have Speed-Up",
+          "code": "RFAA-A6VE\nRFAA-A6ZC"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "AJ6T-AA6L"
+        },
+        {
+          "name": "Infinite Item",
+          "code": "AVNT-AA8J"
+        },
+        {
+          "name": "Infinite P",
+          "code": "AT8T-AA88"
+        },
+        {
+          "name": "Infinite Shield",
+          "code": "AJ9T-AA6J"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYWT-A6VA"
+        },
+        {
+          "name": "Invincibility against enemy shots",
+          "code": "L2WA-AA8W"
+        },
+        {
+          "name": "Invincibility against enemy shots (alt)",
+          "code": "D29T-AA6G"
+        }
+      ]
+    }
+  ]
+}

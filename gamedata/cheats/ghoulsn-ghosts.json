@@ -1,0 +1,418 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "00004013-00"
+      ],
+      "code": "EABA-AA3Y"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "00004013-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Always play as old man",
+          "code": "ARCA-AAHT"
+        },
+        {
+          "name": "Arthur begins each life with the gold armor",
+          "code": "9VWA-BGKN\nAFWA-AABR"
+        },
+        {
+          "name": "Can shoot up to 4 fires at a time",
+          "code": "AXZT-AADW"
+        },
+        {
+          "name": "Can shoot up to 4 lances at a time",
+          "code": "A1WA-AAE8"
+        },
+        {
+          "name": "Can shoot up to 4 shields at a time",
+          "code": "AX5T-AAG2"
+        },
+        {
+          "name": "Can shoot up to 5 daggers at a time",
+          "code": "A1XT-AAAT"
+        },
+        {
+          "name": "Can swing the sword 4 times faster",
+          "code": "AX3A-AAAG"
+        },
+        {
+          "name": "Don't collect too many different weapons, because it seems like the game gets confused as to which weapon you have. Disables timer on the continue screen",
+          "code": "AKFT-AA96"
+        },
+        {
+          "name": "Each point worth 10",
+          "code": "9TZA-ABZY\nBJZA-AAF0"
+        },
+        {
+          "name": "Enables all cheats",
+          "code": "REEA-A618"
+        },
+        {
+          "name": "Enables the cheat for slow motion. During gameplay, press",
+          "code": "AEEA-AAH4"
+        },
+        {
+          "name": "Enables the stage select cheat",
+          "code": "AETT-AAEA"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "AK3A-AA3W"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AKET-AA3Y"
+        },
+        {
+          "name": "get hit to have charge power",
+          "code": "AWGA-AALW"
+        },
+        {
+          "name": "Golden armor makes you move and attack slow like an old man",
+          "code": "AYCA-AAEE"
+        },
+        {
+          "name": "Infinite Armor",
+          "code": "AWBA-AA5Y\nAADA-CAHT"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "A3WT-AA6G"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "J34T-AA3Y"
+        },
+        {
+          "name": "Infinite time on continue screen",
+          "code": "AKGA-AA3C"
+        },
+        {
+          "name": "Instant charge on magic armor/weapon",
+          "code": "AF3T-AAFY"
+        },
+        {
+          "name": "Invincible against giant hands",
+          "code": "KJ9A-GA26"
+        },
+        {
+          "name": "Invincible against most things",
+          "code": "AAJA-CA38"
+        },
+        {
+          "name": "Invincible against spiked balls",
+          "code": "CMMA-GA4N"
+        },
+        {
+          "name": "jump farther with out magic armor",
+          "code": "ACJT-ATF2"
+        },
+        {
+          "name": "Jump higher with magic armor",
+          "code": "ACJT-ATGC"
+        },
+        {
+          "name": "Jump higher without magic armor",
+          "code": "ACJT-ATF4"
+        },
+        {
+          "name": "Longer slow motion",
+          "code": "AJCA-AADY"
+        },
+        {
+          "name": "Move backwards",
+          "code": "AAWA-CACA"
+        },
+        {
+          "name": "No music on gameplay",
+          "code": "AAEA-AA5G"
+        },
+        {
+          "name": "Only takes one hit to open chests",
+          "code": "JCLT-CAC6"
+        },
+        {
+          "name": "Open a chest and lots of items start appearing",
+          "code": "RGLT-C6WW"
+        },
+        {
+          "name": "Pause and hold the B button to play in slow motion enables Debug info during gameplay",
+          "code": "AEZT-AAEE"
+        },
+        {
+          "name": "Play as the duck",
+          "code": "AWCA-BA9R\nRGCA-A61T"
+        },
+        {
+          "name": "Play as the old man",
+          "code": "ACCA-BA9R\nRGCA-A61T"
+        },
+        {
+          "name": "Play in your golden armor",
+          "code": "ARCA-BA9R\nRGCA-A61T"
+        },
+        {
+          "name": "Play in your underwear",
+          "code": "AGCA-BA9R\nRGCA-A61T"
+        },
+        {
+          "name": "Start in Baron Rankle's tower",
+          "code": "9TEA-BCKL\nTTEA-B93R\nAAEA-AEBN"
+        },
+        {
+          "name": "Start in crystal forest",
+          "code": "9TEA-BCKL\nTTEA-B93R\nAAEA-AGBN"
+        },
+        {
+          "name": "Start in horrible faced mountains",
+          "code": "9TEA-BCKL\nTTEA-B93R\nAEEA-AEBN"
+        },
+        {
+          "name": "Start in town of fire",
+          "code": "9TEA-BCKL\nTTEA-B93R\nAEEA-ACBN"
+        },
+        {
+          "name": "Start in windmall village",
+          "code": "9TEA-BCKL\nTTEA-B93R\nAAEA-ACBN"
+        },
+        {
+          "name": "Start new game and continues with 8 lives",
+          "code": "BAYT-AAAG"
+        },
+        {
+          "name": "Start on base of morningstar ladder",
+          "code": "9TEA-BCKL\nTTEA-B93R\nAEEA-AJBN"
+        },
+        {
+          "name": "Start on dragons and demons",
+          "code": "9TEA-BCKL\nTTEA-B93R\nAAEA-AJBN"
+        },
+        {
+          "name": "Start on floating island",
+          "code": "9TEA-BCKL\nTTEA-B93R\nAEEA-AABN"
+        },
+        {
+          "name": "Start on ice slides and giant hands",
+          "code": "9TEA-BCKL\nTTEA-B93R\nAEEA-AGBN"
+        },
+        {
+          "name": "Start on Prince of Darkness",
+          "code": "9TEA-BCKL\nTTEA-B93R\nAAEA-ALBN"
+        },
+        {
+          "name": "sword or knifes go upwards then you throw them",
+          "code": "ABAA-CADJ"
+        },
+        {
+          "name": "the reapers are untouchable",
+          "code": "ABPA-CA1C"
+        },
+        {
+          "name": "Untouchable",
+          "code": "AAJA-CACG"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RYDA-C60G"
+        },
+        {
+          "name": "Use your super powers instantly on the 2nd attack or power supers done twice when charged",
+          "code": "AB4A-AAMY\nAF3T-AAFY"
+        },
+        {
+          "name": "With the gold armor and shield weapon the magic lasts alot",
+          "code": "AL8A-AA36"
+        },
+        {
+          "name": "you can't throw weapons",
+          "code": "ABAA-CAVY"
+        },
+        {
+          "name": "your weapon can't hit enemies or chest box",
+          "code": "ABAA-CAWR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Magician almost never appears from treasure chests",
+          "code": "FFEC6F:0001"
+        },
+        {
+          "name": "Move and Throw Weapons like the old man",
+          "code": "FFB211:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "00004013-00",
+        "00004013-01"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time (Console Only)",
+          "code": "FFB049:0030"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "00004013-01"
+      ],
+      "action_replay": [
+        {
+          "name": "Armor P1 - Boxers",
+          "code": "FFB212:01"
+        },
+        {
+          "name": "Armor P1 - Duck",
+          "code": "FFB212:04"
+        },
+        {
+          "name": "Armor P1 - Gold Armor",
+          "code": "FFB212:03"
+        },
+        {
+          "name": "Armor P1 - Steel Armor",
+          "code": "FFB212:02"
+        },
+        {
+          "name": "Armor P2 - Boxers",
+          "code": "FFB272:01"
+        },
+        {
+          "name": "Armor P2 - Duck",
+          "code": "FFB272:04"
+        },
+        {
+          "name": "Armor P2 - Gold Armor",
+          "code": "FFB272:03"
+        },
+        {
+          "name": "Armor P2 - Steel Armor",
+          "code": "FFB272:02"
+        },
+        {
+          "name": "Infinite Lives (Player 1)",
+          "code": "FFB213:0003"
+        },
+        {
+          "name": "Infinite Time (Player 1&2)",
+          "code": "FFB049:0059"
+        },
+        {
+          "name": "Invincibility after 1st hit (Player 1&2)",
+          "code": "FFB319:00FF"
+        },
+        {
+          "name": "Stage Select - Final Stage",
+          "code": "FFB22E:05"
+        },
+        {
+          "name": "Stage Select - Stage 1",
+          "code": "FFB22E:00"
+        },
+        {
+          "name": "Stage Select - Stage 2",
+          "code": "FFB22E:01"
+        },
+        {
+          "name": "Stage Select - Stage 3",
+          "code": "FFB22E:02"
+        },
+        {
+          "name": "Stage Select - Stage 4",
+          "code": "FFB22E:03"
+        },
+        {
+          "name": "Stage Select - Stage 5",
+          "code": "FFB22E:04"
+        },
+        {
+          "name": "Switch F/X On To Levitate Jump (Player 1)",
+          "code": "FFB217:0060"
+        },
+        {
+          "name": "Weapon P1 - Axe",
+          "code": "FFB22C:04"
+        },
+        {
+          "name": "Weapon P1 - Dagger",
+          "code": "FFB22C:01"
+        },
+        {
+          "name": "Weapon P1 - Discus",
+          "code": "FFB22C:05"
+        },
+        {
+          "name": "Weapon P1 - Lance",
+          "code": "FFB22C:00"
+        },
+        {
+          "name": "Weapon P1 - Psycho Cannon",
+          "code": "FFB22C:06"
+        },
+        {
+          "name": "Weapon P1 - Sword",
+          "code": "FFB22C:03"
+        },
+        {
+          "name": "Weapon P1 - Torch",
+          "code": "FFB22C:02"
+        },
+        {
+          "name": "Weapon P2 - Axe",
+          "code": "FFB28C:04"
+        },
+        {
+          "name": "Weapon P2 - Dagger",
+          "code": "FFB28C:01"
+        },
+        {
+          "name": "Weapon P2 - Discus",
+          "code": "FFB28C:05"
+        },
+        {
+          "name": "Weapon P2 - Lance",
+          "code": "FFB28C:00"
+        },
+        {
+          "name": "Weapon P2 - Psycho Cannon",
+          "code": "FFB28C:06"
+        },
+        {
+          "name": "Weapon P2 - Sword",
+          "code": "FFB28C:03"
+        },
+        {
+          "name": "Weapon P2 - Torch",
+          "code": "FFB28C:02"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "00004013-01"
+      ],
+      "crc32": [
+        "d31bd910"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives (Player 2)",
+          "code": "FFB273:0003"
+        },
+        {
+          "name": "Switch F/X On To Levitate Jump (Player 2)",
+          "code": "FFB277:0060"
+        }
+      ]
+    }
+  ]
+}

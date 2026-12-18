@@ -1,0 +1,154 @@
+{
+  "title": "Pinocchio",
+  "category": "Games",
+  "developer": "Virgin Interactive Entertainment",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 2
+        },
+        {
+          "category": "FunFactor",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-239026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-239026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "THQ"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "cd4128d8",
+          "md5": "bace0d15220dcfc8b8a3efb6668e45ba",
+          "sha1": "ad6098fe3642489d0281b1f168319a753e8bd02a",
+          "sha256": "b2300c473bdd5b9df0cd9d5c7016cae5e15084396156bf34dd2294a3e0fca344",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pinocchio (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Help Pinocchio Become a Real Boy!\n\nCreated by Gepetto, the puppet-maker, Pinocchio has been brought to life by the magic of the Blue Fairy. Now, join Pinocchio and his friend Jiminy Cricket as they embark on a terrific adventure. Help Pinocchio earn the badges of Truth, Bravery, and Unselfishness, and his wish to become a real boy will finally come true.\n\n- Maneuver a rickety roller coaster over dangerous tracks on Pleasure Island\n- Jump from balloon to balloon in order to escape Lampwick and his friends\n- Rescue Gepetto from the belly of Monstro the Whale\n- Brave rough seas in order to bring your friends home to safety"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-239026-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK1196-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "28014bdc",
+          "md5": "99fa6ab3d399e4cff74bb6ff79727efe",
+          "sha1": "7b6c9fdd201341f5319be85b5042870a84e82ae0",
+          "sha256": "030531d52218d5e19f7b0b1a5f29da345d75c47ccf0f25c7362a7bfe12f40142",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pinocchio (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "title": "Predator 2",
+  "category": "Games",
+  "developer": "Grey Team",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        },
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 36
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08107600",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81076"
+        },
+        {
+          "region": "eu",
+          "number": "T-81076-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Arena Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Arena Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992"
+        },
+        {
+          "region": "eu",
+          "date": "1992-10-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "bdba113e",
+          "md5": "6413bc568d7750b308fe06a3c85e6ec8",
+          "sha1": "0d482bae2922c81c8bc7500a62c396b038978114",
+          "sha256": "3f9afe8e342cdce30f1cfd75de9ce99c1a5a15ddd5e9b2f01e7734d4141e8c1a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Predator 2 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Silent. Invisible. Invincible.\n\nThe Predator is in town with a few days to kill!!!\n\nIt comes from a distant world...Invisible, it's armed with powerful weapons unlike anything we know. It mercilessly stalks humans...for sport.\n\nAs Lt. Harrigan, it's up to you to rescue innocent people from the clutches of the evil drug gangs - before they become trophies of the Predator. Search the streets, rooftops and subways until you confront it.\n\nThe Predator is on the hunt... find him before he finds you!"
+        }
+      ]
+    }
+  ]
+}

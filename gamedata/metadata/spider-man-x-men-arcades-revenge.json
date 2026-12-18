@@ -1,0 +1,189 @@
+{
+  "title": "Spider-Man: X-Men: Arcade's Revenge",
+  "category": "Games",
+  "developer": "Software Creations",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 46
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 57
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08113600",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81136"
+        },
+        {
+          "region": "eu",
+          "number": "T-81136-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993"
+        },
+        {
+          "region": "eu",
+          "date": "1993-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4a4414ea",
+          "md5": "16205f67804ec434085121f3c4a81bf5",
+          "sha1": "978dabcc7d098edebc9d3f2fef04f27fd6aeab19",
+          "sha256": "17af8a58e549a990a282289e5bad1375b8d64ff01d696348fe6d26007b80ca2d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Spider-Man - X-Men - Arcade's Revenge (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Stop Wasting Time Reading This Box!!!\n\nSpider-Man and his mutant pals need your help to escape from Arcade's diabolical amusement park - battling killer clowns, hungry piranhas, lethal doom balls and deadly robot replicas of super-villains like Carnage and Juggernaut! Will Spidey's webs, Wolverine's claws, Gambit's energy cards, Storm's lightning bolts and Cyclops' optic blasts mean game over for Arcade?"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev 1",
+      "id": "T-08113600",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-81136-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e7014092",
+          "md5": "144f9919f0e7372debe5e0c9b8bad3e9",
+          "sha1": "489213947c14b164b3b11b2307d3236eab956fe5",
+          "sha256": "f9db002b2620e735f7305825540ae52fdf2de9881db0eab97a6d19999349308b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Spider-Man - X-Men - Arcade's Revenge (Europe) (Rev 1)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

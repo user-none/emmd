@@ -1,0 +1,130 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite credits",
+          "code": "ALCA-AA8W"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9TGA-BCFN\nNNGA-AAFR\nJEGA-BBFT"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "9V4A-BCHY\nBF4A-AAH0\nKP4A-BBH2"
+        },
+        {
+          "name": "Infinite players for both sides",
+          "code": "ALCA-AA5T"
+        },
+        {
+          "name": "Infinite time",
+          "code": "AB2A-BE88"
+        },
+        {
+          "name": "Start on Stage 2",
+          "code": "P2TA-BE1J"
+        },
+        {
+          "name": "Start on Stage 3",
+          "code": "P2TA-BJ1J"
+        },
+        {
+          "name": "Start on Stage 4",
+          "code": "P2TA-BN1J"
+        },
+        {
+          "name": "Start on Stage 5",
+          "code": "P2TA-BT1J"
+        },
+        {
+          "name": "Start on Stage 6",
+          "code": "P2TA-BY1J"
+        },
+        {
+          "name": "Start on Stage 7",
+          "code": "P2TA-B21J"
+        },
+        {
+          "name": "Start on Stage 8",
+          "code": "P2TA-B61J"
+        },
+        {
+          "name": "Start on Stage 9",
+          "code": "P2TA-BA1J"
+        },
+        {
+          "name": "Start with 0 credits",
+          "code": "ATZA-AAE4"
+        },
+        {
+          "name": "Start with 5 credits",
+          "code": "ATZA-ALE4"
+        },
+        {
+          "name": "Start with 6 players",
+          "code": "AY4T-BA2A"
+        },
+        {
+          "name": "Start with 7 credits",
+          "code": "ATZA-ARE4"
+        },
+        {
+          "name": "Start with 7 players",
+          "code": "A24T-BA2A"
+        },
+        {
+          "name": "Start with 8 players",
+          "code": "A64T-BA2A"
+        },
+        {
+          "name": "Start with 9 credits",
+          "code": "ATZA-AWE4"
+        },
+        {
+          "name": "Time goes by 2x as fast",
+          "code": "AK2A-BE88"
+        },
+        {
+          "name": "Time goes by 4x as fast",
+          "code": "AV2A-BE88"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enemy 1 Has No Health",
+          "code": "FF9241:0000"
+        },
+        {
+          "name": "Enemy 2 Has No Health",
+          "code": "FF9341:0000"
+        },
+        {
+          "name": "Enemy 2's Name is always displayed",
+          "code": "FF9311:0000"
+        },
+        {
+          "name": "Infinite Bonus Points P1",
+          "code": "FFF411:0009"
+        },
+        {
+          "name": "Infinite Credits (Continues) P1",
+          "code": "FF9049:0009"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FF9041:0063"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF904B:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFF123:0089"
+        }
+      ]
+    }
+  ]
+}

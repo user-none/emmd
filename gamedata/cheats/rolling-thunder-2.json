@@ -1,0 +1,567 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1140-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AKTT-AA54"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AMJA-AA62\nAMFT-AA8L\nAMJT-AA4C\nAJTA-CA82"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AMWT-AA5C"
+        },
+        {
+          "name": "Infinite Primary Weapon And Secondary Weapon",
+          "code": "RHYT-A61N\nRHZA-A6Z0"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R1JT-A61R\nR1JA-A6WT\nR1FT-A6Z4\nR1JT-A6VN\nR1HA-A6Y0\nRYTA-C6ZT"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-14066-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Almost invincible (both players)",
+          "code": "FDJA-AEZ6"
+        },
+        {
+          "name": "Bullets that hit stay & still kill enemies",
+          "code": "SHDA-ALAG"
+        },
+        {
+          "name": "Can't stay in a room for very long without exiting",
+          "code": "RDRT-AGEL"
+        },
+        {
+          "name": "Grenades can't be thrown by enemies",
+          "code": "SDGA-APCR"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "BXCT-AA48\nRHEA-A6XG\nRHEA-A6YC"
+        },
+        {
+          "name": "Infinite Ammo",
+          "code": "RHYT-A610"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AMJA-AA7C"
+        },
+        {
+          "name": "Infinite Energy Extra",
+          "code": "AMFT-AA80\nAMJT-AA4R\nAJTA-CA9C"
+        },
+        {
+          "name": "Infinite flame thrower and shot cluster shots (both players)",
+          "code": "ADZA-BE70"
+        },
+        {
+          "name": "Infinite Lives (Both players)",
+          "code": "AMWT-AA5N"
+        },
+        {
+          "name": "Infinite pistol and machine gun shots (both players)",
+          "code": "ADYT-BE9N"
+        },
+        {
+          "name": "Infinite Primary Weapon And Secondary",
+          "code": "RHYT-A61N\nRHZA-A60A"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AKTT-AA6E"
+        },
+        {
+          "name": "Infinite time",
+          "code": "BFTT-AF56"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R1JT-A61R\nR1JA-A6XE\nR1FT-A6ZC\nR1JT-A6TG\nR1HA-A6ZG\nRYTA-C6Z4"
+        },
+        {
+          "name": "Invincible (Disable Hit Detection)",
+          "code": "MDJT-AA82"
+        },
+        {
+          "name": "Jump higher",
+          "code": "ADPA-AEVY"
+        },
+        {
+          "name": "Jump much higher",
+          "code": "ADPA-BAKY"
+        },
+        {
+          "name": "Make flame thrower special weapon in round 5, instead of shot cluster",
+          "code": "AXST-ANAE"
+        },
+        {
+          "name": "Make shot cluster special weapon in all rounds instead of only in round 5",
+          "code": "SXSA-B4SY\nA5SA-ANH0"
+        },
+        {
+          "name": "No enemies; stage scenery is set up differently (not visibly)",
+          "code": "CBRA-AYKA"
+        },
+        {
+          "name": "Only able to only shoot 1 bullet / flame at a time",
+          "code": "RDCA-AFHE"
+        },
+        {
+          "name": "Shoot thru obstacles (crates, etc)",
+          "code": "1MCT-AA6A"
+        },
+        {
+          "name": "Start at round 2",
+          "code": "SA7T-BEZA"
+        },
+        {
+          "name": "Start at round 3",
+          "code": "SA7T-BJZA"
+        },
+        {
+          "name": "Start at round 4",
+          "code": "SA7T-BNZA"
+        },
+        {
+          "name": "Start at round 5",
+          "code": "SA7T-BTZA"
+        },
+        {
+          "name": "Start at round 6",
+          "code": "SA7T-BYZA"
+        },
+        {
+          "name": "Start at round 7",
+          "code": "SA7T-B2ZA"
+        },
+        {
+          "name": "Start at round 8",
+          "code": "SA7T-B6ZA"
+        },
+        {
+          "name": "Start at round 9",
+          "code": "SA7T-BAZA"
+        },
+        {
+          "name": "Start floating upwards when you duck or jump",
+          "code": "FDRA-ACNT"
+        },
+        {
+          "name": "Start with 1 hit point (player 1)",
+          "code": "ABMA-AAHN"
+        },
+        {
+          "name": "Start with 1 hit point (player 2)",
+          "code": "ABMT-AAAR"
+        },
+        {
+          "name": "Start with 1 life (player 2)",
+          "code": "ABCA-BE7Y"
+        },
+        {
+          "name": "Start with 1 life instead of 3 (player 1)",
+          "code": "ABCA-AAF8"
+        },
+        {
+          "name": "Start with 10 flame thrower shots (player 1)",
+          "code": "CBLA-AAF2"
+        },
+        {
+          "name": "Start with 10 flame thrower shots (player 2)",
+          "code": "CBLA-AAF8"
+        },
+        {
+          "name": "Start with 10 machine gun shots (player 1)",
+          "code": "CBLA-AAFL"
+        },
+        {
+          "name": "Start with 10 machine gun shots (player 2)",
+          "code": "CBLA-AAFW"
+        },
+        {
+          "name": "Start with 10 pistol shots (player 1)",
+          "code": "CBLA-AAFJ"
+        },
+        {
+          "name": "Start with 10 pistol shots (player 2)",
+          "code": "CBLA-AAFT"
+        },
+        {
+          "name": "Start with 100 flame thrower shots (player 1)",
+          "code": "ABLA-ACF2"
+        },
+        {
+          "name": "Start with 100 flame thrower shots (player 2)",
+          "code": "ABLA-ACF8"
+        },
+        {
+          "name": "Start with 100 machine gun shots (player 1)",
+          "code": "ABLA-ACFL"
+        },
+        {
+          "name": "Start with 100 machine gun shots (player 2)",
+          "code": "ABLA-ACFW"
+        },
+        {
+          "name": "Start with 100 pistol shots (player 1)",
+          "code": "ABLA-ACFJ"
+        },
+        {
+          "name": "Start with 100 pistol shots (player 2)",
+          "code": "ABLA-ACFT"
+        },
+        {
+          "name": "Start with 15 hit points (player 1)",
+          "code": "B3MA-AAHN"
+        },
+        {
+          "name": "Start with 15 hit points (player 2)",
+          "code": "B3MT-AAAR"
+        },
+        {
+          "name": "Start with 15 lives (player 1)",
+          "code": "B3CA-AAF8"
+        },
+        {
+          "name": "Start with 15 lives (player 2)",
+          "code": "B3CA-BE7Y"
+        },
+        {
+          "name": "Start with 2 lives (player 1)",
+          "code": "AFCA-AAF8"
+        },
+        {
+          "name": "Start with 2 lives (player 2)",
+          "code": "AFCA-BE7Y"
+        },
+        {
+          "name": "Start with 20 flame thrower shots (player 1)",
+          "code": "EBLA-AAF2"
+        },
+        {
+          "name": "Start with 20 flame thrower shots (player 2)",
+          "code": "EBLA-AAF8"
+        },
+        {
+          "name": "Start with 20 machine gun shots (player 1)",
+          "code": "EBLA-AAFL"
+        },
+        {
+          "name": "Start with 20 machine gun shots (player 2)",
+          "code": "EBLA-AAFW"
+        },
+        {
+          "name": "Start with 20 pistol shots (player 1)",
+          "code": "EBLA-AAFJ"
+        },
+        {
+          "name": "Start with 20 pistol shots (player 2)",
+          "code": "EBLA-AAFT"
+        },
+        {
+          "name": "Start with 3 hit points (player 1)",
+          "code": "AKMA-AAHN"
+        },
+        {
+          "name": "Start with 3 hit points (player 2)",
+          "code": "AKMT-AAAR"
+        },
+        {
+          "name": "Start with 30 flame thrower shots (player 1)",
+          "code": "GBLA-AAF2"
+        },
+        {
+          "name": "Start with 30 flame thrower shots (player 2)",
+          "code": "GBLA-AAF8"
+        },
+        {
+          "name": "Start with 30 machine gun shots (player 1)",
+          "code": "GBLA-AAFL"
+        },
+        {
+          "name": "Start with 30 machine gun shots (player 2)",
+          "code": "GBLA-AAFW"
+        },
+        {
+          "name": "Start with 30 pistol shots (player 1)",
+          "code": "GBLA-AAFJ"
+        },
+        {
+          "name": "Start with 30 pistol shots (player 2)",
+          "code": "GBLA-AAFT"
+        },
+        {
+          "name": "Start with 40 flame thrower shots (player 1)",
+          "code": "JBLA-AAF2"
+        },
+        {
+          "name": "Start with 40 flame thrower shots (player 2)",
+          "code": "JBLA-AAF8"
+        },
+        {
+          "name": "Start with 40 machine gun shots (player 1)",
+          "code": "JBLA-AAFL"
+        },
+        {
+          "name": "Start with 40 machine gun shots (player 2)",
+          "code": "JBLA-AAFW"
+        },
+        {
+          "name": "Start with 5 hit points (player 1)",
+          "code": "AVMA-AAHN"
+        },
+        {
+          "name": "Start with 5 hit points (player 2)",
+          "code": "AVMT-AAAR"
+        },
+        {
+          "name": "Start with 5 lives (player 1)",
+          "code": "AVCA-AAF8"
+        },
+        {
+          "name": "Start with 5 lives (player 2)",
+          "code": "AVCA-BE7Y"
+        },
+        {
+          "name": "Start with 50 lives (player 1)",
+          "code": "GFCA-AAF8"
+        },
+        {
+          "name": "Start with 50 lives (player 2)",
+          "code": "GFCA-BE7Y"
+        },
+        {
+          "name": "Start with 60 flame thrower shots (player 1)",
+          "code": "NBLA-AAF2"
+        },
+        {
+          "name": "Start with 60 flame thrower shots (player 2)",
+          "code": "NBLA-AAF8"
+        },
+        {
+          "name": "Start with 60 machine gun shots (player 1)",
+          "code": "NBLA-AAFL"
+        },
+        {
+          "name": "Start with 60 machine gun shots (player 2)",
+          "code": "NBLA-AAFW"
+        },
+        {
+          "name": "Start with 60 pistol shots (player 1)",
+          "code": "NBLA-AAFJ"
+        },
+        {
+          "name": "Start with 60 pistol shots (player 2)",
+          "code": "NBLA-AAFT"
+        },
+        {
+          "name": "Start with 7 hit points (player 1)",
+          "code": "A3MA-AAHN"
+        },
+        {
+          "name": "Start with 7 hit points (player 2)",
+          "code": "A3MT-AAAR"
+        },
+        {
+          "name": "Start with 7 lives (player 1)",
+          "code": "A3CA-AAF8"
+        },
+        {
+          "name": "Start with 7 lives (player 2)",
+          "code": "A3CA-BE7Y"
+        },
+        {
+          "name": "Start with 80 flame thrower shots (player 1)",
+          "code": "TBLA-AAF2"
+        },
+        {
+          "name": "Start with 80 flame thrower shots (player 2)",
+          "code": "TBLA-AAF8"
+        },
+        {
+          "name": "Start with 80 machine gun shots (player 1)",
+          "code": "TBLA-AAFL"
+        },
+        {
+          "name": "Start with 80 machine gun shots (player 2)",
+          "code": "TBLA-AAFW"
+        },
+        {
+          "name": "Start with 80 pistol shots (player 1)",
+          "code": "TBLA-AAFJ"
+        },
+        {
+          "name": "Start with 80 pistol shots (player 2)",
+          "code": "TBLA-AAFT"
+        },
+        {
+          "name": "Start with 9 hit points (player 1)",
+          "code": "BBMA-AAHN"
+        },
+        {
+          "name": "Start with 9 hit points (player 2)",
+          "code": "BBMT-AAAR"
+        },
+        {
+          "name": "Start with 9 lives (player 1)",
+          "code": "BBCA-AAF8"
+        },
+        {
+          "name": "Start with 9 lives (player 2)",
+          "code": "BBCA-BE7Y"
+        },
+        {
+          "name": "Start with 999 flame thrower shots (player 1)",
+          "code": "XFLA-AWF2"
+        },
+        {
+          "name": "Start with 999 flame thrower shots (player 2)",
+          "code": "XFLA-AWF8"
+        },
+        {
+          "name": "Start with 999 machine gun shots (player 1)",
+          "code": "XFLA-AWFL"
+        },
+        {
+          "name": "Start with 999 machine gun shots instead of 0 (player 2)",
+          "code": "XFLA-AWFW"
+        },
+        {
+          "name": "Start with 999 pistol shots (player 1)",
+          "code": "XFLA-AWFJ"
+        },
+        {
+          "name": "Start with 999 pistol shots (player 2)",
+          "code": "XFLA-AWFT"
+        },
+        {
+          "name": "Timer runs at 1/10 normal speed",
+          "code": "PZTT-AADT"
+        },
+        {
+          "name": "Timer runs at 1/2 normal speed",
+          "code": "EKTT-AEDT"
+        },
+        {
+          "name": "Timer runs at 1/3 normal speed",
+          "code": "PVTT-ACDT"
+        },
+        {
+          "name": "Timer runs at 1/4 normal speed",
+          "code": "CFTT-ACDT"
+        },
+        {
+          "name": "Timer runs at 1/8 normal speed",
+          "code": "VBTT-AADT"
+        },
+        {
+          "name": "Timer runs at 10x normal speed",
+          "code": "ZBTT-AYMT"
+        },
+        {
+          "name": "Timer runs at 2x normal speed",
+          "code": "VBTT-ATDT"
+        },
+        {
+          "name": "Timer runs at 3x normal speed",
+          "code": "3VTT-A2DT"
+        },
+        {
+          "name": "Timer runs at 4x normal speed",
+          "code": "CBTT-BCDT"
+        },
+        {
+          "name": "Timer runs at 8x normal speed",
+          "code": "EBTT-AEMT"
+        },
+        {
+          "name": "Walk off any ledge without falling (Walk on air)",
+          "code": "AMMT-AA2A"
+        },
+        {
+          "name": "Walk off any ledge without falling (Walk on air)",
+          "code": "AMMT-AA2A\nAMMT-AA3E"
+        },
+        {
+          "name": "Walk thru obstacles (crates, etc)",
+          "code": "R13A-A6YE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Bullets",
+          "code": "FFF203:0040"
+        },
+        {
+          "name": "Infinite Health (4 Blocks)",
+          "code": "FFCD32:0003"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFF20D:0002"
+        },
+        {
+          "name": "Infinite Machine Gun",
+          "code": "FFF205:0029"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFF135:0074"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FFCD33:0001"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-14133-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AKTT-AA7L"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AMJA-AA8J\nAMFT-AA94\nAMJT-AA5W"
+        },
+        {
+          "name": "Infinite Energy For The First Boss",
+          "code": "AJTT-CA2J"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AMWT-AA6W"
+        },
+        {
+          "name": "Infinite Primary Weapon",
+          "code": "RHZA-A6T6"
+        },
+        {
+          "name": "Infinite Secondary Weapon Extra",
+          "code": "RHZA-A61G"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R1KA-A6TT\nR1JA-A6YL\nR1FT-A60J\nR1JT-A6VN\nR1HA-A60G\nRYTT-C6TA"
+        }
+      ]
+    }
+  ]
+}

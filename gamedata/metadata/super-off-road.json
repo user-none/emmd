@@ -1,0 +1,129 @@
+{
+  "title": "Super Off Road",
+  "category": "Games",
+  "developer": "The Leland Corporation",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "ACLD010-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "ACLD010"
+        },
+        {
+          "region": "eu",
+          "number": "ACLD010"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Ballistic"
+        },
+        {
+          "region": "eu",
+          "name": "Ballistic"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992"
+        },
+        {
+          "region": "eu",
+          "date": "1992-04-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "8f2fdada",
+          "md5": "539e2797cf613f39115cc86ae005d705",
+          "sha1": "89f264afba7aa8764b301d46cc8c51f74c23919e",
+          "sha256": "cbe95c922637f3c6a2984ba30c91f92d352a7cbbb81d7768f40bc431e6fa40b0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Off Road (USA, Europe) (Unl)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "High Revvin', Mud Spittin', Gear Grindin' Racing!\n\n- Drive genuine, short-course off-road vehicles - rigged with today's hottest high performance packages.\n- Race head-to-head with 2-player simultaneous off-road action!\n- Tear up 32 course configurations containing awesome obstacles like oil pits, sand hills, pot holes and rock pillars.\n- Thunder through eight different axle bustin' stadium tracks.\n- Compete with the craziest computer off-roaders to ever wipe out a dirt track.\n- Cash in your prize money at the Speed Shop for high-performance toys like nitro, gas shocks, tires and ultra off-road acceleration.\n- Motor to new truckin' tunes on every track!"
+        }
+      ]
+    }
+  ]
+}

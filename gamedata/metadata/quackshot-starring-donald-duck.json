@@ -1,0 +1,304 @@
+{
+  "title": "QuackShot Starring Donald Duck",
+  "category": "Games",
+  "developer": "Sega CS2",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.7942
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004054-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アイラブドナルドダック グルジア王の秘宝"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1023"
+        },
+        {
+          "region": "jp",
+          "number": "G-4054"
+        },
+        {
+          "region": "eu",
+          "number": "1023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-12-19"
+        },
+        {
+          "region": "jp",
+          "date": "1991-12-20"
+        },
+        {
+          "region": "eu",
+          "date": "1991-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "88c8dd94",
+          "md5": "a184d044b122b73026b8f4f8fb6bc528",
+          "sha1": "3acacac6c20d9b5f9ddeacb82b82b3039c4e2485",
+          "sha256": "c3847fb9bfe5af8c57f6290d86ce3e596f7d59d7251da462e770257cf49d3776",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "QuackShot Starring Donald Duck (World) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "ja",
+          "text": "聖なる秘宝をめぐり、ドナルドダックが大活躍！\n\nある日ドナルドが見つけた一冊の本と古い地図…そこには、その昔、ダック王国という大きな国をおさめていた、グルジア王の宝について、書いてあったのです。ドナルドはヒーローになろうと、３人の甥っ子をつれて宝探しに出発します。さて、どんな冒険が待っているでしょう？"
+        },
+        {
+          "region": "us",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Donald Duck Takes Center Stage in the Quest for a Sacred Treasure!\n\nOne day Donald found a book and an old map... Written in them was the story of the treasure of King Garuzia, who long ago ruled a great nation called the Duck Kingdom. Hoping to become a hero, Donald sets off on a treasure hunt with his three nephews. Now, what kind of adventure awaits them?"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00004054-01",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アイラブドナルドダック グルジア王の秘宝"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1023"
+        },
+        {
+          "region": "jp",
+          "number": "G-4054"
+        },
+        {
+          "region": "eu",
+          "number": "1023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "5dd28dd7",
+          "md5": "ade4e47b0fbd329acaf36efc4f8d637d",
+          "sha1": "ca02845fa49cd46ccb0a4023b91b10695573668e",
+          "sha256": "44c96f106b966d55131473ea6554522279953c73cf33e2ad34abc73f1bcc465d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "QuackShot Starring Donald Duck (World) (En,Ja) (Rev A)"
+            }
+          ]
+        },
+        {
+          "size": 1310720,
+          "crc32": "a5c946b3",
+          "md5": "2282f3810712a6b9acffe0e8e4651570",
+          "sha1": "1b1421f57669e149ccced2d751a6de83ca941932",
+          "sha256": "554f5f2fa9199208b567cc00b184dee9cba5224167ae4f1f94f4861b393308fc",
+          "variant": "Alt",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "QuackShot Starring Donald Duck (World) (En,Ja) (Rev A) (Alt)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

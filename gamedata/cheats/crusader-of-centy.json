@@ -1,0 +1,148 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-01182-00"
+      ],
+      "code": "AJBT-AA4T"
+    },
+    {
+      "ids": [
+        "T-144026-00"
+      ],
+      "code": "ATBT-AA4R"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-01182-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Hp",
+          "code": "AKZT-AA6E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AB6T-AN9C\nACGA-AN82"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1EA-C6ZY\nR02A-A60L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1 Hit Kills",
+          "code": "FFC883:0001"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFFE63:0008"
+        },
+        {
+          "name": "Start with 255 Malins aka gold",
+          "code": "FFFE67:00FF"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-144026-00"
+      ],
+      "game_genie": [
+        {
+          "name": "All Animals Descriptions Are Shown",
+          "code": "AJTA-GA8T"
+        },
+        {
+          "name": "All Animals Pictures Are Shown",
+          "code": "AJRA-GA9W"
+        },
+        {
+          "name": "Almost Invincible",
+          "code": "ADEA-CA6W"
+        },
+        {
+          "name": "Always Have $9999 Malin (Gold)",
+          "code": "AVZT-AA3A"
+        },
+        {
+          "name": "Anytime You Get An \"Apple of Life\" (It Normally Increases Your Max HP By 1), It Will Increase Your Max HP By 8 (Instead of Only 1)",
+          "code": "SD3A-FAY6\nSBCT-FA1C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ABZT-AADC"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AB6T-AN78\nACGA-AN7Y"
+        },
+        {
+          "name": "Money Never Goes Down",
+          "code": "ABZT-AABJ"
+        },
+        {
+          "name": "Protection From Most Attacks",
+          "code": "AKZT-AA5A"
+        },
+        {
+          "name": "Start A New Game With $250 Malin (Instead of $0)",
+          "code": "9LKA-CAAN"
+        },
+        {
+          "name": "Start A New Game With $5000 Malin (Instead of $0)",
+          "code": "VCKA-DGAN"
+        },
+        {
+          "name": "Walk Through Walls",
+          "code": "RWRT-A3JA\nRWWT-A3N4"
+        },
+        {
+          "name": "When You Buy The \"Apple of Life\" (It Normally Increases Your Max HP By 1) From The Mermaid In Soleil, Your Max HP Will Increase By 8 (Instead of Only 1)",
+          "code": "SD3A-FAY6"
+        },
+        {
+          "name": "You Can Use All Animals",
+          "code": "AJNT-GA3G"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "All Animals Set 1",
+          "code": "FFFE6F:00FF"
+        },
+        {
+          "name": "All Animals Set 2",
+          "code": "FFFE70:EFFF"
+        },
+        {
+          "name": "Charged Sword Doesn't Move",
+          "code": "FFB0CB:0000"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFFE63:00FF"
+        },
+        {
+          "name": "Infinite Money",
+          "code": "FFFE66:270F"
+        },
+        {
+          "name": "Invincible",
+          "code": "FFB0F5:0008"
+        },
+        {
+          "name": "Max Health",
+          "code": "FFFE61:00FF"
+        },
+        {
+          "name": "Sword Charged",
+          "code": "FFB0C5:007F"
+        }
+      ]
+    }
+  ]
+}

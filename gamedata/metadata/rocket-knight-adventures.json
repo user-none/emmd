@@ -1,0 +1,369 @@
+{
+  "title": "Rocket Knight Adventures",
+  "category": "Games",
+  "developer": "Konami",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 91
+        },
+        {
+          "score": 92
+        },
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9082
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-95046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a6efec47",
+          "md5": "ce0fde21d2c418b24c3d904e57df466e",
+          "sha1": "49634bb09c38fa03549577f977e6afb6cebaac48",
+          "sha256": "85831d4f7d35bf233b5581c3ed8c05bac64721f65713426bfa00d2f9a792a7aa",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rocket Knight Adventures (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Introducing The Mightiest Mammal Ever To Rocket To Stardom!\n\nHe's courageous! He's clever! He's one good lookin' opossum.\n\nIt's Sparkster the Rocket Knight, the heroic jet pack jockey with warp speed, quick wits and pumped up personality. After all, who else do you know can get a grip with his tail?\n\nRocket through 7 epic stages of animalistic adventure, home of the hugest, strangest enemy pig creatures imaginable. (In fact, your mission is crammed with more ham than a Hollywood premiere.) Destroy the Emperor who's on a porcine power trip that will take him to the Key to the Pig Star. In every stage you'll be moving, flying and riding in a new direction to escape opossum punishment.\n\nYou're the thrust-meister controlling Sparkster's jet pack and his assault sword. Confront mechanized menaces like the Giant Pigbot, the Drill Of A Lifetime, and the snappy Crab Rangoon. Things take a turn for the worse in the room of rotating gravity where Axle Gear, the Black Knight awaits you. And you've never seen anything like the unreal mirrored lava pools where things will reflect badly on you. The tricks, traps and challenges never end. But the world as you know it will if you don't grind those pigs into sausage.\n\nFor one certified Rocket Knight."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95046-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-95046-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "8eedfd51",
+          "md5": "baf6d595dcdfd388f57c781e60160997",
+          "sha1": "cb741f868b0eba17819a27e37cda96f33674c342",
+          "sha256": "5a8ca27c0cdd1f198e0e61bbd15dafc7238376f627757bb57d1d40d31115381f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rocket Knight Adventures (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-95046-FF",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-06-15",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "9cbee37b",
+          "md5": "eba69cf9ce2211911ae0d0a78e606087",
+          "sha1": "9e2335dc00f95754a2cdce1f6bc7142e467d173d",
+          "sha256": "7574161ff981fb89aa8aa391637379813dc6e9f98df044ab505bc118b3491308",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rocket Knight Adventures (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-95046-FF",
+      "id_use": "own",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "8acb071b",
+          "md5": "481e5ebc05b6a2c836eeb5686c06c092",
+          "sha1": "a9593f1afef326bdf0d72a6daf1f631e34d7d043",
+          "sha256": "a4b10f291fbec399f5dfaa32d8c9b698a282483dbbbe8467632bd37e4bd5a428",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rocket Knight Adventures (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95063-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ロケットナイト アドベンチャーズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-95063"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-08-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d1c8c1c5",
+          "md5": "6f0df6d8e82f0e05be3aec1d43b34b32",
+          "sha1": "76d33c8549cd86cb1a4d17ac6eb8dd47c2f07d03",
+          "sha256": "040b833996c84e1ac30711287f38c0264c4370cd45fa4d30138e6e972c4d50bc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rocket Knight Adventures (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "スパークスターの爆裂冒険活劇!!\n\n騎士と魔法と機械文明が共存する異世界エレホーン。ある日かつてない機械兵器を駆使した新興軍事国家デボチンドス帝国が侵略戦争を開始!エレホーンの平和を守るため、スパークスターの熱い戦いが始まった。\n\nSPARKSTER THE INTREPID HERO OF ROCKET KNIGHT ADVENTURES!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Sparkster's explosive adventure drama!!\n\nElhorn, another world where knights, magic and mechanical civilization coexist. One day the Devotindos Empire, an emerging military nation wielding unprecedented mechanical weapons, began a war of invasion! To protect the peace of Elhorn, Sparkster's passionate battle has begun.\n\nSparkster - The Intrepid Hero Of Rocket Knight Adventures!"
+        }
+      ]
+    }
+  ]
+}

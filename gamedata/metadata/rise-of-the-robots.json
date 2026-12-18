@@ -1,0 +1,95 @@
+{
+  "title": "Rise of the Robots",
+  "category": "Games",
+  "developer": "MIRAGE Technologies",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 39
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-081426-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-81426-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "5650780b",
+          "md5": "e553d4ce75f106fbd75cf38a039566a3",
+          "sha1": "646bf23a13a4c2ad249ca3cc58ff3cd3244e5dff",
+          "sha256": "956f04c9e8cc62230a614c650731f161d57c15a2a3e4cc473dc2eb60513633d1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rise of the Robots (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Rebel Robots Rule Metropolis 4.\n\nHalf human, half-machine... It's up to you to crush the android revolution with metal mashing warfare and devastating super moves. Grind metal against metal in the two player confrontation. Get ready for turbo-charged 24 meg game play, brutal Artificial Intelligence, revolutionary 3-D graphics that change the way you look at fighting games!"
+        }
+      ]
+    }
+  ]
+}

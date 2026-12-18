@@ -1,0 +1,167 @@
+{
+  "master_codes": [
+    {
+      "code": "REBT-A6TN"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Body slam does a lot more damage",
+          "code": "SCCA-CAA8"
+        },
+        {
+          "name": "Body slam does more damage",
+          "code": "HWCA-CAA8"
+        },
+        {
+          "name": "Body slam does no damage",
+          "code": "ACCA-CAA8"
+        },
+        {
+          "name": "Clothesline does a lot more damage",
+          "code": "BWCA-CTVY"
+        },
+        {
+          "name": "Clothesline does more damage",
+          "code": "BWCA-CJKY"
+        },
+        {
+          "name": "Clothesline does no damage",
+          "code": "BWCA-CABY"
+        },
+        {
+          "name": "Elbow drop does a lot more damage (not flying elbowdrop)",
+          "code": "CCCA-CA3A"
+        },
+        {
+          "name": "Elbow drop does more damage (not flying elbowdrop)",
+          "code": "CCCA-DAKA"
+        },
+        {
+          "name": "Elbow drop does no damage (not flying elbowdrop)",
+          "code": "CCCA-CABA"
+        },
+        {
+          "name": "Flying dropkick does a lot more damage",
+          "code": "NCCA-CABE"
+        },
+        {
+          "name": "Flying dropkick does more damage",
+          "code": "GCCA-CABE"
+        },
+        {
+          "name": "Flying dropkick does no damage",
+          "code": "ACCA-CABE"
+        },
+        {
+          "name": "Head butt does a lot more damage",
+          "code": "GCCA-CJBJ"
+        },
+        {
+          "name": "Head butt does more damage",
+          "code": "CCCA-CJBJ"
+        },
+        {
+          "name": "Head butt does no damage",
+          "code": "ACCA-CJBJ"
+        },
+        {
+          "name": "Hiptoss does a lot more damage",
+          "code": "HWCA-CABG"
+        },
+        {
+          "name": "Hiptoss does more damage",
+          "code": "D4CA-CABG"
+        },
+        {
+          "name": "Hiptoss does no damage",
+          "code": "ACCA-CABG"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9WHT-FGP4\nECHT-ECF6\n98HT-EAF8\n9LHT-FVRA"
+        },
+        {
+          "name": "Kick does a lot more damage",
+          "code": "DWCA-DALJ"
+        },
+        {
+          "name": "Kick does more damage",
+          "code": "DWCA-DTCJ"
+        },
+        {
+          "name": "Kick does no damage",
+          "code": "DWCA-CACJ"
+        },
+        {
+          "name": "Player 1 starts with 1/2 energy",
+          "code": "WCWA-CAEE"
+        },
+        {
+          "name": "Player 1 starts with 1/4 energy",
+          "code": "KCWA-CAEE"
+        },
+        {
+          "name": "Player 1 starts with 3/4 energy",
+          "code": "5CWA-CAEE"
+        },
+        {
+          "name": "Player 2 starts with 1/2 energy",
+          "code": "WCWT-CAFG"
+        },
+        {
+          "name": "Player 2 starts with 1/4 energy",
+          "code": "KCWT-CAFG"
+        },
+        {
+          "name": "Player 2 starts with 3/4 energy",
+          "code": "5CWT-CAFG"
+        },
+        {
+          "name": "Punch does a lot more damage",
+          "code": "GCCA-CAAR"
+        },
+        {
+          "name": "Punch does more damage",
+          "code": "DCCA-CAAR"
+        },
+        {
+          "name": "Punch does no damage",
+          "code": "ACCA-CAAR"
+        },
+        {
+          "name": "Stomp does a lot more damage",
+          "code": "ACCA-DAKC"
+        },
+        {
+          "name": "Stomp does more damage",
+          "code": "ACCA-DABC"
+        },
+        {
+          "name": "Stomp does no damage",
+          "code": "ACCA-CABC"
+        },
+        {
+          "name": "Suplex does a lot more damage",
+          "code": "LWCA-CAB2"
+        },
+        {
+          "name": "Suplex does more damage",
+          "code": "FLCA-CAB2"
+        },
+        {
+          "name": "Suplex does no damage",
+          "code": "ACCA-CAB2"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P1",
+          "code": "FFB8FB:0032"
+        }
+      ]
+    }
+  ]
+}

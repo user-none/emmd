@@ -1,0 +1,90 @@
+{
+  "title": "Mahjong Cop Ryuu: Shiro Ookami no Yabou",
+  "category": "Games",
+  "developer": "Whiteboard",
+  "genres": [
+    "Board Game",
+    "Casino"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.4531
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4015-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "マージャンＣＯＰ竜 白狼の野望"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4015"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-12-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "1ccbc782",
+          "md5": "7c4de0eca81e799768908c4fd6a4a9c3",
+          "sha1": "7fd5866347067e6111739833595278e192d275fb",
+          "sha256": "9433d537ca557ca9c2979842e51d2445ffb3cad192c171a1ab89c8adba82b8ec",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mahjong Cop Ryuu - Shiro Ookami no Yabou (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "手に汗握る熱い麻雀ドラマが今始まる。雀士たちの挽歌を、君よ聞け!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A heated, palm-sweating mahjong drama begins now. Hear the elegy of the mahjong players!"
+        }
+      ]
+    }
+  ]
+}

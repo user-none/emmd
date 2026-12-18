@@ -1,0 +1,60 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-88086-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Health",
+          "code": "AVTT-2A20"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AVTT-2A32\nAVTA-2A3A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACKA-2A7L\nABTA-2A7C"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-8808600"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AVRT-2A60"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AVRT-2A72\nAVRA-2A7A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACHT-2N6L\nSFRT-3ET6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF8D29:0005"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF8D25:0009"
+        },
+        {
+          "name": "Infinite Soda Cans",
+          "code": "FF8D1B:0009\nFF8D1C:0009"
+        },
+        {
+          "name": "Infinite White Stars",
+          "code": "FF8D2B:0009\nFF8D2C:0009"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "master_codes": [
+    {
+      "code": "RESA-A6ZW"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite ammo",
+          "code": "AM6T-AA6E"
+        },
+        {
+          "name": "Infinite energy",
+          "code": "R1KA-A61L"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AMKT-AA70"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BHFT-AADY"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Ammo Weapon 1",
+          "code": "FF812F:0015"
+        },
+        {
+          "name": "Infinite Ammo Weapon 2",
+          "code": "FF8137:0015"
+        },
+        {
+          "name": "Infinite Ammo Weapon 3",
+          "code": "FF813F:0015"
+        },
+        {
+          "name": "Infinite Ammo Weapon 4",
+          "code": "FF8147:0015"
+        },
+        {
+          "name": "Infinite Ammo Weapon 5",
+          "code": "FF814F:0015"
+        },
+        {
+          "name": "Infinite Ammo Weapon 6",
+          "code": "FF8157:0015"
+        },
+        {
+          "name": "Infinite Ammo Weapon 7",
+          "code": "FF815F:0015"
+        },
+        {
+          "name": "Infinite Ammo Weapon 8",
+          "code": "FF8167:0015"
+        },
+        {
+          "name": "Infinite Ammo Weapon 9",
+          "code": "FF816F:0015"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FF81C9:0080"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF81C3:0003"
+        }
+      ]
+    }
+  ]
+}

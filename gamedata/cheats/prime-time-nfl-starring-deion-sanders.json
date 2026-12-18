@@ -1,0 +1,80 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Always 2nd down on first drive",
+          "code": "AR2A-AABT"
+        },
+        {
+          "name": "Extra points are worth 0",
+          "code": "BG8T-AAE4"
+        },
+        {
+          "name": "Game clock counts faster",
+          "code": "AA1T-CACG"
+        },
+        {
+          "name": "Home team starts with 0 time outs",
+          "code": "ACPT-AAAW"
+        },
+        {
+          "name": "Home team starts with 1 time out",
+          "code": "AGPT-AAAW"
+        },
+        {
+          "name": "Home team starts with 5 time outs",
+          "code": "A0PT-AAAW"
+        },
+        {
+          "name": "Home team starts with 9 time outs",
+          "code": "BGPT-AAAW"
+        },
+        {
+          "name": "Infinite time outs visiting team",
+          "code": "ACZT-CAA4"
+        },
+        {
+          "name": "Safeties are worth 0",
+          "code": "AG1A-AAC8"
+        },
+        {
+          "name": "Start with 10 seconds on play clock",
+          "code": "AFWT-AAG8"
+        },
+        {
+          "name": "Start with 20 seconds on play clock",
+          "code": "AKWT-AAG8"
+        },
+        {
+          "name": "Start with 50 seconds on play clock",
+          "code": "AZWT-AAG8"
+        },
+        {
+          "name": "Start with 80 seconds on play clock",
+          "code": "BBWT-AAG8"
+        },
+        {
+          "name": "Start with mega time on play clock",
+          "code": "9FWT-AAG8"
+        },
+        {
+          "name": "Visiting team starts with 0 time outs",
+          "code": "ACPT-AAA4"
+        },
+        {
+          "name": "Visiting team starts with 1 time out",
+          "code": "AGPT-AAA4"
+        },
+        {
+          "name": "Visiting team starts with 5 time outs",
+          "code": "A0PT-AAA4"
+        },
+        {
+          "name": "Visiting team starts with 9 time outs",
+          "code": "BGPT-AAA4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "title": "Caliber.50",
+  "category": "Games",
+  "developer": "Dragnet",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-58026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-58026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Mentrix Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "44f4fa05",
+          "md5": "71a8c01301fe029f01f2f0b17f94d414",
+          "sha1": "a68f3b9350a3a05850c17d157b56de88556cd26a",
+          "sha256": "f729344382b7c765b17c0a5ce9afc8343220367d86d5192225bcd0baa474eb61",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Caliber.50 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Dare to blast your way through the savage jungles of Viet Nam. On your mission you will encounter more VC's, more hazards and more screens of pulse pumping action than you could begin to imagine.\n\nIt's up to you!"
+        }
+      ]
+    }
+  ]
+}

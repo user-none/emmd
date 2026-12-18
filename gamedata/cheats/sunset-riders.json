@@ -1,0 +1,101 @@
+{
+  "master_codes": [
+    {
+      "code": "CTBT-AA4J"
+    }
+  ],
+  "sets": [
+    {
+      "crc32": [
+        "ac30c297"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Shot Kill Bosses",
+          "code": "A4NA-CA42\nA4WA-CA6E\nA42T-CA3G\nCXBA-CA3N"
+        },
+        {
+          "name": "1 Shot Kill Bosses",
+          "code": "A4NA-CA4Y\nA4WA-CA6A\nA42T-CA3C\nCXBA-CA3J"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "AJGA-CA3Y"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "AJGA-CA3T"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "A2FA-CA2J"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJFA-CA3R"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "REFA-C6VL"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AD2A-AN76"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R11T-A6WT"
+        },
+        {
+          "name": "Untouchable",
+          "code": "AM1A-AA6J\nAM1T-AA5N"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Invincible P1",
+          "code": "FFCA4D:0002"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Never Lose Weapon Power Ups",
+          "code": "AJKA-AA4L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have 2X Guns And All Rapid Fire Upgrades P1",
+          "code": "FFCA42:0003"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "FFB0A3:0009"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FFB099:0006"
+        },
+        {
+          "name": "Scene change",
+          "code": "FFB003:0001"
+        },
+        {
+          "name": "Timer at main menu",
+          "code": "FFB00F:0010"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Infinite Lives P2",
+          "code": "FFB09B:0006"
+        }
+      ]
+    }
+  ]
+}

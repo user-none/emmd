@@ -1,0 +1,110 @@
+{
+  "title": "Uchuu Senkan Gomora",
+  "category": "Games",
+  "developer": "Aisystem Tokyo",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.9901
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-42023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "宇宙戦艦ゴモラ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-42023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "UPL"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-09-30"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c511e8d2",
+          "md5": "2bd7578ddcbd3931e76f706cc0d72429",
+          "sha1": "4e1d77cc1bf081e42abfd1c489fbd0073f0236af",
+          "sha256": "d1d39f027d52286ee22ac31ebf60709a5c520b59d430b063145dbd9d6b727548",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Uchuu Senkan Gomora (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "戦略的超時空シューティングゲーム\n\n恐ろしい程の攻撃力と防御力を秘めたその戦艦を、人々は、破壊の獣神“宇宙戦艦ゴモラ”と呼んだ。\n\n- ゴモラの行く手を阻む超ド級のデカキャラ達!!\n- ゴモラを成長させ、4種のアイテムと防御も可能なビームを駆使し、全9ステージを突破せよ!!\n- メガドライブの限界にせまる驚異のグラフィックス\n- 2人同時プレイを可能にしただけでなく、メガドライブ初の2人協力プレーを新開発!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A Strategic Space-Time Shooting Game\n\nThat battleship, harboring terrifying attack power and defensive power, was called by the people the beast god of destruction, \"Space Battleship Gomora.\"\n\n- Super-class giant characters that block Gomora's path!!\n- Grow Gomora and make full use of 4 kinds of items and a beam that can also defend, and break through all 9 stages!!\n- Astonishing graphics that push the limits of the Mega Drive\n- Not only is simultaneous 2-player play possible, but the Mega Drive's first 2-player cooperative play has been newly developed!!"
+        }
+      ]
+    }
+  ]
+}

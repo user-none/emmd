@@ -1,0 +1,46 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite D",
+          "code": "ALCT-AA9L\nAL7T-AA84"
+        },
+        {
+          "name": "Infinite F",
+          "code": "RF5T-A6W0\nALLT-AA5L"
+        },
+        {
+          "name": "Infinite Rockets",
+          "code": "AWSA-AA8W"
+        },
+        {
+          "name": "Invincibility Against Rockets Enemies",
+          "code": "R07A-A6X4"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Credits",
+          "code": "FFBD19:0002"
+        },
+        {
+          "name": "Infinite Fuel",
+          "code": "FFBD1C:0099"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFBD1B:0045"
+        },
+        {
+          "name": "Infinite Rockets",
+          "code": "FFE479:0014"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FFE46B:0010"
+        }
+      ]
+    }
+  ]
+}

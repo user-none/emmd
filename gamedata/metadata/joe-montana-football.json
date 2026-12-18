@@ -1,0 +1,166 @@
+{
+  "title": "Joe Montana Football",
+  "category": "Games",
+  "developer": "Park Place Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.829
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1205-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ジョー・モンタナ フットボール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1205"
+        },
+        {
+          "region": "jp",
+          "number": "G-4045"
+        },
+        {
+          "region": "eu",
+          "number": "1205"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-01"
+        },
+        {
+          "region": "jp",
+          "date": "1991-03-01"
+        },
+        {
+          "region": "eu",
+          "date": "1991-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "8aa6a1dd",
+          "md5": "f80d0fb38db6e4cb0f1218130d934887",
+          "sha1": "64b03ad0b17c022c831d057b9d6087c3b719147a",
+          "sha256": "89353fffe8942e2add8088cc1c05ae64f7c1240902cfe8dfc5ec9fd2bdc98bdd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Joe Montana Football (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Pass for the touchdown with Joe Montana, the man who drove his team to four Super Bowl triumphs. Now you can hurl pinpoint passes, run brilliant plays, and score winning points with seconds to go!\n\nHit the field with 16 pro teams, 16 smashing styles. Set your own Playbook strategy or use Joe's winning tip. Switch players at decisive moments and feel your strength and speed kick in, just like in real football!\n\nLaunch a hard bullet or a long bomb, then dive for the catch! Stiff-arm the opposition to break away down the field. Dazzle the defense with turf-burning runs for extra yardage! Deliver bone-crushing tackles and wave goodbye to the casualties!\n\nJoe Montana is the greatest quarterback in football history. Can you keep your head cool and your passing arm hot? Pick your team. Choose your plays. Think and pass like Joe Montana!"
+        }
+      ]
+    }
+  ]
+}

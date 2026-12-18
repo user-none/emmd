@@ -1,0 +1,123 @@
+{
+  "title": "Xenon 2: Megablast",
+  "category": "Games",
+  "developer": "The Bitmap Brothers",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "t-70076-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70076-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "59abe7f9",
+          "md5": "3d1d9912136bf271332eac1c6e56fa2b",
+          "sha1": "055b554f7d61ed671eddc385bce950b2baa32249",
+          "sha256": "e24bf25101c0240aab31c3e45c26ae157d78ffbf4afc1009172ac4d6efa60040",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Xenon 2 - Megablast (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Xenon 2: Hard, fast coin-op quality destructive action with a hot soundtrack to match. Xenon 2: It's out of this world! Xenon 2: It's a Megablast!"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "t-70076-50",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "d8298eb9",
+          "md5": "c4b2d08a6b3746e259c0e0808129dfab",
+          "sha1": "db47834c817838bc49306f84ecda6803917cf060",
+          "sha256": "9e8e6ce8452fb8417c5ab2a732833f13883cc4733093a7418eabe27de650b2f8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Xenon 2 - Megablast (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

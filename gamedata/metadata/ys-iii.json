@@ -1,0 +1,186 @@
+{
+  "title": "Ys III",
+  "category": "Games",
+  "developer": "Riot",
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.891
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49146-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "49146"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-12"
+        }
+      ],
+      "barcodes": [
+        "7 20238 10150 7"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ea27976e",
+          "md5": "fc016fc52d0d6baacda12df3a89d5b06",
+          "sha1": "b3331b41a9a5e2c3f4fb3b64c5b005037a3b6fdd",
+          "sha256": "e720dcc1fc24e710ec64787b81589e4ef813d5090379aa4f62136849c8cf98ba",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ys III (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Return of the Wanderers\n\nYears have passed since the swordsman Adol saved the kingdom of Ys from certain destruction. Joined by his companion, the ex-thief, Dogi, they set out for new adventures.\n\nAnd just in time...\n\nBizarre tales of monsters and demons wreaking havoc throughout the Kenai Region reach our heroes. Dogi's hometown of Sarina is in the middle of the afflicted kingdom. He inspires Adol to help him rid the world of this new evil.\n\nJoin them as they battle the forces of darkness - deep in a haunted coal mine, in the heart of an active volcano and on top of a blizzard swept peak. All the while uncovering clues to the identity of the malevolent force that is guiding the evil warriors of the Dark World."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49063-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ワンダラーズ フロム イース"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Ys: Wanderers from Ys"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-49063"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Riot"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-11-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "52da4e76",
+          "md5": "bb632143831215d57f45765b5dccea58",
+          "sha1": "28dc01d5dde8d569bae3fafce2af55ee9b836454",
+          "sha256": "e56a3acc70e79a5e0c3f714257872fbb0dda1458f3f6b1be9957a8da4c87e63b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ys - Wanderers from Ys (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "美しい街レドモントを舞台にイースの国を救ったアドル＝クリスティンの新たなる冒険が、今、始まった\n\n冒険家アドルは、元盗賊のドギとともに、彼の故郷フェルガナ地方のレドモントの街へ向かった。２人が耳にした悪い噂は本当なのだろうか。イースシリーズの中で最高のアクションゲーム。メガドライブについに登場！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Set in the Beautiful Town of Redmont, a New Adventure for Adol Christin, Who Saved the Land of Ys, Has Now Begun\n\nThe adventurer Adol, together with the former bandit Dogi, headed for the town of Redmont in the Felghana region, Dogi's homeland. Are the bad rumors the two of them heard true? The greatest action game in the Ys series has finally arrived on the Mega Drive!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-49063-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Ys: Wanderers from Ys"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-08-28",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "69994c44",
+          "md5": "b73adce079985c1e68cefae35801f873",
+          "sha1": "d50060178b0b966c60c954bde4828c63a6647df4",
+          "sha256": "6903d2ffae64bd4ded27ea13a8124de995c28af2ca4bd5794cbc7a1d8a68f08b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ys III (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

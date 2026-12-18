@@ -1,0 +1,94 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Shot Kill Bosses",
+          "code": "AA6T-NADY\nAD4A-RADG\nADMT-RAAA\nABPT-NAB8\nAA0T-NAGE"
+        },
+        {
+          "name": "Almost invincible",
+          "code": "EW7A-LA7C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AW7A-LA68\nAL7A-LA7N"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AL7A-LA7W"
+        },
+        {
+          "name": "Infinite time",
+          "code": "RGDA-N6WG"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R07A-L6Y8\nR07A-L6ZN"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R06T-L604\nR07T-L6X6\nR03T-L606"
+        },
+        {
+          "name": "one hit and your untouchble",
+          "code": "A1FA-LA9T"
+        },
+        {
+          "name": "one hit and your untouchble (Flash)",
+          "code": "AHFA-LARY"
+        },
+        {
+          "name": "Start with 1 life instead of 3",
+          "code": "AHNA-JABE"
+        },
+        {
+          "name": "Start with 25 lives",
+          "code": "DHNA-JABE"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "A1NA-JABE"
+        },
+        {
+          "name": "Start with 50 lives",
+          "code": "GMNA-JABE"
+        },
+        {
+          "name": "Start with 7 lives",
+          "code": "A9NA-JABE"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BHNA-JABE"
+        },
+        {
+          "name": "Start with 99 lives",
+          "code": "NSNA-JABE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Begin With 99 Lives",
+          "code": "FFFD61:0064"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "FF1B9B:000A"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "FFFD63:0002"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFFD62:0006"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFFD71:0059"
+        }
+      ]
+    }
+  ]
+}

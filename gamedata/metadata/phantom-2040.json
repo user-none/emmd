@@ -1,0 +1,178 @@
+{
+  "title": "Phantom 2040",
+  "category": "Games",
+  "developer": "Viacom New Media",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-139036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-139036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Viacom New Media"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "fb36e1f3",
+          "md5": "f2c111cae725e5b31775d04dd4c7b546",
+          "sha1": "260b9f8fbd681bb1fc445538726836f0d423b4cc",
+          "sha256": "26b0ee7dcaea01babcb98c87b9d928987a46ebf86ada765a7f816c5b6485e048",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantom 2040 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You are the Phantom, searching for the evil Rebecca Madison in the vast city of Metropia. As head of Maximum, Inc., she will stop at nothing to fulfill her twisted plans to control the world... unless you can overpower her.\n\nVicious bosses and hordes of biots, programmed to destroy you, relentlessly attack at every turn. But you strike back with an arsenal of heavy-duty weapons including a smart gun, inductance rope, homing missile, and many others. Use two weapons at once to double your chances of survival! Then control your destiny as you weave your way through more than 60 incredible levels!\n\nThe danger is staggering. The fate of the city, the eco-system and all of humanity rest on your abilities. You know what must be done to save Metropia and the world from certain doom.\n\nBecome the Phantom!\n\n- Blast away your enemies with 14 weapons and 5 items - controlling two weapons at a time\n- 20 possible endings for virtually limitless gameplay\n- Over 60 huge levels to explore\n- Real characters and places from the TV show"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-139036-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-139036-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Viacom New Media"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b024882e",
+          "md5": "46c86c8c4ab3dfd5db09fb23e2023b7b",
+          "sha1": "6d588fac0fed0e2303082e29cde12d94719cca32",
+          "sha256": "afd44a84d70d099f2060d6307fd58ca5afda7c0d5964f59933f3e9088faef516",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantom 2040 (Europe) (En,Fr,De)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "You are the Phantom. Using two weapons at once from your arsenal of 14, blast the forces of Maximum Inc over 60 huge levels to achieve one of 20 possible endings. With real characters and places from the TV show, you can live the legend. Assume Your Destiny: Become the Phantom."
+        }
+      ]
+    }
+  ]
+}

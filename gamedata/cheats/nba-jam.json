@@ -1,0 +1,373 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-08132600"
+      ],
+      "game_genie": [
+        {
+          "name": "\"Juice\" mode",
+          "code": "BWRB-4A24"
+        },
+        {
+          "name": "All players are always \"on fire\"",
+          "code": "BWPV-4A7C"
+        },
+        {
+          "name": "All players have infinite turbo",
+          "code": "BWRB-4A2C"
+        },
+        {
+          "name": "All players have super defensive ability",
+          "code": "RGPV-46Y2"
+        },
+        {
+          "name": "All players have super dunk ability",
+          "code": "BWPV-4A8W"
+        },
+        {
+          "name": "All players have super interception ability",
+          "code": "BWPV-4A74"
+        },
+        {
+          "name": "CPU always runs to the top left of the screen",
+          "code": "GMAV-2A4G"
+        },
+        {
+          "name": "Dunk and Layup From Anywhere",
+          "code": "ABKV-LA7T\nPKKV-LCFW"
+        },
+        {
+          "name": "Enter AA in the initial entry screen and all power-ups will be enabled (Defense, Interception, Dunk, Fire, Turbo)",
+          "code": "TBXV-4DC4\n97XV-4BC6\nRFBB-46X6"
+        },
+        {
+          "name": "Home's baskets worth 1 point more",
+          "code": "SGFB-3EV6\nNWFB-36CA"
+        },
+        {
+          "name": "Home's baskets worth 2 points more",
+          "code": "SGFB-3JV6\nNWFB-36CA"
+        },
+        {
+          "name": "Home's baskets worth 3 points more",
+          "code": "SGFB-3NV6\nNWFB-36CA"
+        },
+        {
+          "name": "Home's baskets worth 4 points more",
+          "code": "SGFB-3TV6\nNWFB-36CA"
+        },
+        {
+          "name": "Home's baskets worth 5 points more",
+          "code": "SGFB-3YV6\nNWFB-36CA"
+        },
+        {
+          "name": "Home's baskets worth 6 points more",
+          "code": "SGFB-32V6\nNWFB-36CA"
+        },
+        {
+          "name": "Home's baskets worth 7 points more",
+          "code": "SGFB-36V6\nNWFB-36CA"
+        },
+        {
+          "name": "Home's baskets worth 8 points more",
+          "code": "SGFB-3AV6\nNWFB-36CA"
+        },
+        {
+          "name": "Need 10 baskets to be \"on fire\"",
+          "code": "BLEV-2AFG\nBEEV-LADR"
+        },
+        {
+          "name": "Need 4 baskets to be \"on fire\"",
+          "code": "AWEV-2AFG\nANEV-LADR"
+        },
+        {
+          "name": "Need 5 baskets to be \"on fire\"",
+          "code": "A0EV-2AFG\nATEV-LADR"
+        },
+        {
+          "name": "Need 6 baskets to be \"on fire\"",
+          "code": "A4EV-2AFG\nAYEV-LADR"
+        },
+        {
+          "name": "Need 7 baskets to be \"on fire\"",
+          "code": "A8EV-2AFG\nA2EV-LADR"
+        },
+        {
+          "name": "Need 8 baskets to be \"on fire\"",
+          "code": "BCEV-2AFG\nA6EV-LADR"
+        },
+        {
+          "name": "Need 9 baskets to be \"on fire\"",
+          "code": "BGEV-2AFG\nBAEV-LADR"
+        },
+        {
+          "name": "Only need 1 basket to be \"on fire\"",
+          "code": "AAEV-LADR"
+        },
+        {
+          "name": "Only need 2 baskets to be \"on fire\"",
+          "code": "AEEV-LADR"
+        },
+        {
+          "name": "Player 1's turbo drains faster",
+          "code": "ABWB-L4J6"
+        },
+        {
+          "name": "Player 1's turbo drains slightly faster",
+          "code": "ABWB-LEJ6"
+        },
+        {
+          "name": "Player 1's turbo drains slightly slower",
+          "code": "ABWB-MAA6"
+        },
+        {
+          "name": "Player 1's turbo drains slower",
+          "code": "ABWB-LWA6"
+        },
+        {
+          "name": "Player 1's turbo drains very fast",
+          "code": "ABWB-MTJ6"
+        },
+        {
+          "name": "Player 1's turbo drains very slowly",
+          "code": "ABWB-LJA6"
+        },
+        {
+          "name": "Player 2's turbo drains faster",
+          "code": "ABWB-L4MT"
+        },
+        {
+          "name": "Player 2's turbo drains slightly faster",
+          "code": "ABWB-LEMT"
+        },
+        {
+          "name": "Player 2's turbo drains slightly slower",
+          "code": "ABWB-MADT"
+        },
+        {
+          "name": "Player 2's turbo drains slower",
+          "code": "ABWB-LWDT"
+        },
+        {
+          "name": "Player 2's turbo drains very fast",
+          "code": "ABWB-MTMT"
+        },
+        {
+          "name": "Player 2's turbo drains very slowly",
+          "code": "ABWB-LJDT"
+        },
+        {
+          "name": "Player 3's turbo drains faster",
+          "code": "ABWB-L4RE"
+        },
+        {
+          "name": "Player 3's turbo drains slightly faster",
+          "code": "ABWB-LERE"
+        },
+        {
+          "name": "Player 3's turbo drains slightly slower",
+          "code": "ABWB-MAGE"
+        },
+        {
+          "name": "Player 3's turbo drains slower",
+          "code": "ABWB-LWGE"
+        },
+        {
+          "name": "Player 3's turbo drains very fast",
+          "code": "ABWB-MTRE"
+        },
+        {
+          "name": "Player 3's turbo drains very slowly",
+          "code": "ABWB-LJGE"
+        },
+        {
+          "name": "Player 4's turbo drains faster",
+          "code": "ABWV-L4J2"
+        },
+        {
+          "name": "Player 4's turbo drains slightly faster",
+          "code": "ABWV-LEJ2"
+        },
+        {
+          "name": "Player 4's turbo drains slightly slower",
+          "code": "ABWV-MAA2"
+        },
+        {
+          "name": "Player 4's turbo drains slower",
+          "code": "ABWV-LWA2"
+        },
+        {
+          "name": "Player 4's turbo drains very fast",
+          "code": "ABWV-MTJ2"
+        },
+        {
+          "name": "Player 4's turbo drains very slowly",
+          "code": "ABWV-LJA2"
+        },
+        {
+          "name": "Players 1 and 3 stay \"on fire\" when the other team scores",
+          "code": "BLEV-2A9T"
+        },
+        {
+          "name": "Players 2 and 4 stay \"on fire\" when the other team scores",
+          "code": "BLFB-2A2A"
+        },
+        {
+          "name": "Shot success percentages displayed for all non-dunk shots",
+          "code": "BWPV-4A9J"
+        },
+        {
+          "name": "Skip Intro Screens",
+          "code": "JTYV-JA66"
+        },
+        {
+          "name": "Timer counts down faster than setting 5 (Leave Speed on 3)",
+          "code": "AA4V-J860"
+        },
+        {
+          "name": "Timer counts down slower than setting 1 (Leave Speed on 3)",
+          "code": "AA4V-J8N0"
+        },
+        {
+          "name": "Timer counts down very fast (Leave Speed on 3)",
+          "code": "AA4V-K860"
+        },
+        {
+          "name": "Timer counts down VERY slowly (Leave Speed on 3)",
+          "code": "AA4V-K8E0"
+        },
+        {
+          "name": "Turbo bar never goes up",
+          "code": "AC2B-JACT"
+        },
+        {
+          "name": "Turbo bar restores extremely fast",
+          "code": "AC2B-JDCT"
+        },
+        {
+          "name": "Turbo bar restores extremely slowly",
+          "code": "AC2B-J6CT"
+        },
+        {
+          "name": "Turbo bar restores faster",
+          "code": "AC2B-JAWT"
+        },
+        {
+          "name": "Turbo bar restores much faster",
+          "code": "AC2B-KAWT"
+        },
+        {
+          "name": "Turbo bar restores much slower",
+          "code": "AC2B-KLCT"
+        },
+        {
+          "name": "Turbo bar restores slower",
+          "code": "AC2B-K4CT"
+        },
+        {
+          "name": "Visitor's baskets worth 1 point more",
+          "code": "SGFB-3EVN\nNWFB-36BT"
+        },
+        {
+          "name": "Visitor's baskets worth 2 points more",
+          "code": "SGFB-3JVN\nNWFB-36BT"
+        },
+        {
+          "name": "Visitor's baskets worth 3 points more points more",
+          "code": "SGFB-3NVN\nNWFB-36BT"
+        },
+        {
+          "name": "Visitor's baskets worth 4 points more",
+          "code": "SGFB-3TVN\nNWFB-36BT"
+        },
+        {
+          "name": "Visitor's baskets worth 5 points more",
+          "code": "SGFB-3YVN\nNWFB-36BT"
+        },
+        {
+          "name": "Visitor's baskets worth 6 points more",
+          "code": "SGFB-32VN\nNWFB-36BT"
+        },
+        {
+          "name": "Visitor's baskets worth 7 points more",
+          "code": "SGFB-36VN\nNWFB-36BT"
+        },
+        {
+          "name": "Visitor's baskets worth 8 points more",
+          "code": "SGFB-3AVN\nNWFB-36BT"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Display Shot% Powerup",
+          "code": "FF1D39:0001"
+        },
+        {
+          "name": "Infinite Shot Clock",
+          "code": "FF1F39:0018"
+        },
+        {
+          "name": "Juice Mode Powerup",
+          "code": "FF1D3B:0002"
+        },
+        {
+          "name": "P1 Infinite Turbo",
+          "code": "FF3BA7:0020"
+        },
+        {
+          "name": "P1 Interception Powerup",
+          "code": "FF1D29:0001"
+        },
+        {
+          "name": "P2 Infinite Turbo",
+          "code": "FF3CC7:0020"
+        },
+        {
+          "name": "P2 Infinite Turbo Powerup",
+          "code": "FF1E1B:0001"
+        },
+        {
+          "name": "P2 Interception Powerup",
+          "code": "FF1D2B:0001"
+        },
+        {
+          "name": "P2 On-Fire Powerup",
+          "code": "FF1E17:0001"
+        },
+        {
+          "name": "P2 Super Dunk Powerup",
+          "code": "FF1E13:0001"
+        },
+        {
+          "name": "P3 Infinite Turbo",
+          "code": "FF3DE7:0020"
+        },
+        {
+          "name": "P3 Interception Powerup",
+          "code": "FF1D2D:0001"
+        },
+        {
+          "name": "P4 Infinite Turbo",
+          "code": "FF3F07:0020"
+        },
+        {
+          "name": "P4 Infinite Turbo Powerup",
+          "code": "FF1E1D:0001"
+        },
+        {
+          "name": "P4 Interception Powerup",
+          "code": "FF1D2F:0001"
+        },
+        {
+          "name": "P4 On-Fire Powerup",
+          "code": "FF1E19:0001"
+        },
+        {
+          "name": "P4 Super Dunk Powerup",
+          "code": "FF1E15:0001"
+        }
+      ]
+    }
+  ]
+}

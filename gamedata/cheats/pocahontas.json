@@ -1,0 +1,100 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "All Abilities",
+          "code": "FF12DA:01FF"
+        },
+        {
+          "name": "Groovy Graphics",
+          "code": "FF1189:00CE"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "High jump for Meeko the raccoon (when standing still)",
+          "code": "AB3T-MAM8"
+        },
+        {
+          "name": "Meeko MoonJump when standing still",
+          "code": "8Z0A-M96R"
+        },
+        {
+          "name": "Meeko MoonJump while walking",
+          "code": "8Z7A-M96W"
+        },
+        {
+          "name": "Meeko super MoonJump when standing still",
+          "code": "8B0A-M96R"
+        },
+        {
+          "name": "Meeko super MoonJump while walking",
+          "code": "8B7A-M96W"
+        },
+        {
+          "name": "Pocahontas MoonJump when standing still",
+          "code": "88YT-H99R"
+        },
+        {
+          "name": "Pocahontas MoonJump while running",
+          "code": "9DVA-H98A"
+        },
+        {
+          "name": "Pocahontas MoonJump while sprinting",
+          "code": "9DRA-H98A"
+        },
+        {
+          "name": "Pocahontas MoonJump while walking",
+          "code": "9MXA-H98A"
+        },
+        {
+          "name": "Pocahontas super MoonJump when standing still",
+          "code": "8CYT-H99R"
+        },
+        {
+          "name": "Pocahontas super MoonJump while running",
+          "code": "8DVA-H98A"
+        },
+        {
+          "name": "Pocahontas super MoonJump while sprinting",
+          "code": "8DRA-H98A"
+        },
+        {
+          "name": "Pocahontas super MoonJump while walking",
+          "code": "8DXA-H98A"
+        },
+        {
+          "name": "Super high jump for Meeko the raccoon (when standing still)",
+          "code": "AB3T-MLD8"
+        },
+        {
+          "name": "Super high jump for pocahontas (when standing still)",
+          "code": "AC0A-HAAW"
+        },
+        {
+          "name": "Take fruits and leaves anywhere",
+          "code": "ADXT-LA8J\nRMXT-LAGL\nAA3A-GA7W\nN23A-GAF0"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "165e7987"
+      ],
+      "game_genie": [
+        {
+          "name": "Start a new game with all abilities",
+          "code": "STST-KCKL\n96ST-JCBN\nC2ST-JABR"
+        },
+        {
+          "name": "Take necklace pieces anywhere",
+          "code": "ABHT-GA2Y\nF3HT-GAA0\nJFHT-G2CE\nDVHT-GR4J"
+        }
+      ]
+    }
+  ]
+}

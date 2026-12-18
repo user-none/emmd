@@ -1,0 +1,218 @@
+{
+  "title": "Syd of Valis",
+  "category": "Games",
+  "developer": "I.S.C.",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.9718
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49126-01",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "49126"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "37dc0108",
+          "md5": "a81d327574d49aab69c2a6fe4cdc893a",
+          "sha1": "36e010f16791816108d395fce39b39ab0a49268c",
+          "sha256": "14ead5969c26a3450d52efbc80bfe00d07f23335573c9a846a83cb541364c81c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Syd of Valis (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Yuko Ahso looks like an ordinary grammar school student, but she is actually the Valis Warrior.\n\n\"I defeated King Rogles of the Dark World with the Valis sword which was given to me by Queen Valia, but my friend Reiko died in the process.\" Yuko went home by train after that terrible fight. She didn't have the slightest idea that she would be summoned to fight again.\n\n\"Yuko...\" said a familiar voice. \"Reiko,\" said Yuko, \"is that you? But I thought you...\" Reiko quickly admonished, \"Go and see Queen Valia, Yuko. Emperor Megas has threatened Dream World and our friend Vecanti.\"\n\nWhen Yuko was told of Vecanti's great danger, a burning desire moved Yuko to action. She has risen to crush Megas' ambition!"
+        }
+      ]
+    },
+    {
+      "label": "Retro-Bit",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-49126-01",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "6384a63c",
+          "md5": "1c7dbade0d405d306c28a8e312553cac",
+          "sha1": "f4bbf12eb9c007da6bab894bceb504c422751f10",
+          "sha256": "29fe49044df939e9f615084cf2c6e8bac091b6e6cde8d028bf0426ae430225f2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Syd of Valis (World) (Retro-Bit)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49103-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＳＤヴァリス"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "SD Valis"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-49103"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Laser Soft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-02-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1aef72ea",
+          "md5": "2cf04c3c4e8504a48136112caf9d51ae",
+          "sha1": "4b4509936a75cb9b3b6fbf75b617be475cb99ffd",
+          "sha256": "61341ecb176a287395aef082a5ba43f1b7848e453d9cc6de3652b5146d0c588b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "SD Valis (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "えっ！　ヴァリス？　うそっ！　ほんと！　かっわいい！\n\nこれってヴァリス？　な～んと、あの「ヴァリス」がとびきりカワイく、底ぬけに楽しくなって登場だ！　主人公の優子チャンはじめ出てくるキャラクターはみ～んな２頭身、その名も『ＳＤヴァリス』。必殺の「ヴァリスの剣」を振りかざし、５つのステージを突き進め！　最後はムチャクチャ強いボスのいるオリジナルステージが待ってるゾ。見てビックリ、プレイしてまたビックリの痛快なニュー・ヴァリスなのだ！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Huh! Valis? No way! Really! Sooo cute!\n\nIs this Valis? Believe it or not, the one and only \"Valis\" is here, super cute and endlessly fun! Starting with the heroine Yuko-chan, every character who appears is two heads tall, and the name is \"SD Valis.\" Brandish the deadly \"Sword of Valis\" and push through 5 stages! At the end, an original stage with a ridiculously strong boss awaits you. Surprising to see and surprising again to play, it's an exhilarating new Valis!!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Puzzle & Action: Tanto-R",
+  "category": "Games",
+  "developer": "CRI",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.4162
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4118-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "タントア～ル"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4118"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-04-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d2d2d437",
+          "md5": "16b0f48a07baf1fa0df27453b7f008d4",
+          "sha1": "2bf6965ee883a70b4f0842e9efa17c5e20b5cb47",
+          "sha256": "e424a7399801b24f5acf909d82288666f6b97f4eaf094c791bcb3a93b8015631",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Puzzle & Action - Tanto-R (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "次から次へ…いろんなゲームが目白押し!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "One after another... all kinds of games, packed together!!"
+        }
+      ]
+    }
+  ]
+}

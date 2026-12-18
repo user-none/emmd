@@ -1,0 +1,20 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Time Remaining In Quarter (Minutes)",
+          "code": "FF0B3F:0009"
+        },
+        {
+          "name": "Infinite Time Remaining In Quarter (Seconds)",
+          "code": "FF0B41:003B"
+        },
+        {
+          "name": "Infinite Time To Choose Play/To Break",
+          "code": "FF0B3D:0099"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "master_codes": [
+    {
+      "code": "RE2V-860A",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Bypass Salary Cap",
+          "code": "HDST-EA8W"
+        },
+        {
+          "name": "Cannot Be Tackled",
+          "code": "HD5A-GTF2\nAX5A-GVF4\nGD5A-HSZ6\nAM5A-GA78"
+        },
+        {
+          "name": "Enable all Hidden Teams",
+          "code": "AXSA-EA24"
+        },
+        {
+          "name": "Press any Button except Start on Title Screen for Build Date, Checksum Viewer, and Sound Test",
+          "code": "RHVA-E6XW"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Bypass Salary Cap",
+          "code": "FFEE97:0020"
+        },
+        {
+          "name": "Enable all Hidden Teams",
+          "code": "FFEE97:001F"
+        },
+        {
+          "name": "Enable all Hidden Teams + Bypass Salary Cap",
+          "code": "FFEE97:003F"
+        },
+        {
+          "name": "Infinite Points",
+          "code": "FFBE61:0063"
+        },
+        {
+          "name": "Max Break Tackles",
+          "code": "FFBE6D:0063"
+        },
+        {
+          "name": "Max Pass Accuracy",
+          "code": "FFBE69:0063"
+        },
+        {
+          "name": "Max Pass Range",
+          "code": "FFBE6B:0063"
+        },
+        {
+          "name": "Max Scrambling",
+          "code": "FFBE65:0063"
+        },
+        {
+          "name": "Max Speed",
+          "code": "FFBE67:0063"
+        },
+        {
+          "name": "Press B on Title Screen for Build Date, Checksum Viewer, and Sound Test",
+          "code": "FFEE9A:5656"
+        }
+      ]
+    }
+  ]
+}

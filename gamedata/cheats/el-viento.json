@@ -1,0 +1,221 @@
+{
+  "master_codes": [
+    {
+      "code": "ATBT-AA4G"
+    }
+  ],
+  "sets": [
+    {
+      "crc32": [
+        "070a1ceb",
+        "41f0daa6",
+        "c1c7b2ac"
+      ],
+      "game_genie": [
+        {
+          "name": "1 hit kills motorcycles, cars, bosses, etc.",
+          "code": "ALEA-AA8G"
+        },
+        {
+          "name": "Almost Infinite HP",
+          "code": "AXCA-AA50"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AVAT-AA5N"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AVDT-AA3A"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AXBT-AA9J\nAXBT-AA7C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ADBT-AA8J"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ADCA-AA40"
+        },
+        {
+          "name": "Invincibility/Untouchable",
+          "code": "R1BT-A60C"
+        },
+        {
+          "name": "Invincibility/Untouchable",
+          "code": "R1CA-A6WT"
+        },
+        {
+          "name": "Invinicibility",
+          "code": "AMCA-AA4W"
+        },
+        {
+          "name": "Jump Height Modifier",
+          "code": "TCNA-B94A"
+        },
+        {
+          "name": "Jump Height Modifier",
+          "code": "TCNA-B98R"
+        },
+        {
+          "name": "Keeps Flame Weapon At Full Strength All The Time",
+          "code": "SGLA-AYTC"
+        },
+        {
+          "name": "Most enemies on foot don't move",
+          "code": "AMJT-AA70"
+        },
+        {
+          "name": "Most enemy bullets pass right thru you (no knock-back)",
+          "code": "ADHA-AA8T"
+        },
+        {
+          "name": "MP is always full",
+          "code": "AWLA-AA2C"
+        },
+        {
+          "name": "Pause the game and press C to increase your Magic Abilities, B to Skip Levels, and A to enable Slow Motion Gameplay",
+          "code": "AWGT-B66L\nAWGT-AA6R"
+        },
+        {
+          "name": "Pause the game and press C to increase your Magic Abilities, B to Skip Levels, and A to enable Slow Motion Gameplay",
+          "code": "AWHA-B622\nAWHA-AA26"
+        },
+        {
+          "name": "Protection from bosses, flames, spikes, etc.",
+          "code": "AXCA-AA3T"
+        },
+        {
+          "name": "Start a new game with 3 magic abilities",
+          "code": "AP9T-AAFL"
+        },
+        {
+          "name": "Start a new game with all 5 magic abilities",
+          "code": "AZ9T-AAFL"
+        },
+        {
+          "name": "Start a new game with max MP",
+          "code": "RB9T-AAE4"
+        },
+        {
+          "name": "Start a new game with more MP",
+          "code": "GB9T-AAE4"
+        },
+        {
+          "name": "Start on Test Level",
+          "code": "AB9A-AADW"
+        },
+        {
+          "name": "Start with 5 Continues, instead of 3",
+          "code": "AZBA-AAA8"
+        },
+        {
+          "name": "Start with 5 Continues, instead of 3",
+          "code": "AZDT-AAGW"
+        },
+        {
+          "name": "Start with 7 Continues",
+          "code": "A7BA-AAA8"
+        },
+        {
+          "name": "Start with 7 Continues",
+          "code": "A7DT-AAGW"
+        },
+        {
+          "name": "Start with 9 Continues",
+          "code": "BFBA-AAA8"
+        },
+        {
+          "name": "Start with 9 Continues",
+          "code": "BFDT-AAGW"
+        },
+        {
+          "name": "Stops Player From Taking Damage From Most Enemies",
+          "code": "SHCA-AYX0"
+        },
+        {
+          "name": "Super Jump",
+          "code": "LCNA-B98R"
+        },
+        {
+          "name": "Walk thru walls",
+          "code": "ACPA-AA3R"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "6091c36e"
+      ],
+      "game_genie": [
+        {
+          "name": "Can throw 4 Boomerangs instead of 2",
+          "code": "AV9T-AAFC"
+        },
+        {
+          "name": "Mp Is Always Full",
+          "code": "AWKT-AA5Y"
+        },
+        {
+          "name": "Start a new game with 3 Magic Abilities",
+          "code": "AP9T-AAA6"
+        },
+        {
+          "name": "Start a new game with 5 Magic Abilities",
+          "code": "AZ9T-AAA6"
+        },
+        {
+          "name": "Start a new game with max MP",
+          "code": "LB9T-AAAN"
+        },
+        {
+          "name": "Start a new game with more MP",
+          "code": "GB9T-AAAN"
+        },
+        {
+          "name": "Start at Test Level",
+          "code": "AB9A-AAH6"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Continues",
+          "code": "FFFE11:0009"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFAB3B:0027"
+        },
+        {
+          "name": "Infinite Magic",
+          "code": "FFAC91:0010"
+        },
+        {
+          "name": "Infinite Max Energy",
+          "code": "FFAB3B:0096"
+        },
+        {
+          "name": "Infinite Max Magic",
+          "code": "FFAC91:0096"
+        },
+        {
+          "name": "Max Energy",
+          "code": "FFAB3F:0060"
+        },
+        {
+          "name": "Max Magic",
+          "code": "FFAC95:0096"
+        },
+        {
+          "name": "Super Jump",
+          "code": "FF9139:00FA"
+        }
+      ]
+    }
+  ]
+}

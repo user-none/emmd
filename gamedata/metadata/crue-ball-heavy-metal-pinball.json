@@ -1,0 +1,171 @@
+{
+  "title": "Crue Ball: Heavy Metal Pinball",
+  "category": "Games",
+  "developer": "NuFX",
+  "genres": [
+    "Pinball"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        },
+        {
+          "score": 66
+        },
+        {
+          "score": 67
+        },
+        {
+          "score": 58
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50386-XX",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "707201"
+        },
+        {
+          "region": "eu",
+          "number": "E031SMX1"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-11"
+        },
+        {
+          "region": "eu",
+          "date": "1992-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4b195fc0",
+          "md5": "d062b85cbbd54f57de313d09e5c0bfec",
+          "sha1": "f0c62f1beb4126d1d1d1b634d11fcd81f2723704",
+          "sha256": "967084a51e95f7b56a01800deaa3b59235edad74f309a5d09b55e3c13697d3f0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Crue Ball - Heavy Metal Pinball (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Attention Headbangers!\n\nThe Ultimate Heavy Metal Pinball Concert is about to begin!\n\nYou just got Front Row tickets to a no-holds-barred, totally-rockin' Metalfest. It's up to you to blast the anti-rock forces and crank up the volume to the max. Crue Ball gives you a backstage pass to the ultimate Pinball tour.\n\n- Blistering soundtrack features three Motley Crue hits\n- Nine rippin' volume levels (that's play levels, dude)\n- Special appearance by Motley Crue's Alister Fiend\n- Created by designers of real pinball\n- Loads of skill shots and nasty enemies"
+        }
+      ]
+    }
+  ]
+}

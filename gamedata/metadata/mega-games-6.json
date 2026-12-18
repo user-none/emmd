@@ -1,0 +1,71 @@
+{
+  "title": "Mega Games 6",
+  "category": "Games",
+  "developer": "Sega Europe",
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1188",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1188-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-06-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "b66fb80d",
+          "md5": "509e5a476d07aba79dc461c29f71fc69",
+          "sha1": "42f29050e071c3086be35452d917debf25648b23",
+          "sha256": "4df1b17e678e185ca258470732907894199044e347f86482a41dc9fad26f85d5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega Games 6 (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "- World Cup Italia '90\n- Golden Axe\n- Streets of Rage\n- The Revenge of Shinobi\n- Super Hang-On\n- Columns"
+        }
+      ]
+    }
+  ]
+}

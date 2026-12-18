@@ -1,0 +1,161 @@
+{
+  "title": "Dino Land",
+  "category": "Games",
+  "developer": "Wolf Team",
+  "genres": [
+    "Pinball"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.3207
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-32043-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Chou Touryuu Retsuden: Dino Land"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "超闘竜烈伝ディノランド"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-32043"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Wolf Team"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-08-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "81f939de",
+          "md5": "3ec32aa6a689f562e0dad40a10f2f844",
+          "sha1": "4bee752cd2205d60b9d3c7a58e0e90a4837522de",
+          "sha256": "1a4e160322f14a4c0f03603125049f751238e470572e0dda660b009256e29539",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Chou Touryuu Retsuden - Dino Land (Japan) (En)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-32043-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-49076"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "5fe351b8",
+          "md5": "804c5c0644d9318ba294ee6ef6503933",
+          "sha1": "e55937e48a0c348ba3db731a8722dae7f39dede5",
+          "sha256": "7d03876d67e82beb4bc07141477c57b56e6023eb8226db03121f0a7e97dbf129",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dino Land (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Ever played a 3-dimensional prehistoric pinball game? 'Didn't think so. That's why Dinoland is such a crazy, zany game! Join DINO-Bunz and his friends on a wild, prehistoric adventure - pinball style. DINO's heroic adventures begin when he must protect his sweetheart, Meeshell, from gigantic, vicious and carnivorous dinosaurs. Not to mention those flying pterodactyl beasties! Dinoland is simple to play, yet filled with lots of pinball action and great scenery. If you're a dinosaur lover, then Dinoland will amuse you. If you're a pinball lover, then you'll flip over it. It's fun. It's different. It's Dinoland!"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-32043-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "6e5aee10",
+          "md5": "24cb8fa645610709e77c9300fa2cfbdc",
+          "sha1": "4a44c558e079893d3a13a5d68d17cf4d59d036f2",
+          "sha256": "41fcad5c5df78c5d0ee198a93d5b81ee7b7efb16bb9f228c12e655b6bddb5de4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dino Land (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

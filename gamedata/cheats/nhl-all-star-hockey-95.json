@@ -1,0 +1,29 @@
+{
+  "sets": [
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Infinite Time (Minutes)",
+          "code": "FF57C4:0063"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FF57C5:0063"
+        },
+        {
+          "name": "Team 2 Score Always 0",
+          "code": "FF5B02:00"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FF50B1:00"
+        }
+      ]
+    }
+  ]
+}

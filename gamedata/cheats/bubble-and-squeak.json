@@ -1,0 +1,73 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-01509600"
+      ],
+      "game_genie": [
+        {
+          "name": "Enabled Password Code Infinite Hearts",
+          "code": "AC8A-AA6G"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AL8A-AA6L"
+        },
+        {
+          "name": "Infinite Health Alt",
+          "code": "HB3T-BE08"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AL8A-AA64"
+        },
+        {
+          "name": "Infinite Lives Alt",
+          "code": "HB3T-BE0A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AC8A-AR40"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "AE3T-AACR"
+        },
+        {
+          "name": "Start with 20 lives",
+          "code": "CT3T-AACR"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "AY3T-AACR"
+        },
+        {
+          "name": "Start with 50 lives",
+          "code": "GJ3T-AACR"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BE3T-AACR"
+        },
+        {
+          "name": "Start with 99 lives",
+          "code": "NN3T-AACR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FFAC67:0003"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFAC66:0003"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFAC65:0003"
+        }
+      ]
+    }
+  ]
+}

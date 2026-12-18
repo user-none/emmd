@@ -1,0 +1,204 @@
+{
+  "title": "Fatal Labyrinth",
+  "category": "Games",
+  "developer": "Sega R&D 9",
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 51
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 55
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001309-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1309"
+        },
+        {
+          "region": "eu",
+          "number": "1309"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-04"
+        },
+        {
+          "region": "eu",
+          "date": "1991"
+        }
+      ],
+      "media": [
+        {
+          "size": 131072,
+          "crc32": "5f0bd984",
+          "md5": "f4550e6ca0b6c8a9de2376f85bdc6a8a",
+          "sha1": "c136cb3fae1914a8fe079eb28c4533af5d8774e2",
+          "sha256": "671782a5b25d7abac07e084a7efe0d02a1248f5fb894713a34b3f8b05d637695",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Fatal Labyrinth (USA, Europe) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Dragonia has arisen! Darkness will consume the world unless the Holy Goblet is taken from the Dragon's vile talons. You are Trykaar, a brave swordsman chosen by the villagers to rescue them from eternal doom.\n\nBravely enter Dragonia Castle. Uncover a vast array of weapons and magic, with their uses revealed as you journey upward through ever-changing mazes. But be forewarned; there are no maps to aid you since you'll never see the Castle the same way twice. You're on your own.\n\nWhether you are new to dungeon travel or a veteran of many miles, Fatal Labyrinth holds surprises and high adventure that will keep your sword flashing headlong into the clutches of the Dragon's minions."
+        }
+      ]
+    },
+    {
+      "label": "Game no Kanzume Otokuyou",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "00001309-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shi no Meikyuu: Labyrinth of Death"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "死の迷宮"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 131072,
+          "crc32": "40c44cd3",
+          "md5": "dc33589a54bce1aea844daba9c9bd547",
+          "sha1": "a854b4fb96e34183fbe462e23a2a0bf7dd6d9f09",
+          "sha256": "865f17365d0135609d33c7aac88f8b566b950baa22c29914fde466fdcaae80b9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shi no Meikyuu - Labyrinth of Death (Japan) (En,Ja) (Game no Kanzume Otokuyou)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

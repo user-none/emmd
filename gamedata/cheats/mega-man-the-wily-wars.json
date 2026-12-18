@@ -1,0 +1,412 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-12046-00"
+      ],
+      "code": "AJBT-AA5J",
+      "required": true
+    },
+    {
+      "ids": [
+        "T-12053-00"
+      ],
+      "code": "REBT-A6XL",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-12046-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Always Drop Item Modifier",
+          "code": "96GT-DJ4J\nATGT-CA4C"
+        },
+        {
+          "name": "Always Drop Item Modifier",
+          "code": "AAGT-DJ4J\nATGT-CA4C"
+        },
+        {
+          "name": "Always Have 9 Energy Tanks (Megaman 3 only)",
+          "code": "RH0A-A6WN\n9X0A-BGCR\nBH0A-AACT"
+        },
+        {
+          "name": "Always Have All Weapons (Megaman 1 only)",
+          "code": "RHVT-A6TY\nRHWA-A6VR"
+        },
+        {
+          "name": "Always Have All Weapons And All Items (Megaman 2 only)",
+          "code": "A5YA-AA6T\nB5YT-AA62"
+        },
+        {
+          "name": "Always Have All Weapons And All Rush items (Megaman 3 only)",
+          "code": "A51T-AA50\nRH2T-A6ZN"
+        },
+        {
+          "name": "Blink 1.5x Longer After Being Hit",
+          "code": "W5ZT-EAG0\nSDYT-EABC"
+        },
+        {
+          "name": "Blink 2x Longer After Being Hit",
+          "code": "0XZT-EAG0\nW5YT-EABC"
+        },
+        {
+          "name": "Blink 3x Longer After Being Hit",
+          "code": "99ZT-EAG0\n6HYT-EABC"
+        },
+        {
+          "name": "Can Always Access Wily Tower Game",
+          "code": "ATNA-CAFG"
+        },
+        {
+          "name": "Can Have 5 Bullets On The Screen At The Same Time (instead of 3)",
+          "code": "ACYT-NLH2"
+        },
+        {
+          "name": "Debug Fly Mode",
+          "code": "RHVA-E6YJ\nRHVT-E61T"
+        },
+        {
+          "name": "Enable Sliding In Megaman 1 And Megaman 2 Games",
+          "code": "AMSA-EA4N"
+        },
+        {
+          "name": "Extra Lives Are Worth 5 Lives",
+          "code": "SEEA-DYWG"
+        },
+        {
+          "name": "High Jump",
+          "code": "FXXT-EAAG"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "D44A-AA8N\nAC4T-AA2J\nAW5A-AA3A"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AX1A-EA7T"
+        },
+        {
+          "name": "Infinite Use Of Weapons, Rush and Items",
+          "code": "RHJT-E6Z6"
+        },
+        {
+          "name": "Invincible Against Enemies",
+          "code": "J4CT-AA3E"
+        },
+        {
+          "name": "Invincible Against Spikes",
+          "code": "H51T-EA50"
+        },
+        {
+          "name": "Jump in Midair",
+          "code": "RHTA-E6Z8"
+        },
+        {
+          "name": "Large Energy Pellets Fully Restore Health",
+          "code": "DTDT-CAGA"
+        },
+        {
+          "name": "Large Energy Pellets Restore 1.5x More Health",
+          "code": "B6DT-CAGA"
+        },
+        {
+          "name": "Large Energy Pellets Restore 2x More Health",
+          "code": "CTDT-CAGA"
+        },
+        {
+          "name": "Large Health Power-ups Completely Fill Your Health",
+          "code": "WJDT-CCDY"
+        },
+        {
+          "name": "Large Weapon Capsules Restore 1.5x More Weapon Energy",
+          "code": "B6EA-CAA2"
+        },
+        {
+          "name": "Large Weapon Capsules Restore 2x More Weapon Energy",
+          "code": "CTEA-CAA2"
+        },
+        {
+          "name": "Large Weapon Power-ups Completely Fill Up Your Weapon Energy",
+          "code": "DTEA-CAA2"
+        },
+        {
+          "name": "Magnet Beam Lasts Twice As Long",
+          "code": "PAJA-GCHL"
+        },
+        {
+          "name": "Makes the default controller config the same as NES (A = Shoot, B = Jump)",
+          "code": "ADLT-AATA\nADLT-BAAJ\nADLT-AAJT"
+        },
+        {
+          "name": "Megaman Keeps Sliding Until You Hit An Obstacle Or Edge",
+          "code": "AMRT-EA7J"
+        },
+        {
+          "name": "Megaman Slides Twice As Far",
+          "code": "FXSA-EAFR"
+        },
+        {
+          "name": "Megaman's bullet speed is 33% faster",
+          "code": "ADHT-EJGW\nADHT-F384"
+        },
+        {
+          "name": "Megaman's bullet speed is 67% faster",
+          "code": "ADHT-ELGW\nADHT-F184"
+        },
+        {
+          "name": "Most Enemies And Bosses Dies Automatically As Soon as They Appear On Screen.",
+          "code": "AW5T-AA3C"
+        },
+        {
+          "name": "Most Enemies Are Gone",
+          "code": "AEPT-AAH8"
+        },
+        {
+          "name": "No delay when beginning to walk from standing position",
+          "code": "AMNA-EA9J"
+        },
+        {
+          "name": "One Hit Kills Enemies And Bosses",
+          "code": "RG5A-A6TG"
+        },
+        {
+          "name": "Pause The Game To Add An Energy Tank To Your Inventory",
+          "code": "AM0A-AA4N\nHH0A-BEWT"
+        },
+        {
+          "name": "Press Up To Fly",
+          "code": "RHTT-E6X0"
+        },
+        {
+          "name": "Small Energy Pellets Restore 2x More Health",
+          "code": "FEDT-DTZG"
+        },
+        {
+          "name": "Small Energy Pellets Restore 4x More Health",
+          "code": "FEDT-DAZG"
+        },
+        {
+          "name": "Small Health Power-ups Completely Fill Your Health",
+          "code": "WJDT-CCDW"
+        },
+        {
+          "name": "Small Health Power-ups Give You 3x As Much Health",
+          "code": "FEDT-D2ZG"
+        },
+        {
+          "name": "Small Health Power-ups Give You An Energy Tank Instead",
+          "code": "8TDT-CADW"
+        },
+        {
+          "name": "Small Health Power-ups Give You An Extra Life Instead",
+          "code": "2TDT-CADW"
+        },
+        {
+          "name": "Small Health Power-ups Give You The Magnet Beam (M) in Megaman 1",
+          "code": "RADT-CCDW"
+        },
+        {
+          "name": "Small Health Power-ups Make you instantly finish the level and get The Weapon From That Level",
+          "code": "L2DT-CCDW"
+        },
+        {
+          "name": "Small Weapon Capsules Restore 2x More Weapon Energy",
+          "code": "GNDT-DT06"
+        },
+        {
+          "name": "Small Weapon Capsules Restore 4x More Weapon Energy",
+          "code": "GNDT-DA06"
+        },
+        {
+          "name": "Small weapon power ups give you 3x as much weapon energy",
+          "code": "GNDT-D206"
+        },
+        {
+          "name": "Super High Jump",
+          "code": "DDXT-EAAG"
+        },
+        {
+          "name": "Take Less Damage",
+          "code": "FRCT-BLVY"
+        },
+        {
+          "name": "Take Much Less Damage",
+          "code": "FRCT-BGVY"
+        },
+        {
+          "name": "Walk Through Walls",
+          "code": "RG1T-E6Y4\nRG1A-E61A"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1-Hit Death For Bosses (All Megaman Games)",
+          "code": "FFB81E:0100"
+        },
+        {
+          "name": "Add This Code With Infinite Weapons Codes To Prevent The Game From Freezing Each Time You Pick-Up A Weapon Recharge Capsule",
+          "code": "FFAD98:1C00"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFA3FE:1C00"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFCB39:0009"
+        },
+        {
+          "name": "Invincible (Walk Through Anything)",
+          "code": "FFA436:0500"
+        },
+        {
+          "name": "Slot 1",
+          "code": "FFCBCE:0100"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-12053-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Auto Destroy All Enemies",
+          "code": "AL3T-AA4W"
+        },
+        {
+          "name": "Can Pick Dr. Wily From The Start In Megaman 2",
+          "code": "A4GA-CA42"
+        },
+        {
+          "name": "Can pick Wily's Tower on a new game",
+          "code": "ATNA-CAEW"
+        },
+        {
+          "name": "Cutman's weapon goes a full screen to the left",
+          "code": "AAGT-H32G"
+        },
+        {
+          "name": "Cutman's weapon goes a full screen to the right",
+          "code": "AAGA-GJH8"
+        },
+        {
+          "name": "Enable Sliding In Megaman 1 And Megaman 2 Games",
+          "code": "AMSA-EA48"
+        },
+        {
+          "name": "Go Into The Menu And Exit To Refill Your Health For Megaman 2",
+          "code": "AMZA-AAG6"
+        },
+        {
+          "name": "Go Into The Menu And Exit To Refill Your Health For Megaman 3",
+          "code": "AM4A-AAH6"
+        },
+        {
+          "name": "Go Into The Menu And Exit To Refill Your Health For Wily's Tower",
+          "code": "AM9T-AAHA"
+        },
+        {
+          "name": "Have 1st 8 bosses defeated with Protoman available",
+          "code": "FLPT-CN9A\nEWRA-CN24"
+        },
+        {
+          "name": "Have all weapons for Rockman 1 with option to fight Dr. Wily",
+          "code": "9TRT-DCC0"
+        },
+        {
+          "name": "Infinite E-Tanks After You Collect One For Megaman 2",
+          "code": "AXZA-AA7W"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ALCT-AA3Y"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AM1A-EA8C"
+        },
+        {
+          "name": "Infinite weapon energy for all 3 games",
+          "code": "BMJT-EA8E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "CDVA-ER82\nAXTA-EN30"
+        },
+        {
+          "name": "Jump in Midair",
+          "code": "RHTA-E60T"
+        },
+        {
+          "name": "On Conveyor Belts That Go To The Left, Megaman's Not Affected For Megaman 2",
+          "code": "AJ4A-EADE"
+        },
+        {
+          "name": "On Conveyor Belts That Go To The Right, Megaman's Not Affected For Megaman 2",
+          "code": "AJ4A-EAD4"
+        },
+        {
+          "name": "Rockman's normal suit mod",
+          "code": "9W3T-BGMC\nAA3T-AADE"
+        },
+        {
+          "name": "Rockman's Normal Suit Modifier",
+          "code": "9W3T-BGMC"
+        },
+        {
+          "name": "Speeds up gameplay",
+          "code": "REHT-A6W8"
+        },
+        {
+          "name": "Stage Modifier For Any of The 3 Games (Just Select Any Boss)",
+          "code": "9XHT-BGLY"
+        },
+        {
+          "name": "Start with 2 times the health for all 3 games",
+          "code": "HDXA-EAC6"
+        },
+        {
+          "name": "Start With 66 E-Tanks For Megaman 3",
+          "code": "AM0A-AAB4"
+        },
+        {
+          "name": "Start With A Lot of E-Tanks For Megaman 2",
+          "code": "ASXA-AABJ"
+        },
+        {
+          "name": "Start with all weapons and all rush",
+          "code": "DT2A-CN8W"
+        },
+        {
+          "name": "Start with all weapons and items",
+          "code": "DT2A-CN6L"
+        },
+        {
+          "name": "Start with all weapons except for the platform weapon",
+          "code": "BJ2A-CN4G"
+        },
+        {
+          "name": "Start with platform weapon",
+          "code": "A22A-CN5E"
+        },
+        {
+          "name": "Start With The 1st 8 Bosses Defeated (But No Weapons) For Megaman 3",
+          "code": "A4PT-CA82"
+        },
+        {
+          "name": "This changed Cutman's weapon graphics, when thrown, to Shadow Blade",
+          "code": "FEGT-GABE"
+        },
+        {
+          "name": "Walkthrough Enemies, Bosses, And Some Hazards For Each Game",
+          "code": "ALCT-AAAL"
+        }
+      ]
+    }
+  ]
+}

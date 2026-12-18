@@ -1,0 +1,162 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "G-4126-00"
+      ],
+      "code": "ATBT-AA54"
+    },
+    {
+      "ids": [
+        "MK-1555-00"
+      ],
+      "code": "ATBT-AA5G"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "G-4126-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Continue with ?? Lives",
+          "code": "AY7T-MA8C"
+        },
+        {
+          "name": "Enable Debug Invincibility",
+          "code": "F5TT-CA8J"
+        },
+        {
+          "name": "Infinie Lives",
+          "code": "ALCT-AA68"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AMZT-LA50"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AJHT-JA4W\nAKMA-CA4G\nAKSA-CA3W"
+        },
+        {
+          "name": "Infinite Timer in Bonus Stages",
+          "code": "AX4T-AA62\nAX8A-AA40"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RHVA-C6VY"
+        },
+        {
+          "name": "Start with ?? Lives",
+          "code": "AZ6A-BA2T"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RYHT-J6WW\nRZMA-C6WG\nRZSA-C6VW"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "G-4126-00",
+        "MK-1555-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Disable Debug Invincibility",
+          "code": "FFAEF1:0000"
+        },
+        {
+          "name": "Enable Debug Invincibility",
+          "code": "FFAEF1:00FF"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1555-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Continue with ?? Lives",
+          "code": "AZFT-MA2C"
+        },
+        {
+          "name": "Enable Debug Invincibility",
+          "code": "F50A-CA4C"
+        },
+        {
+          "name": "Get Dropped At The Spot After A Special Stage",
+          "code": "BK8A-AA96"
+        },
+        {
+          "name": "High moon jump with slow descent.",
+          "code": "CBSA-CAA8"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AM9A-LA4E"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJRA-JA60\nAKRA-CA2A\nAKWA-CA5N"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALCT-AA9W"
+        },
+        {
+          "name": "Infinite Time (Bonus Rooms)",
+          "code": "AX7T-AA22\nAX7T-AA4G"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AABT-AEG4"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RH0A-C6ZR"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYRA-J6Y0\nRZRA-C6TA\nRZWA-C6XN"
+        },
+        {
+          "name": "Invincibility And Level Select",
+          "code": "AABT-ANG4"
+        },
+        {
+          "name": "Invincibility, Level Select, And All Hidden Items Are Shown With A Blue Star",
+          "code": "AABT-B8G4"
+        },
+        {
+          "name": "Jump in Midair",
+          "code": "AB0T-CC6N\n8B0T-CCER\nRF0T-C6YT"
+        },
+        {
+          "name": "Start with 9 Continues, instead of 5, like the Japanese version",
+          "code": "9V5T-BCAG\nBF5T-AAAJ"
+        },
+        {
+          "name": "Start with ?? Lives",
+          "code": "AZ5T-BA9E"
+        },
+        {
+          "name": "Super high moon jump with slow descent.",
+          "code": "BKSA-CAA8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FFC038:0004"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFE578:0063"
+        }
+      ]
+    }
+  ]
+}

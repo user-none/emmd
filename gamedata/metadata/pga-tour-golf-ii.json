@@ -1,0 +1,303 @@
+{
+  "title": "PGA Tour Golf II",
+  "category": "Games",
+  "developer": "Polygames",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.2
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50486-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "715501"
+        },
+        {
+          "region": "eu",
+          "number": "E213SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-03"
+        },
+        {
+          "region": "eu",
+          "date": "1993-02-19"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "16b2d816",
+          "md5": "a8a4ac77c66d60e862a0dc3b65e2b14d",
+          "sha1": "cab753b958b336dab731407bd46429de16c6919f",
+          "sha256": "5e29e6438a4d850254d9a669bbb857c3eb944a15ed91323213d725371b64fa47",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "PGA Tour Golf II (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "If It's on the Tour, It's in the Game!\n\nThe only Sega Genesis game with all the sights, sounds, and shots of the PGA Tour. Now the ultimate big money shootout: a new skins challenge you can play on any course. Plus all new digitized sounds.\n\n6 unique TPC courses. Plus 5 actual PGA Tour tournaments. Every hole's designed from the original course blueprints, right down to each hazard, bunker, green, fairway, and rough.\n\nThe EA Sports coverage follows every bounce of the ball. Multiple camera angles, instant replay, and the new Hole Browser that lets you be the cameraman. Real PGA Tour pros preview each hole with helpful hints and spectacular fly-by views.\n\nThe unique 3-D putting grid rotates to expose the subtle curves and contours of each green. Crouch down to read the breaks from a Tour pro's perspective.\n\nMore Challenges in PGA Tour Golf II!\n- 6 courses\n- 5 tournaments\n- 60 PGA Tour pros\n- A skins challenge\n- More stats - even track your skins winnings!\n- Play with the pros! Compete against our 10 featured Tour pros.\n- Introducing the Draw and Fade Meter for improved ball physics\n- Battery back-up saves tournaments, players, prize money, and stats\n- Special shots: chips, punches, and fringe putts\n- 10 different ball lies\n- Dynamic wind conditions\n- All new graphics with fully digitized sounds\n- Improved Automatic Caddy"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev 1",
+      "id": "T-50486-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "715501"
+        },
+        {
+          "region": "eu",
+          "number": "E213SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e82b8606",
+          "md5": "adb33c74e368ef21b04903eadc6244cf",
+          "sha1": "12d5236a4ff23c5b1e4f452b3abd3d48e6e55314",
+          "sha256": "54aab95c1b8f1f82fd3cd347ea154e299b7b932e56bea5070358240d67de4e8c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "PGA Tour Golf II (USA, Europe) (Rev 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106113-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＰＧＡツアーゴルフII"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20009"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-04-16"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c05b7a4a",
+          "md5": "2fbdef7aaec61d9b57b425e6a2068295",
+          "sha1": "a5896f2f019530929194a6d80828d18b859b9174",
+          "sha256": "8ff58e4a9a9adaea36e0768a19c716ccc810731fff3ecf60028f2bdbb1d9ab74",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "PGA Tour Golf II (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "PGAツアーに参加しませんか。\n\n『PGAツアーゴルフII』は世界で最も優秀なトーナメント・プロゴルファーたちと一緒に世界最上級のコースをまわる本格的ゴルフゲームです。トーナメントモードでは、アメリカのゴルフ界をリードするプロゴルファーたちが多数登場します。一緒にコースをまわったり、的確なアドバイスを受けたり、気分は本当のPGAツアーに参加しているようです。優れた操作性。数々の名コースを忠実に再現したグラフィックス。自分のプレイを繰り返し見れるインスタント・リプレイ機能など、ゴルフゲームの醍醐味を存分にお楽しみください。また、初心者には、練習コースも用意されています。練習を重ねて、世界のトッププロを目指しましょう。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Why not join the PGA Tour?\n\n\"PGA Tour Golf II\" is a full-fledged golf game in which you play the world's finest courses together with the world's best tournament pro golfers. In Tournament Mode, many of the pro golfers leading the American golf world appear. Playing the course together with them and receiving their precise advice, you will feel as if you are really taking part in the PGA Tour. Excellent controls. Graphics that faithfully recreate many famous courses. An instant replay function that lets you watch your play again, and more - enjoy the true pleasures of a golf game to the fullest. A practice course is also provided for beginners. Keep practicing and aim to become one of the world's top pros."
+        }
+      ]
+    },
+    {
+      "label": "HeartBeat Catalyst",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-50086-00",
+      "regions": [
+        "us"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "HeartBeat Corporation"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3eff8b37",
+          "md5": "c0f0040844938b88b4ab5f318f6f5610",
+          "sha1": "c9c18b389a9afc5f30ab5d457f8f72e1966ff1e6",
+          "sha256": "ddcd866efc4c77056a0fc7857f2b2471532943ec3b7991f18c70b8c3fa1b68f4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "PGA Tour Golf II (USA) (HeartBeat Catalyst)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "If It's On The Tour, It's In The Game!\n\nThe only Sega Genesis game with all the sights, sounds, and shots of the PGA TOUR. Now the ultimate big money shootout: a new skins challenge you can play on any course. Plus all new digitized sounds.\n\n6 unique TPC courses. Plus 5 actual PGA TOUR tournaments. Every hole's designed from the original course blueprints, right down to each hazard, bunker, green, fairway, and rough.\n\nThe EA SPORTS coverage follows every bounce of the ball. Multiple camera angles, instant replay, and the new Hole Browser that lets you be the cameraman. Real PGA TOUR pros preview each hole with helpful hints and spectacular fly-by views.\n\nThe unique 3-D putting grid rotates to expose the subtle curves and contours of each green. Crouch down to read the breaks from a TOUR pro's perspective.\n\nMore Challenges in PGA Tour Golf II!\n\n- 6 courses\n- 5 tournaments\n- 60 PGA TOUR pros\n- A skins challenge\n- More stats - even track your skins winnings!\n- Play with the pros! Compete against our 10 featured TOUR pros.\n- Introducing the Draw and Fade Meter for improved ball physics\n- Battery back-up saves tournaments, players, prize money, and stats\n- Special shots: chips, punches, and fringe putts\n- 10 different ball lies\n- Dynamic wind conditions\n- All new graphics with fully digitized sounds\n- Improved Automatic Caddy"
+        }
+      ]
+    }
+  ]
+}

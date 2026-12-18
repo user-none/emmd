@@ -1,0 +1,313 @@
+{
+  "title": "Dr. Robotnik's Mean Bean Machine",
+  "category": "Games",
+  "developer": "Sega CS1",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        },
+        {
+          "score": 88
+        },
+        {
+          "score": 93
+        },
+        {
+          "score": 96
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1706-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1706"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c7ca517f",
+          "md5": "4d6bdac51d2f5969a91496142ea53232",
+          "sha1": "aa6b60103fa92bc95fcc824bf1675e411627c8d3",
+          "sha256": "882e25427763260fa6d028c965b314fc5673560d82ec065cf154a1274e343ffe",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dr. Robotnik's Mean Bean Machine (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Evil Dr. Robotnik has invented a machine that turns good folks into rotten robots! Village bean folk from the planet Mobius are being rounded up by the Doctor's henchbots and thrown into his dungeons. There they await their turn in his latest evil masterpiece!\n\n- An addicting, fun-filled puzzle! Unite four beans of the same color so they can stick together and escape!\n- Defeat characters from the Adventures of Sonic The Hedgehog TV series, including Dr. Robotnik and his wicked henchbots!\n- Three ways to play! Challenge a friend, go head-to-head with Dr. Robotnik or practice on your own."
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id_use": "none",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4d0e5273",
+          "md5": "5b6e55ccc0daabf1c2a8cead5d6cdacf",
+          "sha1": "312f9a283bebc5d612a63afd2cf67eb923f4f074",
+          "sha256": "35a39e523bfe6c981769ca043f473b49c896a6eeca1bb3aaf5abde35cd0ae12c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dr. Robotnik's Mean Bean Machine (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "MK-1706-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c631bfff",
+          "md5": "69a357377ab46bed5586f8f6b0dd1157",
+          "sha1": "9d65fd99d8306b09d0cb7ce728647d223294208c",
+          "sha256": "2acb6b2fd72b4dc252e2f2c63afc5e2efceb1e08e7330e8cad82640a76e95454",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dr. Robotnik's Mean Bean Machine (USA) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1706-40",
+      "regions": [
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "kr",
+          "language": "ko-Latn",
+          "title": "Dongguri Techi Jakjeon"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "kr",
+          "number": "GM93040JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "kr",
+          "name": "Samsung"
+        }
+      ],
+      "languages": [
+        "ko"
+      ],
+      "release_dates": [
+        {
+          "region": "kr",
+          "date": "1993-11-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e32f0b1c",
+          "md5": "9565c34a058fb301a4691174d2151858",
+          "sha1": "a698c4eda62032d1f98b3e4f824b6475c2612859",
+          "sha256": "e308bd3a8cb5a35cabc69c7ffa6252930968395dd0099635c5c7e0fc90a7f8ce",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dongguri Techi Jakjeon (Korea)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1706-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1706-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-01-21"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "70680706",
+          "md5": "900edd585f9716cd2f8000791dc2b096",
+          "sha1": "8cdaca024585aab557e9a09732a298e5112ee15b",
+          "sha256": "23914cbdc4c33526281ef28c24c46fd6b3f3cdc68656842fe14d527ac46934af",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dr. Robotnik's Mean Bean Machine (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "You have to stay calm and think fast to win this highly addictive puzzle game. Play against the timer. Challenge a friend. Or use strategy to battle Dr. Robotnik's wiliest robot minions and save the citizens of Beanville from a horrible fate!"
+        }
+      ]
+    }
+  ]
+}

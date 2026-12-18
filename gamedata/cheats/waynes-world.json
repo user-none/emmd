@@ -1,0 +1,58 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Shot Kill Enemies And Bosses",
+          "code": "A5CA-AA2R"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "ATBT-AA64"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RY4A-A6TA"
+        },
+        {
+          "name": "Keep Extra Energy Round to Round",
+          "code": "AJET-AA9E"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Amplifier Power-Up",
+          "code": "FF0002:0001"
+        },
+        {
+          "name": "Infinite Time (Hundreds Digit)",
+          "code": "FF01BC:0009"
+        },
+        {
+          "name": "Infinite Time (Ones Digit)",
+          "code": "FF01BE:0009"
+        },
+        {
+          "name": "Infinite Time (Tens Digit)",
+          "code": "FF01BD:0009"
+        },
+        {
+          "name": "Unlimited Health",
+          "code": "FF00D5:000A"
+        },
+        {
+          "name": "Unlimited Life",
+          "code": "FF00D5:0005"
+        },
+        {
+          "name": "Unlimited PCB (Rapid Fire) Guitar",
+          "code": "FF00D1:0003"
+        },
+        {
+          "name": "Unlimited Schwing Power-Up",
+          "code": "FF011F:0001"
+        }
+      ]
+    }
+  ]
+}

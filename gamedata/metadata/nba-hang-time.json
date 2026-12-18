@@ -1,0 +1,172 @@
+{
+  "title": "NBA Hang Time",
+  "category": "Games",
+  "developer": "Midway Games",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-97136-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-97136"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Midway Home Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-11-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "176b0338",
+          "md5": "a2dddb13539df45f45ff4061cd6caacd",
+          "sha1": "bff36de7e0ca875b1fab84928f00999b48ff8f02",
+          "sha256": "7e984223dd6888be889e03131fc25ba9fcec38be244b87f049d4963ffec3d92f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NBA Hang Time (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Hang on for the Time of Your Life!\n\nSoar thru the air and slam one home against the big boys! This game rocks with special moves, burnin' hoops and high flyin' double dunks!\n\n- Create your own player!\n- All 29 NBA teams represented with 5 man rosters!\n- Secret codes enable hidden characters, arenas and options!\n- Play against up to 4 friends or team-up against the computer!\n- Unique features include team fire, alley oops, double dunks & spin moves!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-97136-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-97136-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Midway Home Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1997-02-21"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "edb4d4aa",
+          "md5": "f9a4e85931dcaaceded19c0c2a7aace1",
+          "sha1": "4594ba338a07dd79639c11b5b96c7f1a6e283d0c",
+          "sha256": "dc04b6b70edbd68af3204f76d7f54726dd4395320baf8adbb37e7976fe19cfdd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NBA Hang Time (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Hang on for the Time of Your Life!\n\nSoar thru the air and slam one home against the big boys! This game rocks with special moves, burnin' hoops and high flyin' double dunks!\n\n- All 29 NBA teams represented with 5 man rosters!\n- Unique features include team fire, alley oops, double dunks and spin moves!\n- Secret codes enable hidden characters, arenas and options!\n- Create your own player!\n- Play against up to 4 friends or team-up against the computer!"
+        }
+      ]
+    }
+  ]
+}

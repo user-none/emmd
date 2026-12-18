@@ -1,0 +1,40 @@
+{
+  "master_codes": [
+    {
+      "code": "R1ZT-R6VA",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Balls",
+          "code": "9T0T-PCET\nAA0T-NAEW\nHY0T-NKEY"
+        },
+        {
+          "name": "Infinite Balls",
+          "code": "AT0T-NA6N"
+        },
+        {
+          "name": "Skip Levels Before you launch the ball Hold Up Press B Or Hold Down And Press B return to previous levels",
+          "code": "RE1T-N60J"
+        },
+        {
+          "name": "Sound Test Before you launch the ball Press A+B+C",
+          "code": "AMST-LA3J"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite balls",
+          "code": "FF843D:0003"
+        },
+        {
+          "name": "Level modifier",
+          "code": "FF8439:0001"
+        }
+      ]
+    }
+  ]
+}

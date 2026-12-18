@@ -1,0 +1,56 @@
+{
+  "master_codes": [
+    {
+      "code": "RZZB-66XE",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Each Goal Worth 2 (Both players)",
+          "code": "GBVA-DJZY"
+        },
+        {
+          "name": "Each goal worth 3 (both players)",
+          "code": "GBVA-DNZY"
+        },
+        {
+          "name": "Each goal worth 5 (both players)",
+          "code": "GBVA-DYZY"
+        },
+        {
+          "name": "Each goal worth 8 (both players)",
+          "code": "GBVA-DAZY"
+        },
+        {
+          "name": "Player 1 starts each game with 10 more pts.",
+          "code": "PYNA-DYYJ"
+        },
+        {
+          "name": "Player 1 starts each game with 16 more pts.",
+          "code": "PYNA-DAYJ"
+        },
+        {
+          "name": "Player 1 starts each game with 2 more pts.",
+          "code": "PYNA-DEYJ"
+        },
+        {
+          "name": "Player 1 starts each game with 6 more pts.",
+          "code": "PYNA-DNYJ"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFFC47:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FFFC48:00"
+        }
+      ]
+    }
+  ]
+}

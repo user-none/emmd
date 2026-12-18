@@ -1,0 +1,149 @@
+{
+  "title": "Sangokushi Retsuden: Ransei no Eiyuutachi",
+  "category": "Games",
+  "developer": "TOSE",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 3,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2263
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-5504-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "三国志列伝 乱世の英雄たち"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5504"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-04-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0f56785a",
+          "md5": "fb743154895c42cbc97edf1f9f5839a5",
+          "sha1": "9b79f91060e68b9f6f48c8a5f38bc9873d03c4a9",
+          "sha256": "de90a7634f9f14e6e0227c6b1713c88ad87d631fcaaf4d1c4aa104d100bd4300",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sangokushi Retsuden - Ransei no Eiyuutachi (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "知略と武勇をつくして戦う戦乱中国の英雄群像!\n\nこの乱世を制するのは誰だ!?"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The heroes of war-torn China, fighting with all their wits and valor!\n\nWho will conquer this age of chaos!?"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-5510-00",
+      "regions": [
+        "asia"
+      ],
+      "titles": [
+        {
+          "region": "asia",
+          "language": "zh-Latn",
+          "title": "San Guo Zhi Lie Zhuan: Luan Shi Qun Ying"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "asia",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "zh"
+      ],
+      "release_dates": [
+        {
+          "region": "asia",
+          "date": "1991"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3b5cc398",
+          "md5": "08e8d635d5fca1971318917d6de3a487",
+          "sha1": "7aaa0cc1dafaa14e6d62d6c1dbd462e69617bf7e",
+          "sha256": "c989a2e35433d9148b2e1e66409f82a529f8add078b4eacff6130bc0d7e8aa0a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "San Guo Zhi Lie Zhuan - Luan Shi Qun Ying (Asia)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "asia",
+          "language": "zh",
+          "text": "制霸亂世之雄到底是誰？！\n\n狡獪心計，使用智謀；天下無敵\n勇武善戰，亂世群英大圖鑑！"
+        },
+        {
+          "region": "asia",
+          "language": "en",
+          "translated_from": "zh",
+          "text": "Who in the end is the hero who will conquer this age of chaos?!\n\nCunning schemes and clever strategy; invincible under heaven. Brave and skilled in battle - a grand illustrated roster of the heroes of a chaotic age!"
+        }
+      ]
+    }
+  ]
+}

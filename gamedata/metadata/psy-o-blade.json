@@ -1,0 +1,89 @@
+{
+  "title": "Psy-O-Blade",
+  "category": "Games",
+  "developer": "GRC",
+  "genres": [
+    "Adventure"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.7861
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-26013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サイオブレード"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-26013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sigma Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-04-27"
+        }
+      ],
+      "media": [
+        {
+          "size": 655360,
+          "crc32": "8ba7e6c5",
+          "md5": "d4e9c54c5dfa5ecfcb4177be7d3934f8",
+          "sha1": "274d98e0c04caed378f1dd489dc3741b9ad13a88",
+          "sha256": "26706ead54c450a98aac785e2d6dd66e36e0fe52c4980618b6fe7602b3a2623c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Psy-O-Blade (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "太陽系消滅の危機が迫る！コンピュータ〝ラクーン〟応答せよ…!!\n\n西暦2101年。\n人類初の太陽系外惑星への着陸に成功した後、地球への帰途にあった恒星間有人探査機『セプテミウス2』からの通信が突然途絶えた。宇宙省はただちに8名のクルーを乗せた救命艇『キャサワリー』を派遣して調査にあたらせたが『セプテミウス2』の船内に乗り込むことに成功した彼等らを待ち受けていたのは、太陽系消滅にもつながる、恐るべき陰謀だった。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The solar system faces the threat of annihilation! Computer \"Racoon\", respond...!!\n\nThe year 2101.\nAfter humanity's first successful landing on a planet outside the solar system, communications from the manned interstellar probe \"Septemius 2\", on its way home to Earth, suddenly went silent. The Space Ministry immediately dispatched the rescue craft \"Cassowary\" with a crew of 8 to investigate, but what awaited them after they succeeded in boarding \"Septemius 2\" was a terrifying conspiracy that could lead to the annihilation of the solar system."
+        }
+      ]
+    }
+  ]
+}

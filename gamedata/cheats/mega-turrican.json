@@ -1,0 +1,437 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-13086-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Allways Play Secret Level",
+          "code": "RGSA-A6V4\nACSA-AA4A"
+        },
+        {
+          "name": "Anytime You Walk Into A Wall Or Obstacle, You're Teleported To a Different Location On The Screen",
+          "code": "RY3T-A6VG"
+        },
+        {
+          "name": "Homing missile isn't lost after dying",
+          "code": "AJMT-AA7W"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "ABET-AAFJ"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "AANT-BE3N"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AAMT-BA44"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "CEMT-AADG"
+        },
+        {
+          "name": "Infinite smart bombs",
+          "code": "AKET-AA7J"
+        },
+        {
+          "name": "Infinite wheel time",
+          "code": "AJST-AA6A"
+        },
+        {
+          "name": "Invincible against last level compactors",
+          "code": "EWKA-CA68"
+        },
+        {
+          "name": "Start each life with 1 smart bomb (Except 1st life)",
+          "code": "AEMT-AAEN"
+        },
+        {
+          "name": "Start each life with 2 smart bombs (Except 1st life)",
+          "code": "AJMT-AAEN"
+        },
+        {
+          "name": "Start each life with 4 smart bombs (Except 1st life)",
+          "code": "ATMT-AAEN"
+        },
+        {
+          "name": "Start each life with homing missile (Except 1st life)",
+          "code": "9AMT-BAZW"
+        },
+        {
+          "name": "Start each life with no smart bombs (Except 1st life)",
+          "code": "AAMT-AAEN"
+        },
+        {
+          "name": "Walk Thru Walls (Interactive Version)",
+          "code": "RE3A-A60L\nRE3A-A61J"
+        },
+        {
+          "name": "Weapon levels don't decrease after dying",
+          "code": "BAMT-AA60"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13086-00"
+      ],
+      "crc32": [
+        "cde15a2a",
+        "11326504"
+      ],
+      "game_genie": [
+        {
+          "name": "Always continue on last level played",
+          "code": "ATLT-AA6G"
+        },
+        {
+          "name": "Auto Fire",
+          "code": "AA8A-AAAE"
+        },
+        {
+          "name": "Have Missile Sub Weapon",
+          "code": "AE8A-AAAJ"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "JAST-AAA4"
+        },
+        {
+          "name": "Infinite time",
+          "code": "AAST-BJ2J"
+        },
+        {
+          "name": "Invincible against most shots",
+          "code": "FJXA-AA5E"
+        },
+        {
+          "name": "Makes the starting/default weapon (and the multi-shot versions of it) much stronger",
+          "code": "GBAA-BA6L\nRFAA-A6YN"
+        },
+        {
+          "name": "Makes the starting/default weapon (and the multi-shot versions of it) stronger",
+          "code": "CBAA-BA6L\nRFAA-A6YN"
+        },
+        {
+          "name": "Moon Jump With Long Float Ability. See notes.",
+          "code": "AAZA-AEE6\nAAZA-AABE"
+        },
+        {
+          "name": "Moon Jump With Short Float Ability. See notes.",
+          "code": "AAZA-ANE6\nAAZA-AABE"
+        },
+        {
+          "name": "Multi Jumping",
+          "code": "REZA-A6W8"
+        },
+        {
+          "name": "No energy loss [invulnerability]",
+          "code": "AJTA-AA94"
+        },
+        {
+          "name": "Semi Phase Mode",
+          "code": "AAWT-AAB6"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "AENT-AADL"
+        },
+        {
+          "name": "Start with 20 lives",
+          "code": "DENT-AADL"
+        },
+        {
+          "name": "Start with 3 lives",
+          "code": "AJNT-AADL"
+        },
+        {
+          "name": "Start with 33 lives",
+          "code": "GJNT-AADL"
+        },
+        {
+          "name": "Start with 6 lives",
+          "code": "AYNT-AADL"
+        },
+        {
+          "name": "Start with 64 lives",
+          "code": "NNNT-AADL"
+        },
+        {
+          "name": "Start with 8 lives",
+          "code": "A6NT-AADL"
+        },
+        {
+          "name": "Super Slow Moon Descent When Jumping Or Falling",
+          "code": "AAZA-AEE6\nAEZA-AABE"
+        },
+        {
+          "name": "Weapon power-ups always max out weapon level",
+          "code": "1VWT-BCBE"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13086-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Disable Reverse Mode",
+          "code": "FFBC6C:0000"
+        },
+        {
+          "name": "Enable Reverse Mode",
+          "code": "FFBC6C:0004"
+        },
+        {
+          "name": "Enable Stage Skip",
+          "code": "FFBD26:0001"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "FFBD0B:0003"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFBF20:0040"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFBF26:0005"
+        },
+        {
+          "name": "Infinite Special Attacks",
+          "code": "FFBD0D:0003"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFBF29:0072"
+        },
+        {
+          "name": "Level Select - Level 1",
+          "code": "FFBF1F:00"
+        },
+        {
+          "name": "Level Select - Level 2",
+          "code": "FFBF1F:01"
+        },
+        {
+          "name": "Level Select - Level 3",
+          "code": "FFBF1F:02"
+        },
+        {
+          "name": "Level Select - Level 4",
+          "code": "FFBF1F:03"
+        },
+        {
+          "name": "Level Select - Level 5",
+          "code": "FFBF1F:04"
+        },
+        {
+          "name": "Level Select - Level 6",
+          "code": "FFBF1F:05"
+        },
+        {
+          "name": "Level Select - Level 7",
+          "code": "FFBF1F:06"
+        },
+        {
+          "name": "Phase Mode",
+          "code": "FFBCF3:001D"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13086-00"
+      ],
+      "crc32": [
+        "fe898cc9"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Stage Skip",
+          "code": "AEMA-AADT"
+        },
+        {
+          "name": "Infinite Time/Stop Time from ticking",
+          "code": "AAST-AAAA"
+        },
+        {
+          "name": "Invincibility",
+          "code": "BTWA-AN8N"
+        },
+        {
+          "name": "Invincible against enemies",
+          "code": "AAWT-AA2N"
+        },
+        {
+          "name": "Jump higher (fast jump)",
+          "code": "BAYT-AACW"
+        },
+        {
+          "name": "Jump higher (slow jump)",
+          "code": "AAYT-AASA"
+        },
+        {
+          "name": "Jump much higher (fast jump)",
+          "code": "BTYT-AACW"
+        },
+        {
+          "name": "Jump much higher (slow jump)",
+          "code": "AAYT-BJHA"
+        },
+        {
+          "name": "Slow Moon Descent When Jumping Or Falling",
+          "code": "AAZA-AEE6"
+        },
+        {
+          "name": "Start on level 2",
+          "code": "AELT-AAEJ\n9TLT-BCNG"
+        },
+        {
+          "name": "Start on level 3",
+          "code": "AJLT-AAEJ\n9TLT-BCNG"
+        },
+        {
+          "name": "Start on level 4",
+          "code": "ANLT-AAEJ\n9TLT-BCNG"
+        },
+        {
+          "name": "Start on level 5",
+          "code": "ATLT-AAEJ\n9TLT-BCNG"
+        },
+        {
+          "name": "Start on level 6",
+          "code": "AYLT-AAEJ\n9TLT-BCNG"
+        },
+        {
+          "name": "Start on level 7",
+          "code": "A2LT-AAEJ\n9TLT-BCNG"
+        },
+        {
+          "name": "Start with 1 continue",
+          "code": "AELT-AAD8"
+        },
+        {
+          "name": "Start with 11 lives",
+          "code": "BJNT-AADL"
+        },
+        {
+          "name": "Start with 2 continues",
+          "code": "AJLT-AAD8"
+        },
+        {
+          "name": "Start with 4 continues",
+          "code": "ATLT-AAD8"
+        },
+        {
+          "name": "Start with 5 continues",
+          "code": "AYLT-AAD8"
+        },
+        {
+          "name": "Start with 7 continues",
+          "code": "A6LT-AAD8"
+        },
+        {
+          "name": "Start with 9 continues",
+          "code": "BELT-AAD8"
+        },
+        {
+          "name": "Start with no continues",
+          "code": "AALT-AAD8"
+        },
+        {
+          "name": "To Restart At The Beginning of The Level, Pause The Game, Press Right, Then Unpause",
+          "code": "AF7A-ACDY"
+        },
+        {
+          "name": "To Skip To The Next Level, Pause The Game, Press B, Then Unpause",
+          "code": "RK7A-BY46\n777A-ACDW"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13086-00"
+      ],
+      "crc32": [
+        "cde15a2a"
+      ],
+      "action_replay": [
+        {
+          "name": "Have Missile Weapon",
+          "code": "FFBD12:0001"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFBF90:0099"
+        },
+        {
+          "name": "Most Powerful Weapon",
+          "code": "FFBD0F:0002"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13086-00"
+      ],
+      "crc32": [
+        "cde15a2a",
+        "11326504"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Invincibility",
+          "code": "RYWT-A6VW\nRZRT-A6ZY\nR02T-A60J\nR1GT-A6W8\nRYWT-A6Z2\nR0AT-C6ZN\nR0KA-C6ZA\nRYXA-A6XG"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-93246-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "ATST-AA20"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "AKET-AA7N"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AJNT-AA32"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AJST-AA4N"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJMT-AA5L"
+        },
+        {
+          "name": "Infinite Wheel",
+          "code": "AJST-AA6E"
+        },
+        {
+          "name": "Keep Homing Missile After The Death",
+          "code": "AJMT-AA70"
+        },
+        {
+          "name": "Keep Power of Weapon After The Death",
+          "code": "BAMT-AA64"
+        }
+      ]
+    }
+  ]
+}

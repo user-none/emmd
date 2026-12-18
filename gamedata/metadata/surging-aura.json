@@ -1,0 +1,115 @@
+{
+  "title": "Surging Aura",
+  "category": "Games",
+  "developer": "Japan Media Programming",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2222
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-5522-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サージングオーラ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5522"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-03-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "65ac1d2b",
+          "md5": "fd630f3dd0d60fb68574ec12c0a6ffbd",
+          "sha1": "9f14cd11cfa499cdd58248de81db30f9308326e5",
+          "sha256": "5a3f2f98cd28170059471256c50c6660395a9637100d3d78cbb05cda8fd9538d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Surging Aura (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "壮大な物語が展開する大望の傑作ロープレ!!\n\n「この世界を救ってください」\n\n謎の声に導かれた王子ムウは、見知らぬ異境の地へと旅立つ…\n\n- 主人公ムウは36種の呪法を駆使して戦う 呪法師ムウの最大の武器は、6属性、36種にもおよぶ呪法の数々。華麗なグラフィックとともに、時には多くの敵をなぎ倒し、時には仲間の危機を救ってくれることだろう。\n- キャラクターデザインにいのまたむつみを起用!! 人気イラストレーターいのまたむつみが描いた個性豊かなキャラクターたちを忠実に再現!!\n- 最大3人のパーティで冒険は進む!! 出会いと別れを繰り返す冒険では、最大3人のパーティ編成が可能。苦楽をともにする仲間たちのドラマにも注目してほしい。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The long-awaited masterpiece role-playing game, unfolding an epic story!!\n\n\"Please save this world\"\n\nGuided by a mysterious voice, Prince Mu sets out for an unknown, strange land...\n\n- The hero Mu fights by wielding 36 kinds of spells: The greatest weapon of the spellcaster Mu is his array of spells, numbering 36 across 6 attributes. Along with gorgeous graphics, they will sometimes mow down many enemies and sometimes save his companions from danger.\n- Character design by Mutsumi Inomata!!: The distinctive characters drawn by popular illustrator Mutsumi Inomata are faithfully recreated!!\n- The adventure proceeds with a party of up to 3!!: On an adventure of repeated meetings and partings, you can form a party of up to three. Watch for the drama of the companions who share hardship and joy."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,285 @@
+{
+  "title": "Steel Talons",
+  "category": "Games",
+  "developer": "Polygames",
+  "genres": [
+    "Flight Simulator",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        },
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 27
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 29
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.64
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48146-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "301043-0150"
+        },
+        {
+          "region": "eu",
+          "number": "T-88046-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        },
+        {
+          "region": "eu",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992"
+        },
+        {
+          "region": "eu",
+          "date": "1993-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "10e4ec63",
+          "md5": "4523a96042e40b0d1ad24cc80be72c37",
+          "sha1": "b4f0a13646c13911be5550103301af25827fcd0c",
+          "sha256": "165c91d70bd92080889d99a35b351dc4912bb6dc65e9c82582da34c192770e73",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Steel Talons (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Fly the Army's Most Advanced Attack Helicopter... Without Enlisting!\n\nStrap on your flight harness and prepare to fly in Steel Talons, the arcade megahit - now for your Genesis! This high-tech combat flight simulator with 360° polygon graphics gives you total control of the Army's most advanced attack helicopter. Imagine carrying the awesome firepower needed to complete 12 dangerous missions. Feel your stomach drop as you jerk the stick to avoid anti-aircraft fire, your heart race as you zoom in and lock on hostile targets, and your palms sweat as you fire your missiles and guns to obliterate them! For even more fun, ask a friend to play co-pilot and help you fly so you can really concentrate on blasting away enemy aircraft and tanks!"
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "T-48146-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "163d3b4b",
+          "md5": "bbb8530eb86b1ca2d06a94cbbd1a138b",
+          "sha1": "90ee0e176f47882c6bcc0a7ee44f0f4baab3d78e",
+          "sha256": "e06e4759b929a4c3c7fa050feaf4860a84d03e898c54795230322a5e37f94149",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Steel Talons (USA, Europe) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "T-48146-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "c4052f18",
+          "md5": "8821e3b3bb6c1bda06f419527b3ef820",
+          "sha1": "c3edd1f6b9f4fb16104d09c17b66feebb3785f4e",
+          "sha256": "d467e26e63e6bcedd75bbb33735f8ba51c4645b1e4baa2e96673b4414a3892e7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Steel Talons (USA, Europe) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48103-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スティールタロンズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-48103"
+        },
+        {
+          "region": "kr",
+          "number": "GM4101JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Tengen"
+        },
+        {
+          "region": "kr",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-06-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "04f388e6",
+          "md5": "edfa7b1d6ce95725d2803b8f82e01b90",
+          "sha1": "93c51ec9fcc56d858642018905b3defc17442c26",
+          "sha256": "10420fce1a7b7801d864ff5337e6bfe08c8ca4334c567dddf1ca9081b083a74a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Steel Talons (Japan, Korea) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "スティールタロンズ入隊志願者募集中！\n\n当隊では、ただいま入隊志願者を募集中です。本国の明るい、平和な未来を築くため、ともに働きませんか？\n\n- 募集職種…①ガンシップ（戦闘用ヘリコプター）のパイロット（通称ワンコン）②ガンシップ・パイロット補佐（通称ツーコン）\n- 資格…メガドライブ所有者、および購入予定者。年齢・性別・国籍不問　※ミセス、未経験者、他機種所有者は特に歓迎いたします。\n- 給与…中途入隊のハンデはありません。\n- 待遇…燃料費全額自己負担\n- 勤務地…在宅勤務（全国）\n- 勤務時間…フレックス制（ただし、1時間につき5分の休憩あり）\n- 休日休暇…あなたの都合にあわせます。\n- 応募方法…このシミュレータを購入ののち、12の訓練プログラムをおこなってください。応募の秘密は厳守いたします。\n- PR…はじめての人にも、懇切丁寧に（マニュアルで）親身の指導をいたします。生命の危険はありません。お気軽にご応募ください。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Now Recruiting Steel Talons Volunteers!\n\nOur unit is now recruiting volunteers. Won't you work with us to build a bright, peaceful future for our nation?\n\n- Positions: (1) Gunship (combat helicopter) pilot (known as the \"one-con\") (2) Gunship pilot assistant (known as the \"two-con\")\n- Qualifications: Mega Drive owners and those planning to buy one. Any age, gender or nationality. Housewives, the inexperienced and owners of other systems especially welcome.\n- Pay: No handicap for mid-career enlistment.\n- Benefits: All fuel costs paid by you\n- Location: Work from home (nationwide)\n- Hours: Flextime (with a 5-minute break every hour)\n- Holidays: Whenever suits you.\n- How to apply: After purchasing this simulator, complete the 12 training programs. All applications kept strictly confidential.\n- PR: Even first-timers receive kind, thorough (manual-based) personal instruction. There is no danger to your life. Feel free to apply."
+        }
+      ]
+    }
+  ]
+}

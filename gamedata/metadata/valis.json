@@ -1,0 +1,274 @@
+{
+  "title": "Valis",
+  "category": "Games",
+  "developer": "Riot",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.909
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49196-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "49196"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "13bc5b72",
+          "md5": "da1638baec999b2203ac5e5fec31c744",
+          "sha1": "fed29e779aa0d75645a59608f9f3a13f39d43888",
+          "sha256": "2d462dd72668de2de826c5da2c04ae3e932258e182652d4ded43a2df5ad679dc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Valis (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "What would you think if your best friend went on a date with the King of the Dark World - because she thought he was cute?! You'd think she'd been duped - and you'd be right. The fiendish King Rogles stands poised to conquer the other worlds of the universe: the Dream World of Queen Valia, and the Human World. Rogles and his five Dark Lords have taken the force of Yang from Queen Valia and sealed it into a Fantasm Jewel. Only a warrior with a heart perfectly balanced between Yin and Yang can wield the Sword of Valis against the encroaching darkness! Yuko, a young student from the Human World, is the chosen one - and you will control her. She is to become the greatest warrior in the universe, never suspecting that her most fearsome battle will not be against a Dark Lord, but against her closest friend from the Human World - the one she warned, \"Don't go out with him, he's the Dark...\" But before she could finish, her friend ran off into The Darkness."
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-49196-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f4169404",
+          "md5": "7cc909c9353d0234457d8a7dbc07696b",
+          "sha1": "3d63313963500b100316b40ecf130b6dbcffde90",
+          "sha256": "65d3b87714732ceb27f5439b2c9dfa0eb3d606d953ffd3b41054e3e4a9436f8b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Valis (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retro-Bit",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-49196-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "fc962cfc",
+          "md5": "1db6f1a1b94152d261dd7867e223f64d",
+          "sha1": "2f32a2aa9784348b175c3ef6bb8524d70b7b03c3",
+          "sha256": "8de9da2ae5d100b1c753a77082f0dcb1d887510e645eb3ec14d1ddf534823669",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Valis (World) (Retro-Bit)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "distribution": "channel",
+      "id": "T-49196-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-10-25",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "74a133a8",
+          "md5": "bf2aaf867d3201355a1168637a9ba475",
+          "sha1": "4e5e7d119af77d000f02e7013afffe4fb31939c7",
+          "sha256": "f1ce9a602b0e185cf7fbfc6327bb0db95ee325ff97c2e6983b19fa1674e80105",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Valis (USA) (Beta) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49083-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "夢幻戦士ヴァリス"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Mugen Senshi Valis"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-49083"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Riot"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-12-27"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "24431625",
+          "md5": "dcf5a4f9439704d8599457d52af5d0fe",
+          "sha1": "06208a19ca5f2b25bef7c972ec175d4aff235a77",
+          "sha256": "e418acee6ec05cd0548f599d0179f72565e9cac84dac823c77714dafc7d10590",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mugen Senshi Valis (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "失われた光を求め夢幻戦士が今目覚める！！\n\n今やそのショッキングなドラマでアクションゲームの頂点をきわめる『ヴァリス』シリーズ。パソコンソフトとして産声をあげた第１作『夢幻戦士ヴァリス』が、メガドライブ用ソフトとなって登場。アクション、ビジュアル、サウンド…すべてにわたってパワーアップを果たした、「ヴァリスの原点」がここにある！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Seeking the Lost Light, the Fantasm Soldier Now Awakens!!\n\nThe \"Valis\" series now stands at the pinnacle of action games with its shocking drama. The first title, \"Mugen Senshi Valis,\" which got its start as computer software, arrives as Mega Drive software. Action, visuals, sound... powered up in every respect, \"the origin of Valis\" is here!"
+        }
+      ]
+    }
+  ]
+}

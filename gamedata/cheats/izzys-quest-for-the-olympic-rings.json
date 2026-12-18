@@ -1,0 +1,36 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FF91D5:0003"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF9193:0002"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF9193:000A"
+        },
+        {
+          "name": "Instant Running",
+          "code": "FF91D6:0314"
+        },
+        {
+          "name": "Invincible",
+          "code": "FF91CD:002F"
+        },
+        {
+          "name": "Izzy Cursor Mode (In-Game)",
+          "code": "FF9133:000A"
+        },
+        {
+          "name": "Izzy Cursor Mode Off (In-Game)",
+          "code": "FF9133:0000"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "master_codes": [
+    {
+      "code": "R19T-R60T",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Almost always prevent the populace under the Roman heel from going into revolt",
+          "code": "ACEA-AA4T"
+        },
+        {
+          "name": "Enable your chariot to take corners at any speed",
+          "code": "AXHT-AA6C"
+        },
+        {
+          "name": "Fire ship catapult faster",
+          "code": "DM1T-CA46"
+        },
+        {
+          "name": "Increase the courage of your legions",
+          "code": "HTST-BAG4\nNAST-AAG6"
+        },
+        {
+          "name": "Initial Rank is Centurion",
+          "code": "K53A-RCDE"
+        },
+        {
+          "name": "Initial Rank is Consul",
+          "code": "K53A-RNDE"
+        },
+        {
+          "name": "Initial Rank is General",
+          "code": "K53A-RJDE"
+        },
+        {
+          "name": "Initial Rank is Legatus",
+          "code": "K53A-RGDE"
+        },
+        {
+          "name": "Initial Rank is Praetor",
+          "code": "K53A-RLDE"
+        },
+        {
+          "name": "Initial Rank is Proconsul",
+          "code": "K53A-RRDE"
+        },
+        {
+          "name": "Initial Rank is Tribune",
+          "code": "K53A-REDE"
+        },
+        {
+          "name": "Initial Talents money (1,000 cash)",
+          "code": "7DTA-RGAE"
+        },
+        {
+          "name": "Initial Talents money (5,000 cash)",
+          "code": "VDTA-SGAE"
+        },
+        {
+          "name": "Initial Talents money (500 cash)",
+          "code": "8XTA-RCAE"
+        },
+        {
+          "name": "Speed up battles slightly",
+          "code": "AP0T-AAF4"
+        },
+        {
+          "name": "Start with maximum honor",
+          "code": "HXTA-RJ2J"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "21283b14"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Manpower",
+          "code": "FF3C7E:00FF"
+        }
+      ]
+    }
+  ]
+}

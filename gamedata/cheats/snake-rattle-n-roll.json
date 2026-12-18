@@ -1,0 +1,142 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Enemies",
+          "code": "A3WT-AA2G"
+        },
+        {
+          "name": "Almost Invincible",
+          "code": "ABXT-AA32"
+        },
+        {
+          "name": "Almost Invincible after hit",
+          "code": "AJ7T-AA7R\nCT7T-AA7N"
+        },
+        {
+          "name": "Don't die from jumping/falling from high places, or from jumping too high when using the super high jump code above.",
+          "code": "RE8T-A6WJ"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "AMYA-AA7A"
+        },
+        {
+          "name": "Freeze Time Play On",
+          "code": "AX3T-AA42"
+        },
+        {
+          "name": "High jump.",
+          "code": "DVDA-AAF8"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "AJ5A-AA34"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJ5A-AA4N"
+        },
+        {
+          "name": "Infinite Tile P1 P2",
+          "code": "AKXT-AA6A\nALCA-AA2E"
+        },
+        {
+          "name": "Infinite Time (Minutes)",
+          "code": "AHYA-AAFY"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "AHYA-AAFC"
+        },
+        {
+          "name": "Shark Never Comes",
+          "code": "AKAT-AA2T"
+        },
+        {
+          "name": "Start a new game on level 10.",
+          "code": "BEJT-AAEN"
+        },
+        {
+          "name": "Start a new game on level 11.",
+          "code": "BJJT-AAEN"
+        },
+        {
+          "name": "Start a new game on level 12.",
+          "code": "BNJT-AAEN"
+        },
+        {
+          "name": "Start a new game on level 2.",
+          "code": "AEJT-AAEN"
+        },
+        {
+          "name": "Start a new game on level 3.",
+          "code": "AJJT-AAEN"
+        },
+        {
+          "name": "Start a new game on level 4.",
+          "code": "ANJT-AAEN"
+        },
+        {
+          "name": "Start a new game on level 5.",
+          "code": "ATJT-AAEN"
+        },
+        {
+          "name": "Start a new game on level 6.",
+          "code": "AYJT-AAEN"
+        },
+        {
+          "name": "Start a new game on level 7.",
+          "code": "A2JT-AAEN"
+        },
+        {
+          "name": "Start a new game on level 8.",
+          "code": "A6JT-AAEN"
+        },
+        {
+          "name": "Start a new game on level 9.",
+          "code": "BAJT-AAEN"
+        },
+        {
+          "name": "Start with 9 Lives and 9 Credits",
+          "code": "BEJT-AWFL"
+        },
+        {
+          "name": "Super high jump.",
+          "code": "GKDA-AAF8"
+        },
+        {
+          "name": "The rocketship at the end of level 1 waits much longer before blasting off.",
+          "code": "V2VA-ATGC"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RZXT-A6VY"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have Long Tail P1",
+          "code": "FF0B55:0035"
+        },
+        {
+          "name": "Have Long Tail P2",
+          "code": "FF0B57:0035"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF0BC1:0009"
+        },
+        {
+          "name": "Infinite Lives P2",
+          "code": "FF0BC3:0009"
+        },
+        {
+          "name": "Infinite Time (Ones Digit)",
+          "code": "FF0A95:0009"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enabled Expert",
+          "code": "AJ9T-AA9R\nBXYT-AA4W"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "AMKT-AA5T"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "J5CA-AA6E"
+        },
+        {
+          "name": "Infinite Shields",
+          "code": "AB1T-AA7L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZ1T-A6Y2"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enabled Expert",
+          "code": "FFF43B:0001"
+        },
+        {
+          "name": "Shot Power & Shot Pattern Modifiers",
+          "code": "FFF419:00BE"
+        },
+        {
+          "name": "Speed is at Maximum",
+          "code": "FFF42F:0006"
+        }
+      ]
+    }
+  ]
+}

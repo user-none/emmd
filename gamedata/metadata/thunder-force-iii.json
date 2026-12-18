@@ -1,0 +1,172 @@
+{
+  "title": "Thunder Force III",
+  "category": "Games",
+  "developer": "Technosoft",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.3081
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-18033-00",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サンダーフォースIII"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18033"
+        },
+        {
+          "region": "us",
+          "number": "18036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Technosoft"
+        },
+        {
+          "region": "jp",
+          "name": "Technosoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-06-08"
+        },
+        {
+          "region": "us",
+          "date": "1990-11-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1b3f399a",
+          "md5": "64766dae889d039eb391bc5bf2973f5d",
+          "sha1": "9eadee76eb0509d5a0f16372fc9eac7a883e5f2d",
+          "sha256": "ba651a422cdf72a5379a9661f2ef670af43bbc534e3c575d9bf81948c6b934f2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Thunder Force III (Japan, USA) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "This masterpiece of shooting games takes you to a world of extraordinary proportions. It's the sequel to the explosive conflict that erupted in Thunder Force II.\n\n- The unique backdrops scroll in three dimensions and offer you numerous surprises beyond imagination.\n- Battle them with the wide array of highly sophisticated weaponry.\n- The menacing boss vehicles at the end of every stage have abilities unlike anything you've ever experienced."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-18033-00",
+      "id_use": "retail",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-08-01",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "2b5c2063",
+          "md5": "5d694df1dbe9648ea6533871a6a07c3e",
+          "sha1": "5debc42ff0355e6ade7cf30f778b6a5c682fea7f",
+          "sha256": "3d6414108fe986483fd21f97ffd20d1d9e6313429a68883d1ac817f4abd4204a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Thunder Force III (Japan, USA) (En) (Rev 1) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

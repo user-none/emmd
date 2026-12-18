@@ -1,0 +1,108 @@
+{
+  "sets": [
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Infinite Balls",
+          "code": "AB6A-RAGL"
+        },
+        {
+          "name": "Infinite Balls - All Players",
+          "code": "AV6A-RA7E"
+        },
+        {
+          "name": "Infinite Balls - All Players",
+          "code": "AV6A-RA8G"
+        },
+        {
+          "name": "Infinite Balls - Mini Games - All Players",
+          "code": "C3PT-CA7T"
+        },
+        {
+          "name": "Infinite Balls - Mini Games - All Players",
+          "code": "C3PT-CA8T"
+        },
+        {
+          "name": "Pause the Game and Press B to Play the Mini Games",
+          "code": "VBMA-PAW4"
+        },
+        {
+          "name": "Pause the Game and Press B to Play the Mini Games",
+          "code": "VBMA-PAX4"
+        },
+        {
+          "name": "Pause the Game and Press C for a Free Ride",
+          "code": "VBMA-P6T6"
+        },
+        {
+          "name": "Pause the Game and Press Down for an Extra Ball",
+          "code": "VBMA-P2VL"
+        },
+        {
+          "name": "Pause the Game and Press Down for an Extra Ball",
+          "code": "VBMA-P2WL"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Balls",
+          "code": "FF050B:0003"
+        },
+        {
+          "name": "Infinite Balls - All Players",
+          "code": "FF050B:0001"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "8376d319"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Balls - Mini Games - All Players",
+          "code": "FF0619:0003"
+        },
+        {
+          "name": "Pause the Game and Press B for a Free Ride",
+          "code": "FFF689:00B4"
+        },
+        {
+          "name": "Pause the Game and Press B for a Free Ride",
+          "code": "FFF689:00D4"
+        },
+        {
+          "name": "Pause the Game and Press C to Play the Mini Games",
+          "code": "FFF691:00C4"
+        },
+        {
+          "name": "Pause the Game and Press C to Play the Mini Games",
+          "code": "FFF691:00E4"
+        },
+        {
+          "name": "Pause the Game and Press Right for an Extra Ball",
+          "code": "FFF68D:00BB"
+        },
+        {
+          "name": "Pause the Game and Press Right for an Extra Ball",
+          "code": "FFF68D:00DB"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "32dd8351",
+        "8376d319"
+      ],
+      "game_genie": [
+        {
+          "name": "Pause the Game and Press C for a Free Ride",
+          "code": "VBLT-P616"
+        }
+      ]
+    }
+  ]
+}

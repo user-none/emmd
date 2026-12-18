@@ -1,0 +1,142 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-68023-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Can't Score - Both Teams",
+          "code": "RGHT-A6ZL"
+        },
+        {
+          "name": "Infinite Money - Both Players",
+          "code": "AVVA-AA34\nAVWT-AA6C"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "RGEA-A6TR"
+        },
+        {
+          "name": "Start with $10000 - Both Players",
+          "code": "CA1T-ARJA"
+        },
+        {
+          "name": "Start with $2500, instead of $1100 - Both Players",
+          "code": "2T1T-AWAA"
+        },
+        {
+          "name": "Start with $32767 - Both Players",
+          "code": "961T-B82A"
+        },
+        {
+          "name": "Start with $5000 - Both Players",
+          "code": "VA1T-BGAA"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Money - Both Players",
+          "code": "FF00FA:7FFF"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "f5442334",
+        "9fc340a7",
+        "056a6e03"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time",
+          "code": "FF009F:005A"
+        },
+        {
+          "name": "P2 Score Multiplier",
+          "code": "FF0DEF:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-69026-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Can't Score - Both Teams",
+          "code": "RGHT-A6V8"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "RGDT-A6ZN"
+        },
+        {
+          "name": "Start with $10000 - Both Players",
+          "code": "CA1A-ARST"
+        },
+        {
+          "name": "Start with $2500, instead of $1100 - Both Players",
+          "code": "2T1A-AWHT"
+        },
+        {
+          "name": "Start with $32767 - Both Players",
+          "code": "961A-B89T"
+        },
+        {
+          "name": "Start with $5000 - Both Players",
+          "code": "VA1A-BGHT"
+        },
+        {
+          "name": "Unlimited Money",
+          "code": "AVTT-AA94\nAVWT-AA4C"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-70086-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Can't Score - Both Teams",
+          "code": "RGHT-A6ZC"
+        },
+        {
+          "name": "Infinite Money - Both Players",
+          "code": "AVVA-AA3W\nAVWT-AA54"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "RGEA-A6TG"
+        },
+        {
+          "name": "Maximum stat points is 240 in League mode (instead of 220)",
+          "code": "8BTT-AAFC"
+        },
+        {
+          "name": "Maximum stat points is 250 in League mode (instead of 220)",
+          "code": "9KTT-AAFC"
+        },
+        {
+          "name": "Start with $10000 - Both Players",
+          "code": "CA1A-ARS2"
+        },
+        {
+          "name": "Start with $2500, instead of $1100 - Both Players",
+          "code": "2T1A-AWH2"
+        },
+        {
+          "name": "Start with $32767 - Both Players",
+          "code": "961A-B892"
+        },
+        {
+          "name": "Start with $5000 - Both Players",
+          "code": "VA1A-BGH2"
+        }
+      ]
+    }
+  ]
+}

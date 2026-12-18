@@ -1,0 +1,243 @@
+{
+  "title": "The Pagemaster",
+  "category": "Games",
+  "developer": "Probe Software",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 2
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 40
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-161016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-161016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Fox Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "75a96d4e",
+          "md5": "aafa1208e6c1f0850d091d6b20ede002",
+          "sha1": "46d0495638e618bb9ac7fb07f46f8f0d61a8cedc",
+          "sha256": "d5f3860523bcdbe8cf1d9311f04c8fdedee01784017390e86b03913a65645888",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pagemaster, The (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Discover a World Where Imagination and Adventure Run Wild!\n\nAs Richard Tyler, you enter the animated world of The Pagemaster through a gigantic library filled with daring challenges, secret passageways and traps galore! Battle through countless adventures to escape this animated dimension and return to the real world. Find all of the hidden library cards and take your new found friends - Adventure, Horror and Fantasy - with you through a special ending only the best players will ever see!\n\n- Discover secret Bonus Chambers and fly on a book across a 3-dimensional obstacle course to earn extra lives!\n- Battle Frankenstein, nasty pirates, ghosts and more!\n- Shoot Magic Dust from your fingers, throw Gooey Eyeballs or swing a Pirate's Sword to defeat enemies!\n- 68 levels of adventure will challenge players of all ages!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-161016-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e0a3385a",
+          "md5": "2ba8e617ca7e047f56dc20058a493040",
+          "sha1": "194ba4d5d1a79c2a0e8d240614cc225ed13f0ef6",
+          "sha256": "65b88ebd3d3d710e3b709aff6d0c8a8b050d9d5b10db3b4271a6b1ccc2a5c13a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pagemaster, The (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1180-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1180-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Fox Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "79a180e2",
+          "md5": "46b265c3ea4e739656363e5232c8c56b",
+          "sha1": "c4cf7695127b7ec5e003b5e7e15fdbfb172d1fcb",
+          "sha256": "c33e3a48bb3fde11cd879aa66a1ea7dd2c666d97fd1294e7aeba95ea7d18298d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pagemaster, The (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Discover the fantastic animated world of The Pagemaster. As Richard Tyler you search for the hidden library cards through 68 levels of Fantasy, Adventure and Horror in your attempt to escape from the animated dimension."
+        }
+      ]
+    }
+  ]
+}

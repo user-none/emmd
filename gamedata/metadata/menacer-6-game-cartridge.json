@@ -1,0 +1,92 @@
+{
+  "title": "Menacer: 6-Game Cartridge",
+  "category": "Games",
+  "developer": "Johnson Voorsanger Productions",
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Menacer"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1658-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1658"
+        },
+        {
+          "region": "eu",
+          "number": "1658"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-10"
+        },
+        {
+          "region": "eu",
+          "date": "1992-11-19"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "936b85f7",
+          "md5": "87bf5af19eb663526ad00ecf7b0b923b",
+          "sha1": "2357ed0b9da25e36f6a937c99ebc32729b8c10d2",
+          "sha256": "7f6f00dbe774cee92cb91d0f1d26e898a199e5a5a8b77bf199a1b7f8a0d44b7b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Menacer - 6-Game Cartridge (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "6-Game Cartridge\n\n- Space Station Defender - Defend your lunar station from waves of machine gun-toting aliens.\n- Frontline - Defend your post with anti-aircraft, anti-tank and machine gun fire.\n- Ready, Aim, Tomatoes! - Be ToeJam and lob tomatoes at wacky enemies while Earl keeps score.\n- Whackball! - Grab control and win! Be the ball!\n- Pest Control - Can you exterminate the pizza-loving bugs before they clean you out?\n- Rockman's Zone - Train to be a G-Man and pick out the bad guys before they pick you out."
+        }
+      ]
+    }
+  ]
+}

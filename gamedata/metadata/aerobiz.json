@@ -1,0 +1,147 @@
+{
+  "title": "Aerobiz",
+  "category": "Games",
+  "developer": "Koei",
+  "genres": [
+    "Construction and Management Simulation"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76046-10",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-76046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "cfaa9bce",
+          "md5": "d111e3b10e610d54c97ce445fdfcdefe",
+          "sha1": "104ad3c6f5aaba08270faf427991d6a256c6e67c",
+          "sha256": "ba9cf5e676036af7ddab25f1a0d6864fcd56d08b218926de668bdbce577a9d7d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Aerobiz (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "As CEO, You Call the Shots!\n\nYou're ambitious and you strive for excellence. Your goal is to create a global airline network. You know travelers depend on your airline to get them where they want to go. Now convince them your airline is the best way to fly!\n\nA clean safety record, ad campaigns and special services will distinguish you from the rest. As your network expands, establish hub offices and invest in a hotel chain. Tourism will boost income and win passengers away from competitors. Be aggressive and maintain superiority in the skies. Airlines are your business!\n\n- 1-4 player competition\n- Buy and sell aircraft\n- Expand around the globe\n- Realistic business strategy"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76083-20",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エアーマネジメント 大空に賭ける"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Air Management: Oozora ni Kakeru"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-76083"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-11-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b3db0c71",
+          "md5": "60fb79cac46aced5e929aa8274884e6d",
+          "sha1": "b4e5752453cb3e4b3f6cb4fd9ad6473b4b8addd4",
+          "sha256": "20fc5fd1c289e863f5f8e27b34681b1c3a488be392b7de9e8be684205af9cb8b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Air Management - Oozora ni Kakeru (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "人類が抱く空への憧れは、飛行機の発明により現実のものとなった。しかし人の夢は尽きることなく、新たな野望……大空の覇権を争うまでに進化する。全世界を覆う空のネットワーク――はてしないロマンと希望を賭けて今、あなたが世界をひとつに結ぶ。\n\nゲームが始まると、あなたは航空会社の社長です。自社の航路を増やし安全・快適な空の旅を乗客に提供して、世界全22都市をつなぐネットワークの実現をめざしてください。航空王の座が、あなたを待っています。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Humanity's longing for the sky became reality with the invention of the airplane. But human dreams are never exhausted, and they evolve into a new ambition... a struggle for supremacy over the skies. A network of air routes covering the entire world - staking endless romance and hope, now you will join the world as one.\n\nWhen the game begins, you are the president of an airline. Expand your company's routes, offer passengers safe and comfortable air travel, and aim to build a network connecting all 22 cities of the world. The throne of the airline king awaits you."
+        }
+      ]
+    }
+  ]
+}

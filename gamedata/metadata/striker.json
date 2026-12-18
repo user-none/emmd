@@ -1,0 +1,146 @@
+{
+  "title": "Striker",
+  "category": "Games",
+  "developer": "Rage Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 27
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1185-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1185-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "cc5d7ab2",
+          "md5": "adb802ff17d95919ed89111a1ec44be5",
+          "sha1": "9917c35a263cc9bd922d55bf59d01bc2733b4e24",
+          "sha256": "581b22dfaf7fb57f8a968bb59e1690c2edf414cf44266795c72e6089fc77723a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Striker (Europe) (En,Fr,De,Es,It)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Introducing Striker, a football game with over 40 options and features ensuring your match is just how you like it!\n\n- Over 340 local and international teams\n- Team customization\n- 1 or 2 player\n- League tournament, World Cup or friendly matches\n- 6 or 11-a-side\n- Penalty shoot-out\n- Action replays\n- 8 formations\n- 3 angles of view\n- Controllable weather and terrain... and more!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MKxxxx-00",
+      "id_use": "own",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c10b270e",
+          "md5": "ee4962aab6e1a6e5d4c5681bcb560dd8",
+          "sha1": "128395e635e948005e89c7f4a6cd5b209be1ffbc",
+          "sha256": "8de0e30e3cf782d19bd88e05fd1e8798c8d31fc0a58875ceb4e00a0bce57ce3c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Striker (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Shot Kill Enemies/Bosses",
+          "code": "AT6A-AA44"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "ATVA-AA2W"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "A2CT-AA3T"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATRT-AA50"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AA5T-AN5Y"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RY5T-A61Y\nRY6A-A6V6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Bombs",
+          "code": "FFBD6F:0003"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFBDB3:0002"
+        },
+        {
+          "name": "Invfinite Continue",
+          "code": "FFCF13:0002"
+        }
+      ]
+    }
+  ]
+}

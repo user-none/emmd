@@ -1,0 +1,244 @@
+{
+  "master_codes": [
+    {
+      "code": "R12B-860Y",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Access Two Hidden Options, Sound and Movie (Options Menu)",
+          "code": "ATRT-AAB4\nMNRT-AJB8"
+        },
+        {
+          "name": "Blackhawke armor starts at 10,000",
+          "code": "CAGB-YRPG"
+        },
+        {
+          "name": "Blackhawke armor starts at 1000",
+          "code": "9AGB-YGFG"
+        },
+        {
+          "name": "Blackhawke armor starts at 5000",
+          "code": "VAGB-ZGFG"
+        },
+        {
+          "name": "Choose any Copilot",
+          "code": "AAPT-AA82"
+        },
+        {
+          "name": "Infinite ammo",
+          "code": "AM4A-AA4G"
+        },
+        {
+          "name": "Infinite Armor",
+          "code": "AMFA-AA68\nAMAT-AA5Y"
+        },
+        {
+          "name": "Infinite Armor",
+          "code": "R05T-A60E"
+        },
+        {
+          "name": "Infinite fuel",
+          "code": "CKPT-AA4L"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "D3RA-AA9G"
+        },
+        {
+          "name": "Infinite Load",
+          "code": "AD9T-AA5T"
+        },
+        {
+          "name": "Mohican armor starts at 10,000",
+          "code": "CAFB-YRJ6"
+        },
+        {
+          "name": "Mohican armor starts at 2000",
+          "code": "4AFB-YRA6"
+        },
+        {
+          "name": "Mohican armor starts at 5000",
+          "code": "VAFB-ZGA6"
+        },
+        {
+          "name": "Mohican armor starts at 600",
+          "code": "MAFB-YEA6"
+        },
+        {
+          "name": "Mohican armor starts at 800",
+          "code": "EAFB-YGA6"
+        },
+        {
+          "name": "Start on Campaign 02 - Baja Oil Rigs",
+          "code": "AENA-AAGW"
+        },
+        {
+          "name": "Start on Campaign 03 - Main Rig",
+          "code": "AJNA-AAGW"
+        },
+        {
+          "name": "Start on Campaign 04 - Mexico",
+          "code": "ANNA-AAGW"
+        },
+        {
+          "name": "Start on Campaign 05 - San Francisco",
+          "code": "ATNA-AAGW"
+        },
+        {
+          "name": "Start on Campaign 06 - Alcatraz",
+          "code": "AYNA-AAGW"
+        },
+        {
+          "name": "Start on Campaign 07 - New York",
+          "code": "A2NA-AAGW"
+        },
+        {
+          "name": "Start on Campaign 08 - Las Vegas",
+          "code": "A6NA-AAGW"
+        },
+        {
+          "name": "Start on Campaign 09 - Casino",
+          "code": "BANA-AAGW"
+        },
+        {
+          "name": "Start on Campaign 10 - Underground",
+          "code": "BENA-AAGW"
+        },
+        {
+          "name": "Start on Campaign 11 - Win Screen",
+          "code": "BJNA-AAGW"
+        },
+        {
+          "name": "Start with ?? lives (when not using a password)",
+          "code": "AYNA-AADG"
+        },
+        {
+          "name": "Start with ?? lives (when using a password)",
+          "code": "AYNA-AADG\nBAMA-AA9Y"
+        },
+        {
+          "name": "Start with Fast Ladder (Winch)",
+          "code": "AD7A-ABVJ"
+        },
+        {
+          "name": "Timer never runs out",
+          "code": "AKYT-AA2R"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Campaign Select - Campaign 1",
+          "code": "FF10C3:00"
+        },
+        {
+          "name": "Campaign Select - Campaign 10",
+          "code": "FF10C3:09"
+        },
+        {
+          "name": "Campaign Select - Campaign 2",
+          "code": "FF10C3:01"
+        },
+        {
+          "name": "Campaign Select - Campaign 3",
+          "code": "FF10C3:02"
+        },
+        {
+          "name": "Campaign Select - Campaign 4",
+          "code": "FF10C3:03"
+        },
+        {
+          "name": "Campaign Select - Campaign 5",
+          "code": "FF10C3:04"
+        },
+        {
+          "name": "Campaign Select - Campaign 6",
+          "code": "FF10C3:05"
+        },
+        {
+          "name": "Campaign Select - Campaign 7",
+          "code": "FF10C3:06"
+        },
+        {
+          "name": "Campaign Select - Campaign 8",
+          "code": "FF10C3:07"
+        },
+        {
+          "name": "Campaign Select - Campaign 9",
+          "code": "FF10C3:08"
+        },
+        {
+          "name": "Infinite Armor",
+          "code": "FF10D3:00FF"
+        },
+        {
+          "name": "Infinite Armor [Alcatraz]",
+          "code": "FFC2ED:00C8\nFFF749:00C8"
+        },
+        {
+          "name": "Infinite Armor [Baja Oil Rigs]",
+          "code": "FFA9DD:00E8\nFFFAE5:00E8"
+        },
+        {
+          "name": "Infinite Armor [Hawaii]",
+          "code": "FFAFDD:00E8\nFFF455:00E8"
+        },
+        {
+          "name": "Infinite Armor [Inside The Rig]",
+          "code": "FFB58D:00C8\nFFF8C3:00C8"
+        },
+        {
+          "name": "Infinite Armor [Las Vegas]",
+          "code": "FFAB37:00E8\nFFF6CB:00E8"
+        },
+        {
+          "name": "Infinite Armor [Mexico]",
+          "code": "FFBDDB:00E8\nFFEEEB:00E8"
+        },
+        {
+          "name": "Infinite Armor [New York]",
+          "code": "FFB797:00E8\nFFF4A9:00E8"
+        },
+        {
+          "name": "Infinite Armor [San Francisco]",
+          "code": "FFAFBD:00E8\nFFF5A5:00E8"
+        },
+        {
+          "name": "Infinite Armor [Underground]",
+          "code": "FFAE9B:00E8\nFFFB0F:00E8"
+        },
+        {
+          "name": "Infinite Fuel",
+          "code": "FF10D7:00FF"
+        },
+        {
+          "name": "Infinite Gun Ammo",
+          "code": "FFB1A3:00FF"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF10DF:00FF"
+        },
+        {
+          "name": "Infinite Missiles",
+          "code": "FF10CF:00FF"
+        },
+        {
+          "name": "Infinite Rockets",
+          "code": "FF10CB:00FF"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF10E3:00FF"
+        },
+        {
+          "name": "No Load",
+          "code": "FF10DB:0000"
+        }
+      ]
+    }
+  ]
+}

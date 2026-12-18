@@ -1,0 +1,201 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-1578-00"
+      ],
+      "code": "CTCA-AA9T"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1578-00"
+      ],
+      "crc32": [
+        "aa941cbc"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kills Oozeman",
+          "code": "PA1T-CEVG"
+        },
+        {
+          "name": "1 Hit Kills Putty Patrol",
+          "code": "PD5T-AET2"
+        },
+        {
+          "name": "All Characters Are Untouchable By Cars",
+          "code": "AWST-AA3T"
+        },
+        {
+          "name": "Both Your Characters Have Turbo Mode",
+          "code": "AWSA-AA56"
+        },
+        {
+          "name": "Hit Anywhere/Get Items From Anywhere",
+          "code": "ABRT-AA46\nXVRT-AAC8"
+        },
+        {
+          "name": "Hit Anywhere/Get Items From Anywhere",
+          "code": "ABST-AA56\nXVST-AAD8"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "D71A-B92W"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "B5BA-AR72"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AKCA-CA98"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1BA-A6Z8"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1CT-A600"
+        },
+        {
+          "name": "Movement and attacks makes you move forward",
+          "code": "AGVA-AABA"
+        },
+        {
+          "name": "No HP Lost After The Special Attack (A Button)",
+          "code": "AXJA-AA7N"
+        },
+        {
+          "name": "One hit kill for enemies",
+          "code": "ACYA-AAWG"
+        },
+        {
+          "name": "One Hit Kills",
+          "code": "RE1T-C6VL"
+        },
+        {
+          "name": "Only lose half as much health when doing the Special Move (A button)",
+          "code": "BDJA-AAFR"
+        },
+        {
+          "name": "Only lose one quarter as much health when doing the Special Move (A button)",
+          "code": "AXJA-AAFR"
+        },
+        {
+          "name": "Player 1 And Player 2 Have Turbo Mode",
+          "code": "ACSA-AADR"
+        },
+        {
+          "name": "Putty Patrol Can't Catch Your Ranger",
+          "code": "ACZA-CA74"
+        },
+        {
+          "name": "S.Sentinel Ear Can't Catch Your Ranger",
+          "code": "ATJT-CA30"
+        },
+        {
+          "name": "Skip Intro Screens",
+          "code": "KABT-AJGG"
+        },
+        {
+          "name": "Stage Select - Damage Select cheat is always active",
+          "code": "RFAA-C61J"
+        },
+        {
+          "name": "Start with 20 credits (1 player game)",
+          "code": "CT5T-CAHJ"
+        },
+        {
+          "name": "Start with 20 credits (2 player game)",
+          "code": "CT5T-CAG0"
+        },
+        {
+          "name": "Start with 9 credits (1 player game)",
+          "code": "BE5T-CAHJ"
+        },
+        {
+          "name": "Your Ranger Will Not Lose His/Her HP If Enemy Hits Him/Her",
+          "code": "AMBA-AA78"
+        },
+        {
+          "name": "Your Rangers Are Untouchable By Regular Hits",
+          "code": "AWSA-AA9G"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1578-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Animation test screen is always active",
+          "code": "RECA-A6WT"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continues",
+          "code": "FF4003:0005"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "FF4003:0063"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF4138:0909"
+        },
+        {
+          "name": "P1 always has 999999990 score points",
+          "code": "FF40B0:9999\nFF40B2:9999"
+        },
+        {
+          "name": "P1 Infinite Health",
+          "code": "FF603C:01FF"
+        },
+        {
+          "name": "P2 always has 999999990 score points",
+          "code": "FF40E0:9999\nFF40E2:9999"
+        },
+        {
+          "name": "P2 Infinite Health",
+          "code": "FF613C:01FF"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1578-00"
+      ],
+      "crc32": [
+        "254a4972"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "9VAT-BGC8\nTBAT-AADA\n97AT-AADC\nHVAT-AA5E"
+        },
+        {
+          "name": "no grabbing",
+          "code": "ACZT-AANR"
+        },
+        {
+          "name": "One Hit Kills",
+          "code": "RE3A-C6WY"
+        },
+        {
+          "name": "Oozeman Can't Catch Your Ranger",
+          "code": "AT3T-CA3J"
+        },
+        {
+          "name": "Start with 9 credits (2 player game)",
+          "code": "BE5T-CAG0"
+        }
+      ]
+    }
+  ]
+}

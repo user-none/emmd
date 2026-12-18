@@ -1,0 +1,111 @@
+{
+  "title": "Wani Wani World",
+  "category": "Games",
+  "developer": "Inter State",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5737
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-33023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ワニワニＷｏｒｌｄ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-33023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Kaneko"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-01-31"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "56f0dbb2",
+          "md5": "9f4607f95a1e995ea5867decf429e1a3",
+          "sha1": "4cbe0ad0dbd70fd54432d6ae52d185c39c45260e",
+          "sha256": "148ee6fca5e977f015699c9a22294f14b2a0d95fdacd03824f894c705db90833",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wani Wani World (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ワニワニワールド大ピンチ\n\nワニだけの平和な世界、ワニワニワールドに突如現れた悪の帝王キャプテンピンコック。キャプテンピンコックは手下の四天王を使ってワニワニワールドを征服し始めたのです。\n\nワニワニワールドの住人チャーリーとスマイリーは、キャプテンピンコックをワニワニワールドから追いだすために、ハンマーを片手に冒険の旅に出発しました。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Wani Wani World in Big Trouble\n\nCaptain Pincock, the evil emperor, suddenly appeared in Wani Wani World, a peaceful world of crocodiles alone. Captain Pincock used his four generals to begin conquering Wani Wani World.\n\nCharly and Smiley, residents of Wani Wani World, set off on a journey of adventure, hammers in hand, to drive Captain Pincock out of Wani Wani World."
+        }
+      ]
+    }
+  ]
+}

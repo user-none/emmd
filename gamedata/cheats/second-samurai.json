@@ -1,0 +1,77 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Hit And Shot Kill Enemies Bosses And Stones",
+          "code": "BBDT-AA66"
+        },
+        {
+          "name": "1 hit kills enemies",
+          "code": "AVDT-AA7A"
+        },
+        {
+          "name": "Always Keep Sword",
+          "code": "AWCT-AA2T"
+        },
+        {
+          "name": "Go to Option menu for level select",
+          "code": "F26T-AA7T"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ALCT-AA4W"
+        },
+        {
+          "name": "Infinite Knifes",
+          "code": "AVVT-AA5G"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ABNA-AAA6"
+        },
+        {
+          "name": "Infinite Super Slash",
+          "code": "AVWT-AA4J"
+        },
+        {
+          "name": "Invincibility",
+          "code": "A3PA-AN8W"
+        },
+        {
+          "name": "Throwing knife is twice as strong",
+          "code": "A3XT-AACE"
+        },
+        {
+          "name": "Untouchable",
+          "code": "R0CT-A6XT\nRZNA-A60W"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P1",
+          "code": "FF5537:00FF"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF553B:0009"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "12d646b8"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P2",
+          "code": "FF544F:00FF"
+        },
+        {
+          "name": "Infinite Lives P2",
+          "code": "FF5453:00FF"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "title": "Mega SWIV",
+  "category": "Games",
+  "developer": "Sales Curve Interactive",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 49
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-4836600",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-48366-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Time Warner Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-02-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "78c2f046",
+          "md5": "1e29842b5721eb1845bb55e0a2e31cef",
+          "sha1": "6396fb0f204c9f23d0af0b39d069ff0883e191aa",
+          "sha256": "f9d38a4de596aa86f4d6288f05635c873a4e306ee9ba05f439e174aa8363b20e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega SWIV (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Somewhere in the mid-Atlantic, a mysterious race has created an awesome military force. Now the world looks to you to destroy this terrifying threat!\n\nDesert, jungle and volcanoes are just some of the locations where you must face a remorseless, relentless enemy. Finally, at the heart of the enemy complex itself, you will confront the most intimidating collection of military hardware ever assembled."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Almost infinite recruits.",
+          "code": "AWSA-AA88"
+        },
+        {
+          "name": "Can walk thru trees, forests, buildings, etc. See notes.",
+          "code": "AKWA-AA3W"
+        },
+        {
+          "name": "Can walk up ice cliffs. See notes.",
+          "code": "ABWA-AA6A"
+        },
+        {
+          "name": "Infinite Grenades",
+          "code": "HGRT-BTZL\nALJA-AA7T"
+        },
+        {
+          "name": "Infinite Recruits",
+          "code": "AGSA-AAHA"
+        },
+        {
+          "name": "Infinite Rockets",
+          "code": "HGRT-BTZ4\nAMNT-AA22"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ATTT-AA7W"
+        },
+        {
+          "name": "Skip Mission In Pause Put Your Cursor On The White Flag And Press AA",
+          "code": "BJWA-CA5L"
+        },
+        {
+          "name": "Start a new game with 30 recruits (instead of only 15).",
+          "code": "D29A-AACJ"
+        },
+        {
+          "name": "Start with 99 recruits",
+          "code": "NN9A-AACJ"
+        },
+        {
+          "name": "Your recruits won't slow down when they're in water (also applies to enemies).",
+          "code": "ABWA-AAHJ"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Recruits",
+          "code": "FF1D79:0032"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "39191ba3"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Grenades - Unit 1",
+          "code": "FF3911:0063"
+        },
+        {
+          "name": "Infinite Grenades - Unit 2",
+          "code": "FF3913:0063"
+        },
+        {
+          "name": "Infinite Grenades - Unit 3",
+          "code": "FF3915:0063"
+        },
+        {
+          "name": "Infinite Rockets - Unit 1",
+          "code": "FF3917:0063"
+        },
+        {
+          "name": "Infinite Rockets - Unit 2",
+          "code": "FF3919:0063"
+        },
+        {
+          "name": "Infinite Rockets - Unit 3",
+          "code": "FF391B:0063"
+        }
+      ]
+    }
+  ]
+}

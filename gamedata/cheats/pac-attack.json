@@ -1,0 +1,42 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "ebd6d5ba"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Rests P1 (Puzzle Mode)",
+          "code": "FF41E7:0009"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Once you get the fairy, she'll keep coming back after every 2 pieces.",
+          "code": "AJJT-AA7Y"
+        },
+        {
+          "name": "The Fairy Meter Fills Up Much Faster (Doesn't apply to the Easy setting)",
+          "code": "JAKA-BAYA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "P1 Score Always 0",
+          "code": "FF4161:00\nFF4162:00\nFF4163:00"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Pieces Fall Much Slower in Normal Mode (Easy setting only)",
+          "code": "TBAA-AKNJ"
+        }
+      ]
+    }
+  ]
+}

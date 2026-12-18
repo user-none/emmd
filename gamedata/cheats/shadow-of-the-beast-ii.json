@@ -1,0 +1,100 @@
+{
+  "master_codes": [
+    {
+      "code": "RH9T-860T",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Enemies",
+          "code": "RFEA-N6XN"
+        },
+        {
+          "name": "Each Coin Picked Up Worth 2",
+          "code": "AK0T-PA7C"
+        },
+        {
+          "name": "Each Coin Picked Up Worth 3",
+          "code": "AP0T-PA7C"
+        },
+        {
+          "name": "Hatchet Timer Disabled",
+          "code": "AKPT-NA3E"
+        },
+        {
+          "name": "Hatchet Timer Runs Faster",
+          "code": "CBNA-NAGT"
+        },
+        {
+          "name": "Hatchet Timer Runs Much Slower",
+          "code": "S7NA-NAGT"
+        },
+        {
+          "name": "Hatchet Timer Runs Slower",
+          "code": "JBNA-NAGT"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "HFYA-PFFT"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZYA-N6ZT"
+        },
+        {
+          "name": "Protection From Most Hazards",
+          "code": "AKYA-NA4G"
+        },
+        {
+          "name": "Start With Energy Level At 50%",
+          "code": "JAWT-AAH2"
+        },
+        {
+          "name": "Start With Energy Level At About 25%",
+          "code": "EAWT-AAH2"
+        },
+        {
+          "name": "Start With Hatchet",
+          "code": "STYT-B4ME\nAAYT-AEDG\nCTYT-B6DJ"
+        },
+        {
+          "name": "Start With Laser Rings",
+          "code": "STYT-B4ME\nAAYT-BADG\nCTYT-B6DJ"
+        },
+        {
+          "name": "Start With Potion",
+          "code": "STYT-B4ME\nAAYT-ANDG\nCTYT-B6DJ"
+        },
+        {
+          "name": "Start With Some Coins",
+          "code": "EYYT-AAH4"
+        },
+        {
+          "name": "Start With Some More Coins",
+          "code": "LAYT-AAH4"
+        },
+        {
+          "name": "Warrior Jumps Higher",
+          "code": "A27T-PY36"
+        },
+        {
+          "name": "Warrior Jumps Lower",
+          "code": "AN7T-PY36"
+        },
+        {
+          "name": "Warrior Jumps Much Higher",
+          "code": "BA7T-PY36"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF2239:007C"
+        }
+      ]
+    }
+  ]
+}

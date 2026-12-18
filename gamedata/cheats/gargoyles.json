@@ -1,0 +1,66 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Continue With 10 Lives (Normal Difficulty Mode Only)",
+          "code": "BKGA-AACA"
+        },
+        {
+          "name": "Enabled Map Mode In Game Hold A + B + C And Gargoyles Move The D-Pad",
+          "code": "RGPT-A608"
+        },
+        {
+          "name": "Fly Tap C",
+          "code": "ACWA-AAFW"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ACDA-AACC"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "5MJT-AAFR"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "A5JT-AA7L"
+        },
+        {
+          "name": "Invincibility against all enemies and lava. See note",
+          "code": "R0CT-A61L\nR08T-A6XN"
+        },
+        {
+          "name": "No Damage from Obstacles",
+          "code": "R0DA-A6W2"
+        },
+        {
+          "name": "Protection From All Damage (Infinite Energy)",
+          "code": "A4DA-AA38\nA4DA-AA5T"
+        },
+        {
+          "name": "Protection From Most Damage",
+          "code": "A4DA-AA38"
+        },
+        {
+          "name": "Start With 10 Lives (Normal Difficulty Mode Only)",
+          "code": "BKGA-AAAA"
+        },
+        {
+          "name": "Untouchable",
+          "code": "JB9A-AADE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FF007D:0046"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF00DB:0009"
+        }
+      ]
+    }
+  ]
+}

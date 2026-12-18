@@ -1,0 +1,286 @@
+{
+  "title": "Mega Man: The Wily Wars",
+  "category": "Games",
+  "developer": "Minakuchi Engineering",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.3125
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-12046-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-12046-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Capcom"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "dcf6e8b2",
+          "md5": "bb891aec8a7dfe6164033f57af2025bd",
+          "sha1": "ea9ae2043c97db716a8d31ee90e581c3d75f4e3e",
+          "sha256": "98f36274e4d73feefaba0e812024a6cecda2d864a2cbed7363b9d357f2e6a582",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega Man - The Wily Wars (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "This Time It's War!\n\nIn the last few years, a titanic struggle for control of the planet has raged. Each time it has pitted Mega Man, a cybernetic champion of justice, against the villainous Dr. Wily and his renegade robots. And each time, Mega Man has emerged victorious!\n\nNow, in a desperate attempt to change the past, Dr. Wily has used a time machine to slip back to the time of his first battles with Mega Man. There he plans to make sure that this time, Mega Man will be history!\n\n- 3 Games in One! Play Mega Man, Mega Man 2 and Mega Man 3.\n- Battle Dr. Wily from the future and his all new robotic creations!\n- 16 Megs featuring 26 awesome stages and battery-backed storage"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-12053-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Rockman: Mega World"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ロックマンメガワールド"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-12053"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Capcom"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-10-21"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "85c956ef",
+          "md5": "520d081a450b5e9f127369e6ec1be43e",
+          "sha1": "a435ac53589a29dbb655662c942daab425d3f6bd",
+          "sha256": "390dcd13bbde5e5aab352c456c3ab7d40df60edaae65687cda4598cb1387a3d6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rockman - Mega World (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "不朽の名作「ロックマン」がさらにパワーアップで登場！！\n\n従来の「ロックマン」にプラスし、オリジナルステージを追加。さらに進行状況をセーブできるバックアップ機能搭載。おなじみのボスキャラとオリジナルボスにチャレンジ！キミのテクニックを駆使してステージクリアを目指せ。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The immortal masterpiece \"Mega Man\" returns, powered up even further!!\n\nOriginal stages have been added on top of the classic \"Mega Man\". There is also a backup feature that lets you save your progress. Take on the familiar bosses and original new bosses! Use all your technique and aim to clear every stage."
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-12053-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Rockman: Mega World"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e8f5668e",
+          "md5": "f36771942c483192c6f4c3e1127888b1",
+          "sha1": "77de1a2bdc359044e8aec5a3bcd6a5d878d23837",
+          "sha256": "2db2c7f80c9dd9186cb992ca76701e9aac32d832e055d6055395f18c03a573b4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rockman - Mega World (Japan) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-12053-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "0cd405db",
+          "md5": "8e860e4f7c7ee5febad9134a56766112",
+          "sha1": "26ad72719991e94dbe477c78e65d68f4a4fe51e6",
+          "sha256": "c3e5e56c1252de5a1ff3bb68b47366120f2c85d333a9ca0eb6df3dab1b03e583",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega Man - The Wily Wars (USA) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retro-Bit",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-12053-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "0831020b",
+          "md5": "fb4fc95ce806265417bb44eec2aca488",
+          "sha1": "617bc1ee5f31f4215cf47c5337fa7ca0bceb6a45",
+          "sha256": "be23bcc18f8b15bad870f39b8294c59f949a9c48920b79de05359077c043f6f5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega Man - The Wily Wars (World) (Retro-Bit)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

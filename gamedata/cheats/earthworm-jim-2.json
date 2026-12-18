@@ -1,0 +1,276 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-132056-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Don't Blink After Taking Damage",
+          "code": "ABPW-LA2A"
+        },
+        {
+          "name": "Don't flash as long after getting hit",
+          "code": "A71W-LAET"
+        },
+        {
+          "name": "Don't flash at all after getting hit",
+          "code": "AB1W-LAET"
+        },
+        {
+          "name": "Enemies Can't Move Or Attack",
+          "code": "AAWW-LN72"
+        },
+        {
+          "name": "Flash longer after getting hit",
+          "code": "971W-L8ET"
+        },
+        {
+          "name": "Freeze Time in Level 2",
+          "code": "AVGC-NA3R"
+        },
+        {
+          "name": "Game Runs Faster",
+          "code": "AM0C-JA7N"
+        },
+        {
+          "name": "High Jump",
+          "code": "ZJPC-LAHT"
+        },
+        {
+          "name": "Hyper Animations",
+          "code": "A3HW-LA8T"
+        },
+        {
+          "name": "Infinite Ammo",
+          "code": "RF0C-L60A"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "RZ1C-L61G"
+        },
+        {
+          "name": "Infinite Jump",
+          "code": "AAPC-LAG4"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "RH2W-J6T8"
+        },
+        {
+          "name": "Infinite Puppies",
+          "code": "AXFW-LA5Y"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ABPW-LN2N\nA3DW-LN88"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RFDW-L608\nABPW-LA2N"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZZC-L6TN\nR0ZC-L6XJ\nR0YW-L6XY\nR0XW-L6Z4\nR16C-L61C\nR07C-L6YN\nR06W-L604"
+        },
+        {
+          "name": "Jim Is Invisible",
+          "code": "ABPW-LA66"
+        },
+        {
+          "name": "Jump In Mid-Air (Multi Jumps)",
+          "code": "REPW-L6TL"
+        },
+        {
+          "name": "Pause the game and press any button to enter the debug menu",
+          "code": "AD5C-JA98\nPX5W-JGAA"
+        },
+        {
+          "name": "Pause the game and press any button to enter the debug menu",
+          "code": "AD5W-JA2N\nM55W-JGAR"
+        },
+        {
+          "name": "Regular Enemies Don't Attack",
+          "code": "AAYC-LA3W"
+        },
+        {
+          "name": "Regular Enemy Shots Miss",
+          "code": "AJXC-LN68"
+        },
+        {
+          "name": "Remove Enemies",
+          "code": "JTWW-LA9C"
+        },
+        {
+          "name": "Start with 1 life and no continues",
+          "code": "GBZW-LAH4"
+        },
+        {
+          "name": "Start with 10 lives",
+          "code": "G7ZW-LAH4"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "GFZW-LAH4"
+        },
+        {
+          "name": "Start with 200% health",
+          "code": "GK1C-LAH6"
+        },
+        {
+          "name": "Start with 2000 bullets",
+          "code": "GKZW-LAFN"
+        },
+        {
+          "name": "Start with 25 lives",
+          "code": "KBZW-LAH4"
+        },
+        {
+          "name": "Start with 300% health",
+          "code": "GP1C-LAH6"
+        },
+        {
+          "name": "Start with 3000 bullets",
+          "code": "GPZW-LAFN"
+        },
+        {
+          "name": "Start with 400% health",
+          "code": "GV1C-LAH6"
+        },
+        {
+          "name": "Start with 4000 bullets",
+          "code": "GVZW-LAFN"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "GVZW-LAH4"
+        },
+        {
+          "name": "Start with 50 lives",
+          "code": "MFZW-LAH4"
+        },
+        {
+          "name": "Start with 500% health",
+          "code": "GZ1C-LAH6"
+        },
+        {
+          "name": "Start with 5000 bullets",
+          "code": "GZZW-LAFN"
+        },
+        {
+          "name": "Start with 600% health",
+          "code": "G31C-LAH6"
+        },
+        {
+          "name": "Start with 6000 bullets",
+          "code": "G3ZW-LAFN"
+        },
+        {
+          "name": "Start with 700% health",
+          "code": "G71C-LAH6"
+        },
+        {
+          "name": "Start with 7000 bullets",
+          "code": "G7ZW-LAFN"
+        },
+        {
+          "name": "Start with 800% health",
+          "code": "HB1C-LAH6"
+        },
+        {
+          "name": "Start with 8000 bullets",
+          "code": "HBZW-LAFN"
+        },
+        {
+          "name": "Start with 900% health",
+          "code": "HF1C-LAH6"
+        },
+        {
+          "name": "Start with 9000 bullets",
+          "code": "HFZW-LAFN"
+        },
+        {
+          "name": "Start with mega ammo",
+          "code": "K7ZW-L8FN"
+        },
+        {
+          "name": "Start with mega health",
+          "code": "971C-LAH6"
+        },
+        {
+          "name": "Start with no ammo",
+          "code": "GBZW-LAFN"
+        },
+        {
+          "name": "Super High Jump",
+          "code": "3APC-LAHT"
+        },
+        {
+          "name": "Walk On Air",
+          "code": "AA9W-LA7R"
+        },
+        {
+          "name": "Walk Thru Walls",
+          "code": "AA8C-LA5T"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Map View Mode",
+          "code": "FF9435:00FF"
+        },
+        {
+          "name": "Infinite Ammo",
+          "code": "FFFADE:3939\nFFFAE0:3939"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "FFA201:0009"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFFAFD:0039\nFFFAFE:3939"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-70446-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time in Level 2",
+          "code": "AVGC-NA50"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AK1W-LA3E"
+        },
+        {
+          "name": "Infinite Jump",
+          "code": "AAPW-LAA2"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "A52W-JA46"
+        },
+        {
+          "name": "Infinite Puppies",
+          "code": "AXFW-LA7W"
+        },
+        {
+          "name": "Infinite Weapon",
+          "code": "RZ0C-L618"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZZC-L6WL\nR0YW-L6ZW\nR0ZC-L6ZG\nR0XW-L612\nR16W-L6VA\nR07C-L60L\nR07C-L6T2"
+        },
+        {
+          "name": "Jump In Mid-Air (Multi Jumps)",
+          "code": "REPW-L6V2"
+        }
+      ]
+    }
+  ]
+}

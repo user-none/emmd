@@ -1,0 +1,322 @@
+{
+  "title": "The Flintstones",
+  "category": "Games",
+  "developer": "Santos",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        },
+        {
+          "score": 88
+        },
+        {
+          "score": 80
+        },
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.1071
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11116-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-11116"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Taito America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "7c982c59",
+          "md5": "60ea3535c8a939d26ded83bde0f4809d",
+          "sha1": "5541579ffaee1570da8bdd6b2c20da2e395065b0",
+          "sha256": "eef03cf3d05a1cc88e78726cabbf28a353ff41793fe4d9025b8c64b6a75af631",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Flintstones, The (USA) (Taito)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Flintstones Rock!\n\nBedrock is cracking up! It's up to you to put it back together. Join TV star Fred Flintstone on his zany quest to help his friends and family. It won't be easy. Use your club to fend off crabasauruses and other silly sea creatures in a cool underwater level that will leave you holding your breath. Take off across the stone age desert for some tough driving in the trusty Flintmobile. Ride Pterodactyls to breathtaking heights and if you can take the heat, venture into the torturous switchbacks of the volcano - whatever it takes to get the job done. The Flintstones come to life.\n\n- Cool cartoon graphics!\n- Six seriously fun stages!\n- Excellent vehicles!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "G-4015-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-11-05",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "41a2a7ee",
+          "md5": "73e974b4bbf5813eaffcc6ae40acb1b7",
+          "sha1": "b705e9a6f40d9b1f93c5ae44e06113bb4c7a963c",
+          "sha256": "bfc86f80c68bfdb6c3efd6d878c9887e56bbc042b288919ed73cc81f2ce92ada",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Flintstones, The (USA) (Taito) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "00001014-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "9281ff45",
+          "md5": "0f93cb052e285e5474f4a20d7111ec1a",
+          "sha1": "23c1ad486457ee73b504133014970aea316634f6",
+          "sha256": "41b2ae1b51d38ace5a84ac6233f5b6eafb69614a52cffa768e27a2c968f8b0b9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Flintstones, The (USA) (Ocean) (Proto)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1088-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1088-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "21845d61",
+          "md5": "cdccd5fe37bea01b51a4dc15ade35167",
+          "sha1": "6350da9fa81a84a7a73d0238be135b1331147599",
+          "sha256": "0b305bd62b1194f4cfeea5666fc3ebad0bae878f2b376eb00fe5d3c7ba8e1092",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Flintstones, The (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "When things go wrong in Bedrock, it's up to Fred Flintstone to set them right. Fly the skies on a Pterodactyl, do some tough driving in your trusty Flintmobile and hop aboard the Dino Express! Use your club to fend off zany monsters in this excellent cartoon adventure!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11173-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "フリントストーン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-11173"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Taito"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-11-19"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "920a3031",
+          "md5": "a161b33377258252018326c91cf8b7ed",
+          "sha1": "a3dc66bb5b35916a188b2ef4b6b783f3c5ffc03c",
+          "sha256": "ecdc3bfd64b44233185d3d533bcfa26641f37a2e7d431af54743bc551457f03d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Flintstones, The (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "みんなの人気者フレッド、海へ森へと大いそがし!\n\nみんなの\"探し物\"を見つけに今日は森へ、明日は砂漠へ。はりきりお父さんフレッドが大活躍!プテラノドンで空を飛んだり、はたまたスイスイ泳いだり。いろいろな仕掛けがワクワク・ドキドキの各ステージを進もう!さまざまな展開が楽しいコミカルアクションゲーム!!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Everyone's favorite Fred is busy heading to the sea and the forest!\n\nTo find everyone's \"lost things\", today it's off to the forest, tomorrow to the desert. Hard-working dad Fred springs into action! Fly through the sky on a pteranodon, or swim along smoothly. Make your way through each thrilling, heart-pounding stage full of all kinds of contraptions! A comical action game full of fun twists and turns!!!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,444 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "code": "AABT-AA7R"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "crc32": [
+        "c4728225"
+      ],
+      "game_genie": [
+        {
+          "name": "\"Service Pack\" for Walking on Air codes",
+          "code": "ABWA-AA9T"
+        },
+        {
+          "name": "1 Hit Kill Bosses",
+          "code": "PBWA-CEXE"
+        },
+        {
+          "name": "1 Hit Kill Enemies",
+          "code": "PC2T-CEXE\nPAWA-EEWN\nPCWT-CEZJ"
+        },
+        {
+          "name": "Allways Can Use Health Restoring Items",
+          "code": "H3KA-AAF8"
+        },
+        {
+          "name": "Allways Can Use SP Restoring Items",
+          "code": "FKKA-AAGW"
+        },
+        {
+          "name": "Allways Have Rank 999 Damage",
+          "code": "HW8T-BELL\nHW8T-AGCN"
+        },
+        {
+          "name": "Almost Invincible",
+          "code": "83NA-AA2G"
+        },
+        {
+          "name": "Disable Active Zones: (Turns off waterfalls, etc.)",
+          "code": "ALFT-AA4W"
+        },
+        {
+          "name": "Don't lose SP on 'Hold A' Spirit moves",
+          "code": "REPT-C6YA"
+        },
+        {
+          "name": "Don't lose SP on 'Tap A' Spirit moves",
+          "code": "REPT-C6VR"
+        },
+        {
+          "name": "Each Kill Worth 8",
+          "code": "SH5T-BAX0"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AKNA-AA6G\nJCZT-CAG4"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AKPA-AA24"
+        },
+        {
+          "name": "Infinite H.P",
+          "code": "AKNA-AA6G\nAWZT-CA88\nAXGT-CA36\nAKYT-AA5G\nAJFA-EA6N"
+        },
+        {
+          "name": "Infinite H.P",
+          "code": "AKPA-AA24\nAW1A-CA28\nAXHT-CA56\nAKZT-AA6C\nAJGA-EA8N"
+        },
+        {
+          "name": "Infinite H.P Extra",
+          "code": "AW0T-CA5N\nAXHA-CA8L\nAKZA-AA94\nAJGA-EA24"
+        },
+        {
+          "name": "Infinite Item",
+          "code": "AKET-AA9N\nAKFA-AA5Y"
+        },
+        {
+          "name": "Infinite Items",
+          "code": "AKEA-AA42\nAKEA-AA9A"
+        },
+        {
+          "name": "Infinite Keys",
+          "code": "RFWA-A6ZL\nRHEA-A61G\nRHEA-A61E"
+        },
+        {
+          "name": "Infinite S.P",
+          "code": "AJPT-CA6C\nAJPT-CA32\nAJWT-CA6E\nAJ1T-CA5C\nAJ1T-CA72\nAJ6A-CA7T\nAXJA-CA28"
+        },
+        {
+          "name": "Infinite S.P",
+          "code": "AJRT-CA20\nAJRA-CA8N\nAJXT-CA22\nAJ2A-CA90\nAJ2T-CA4N\nAJ7A-CA4E\nAXJT-CA7N"
+        },
+        {
+          "name": "Infinite S.P",
+          "code": "AJRT-CA8J\nAJRT-CA58\nAJXT-CA8L\nAJ2T-CA7J\nAJ2T-CA98\nAJ7A-CA90\nAXKA-CA48"
+        },
+        {
+          "name": "Infinite Special Weapons",
+          "code": "ALDA-AA98"
+        },
+        {
+          "name": "Jump on Air",
+          "code": "ABSA-AA6L"
+        },
+        {
+          "name": "Play Time Is Allways 0",
+          "code": "SGFA-AYZ8"
+        },
+        {
+          "name": "Protection from most attacks",
+          "code": "RFNA-A6YE"
+        },
+        {
+          "name": "SP doesn't decrease",
+          "code": "REPT-C6XL"
+        },
+        {
+          "name": "Untouchable (Regular Hits)",
+          "code": "AW8T-AAHT"
+        },
+        {
+          "name": "Walking on Air",
+          "code": "AGRA-BT3L"
+        },
+        {
+          "name": "Walking on Air (Alternate)",
+          "code": "ABPA-AA58"
+        },
+        {
+          "name": "Walking on the air",
+          "code": "AGRA-BT3L\nABPA-AA58"
+        },
+        {
+          "name": "Walking through the upper wall",
+          "code": "M4KA-AA9C"
+        },
+        {
+          "name": "Walking through walls",
+          "code": "ACRA-BY3N"
+        },
+        {
+          "name": "Worms can't grab Ali",
+          "code": "AADT-EA30"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Ali in Meditation Mode",
+          "code": "FF1AA9:000C"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Ali Can Attack While in Meditation Mode",
+          "code": "FF1985:0000"
+        },
+        {
+          "name": "Infinite H.P - 999/H.P stays full",
+          "code": "FF1A72:03E7"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FF1A73:00FF"
+        },
+        {
+          "name": "Infinite S.P - 999/S.P stays full",
+          "code": "FF1A76:03E7"
+        },
+        {
+          "name": "Max H.P (H.P/999)",
+          "code": "FF1A70:03E7"
+        },
+        {
+          "name": "Max Kills",
+          "code": "FF1A7C:FFFF"
+        },
+        {
+          "name": "Max S.P (S.P/999)",
+          "code": "FF1A74:03E7"
+        },
+        {
+          "name": "One Lap to Win in Secret Racetrack with Efreet",
+          "code": "FF9FF1:0004"
+        },
+        {
+          "name": "RANK 999 in New and Current Game/Data - Max Rank (Attack)",
+          "code": "FF1A7E:03E7"
+        },
+        {
+          "name": "Very high rank",
+          "code": "FF1A7E:01F4"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "crc32": [
+        "4631f941"
+      ],
+      "game_genie": [
+        {
+          "name": "Infiniite Special Weapon",
+          "code": "ALCT-AA5L"
+        },
+        {
+          "name": "Infinite Special Weapons",
+          "code": "ALDT-AA7T"
+        },
+        {
+          "name": "Weapon turns infinite after use:(Don't use with below code)",
+          "code": "98CT-BE5J"
+        },
+        {
+          "name": "Weapons are infinite",
+          "code": "RGCT-A6XJ"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "crc32": [
+        "1110b0db",
+        "b97cca1c",
+        "fa20d011",
+        "4631f941"
+      ],
+      "notes": "Changes the game on more than one build with different code at the patched addresses; the build it was made for is unknown.",
+      "game_genie": [
+        {
+          "name": "Infinite H.P - Story of Thor, The (Japan) (Beta) [b]",
+          "code": "AJZA-AA2Y"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "crc32": [
+        "fa20d011",
+        "4631f941"
+      ],
+      "notes": "Changes the game on more than one build with different code at the patched addresses; the build it was made for is unknown.",
+      "game_genie": [
+        {
+          "name": "Infinite Keys",
+          "code": "RFXA-A60G\nRHFT-A6VN\nRHFT-A6VL"
+        },
+        {
+          "name": "Invincible",
+          "code": "MXFT-AAF4"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "crc32": [
+        "b97cca1c"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Keys",
+          "code": "RFXA-A6V8\nRHFA-A6X4\nRHFA-A6X2"
+        },
+        {
+          "name": "Open blue door without a key",
+          "code": "RFWA-A6TY"
+        },
+        {
+          "name": "Sp Bar Fills 8x Faster",
+          "code": "JBMT-BAZN"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "crc32": [
+        "fa20d011"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite weapons aren't infinite",
+          "code": "ALCT-AA5E"
+        },
+        {
+          "name": "Open red door without a key",
+          "code": "RFWA-A6TE"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "crc32": [
+        "fa20d011",
+        "c4728225"
+      ],
+      "game_genie": [
+        {
+          "name": "Ogres can't grab Ali",
+          "code": "ACXT-CA6T"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "crc32": [
+        "1110b0db"
+      ],
+      "game_genie": [
+        {
+          "name": "Open green door without a key",
+          "code": "RFWA-A6VE"
+        },
+        {
+          "name": "Walking through the bottom wall",
+          "code": "M4KA-AA4A"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "crc32": [
+        "1110b0db",
+        "b97cca1c"
+      ],
+      "notes": "Changes the game on more than one build with different code at the patched addresses; the build it was made for is unknown.",
+      "game_genie": [
+        {
+          "name": "Open yellow door without a key",
+          "code": "RFWA-A6VY"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "crc32": [
+        "1110b0db",
+        "4631f941",
+        "c4728225"
+      ],
+      "game_genie": [
+        {
+          "name": "Start Game with 100 Rank",
+          "code": "NTLA-AAAR"
+        },
+        {
+          "name": "Start Game with 250 HP",
+          "code": "9JKT-AAH4\n9JLA-AAAA"
+        },
+        {
+          "name": "Start Game with 500 HP",
+          "code": "8TKT-ACH4\n8TLA-ACAA"
+        },
+        {
+          "name": "Start Game with 500 Rank",
+          "code": "8TLA-ACAR"
+        },
+        {
+          "name": "Start Game with Hyper Bomb",
+          "code": "96KT-A0GT"
+        },
+        {
+          "name": "Start Game with Metal Bow",
+          "code": "96KT-ATGT"
+        },
+        {
+          "name": "Start Game with Omega Sword",
+          "code": "96KT-ALGT"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "crc32": [
+        "b97cca1c",
+        "4631f941"
+      ],
+      "notes": "Changes the game on more than one build with different code at the patched addresses; the build it was made for is unknown.",
+      "game_genie": [
+        {
+          "name": "Use MODE to cancel Spirit",
+          "code": "NCFT-BNFT\nBCFT-AAF0"
+        },
+        {
+          "name": "Walk Through Walls (Alternate)",
+          "code": "R0LA-A6WT\nR0LT-A6Y4\nR0MA-A6XJ"
+        },
+        {
+          "name": "Walking through the left wall",
+          "code": "M4JT-AA44"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1354-00"
+      ],
+      "crc32": [
+        "1110b0db",
+        "4631f941"
+      ],
+      "notes": "Changes the game on more than one build with different code at the patched addresses; the build it was made for is unknown.",
+      "game_genie": [
+        {
+          "name": "Walking through the right wall",
+          "code": "M4JA-AA72"
+        }
+      ]
+    }
+  ]
+}

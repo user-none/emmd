@@ -1,0 +1,36 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "10829ea1"
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Stage And Scene Select In Options Hold A+C Start On Line Game Start",
+          "code": "FF6AE9:0001"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Infinite Continue",
+          "code": "AJ4T-AA4E"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ACHA-AN44\nC4HT-AN3L"
+        },
+        {
+          "name": "Infinite H.P",
+          "code": "ALHT-AA3T"
+        },
+        {
+          "name": "Infinite Magic",
+          "code": "AKMA-CA3A"
+        }
+      ]
+    }
+  ]
+}

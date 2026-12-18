@@ -1,0 +1,88 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-139036-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Can select up to 99 lives in the option menu",
+          "code": "NRRA-AAAC"
+        },
+        {
+          "name": "Infinite Armor Effect",
+          "code": "AJGT-EA9J"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "BJ9T-EA9E"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJRA-EA2C"
+        },
+        {
+          "name": "Infinite Power",
+          "code": "BLJA-EA62"
+        },
+        {
+          "name": "Infinite Weapon",
+          "code": "ALJA-EA62"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYGT-E6VG"
+        },
+        {
+          "name": "Invincibility (enemy fire goes right thru you)",
+          "code": "REGT-E61G"
+        },
+        {
+          "name": "Jump higher",
+          "code": "ABHT-EALC"
+        },
+        {
+          "name": "Jump much higher",
+          "code": "ABHT-FACC"
+        },
+        {
+          "name": "Start with 99 Lives",
+          "code": "NPWA-AAGN"
+        },
+        {
+          "name": "Strange Graphics",
+          "code": "HWFT-TEBL\nTEAT-FEJA"
+        },
+        {
+          "name": "The Robots With Flamethrowers Can Only Fire Once And The Gun Can't Fire Again",
+          "code": "AMBT-FTXL"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF804D:0060"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF8045:0009"
+        },
+        {
+          "name": "Infinite Weapons",
+          "code": "FF804B:0060"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-139036-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Invincibility",
+          "code": "RYKA-E610"
+        }
+      ]
+    }
+  ]
+}

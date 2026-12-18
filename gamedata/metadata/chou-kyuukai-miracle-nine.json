@@ -1,0 +1,108 @@
+{
+  "title": "Chou Kyuukai Miracle Nine",
+  "category": "Games",
+  "developer": "Sega CS3",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-5546-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "超球界ミラクルナイン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5546"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-07-21"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "6d8c2206",
+          "md5": "b725f5bef5b1f774cae00a03893186b0",
+          "sha1": "af2fd89dc7fb4ac0647c09edff462c7ae92dc771",
+          "sha256": "7caf06dd24fcc2cced3d7f88030e37f0862fe48214989b95c02be7d5d4d4570f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Chou Kyuukai Miracle Nine (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "こんなところがミラクル!\n\n- Miracle One! ボールに高さの概念を採り入れ、さらにダウンスイング、アッパースイングとスイングの軌道も変えられる。これにより、戦略性が大幅にアップ!\n- Miracle Two!! オープン、オールスター、ペナントの3つの試合モード。選手データは当然1995年度最新版を使用。決してプレイヤーを飽きさせない。\n- Miracle Three!!! 白熱ペナントモード! 過酷なペナントレースを戦い抜き、日本シリーズ制覇を目指せ! 不利な状況でもあきらめるな。奇跡を起こせ!\n- Miracle Four!!!! 守備が自動の男の子モード、守備そして送球まで自動にしてくれる女の子モードも搭載。初心者もOK!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Here's what makes it a miracle!\n\n- Miracle One!: The ball now has the concept of height, and you can also change the trajectory of your swing among downswing, upswing and more. This greatly increases the strategy!\n- Miracle Two!!: Three game modes: Open, All-Star and Pennant. Player data is, of course, the latest 1995 edition. It will never let players get bored.\n- Miracle Three!!!: The intense Pennant Mode! Fight through the grueling pennant race and aim to conquer the Japan Series! Don't give up even when the situation is against you. Make a miracle happen!\n- Miracle Four!!!!: Also includes Boy Mode, where fielding is automatic, and Girl Mode, which automates fielding and even throwing. Beginners are welcome too!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Maten no Soumetsu",
+  "category": "Games",
+  "developer": "Kodansha Souken",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.3333
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-46023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "魔天の創滅"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-46023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Kodansha Souken"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-12-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b804a105",
+          "md5": "e1bd8ccb5c427b4f95f65a4ea771b345",
+          "sha1": "31bc44b019310e18174eb5e1a6d8e7d351103e4e",
+          "sha256": "642018741320a5c7684991467e2bebcd514ea2caf51e4355f554c75572db864c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Maten no Soumetsu (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "後ろに立つ影は何者だ!!\n\n- RPGの常識を突き破ったストーリー展開\n- 迫力ある戦闘シーンを実現!\n- 様々なイベントがゲームを盛り上げる!\n- このゲームは現実よりリアルだ!\n\nアルナスの背後に忍び寄る黒い影。いったいその影の正体は!目まぐるしく起こる様々な事件。裏で操作しているのはいったい誰なのか?これはもう現実よりリアルな物語だ。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Who Is the Shadow Standing Behind You!!\n\n- A story that breaks through the conventions of RPGs\n- Powerful battle scenes made real!\n- All kinds of events liven up the game!\n- This game is more real than reality!\n\nA dark shadow creeps up behind Arunas. Just what is the true identity of that shadow! Bewildering incidents occur one after another. Who on earth is pulling the strings behind the scenes? This is a story more real than reality itself."
+        }
+      ]
+    }
+  ]
+}

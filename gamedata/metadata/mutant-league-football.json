@@ -1,0 +1,277 @@
+{
+  "title": "Mutant League Football",
+  "category": "Games",
+  "developer": "Mutant Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        },
+        {
+          "score": 88
+        },
+        {
+          "score": 88
+        },
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2142
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50566-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "708101"
+        },
+        {
+          "region": "eu",
+          "number": "E242SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-06"
+        },
+        {
+          "region": "eu",
+          "date": "1993-06-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "dce29c9d",
+          "md5": "4f5f65fe5f8219d791e7ddeb31a635ab",
+          "sha1": "6f8638a1c56229ddcb71c9da9f652b49c2978f44",
+          "sha256": "cfce2eda3921c22da0987ed3b5161e97334af28a0a68ead06c248a0ce2dead35",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mutant League Football (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "\"The Glory Goes to the Gory!\"\n\nAnything can happen when the most awesome mutants battle to prove who rules the galactic gridiron.\n\nCool Mutant Features:\n- 16 vicious teams of aliens, robots, trolls, skeletons and super-humans.\n- Set the \"Death Index\" from Rough all the way up to Annihilation.\n- Call wild plays or nasty audibles - when the QB throws a bomb, it's the real thing!\n- Watch instant replays to see where the body parts land.\n- Throw T-N-T at the halftime marching band."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106183-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ミュータントリーグ・ フットボール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20018"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-09-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2a97e6af",
+          "md5": "d77a15e6bf146e064b1543e08a32fb5c",
+          "sha1": "ce68da5d70dddc0291b09b1e5790739ef6ac0748",
+          "sha256": "f1d69794d2b8a5e6ef5f701fdf295f042d3223157fc47718be77eb305af4f792",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mutant League Football (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "戦争か、スポーツか。過激なリーグの開幕だ。\n\nミュータントたちが繰り広げる超過激なアメリカン・フットボール。登場するチームはひと癖もふた癖もあるチームばかり。敵の激しい攻撃やフィールドに仕掛けられた罠をくぐりぬけ、勝利のタッチダウンを決めよう。\n\n- 登場するキャラクターがすべてミュータントという風変わりなアメリカン・フットボール・ゲーム。\n- 殺りくを生きがいとする野蛮人、墓からよみがえったガイコツ、回転しながら移動する異星人などが個性的なプレイを演じてくれます。\n- 戦いの舞台となるフィールドは、砂の惑星、氷の惑星、沼地の惑星など19種類ものバリエーションが用意されています。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "War, or sport? The extreme league kicks off.\n\nUltra-extreme American football played by mutants. Every team that appears has more than its share of quirks. Break through fierce enemy attacks and the traps set on the field, and score the winning touchdown.\n\n- An unusual American football game in which every character is a mutant.\n- Barbarians who live for slaughter, skeletons risen from the grave, aliens who move while spinning and more put on individual performances.\n- The fields where the battles take place come in as many as 19 varieties, including a sand planet, an ice planet and a swamp planet."
+        }
+      ]
+    }
+  ]
+}

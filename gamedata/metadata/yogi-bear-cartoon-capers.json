@@ -1,0 +1,102 @@
+{
+  "title": "Yogi Bear: Cartoon Capers",
+  "category": "Games",
+  "developer": "Blue Turtle",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 51
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 29
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 43
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-83146-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-83146-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "GameTek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "204f97d8",
+          "md5": "ded915ceb879681492b069c4cec0cb5e",
+          "sha1": "9f235fd4ac2612fb398ecbe423f40c901be8f564",
+          "sha256": "e2c0329b2f85f99e2265b66fafb8f509a1871d2d4ba9f535f9e350091ef70560",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Yogi Bear - Cartoon Capers (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "In this vast multi-level platform game, Yogi is awoken from his winter sleep to discover that work has started on a chemical plant in the heart of Jellystone Park. Yogi's mission to alert Ranger Smith of the danger turns into a true fast paced hilarious adventure through five different terrains of Jellystone Park.\n\n- Over 20 exciting and taxing levels\n- Racoons, Gophers, Porcupines, leaping Salmon and Skunks all spell trouble for Yogi\n- Each level contains over 200 screens of action\n- More than 300 frames of animation"
+        }
+      ]
+    }
+  ]
+}

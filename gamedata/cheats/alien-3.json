@@ -1,0 +1,245 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-08109600"
+      ],
+      "code": "RYWT-A600"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-08109600"
+      ],
+      "game_genie": [
+        {
+          "name": "Aliens don't move",
+          "code": "AJTT-CA46"
+        },
+        {
+          "name": "Aliens move slower",
+          "code": "AJTT-CA4Y"
+        },
+        {
+          "name": "Falls into turbine fans do not reduce energy",
+          "code": "ADEA-CAGJ"
+        },
+        {
+          "name": "First-aid pick-up restores energy gauge to capacity",
+          "code": "RG2T-C6W4"
+        },
+        {
+          "name": "Flame-thrower capacity is 30 instead of 99",
+          "code": "GBRT-JAEL"
+        },
+        {
+          "name": "Flame-thrower recharge pick-up reloads to capacity",
+          "code": "NC2A-CAHY"
+        },
+        {
+          "name": "Game clock frozen",
+          "code": "AACT-CA6J"
+        },
+        {
+          "name": "Game clock runs faster",
+          "code": "D2CT-CADY"
+        },
+        {
+          "name": "Game clock runs much slower",
+          "code": "8ACT-CADY"
+        },
+        {
+          "name": "Game clock runs slower",
+          "code": "SACT-CADY"
+        },
+        {
+          "name": "Grenade launcher capacity is 20 instead of 99",
+          "code": "EBRT-JAEN"
+        },
+        {
+          "name": "Grenade launcher recharge pick-up reloads to capacity",
+          "code": "NL2T-CAAW"
+        },
+        {
+          "name": "Hand grenade capacity is 30 instead of 99",
+          "code": "GBRT-JAER"
+        },
+        {
+          "name": "Hand grenade recharge pick-up reloads to capacity",
+          "code": "NW2T-CABT"
+        },
+        {
+          "name": "Infinite ammo for grenade launcher",
+          "code": "AJJT-EA2J"
+        },
+        {
+          "name": "Infinite ammo for machine gun",
+          "code": "AJNA-EA3R"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AL8A-CA8Y"
+        },
+        {
+          "name": "Infinite fuel for flame-thrower",
+          "code": "AJMA-EA7C"
+        },
+        {
+          "name": "Infinite hand grenades",
+          "code": "AJKA-EA88"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "A2EA-AA8R"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "RYCT-C6Z6"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AJTT-CA54"
+        },
+        {
+          "name": "Jump Higher",
+          "code": "CTTT-CADL"
+        },
+        {
+          "name": "Larger Jumping Steps",
+          "code": "CATT-CADG"
+        },
+        {
+          "name": "Long falls do not reduce energy capacity",
+          "code": "AMDA-CA4J"
+        },
+        {
+          "name": "Machine gun capacity is 50 instead of 99",
+          "code": "LBRT-JAEJ"
+        },
+        {
+          "name": "Machine gun recharge pick-up reloads to capacity",
+          "code": "M42A-CAG0"
+        },
+        {
+          "name": "Never lose radar",
+          "code": "AJFT-AA66"
+        },
+        {
+          "name": "Ripley jumps higher",
+          "code": "5DXA-D93N"
+        },
+        {
+          "name": "Ripley jumps much higher",
+          "code": "YDXA-D93N"
+        },
+        {
+          "name": "Skip Levels In Game Pause Press C, A, B Start",
+          "code": "BJLT-CA66"
+        },
+        {
+          "name": "Start at guardian level after stage 12",
+          "code": "CABT-AAEY"
+        },
+        {
+          "name": "Start at guardian level after stage 15",
+          "code": "CTBT-AAEY"
+        },
+        {
+          "name": "Start at guardian level after stage 3",
+          "code": "ATBT-AAEY"
+        },
+        {
+          "name": "Start at guardian level after stage 6",
+          "code": "BABT-AAEY"
+        },
+        {
+          "name": "Start at guardian level after stage 9",
+          "code": "BTBT-AAEY"
+        },
+        {
+          "name": "Start at stage 10",
+          "code": "BYBT-AAEY"
+        },
+        {
+          "name": "Start at stage 11",
+          "code": "B2BT-AAEY"
+        },
+        {
+          "name": "Start at stage 12",
+          "code": "B6BT-AAEY"
+        },
+        {
+          "name": "Start at stage 13",
+          "code": "CEBT-AAEY"
+        },
+        {
+          "name": "Start at stage 14",
+          "code": "CJBT-AAEY"
+        },
+        {
+          "name": "Start at stage 15",
+          "code": "CNBT-AAEY"
+        },
+        {
+          "name": "Start at stage 2 instead of stage 1",
+          "code": "AJBT-AAEY"
+        },
+        {
+          "name": "Start at stage 3",
+          "code": "ANBT-AAEY"
+        },
+        {
+          "name": "Start at stage 4",
+          "code": "AYBT-AAEY"
+        },
+        {
+          "name": "Start at stage 5",
+          "code": "A2BT-AAEY"
+        },
+        {
+          "name": "Start at stage 6",
+          "code": "A6BT-AAEY"
+        },
+        {
+          "name": "Start at stage 7",
+          "code": "BEBT-AAEY"
+        },
+        {
+          "name": "Start at stage 8",
+          "code": "BJBT-AAEY"
+        },
+        {
+          "name": "Start at stage 9",
+          "code": "BNBT-AAEY"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RYVA-C6VL"
+        },
+        {
+          "name": "View Machine Gun Bullets",
+          "code": "RETT-C6X2"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FF0881:002F"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF0866:0359"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF3371:0002"
+        },
+        {
+          "name": "No Prisoners To Save I",
+          "code": "FF0809:0000"
+        }
+      ]
+    }
+  ]
+}

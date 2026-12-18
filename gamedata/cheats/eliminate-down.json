@@ -1,0 +1,77 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enable Weapon Cheat. See Notes",
+          "code": "AJYT-AA28"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "ALGT-AA3C"
+        },
+        {
+          "name": "Infinite Energy And Shield",
+          "code": "AKAT-AA3T"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ABAT-AAC2\nAKAT-AA4R"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKAT-AA4R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "9BAT-AA3R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AA9T-AN5C\nABCA-AN2W"
+        },
+        {
+          "name": "Keep Power of Weapons After The Death",
+          "code": "AKAT-AA6W"
+        },
+        {
+          "name": "Start with ?? Lives",
+          "code": "BECT-BA6T"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have Shield",
+          "code": "FFACB1:0003"
+        },
+        {
+          "name": "Enable Weapon Cheat. See Notes",
+          "code": "FFC22D:00FF"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFACD3:0004"
+        },
+        {
+          "name": "Invincibility (blinking)",
+          "code": "FFAC9F:0012"
+        },
+        {
+          "name": "Keep Power of Weapons After The Death",
+          "code": "FFACB7:0003"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "cf76ecd0"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Credits",
+          "code": "FFACD1:0009"
+        }
+      ]
+    }
+  ]
+}

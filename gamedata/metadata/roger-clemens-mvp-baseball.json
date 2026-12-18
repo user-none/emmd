@@ -1,0 +1,109 @@
+{
+  "title": "Roger Clemens' MVP Baseball",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-8110600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81106"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "83699e34",
+          "md5": "a239fd7609f4da6ab8c0795409358c8d",
+          "sha1": "10b4be6f7e8046ec527ea487ce5f2678990e92c6",
+          "sha256": "9d37e96f0aaeb5454fec5d653eeb15a8e22bf106c212a097bf86023edef6bb43",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Roger Clemens' MVP Baseball (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Feel the heat!! Three-time Cy Young Award winner Roger \"The Rocket\" Clemens blazes home the best in Genesis baseball!\n\nSo real!! League play, realistic fielding, instant replay for great plays, and strategy tips from Clemens himself! You even control leading and base stealing!\n\nPlay ball!! The Rocket's on the mound... and you're up!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-33013-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Credit",
+          "code": "AWTA-AA3L"
+        },
+        {
+          "name": "Keep Special Helpers Shots And Power of Weapons After The Death",
+          "code": "ALKT-AA6J\nALSA-AA6J"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Can Charge Up Longer P1",
+          "code": "FFC018:0000"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "FFE067:0003"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FFC016:000A"
+        },
+        {
+          "name": "Infinite Lives P2",
+          "code": "FFC216:000A"
+        },
+        {
+          "name": "Keep Special Helpers Shots And Power of Weapons After The Death",
+          "code": "FFC011:0001"
+        },
+        {
+          "name": "Less SFX",
+          "code": "FFC017:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-33026-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Don't Lose Battle Gear Or Shot Power When Shot Down - Player 1",
+          "code": "BLKT-AA66\nR0SA-A6Y6"
+        },
+        {
+          "name": "Don't Lose Battle Gear Or Shot Power When Shot Down - Player 2",
+          "code": "BLVA-AA5C\nR0SA-A6Y6"
+        },
+        {
+          "name": "Don't Lose Battle Gear When Shot Down - Player 1",
+          "code": "A4KT-AA7A\nR0SA-A6Y6"
+        },
+        {
+          "name": "Don't Lose Battle Gear When Shot Down - Player 2",
+          "code": "A4VA-AA5G\nR0SA-A6Y6"
+        },
+        {
+          "name": "Don't Lose Shot Power When Shot Down - Player 1",
+          "code": "ALKT-AA66\nR0SA-A6Y6"
+        },
+        {
+          "name": "Don't Lose Shot Power When Shot Down - Player 2",
+          "code": "ALVA-AA5C\nR0SA-A6Y6"
+        },
+        {
+          "name": "Each Normal Shot Power-up Worth Almost Max Power (Player 1)",
+          "code": "HHVT-BAY4"
+        },
+        {
+          "name": "Each Normal Shot Power-up Worth Almost Max Power (Player 2)",
+          "code": "HHVT-BAZT"
+        },
+        {
+          "name": "Each Normal Shot Power-up Worth Half Max Power (Player 1)",
+          "code": "HHVT-B2Y4"
+        },
+        {
+          "name": "Each Normal Shot Power-up Worth Half Max Power (Player 2)",
+          "code": "HHVT-B2ZT"
+        },
+        {
+          "name": "Infinite credits for player 1",
+          "code": "ACTA-AACJ"
+        },
+        {
+          "name": "Infinite credits for player 2",
+          "code": "ACZA-AABR"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AWST-AA7R"
+        },
+        {
+          "name": "Infinite lives for player 1",
+          "code": "ACST-AAFT"
+        },
+        {
+          "name": "Infinite lives for player 2",
+          "code": "ACYT-AAE0"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AWKT-AA6C"
+        },
+        {
+          "name": "Start on phase 2 (player 1)",
+          "code": "AJGT-AACJ"
+        },
+        {
+          "name": "Start On Phase 2 (Player 2)",
+          "code": "AJGT-AAHW"
+        },
+        {
+          "name": "Start on phase 2 (twin setup)",
+          "code": "AJHA-AAFR"
+        },
+        {
+          "name": "Start on phase 3 (player 1)",
+          "code": "ANGT-AACJ"
+        },
+        {
+          "name": "Start on phase 3 (player 2)",
+          "code": "ANGT-AAHW"
+        },
+        {
+          "name": "Start on phase 3 (twin setup)",
+          "code": "ANHA-AAFR"
+        },
+        {
+          "name": "Start on phase 4 (player 1)",
+          "code": "ATGT-AACJ"
+        },
+        {
+          "name": "Start on phase 4 (player 2)",
+          "code": "ATGT-AAHW"
+        },
+        {
+          "name": "Start on phase 4 (twin setup)",
+          "code": "ATHA-AAFR"
+        },
+        {
+          "name": "Start on phase 5 (player 1)",
+          "code": "AYGT-AACJ"
+        },
+        {
+          "name": "Start on phase 5 (player 2)",
+          "code": "AYGT-AAHW"
+        },
+        {
+          "name": "Start on phase 5 (twin setup)",
+          "code": "AYHA-AAFR"
+        },
+        {
+          "name": "Start on phase 6 (player 1)",
+          "code": "A2GT-AACJ"
+        },
+        {
+          "name": "Start on phase 6 (player 2)",
+          "code": "A2GT-AAHW"
+        },
+        {
+          "name": "Start on phase 6 (twin setup)",
+          "code": "A2HA-AAFR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have Missiles",
+          "code": "FFC011:0005"
+        },
+        {
+          "name": "Most Powerful Shot",
+          "code": "FFC005:00FF"
+        }
+      ]
+    }
+  ]
+}

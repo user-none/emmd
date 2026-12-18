@@ -1,0 +1,90 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-048286-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "D6JA-EADC"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AT9T-AA36"
+        },
+        {
+          "name": "Kill Enemies With One Hit During Sword Fights",
+          "code": "ETXA-EA4Y"
+        },
+        {
+          "name": "Protection During Sword Fights",
+          "code": "AT5T-AA5L"
+        },
+        {
+          "name": "Protection From Falling Ceiling Pieces",
+          "code": "AXPA-CA2L"
+        },
+        {
+          "name": "Protection From Some Falls",
+          "code": "ATJA-EA5A"
+        },
+        {
+          "name": "Start A New Game With The Sword",
+          "code": "AEAA-EAEG"
+        },
+        {
+          "name": "Start With More Energy [New Game Only]",
+          "code": "A1ST-CAFR"
+        },
+        {
+          "name": "Start With More Time [New Game Only]",
+          "code": "55ST-CPE8"
+        },
+        {
+          "name": "Start With Much More Energy [New Game Only]",
+          "code": "BHST-CAFR"
+        },
+        {
+          "name": "Start With Much More Time [New Game Only]",
+          "code": "5MST-DFY8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FF1EB5:0003"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-88076-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AKBT-AA3W"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "ATLA-LA4W\nAXRT-JA2G"
+        },
+        {
+          "name": "Start with more energy (new game only).",
+          "code": "A1VA-JAGA"
+        },
+        {
+          "name": "Start with much more energy (new game only).",
+          "code": "BHVA-JAGA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF1F6B:0003"
+        }
+      ]
+    }
+  ]
+}

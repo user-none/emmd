@@ -1,0 +1,24 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Fake Infinite Money (Cents Digits)",
+          "code": "FF180F:0099"
+        },
+        {
+          "name": "Fake Infinite Money (Hundreds and Tens Digits)",
+          "code": "FF180E:0099"
+        },
+        {
+          "name": "Fake Infinite Money (Hundreds and Tens Thousands Digits)",
+          "code": "FF180C:0099"
+        },
+        {
+          "name": "Fake Infinite Money (Thousands Digits)",
+          "code": "FF180D:0099"
+        }
+      ]
+    }
+  ]
+}

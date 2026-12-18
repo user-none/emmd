@@ -1,0 +1,171 @@
+{
+  "title": "Pirates! Gold",
+  "category": "Games",
+  "developer": "MicroProse",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-104026-02",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-104026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "MicroProse"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ed50e75c",
+          "md5": "8689ffd6edad02bad1f74fe19fe25c9d",
+          "sha1": "ea597dbefc8f804524606af3c1c4fe6ba55e86e9",
+          "sha256": "3c92fa1cd7d8ad869122f8729d7f3d1da9557975b4b6b81dffd6085916a20e33",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pirates! Gold (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Anchors aweigh! The Golden Age of Buccaneering has returned with Pirates! Gold.\n\nAs a privateer captain, you'll criss-cross your way along the untamed Spanish Main in search of adventure! You'll lead your crew of wild buccaneers along the open seas of the 17th century Caribbean and into new harbor towns! And you'll risk your booty and your life in bold attacks upon enemy ships!\n\nAlong the way, you'll cross cutlasses with scurvy noblemen! Hunt for magnificent treasures! Forge alliances with powerful dignitaries! And embark on rescue journeys that will put your courage to the test!\n\nWill you win your rightful place in history? Or will you end up shipwrecked on a distant island? The answer can only be found in the swashbuckling Pirates! Gold."
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f61e5417",
+          "md5": "e726ec63cab7c90ceb9c5b0ebe3188ff",
+          "sha1": "83cb678b447ea277e78225fa20e239b74df62214",
+          "sha256": "bfe76a955273545347225ac3abf1b145d8e43b63992f9bc9e94f8653570796c3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pirates! Gold (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0a525641",
+          "md5": "1fd127cb613c41b4f919a60931992faf",
+          "sha1": "6449aea7af69e6b91c91b654c9ea952a72f0dd7c",
+          "sha256": "0a20cd94d940f8e9f9bcfe49e7723b5ab53226bf90dc214b9399ba5978dc2c17",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pirates! Gold (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

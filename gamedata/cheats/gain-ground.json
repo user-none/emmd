@@ -1,0 +1,188 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "83e7b8ae"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Bosses - Gain Ground (World) (Rev A)",
+          "code": "AL3A-AA3N\nALRA-AA66\nALTA-AA6E\nAMAT-AA64\nAL1T-AA6J"
+        },
+        {
+          "name": "1 Minute 30 Seconds To Complete Round",
+          "code": "MKGA-AAE2"
+        },
+        {
+          "name": "1 Minute To Complete Round",
+          "code": "HVGA-AAE2"
+        },
+        {
+          "name": "1 Shot Kill Bosses",
+          "code": "AL2T-AA82\nALRA-AA4J\nALTA-AA3T\nAMAT-AA4G\nAL1T-AA3Y"
+        },
+        {
+          "name": "1 Shot Kill Bosses",
+          "code": "AL3A-AA3W\nALRA-AA7C\nALTA-AA6L\nAMAT-AA7A\nAL1T-AA6R"
+        },
+        {
+          "name": "2 Minutes To Complete Round",
+          "code": "SBGA-AAE2"
+        },
+        {
+          "name": "3 Minutes To Complete Round",
+          "code": "0VGA-AAE2"
+        },
+        {
+          "name": "30 Seconds To Complete Round",
+          "code": "D3GA-AAE2"
+        },
+        {
+          "name": "4 Minutes To Complete Round",
+          "code": "8BGA-AAE2"
+        },
+        {
+          "name": "4 Minutes, 15 Seconds To Complete Round",
+          "code": "97GA-AAE2"
+        },
+        {
+          "name": "enemies dont fight back",
+          "code": "AWHT-AACW"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "AKGA-AA80"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AKTT-AA7E"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AKTT-AA8G"
+        },
+        {
+          "name": "Infinite Continue - Gain Ground (World) (Rev A)",
+          "code": "AKTT-AA8A"
+        },
+        {
+          "name": "Infinite Time To Complete Round",
+          "code": "AVGA-AA8E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AVMT-AA3R"
+        },
+        {
+          "name": "Invincibility (enemy weapons pass right thru you). See notes.",
+          "code": "CCLT-AA6C"
+        },
+        {
+          "name": "invincible to enemies attacks",
+          "code": "AWJT-AABN"
+        },
+        {
+          "name": "Walk thru walls when moving left or right",
+          "code": "RFPA-A6ZE"
+        },
+        {
+          "name": "You Can Reach The Exit Just By Touching Any Horizontal Wall Or Barrier. See notes",
+          "code": "CBPT-AA3L"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "8641a2ab"
+      ],
+      "game_genie": [
+        {
+          "name": "Each Dead Enemy Counts As 2",
+          "code": "SB9T-BLXE"
+        },
+        {
+          "name": "Each Dead Enemy Counts As 3",
+          "code": "SB9T-BRXE"
+        },
+        {
+          "name": "Each Dead Enemy Counts As 4",
+          "code": "SB9T-BWXE"
+        },
+        {
+          "name": "Each Dead Enemy Counts As 5",
+          "code": "SB9T-B0XE"
+        },
+        {
+          "name": "Each Dead Enemy Counts As 6",
+          "code": "SB9T-B4XE"
+        },
+        {
+          "name": "Each Dead Enemy Counts As 7",
+          "code": "SB9T-B8XE"
+        },
+        {
+          "name": "Each Dead Enemy Counts As 8",
+          "code": "SB9T-BCXE"
+        },
+        {
+          "name": "Must Get Everybody To The Exit To Complete Round",
+          "code": "AK9T-AA5E"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Enable 'Round Select' in options menu",
+          "code": "96CT-AAB8"
+        },
+        {
+          "name": "Enabled Cheat Code Round Select In Options",
+          "code": "REGA-A6X8\nREGT-A6VA\nAAHA-AA2A\nREJA-A6YW"
+        },
+        {
+          "name": "Play Every 3rd Stage",
+          "code": "SAYT-BNVE\nSAYT-BNVJ"
+        },
+        {
+          "name": "Play Every 4th Stage",
+          "code": "SAYT-BTVE\nSAYT-BTVJ"
+        },
+        {
+          "name": "Play Every 5th Stage",
+          "code": "SAYT-BYVE\nSAYT-BYVJ"
+        },
+        {
+          "name": "Play Every 6th Stage",
+          "code": "SAYT-B2VE\nSAYT-B2VJ"
+        },
+        {
+          "name": "Play Every 7th Stage",
+          "code": "SAYT-B6VE\nSAYT-B6VJ"
+        },
+        {
+          "name": "Play Every 8th Stage",
+          "code": "SAYT-BAVE\nSAYT-BAVJ"
+        },
+        {
+          "name": "Play Every Other Stage (1, 3, 5, 7, Etc.)",
+          "code": "SAYT-BJVE\nSAYT-BJVJ"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continue",
+          "code": "FFA293:0004"
+        },
+        {
+          "name": "Infinite Left",
+          "code": "FFA85D:0003"
+        },
+        {
+          "name": "No Enemies Left (Instant Win)",
+          "code": "FFA207:0000"
+        }
+      ]
+    }
+  ]
+}

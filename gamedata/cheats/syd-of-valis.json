@@ -1,0 +1,92 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-49103-01"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Bombs",
+          "code": "AK2A-AA8W"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "BA3A-AA3R\nBBKT-AA5W"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RY2T-A6YW\nRZKT-A6W0"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-49126-01"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Shot Kill Enemies/Bosses",
+          "code": "AT3T-AA3G"
+        },
+        {
+          "name": "Infinite bombs",
+          "code": "AK2A-AA8W"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "BA3A-AA3R\nBBKT-AA5W"
+        },
+        {
+          "name": "Infinite energy (except spikes and pits)",
+          "code": "HA3A-AYVR"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AKHT-AA9T"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RY2T-A6YW\nRZKT-A6W0\nRZKT-A6XW"
+        },
+        {
+          "name": "Invincibility Against Dangerous Zones (Lava, Acid, Etc).",
+          "code": "EBKT-AA5T"
+        },
+        {
+          "name": "Invincibility against enemies, bullets, etc.",
+          "code": "AA2T-AA58"
+        },
+        {
+          "name": "Play in a Bikini",
+          "code": "RENT-A6TJ"
+        },
+        {
+          "name": "Protection from spikes and pits",
+          "code": "HBKT-AYXW"
+        },
+        {
+          "name": "Start with 3 times as much energy (1st life only)",
+          "code": "97DT-BB7R"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Bombs",
+          "code": "FFD036:0009"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFD028:0063"
+        },
+        {
+          "name": "Infinite Jump",
+          "code": "FFD007:0000"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFD038:0009"
+        }
+      ]
+    }
+  ]
+}

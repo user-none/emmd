@@ -1,0 +1,216 @@
+{
+  "title": "R.B.I. Baseball 4",
+  "category": "Games",
+  "developer": "Tengen",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.3265
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48126-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "301036-0150"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-09"
+        }
+      ],
+      "barcodes": [
+        "0 31763 03650 0"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "fecf9b94",
+          "md5": "ea128e0d71ee2884fbdb0d24bb30e51f",
+          "sha1": "37aaac7eda046968f4bff766566ca15b473f9060",
+          "sha256": "63f300e020b45dbf57f353c25aa3c98bc8b690d23f7186d8d79f7692146d9bc4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "R.B.I. Baseball 4 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The best just keeps getting better!\n\nIt wasn't easy to outdo RBI 3, but we did it with RBI 4! You get all the latest stats - and more... lots more! Incredibly realistic graphics, unique stadiums for every team, and whole new ways to play ball like Home Run Derby and Game Breakers!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-48126-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f7420278",
+          "md5": "78d0e912e8f259bc0c3d4ac3d7857ec0",
+          "sha1": "d999e11813dca4fe0ac05f371ff7900806238a69",
+          "sha256": "f05136aebfb3499428c7f4b2fa4105d22c66ec56f8763146856f3e46b6747fac",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "R.B.I. Baseball 4 (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48063-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "Ｒ.Ｂ.Ｉ.４.ベースボール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-48063"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-12-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "8f4e1005",
+          "md5": "544f6ca30c8fb9ca41778632f811abfc",
+          "sha1": "1cde0942bbbc9e88973ee56da06ccaabdcd34805",
+          "sha256": "b49ca0a2440b13af72c682b2aa63dbc0ca559386b9fc97c801f3b69880bcc8b2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "R.B.I. Baseball 4 (Japan) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "大リーガー、怒りの来日!!\n\nフィルダー、ガリクソン、カンセコ、ライアンら『本場の野球を見せてやるぜ！』と、もし言うなら英語で言うはず。\n\n一九九二年冬、日本のテンゲンの招待により大リーグ全二六チームと八三年から九〇年までの各地区の優勝チームの来日が正式に決定した。メンバーは総勢（延べ）一五〇〇名にも及ぶとみられ、その年俸の合計額は日本のそこらの若者一五〇〇人の生涯賃金をはるかに超えるという説もある（がんばれ、そこらの若者！）。「日本の野球はテクニックはあるが、パワー、スピード、スケールの大きさでは、まだまだ大リーグの方が上」と、日本でも活躍したことがあるM・アレキサンダー（テンゲン・オールスターズ所属）は野球（ゲーム）を冷静に分析。また、これと同時に各チームの本拠地となるスタジアムも来日。「本場の野球場を見せてやるぜ！」と、ボストンのフェンウェイパークは鼻息も荒い。いずれにせよ、日本でどんなプレイ、そしてどんな球場がみられるか、今から楽しみである。\n\n【今日のキーワード】MLB公認…MLB公認とは、メジャーリーグ・ベースボール・プレイヤーズ・アソシエイションの許可を受けたということである。球団・選手名がすべて実名なのは、そのおかげだ。\n\n野球ゲーム初!?　掟破りの乱入モードとは、いったい…!?"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Major Leaguers Come to Japan in Fury!!\n\nFielder, Gullickson, Canseco, Ryan and others: \"We'll show you real baseball!\" - or so they'd say, if they said it in English.\n\nIn winter 1992, at the invitation of Japan's Tengen, it was officially decided that all 26 Major League teams, plus the division-winning teams from 1983 to 1990, would come to Japan. The members are expected to number some 1,500 in total (cumulative), and some say their combined annual salaries far exceed the lifetime earnings of 1,500 ordinary young people in Japan (hang in there, ordinary young people!). \"Japanese baseball has technique, but in power, speed and sheer scale, the Major Leagues are still on top,\" calmly analyzed baseball (the game) M. Alexander (of the Tengen All-Stars), who has also played in Japan. At the same time, the stadiums that serve as each team's home ground are coming to Japan too. \"We'll show you a real ballpark!\" snorts Boston's Fenway Park. Either way, we can't wait to see what kind of play, and what kind of ballparks, Japan will get to see.\n\nToday's keyword: MLB licensed... MLB licensed means the game has received permission from the Major League Baseball Players Association. That is why all team and player names are real.\n\nA first for a baseball game!? Just what is this rule-breaking intrusion mode...!?"
+        }
+      ]
+    }
+  ]
+}

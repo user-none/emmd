@@ -1,0 +1,58 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Fixed Infinite Time",
+          "code": "R0HA-T6Z8"
+        },
+        {
+          "name": "Infinite Founds",
+          "code": "AJ9T-AA4E"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "0% Damage To Engines",
+          "code": "FF0096:0000"
+        },
+        {
+          "name": "0% Damage To Geartrain",
+          "code": "FF009C:0000"
+        },
+        {
+          "name": "0% Damage To Shocks",
+          "code": "FF009A:0000"
+        },
+        {
+          "name": "0% Damage To Spotlights",
+          "code": "FF009E:0000"
+        },
+        {
+          "name": "0% Damage To Tires",
+          "code": "FF0098:0000"
+        },
+        {
+          "name": "Fake Low Timer (Micro-Seconds)",
+          "code": "FF01C6:0000"
+        },
+        {
+          "name": "Fake Low Timer (Minutes)",
+          "code": "FF01C4:0000"
+        },
+        {
+          "name": "Fake Low Timer (Seconds)",
+          "code": "FF01C5:0000"
+        },
+        {
+          "name": "Good Acceleration",
+          "code": "FF0822:0035"
+        },
+        {
+          "name": "Great Funds",
+          "code": "FFED66:00FF\nFFEDE8:00FF\nFFEDB6:00FF"
+        }
+      ]
+    }
+  ]
+}

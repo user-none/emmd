@@ -1,0 +1,163 @@
+{
+  "title": "Socket",
+  "category": "Games",
+  "developer": "VIC Tokai",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.2941
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-23046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-23046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "VIC Tokai"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3c14e15a",
+          "md5": "9df8251cbfe05a47a5ff8fd9cf328b32",
+          "sha1": "fee9eb272362bd6f36d552a9ebfd25f5f0db7d2f",
+          "sha256": "7600e03f636c4576d6b8a33b3333989960d1e1c1f8fc5be43e55aa1d4c4cc853",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Socket (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Who is this Socket and where is he going so fast? He's a duck with an attitude, and he's taking himself and his electric cord tail anywhere he needs to be. Socket is one bad duck. He's so fast that he can turn out the lights and get out of the room before it gets dark! He's got more alternating current than the electric company and more moves than Air-What's-His-Name.\n\nPlug into Socket for a little AC buzz and some fast times!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-23033-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "タイムドミネーター 1st"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Time Dominator 1st"
+        },
+        {
+          "region": "kr",
+          "language": "en",
+          "title": "Time Dominator 1st"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-23033"
+        },
+        {
+          "region": "kr",
+          "number": "GM94001JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "VIC Tokai"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-03-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7eba7a5c",
+          "md5": "5f43a98bcf064fd5789c188bba85b34f",
+          "sha1": "c9358fb57314be5792af5e97748f7b886a7194d2",
+          "sha256": "034f200188b56c9434a89cfd01115c21dbe041c88e035f9d7c4178ef8e2b3e89",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Time Dominator 1st (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ダッシュしまくり連続技！スピード狂へ捧げる\n“スーパー・サーカス・アクション・ゲーム”!!\n\nはるか未来の30世紀。タイムドミネーターは過去の時代から物を盗み出し、それがもとで世界はまったくヘンになってしまった。そこで登場したのがロボット「ミニットくん」。タイムドミネーター壊滅のコマンドがインプットされている!?\n\nタイムトライアルモード付きだぜ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Dash like crazy for combo moves! A \"Super Circus Action Game\" dedicated to speed freaks!!\n\nThe far future, the 30th century. The Time Dominator stole things from past eras, and because of that the world has become completely messed up. That's where the robot \"Minit-kun\" comes in. Has a command to destroy the Time Dominator been input into him!?\n\nComes with a Time Trial mode!"
+        }
+      ]
+    }
+  ]
+}

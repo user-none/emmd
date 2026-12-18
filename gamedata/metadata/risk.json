@@ -1,0 +1,71 @@
+{
+  "title": "Risk",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Board Game",
+    "Strategy"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-8903600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-89036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Parker Brothers"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "80416d0d",
+          "md5": "7a1ef516a2a741aefdaa543c3a7c472a",
+          "sha1": "6f4bf5e1dc0de79e42934e5867641e1baadba0d9",
+          "sha256": "d727ae4d2a00d33fe5d3a024b901eb7d98fa4741455cff4026e404b377fcd170",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Risk (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The classic military strategy game of World Conquest - now with all the excitement of a video game.\n\nYou're the General, so defend your countries, capture new territories, occupy vast continents... and keep building your armies so you can conquer the world!\n\n- Fast setup... Touch one button, and the computer deploys your troops.\n- Computer intelligence... Battle your friends or the artificial intelligence of 6 computer \"enemies.\"\n- Fast play... Pick the classic attack or a computer fight to the finish. Or choose...\n- Arcade competition... where your skill determines the outcome of the attack!\n- Battlefield sound effects and music... bring the battlefield to life!"
+        }
+      ]
+    }
+  ]
+}

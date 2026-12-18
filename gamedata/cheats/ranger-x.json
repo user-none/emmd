@@ -1,0 +1,283 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-1076-00"
+      ],
+      "code": "AJBT-AA4Y"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1076-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Access Hidden Level",
+          "code": "FFCC75:000E"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFD723:0063"
+        },
+        {
+          "name": "Infinite Power",
+          "code": "FFD6FF:0063"
+        },
+        {
+          "name": "Invincible Flashing",
+          "code": "FFF035:0010"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1076-00"
+      ],
+      "crc32": [
+        "b8c04804"
+      ],
+      "game_genie": [
+        {
+          "name": "Access the secret/hidden level.",
+          "code": "9T3A-BGNT\nB23A-AAEW"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1076-00"
+      ],
+      "crc32": [
+        "55915915"
+      ],
+      "game_genie": [
+        {
+          "name": "All Stages Complete",
+          "code": "AE4A-AAHE"
+        },
+        {
+          "name": "Booster Always On",
+          "code": "CFGA-AAWT"
+        },
+        {
+          "name": "Counter of Enemies Is Always Zero (Breeze Through Stages)",
+          "code": "AWTA-AA48"
+        },
+        {
+          "name": "Extra Continue Every 100,000 Points",
+          "code": "BM9T-AAG8\nBM9T-AAHC"
+        },
+        {
+          "name": "Extra Continue Every 300,000 Points",
+          "code": "D59T-AAG8\nD59T-AAHC"
+        },
+        {
+          "name": "Extra Continue Every 50,000 Points",
+          "code": "A19T-AAG8\nA19T-AAHC"
+        },
+        {
+          "name": "Extra Continue Every 500,000 Points",
+          "code": "GM9T-AAG8\nGM9T-AAHC"
+        },
+        {
+          "name": "Extra continue never awarded",
+          "code": "AX9T-AA90"
+        },
+        {
+          "name": "Fast Mode",
+          "code": "E3EA-AAAA"
+        },
+        {
+          "name": "Game Starts Over",
+          "code": "NANA-ALYJ"
+        },
+        {
+          "name": "Game Turns Different Colors When Flying",
+          "code": "NBNA-ALY8"
+        },
+        {
+          "name": "Get two undocumented weapons",
+          "code": "AKYA-AA3C"
+        },
+        {
+          "name": "Hover On Your Feet",
+          "code": "CFGA-AAW2"
+        },
+        {
+          "name": "Improved Invincibility",
+          "code": "AW1A-AA8A"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "AW2A-AA96"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "SGWA-BD00\nAWVT-AA9W"
+        },
+        {
+          "name": "Infinite Fuel",
+          "code": "AVHT-AA92"
+        },
+        {
+          "name": "Infinite Power",
+          "code": "AW0T-AA7C"
+        },
+        {
+          "name": "Infinite weapon power",
+          "code": "ALTT-AA6C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AC1A-AN76\nABMT-AN56\nAB7A-AN70\nABYA-AN9C"
+        },
+        {
+          "name": "Invincible In Ex-Up Cycle",
+          "code": "2WWT-AA4E\nAWWA-AA40"
+        },
+        {
+          "name": "Invincible Out Of Ex-Up Cycle",
+          "code": "AWVT-AA9W\nGLWA-AA80"
+        },
+        {
+          "name": "Invincible To Attacks, Which Stun Ranger-X (Acid, Etc.)",
+          "code": "ACVT-AA76"
+        },
+        {
+          "name": "Invincible To Attacks, Which Throw Ranger-X Away (Bullets, Etc.)",
+          "code": "ACWA-AA6Y"
+        },
+        {
+          "name": "Makes the Flamethrower 5x stronger",
+          "code": "AZZA-AABL"
+        },
+        {
+          "name": "Makes the Pulse Rifle 5x stronger when inside the Unicycle",
+          "code": "AZ3A-AAEA"
+        },
+        {
+          "name": "Makes the Pulse Rifle 5x stronger when on foot",
+          "code": "AZPT-AABW"
+        },
+        {
+          "name": "No Flames Come Out of The Pack Booster",
+          "code": "NBNA-AV64"
+        },
+        {
+          "name": "No Pack Booster (But You Can Still Fly)",
+          "code": "NBNA-ARDC"
+        },
+        {
+          "name": "Pack Booster Is On Top",
+          "code": "NBNA-AJXT"
+        },
+        {
+          "name": "Pause the game and press A for slow motion, or press B to skip to the next level",
+          "code": "ABRT-AA3C\nAKRT-AA4T"
+        },
+        {
+          "name": "Shields are not restored on power conversion units",
+          "code": "BBPT-CA5N"
+        },
+        {
+          "name": "Shields are recharged faster (2x) on power conversion units",
+          "code": "L3PT-DJXN"
+        },
+        {
+          "name": "Shields are recharged much faster (8x) on power conversion units",
+          "code": "L3PT-DAXN"
+        },
+        {
+          "name": "Start with 0 continues",
+          "code": "AA3A-AABC"
+        },
+        {
+          "name": "Start with 1 continue",
+          "code": "AE3A-AABC"
+        },
+        {
+          "name": "Start with 10 continues",
+          "code": "BJ3A-AABC"
+        },
+        {
+          "name": "Start with 20 continues",
+          "code": "CT3A-AABC"
+        },
+        {
+          "name": "Start with 5 continues",
+          "code": "AY3A-AABC"
+        },
+        {
+          "name": "Start with all weapons available",
+          "code": "AKYA-AA6C"
+        },
+        {
+          "name": "Start With Ex-Up Vehicle Shields At 1/2",
+          "code": "EC2T-AAA6\nEA6T-AAB4"
+        },
+        {
+          "name": "Start With Ex-Up Vehicle Shields At 1/4",
+          "code": "CC2T-AAA6\nCA6T-AAB4"
+        },
+        {
+          "name": "Start With Ex-Up Vehicle Shields Nearly Gone",
+          "code": "AG2T-AAA6\nAE6T-AAB4"
+        },
+        {
+          "name": "Start With Ranger X Shields At 1/2",
+          "code": "EC2T-AAAY\nEA6T-AABW"
+        },
+        {
+          "name": "Start With Ranger X Shields At 1/4",
+          "code": "CC2T-AAAY\nCA6T-AABW"
+        },
+        {
+          "name": "Start With Ranger X Shields Nearly Gone",
+          "code": "AG2T-AAAY\nAE6T-AABW"
+        },
+        {
+          "name": "The Flames Is On The End of The Pack Booster",
+          "code": "NBNA-ANBC"
+        },
+        {
+          "name": "The Ranger X Have No Legs",
+          "code": "GVPA-AA28"
+        },
+        {
+          "name": "Thruster packs don't cool down when you are in the air",
+          "code": "AVJA-AA3C"
+        },
+        {
+          "name": "Thruster Packs Don't Cool Down When You Are In The Air Up At A Constant Fast Rate",
+          "code": "AVFA-AA9T\nAVJA-AA3C"
+        },
+        {
+          "name": "Thruster packs don't cool down when you are on the cycle",
+          "code": "AVFA-AA9T"
+        },
+        {
+          "name": "Thruster packs don't cool down when you are on the ground",
+          "code": "AVGA-AA9L"
+        },
+        {
+          "name": "Thruster packs heat up at a constant fast rate",
+          "code": "SFHT-B412"
+        },
+        {
+          "name": "Thruster packs heat up at a constant slow rate",
+          "code": "SFHT-BG12"
+        },
+        {
+          "name": "Thruster packs never heat up",
+          "code": "CBHT-AA92"
+        },
+        {
+          "name": "Weapon power not reduced when shields are recharged",
+          "code": "ABPT-CADT"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1652 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-1090-00"
+      ],
+      "code": "BLAT-AA3R",
+      "required": true
+    },
+    {
+      "ids": [
+        "T-12016,0.0"
+      ],
+      "code": "GCAT-AA3W",
+      "required": true
+    },
+    {
+      "ids": [
+        "T-12033,0.0"
+      ],
+      "code": "GCAT-AA3W",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1090-00"
+      ],
+      "game_genie": [
+        {
+          "name": "P1 Inf HP",
+          "code": "9T0A-DGRR\n0A0A-CAGT\n960A-CAGW\nJJ0A-CBGY"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-12016,0.0"
+      ],
+      "game_genie": [
+        {
+          "name": "All fireballs are harmless",
+          "code": "AA9T-CA6J"
+        },
+        {
+          "name": "All of Balrog's turn punches are the fastest",
+          "code": "HTWT-FALJ\nAAWT-EYCL"
+        },
+        {
+          "name": "All of Balrog's turn punches are the slowest",
+          "code": "HTWT-FALJ\nAEWT-EACL"
+        },
+        {
+          "name": "Allows special moves in mid-air",
+          "code": "AC3T-CAGE"
+        },
+        {
+          "name": "Balrog Can't Jump Forward",
+          "code": "ADBT-F452"
+        },
+        {
+          "name": "Balrog jumps backward farther",
+          "code": "YDBT-EJEA"
+        },
+        {
+          "name": "Balrog jumps backward higher",
+          "code": "ADBT-ETEE"
+        },
+        {
+          "name": "Balrog jumps backward lower",
+          "code": "ADBT-ELEE"
+        },
+        {
+          "name": "Balrog jumps backward much higher",
+          "code": "ADBT-EYEE"
+        },
+        {
+          "name": "Balrog jumps backward much lower",
+          "code": "ADBT-EJEE"
+        },
+        {
+          "name": "Balrog jumps backward not as far",
+          "code": "EDBT-ECEA"
+        },
+        {
+          "name": "Balrog jumps forward farther",
+          "code": "ADBT-F352"
+        },
+        {
+          "name": "Balrog jumps forward higher",
+          "code": "ADBT-ETD6"
+        },
+        {
+          "name": "Balrog jumps forward lower",
+          "code": "ADBT-ELD6"
+        },
+        {
+          "name": "Balrog jumps forward much higher",
+          "code": "ADBT-EYD6"
+        },
+        {
+          "name": "Balrog jumps forward much lower",
+          "code": "ADBT-EJD6"
+        },
+        {
+          "name": "Balrog jumps forward not as far",
+          "code": "ADBT-F952"
+        },
+        {
+          "name": "Balrog jumps up higher",
+          "code": "ADBT-ETEN\nADBT-ETEY"
+        },
+        {
+          "name": "Balrog jumps up lower",
+          "code": "ADBT-ELEN\nADBT-ELEY"
+        },
+        {
+          "name": "Balrog jumps up much higher",
+          "code": "ADBT-EYEN\nADBT-EYEY"
+        },
+        {
+          "name": "Balrog jumps up much lower",
+          "code": "ADBT-EJEN\nADBT-EJEY"
+        },
+        {
+          "name": "Balrog Teleports To The Other Side When Jumping Forward",
+          "code": "ADBT-FVM2"
+        },
+        {
+          "name": "Balrog's dash punch is faster",
+          "code": "AAXA-EWAW"
+        },
+        {
+          "name": "Balrog's dash punch is slower",
+          "code": "AAXA-EEAW"
+        },
+        {
+          "name": "Balrog's quick turn punch is faster",
+          "code": "AAXT-E0FC"
+        },
+        {
+          "name": "Balrog's quick turn punch is slower",
+          "code": "AAXT-EGFC"
+        },
+        {
+          "name": "Balrog's Turnaround Punches are always Level 2 Turnaround Punches",
+          "code": "HTWT-FALJ\n8AWT-EACL"
+        },
+        {
+          "name": "Blanka Can't Jump Forward",
+          "code": "ADBA-F452"
+        },
+        {
+          "name": "Blanka jumps backward farther",
+          "code": "YDBA-EJEA"
+        },
+        {
+          "name": "Blanka jumps backward higher",
+          "code": "ADBA-E0EE"
+        },
+        {
+          "name": "Blanka jumps backward lower",
+          "code": "ADBA-ENEE"
+        },
+        {
+          "name": "Blanka jumps backward much higher",
+          "code": "ADBA-E4EE"
+        },
+        {
+          "name": "Blanka jumps backward much lower",
+          "code": "ADBA-EJEE"
+        },
+        {
+          "name": "Blanka jumps backward not as far",
+          "code": "EDBA-ECEA"
+        },
+        {
+          "name": "Blanka jumps forward farther",
+          "code": "ADBA-F352"
+        },
+        {
+          "name": "Blanka jumps forward higher",
+          "code": "ADBA-E0D6"
+        },
+        {
+          "name": "Blanka jumps forward lower",
+          "code": "ADBA-END6"
+        },
+        {
+          "name": "Blanka jumps forward much higher",
+          "code": "ADBA-E4D6"
+        },
+        {
+          "name": "Blanka jumps forward much lower",
+          "code": "ADBA-EJD6"
+        },
+        {
+          "name": "Blanka jumps forward not as far",
+          "code": "ADBA-F952"
+        },
+        {
+          "name": "Blanka jumps up higher",
+          "code": "ADBA-E0EN\nADBA-E0EY"
+        },
+        {
+          "name": "Blanka jumps up lower",
+          "code": "ADBA-ENEN\nADBA-ENEY"
+        },
+        {
+          "name": "Blanka jumps up much higher",
+          "code": "ADBA-E4EN\nADBA-E4EY"
+        },
+        {
+          "name": "Blanka jumps up much lower",
+          "code": "ADBA-EJEN\nADBA-EJEY"
+        },
+        {
+          "name": "Blanka Teleports To The Other Side When Jumping Forward",
+          "code": "ADBA-FVM2"
+        },
+        {
+          "name": "Blanka's hard rolling attack is faster",
+          "code": "ACLA-CTAR"
+        },
+        {
+          "name": "Blanka's hard rolling attack is slower",
+          "code": "ACLA-CGAR"
+        },
+        {
+          "name": "Blanka's light rolling attack is faster",
+          "code": "ACLA-CTAL"
+        },
+        {
+          "name": "Blanka's light rolling attack is slower",
+          "code": "ACLA-CGAL"
+        },
+        {
+          "name": "Blanka's medium rolling attack is faster",
+          "code": "ACLA-CTAN"
+        },
+        {
+          "name": "Blanka's medium rolling attack is slower",
+          "code": "ACLA-CGAN"
+        },
+        {
+          "name": "Bug Fix for Turbo M. Bison's Light Psycho Crusher (makes Light Psycho Crusher chip twice on block)",
+          "code": "T6XT-L2KE\nT6XT-L4KJ\nVEXT-L2KN\n8EXT-LGBR\nT6XT-L6KT\n4AXT-M93W"
+        },
+        {
+          "name": "Champion Edition M. Bison's Scissor Kick charges as fast as Super Street Fighter II M. Bison's Scissor Kick",
+          "code": "K2PT-EAHL"
+        },
+        {
+          "name": "Champion Edition Vega's Backflip is performed like Turbo Vega's Backflip",
+          "code": "REZT-E6WJ"
+        },
+        {
+          "name": "Champion Edition Vega's Throws do the same damage as most other Characters' Throws",
+          "code": "BYZA-FJ4E\nBYZA-FJ8L\nVY4T-EAAJ"
+        },
+        {
+          "name": "Character Selection Only Shows Ryu's Picture",
+          "code": "1RBA-FWCJ"
+        },
+        {
+          "name": "Character selection screen is missing (can still select characters)",
+          "code": "1CBA-FCCW"
+        },
+        {
+          "name": "Character Selection Shows Mostly Ryu's Picture With Bison'S, Vega'S, Balrog'S, & Blanka's Picture Out Of Place.",
+          "code": "1CBA-FCCN"
+        },
+        {
+          "name": "Choose Same Character Twice in Group Mode",
+          "code": "RGEA-E60A\nRH5A-A6VT"
+        },
+        {
+          "name": "Chun Li jumps backward farther",
+          "code": "YDBA-EJHA"
+        },
+        {
+          "name": "Chun Li jumps backward higher",
+          "code": "ADBA-EYHE"
+        },
+        {
+          "name": "Chun Li jumps backward lower",
+          "code": "ADBA-ENHE"
+        },
+        {
+          "name": "Chun Li jumps backward much higher",
+          "code": "ADBA-E2HE"
+        },
+        {
+          "name": "Chun Li jumps backward much lower",
+          "code": "ADBA-EJHE"
+        },
+        {
+          "name": "Chun Li jumps backward not as far",
+          "code": "EDBA-ECHA"
+        },
+        {
+          "name": "Chun Li jumps forward farther",
+          "code": "ADBA-F382"
+        },
+        {
+          "name": "Chun Li jumps forward higher",
+          "code": "ADBA-EYG6"
+        },
+        {
+          "name": "Chun Li jumps forward lower",
+          "code": "ADBA-ENG6"
+        },
+        {
+          "name": "Chun Li jumps forward much higher",
+          "code": "ADBA-E2G6"
+        },
+        {
+          "name": "Chun Li jumps forward much lower",
+          "code": "ADBA-EJG6"
+        },
+        {
+          "name": "Chun Li jumps forward not as far",
+          "code": "ADBA-F982"
+        },
+        {
+          "name": "Chun Li jumps up higher",
+          "code": "ADBA-EYHN\nADBA-EYHY"
+        },
+        {
+          "name": "Chun Li jumps up lower",
+          "code": "ADBA-ENHN\nADBA-ENHY"
+        },
+        {
+          "name": "Chun Li jumps up much higher",
+          "code": "ADBA-E2HN\nADBA-E2HY"
+        },
+        {
+          "name": "Chun Li jumps up much lower",
+          "code": "ADBA-EJHN\nADBA-EJHY"
+        },
+        {
+          "name": "Chun Li's whirlwind kick goes faster",
+          "code": "ACWA-CJAT"
+        },
+        {
+          "name": "Chun Li's whirlwind kick goes slower",
+          "code": "ACWA-CCAT"
+        },
+        {
+          "name": "Chun-Li Can't Jump Forward",
+          "code": "ADBA-F482"
+        },
+        {
+          "name": "Chun-Li Teleports To The Other Side When Jumping Forward",
+          "code": "ADBA-FVR2"
+        },
+        {
+          "name": "CPU Plays Instead of You",
+          "code": "F40T-CEWE\nAM8T-AA62"
+        },
+        {
+          "name": "Dhalsim Can't Jump Forward",
+          "code": "ADBT-F422"
+        },
+        {
+          "name": "Dhalsim jumps backward farther",
+          "code": "YDBT-EJBA"
+        },
+        {
+          "name": "Dhalsim jumps backward higher",
+          "code": "ADBT-ETBE"
+        },
+        {
+          "name": "Dhalsim jumps backward much higher",
+          "code": "ADBT-EYBE"
+        },
+        {
+          "name": "Dhalsim jumps backward much lower",
+          "code": "ADBT-EJBE"
+        },
+        {
+          "name": "Dhalsim jumps backward not as far",
+          "code": "EDBT-ECBA"
+        },
+        {
+          "name": "Dhalsim jumps forward farther",
+          "code": "ADBT-F322"
+        },
+        {
+          "name": "Dhalsim jumps forward higher",
+          "code": "ADBT-ETA6"
+        },
+        {
+          "name": "Dhalsim jumps forward much higher",
+          "code": "ADBT-EYA6"
+        },
+        {
+          "name": "Dhalsim jumps forward much lower",
+          "code": "ADBT-EJA6"
+        },
+        {
+          "name": "Dhalsim jumps forward not as far",
+          "code": "ADBT-F922"
+        },
+        {
+          "name": "Dhalsim jumps up higher",
+          "code": "ADBT-ETBN\nADBT-ETBY"
+        },
+        {
+          "name": "Dhalsim jumps up much higher",
+          "code": "ADBT-EYBN\nADBT-EYBY"
+        },
+        {
+          "name": "Dhalsim jumps up much lower",
+          "code": "ADBT-EJBN\nADBT-EJBY"
+        },
+        {
+          "name": "Dhalsim Teleports To The Other Side When Jumping Forward",
+          "code": "ADBT-FVJ2"
+        },
+        {
+          "name": "Dhalsim's Throws do the same damage as most other Characters' Throws",
+          "code": "BYLA-EAGJ"
+        },
+        {
+          "name": "Dhalsim's Yoga Fire is Lower",
+          "code": "ADBA-F322"
+        },
+        {
+          "name": "E. Honda Can't Jump Forward",
+          "code": "ADBA-F442"
+        },
+        {
+          "name": "E. Honda jumps backward farther",
+          "code": "YDBA-EJDA"
+        },
+        {
+          "name": "E. Honda jumps backward higher",
+          "code": "ADBA-ETDE"
+        },
+        {
+          "name": "E. Honda jumps backward lower",
+          "code": "ADBA-ELDE"
+        },
+        {
+          "name": "E. Honda jumps backward much higher",
+          "code": "ADBA-EYDE"
+        },
+        {
+          "name": "E. Honda jumps backward much lower",
+          "code": "ADBA-EJDE"
+        },
+        {
+          "name": "E. Honda jumps backward not as far",
+          "code": "EDBA-ECDA"
+        },
+        {
+          "name": "E. Honda jumps forward farther",
+          "code": "ADBA-F342"
+        },
+        {
+          "name": "E. Honda jumps forward higher",
+          "code": "ADBA-ETC6"
+        },
+        {
+          "name": "E. Honda jumps forward lower",
+          "code": "ADBA-ELC6"
+        },
+        {
+          "name": "E. Honda jumps forward much higher",
+          "code": "ADBA-EYC6"
+        },
+        {
+          "name": "E. Honda jumps forward much lower",
+          "code": "ADBA-EJC6"
+        },
+        {
+          "name": "E. Honda jumps forward not as far",
+          "code": "ADBA-F942"
+        },
+        {
+          "name": "E. Honda jumps up higher",
+          "code": "ADBA-ETDN\nADBA-ETDY"
+        },
+        {
+          "name": "E. Honda jumps up lower",
+          "code": "ADBA-ELDN\nADBA-ELDY"
+        },
+        {
+          "name": "E. Honda jumps up much higher",
+          "code": "ADBA-EYDN\nADBA-EYDY"
+        },
+        {
+          "name": "E. Honda jumps up much lower",
+          "code": "ADBA-EJDN\nADBA-EJDY"
+        },
+        {
+          "name": "E. Honda Teleports To The Other Side When Jumping Forward",
+          "code": "ADBA-FVL2"
+        },
+        {
+          "name": "E. Honda's hard sumo head butts are faster",
+          "code": "CCFT-CWC8"
+        },
+        {
+          "name": "E. Honda's hard sumo head butts are slower",
+          "code": "CCFT-CGC8"
+        },
+        {
+          "name": "E. Honda's light sumo head butts are faster",
+          "code": "CCFT-CWC4"
+        },
+        {
+          "name": "E. Honda's light sumo head butts are slower",
+          "code": "CCFT-CGC4"
+        },
+        {
+          "name": "E. Honda's medium sumo head butts are faster",
+          "code": "CCFT-CWC6"
+        },
+        {
+          "name": "E. Honda's medium sumo head butts are slower",
+          "code": "CCFT-CGC6"
+        },
+        {
+          "name": "Easier Button Mashing Moves (Hundred Hand Slap, Lightning Kick, and Electric Thunder)",
+          "code": "FDJT-DJZE"
+        },
+        {
+          "name": "Easier Special Moves",
+          "code": "CJGT-FATR\nFMJT-CA4T\nAMLA-CA4N\nCMJT-DA08"
+        },
+        {
+          "name": "Enable Turbo Champion Mode",
+          "code": "RHFT-A6YL\nRHET-A60L\nRHGA-A6ZR"
+        },
+        {
+          "name": "First bonus round is 20 seconds",
+          "code": "FDTA-AASW"
+        },
+        {
+          "name": "First bonus round is 60 seconds",
+          "code": "FDTA-AA9W"
+        },
+        {
+          "name": "First bonus round is 80 seconds",
+          "code": "FDTA-ABHW"
+        },
+        {
+          "name": "First bonus round is 99 seconds instead of 40",
+          "code": "FDTA-BXHW"
+        },
+        {
+          "name": "First hit wins battle",
+          "code": "97BT-DE3Y"
+        },
+        {
+          "name": "Fix incorrect charge time (too high) assigned to Turbo Guile's Sonic Boom",
+          "code": "RGPT-C61C"
+        },
+        {
+          "name": "Fix incorrect damage value (too high) assigned to Dhalsim's Yoga Noogie Grab",
+          "code": "A6LA-EABE"
+        },
+        {
+          "name": "Guile Can't Jump Forward",
+          "code": "ADBA-F462"
+        },
+        {
+          "name": "Guile jumps backward farther",
+          "code": "YDBA-EJFA"
+        },
+        {
+          "name": "Guile jumps backward higher",
+          "code": "ADBA-ETFE"
+        },
+        {
+          "name": "Guile jumps backward lower",
+          "code": "ADBA-ELFE"
+        },
+        {
+          "name": "Guile jumps backward much higher",
+          "code": "ADBA-EYFE"
+        },
+        {
+          "name": "Guile jumps backward much lower",
+          "code": "ADBA-EJFE"
+        },
+        {
+          "name": "Guile jumps backward not as far",
+          "code": "EDBA-ECFA"
+        },
+        {
+          "name": "Guile jumps forward farther",
+          "code": "ADBA-F362"
+        },
+        {
+          "name": "Guile jumps forward higher",
+          "code": "ADBA-ETE6"
+        },
+        {
+          "name": "Guile jumps forward lower",
+          "code": "ADBA-ELE6"
+        },
+        {
+          "name": "Guile jumps forward much higher",
+          "code": "ADBA-EYE6"
+        },
+        {
+          "name": "Guile jumps forward much lower",
+          "code": "ADBA-EJE6"
+        },
+        {
+          "name": "Guile jumps forward not as far",
+          "code": "ADBA-F962"
+        },
+        {
+          "name": "Guile jumps up higher",
+          "code": "ADBA-ETFN\nADBA-ETFY"
+        },
+        {
+          "name": "Guile jumps up lower",
+          "code": "ADBA-ELFN\nADBA-ELFY"
+        },
+        {
+          "name": "Guile jumps up much higher",
+          "code": "ADBA-EYFN\nADBA-EYFY"
+        },
+        {
+          "name": "Guile jumps up much lower",
+          "code": "ADBA-EJFN\nADBA-EJFY"
+        },
+        {
+          "name": "Guile Teleports To The Other Side When Jumping Forward",
+          "code": "ADBA-FVN2"
+        },
+        {
+          "name": "Hard Fireballs Go Faster",
+          "code": "LDBA-F13J"
+        },
+        {
+          "name": "Hard Fireballs Go Slower",
+          "code": "4XBA-F73J"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "PJ8T-CY0C\nJJ8T-CAGE\n0T8T-C08G"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9T0A-DGS4\n0A0A-CAH6\n960A-CAH8\nJJ0T-CBAA"
+        },
+        {
+          "name": "Infinite time",
+          "code": "AM9T-AA5T"
+        },
+        {
+          "name": "Ken Can't Jump Forward",
+          "code": "ADBA-F472"
+        },
+        {
+          "name": "Ken jumps backward farther",
+          "code": "YDBA-EJGA"
+        },
+        {
+          "name": "Ken jumps backward higher",
+          "code": "ADBA-ETGE"
+        },
+        {
+          "name": "Ken jumps backward lower",
+          "code": "ADBA-ELGE"
+        },
+        {
+          "name": "Ken jumps backward much higher",
+          "code": "ADBA-EYGE"
+        },
+        {
+          "name": "Ken jumps backward much lower",
+          "code": "ADBA-EJGE"
+        },
+        {
+          "name": "Ken jumps backward not as far",
+          "code": "EDBA-ECGA"
+        },
+        {
+          "name": "Ken jumps forward farther",
+          "code": "ADBA-F372"
+        },
+        {
+          "name": "Ken jumps forward higher",
+          "code": "ADBA-ETF6"
+        },
+        {
+          "name": "Ken jumps forward lower",
+          "code": "ADBA-ELF6"
+        },
+        {
+          "name": "Ken jumps forward much higher",
+          "code": "ADBA-EYF6"
+        },
+        {
+          "name": "Ken jumps forward much lower",
+          "code": "ADBA-EJF6"
+        },
+        {
+          "name": "Ken jumps forward not as far",
+          "code": "ADBA-F972"
+        },
+        {
+          "name": "Ken jumps up higher",
+          "code": "ADBA-ETGN\nADBA-ETGY"
+        },
+        {
+          "name": "Ken jumps up lower",
+          "code": "ADBA-ELGN\nADBA-ELGY"
+        },
+        {
+          "name": "Ken jumps up much higher",
+          "code": "ADBA-EYGN\nADBA-EYGY"
+        },
+        {
+          "name": "Ken jumps up much lower",
+          "code": "ADBA-EJGN\nADBA-EJGY"
+        },
+        {
+          "name": "Ken Teleports To The Other Side When Jumping Forward",
+          "code": "ADBA-FVP2"
+        },
+        {
+          "name": "Light Fireballs Go Faster",
+          "code": "LDBA-F13E"
+        },
+        {
+          "name": "Light Fireballs Go Slower",
+          "code": "4XBA-F73E"
+        },
+        {
+          "name": "M. Bison Can't Jump Forward",
+          "code": "ADBT-F432"
+        },
+        {
+          "name": "M. Bison jumps backward farther",
+          "code": "YDBT-EJCA"
+        },
+        {
+          "name": "M. Bison jumps backward higher",
+          "code": "ADBT-EYCE"
+        },
+        {
+          "name": "M. Bison jumps backward lower",
+          "code": "ADBT-ENCE"
+        },
+        {
+          "name": "M. Bison jumps backward much higher",
+          "code": "ADBT-E2CE"
+        },
+        {
+          "name": "M. Bison jumps backward much lower",
+          "code": "ADBT-EJCE"
+        },
+        {
+          "name": "M. Bison jumps backward not as far",
+          "code": "EDBT-ECCA"
+        },
+        {
+          "name": "M. Bison jumps forward farther",
+          "code": "ADBT-F332"
+        },
+        {
+          "name": "M. Bison jumps forward higher",
+          "code": "ADBT-EYB6"
+        },
+        {
+          "name": "M. Bison jumps forward lower",
+          "code": "ADBT-ENB6"
+        },
+        {
+          "name": "M. Bison jumps forward much higher",
+          "code": "ADBT-E2B6"
+        },
+        {
+          "name": "M. Bison jumps forward much lower",
+          "code": "ADBT-EJB6"
+        },
+        {
+          "name": "M. Bison jumps forward not as far",
+          "code": "ADBT-F932"
+        },
+        {
+          "name": "M. Bison jumps up higher",
+          "code": "ADBT-EYCN\nADCT-EYCY"
+        },
+        {
+          "name": "M. Bison jumps up lower",
+          "code": "ADBT-ENCN\nADCT-ENCY"
+        },
+        {
+          "name": "M. Bison jumps up much higher",
+          "code": "ADBT-E2CN\nADCT-E2CY"
+        },
+        {
+          "name": "M. Bison jumps up much lower",
+          "code": "ADBT-EJCN\nADCT-EJCY"
+        },
+        {
+          "name": "M. Bison Teleports To The Other Side When Jumping Forward",
+          "code": "ADBT-FVK2"
+        },
+        {
+          "name": "M. Bison's hard psycho crusher is faster",
+          "code": "AARA-ETHG"
+        },
+        {
+          "name": "M. Bison's hard psycho crusher is slower",
+          "code": "AARA-EEHG"
+        },
+        {
+          "name": "M. Bison's hard scissor kick is faster",
+          "code": "AASA-ETB2"
+        },
+        {
+          "name": "M. Bison's hard scissor kick is slower",
+          "code": "AASA-EGB2"
+        },
+        {
+          "name": "M. Bison's light psycho crusher is faster",
+          "code": "AARA-ETHC"
+        },
+        {
+          "name": "M. Bison's light psycho crusher is slower",
+          "code": "AARA-EEHC"
+        },
+        {
+          "name": "M. Bison's light scissor kick is faster",
+          "code": "AASA-ETBY"
+        },
+        {
+          "name": "M. Bison's light scissor kick is slower",
+          "code": "AASA-EGBY"
+        },
+        {
+          "name": "M. Bison's medium psycho crusher is faster",
+          "code": "AARA-ETHE"
+        },
+        {
+          "name": "M. Bison's medium psycho crusher is slower",
+          "code": "AARA-EEHE"
+        },
+        {
+          "name": "M. Bison's medium scissor kick is faster",
+          "code": "AASA-ETB0"
+        },
+        {
+          "name": "M. Bison's medium scissor kick is slower",
+          "code": "AASA-EGB0"
+        },
+        {
+          "name": "Medium Fireballs Go Faster",
+          "code": "LDBA-F13G"
+        },
+        {
+          "name": "Medium Fireballs Go Slower",
+          "code": "4XBA-F73G"
+        },
+        {
+          "name": "Most attacks do no damage (Throws still work)",
+          "code": "RFBT-C6VY"
+        },
+        {
+          "name": "No Charging required for most Special Moves",
+          "code": "CMJT-DT08"
+        },
+        {
+          "name": "Only Special Moves and Throws allowed for Human Players in Game Start Mode",
+          "code": "RHHT-C6WG"
+        },
+        {
+          "name": "Player 1 is invincible against regular hits (untouchable by them)",
+          "code": "BT8T-CA5T"
+        },
+        {
+          "name": "Players Don't Reel Back From Hits",
+          "code": "ADBT-FVH2"
+        },
+        {
+          "name": "Ryu and Ken's Hadoukens (Fireballs) are always Red Hadoukens (instead of almost always Blue Hadoukens)",
+          "code": "AK8A-CA44"
+        },
+        {
+          "name": "Ryu Can't Jump Forward",
+          "code": "ADBA-F432"
+        },
+        {
+          "name": "Ryu jumps backward farther",
+          "code": "YDBA-EJCA"
+        },
+        {
+          "name": "Ryu jumps backward higher",
+          "code": "ADBA-ETCE"
+        },
+        {
+          "name": "Ryu jumps backward lower",
+          "code": "ADBA-ELCE"
+        },
+        {
+          "name": "Ryu jumps backward much higher",
+          "code": "ADBA-EYCE"
+        },
+        {
+          "name": "Ryu jumps backward much lower",
+          "code": "ADBA-EJCE"
+        },
+        {
+          "name": "Ryu jumps backward not as far",
+          "code": "EDBA-ECCA"
+        },
+        {
+          "name": "Ryu jumps forward farther",
+          "code": "ADBA-F332"
+        },
+        {
+          "name": "Ryu jumps forward higher",
+          "code": "ADBA-ETB6"
+        },
+        {
+          "name": "Ryu jumps forward lower",
+          "code": "ADBA-ELB6"
+        },
+        {
+          "name": "Ryu jumps forward much higher",
+          "code": "ADBA-EYB6"
+        },
+        {
+          "name": "Ryu jumps forward much lower",
+          "code": "ADBA-EJB6"
+        },
+        {
+          "name": "Ryu jumps forward not as far",
+          "code": "ADBA-F932"
+        },
+        {
+          "name": "Ryu jumps up higher",
+          "code": "ADBA-ETCN\nADBA-ETCY"
+        },
+        {
+          "name": "Ryu jumps up lower",
+          "code": "ADBA-ELCN\nADBA-ELCY"
+        },
+        {
+          "name": "Ryu jumps up much higher",
+          "code": "ADBA-EYCN\nADBA-EYCY"
+        },
+        {
+          "name": "Ryu jumps up much lower",
+          "code": "ADBA-EJCN\nADBA-EJCY"
+        },
+        {
+          "name": "Ryu Teleports To The Other Side When Jumping Forward",
+          "code": "ADBA-FVK2"
+        },
+        {
+          "name": "Ryu's Dragon Punch and Sagat's Tiger Uppercut goes as far as Ken's Dragon Punch",
+          "code": "A4BT-CA68"
+        },
+        {
+          "name": "Sagat Can't Jump Forward",
+          "code": "ADBT-F442"
+        },
+        {
+          "name": "Sagat jumps backward farther",
+          "code": "YDBT-EJDA"
+        },
+        {
+          "name": "Sagat jumps backward higher",
+          "code": "ADBT-ETDE"
+        },
+        {
+          "name": "Sagat jumps backward lower",
+          "code": "ADBT-ELDE"
+        },
+        {
+          "name": "Sagat jumps backward much higher",
+          "code": "ADBT-EYDE"
+        },
+        {
+          "name": "Sagat jumps backward much lower",
+          "code": "ADBT-EJDE"
+        },
+        {
+          "name": "Sagat jumps backward not as far",
+          "code": "EDBT-ECDA"
+        },
+        {
+          "name": "Sagat jumps forward farther",
+          "code": "ADBT-F342"
+        },
+        {
+          "name": "Sagat jumps forward higher",
+          "code": "ADBT-ETC6"
+        },
+        {
+          "name": "Sagat jumps forward lower",
+          "code": "ADBT-ELC6"
+        },
+        {
+          "name": "Sagat jumps forward much higher",
+          "code": "ADBT-EYC6"
+        },
+        {
+          "name": "Sagat jumps forward much lower",
+          "code": "ADBT-EJC6"
+        },
+        {
+          "name": "Sagat jumps forward not as far",
+          "code": "ADBT-F942"
+        },
+        {
+          "name": "Sagat jumps up higher",
+          "code": "ADBT-ETDN\nADBT-ETDY"
+        },
+        {
+          "name": "Sagat jumps up lower",
+          "code": "ADBT-ELDN\nADBT-ELDY"
+        },
+        {
+          "name": "Sagat jumps up much higher",
+          "code": "ADBT-EYDN\nADBT-EYDY"
+        },
+        {
+          "name": "Sagat jumps up much lower",
+          "code": "ADBT-EJDN\nADBT-EJDY"
+        },
+        {
+          "name": "Sagat Teleports To The Other Side When Jumping Forward",
+          "code": "ADBT-FVL2"
+        },
+        {
+          "name": "Sagat's hard tiger shot is faster",
+          "code": "ADBA-FZ3R"
+        },
+        {
+          "name": "Sagat's hard tiger shot is slower",
+          "code": "ADBA-F93R"
+        },
+        {
+          "name": "Sagat's light tiger shot is faster",
+          "code": "ADBA-FZ3L"
+        },
+        {
+          "name": "Sagat's light tiger shot is slower",
+          "code": "ADBA-F93L"
+        },
+        {
+          "name": "Sagat's medium tiger shot is faster",
+          "code": "ADBA-FZ3N"
+        },
+        {
+          "name": "Sagat's medium tiger shot is slower",
+          "code": "ADBA-F93N"
+        },
+        {
+          "name": "Second bonus round is 20 seconds",
+          "code": "FDTA-AASY"
+        },
+        {
+          "name": "Second bonus round is 60 seconds",
+          "code": "FDTA-AA9Y"
+        },
+        {
+          "name": "Second bonus round is 80 seconds",
+          "code": "FDTA-ABHY"
+        },
+        {
+          "name": "Second bonus round is 99 seconds",
+          "code": "FDTA-BXHY"
+        },
+        {
+          "name": "Select Options on Title Screen for Debug Menu",
+          "code": "55FA-BBS2"
+        },
+        {
+          "name": "Skip Intro Screens",
+          "code": "RGTA-A6XJ"
+        },
+        {
+          "name": "Skip VS Screen",
+          "code": "SDTA-B2XT"
+        },
+        {
+          "name": "Special moves are sometimes disabled",
+          "code": "AG1T-DA8C"
+        },
+        {
+          "name": "Start with 1/2 energy",
+          "code": "MCPA-AAH0"
+        },
+        {
+          "name": "Start with 1/4 energy",
+          "code": "FWPA-AAH0"
+        },
+        {
+          "name": "Start with 10 seconds",
+          "code": "FDTA-BAHT"
+        },
+        {
+          "name": "Start with 3/4 energy",
+          "code": "TWPA-AAH0"
+        },
+        {
+          "name": "Start with 30 seconds",
+          "code": "FDTA-BAST"
+        },
+        {
+          "name": "Start with 50 seconds",
+          "code": "FDTA-BA1T"
+        },
+        {
+          "name": "Start with 70 seconds",
+          "code": "FDTA-BA9T"
+        },
+        {
+          "name": "Start with 90 seconds instead of 99",
+          "code": "FDTA-BBHT"
+        },
+        {
+          "name": "Throws do 1/2x normal damage",
+          "code": "C86A-FREG"
+        },
+        {
+          "name": "Throws do 2x normal damage",
+          "code": "MW6A-F2YG"
+        },
+        {
+          "name": "Throws do 3/4x normal damage",
+          "code": "ER6A-EGNG"
+        },
+        {
+          "name": "Throws do 3x normal damage",
+          "code": "VL6A-EZEG"
+        },
+        {
+          "name": "Throws do no damage",
+          "code": "AC6A-EAEG"
+        },
+        {
+          "name": "Turbo Guile's Flash Kick recovers as fast as Champion Edition Guile's Flash Kick",
+          "code": "XGRA-CAH2"
+        },
+        {
+          "name": "Turbo M. Bison has Champion Edition M. Bison's (better) Psycho Crusher",
+          "code": "RERT-E6TT"
+        },
+        {
+          "name": "Turbo M. Bison has Champion Edition M. Bison's faster/farther Scissor Kick speed",
+          "code": "RERT-E61T"
+        },
+        {
+          "name": "Turbo M. Bison's Scissor Kick charges as fast as Champion Edition M. Bison's Scissor Kick",
+          "code": "MYPT-EAHC"
+        },
+        {
+          "name": "Turbo M. Bison's Scissor Kick charges as fast as Super Street Fighter II M. Bison's Scissor Kick",
+          "code": "K2PT-EAHC"
+        },
+        {
+          "name": "Turbo M. Bison's Scissor Kick starts as fast and recovers as fast as Champion Edition M. Bison's Scissor Kick",
+          "code": "RERT-E602"
+        },
+        {
+          "name": "Turbo Vega's Backflip is performed like Champion Edition Vega's Backflip",
+          "code": "PTZT-EA4J"
+        },
+        {
+          "name": "Turbo Vega's Rolling Crystal Flash charges as fast as Champion Edition Vega's Rolling Crystal Flash",
+          "code": "HTZT-EABL"
+        },
+        {
+          "name": "Turbo Vega's Rolling Crystal Flash charges as fast as Super Street Fighter II Vega's Rolling Crystal Flash",
+          "code": "J2ZT-EABL"
+        },
+        {
+          "name": "Turbo Vega's Throws do the same damage as most other Characters' Throws",
+          "code": "BYZA-FJ4N\nBYZA-FJ8W\nVY4T-EAAW"
+        },
+        {
+          "name": "Vega Can't Jump Forward",
+          "code": "ADBT-F462"
+        },
+        {
+          "name": "Vega goes to an imaginary cage before diving when not on his stage",
+          "code": "AJ0T-EA3G"
+        },
+        {
+          "name": "Vega goes to the wall instead of the cage before diving on his stage",
+          "code": "AA0T-EA3G"
+        },
+        {
+          "name": "Vega jumps backward farther",
+          "code": "YDBT-EJFA"
+        },
+        {
+          "name": "Vega jumps backward higher",
+          "code": "ADBT-E2FE"
+        },
+        {
+          "name": "Vega jumps backward lower",
+          "code": "ADBT-ETFE"
+        },
+        {
+          "name": "Vega jumps backward much higher",
+          "code": "ADBT-E6FE"
+        },
+        {
+          "name": "Vega jumps backward much lower",
+          "code": "ADBT-ENFE"
+        },
+        {
+          "name": "Vega jumps backward not as far",
+          "code": "EDBT-ECFA"
+        },
+        {
+          "name": "Vega jumps forward farther",
+          "code": "ADBT-F362"
+        },
+        {
+          "name": "Vega jumps forward higher",
+          "code": "ADBT-E2E6"
+        },
+        {
+          "name": "Vega jumps forward lower",
+          "code": "ADBT-ETE6"
+        },
+        {
+          "name": "Vega jumps forward much higher",
+          "code": "ADBT-E6E6"
+        },
+        {
+          "name": "Vega jumps forward much lower",
+          "code": "ADBT-ENE6"
+        },
+        {
+          "name": "Vega jumps forward not as far",
+          "code": "ADBT-F962"
+        },
+        {
+          "name": "Vega jumps up higher",
+          "code": "ADBT-E2FN\nADCT-E2FY"
+        },
+        {
+          "name": "Vega jumps up lower",
+          "code": "ADBT-ETFN\nADCT-ETFY"
+        },
+        {
+          "name": "Vega jumps up much higher",
+          "code": "ADBT-E6FN\nADCT-E6FY"
+        },
+        {
+          "name": "Vega jumps up much lower",
+          "code": "ADBT-ENFN\nADCT-ENFY"
+        },
+        {
+          "name": "Vega never loses his Claw",
+          "code": "AMET-CA3J"
+        },
+        {
+          "name": "Vega Teleports To The Other Side When Jumping Forward",
+          "code": "ADBT-FVN2"
+        },
+        {
+          "name": "Vega's Claw absorbs 4 more hits before there is a chance of it becoming dislodged",
+          "code": "BXET-CABC"
+        },
+        {
+          "name": "Vega's Rolling Crystal Flash is slightly faster/farther",
+          "code": "JA0A-EGGC"
+        },
+        {
+          "name": "Zangief Can't Jump Forward",
+          "code": "ADBA-F492"
+        },
+        {
+          "name": "Zangief Easy Spinning Piledriver",
+          "code": "CJGT-FATR"
+        },
+        {
+          "name": "Zangief jumps backward farther",
+          "code": "YDBT-EJAA"
+        },
+        {
+          "name": "Zangief jumps backward higher",
+          "code": "ADBT-ETAE"
+        },
+        {
+          "name": "Zangief jumps backward lower",
+          "code": "ADBT-ELAE"
+        },
+        {
+          "name": "Zangief jumps backward much higher",
+          "code": "ADBT-EYAE"
+        },
+        {
+          "name": "Zangief jumps backward much lower",
+          "code": "ADBT-EJAE"
+        },
+        {
+          "name": "Zangief jumps backward not as far",
+          "code": "EDBT-ECAA"
+        },
+        {
+          "name": "Zangief jumps forward farther",
+          "code": "ADBA-F392"
+        },
+        {
+          "name": "Zangief jumps forward higher",
+          "code": "ADBA-ETH6"
+        },
+        {
+          "name": "Zangief jumps forward lower",
+          "code": "ADBA-ELH6"
+        },
+        {
+          "name": "Zangief jumps forward much higher",
+          "code": "ADBA-EYH6"
+        },
+        {
+          "name": "Zangief jumps forward much lower",
+          "code": "ADBA-EJH6"
+        },
+        {
+          "name": "Zangief jumps forward not as far",
+          "code": "ADBA-F992"
+        },
+        {
+          "name": "Zangief jumps up higher",
+          "code": "ADBT-ETAN\nADBT-ETAY"
+        },
+        {
+          "name": "Zangief jumps up lower",
+          "code": "ADBT-ELAN\nADBT-ELAY"
+        },
+        {
+          "name": "Zangief jumps up much higher",
+          "code": "ADBT-EYAN\nADBT-EYAY"
+        },
+        {
+          "name": "Zangief jumps up much lower",
+          "code": "ADBT-EJAN\nADBT-EJAY"
+        },
+        {
+          "name": "Zangief Teleports To The Other Side When Jumping Forward",
+          "code": "ADBA-FVS2"
+        },
+        {
+          "name": "Zangief's Deadly Driver and Leg Throws do the same damage as most other Characters' Throws",
+          "code": "BYFA-EAEC\nBYFA-EAHA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "All P2 Hits/Projectiles Burn [Blue]",
+          "code": "FF8060:0022\nFF8062:0022"
+        },
+        {
+          "name": "All P2 Hits/Projectiles Burn [Red]",
+          "code": "FF8060:0018\nFF8062:0018"
+        },
+        {
+          "name": "All P2 Hits/Projectiles Shock",
+          "code": "FF8060:001A\nFF8062:001A"
+        },
+        {
+          "name": "All P2 Projectiles Are Normal",
+          "code": "FF8060:0014\nFF8062:0014"
+        },
+        {
+          "name": "E. Honda's 1000 Hand Slap Charged",
+          "code": "FF8023:0000"
+        },
+        {
+          "name": "Hyper Mode P1",
+          "code": "FF801B:0000"
+        },
+        {
+          "name": "Hyper Mode P2",
+          "code": "FF829B:0000"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF972A:0099"
+        },
+        {
+          "name": "P1 Can't Be Hit [Can still be grabbed]",
+          "code": "FF80EC:0010"
+        },
+        {
+          "name": "P1 Throws Disabled",
+          "code": "FF82CA:0000\nFF82CA:0000\nFF82CC:0000"
+        },
+        {
+          "name": "P1 Throws Disabled",
+          "code": "FF82CA:0000\nFF82CB:0000\nFF82CC:0000"
+        },
+        {
+          "name": "P2 Can't Be Hit [Can still be grabbed]",
+          "code": "FF836C:0010"
+        },
+        {
+          "name": "P2 Throws Disabled",
+          "code": "FF804A:0000\nFF804A:0000\nFF804C:0000"
+        },
+        {
+          "name": "P2 Throws Disabled",
+          "code": "FF804A:0000\nFF804B:0000\nFF804C:0000"
+        },
+        {
+          "name": "Player 1 Infinite Health",
+          "code": "FF8043:0099"
+        },
+        {
+          "name": "Stage Select - Balrog",
+          "code": "FF96AB:0A"
+        },
+        {
+          "name": "Stage Select - Blanka",
+          "code": "FF96AB:02"
+        },
+        {
+          "name": "Stage Select - Chun-Li",
+          "code": "FF96AB:05"
+        },
+        {
+          "name": "Stage Select - Dhalsim",
+          "code": "FF96AB:07"
+        },
+        {
+          "name": "Stage Select - E. Honda",
+          "code": "FF96AB:01"
+        },
+        {
+          "name": "Stage Select - Guile",
+          "code": "FF96AB:03"
+        },
+        {
+          "name": "Stage Select - Ken",
+          "code": "FF96AB:04"
+        },
+        {
+          "name": "Stage Select - M. Bison",
+          "code": "FF96AB:08"
+        },
+        {
+          "name": "Stage Select - Ryu",
+          "code": "FF96AB:00"
+        },
+        {
+          "name": "Stage Select - Sagat",
+          "code": "FF96AB:09"
+        },
+        {
+          "name": "Stage Select - Vega",
+          "code": "FF96AB:0B"
+        },
+        {
+          "name": "Stage Select - Zangief",
+          "code": "FF96AB:06"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-12016,0.0"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "All P1 Hits/Projectiles Burn [Blue]",
+          "code": "FF82E0:0022\nFF82E2:0022"
+        },
+        {
+          "name": "All P1 Hits/Projectiles Burn [Red]",
+          "code": "FF82E0:0018\nFF82E2:0018"
+        },
+        {
+          "name": "All P1 Hits/Projectiles Shock",
+          "code": "FF82E0:001A\nFF82E2:001A"
+        },
+        {
+          "name": "All P1 Projectiles Are Normal",
+          "code": "FF82E0:0014\nFF82E2:0014"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-12016,0.0",
+        "T-12033,0.0"
+      ],
+      "game_genie": [
+        {
+          "name": "Disable Throws - Both Players",
+          "code": "RYHT-A60W"
+        },
+        {
+          "name": "P1 Infinite Health",
+          "code": "9WGA-BCF6\n0CGA-AAF8\nJRGA-ABGA"
+        },
+        {
+          "name": "P2 Infinite Health",
+          "code": "9WGA-BCGL\n0CGA-AAGN\n2RGA-AFGR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Turbo Champion Mode and Choose Same Character Twice in Group Mode",
+          "code": "FFFE4E:FFFF"
+        },
+        {
+          "name": "Freeze Timer",
+          "code": "FF972B:0000"
+        },
+        {
+          "name": "Only Special Moves and Throws allowed for Human Players in Game Start Mode",
+          "code": "FFFE4D:0001"
+        },
+        {
+          "name": "P1 Can Perform Special Moves in Mid-Air",
+          "code": "FF80C1:0000"
+        },
+        {
+          "name": "P1 Infinite Health",
+          "code": "FF8043:00B0"
+        },
+        {
+          "name": "P1 Never Dizzies",
+          "code": "FF806D:0000"
+        },
+        {
+          "name": "P1 No Health",
+          "code": "FF8043:0000"
+        },
+        {
+          "name": "P2 Can Perform Special Moves in Mid-Air",
+          "code": "FF8341:0000"
+        },
+        {
+          "name": "P2 Infinite Health",
+          "code": "FF82C3:00B0"
+        },
+        {
+          "name": "P2 Never Dizzies",
+          "code": "FF82ED:0000"
+        },
+        {
+          "name": "P2 No Health",
+          "code": "FF82C3:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-12016,0.0"
+      ],
+      "crc32": [
+        "13fe08a1"
+      ],
+      "action_replay": [
+        {
+          "name": "P1 Vega never loses his Claw",
+          "code": "FF8095:0000"
+        },
+        {
+          "name": "P2 Vega never loses his Claw",
+          "code": "FF8315:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-12033,0.0"
+      ],
+      "game_genie": [
+        {
+          "name": "Bug Fix for Turbo Vega's Light Psycho Crusher (makes Light Psycho Crusher chip twice on block)",
+          "code": "T6XT-L2KE\nT6XT-L4KJ\nVEXT-L2KN\n8EXT-LGBR\nT6XT-L6KT\n4AXT-M93W"
+        },
+        {
+          "name": "Choose Same Character Twice in Group Mode",
+          "code": "RGET-E6WY\nRH5A-A6Y4"
+        },
+        {
+          "name": "Enable Turbo Champion Mode",
+          "code": "RHFT-A61R\nRHFA-A6VR\nRHGT-A6TW"
+        },
+        {
+          "name": "Fix incorrect charge time (too high) assigned to Turbo Guile's Sonic Boom",
+          "code": "RGRA-C6ZT"
+        },
+        {
+          "name": "Fix incorrect damage value (too high) assigned to Dhalsim's Yoga Noogie Grab",
+          "code": "A6LA-EAG6"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AM9T-AA84"
+        },
+        {
+          "name": "No Charging required for most Special Moves",
+          "code": "CMKA-DTZN"
+        },
+        {
+          "name": "Only Special Moves and Throws allowed for Human Players in Game Start Mode",
+          "code": "RHJA-C6TY"
+        },
+        {
+          "name": "P1 Inf HP",
+          "code": "9T0T-DGM4\n0A0T-CAD6\n960T-CAD8\nJJ0T-CBEA"
+        },
+        {
+          "name": "Select Options on Title Screen for Debug Menu",
+          "code": "55FT-BBL6"
+        },
+        {
+          "name": "Turbo Vega has Champion Edition Vega's (better) Psycho Crusher",
+          "code": "RERT-E6ZL"
+        },
+        {
+          "name": "Zangief's Lariats can be performed by simultaneously pressing two punch or two kick buttons, like the USA and European versions",
+          "code": "REGT-E6TY\nREGT-E6W2"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-12033,0.0"
+      ],
+      "crc32": [
+        "2e487ee3"
+      ],
+      "action_replay": [
+        {
+          "name": "P1 Balrog never loses his Claw",
+          "code": "FF8095:0000"
+        },
+        {
+          "name": "P2 Balrog never loses his Claw",
+          "code": "FF8315:0000"
+        }
+      ]
+    }
+  ]
+}

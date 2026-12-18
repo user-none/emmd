@@ -1,0 +1,209 @@
+{
+  "title": "Justice League Task Force",
+  "category": "Games",
+  "developer": "Grey Team",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5.5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 61
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 53
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81456-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ジャスティスリーグ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81456"
+        },
+        {
+          "region": "jp",
+          "number": "T-81213"
+        },
+        {
+          "region": "eu",
+          "number": "T-81456-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995"
+        },
+        {
+          "region": "jp",
+          "date": "1995-09-01"
+        },
+        {
+          "region": "eu",
+          "date": "1995-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "88bb241f",
+          "md5": "32cc1d869d4cc50c303388b06ef0cefd",
+          "sha1": "dac7db32e7a8981ab706ba9cfd6f1576a25bdf9c",
+          "sha256": "88f6db60726fd1eb64fea12632144a6e3911fb23cbe278cac353a6357fb54c6b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Justice League Task Force (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Batman vs. Superman! Wonder Woman vs. The Flash! Aquaman vs. Green Arrow!\n\nAre you reading this right? For the first time ever, the DC Super Heroes battle head-to-head!\n\n- Become your favorite Justice League super hero or choose evil villains Darkseid, Cheetah, or Despero!\n- Pit your hero's special powers and awesome signature moves against any character you choose... even Superman vs. Superman!\n- Battle from the ends of the earth to Metropolis, Gotham City, Apokolips, and more!\n- Incredible, pulse-pounding one-on-one fighting action and super sound f/x put this game in a league of its own!\n\nGet ready to deliver your own brand of justice, and determine the ultimate super hero!!!"
+        }
+      ]
+    }
+  ]
+}

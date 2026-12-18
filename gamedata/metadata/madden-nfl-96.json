@@ -1,0 +1,146 @@
+{
+  "title": "Madden NFL 96",
+  "category": "Games",
+  "developer": "High Score Entertainment",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 49
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172076-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "749301"
+        },
+        {
+          "region": "eu",
+          "number": "E347SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11-10"
+        },
+        {
+          "region": "eu",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f126918b",
+          "md5": "f997e2088e3728941cbe3bf491b3496e",
+          "sha1": "35a4241eed51f10de2e63c843f162ce5d92c70a2",
+          "sha256": "ad99068c88daa4558ae5a5bf83ff534ad5f06f6affa7d7d165b0c480067a00f6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Madden NFL 96 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Ultimate Madden!\n\nThe Real Deal\n- General Manager - Trade and Sign Players, Salary Cap\n- Scouting Combine - Create Players At Any Position; Results Determine Player Ratings and Draft Position\n- Player Numbers on Jerseys\n- Team Logos in End Zones\n- All 30 NFL Teams, Including Jacksonville and Carolina\n- 1995 NFL Season with Playoffs & Super Bowl\n- Hidden Codes Reveal Secret Teams and Players\n- Pat Summerall and Lesley Visser Join the EA Sports Broadcast Team\n\nGet in the Game\n- All New 3-D Rendered Graphics and Animations - Kneeling and One-Handed Catches, Jumping Catches, Left Handed QBs, Swat Passes\n- More Real Football: Jam Receivers At the Line, Laterals, Over the Top Dives, Show Blitz\n- Redesigned Formations and Plays - Over 240 From Madden's Playbook\n- Custom TD Celebrations"
+        }
+      ]
+    }
+  ]
+}

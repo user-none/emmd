@@ -1,0 +1,250 @@
+{
+  "title": "Bonanza Bros.",
+  "category": "Games",
+  "developer": "Sega R&D 9",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.6381
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 58
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4046-00",
+      "regions": [
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ボナンザブラザーズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4046"
+        },
+        {
+          "region": "eu",
+          "number": "1124"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-05-17"
+        },
+        {
+          "region": "eu",
+          "date": "1991-11-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "adf6476c",
+          "md5": "9c6b56e9916aadee638f93c7f4bb1e20",
+          "sha1": "ce46f2b53988f06e0bdfaad1b0dc3e9ca936e1e8",
+          "sha256": "8e0a42f88be76e65cf554dba4fbdf438d44cc96de41795f37be35fc2b07461db",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bonanza Bros. (Japan, Europe) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Legal larceny at your service! Mike and Spike Bonanza, burglars for hire, will stop any wiseguys. We've got 10-ton weights to drop on their heads. We hide behind doors. If a baddie comes through - bash! - one door-slam in the face coming up!\n\nMissing property? Let us find it. We bag the loot and ride a clothesline to safety. Unless we step on a rake and it hits us in the face!\n\nDon't let bad guys make your life miserable. Call the good guys! We might slip on banana peels, but we bash 'em and smash 'em!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "G-4046-01",
+      "regions": [
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ボナンザブラザーズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4046"
+        },
+        {
+          "region": "eu",
+          "number": "1124"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "c6aac589",
+          "md5": "acf4aa6aea84be72afaa1a86954b85cb",
+          "sha1": "f7313ecaf7143873597e3a6ebf58d542d06c3ef3",
+          "sha256": "b38768538c8bb7e4a4d53a1e0a08cf7c9714fc89974f6c1ec8843d7881c7a336",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bonanza Bros. (Japan, Europe) (En,Ja) (Rev A)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev B",
+      "id": "MK-1124-00",
+      "regions": [
+        "us",
+        "eu",
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1124"
+        },
+        {
+          "region": "eu",
+          "number": "1124"
+        },
+        {
+          "region": "kr",
+          "number": "GM4045JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "kr",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "20d1ad4c",
+          "md5": "dc3847b07cd94a15b1b9e0fb2ff5db11",
+          "sha1": "31c589bc0d1605502cdd04069dc4877811e84e58",
+          "sha256": "7f6cbedd52eab56724c422ec8f40c421befba3ed58e5c9f1767721da57344176",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bonanza Bros. (USA, Europe, Korea) (En) (Rev B)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "de59a3a3"
+      ],
+      "action_replay": [
+        {
+          "name": "Always Save 100% Lemmings",
+          "code": "FF3DBD:0064"
+        },
+        {
+          "name": "Infinite Item (Box 1)",
+          "code": "FF42C7:0063"
+        },
+        {
+          "name": "Infinite Item (Box 2)",
+          "code": "FF42C9:0063"
+        },
+        {
+          "name": "Infinite Item (Box 3)",
+          "code": "FF42CB:0063"
+        },
+        {
+          "name": "Infinite Item (Box 4)",
+          "code": "FF42CD:0063"
+        },
+        {
+          "name": "Infinite Item (Box 5)",
+          "code": "FF42CF:0063"
+        },
+        {
+          "name": "Infinite Item (Box 6)",
+          "code": "FF42D1:0063"
+        },
+        {
+          "name": "Infinite Item (Box 7)",
+          "code": "FF42D3:0063"
+        },
+        {
+          "name": "Infinite Item (Box 8)",
+          "code": "FF42D5:0063"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF3FE7:003B"
+        }
+      ]
+    }
+  ]
+}

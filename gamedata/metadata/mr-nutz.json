@@ -1,0 +1,102 @@
+{
+  "title": "Mr. Nutz",
+  "category": "Games",
+  "developer": "Ocean Software",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-164016-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-164016-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Ocean Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0786ea0b",
+          "md5": "00ee0a02b8794b32584ea1aabadd4580",
+          "sha1": "318ff3a44554b75260d5b9b9e7b81a3cfd07581a",
+          "sha256": "cccdf938aead4f20fbb3c472934f4107b2b1782c81b8355ca3a88060d4c92b1f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mr. Nutz (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Mr. Nutz - Only he can prevent a new and permanent ice age. To help him on his way he's got a lotta Nutz, a lotta gutz and one enormous tail."
+        }
+      ]
+    }
+  ]
+}

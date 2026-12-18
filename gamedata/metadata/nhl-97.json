@@ -1,0 +1,146 @@
+{
+  "title": "NHL 97",
+  "category": "Games",
+  "developer": "High Score Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172146-03",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "760301"
+        },
+        {
+          "region": "eu",
+          "number": "EAX02401024"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-09-24"
+        },
+        {
+          "region": "eu",
+          "date": "1996-10-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f067c103",
+          "md5": "4ddc912038388de3818623c046890606",
+          "sha1": "8a90d7921ab8380c0abb0b5515a6b9f96ca6023c",
+          "sha256": "123d8030c957ff7b230ab9b76cff831674c4a1107c74253d26eedcf67674efb8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NHL 97 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Get in the Game!\n\nHead-to-head action so real you can't play just one game. You want more checks, more speed, more kick saves, more NHL hockey. It's all here.\n\nNew Skills Challenge\nSee how you measure up in the Puck Blast, Rapid Fire, Shooting Accuracy, and Puck Handling Relay.\n\nNew Signature Moves\n15 moves from NHL stars.\n\nMore! More! More!\n- New: National teams - US, Canada, and Europe, plus both 1996 NHL All-Star squads\n- New: All-Time User Records\n- New: 4 Simultaneous Seasons\n- Create, Trade, Sign, and Release players\n- Updated Teams, Players, and Ratings\n- Configurable penalties, difficulty, and line changes"
+        }
+      ]
+    }
+  ]
+}

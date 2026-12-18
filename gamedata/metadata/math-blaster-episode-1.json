@@ -1,0 +1,70 @@
+{
+  "title": "Math Blaster: Episode 1",
+  "category": "Games",
+  "developer": "Spidersoft",
+  "genres": [
+    "Education"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-152016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-152016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Davidson & Associates"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-09-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d055a462",
+          "md5": "84873c9aef8ad04e4a2b6a113bd68015",
+          "sha1": "119c2615db2607b8102ccb57d862ac6084e37c9d",
+          "sha256": "dab2cf63787ec7fff81f41f7650ac7f7203669f2c678c3bc6328eb14da63520a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Math Blaster - Episode 1 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Oh no! The dreaded Trash Alien has captured Spot and littered the universe with garbage! Join our hero Blasternaut on a daring mission to rescue his robot pal. Blast your way through space junk, chase through dark and dangerous caverns, and fend off nasty alien creatures. Spot's fate is in your hands - good luck!\n\nParents: Now Math Blaster is an exciting Sega adventure game that builds your children's basic math skills. They'll have so much fun learning, they'll want to play again and again.\n\n- Covers addition, subtraction, multiplication and division\n- 12 levels of math difficulty"
+        }
+      ]
+    }
+  ]
+}

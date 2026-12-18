@@ -1,0 +1,92 @@
+{
+  "title": "Mickey's Ultimate Challenge",
+  "category": "Games",
+  "developer": "WayForward Technologies",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T112046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-112046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Hi-Tech Expressions"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "30b512ee",
+          "md5": "34b498ba6ea5caf365cbaf6dd8c7be65",
+          "sha1": "def06da570df4ff73df36591ef05cce6d409b950",
+          "sha256": "bf93611ca4acb9320b4813dd10bc6a8f85691e02b818e2ce880d9b878ab497e0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mickey's Ultimate Challenge (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "\"The sky is rumbling! The sky is rumbling! Whatever can it be?\" cry the citizens of Beanwick.\n\n\"Is it a storm? Is it a monster? Is it the end of the Kingdom?\"\n\n\"I don't know, but I'll find out,\" says Mickey, \"if I have to search every room in the Castle of Beanwick to solve the mystery!\"\n\nIn Mickey's Ultimate Challenge, volunteer as Mickey or Minnie to help the Kingdom of Beanwick solve the mystery of the rumblings in the sky. But, first you must prove worthy of the challenge - by thinking your way through a series of fiendishly clever puzzles, riddles and games. As Mickey/Minnie, players from 4 to 104 can take full advantage of the game's interactive capabilities to put their critical thinking skills to the ultimate test.\n\nFive incredible locations! Five brain-teasing challenges starring many of your favorite Disney characters. Solve them all for a chance to see what's really up, up there!\n\nIs this all a dream? Play Mickey's Ultimate Challenge and decide for yourself!"
+        }
+      ]
+    }
+  ]
+}

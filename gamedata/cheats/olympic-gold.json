@@ -1,0 +1,111 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-79016-50"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Attempt at each Pole Vault Height",
+          "code": "AFTT-CAHL\n87VA-CAFR"
+        },
+        {
+          "name": "2 Attempts at each Pole Vault Height",
+          "code": "AKTT-CAHL\nB7VA-CAFR"
+        },
+        {
+          "name": "5 Attempts at each Pole Vault Height",
+          "code": "AZTT-CAHL\nB7VA-CAFR"
+        },
+        {
+          "name": "7 Attempts at each Pole Vault Height",
+          "code": "A7TT-CAHL\nB7VA-CAFR"
+        },
+        {
+          "name": "9 Attempts at each Pole Vault Height",
+          "code": "BFTT-CAHL\nB7VA-CAFR"
+        },
+        {
+          "name": "Archery consists of 1 Shot, instead of 6",
+          "code": "AEMT-AABW\nAGFT-AACJ"
+        },
+        {
+          "name": "Archery consists of 10 Shots",
+          "code": "BJMT-AABW\nBLFT-AACJ"
+        },
+        {
+          "name": "Archery consists of 12 Shots",
+          "code": "BTMT-AABW\nBWFT-AACJ"
+        },
+        {
+          "name": "Archery consists of 2 Shots",
+          "code": "AJMT-AABW\nALFT-AACJ"
+        },
+        {
+          "name": "Archery consists of 3 Shots",
+          "code": "ANMT-AABW\nARFT-AACJ"
+        },
+        {
+          "name": "Archery consists of 4 Shots",
+          "code": "ATMT-AABW\nAWFT-AACJ"
+        },
+        {
+          "name": "Archery consists of 8 Shots",
+          "code": "BAMT-AABW\nBCFT-AACJ"
+        },
+        {
+          "name": "Diving consists of 1 Round",
+          "code": "AFPA-CAD4"
+        },
+        {
+          "name": "Diving consists of 2 Rounds",
+          "code": "AKPA-CAD4"
+        },
+        {
+          "name": "Diving consists of 3 Rounds",
+          "code": "APPA-CAD4"
+        },
+        {
+          "name": "Diving consists of 4 Rounds",
+          "code": "AVPA-CAD4"
+        },
+        {
+          "name": "Hammer Throw and Archery consist of 1 Round",
+          "code": "AFPA-CAEL"
+        },
+        {
+          "name": "Hammer Throw and Archery consist of 2 Rounds",
+          "code": "AKPA-CAEL"
+        },
+        {
+          "name": "Hammer Throw and Archery consist of 5 Rounds",
+          "code": "AZPA-CAEL"
+        },
+        {
+          "name": "Hammer Throw and Archery consist of 7 Rounds",
+          "code": "A7PA-CAEL"
+        },
+        {
+          "name": "Hammer Throw and Archery consist of 9 Rounds",
+          "code": "BFPA-CAEL"
+        },
+        {
+          "name": "Player always in Lane 6",
+          "code": "AYHA-BA2C"
+        },
+        {
+          "name": "Player never tires in Swimming",
+          "code": "BKSA-AA3T"
+        },
+        {
+          "name": "Players are less powerful",
+          "code": "2BJA-AABW"
+        },
+        {
+          "name": "Players are more powerful",
+          "code": "JBJA-AEBW"
+        }
+      ]
+    }
+  ]
+}

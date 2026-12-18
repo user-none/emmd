@@ -1,0 +1,143 @@
+{
+  "title": "X-Perts",
+  "category": "Games",
+  "developer": "Abalone Entertainment",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 1.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.5
+        },
+        {
+          "score": 4.5
+        },
+        {
+          "score": 5.5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1574-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1574"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "57e8abfd",
+          "md5": "281f94eebb57f5db0d299155bcc56f4e",
+          "sha1": "be1df5a63f4363d11d340db9a37ba54db5f5ea38",
+          "sha256": "bd8be8b1f881db0c89fb95cc74ee8cfcef807239a05f19b5678adddea1915161",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "X-Perts (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "X-Plosive 3-D Graphics!\n\nTerrorists have taken control of a top-secret undersea weapons facility! Unless the U.N. meets their demands, the terrorists will detonate a deep-sea thermonuclear device that will tear the Earth apart. Facing global panic, the U.N. calls the X-Perts, a 3-person ultra-secret counter-terrorist team. If the X-Perts fail, the world pays.\n\n- Multi-character game play! Play all 3 X-Perts at the same time and switch X-Perts during the game.\n- Combat! Each X-Pert has unique attacks, weapons, technical skills, kill moves and torture moves to extract information from human enemies.\n- Strategy! Use the X-Perts' technical skills to hack computers and program robots.\n- New auto save technology! Real world game play, where the game automatically saves the impact of your action and evolves as you play."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "SEGA000-00",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-06",
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "9d067249",
+          "md5": "6fe621a37629a0f41d1f4c032a0843a2",
+          "sha1": "97a2fef09c0a43a46d7f4b4c7b7291d87474dcf0",
+          "sha256": "b3b8c878fc5301ee54659df5d14bfede7c342f69261f8e0a811e0b111fe34c11",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "X-Perts (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

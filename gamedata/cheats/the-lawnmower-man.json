@@ -1,0 +1,34 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "ALWA-JA5J"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AT6T-GA2C"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AWVT-JA9G"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RY6A-G61T\nR05A-J60W\nR19A-G6YC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy P1",
+          "code": "FF3877:0004"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF3591:0009"
+        }
+      ]
+    }
+  ]
+}

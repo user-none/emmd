@@ -1,0 +1,110 @@
+{
+  "title": "Turrican",
+  "category": "Games",
+  "developer": "The Code Monkeys",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "ACLD004-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "ACLD004"
+        },
+        {
+          "region": "eu",
+          "number": "ACLD004"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Ballistic"
+        },
+        {
+          "region": "eu",
+          "name": "Ballistic"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-07"
+        },
+        {
+          "region": "eu",
+          "date": "1991-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "634d67a6",
+          "md5": "ca0e4bd18f573d4f1166c5067c47594a",
+          "sha1": "5a471a276909dcc428cd66c51047aa8a142c76a8",
+          "sha256": "090233a259b96c34cddbf823b9b4343f52673f91cc9b458694612d696e2a21ef",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Turrican (USA, Europe) (Unl)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Meet the Full-Metal Dude with an Attitude.\n\nYou are Turrican - the cockiest, coolest Chromidium Warrior since Robocop and Terminator. Your mission? Explore and reclaim the deep space colony of Alterra from blood-draining, bio-mutated killers.\n\nIt's a big job. But no big deal when you're bad and bullet proof.\n\n- Fast and furious combat. Over 50 genetically altered aliens are ready to cut you down to size.\n- 5 vast worlds to conquer. Explore 13 menacing levels. Go underwater, underground, into cities. Over 1300 awesome screens.\n- A galaxy of surprises. Bonus rooms, secret passages, hidden objects make this a never-ending quest.\n- An awesome arsenal. Strap on the high-tech weapons. Blaster. Powerlines. Lightning Whip. Photon Grenades.\n- Devastating detail. Graphics that'll boggle your brain. Incredibly lifelike animation and character movement.\n- Total freedom of movement. Up, down, left, right. Scale mountains, cross waterfalls, leap over spikes, go into a free fall jump.\n- Cybersonic sound effects. Hear the exciting sounds of the 30th century, all set to a compelling musical score."
+        }
+      ]
+    }
+  ]
+}

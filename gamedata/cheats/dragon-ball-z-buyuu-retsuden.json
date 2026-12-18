@@ -1,0 +1,137 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-133013-00"
+      ],
+      "code": "AJBT-AA4W"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-133013-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Cpu",
+          "code": "ACEA-AR96"
+        },
+        {
+          "name": "Hit Anywhere P1",
+          "code": "AJRT-CA6R\nAJRT-CA80\nAYRT-CAHC\nSYRT-CS9E"
+        },
+        {
+          "name": "Hit Anywhere P2",
+          "code": "AJST-CA5Y\nAJST-CA74\nAYST-CAGG\nYYST-CV8J"
+        },
+        {
+          "name": "Infinite Energy PL1",
+          "code": "9X4B-ZCB2\n9M4B-YAB4\nTS4B-YS36"
+        },
+        {
+          "name": "Infinite Power",
+          "code": "9T1T-DCMT\n9E1T-CADW\nT21T-CS5Y"
+        },
+        {
+          "name": "Invincibility P1",
+          "code": "AAST-CA74"
+        },
+        {
+          "name": "Invincibility P2",
+          "code": "AART-CA80"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Character P1 - Android 18",
+          "code": "FFE7B6:06"
+        },
+        {
+          "name": "Character P1 - Cell",
+          "code": "FFE7B6:05"
+        },
+        {
+          "name": "Character P1 - Frieza",
+          "code": "FFE7B6:08"
+        },
+        {
+          "name": "Character P1 - Ginyu",
+          "code": "FFE7B6:0A"
+        },
+        {
+          "name": "Character P1 - Gohan",
+          "code": "FFE7B6:01"
+        },
+        {
+          "name": "Character P1 - Goku",
+          "code": "FFE7B6:00"
+        },
+        {
+          "name": "Character P1 - Krillin",
+          "code": "FFE7B6:07"
+        },
+        {
+          "name": "Character P1 - Piccolo",
+          "code": "FFE7B6:02"
+        },
+        {
+          "name": "Character P1 - Recoome",
+          "code": "FFE7B6:09"
+        },
+        {
+          "name": "Character P1 - Trunks",
+          "code": "FFE7B6:04"
+        },
+        {
+          "name": "Character P1 - Vegeta",
+          "code": "FFE7B6:03"
+        },
+        {
+          "name": "Character P2 - Android 18",
+          "code": "FFE8DE:06"
+        },
+        {
+          "name": "Character P2 - Cell",
+          "code": "FFE8DE:05"
+        },
+        {
+          "name": "Character P2 - Frieza",
+          "code": "FFE8DE:08"
+        },
+        {
+          "name": "Character P2 - Ginyu",
+          "code": "FFE8DE:0A"
+        },
+        {
+          "name": "Character P2 - Gohan",
+          "code": "FFE8DE:01"
+        },
+        {
+          "name": "Character P2 - Goku",
+          "code": "FFE8DE:00"
+        },
+        {
+          "name": "Character P2 - Krillin",
+          "code": "FFE8DE:07"
+        },
+        {
+          "name": "Character P2 - Piccolo",
+          "code": "FFE8DE:02"
+        },
+        {
+          "name": "Character P2 - Recoome",
+          "code": "FFE8DE:09"
+        },
+        {
+          "name": "Character P2 - Trunks",
+          "code": "FFE8DE:04"
+        },
+        {
+          "name": "Character P2 - Vegeta",
+          "code": "FFE8DE:03"
+        }
+      ]
+    }
+  ]
+}

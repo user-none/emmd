@@ -1,0 +1,331 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1570-00"
+      ],
+      "action_replay": [
+        {
+          "name": "1-Hit Death P1",
+          "code": "FFD080:0001"
+        },
+        {
+          "name": "1-Hit Death P2",
+          "code": "FFD200:0001"
+        },
+        {
+          "name": "Character P1 - Black Ranger",
+          "code": "FFA001:0C"
+        },
+        {
+          "name": "Character P1 - Blue Ranger",
+          "code": "FFA001:10"
+        },
+        {
+          "name": "Character P1 - Cyclopsis",
+          "code": "FFA001:30"
+        },
+        {
+          "name": "Character P1 - Dragonzord",
+          "code": "FFA001:04"
+        },
+        {
+          "name": "Character P1 - Evil Green Ranger",
+          "code": "FFA001:34"
+        },
+        {
+          "name": "Character P1 - Goldar",
+          "code": "FFA001:2C"
+        },
+        {
+          "name": "Character P1 - Green Ranger",
+          "code": "FFA001:1C"
+        },
+        {
+          "name": "Character P1 - Madam Woe",
+          "code": "FFA001:24"
+        },
+        {
+          "name": "Character P1 - Megazord",
+          "code": "FFA001:00"
+        },
+        {
+          "name": "Character P1 - Minotaur",
+          "code": "FFA001:20"
+        },
+        {
+          "name": "Character P1 - Pink Ranger",
+          "code": "FFA001:14"
+        },
+        {
+          "name": "Character P1 - Red Ranger",
+          "code": "FFA001:08"
+        },
+        {
+          "name": "Character P1 - Yellow Ranger",
+          "code": "FFA001:18"
+        },
+        {
+          "name": "Character P2 - Black Ranger",
+          "code": "FFA003:0C"
+        },
+        {
+          "name": "Character P2 - Blue Ranger",
+          "code": "FFA003:10"
+        },
+        {
+          "name": "Character P2 - Cyclopsis",
+          "code": "FFA003:30"
+        },
+        {
+          "name": "Character P2 - Dragonzord",
+          "code": "FFA003:04"
+        },
+        {
+          "name": "Character P2 - Evil Green Ranger",
+          "code": "FFA003:34"
+        },
+        {
+          "name": "Character P2 - Goldar",
+          "code": "FFA003:2C"
+        },
+        {
+          "name": "Character P2 - Green Ranger",
+          "code": "FFA003:1C"
+        },
+        {
+          "name": "Character P2 - Madam Woe",
+          "code": "FFA003:24"
+        },
+        {
+          "name": "Character P2 - Megazord",
+          "code": "FFA003:00"
+        },
+        {
+          "name": "Character P2 - Minotaur",
+          "code": "FFA003:20"
+        },
+        {
+          "name": "Character P2 - Pink Ranger",
+          "code": "FFA003:14"
+        },
+        {
+          "name": "Character P2 - Red Ranger",
+          "code": "FFA003:08"
+        },
+        {
+          "name": "Character P2 - Yellow Ranger",
+          "code": "FFA003:18"
+        },
+        {
+          "name": "Disable The Dragonzord's Special",
+          "code": "FFD003:0000"
+        },
+        {
+          "name": "Double Image P1",
+          "code": "FFD041:00A0"
+        },
+        {
+          "name": "Double Image P2",
+          "code": "FFD1C1:00A0"
+        },
+        {
+          "name": "Evil Green Ranger Unlocked Cheat On (2 Player Battle Modifier)",
+          "code": "FFA059:0001"
+        },
+        {
+          "name": "Hyper Mode P1",
+          "code": "FFD007:0001"
+        },
+        {
+          "name": "Hyper Mode P2",
+          "code": "FFD187:0001"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FFD080:0060"
+        },
+        {
+          "name": "Infinite Health P2",
+          "code": "FFD200:0060"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFC110:0099"
+        },
+        {
+          "name": "Max Special Bar P1",
+          "code": "FFD082:0036"
+        },
+        {
+          "name": "Max Special Bar P2",
+          "code": "FFD202:0036"
+        },
+        {
+          "name": "Megazord: Inferno Sound Wave",
+          "code": "FFD002:0002\nFFD003:0068"
+        },
+        {
+          "name": "Megazord: Inferno Sound Wave",
+          "code": "FFD182:0002\nFFD183:006A"
+        },
+        {
+          "name": "No Special P1",
+          "code": "FFD082:0000"
+        },
+        {
+          "name": "No Special P2",
+          "code": "FFD202:0000"
+        },
+        {
+          "name": "P1 Can Do Mid-Air Moves",
+          "code": "FFD049:0001"
+        },
+        {
+          "name": "P1 Can't Be Hit",
+          "code": "FFD089:00FC"
+        },
+        {
+          "name": "P1 Is Always Green Ranger (Scenario Mode)",
+          "code": "FFA091:0014"
+        },
+        {
+          "name": "P1 Secret Special Move (Facing Left)",
+          "code": "FFD002:0002\nFFD003:0062"
+        },
+        {
+          "name": "P2 Can Do Mid-Air Moves",
+          "code": "FFD1C9:0001"
+        },
+        {
+          "name": "P2 Can't Be Hit",
+          "code": "FFD209:00FC"
+        },
+        {
+          "name": "P2 Disable Dragonzord's Special",
+          "code": "FFD183:0000"
+        },
+        {
+          "name": "P2 Secret Special Move (Facing Left)",
+          "code": "FFD182:0002\nFFD183:0062"
+        },
+        {
+          "name": "P2 Secret Special Move (Facing Right)",
+          "code": "FFD182:0002\nFFD183:0060"
+        },
+        {
+          "name": "Quick Attacks P1",
+          "code": "FFD03B:0001"
+        },
+        {
+          "name": "Quick Attacks P2",
+          "code": "FFD1BB:0001"
+        },
+        {
+          "name": "Rangers: Powered Gun Shot 1",
+          "code": "FFD002:0002\nFFD003:0060"
+        },
+        {
+          "name": "Transparent P1",
+          "code": "FFD037:0001"
+        },
+        {
+          "name": "Transparent P2",
+          "code": "FFD1B7:0001"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1570-00"
+      ],
+      "crc32": [
+        "715158a9"
+      ],
+      "game_genie": [
+        {
+          "name": "Can select the Green Ranger in the 1P Scenario Mode",
+          "code": "CXHA-YAHL"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AK9A-AA7N"
+        },
+        {
+          "name": "Player 1 starts with very little vitality",
+          "code": "ABYA-ACDA"
+        },
+        {
+          "name": "Player 1 starts with vitality meter at 108%",
+          "code": "ABYA-AT5A"
+        },
+        {
+          "name": "Player 1 starts with vitality meter at 117%",
+          "code": "ABYA-BA5A"
+        },
+        {
+          "name": "Player 1 starts with vitality meter at 125%",
+          "code": "ABYA-BT5A"
+        },
+        {
+          "name": "Player 1 starts with vitality meter at 25%",
+          "code": "ABYA-BTDA"
+        },
+        {
+          "name": "Player 1 starts with vitality meter at 50%",
+          "code": "ABYA-BAMA"
+        },
+        {
+          "name": "Player 1 starts with vitality meter at 75%",
+          "code": "ABYA-ATXA"
+        },
+        {
+          "name": "Player 2 starts with very little vitality",
+          "code": "ABYT-ACCL"
+        },
+        {
+          "name": "Player 2 starts with vitality meter at 108%",
+          "code": "ABYT-AT4L"
+        },
+        {
+          "name": "Player 2 starts with vitality meter at 117%",
+          "code": "ABYT-BA4L"
+        },
+        {
+          "name": "Player 2 starts with vitality meter at 125%",
+          "code": "ABYT-BT4L"
+        },
+        {
+          "name": "Player 2 starts with vitality meter at 25%",
+          "code": "ABYT-BTCL"
+        },
+        {
+          "name": "Player 2 starts with vitality meter at 50%",
+          "code": "ABYT-BALL"
+        },
+        {
+          "name": "Player 2 starts with vitality meter at 75%",
+          "code": "ABYT-ATWL"
+        },
+        {
+          "name": "The Evil Green Power Ranger cheat for 2P Battle Mode is always active. See notes.",
+          "code": "AJST-AA7T"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1570-00"
+      ],
+      "crc32": [
+        "7f96e663"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AK9T-AA36"
+        }
+      ]
+    }
+  ]
+}

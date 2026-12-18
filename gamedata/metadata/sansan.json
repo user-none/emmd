@@ -1,0 +1,80 @@
+{
+  "title": "Sansan",
+  "category": "Games",
+  "developer": "White Box",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Mega Modem"
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-147013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サンサン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-147013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sansan"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "5b85deed",
+          "md5": "13d52a1991a6569edb71cfb939318949",
+          "sha1": "e882c3af57884862bafc764226c88c287752e9d6",
+          "sha256": "158745b4116169f8c1bbeb43752296046b596e12bff3829bf76befb66776d0db",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sansan (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "囲碁通信対局ネットワーク"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Go Online Match Network"
+        }
+      ]
+    }
+  ]
+}

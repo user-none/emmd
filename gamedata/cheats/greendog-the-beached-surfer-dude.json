@@ -1,0 +1,146 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Birds are devastating",
+          "code": "CC6A-AABG"
+        },
+        {
+          "name": "Birds don't hurt",
+          "code": "AC6A-AABG"
+        },
+        {
+          "name": "Birds hurt more than normal",
+          "code": "BC6A-AABG"
+        },
+        {
+          "name": "Cola completely restores energy",
+          "code": "GACA-CAC4"
+        },
+        {
+          "name": "Cola doesn't restore energy",
+          "code": "AACA-CAC4"
+        },
+        {
+          "name": "Cola restores less energy than normal",
+          "code": "AJCA-CAC4"
+        },
+        {
+          "name": "Cola restores more energy than normal",
+          "code": "DTCA-CAC4"
+        },
+        {
+          "name": "Fish are devastating",
+          "code": "CD8A-AACL"
+        },
+        {
+          "name": "Fish don't hurt",
+          "code": "AD8A-AACL"
+        },
+        {
+          "name": "Fish hurt more than normal",
+          "code": "AX8A-AACL"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "AJ6T-AA82"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AL2A-AA3C"
+        },
+        {
+          "name": "Infinite Jump",
+          "code": "ABHT-CAC6\nABJA-CAET"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "ATNT-AA4E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AV1T-AA9R\nHF1T-BE1J\n971T-AAHL\n9V1T-AASN"
+        },
+        {
+          "name": "Level Select Menu",
+          "code": "A6NA-AAC6\nJA6A-B0RJ\nAA6A-ABGL\nJENA-BTZE"
+        },
+        {
+          "name": "Spikes don't hurt",
+          "code": "ABYA-CAAN"
+        },
+        {
+          "name": "Start on Ancient Aztec Crypts level",
+          "code": "AYNA-BE5Y"
+        },
+        {
+          "name": "Start on Crypts after Saba level",
+          "code": "CJNA-BE5Y"
+        },
+        {
+          "name": "Start on Curacao level",
+          "code": "BJNA-BE5Y"
+        },
+        {
+          "name": "Start on Jamaica level",
+          "code": "B2NA-BE5Y"
+        },
+        {
+          "name": "Start on Mustique level",
+          "code": "A6NA-BE5Y"
+        },
+        {
+          "name": "Start on Saba level",
+          "code": "CENA-BE5Y"
+        },
+        {
+          "name": "Start on Skateboard level 1",
+          "code": "BYNA-BE5Y"
+        },
+        {
+          "name": "Start on Skateboard level 2",
+          "code": "B6NA-BE5Y"
+        },
+        {
+          "name": "Start on St. Vincent level",
+          "code": "CTNA-BE5Y"
+        },
+        {
+          "name": "Start on the final Skateboard level",
+          "code": "CYNA-BE5Y"
+        },
+        {
+          "name": "Start on Underwater Crypts of Curacao level",
+          "code": "BNNA-BE5Y"
+        },
+        {
+          "name": "Start with 10 lives",
+          "code": "BEPA-AADE"
+        },
+        {
+          "name": "Start with 6 lives",
+          "code": "AYPA-AADE"
+        },
+        {
+          "name": "Start with 7 lives",
+          "code": "A2PA-AADE"
+        },
+        {
+          "name": "Start with ?? Credits",
+          "code": "AJNA-AAEJ"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Energy",
+          "code": "FF258D:0030"
+        },
+        {
+          "name": "Unlimited Men",
+          "code": "FF17DD:0004"
+        }
+      ]
+    }
+  ]
+}

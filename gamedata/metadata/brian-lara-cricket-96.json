@@ -1,0 +1,198 @@
+{
+  "title": "Brian Lara Cricket 96",
+  "category": "Games",
+  "developer": "Audiogenic Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-120146-50",
+      "regions": [
+        "au"
+      ],
+      "titles": [
+        {
+          "region": "au",
+          "language": "en",
+          "title": "Shane Warne Cricket"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "au",
+          "number": "FSHA07SMC"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Codemasters"
+        },
+        {
+          "region": "au",
+          "name": "Codemasters"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "au",
+          "date": "1996-06-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "68865f6f",
+          "md5": "af952d8625ef75ddca524074fd4b772a",
+          "sha1": "4264625be91c3d96edca9c5bfe6259d00ca8b737",
+          "sha256": "eeaf416e3b8a3a0b486de1877ee8be35b757865cd4b8d41e19a96f22f2a1e023",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shane Warne Cricket (Australia)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "au",
+          "language": "en",
+          "text": "Featuring State Championships and World Cup Squads. Experience first-class cricket as you bat, bowl and field in the toughest competitions and individual matches around the world. Complete with authentic pitch conditions and player statistics, Shane Warne Cricket is the definitive cricket simulation.\n\n- Practice Arena: Hone your bowling and batting skills in the nets\n- State Cricket: 6 teams, 4-day matches, or 1-day cricket\n- World Cup Competition: 12 national teams compete in this gruelling global challenge\n- Historic Matches: Change history as you compete in classic matches\n- International Test Cricket: Battle through a challenging Test Series\n- 1 - 4 player option\n- Top national and international venues\n- Variable weather conditions affecting play\n- Fielding - 32 different settings\n- Catches, misfields and drops\n- Practice as batsman only option\n\nNVR Battery Back-Up Save Feature\n\n- Save game and information at any time, even during match\n- Choose and edit players, create your own dream teams\n- Track and save individual player performance"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-120146-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-120146-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Codemasters"
+        },
+        {
+          "region": "au",
+          "name": "Codemasters"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-05-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "fa3024af",
+          "md5": "50407b85bbc21a6647e2b649cbfe40aa",
+          "sha1": "0b08788a0f8214c5d07b8e2293f0b954dd05bef5",
+          "sha256": "2de062b59934a4dc7a4bbc0a012b86a7674597be7ef04f8cb78d088cee8a9eee",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Brian Lara Cricket 96 (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev 1",
+      "id": "T-120146-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-120146-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Codemasters"
+        },
+        {
+          "region": "au",
+          "name": "Codemasters"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "fe52f7e1",
+          "md5": "10124f2ccf645d21af8f4a745f0905ec",
+          "sha1": "3e1ef39e9008a4a55fd57b25948668c8c52ba9e3",
+          "sha256": "1d36e581171c29cae09457954589916d9e0cfeee193a049f358be428fc7c6421",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Brian Lara Cricket 96 (Europe) (Rev 1)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

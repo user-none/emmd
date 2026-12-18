@@ -1,0 +1,37 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-50396-00"
+      ],
+      "crc32": [
+        "efa0d2cb"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time (Minutes)",
+          "code": "FFC468:0009"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FFC469:0079"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-50396-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFC6DB:00"
+        },
+        {
+          "name": "Team 2 Score Always 0",
+          "code": "FFCA3F:00"
+        }
+      ]
+    }
+  ]
+}

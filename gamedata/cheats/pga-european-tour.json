@@ -1,0 +1,52 @@
+{
+  "master_codes": [
+    {
+      "code": "R0DA-86X0",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Always on same Stroke",
+          "code": "AV5A-AA4C"
+        },
+        {
+          "name": "Golf bag holds 14 clubs plus putter, instead of 13 clubs",
+          "code": "B8XT-AAGA"
+        },
+        {
+          "name": "Golf bag holds 15 clubs plus putter",
+          "code": "CCXT-AAGA"
+        },
+        {
+          "name": "Golf bag holds 16 clubs plus putter",
+          "code": "CGXT-AAGA"
+        },
+        {
+          "name": "No penalty stroke for hitting ball in water hazard or out of bounds",
+          "code": "AV3T-AA82"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always On 1st Stroke P1",
+          "code": "FF58B5:0000"
+        },
+        {
+          "name": "P2 Always on 1st Stroke",
+          "code": "FF59E7:0000"
+        },
+        {
+          "name": "P3 Always on 1st Stroke",
+          "code": "FF5B19:0000"
+        },
+        {
+          "name": "P4 Always on 1st Stroke",
+          "code": "FF5C4B:0000"
+        }
+      ]
+    }
+  ]
+}

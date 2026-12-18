@@ -1,0 +1,98 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-048256-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Debug Mode Settings In The Training Selection In Options",
+          "code": "RE3A-A60N\nAE3A-A2GW\nAT3A-AAGY\nAJ3A-A480\nJE3A-AE02"
+        },
+        {
+          "name": "Enable Free play Credit Limit Option",
+          "code": "AA2T-AAHW\nAA2T-AAGY"
+        },
+        {
+          "name": "Free play Credit",
+          "code": "AYYA-AAJT"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "ALHT-AA3E"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "RHGT-A60W\nBXGT-AA9E\nRHJT-A6VG"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "AC2A-AAH4"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "AL2A-AA92"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "ALHT-AA5W"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ADAA-AACR"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "SDAA-BCWN"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1LA-A6Z4"
+        },
+        {
+          "name": "One Hit Kill",
+          "code": "RHHA-A6VT"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Infinite \"B\" (Explosive Blasts)",
+          "code": "FFD947:0006"
+        },
+        {
+          "name": "Infinite Ships",
+          "code": "FFD945:0009"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-48173-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "ALHT-AA3L"
+        },
+        {
+          "name": "Infinite B",
+          "code": "AL2T-AA8E"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "ALHT-AA52"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ADAT-AABG"
+        },
+        {
+          "name": "Untouchable",
+          "code": "R1LT-A60N"
+        }
+      ]
+    }
+  ]
+}

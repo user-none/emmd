@@ -1,0 +1,177 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Access To Debug Menu Instead Of Controller Setup Menu",
+          "code": "5XRT-9NA0"
+        },
+        {
+          "name": "Access To Debug Menu Instead Of Options Menu",
+          "code": "VMLA-98DJ"
+        },
+        {
+          "name": "Access To Debug Menu Instead Of Sound Test Menu",
+          "code": "5DLT-96A4"
+        },
+        {
+          "name": "Adds a rolling spaceship/tank enemy (probably from a different level)",
+          "code": "AL4T-8A6N"
+        },
+        {
+          "name": "Adds correct graphics for the machine gun when shooting (standing only)",
+          "code": "BL8T-8A7J"
+        },
+        {
+          "name": "Adds rapid fire",
+          "code": "A48T-8A6R"
+        },
+        {
+          "name": "Adds the correct machine gun sounds",
+          "code": "RG8T-86XY"
+        },
+        {
+          "name": "Adds the machine gun, but he still shoots the shotgun",
+          "code": "RG9T-8606"
+        },
+        {
+          "name": "Changes Reese's clothes from the lab coat to gray fatigues",
+          "code": "ALKT-8A6Y"
+        },
+        {
+          "name": "Changes the intro and title screen music",
+          "code": "AKMA-CN42"
+        },
+        {
+          "name": "Don't Get Thrown Back when Hit",
+          "code": "9G2T-860Y\nB82T-8AG0\nRL2T-9FR2"
+        },
+        {
+          "name": "Energy capsules worth 1/2 normal [1 unit]",
+          "code": "BC2A-8AH2"
+        },
+        {
+          "name": "Energy capsules worth 2x normal [4 units]",
+          "code": "EC2A-8AH2"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AW3A-8A9A"
+        },
+        {
+          "name": "Infinite health",
+          "code": "A43A-8R88"
+        },
+        {
+          "name": "Infinite health",
+          "code": "B43A-8N80"
+        },
+        {
+          "name": "Infinite time bombs once at least one is awarded",
+          "code": "AW9T-8A78"
+        },
+        {
+          "name": "Infinite Time To Escape",
+          "code": "98RT-Z93W"
+        },
+        {
+          "name": "Kill Bombardiers With One Grenade",
+          "code": "HHAA-8E14"
+        },
+        {
+          "name": "Kill Enemies With 1 Shot",
+          "code": "ADBA-8A74"
+        },
+        {
+          "name": "Level 1 Codes: Kill Big Robot With One Grenade",
+          "code": "ADAT-8A9R"
+        },
+        {
+          "name": "Makes Reese use grenades instead of the shotgun (level 2 and onward)",
+          "code": "AC8A-8A3A"
+        },
+        {
+          "name": "Protection (some things can still kill you)",
+          "code": "R03A-861A"
+        },
+        {
+          "name": "The title screen is displayed differently",
+          "code": "DD0T-8N48"
+        },
+        {
+          "name": "Time bombs awarded 1 at a time, maximum 9 allowed",
+          "code": "AG2A-8AG0"
+        },
+        {
+          "name": "Time bombs awarded 2 at a time,maximum 9 allowed",
+          "code": "AL2A-8AG0"
+        },
+        {
+          "name": "Time bombs awarded 5 at a time, maximum 9 allowed",
+          "code": "A02A-8AG0"
+        },
+        {
+          "name": "Time bombs awarded 9 at a time, maximum 9 allowed",
+          "code": "BL2A-8AG0"
+        },
+        {
+          "name": "Turbo Fire",
+          "code": "AW8T-8A6T"
+        },
+        {
+          "name": "You Can Still Play When You Run Out of Health",
+          "code": "KL3A-8R6C"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enemies Killed Bonus Modifier",
+          "code": "FFFF06:03E7"
+        },
+        {
+          "name": "Have Machine Gun (Future)",
+          "code": "FFFE34:0001"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "FFFF20:0009"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FF1475:001F"
+        },
+        {
+          "name": "Infinite Health (Official Code)",
+          "code": "FF147D:001F"
+        },
+        {
+          "name": "Super Jump",
+          "code": "FF1855:000A\nFF1856:00BD\nFF1857:0004\nFFFF04:000F"
+        },
+        {
+          "name": "The Title Screen Is Displayed Differently",
+          "code": "FFFE31:0001"
+        },
+        {
+          "name": "Unlimited Bombs",
+          "code": "FFFF20:0400"
+        },
+        {
+          "name": "Unlimited Health",
+          "code": "FF147C:001F"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "31a629be"
+      ],
+      "action_replay": [
+        {
+          "name": "Enemies Die In 1 Hit",
+          "code": "FF1869:0000\nFF1889:0000\nFF18A9:0000"
+        }
+      ]
+    }
+  ]
+}

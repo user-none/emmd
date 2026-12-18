@@ -1,0 +1,192 @@
+{
+  "title": "Star Trek: Deep Space Nine: Crossroads of Time",
+  "category": "Games",
+  "developer": "Novotrade International",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 2.5
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6.5
+        },
+        {
+          "score": 6.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-132016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-132016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Playmates Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a771e1a4",
+          "md5": "0eec35fa119138eb472f81b1f227283c",
+          "sha1": "3918dcf48d99d075a6062d967a0f27fb56f89ad2",
+          "sha256": "fb5be05fdbcc1916d7dd1303db02a42be1dff7b0634d9d2786ae4a5ee038b864",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Star Trek - Deep Space Nine - Crossroads of Time (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Command The Most Pivotal Space Station In The Federation!\n\nJoin the crew of the most famous space station in the galaxy! Adventure awaits as you guide Commander Sisko through a series of mysterious events that affect all life on the station! Use every resource to secure the stability of Deep Space Nine Space Station!\n\n- One Player adventure set in a turbulent sector of space!\n- Pick up helpful information at Quark's bar!\n- Work side by side with the entire cast of characters!\n- All backgrounds are meticulously detailed to recreate the look and feel of the actual sets!\n- Use technology seen on the show including: Phasers, Tricorders, and the ship's computers!\n- Ultra-smooth, high resolution animation!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70436-500",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70436-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d4b122f9",
+          "md5": "994671ca4d4a2bde25042ed3eb7ffb0b",
+          "sha1": "efc96336ccd83c31ab48ab48fe1e262c3ebcf0be",
+          "sha256": "f36db4f0d8b4375b8c682b24dc8d088520b33798864d7da3b65b2230e896b083",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Star Trek - Deep Space Nine - Crossroads of Time (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Command The Most Pivotal Space Station In The Federation! Join the crew of the most famous space station in the galaxy! Adventure awaits as you guide Commander Sisko through a series of mysterious events that affect all life on the station! Use every resource to secure the stability of Deep Space Nine Space Station!"
+        }
+      ]
+    }
+  ]
+}

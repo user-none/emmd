@@ -1,0 +1,24 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Great Acceleration P1",
+          "code": "FF4E82:00FF"
+        },
+        {
+          "name": "Great Acceleration P1",
+          "code": "FF4E83:00FF"
+        },
+        {
+          "name": "Impossible Acceleration P1",
+          "code": "FF4E82:00FF\nFF4E82:00FF"
+        },
+        {
+          "name": "Impossible Acceleration P1",
+          "code": "FF4E82:00FF\nFF4E83:00FF"
+        }
+      ]
+    }
+  ]
+}

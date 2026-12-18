@@ -1,0 +1,383 @@
+{
+  "title": "The Revenge of Shinobi",
+  "category": "Games",
+  "developer": "Sega R&D 6",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 96
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0557
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001105-00",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ザ・スーパー忍"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4019"
+        },
+        {
+          "region": "us",
+          "number": "1105"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-12-02"
+        },
+        {
+          "region": "us",
+          "date": "1989-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "5c7e5ea6",
+          "md5": "c296021f74ab1192ed7e1865cdebc972",
+          "sha1": "d5807a44d2059aa4ff27ecb7bdc749fbb0382550",
+          "sha256": "168416f60dd5bdf4d4d2fd44586667b23eef702ea0cc5472e56b2915852e7c8e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Revenge of Shinobi, The (Japan, USA) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You are Musashi, master ninja. You are one of the mystic warriors, who see and know all things. You are deadly! Now you must destroy the vicious army of Neo Zeed. If you fail, then Naoko, their beautiful prisoner, dies!\n\nAttack with a ninja sword and crossed daggers! Somersault over fences while hurling deadly knives! Ward off bullets, Death Stars, and junked cars by leaping, twisting, and kicking!\n\nThe Neo Zeed are masters of disguise! But you are a master of Shinobi, the art of stealth. You'll stalk the Neo Zeed through 24 treacherous scenes, while they stalk you!\n\nBattle ninjas, musclemen, deadly lasers, and the diabolical Boss! Outfight Kung Fu gangs and armies of machine gunners. The Neo Zeed is almost unstoppable, but you have a secret weapon - ninja magic!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001105-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1105"
+        },
+        {
+          "region": "eu",
+          "number": "1105"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1989-12"
+        },
+        {
+          "region": "eu",
+          "date": "1990-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "05f27994",
+          "md5": "b7eeed1bd8420ce1d895b2ca46a0643a",
+          "sha1": "a88546e159bc882bf05eba66c09a3b21dee4154e",
+          "sha256": "e6f25fad07e77fde44f9341cfac98c95abb1caadb7dad9abf0c446cc3c31ec92",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Revenge of Shinobi, The (USA, Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00001105-02",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1105"
+        },
+        {
+          "region": "eu",
+          "number": "1105"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "fe91ab7e",
+          "md5": "84906f06b302216a6db943ee52a8956c",
+          "sha1": "76af6ca97df08f2370f3a7fc2311781a0f147f4b",
+          "sha256": "6d678ca55ec00f966a3b658d9ea0125fa4e0215f49a087c08223d5003dabe665",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Revenge of Shinobi, The (USA, Europe) (Rev A)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev B",
+      "id": "00001105-03",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1105"
+        },
+        {
+          "region": "eu",
+          "number": "1105"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4d35ebe4",
+          "md5": "67e1e031cbeb4c6439a2d2b7e6b3eb90",
+          "sha1": "7ed6f142884a08bb3c07a2e6e35405440343502f",
+          "sha256": "d2163f1cc7a200075e1129f038a245c421688e2d62afca9934fedeffdf833cf5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Revenge of Shinobi, The (USA, Europe) (Rev B)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "revision": "Rev B",
+      "id": "00001105-03",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "5ca24f66",
+          "md5": "093990d7bbbe87770be6dbf0b569b8e1",
+          "sha1": "b1044e3b782351e69eba0abc94a3f08c379c27bc",
+          "sha256": "59aafb1bda314e422ed1e4dd2d5434946265ff4d2c1118e69f3c13871031161a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Revenge of Shinobi, The (World) (Rev B) (Virtual Console)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00001105-02",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-02-01",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "e488eb46",
+          "md5": "c1db0e198557ecab3ed80e0f8775c50e",
+          "sha1": "80865449e5edcfc637c726441f5084d5db105f5b",
+          "sha256": "091034bd575a1d663b2f15a723da9895dcb309a97de15ed0e0ce960699a8eff7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Revenge of Shinobi, The (USA, Europe) (Rev A) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "00004011-00"
+      ],
+      "code": "AK0A-AA24"
+    },
+    {
+      "ids": [
+        "00004011-01"
+      ],
+      "code": "AK0A-AA24"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "00004011-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Accelerate twice as fast",
+          "code": "TGRA-BFYR"
+        },
+        {
+          "name": "Accelerate twice as fast, and increases your top speed to 323 km",
+          "code": "TGRA-BFYR\nLLRT-ACGE"
+        },
+        {
+          "name": "Accidents don't damage brakes",
+          "code": "AL0A-AA2G"
+        },
+        {
+          "name": "Accidents don't damage engine",
+          "code": "AL0A-AA2C"
+        },
+        {
+          "name": "Accidents don't damage frame",
+          "code": "ALZT-AA98\nB5LT-AA2C"
+        },
+        {
+          "name": "Accidents don't damage muffler",
+          "code": "AL0A-AA2L\nAMLA-AA98"
+        },
+        {
+          "name": "Acelerate Up To 323 KM/H",
+          "code": "DCRT-AA8L"
+        },
+        {
+          "name": "Advance Rank With 1 Victory",
+          "code": "AFMT-AAAC\nAFMT-AAC2\nAFSA-AAEC"
+        },
+        {
+          "name": "Advance Rank With 2 Victories",
+          "code": "AKMT-AAAC\nAKMT-AAC2\nAKSA-AAEC"
+        },
+        {
+          "name": "Advance Rank With 3 Victories",
+          "code": "APMT-AAAC\nAPMT-AAC2\nAPSA-AAEC"
+        },
+        {
+          "name": "Advance Rank With 7 Victories",
+          "code": "A7MT-AAAC\nA7MT-AAC2\nA7SA-AAEC"
+        },
+        {
+          "name": "Advance Rank With 9 Victories",
+          "code": "BFMT-AAAC\nBFMT-AAC2\nBFSA-AAEC"
+        },
+        {
+          "name": "Allways Can Buy Any Part",
+          "code": "BKVT-AA4E"
+        },
+        {
+          "name": "Allways Can Hire Any Mechanic",
+          "code": "BKLA-AA78"
+        },
+        {
+          "name": "Auto Acceleration",
+          "code": "ACRA-AA66"
+        },
+        {
+          "name": "Auto Drive in Curves",
+          "code": "A5ZA-AA36"
+        },
+        {
+          "name": "Best brakes $100 (Ignore onscreen price)",
+          "code": "AFMA-CADY"
+        },
+        {
+          "name": "Best engine $100 (Ignore onscreen price)",
+          "code": "ABMA-CAC0\nAFMA-CAC2"
+        },
+        {
+          "name": "Best frame $100 (Ignore onscreen price)",
+          "code": "ABMA-CAB0\nAFMA-CAB2"
+        },
+        {
+          "name": "Best muffler $100 (Ignore onscreen price)",
+          "code": "AFMA-CAET"
+        },
+        {
+          "name": "Best oil $100 (Ignore onscreen price)",
+          "code": "AFMA-CAFT"
+        },
+        {
+          "name": "Best tires $100 (Ignore onscreen price)",
+          "code": "AFMA-CAGY"
+        },
+        {
+          "name": "Drop rank with 1 defeat",
+          "code": "AFMT-AAAY"
+        },
+        {
+          "name": "Drop rank with 2 defeats",
+          "code": "AKMT-AAAY"
+        },
+        {
+          "name": "Drop rank with 3 defeats",
+          "code": "APMT-AAAY"
+        },
+        {
+          "name": "Drop rank with 7 defeats",
+          "code": "A7MT-AAAY"
+        },
+        {
+          "name": "Drop rank with 9 defeats",
+          "code": "BFMT-AAAY"
+        },
+        {
+          "name": "Extended Play Adds 25 Seconds",
+          "code": "HXXA-BECR\nE1XA-AACT"
+        },
+        {
+          "name": "Extended Play Adds 30 Seconds",
+          "code": "HXXA-BECR\nGDXA-AACT"
+        },
+        {
+          "name": "Extended Play Adds 40 Seconds",
+          "code": "HXXA-BECR\nJDXA-AACT"
+        },
+        {
+          "name": "Extended Play Adds 50 Seconds",
+          "code": "HXXA-BECR\nLDXA-AACT"
+        },
+        {
+          "name": "Extended Play Adds 75 Seconds",
+          "code": "HXXA-BECR\nR1XA-AACT"
+        },
+        {
+          "name": "Extended Play Adds 99 Seconds",
+          "code": "RHXA-A6W8"
+        },
+        {
+          "name": "Freeze clock (no time limit)",
+          "code": "DLMA-AA9E"
+        },
+        {
+          "name": "Freeze Lap Time",
+          "code": "ALMA-AA6Y"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "ALMA-AA96"
+        },
+        {
+          "name": "Instantly accelerate to 280 km",
+          "code": "9WRT-BGRC"
+        },
+        {
+          "name": "Instantly accelerate to 390 km",
+          "code": "9WRT-BGRC\nLLRT-ACGE"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AXDT-AA76"
+        },
+        {
+          "name": "Nitro Accelerates Up to 390 KM/H",
+          "code": "LCRT-ACFY"
+        },
+        {
+          "name": "Start Course With 25 Seconds",
+          "code": "1X4T-BACC\nE14T-AACE"
+        },
+        {
+          "name": "Start Course With 30 Seconds",
+          "code": "1X4T-BACC\nGD4T-AACE"
+        },
+        {
+          "name": "Start Course With 40 Seconds",
+          "code": "1X4T-BACC\nJD4T-AACE"
+        },
+        {
+          "name": "Start Course With 50 Seconds",
+          "code": "1X4T-BACC\nLD4T-AACE"
+        },
+        {
+          "name": "Start Course With 75 Seconds",
+          "code": "1X4T-BACC\nR14T-AACE"
+        },
+        {
+          "name": "Start Course With 99 Seconds",
+          "code": "1X4T-BACC\nXH4T-AACE"
+        },
+        {
+          "name": "Start With A Lot Of Money",
+          "code": "9V4T-BCD6\nXF4T-BXD8\nHB4T-BPNA"
+        },
+        {
+          "name": "Your Bike Parts Doesn't Wear Out After Races",
+          "code": "RFST-A6WT"
+        },
+        {
+          "name": "Your Frame and Muffler Never Damages",
+          "code": "CXLA-AA96"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time",
+          "code": "FF0554:0402"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Infinite $",
+          "code": "AVVT-AA56"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Never Crash Bike (Enable after start of race) - Both Modes",
+          "code": "FF0657:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "00004011-01"
+      ],
+      "game_genie": [
+        {
+          "name": "Accelerate twice as fast",
+          "code": "TGRA-BF0C"
+        },
+        {
+          "name": "Accelerate twice as fast, and increases your top speed to 323 km",
+          "code": "TGRA-BF0C\nLLRT-ACH2"
+        },
+        {
+          "name": "Acelerate Up To 323 KM/H",
+          "code": "DCRT-AA98"
+        },
+        {
+          "name": "Auto Acceleration",
+          "code": "ACRA-AA8T"
+        },
+        {
+          "name": "Auto Drive in Curves",
+          "code": "A5ZA-AA52"
+        },
+        {
+          "name": "Freeze clock (no time limit)",
+          "code": "DLMT-AA2T"
+        },
+        {
+          "name": "Freeze Lap Time",
+          "code": "ALMA-AA8A"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "ALMT-AA3J"
+        },
+        {
+          "name": "Instantly accelerate to 280 km",
+          "code": "9WRT-BGS0"
+        },
+        {
+          "name": "Instantly accelerate to 390 km",
+          "code": "9WRT-BGS0\nLLRT-ACH2"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AXDT-AA92"
+        },
+        {
+          "name": "Nitro Accelerates Up to 390 KM/H",
+          "code": "LCRT-ACHJ"
+        },
+        {
+          "name": "Password Screen Replaced With Options Screen",
+          "code": "GB4T-AABN"
+        },
+        {
+          "name": "Your Frame and Muffler Never Damages",
+          "code": "CXLT-AA32"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time",
+          "code": "FF0555:0032"
+        }
+      ]
+    }
+  ]
+}

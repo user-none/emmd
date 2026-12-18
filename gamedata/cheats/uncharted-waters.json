@@ -1,0 +1,37 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-76026-10"
+      ],
+      "game_genie": [
+        {
+          "name": "Buying Items Increases Your Money",
+          "code": "1HVT-HDVA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Bonus Points",
+          "code": "FFEDC3:003F"
+        },
+        {
+          "name": "Infinite Gold",
+          "code": "FF1782:00FF"
+        },
+        {
+          "name": "Infinite Gold",
+          "code": "FF1783:00FF"
+        },
+        {
+          "name": "Max/Infinite Gold",
+          "code": "FF1782:00FF\nFF1782:00FF"
+        },
+        {
+          "name": "Max/Infinite Gold",
+          "code": "FF1782:00FF\nFF1783:00FF"
+        }
+      ]
+    }
+  ]
+}

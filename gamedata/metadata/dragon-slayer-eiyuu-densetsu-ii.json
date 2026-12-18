@@ -1,0 +1,115 @@
+{
+  "title": "Dragon Slayer: Eiyuu Densetsu II",
+  "category": "Games",
+  "developer": "Sega Falcom",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.4666
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-554400",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ドラゴンスレイヤー英雄伝説II"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5544"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-01-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "46924dc3",
+          "md5": "4c1a1583bd29071300fd1488aa7d0cc1",
+          "sha1": "79b6201301acb5d9e9c56dcf65a9bcf9d9a931ab",
+          "sha256": "4161976a4e13246130a345d0649d89b86bf6d0f47221ef712c9477b6511a3898",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dragon Slayer - Eiyuu Densetsu II (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "英雄の心は、父から子へ。\n\nイセルハーサの世界に忍び寄る黒き災い…。英雄の心を受け継ぎし者たちの冒険の旅が始まる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The heart of a hero passes from father to son.\n\nA dark calamity creeps over the world of Iselhasa... The adventure of those who inherit the heart of a hero begins."
+        }
+      ]
+    }
+  ]
+}

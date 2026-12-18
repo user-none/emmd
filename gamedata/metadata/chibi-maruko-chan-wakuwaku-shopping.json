@@ -1,0 +1,109 @@
+{
+  "title": "Chibi Maruko-chan: Wakuwaku Shopping",
+  "category": "Games",
+  "developer": "Namco",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.0071
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14123-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ちびまる子ちゃん わくわくショッピング"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14123"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Namco"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-01-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "91a144b8",
+          "md5": "cc87eb04b44b13c5f37899835ba2eebb",
+          "sha1": "39d4da607d020bd20063c34b0a617a5e6cb7c5aa",
+          "sha256": "5816634b7d87f908992ad329b7950ba6359f84d6f492356f2c7366119cdcf3bf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Chibi Maruko-chan - Wakuwaku Shopping (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "わくわく気分の買物競争。ゴージャス旅行にまる子もニコニコ。\n\nまるちゃん、たまちゃん、花輪君、そして丸尾君の仲良し４人組がくりひろげる買物競争は、清水市から南の島にまでエスカレート！４人同時プレイもできてしまうドタバタ珍道中には、楽しいイベントもいっぱいあるぞ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "An exciting shopping race. Maruko is all smiles about a gorgeous trip.\n\nThe shopping race played out by the four good friends Maru-chan, Tama-chan, Hanawa-kun and Maruo-kun escalates from Shimizu City all the way to the southern islands! The madcap journey, which up to 4 players can even play simultaneously, is packed with fun events too!!"
+        }
+      ]
+    }
+  ]
+}

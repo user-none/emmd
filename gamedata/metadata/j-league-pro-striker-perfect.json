@@ -1,0 +1,92 @@
+{
+  "title": "J. League Pro Striker Perfect",
+  "category": "Games",
+  "developer": "Sega CS1",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "peripherals": [
+    "Team Player"
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.4841
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00005532-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "Jリーグ プロストライカー 完全版"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5532"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-12-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0abed379",
+          "md5": "a7046120d2a4b40949994c71177aec3c",
+          "sha1": "7cfd8c9119d0565ee9a7708dc46bb34dd3258e37",
+          "sha256": "5fb510677f33aeddca198e476f434ac50aba56e86562126e1aeef0642f662eb4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "J. League Pro Striker Perfect (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "HEAT!\n『プロストライカー 完全版』が熱く今ここにキックオフ!\n\nSPARK!!\n再び炸裂するプロストライカーたちの華麗で多彩なアクション!!\n\nEXCITING!!!\nJリーグ全10チームの選手160人が実名&NEWデータで登場!!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Heat!\n\"Pro Striker Perfect\" kicks off here and now, red hot!\n\nSpark!!\nThe dazzling and varied action of pro strikers, exploding once again!!\n\nExciting!!!\n160 players from all 10 J. League teams appear with real names and new data!!!"
+        }
+      ]
+    }
+  ]
+}

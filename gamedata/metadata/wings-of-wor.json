@@ -1,0 +1,257 @@
+{
+  "title": "Wings of Wor",
+  "category": "Games",
+  "developer": "NCS",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.4288
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-25076-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "25076"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "DreamWorks"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "210a2fcd",
+          "md5": "911ef3d3909b19609f76f0d70a017d85",
+          "sha1": "91caad60355f6bd71949118bd30ea16d0f4c066e",
+          "sha256": "12962a34ddb87886f715903df711c5838984f6a109c2d54ec1d63a92c6df8c2a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wings of Wor (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Welcome to Iccus, the most dangerous planet known to man. Iccus' evil is legendary, as will be the warrior who defeats it. You are Wor, a winged battle master with the power to hurl bolts of energy and control the magical forces of nature. Ahead of you is the greatest challenge ever: defeat the evil mutants of Iccus.\n\nFrom the underground caverns to the belly of the beast... and beyond... you must battle against some of the most grotesque, dangerous creatures ever. All will try to pluck the feathers from your back and crush the breath from your lungs.\n\nIt's six rounds of hot action that will put you on wings, soaring into the face of the enemy. So grab your control pad and get ready for the flight of your life!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1030-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Gynoug"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1030"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "03405102",
+          "md5": "fa0609181242f4b5fd59598273f138ec",
+          "sha1": "fada42bed3a97e1d1b0c6128ddb1f202a50cb1b0",
+          "sha256": "679bc262341a3b95a63adc419fd94fcdc4379484af6fa50aab854ac4ae5d6012",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gynoug (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "You are Wor, a winged battle master with the power to hurl bolts of energy and control the magical forces of nature. Your planet has been taken over by some of the most hideous creatures ever known. Crush these dangerous creatures and free the planet!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-25093-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ジノーグ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Gynoug"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-25093"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Masaya"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-01-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1b69241f",
+          "md5": "fa49fa5c1eec5bfae59fb87f310c0852",
+          "sha1": "9b99b109f5f1f221f08672a7c4752a94067b62b0",
+          "sha256": "7e8481337814d74c954f07f6963b8c0a320ffa234f3f8e6d5e6c0902b5751657",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gynoug (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "闇の中に「恐怖」が輝く。\n\nジノーグ…それは、終焉の危機を迎えた翼族の、存亡をかけた戦いである。\n\n- よけて撃つ！　シューティングの王道ここにあり!!\n- ゲームの頂点を極めた美しくも妖しいグラフィックス\n- メガドライブの能力を最大限発揮した特徴の数々\n- 疑似回転や多重スクロールで演出した6つのラウンドの中を、8種類の特殊攻撃魔法を駆使して進むシューティングゲーム。\n- 16ビットの限界とも言うべき画面を覆う驚異の弾数\n\n11体の超ド級デカキャラ達の進撃を突破することができるか？"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "In the darkness, \"terror\" shines.\n\nGynoug... it is the battle for survival of the winged race, now facing the crisis of its end.\n\n- Dodge and shoot! The royal road of shooting games is here!!\n- Beautiful yet eerie graphics that reach the pinnacle of gaming\n- A host of features that draw the maximum out of the Mega Drive\n- A shooting game in which you advance through 6 rounds staged with pseudo-rotation and multi-layer scrolling, wielding 8 types of special attack magic.\n- An astonishing number of bullets covering the screen, at what could be called the limit of 16-bit\n\nCan you break through the advance of 11 super-class giant characters?"
+        }
+      ]
+    }
+  ]
+}

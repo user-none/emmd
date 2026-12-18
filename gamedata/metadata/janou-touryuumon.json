@@ -1,0 +1,112 @@
+{
+  "title": "Janou Touryuumon",
+  "category": "Games",
+  "developer": "Sega Enterprises",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Sega Mouse"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.6274
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4096-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "雀皇登竜門"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4096"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-11-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b5ef97c6",
+          "md5": "7d4a52519b699a85892253b4c873adc9",
+          "sha1": "4f307e0146e944fbbd4537f5cdc5da136204fc9b",
+          "sha256": "3dd827c823402bb1a206c2497efc44510d363fa4d329d1e6c7259230fb61bd55",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Janou Touryuumon (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "- 好評の4人囲みを継承しています。画面表示にも気を配り、一層実際の麻雀に近づきました。\n- 唯一の、日本プロ麻雀連盟公認です。錚々たるメンバーの打ち筋を観戦することができます。\n- 個人データは5人まで登録することができ、随時表示することが可能です。\n- あなたの雀力をいろいろな方面から診断します。雀力アップに役立ててください。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "- It carries on the popular four-player table. Care has also been taken with the screen display, bringing it even closer to real mahjong.\n- The only game officially approved by the Japan Professional Mahjong League. You can watch how its distinguished members play.\n- Personal data can be registered for up to five people and displayed at any time.\n- Your mahjong ability is diagnosed from many angles. Use it to improve your play."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-97136-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Cpu Never Scores",
+          "code": "9VVA-BGBT\nABVA-AABW\n97VA-AABY\nFPVA-BNB0"
+        },
+        {
+          "name": "Infinite Turbo",
+          "code": "AM4T-CA94"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1P Game Infinite Time to Enter Codes at Tonight's Matchup Screen",
+          "code": "FF4CB5:00FF"
+        },
+        {
+          "name": "2P Game Infinite Time to Enter Codes at Tonight's Matchup Screen",
+          "code": "FF4DBD:00FF"
+        },
+        {
+          "name": "3P Game Infinite Time to Enter Codes at Tonight's Matchup Screen",
+          "code": "FF4EC5:00FF"
+        },
+        {
+          "name": "4P Game Infinite Time to Enter Codes at Tonight's Matchup Screen",
+          "code": "FF4FCD:00FF"
+        },
+        {
+          "name": "Create Player - Choose more than 2 Privileges",
+          "code": "FF2A05:0005"
+        },
+        {
+          "name": "Create Player - Have Super Rebound Privilege",
+          "code": "FF2A01:00FF"
+        },
+        {
+          "name": "Create Player - Infinite Attribute Points",
+          "code": "FF29F5:0050"
+        },
+        {
+          "name": "Create Player - Max Block",
+          "code": "FF29EF:000A"
+        },
+        {
+          "name": "Create Player - Max Dunks",
+          "code": "FF29ED:000A"
+        },
+        {
+          "name": "Create Player - Max Power",
+          "code": "FF29EB:000A"
+        },
+        {
+          "name": "Enable ABA Ball Powerup",
+          "code": "FF119B:0001"
+        },
+        {
+          "name": "Enable Hawaii Court Powerup",
+          "code": "FF297D:00FF\nFF297F:00FF"
+        },
+        {
+          "name": "Enable No CPU Assistance Powerup",
+          "code": "FF1199:0001"
+        },
+        {
+          "name": "Enable Rooftop Court Powerup",
+          "code": "FF297D:00FF"
+        },
+        {
+          "name": "Fast Pass Powerup Modifier",
+          "code": "FF11B9:0001"
+        },
+        {
+          "name": "Goaltending Powerup Modifier",
+          "code": "FF11A7:0001"
+        },
+        {
+          "name": "Hyper Speed Powerup Modifier",
+          "code": "FF11B1:0001"
+        },
+        {
+          "name": "Infinite Shot Clock",
+          "code": "FF15F9:0004\nFF15FB:0002"
+        },
+        {
+          "name": "Infinite Turbo Powerup Modifier",
+          "code": "FF11B5:0001"
+        },
+        {
+          "name": "Max Block Powerup Modifier",
+          "code": "FF11A9:0001"
+        },
+        {
+          "name": "Max Power Powerup Modifier",
+          "code": "FF11AD:0001"
+        },
+        {
+          "name": "Max Speed Powerup Modifier",
+          "code": "FF11AF:0001"
+        },
+        {
+          "name": "Max Steal Powerup Modifier",
+          "code": "FF11AB:0001"
+        },
+        {
+          "name": "No Drift Powerup Modifier",
+          "code": "FF1197:0001"
+        },
+        {
+          "name": "No Pushing Powerup Modifier",
+          "code": "FF11B7:0001"
+        },
+        {
+          "name": "No Tag Arrow Powerup Modifier",
+          "code": "FF1195:0001"
+        },
+        {
+          "name": "P1 Infinite Turbo",
+          "code": "FF107D:003C"
+        },
+        {
+          "name": "P2 Infinite Turbo",
+          "code": "FF10A3:003C"
+        },
+        {
+          "name": "P3 Infinite Turbo",
+          "code": "FF10C9:003C"
+        },
+        {
+          "name": "P4 Infinite Turbo",
+          "code": "FF10EF:003C"
+        },
+        {
+          "name": "Stealth Turbo Powerup Modifier",
+          "code": "FF11B3:0001"
+        },
+        {
+          "name": "Tournament Mode Powerup Modifier",
+          "code": "FF11A1:0001"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-97136-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Turbo",
+          "code": "AM5A-CA2A"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "title": "Advanced Busterhawk Gley Lancer",
+  "category": "Games",
+  "developer": "NCS",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.4341
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-25123-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "グレイランサー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-25123"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Masaya"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-07-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "42cf9b5b",
+          "md5": "8bd4a97783cda077c342173df0a9b51e",
+          "sha1": "529d88f96eb7082bfbc00be3f42a1b2e365c34b7",
+          "sha256": "fe508fd09187af3296d840ac5af66f3df68ddf4beb098c7a34037c0c818204c5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Advanced Busterhawk Gley Lancer (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ルーシア、追撃!!\n\n宇宙暦2025年、地球規模の危機が訪れた。地球連邦が総力を挙げて迎え撃つそのなかに、父を救うべく最新鋭戦闘機グレイランサーに乗り込んだルーシアの姿があった!!\n\n- 全11面の熾烈な戦いを突破するのは……\n- シナリオカットモードを使えばノンストップシューティング！\n- 合計49種類もの組み合わせのシステムをキミは駆使できるか！\n- ただ撃ちまくるのがシューティングじゃない！　ガンナーで戦術性ある知的なゲーム展開を！\n- SF世界そのままを彷彿とさせる艶やかなグラフィック！\n- 脳裏から離れない軽快なサウンドとサンプリング音声で臨場感&緊張感の相乗アップ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Lucia, in Pursuit!!\n\nSpace Era 2025. A crisis on a global scale has come. Among the forces the Earth Federation threw everything into to meet it was Lucia, who boarded the cutting-edge fighter Gley Lancer to save her father!!\n\n- Breaking through 11 stages of fierce battle is...\n- Use Scenario Cut Mode for non-stop shooting!\n- Can you master a system with a total of 49 combinations!\n- Shooting isn't just firing away! Use the Gunners for an intelligent game with tactical depth!\n- Lustrous graphics that bring to mind a true science fiction world!\n- Catchy sound you can't get out of your head and sampled voices raise both the realism and the tension!"
+        }
+      ]
+    },
+    {
+      "label": "Columbus Circle",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-25123-00",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "79ce299f",
+          "md5": "d32d0f772ba8d8b51dd78fd1aa37ef9b",
+          "sha1": "04c2103d1c66f876e99aa2150af9263fb7dd7fbe",
+          "sha256": "5d87da3283f5345a9a819985132bd988e745c6bc1e23037602cda606540c1994",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Advanced Busterhawk Gley Lancer (Japan) (Columbus Circle)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retro-Bit",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-25123-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ef39fb40",
+          "md5": "179aca1ab8345880627edcdb4980ccfe",
+          "sha1": "311cce17f223626a2c56915dc6742d7acdc4d16a",
+          "sha256": "51a7d753570423f1668beb5374796a7065939f2e3cab02b5b742661535c1c645",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Advanced Busterhawk Gley Lancer (World) (En,Ja) (Retro-Bit)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

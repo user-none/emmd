@@ -1,0 +1,112 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Allows the game to run on Gens emulator",
+          "code": "RZBT-A6W2"
+        },
+        {
+          "name": "Always start on fourth down",
+          "code": "AWKT-AAB6\nAWET-CACA"
+        },
+        {
+          "name": "Always start on second down",
+          "code": "ALKT-AAB6\nALET-CACA"
+        },
+        {
+          "name": "Always start on third down",
+          "code": "ARKT-AAB6\nARET-CACA"
+        },
+        {
+          "name": "Infinite play clock time",
+          "code": "RYZA-A6YT"
+        },
+        {
+          "name": "Infinite timeouts",
+          "code": "ABHT-AAE4"
+        },
+        {
+          "name": "Its always 1st down",
+          "code": "ACEA-CAF6"
+        },
+        {
+          "name": "Safeties are worth worth 0 points",
+          "code": "PWAA-DA02"
+        },
+        {
+          "name": "Safeties are worth worth 1 point",
+          "code": "PWAA-DE02"
+        },
+        {
+          "name": "Safeties are worth worth 3 points",
+          "code": "PWAA-DN02"
+        },
+        {
+          "name": "Safeties are worth worth 4 points",
+          "code": "PWAA-DT02"
+        },
+        {
+          "name": "Safeties are worth worth 5 points",
+          "code": "PWAA-DY02"
+        },
+        {
+          "name": "Safeties are worth worth 6 points",
+          "code": "PWAA-D202"
+        },
+        {
+          "name": "Safeties are worth worth 7 points",
+          "code": "PWAA-D602"
+        },
+        {
+          "name": "Start with 1 timeout",
+          "code": "AEVT-AABC"
+        },
+        {
+          "name": "Start with 2 timeouts",
+          "code": "AJVT-AABC"
+        },
+        {
+          "name": "Start with 5 timeouts",
+          "code": "AYVT-AABC"
+        },
+        {
+          "name": "Start with 7 timeouts",
+          "code": "A6VT-AABC"
+        },
+        {
+          "name": "Start with 9 timeouts",
+          "code": "BEVT-AABC"
+        },
+        {
+          "name": "Touchdowns are worth 0 points",
+          "code": "PWAA-DAT0"
+        },
+        {
+          "name": "Touchdowns are worth 1 point",
+          "code": "PWAA-DET0"
+        },
+        {
+          "name": "Touchdowns are worth 2 points",
+          "code": "PWAA-DJT0"
+        },
+        {
+          "name": "Touchdowns are worth 3 points",
+          "code": "PWAA-DNT0"
+        },
+        {
+          "name": "Touchdowns are worth 4 points",
+          "code": "PWAA-DTT0"
+        },
+        {
+          "name": "Touchdowns are worth 5 points",
+          "code": "PWAA-DYT0"
+        },
+        {
+          "name": "Touchdowns are worth 7 points",
+          "code": "PWAA-D6T0"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enable Counter",
+          "code": "AKLT-AA5C"
+        },
+        {
+          "name": "Enable Inverts The Color",
+          "code": "RFXT-A6ZA"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AVKT-AA4E"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "AVKT-AA7R"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "BKJT-AA64"
+        },
+        {
+          "name": "Invincibility (You also kill enemies on contact)",
+          "code": "RY4T-A6W6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FF0015:0009"
+        }
+      ]
+    }
+  ]
+}

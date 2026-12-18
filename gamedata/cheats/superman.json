@@ -1,0 +1,316 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-15036-00"
+      ],
+      "code": "AJBT-AAC8"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-15036-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Can't jump when running",
+          "code": "FVGA-AAC2"
+        },
+        {
+          "name": "Can't move when running",
+          "code": "AVGA-AACL"
+        },
+        {
+          "name": "Die and go to the next level",
+          "code": "AN3A-AAW6\nAN3A-AAET"
+        },
+        {
+          "name": "Enemies and bosses are untouchable",
+          "code": "DBJA-AALY"
+        },
+        {
+          "name": "Fast music",
+          "code": "7WSA-AAS6"
+        },
+        {
+          "name": "Freeze Time Continue - Superman (USA) (Beta)",
+          "code": "R1BT-A6W6"
+        },
+        {
+          "name": "Heat Always On Maximum - Superman (USA) (Beta)",
+          "code": "AK6A-AA9L\nAV6T-AA2J\nAK4T-AA98"
+        },
+        {
+          "name": "Infinite continue credits",
+          "code": "BDFA-AA2R"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "RZPA-A6W8"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AFPA-AA5A"
+        },
+        {
+          "name": "Infinite heat vision energy after charge-up",
+          "code": "AV7A-AA9E\nAB7T-AAAE\nRF5T-A61N"
+        },
+        {
+          "name": "Infinite hyperspin energy after charge-up",
+          "code": "ACCA-AAAW"
+        },
+        {
+          "name": "Infinite power",
+          "code": "BVPA-AA48"
+        },
+        {
+          "name": "Infinite Power - Superman (USA) (Beta)",
+          "code": "RZNT-A6T6"
+        },
+        {
+          "name": "Infinite sonic punch energy after charge-up",
+          "code": "AWBA-AA4C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "DKPA-AR30"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection) - Superman (USA) (Beta)",
+          "code": "RZNA-A610"
+        },
+        {
+          "name": "Jump 1-1/2x high as normal on regular jumps",
+          "code": "ABCA-BS5Y"
+        },
+        {
+          "name": "Jump 1/2x high as normal on regular jumps",
+          "code": "ABCA-B55Y"
+        },
+        {
+          "name": "Jump 2x high as normal on regular jumps",
+          "code": "ABCA-BK5Y"
+        },
+        {
+          "name": "Jump 3/4x high as normal on regular jumps",
+          "code": "ABCA-B15Y"
+        },
+        {
+          "name": "Jump 3x high as normal on regular jumps",
+          "code": "ABCA-A75Y"
+        },
+        {
+          "name": "Jump instead of running",
+          "code": "CVGA-AAC2"
+        },
+        {
+          "name": "One hit kills for enemies and bosses",
+          "code": "DBJA-AALN"
+        },
+        {
+          "name": "Play without heat vision energy recharge",
+          "code": "AB5T-AAFJ"
+        },
+        {
+          "name": "Punch Always On Maximum - Superman (USA) (Beta)",
+          "code": "AK9T-AA4C"
+        },
+        {
+          "name": "Regain heat vision energy 1 1/2x as fast as normal",
+          "code": "DP5T-AAFJ"
+        },
+        {
+          "name": "Regain heat vision energy 1/2x as fast as normal",
+          "code": "BF5T-AAFJ"
+        },
+        {
+          "name": "Regain heat vision energy 1/4x as fast as normal",
+          "code": "AZ5T-AAFJ"
+        },
+        {
+          "name": "Regain heat vision energy 10x as fast as normal",
+          "code": "0V5T-AAFJ"
+        },
+        {
+          "name": "Regain heat vision energy 2x as fast as normal",
+          "code": "EV5T-AAFJ"
+        },
+        {
+          "name": "Regain heat vision energy 3/4x as fast as normal",
+          "code": "B35T-AAFJ"
+        },
+        {
+          "name": "Regain heat vision energy 3x as fast as normal",
+          "code": "G35T-AAFJ"
+        },
+        {
+          "name": "Regain heat vision energy 5x as fast as normal",
+          "code": "MK5T-AAFJ"
+        },
+        {
+          "name": "Regain sonic punch & hyperspin energy 1-1/2x as fast as normal",
+          "code": "B29A-AACY"
+        },
+        {
+          "name": "Regain sonic punch & hyperspin energy 1/2x as fast as normal",
+          "code": "AY9A-AACY"
+        },
+        {
+          "name": "Regain sonic punch & hyperspin energy 1/4x as fast as normal",
+          "code": "AJ9A-AACY"
+        },
+        {
+          "name": "Regain sonic punch & hyperspin energy 2x as fast as normal",
+          "code": "CJ9A-AACY"
+        },
+        {
+          "name": "Regain sonic punch & hyperspin energy 3/4x as fast as normal",
+          "code": "A69A-AACY"
+        },
+        {
+          "name": "Regain sonic punch & hyperspin energy 3x as fast as normal",
+          "code": "DN9A-AACY"
+        },
+        {
+          "name": "Regain sonic punch & hyperspin energy 5x as fast as normal",
+          "code": "FY9A-AACY"
+        },
+        {
+          "name": "Regain sonic punch and hyperspin energy 10x as fast as normal",
+          "code": "MJ9A-AACY"
+        },
+        {
+          "name": "Run on air",
+          "code": "AVGA-AACC"
+        },
+        {
+          "name": "Spin Always On Maximum - Superman (USA) (Beta)",
+          "code": "AWAT-AA2A"
+        },
+        {
+          "name": "Start in middle of Stage 1",
+          "code": "AE2A-AAB4"
+        },
+        {
+          "name": "Start in middle of Stage 2",
+          "code": "AN2A-AAB4"
+        },
+        {
+          "name": "Start in middle of Stage 3",
+          "code": "AY2A-AAB4"
+        },
+        {
+          "name": "Start in middle of Stage 5",
+          "code": "BJ2A-AAB4"
+        },
+        {
+          "name": "Start on Stage 2",
+          "code": "AJ2A-AAB4"
+        },
+        {
+          "name": "Start on Stage 3",
+          "code": "AT2A-AAB4"
+        },
+        {
+          "name": "Start on Stage 4",
+          "code": "A22A-AAB4"
+        },
+        {
+          "name": "Start on Stage 5",
+          "code": "A62A-AAB4"
+        },
+        {
+          "name": "Start with 1 continue credit",
+          "code": "AJ2A-AACC"
+        },
+        {
+          "name": "Start with 15 continue credits",
+          "code": "B62A-AACC"
+        },
+        {
+          "name": "Start with 19 continue credits",
+          "code": "CT2A-AACC"
+        },
+        {
+          "name": "Start with 4 continue credits",
+          "code": "AY2A-AACC"
+        },
+        {
+          "name": "Start with 6 continue credits",
+          "code": "A62A-AACC"
+        },
+        {
+          "name": "Start with 9 continue credits",
+          "code": "BJ2A-AACC"
+        },
+        {
+          "name": "Start without sonic punch",
+          "code": "AA9A-AACY\nABWT-AAA0"
+        },
+        {
+          "name": "Superman can always run",
+          "code": "AKBA-AA3R"
+        },
+        {
+          "name": "Superman can fly only on stage 1",
+          "code": "AJSA-AARC"
+        },
+        {
+          "name": "Superman can't run",
+          "code": "AKBA-AACN"
+        },
+        {
+          "name": "Untouchable",
+          "code": "AFPA-AAWJ"
+        },
+        {
+          "name": "Untouchable",
+          "code": "BVPA-AA4L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have Punch Ability",
+          "code": "FF97D0:0018"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FF97CF:0019"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-70126-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "R1GT-A6VA"
+        },
+        {
+          "name": "Het Always On Maximum",
+          "code": "AK7T-AA34\nAV7T-AA42\nAK6A-AA4E"
+        },
+        {
+          "name": "Infinite Power",
+          "code": "RZPA-A6W6"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZPA-A6VY"
+        },
+        {
+          "name": "Punch Always On Maximum",
+          "code": "AWBA-AA62"
+        },
+        {
+          "name": "Spin Always On Maximum",
+          "code": "AWCA-AA5G"
+        }
+      ]
+    }
+  ]
+}

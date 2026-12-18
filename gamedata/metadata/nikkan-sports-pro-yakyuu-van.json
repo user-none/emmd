@@ -1,0 +1,68 @@
+{
+  "title": "Nikkan Sports Pro Yakyuu VAN",
+  "category": "Games",
+  "developer": "Sega CS",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Mega Modem"
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4522-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "日刊スポーツプロ野球ＶＡＮ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4522"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-04-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "c3655a59",
+          "md5": "6e983590637a029647c2ac643badbc47",
+          "sha1": "d29f7e70feae3b4f1b423026b7a124514ee48dcf",
+          "sha256": "8adca52c3ac07e8e4c48c768b8dc77acccc2814d3f5f0fe68d92c0c33b7666db",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Nikkan Sports Pro Yakyuu VAN (Japan)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "overview": "Nikkan Sports Pro Yakyuu VAN is a professional baseball information cartridge that connects to a subscription VAN network through the Mega Modem. It shows baseball game action as it happens and can save games to watch later."
+}

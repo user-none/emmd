@@ -1,0 +1,41 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Have 9999 Kills P1",
+          "code": "FF8072:0099\nFF8072:0099"
+        },
+        {
+          "name": "Have 9999 Kills P1",
+          "code": "FF8072:0099\nFF8073:0099"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FF806D:0031"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF8077:0009"
+        },
+        {
+          "name": "Infinite Time To Respawn After Dying",
+          "code": "FF8049:0009"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Infinite Health",
+          "code": "EBKV-2R3R"
+        },
+        {
+          "name": "Infinite Health (Alt)",
+          "code": "AKKV-2A38"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,257 @@
+{
+  "title": "Alien Soldier",
+  "category": "Games",
+  "developer": "Treasure",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.702
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-01186-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1186-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-05-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "0496e06c",
+          "md5": "32aeea27591d0cb88dc571baa738804e",
+          "sha1": "fa141778bd6540775194d77318f27d2a934e1ac1",
+          "sha256": "afd4642f78ee1ae3004d630b1228e54a6e51e5dc7a991e1c192d91a41f366f71",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alien Soldier (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "In the year 2015 the planet Sierra is in the grips of Xi-Tiger's Scarlet terrorists. All hope now lies with Epsilon-Eagle, a fearsome warrior with a lethal arsenal. Armed with all the hardware you can carry, blast, shoot and burn through level after level of incredible cyber-action before confronting the mighty Xi-Tiger."
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "id": "MK-01186-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9b1a1d7f",
+          "md5": "54d06fe70c75bf6828a503bb8ce806b0",
+          "sha1": "a7c6e7d6b3df26a3ca381a170ad06efab0043c97",
+          "sha256": "8637b08e68003de126324be3153e30ecfc09c9fac4908d57eb989dd205e2a6b4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alien Soldier (USA) (Virtual Console)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Switch Online",
+      "content": "final",
+      "distribution": "channel",
+      "id": "MK-01186-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "560cf8bb",
+          "md5": "64e55a0d84d37a1c4b40cefa6033868b",
+          "sha1": "e2c60bab384acdba99cdd10bcedbfa1210eefa87",
+          "sha256": "9b72449d9815ab1638936c440a953d1139678c2de991b001418bad2c2345b314",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alien Soldier (USA, Europe) (Switch Online)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-004130-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エイリアンソルジャー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4130"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-02-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "90fa1539",
+          "md5": "fd04c4616bb559e646937effdd343a09",
+          "sha1": "8f6eb584ed9487b8504fbc21d86783f58e6c9cd6",
+          "sha256": "5613637d267cf8d0bf3ff1e396d7929526cd5221cb8af06349528c8bedced1a0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alien Soldier (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "復讐の焔を燃やし今、0移動が爆発する!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Burning with the flames of vengeance, now, Zero Teleport explodes!"
+        }
+      ]
+    }
+  ]
+}

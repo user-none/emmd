@@ -1,0 +1,170 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-1551-00"
+      ],
+      "code": "JXBA-JA3G"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1551-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Charge Power Meter Mega Always On Maximum",
+          "code": "A30T-LA4A"
+        },
+        {
+          "name": "Enable grid mode [can scroll around the map]",
+          "code": "AK3B-GAHT"
+        },
+        {
+          "name": "Enabled Play Stage, Demo Play, Test Mode",
+          "code": "ABBB-GA6E"
+        },
+        {
+          "name": "Heal almost instantly",
+          "code": "AFRB-CAB2"
+        },
+        {
+          "name": "Heal at 2x the normal speed",
+          "code": "TBRB-CCB4"
+        },
+        {
+          "name": "Heal at 4x the normal speed",
+          "code": "ABRB-CGB4"
+        },
+        {
+          "name": "Heal very quickly",
+          "code": "ABRB-DAB4"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "ADDT-JACE"
+        },
+        {
+          "name": "Infinite missiles",
+          "code": "SF3T-MEYJ"
+        },
+        {
+          "name": "Less gravity (Normal mode).",
+          "code": "ABDA-TJAL"
+        },
+        {
+          "name": "Mega-shot recharges immediately",
+          "code": "2B0T-MGLT\nBV0T-LA40"
+        },
+        {
+          "name": "Much less gravity (Easy mode).",
+          "code": "ABCT-TCGG"
+        },
+        {
+          "name": "Much less gravity (Normal mode).",
+          "code": "ABDA-TCAL"
+        },
+        {
+          "name": "No extra fuel loss from flying backward",
+          "code": "B5KT-RA42"
+        },
+        {
+          "name": "No extra fuel loss from flying forward",
+          "code": "B5KA-RA8E"
+        },
+        {
+          "name": "No fuel loss from idling",
+          "code": "DVRB-CA46"
+        },
+        {
+          "name": "Start on level 2",
+          "code": "AK3B-GAHY"
+        },
+        {
+          "name": "Start on level 3",
+          "code": "AP3B-GAHY"
+        },
+        {
+          "name": "Start on level 4",
+          "code": "AV3B-GAHY"
+        },
+        {
+          "name": "Start on level 5",
+          "code": "AZ3B-GAHY"
+        },
+        {
+          "name": "Start on level 6",
+          "code": "A33B-GAHY"
+        },
+        {
+          "name": "Start on level 7",
+          "code": "A73B-GAHY"
+        },
+        {
+          "name": "Start on level 8",
+          "code": "BB3B-GAHY"
+        },
+        {
+          "name": "Start on level 9",
+          "code": "BF3B-GAHY"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "AF3V-GABY"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "AK3V-GABY"
+        },
+        {
+          "name": "Start with 3 lives",
+          "code": "AP3V-GABY"
+        },
+        {
+          "name": "Start with 4 lives",
+          "code": "AV3V-GABY"
+        },
+        {
+          "name": "Start with 6 lives",
+          "code": "A33V-GABY"
+        },
+        {
+          "name": "Start with 7 lives",
+          "code": "A73V-GABY"
+        },
+        {
+          "name": "Start with 8 lives",
+          "code": "BB3V-GABY"
+        },
+        {
+          "name": "View end of game",
+          "code": "A33B-GAHL"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1551-00"
+      ],
+      "crc32": [
+        "dc3c6c45",
+        "e8ced28d"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Fuel",
+          "code": "FF5ED5:0063"
+        },
+        {
+          "name": "Infinite Mega (Weapons Fire)",
+          "code": "FF5EE1:0063"
+        },
+        {
+          "name": "Infinite Ships",
+          "code": "FF0035:0009"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AJTT-0A46"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "RYST-06VJ"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AVLA-LA9C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "CTDT-0N7J"
+        },
+        {
+          "name": "Start With 25 Lives",
+          "code": "DHJT-CAGT"
+        },
+        {
+          "name": "Start With 9 Lives",
+          "code": "BHJT-CAGT"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P1",
+          "code": "FF9257:0088"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF080F:0099"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF0BB3:00FF"
+        }
+      ]
+    }
+  ]
+}

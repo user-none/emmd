@@ -1,0 +1,158 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-13056-00"
+      ],
+      "code": "AABA-AR4Y"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1031-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Continue With 250 Energy",
+          "code": "9LHA-AAF8"
+        },
+        {
+          "name": "Freeze Time When Choosing Characters After The Death",
+          "code": "AJGT-CA96"
+        },
+        {
+          "name": "Infinite Characters After The Death",
+          "code": "A3ZT-AA2G"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AKSA-AA6J"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "RFZT-A6TG"
+        },
+        {
+          "name": "Invincibility",
+          "code": "DVVT-AN62"
+        },
+        {
+          "name": "Start With 250 Energy",
+          "code": "9KVA-AAEN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Changes most weapons on stages",
+          "code": "FF2463:0000"
+        },
+        {
+          "name": "Freeze Time When Choosing Characters After The Death",
+          "code": "FFAAA3:0009"
+        },
+        {
+          "name": "Infinite Characters After The Death",
+          "code": "FF9E89:0003"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF9E83:00FF"
+        },
+        {
+          "name": "Unlimited Energy",
+          "code": "FF9F0B:0064"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13056-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time When Choosing Characters After The Death",
+          "code": "AJFT-CA5A"
+        },
+        {
+          "name": "Freeze Time When Choosing Characters After The Death",
+          "code": "AJGA-CA3L"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "AKGT-AA2N"
+        },
+        {
+          "name": "Infinite Characters After The Death",
+          "code": "A3YT-AA42"
+        },
+        {
+          "name": "Infinite Characters After The Death",
+          "code": "A3YT-AA6T"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AKRT-AA2W"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AKRA-AA82"
+        },
+        {
+          "name": "Invincibility/Untouchable",
+          "code": "RZPT-A6V8"
+        },
+        {
+          "name": "Invulnerability (Walk Thru Enemies)",
+          "code": "DVVA-AA3C"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time When Choosing Characters After The Death",
+          "code": "FFAA9B:0009"
+        },
+        {
+          "name": "Freeze Time When Choosing Characters After The Death",
+          "code": "FFAB4B:0009"
+        },
+        {
+          "name": "Infinite Characters After The Death",
+          "code": "FF9E81:0003"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FF9F0B:009F"
+        },
+        {
+          "name": "P2 Infinite Continues",
+          "code": "FFA0AD:0009"
+        },
+        {
+          "name": "P2 Infinite Health",
+          "code": "FFA13E:03E7"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13056-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Infinite Characters After The Death",
+          "code": "FF9FD5:0003"
+        },
+        {
+          "name": "P1 Infinite Continues",
+          "code": "FF9FD5:0009"
+        },
+        {
+          "name": "P1 Infinite Health",
+          "code": "FFA066:03E7"
+        }
+      ]
+    }
+  ]
+}

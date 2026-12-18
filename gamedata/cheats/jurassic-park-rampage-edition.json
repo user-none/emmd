@@ -1,0 +1,178 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Almost invincible (Switch off if you get stuck)",
+          "code": "A4PA-CA5W"
+        },
+        {
+          "name": "Almost invincible (Switch off if you get stuck)",
+          "code": "AKDT-GA2R"
+        },
+        {
+          "name": "Candy bars fully restore health",
+          "code": "ALRA-CA44"
+        },
+        {
+          "name": "Infinite ammo [all weapons except grenades]",
+          "code": "CWCA-CA9J"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AWPA-CA54"
+        },
+        {
+          "name": "Infinite grenades",
+          "code": "BWFA-CA9Y"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "DB4T-GA8T"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0PA-C6VC"
+        },
+        {
+          "name": "Jump higher (when standing still)",
+          "code": "ADNA-DP7E"
+        },
+        {
+          "name": "Jump much higher (when standing still)",
+          "code": "ADNA-DF7E"
+        },
+        {
+          "name": "Level select",
+          "code": "A1BT-AACN\nAXCA-AA44\nR1BT-A6YW"
+        },
+        {
+          "name": "Moon jump (jump higher, with slower jump and descent)",
+          "code": "GXNA-CAE8"
+        },
+        {
+          "name": "Moon jump (jump much higher, with slower jump and descent)",
+          "code": "EDNA-CAE8"
+        },
+        {
+          "name": "Moon jump (jump ultra high, with slower jump and descent)",
+          "code": "BMNA-CAE8"
+        },
+        {
+          "name": "Pressing Left will instantly finish the level",
+          "code": "4MLA-CA96"
+        },
+        {
+          "name": "Pressing Right will instantly finish the level",
+          "code": "ADLA-CA7L"
+        },
+        {
+          "name": "Start with 1 life less than normal",
+          "code": "AWCT-AAET"
+        },
+        {
+          "name": "Start with 1 life more than normal",
+          "code": "A4CT-AAET"
+        },
+        {
+          "name": "Start with 1/2 health",
+          "code": "TA9T-GAGT"
+        },
+        {
+          "name": "Start with 1/2 health",
+          "code": "TDFA-CABT"
+        },
+        {
+          "name": "Start with 1/4 health",
+          "code": "JA9T-GAGT"
+        },
+        {
+          "name": "Start with 1/4 health",
+          "code": "JDFA-CABT"
+        },
+        {
+          "name": "Start with 2 lives less than normal",
+          "code": "ARCT-AAET"
+        },
+        {
+          "name": "Start with 2 lives more than normal",
+          "code": "A8CT-AAET"
+        },
+        {
+          "name": "Start with 3 lives more than normal",
+          "code": "BCCT-AAET"
+        },
+        {
+          "name": "Start with 3/4 health",
+          "code": "2DFA-CABT"
+        },
+        {
+          "name": "Start with 4 lives more than normal",
+          "code": "BGCT-AAET"
+        },
+        {
+          "name": "When you start the Aviary level with Grant, the Pteranodon (giant bird) is gone and doesn't carry you to the top",
+          "code": "AJKT-GA94"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health (Grant)",
+          "code": "FFC968:00FF"
+        },
+        {
+          "name": "Infinite Lives (Grant & Raptor)",
+          "code": "FFC969:0009"
+        },
+        {
+          "name": "Level Select - Grant Level 1",
+          "code": "FF98B3:00"
+        },
+        {
+          "name": "Level Select - Grant Level 2",
+          "code": "FF98B3:01"
+        },
+        {
+          "name": "Level Select - Grant Level 3",
+          "code": "FF98B3:02"
+        },
+        {
+          "name": "Level Select - Grant Level 4",
+          "code": "FF98B3:03"
+        },
+        {
+          "name": "Level Select - Grant Level 5",
+          "code": "FF98B3:04"
+        },
+        {
+          "name": "Level Select - Grant Level 6",
+          "code": "FF98B3:05"
+        },
+        {
+          "name": "Level Select - Raptor Level 1",
+          "code": "FF98B3:07"
+        },
+        {
+          "name": "Level Select - Raptor Level 2",
+          "code": "FF98B3:08"
+        },
+        {
+          "name": "Level Select - Raptor Level 3",
+          "code": "FF98B3:09"
+        },
+        {
+          "name": "Level Select - Raptor Level 4",
+          "code": "FF98B3:0A"
+        },
+        {
+          "name": "Level Select - Raptor Level 5",
+          "code": "FF98B3:0B"
+        },
+        {
+          "name": "Level Select - Raptor Level 6",
+          "code": "FF98B3:0C"
+        }
+      ]
+    }
+  ]
+}

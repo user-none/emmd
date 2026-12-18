@@ -1,0 +1,151 @@
+{
+  "master_codes": [
+    {
+      "code": "H2BT-AA26"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Any Cyborg (including yours) that uses Big Foot legs, will walk faster.",
+          "code": "AB4A-AJFL"
+        },
+        {
+          "name": "Any Cyborg (including yours) that uses Spiked legs, will walk faster.",
+          "code": "AB4A-AJFJ"
+        },
+        {
+          "name": "Don't fall when you walk off a ledge (Walk on air). See notes.",
+          "code": "M5TT-GA8L"
+        },
+        {
+          "name": "Enemies start with half as much energy",
+          "code": "993A-H8LN"
+        },
+        {
+          "name": "Enemies start with very little energy",
+          "code": "993A-G8CN"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "ALXT-GA5A"
+        },
+        {
+          "name": "Infinite Health Fake P1",
+          "code": "AKBT-AA68\nAKBT-AA72"
+        },
+        {
+          "name": "Infinite Lives (Arcade Mode)",
+          "code": "RE5A-A6WT"
+        },
+        {
+          "name": "Jump higher. Also works on \"angled\" jumps (\"A\" Button).",
+          "code": "034A-AAFE"
+        },
+        {
+          "name": "Jump much higher. Also works on \"angled\" jumps (\"A\" Button).",
+          "code": "SK4A-AAFE"
+        },
+        {
+          "name": "Most enemy Cyborgs walk faster. Any Cyborg (including yours) that uses Jogging legs, Somersault legs, Tank legs, or Pneumatic legs, walks faster.",
+          "code": "AB4A-AJFG"
+        },
+        {
+          "name": "Most enemy Cyborgs walk VERY slow. Any Cyborg (including yours) that uses Jogging legs, Somersault legs, Tank legs, or Pneumatic legs, walks VERY slowly. Very useful if you pick one of the other legs.",
+          "code": "EB4A-AAFG"
+        },
+        {
+          "name": "Music is turned off",
+          "code": "ABFT-BKWN"
+        },
+        {
+          "name": "Pause during gameplay and press any button (A, B, or C) to activate cheat menu. See notes.",
+          "code": "CL0T-GA5C"
+        },
+        {
+          "name": "Robots flicker when they are moving & mostly invisible when stationary",
+          "code": "BASA-ANST"
+        },
+        {
+          "name": "Rockets (from the sides) don't fire as often.",
+          "code": "D42T-GABJ"
+        },
+        {
+          "name": "Rockets (from the sides) never fire.",
+          "code": "AL2T-GA2W"
+        },
+        {
+          "name": "Sound & music is turned off",
+          "code": "ABFT-BKWR"
+        },
+        {
+          "name": "Start On Level 1-2 (Arcade Mode)",
+          "code": "AGMA-GABN"
+        },
+        {
+          "name": "Start On Level 1-3 (Arcade Mode)",
+          "code": "ALMA-GABN"
+        },
+        {
+          "name": "Start On Level 2-1 (Arcade Mode)",
+          "code": "AGMA-GABW"
+        },
+        {
+          "name": "Start On Level 3-1 (Arcade Mode)",
+          "code": "ALMA-GABW"
+        },
+        {
+          "name": "Start On Level 4-1 (Arcade Mode)",
+          "code": "ARMA-GABW"
+        },
+        {
+          "name": "Start On Level 5-1 (Arcade Mode)",
+          "code": "AWMA-GABW"
+        },
+        {
+          "name": "Start On Main Boss (Arcade Mode)",
+          "code": "A0MA-GABW"
+        },
+        {
+          "name": "Start with no \"weapon\" arm. Don't try to select any arms in the selection screen.",
+          "code": "ACMA-GAFE\nACMA-GAHG"
+        },
+        {
+          "name": "Start with no legs.",
+          "code": "ACMA-GAFY"
+        },
+        {
+          "name": "Start with no torso.",
+          "code": "ACMA-GAFR"
+        },
+        {
+          "name": "Text is missing.",
+          "code": "LACA-AVGE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Fake Infinite Health",
+          "code": "FFA730:0063"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFAF9E:0063"
+        },
+        {
+          "name": "Infinite Health Fake P2",
+          "code": "FFA731:00DF"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFAF5A:0007"
+        },
+        {
+          "name": "No Health Enemies",
+          "code": "FFB1F6:0000\nFFB2BE:0000\nFFB12E:0000\nFFB066:0000\nFFBB56:0000"
+        }
+      ]
+    }
+  ]
+}

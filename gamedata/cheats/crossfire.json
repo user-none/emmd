@@ -1,0 +1,236 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-29016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit And Invincibility (Disable Hit Detection)",
+          "code": "R0CT-A616"
+        },
+        {
+          "name": "Choose from 1 to 10 lives",
+          "code": "BNXT-CAF4\nBJXT-CAHE"
+        },
+        {
+          "name": "Choose from 1 to 100 lives",
+          "code": "NYXT-CAF4\nNTXT-CAHE"
+        },
+        {
+          "name": "Choose from 1 to 25 lives",
+          "code": "DJXT-CAF4\nDEXT-CAHE"
+        },
+        {
+          "name": "Each Set Of Bs Worth 2 Bombs",
+          "code": "HGBA-BJ1Y"
+        },
+        {
+          "name": "Each Set Of Bs Worth 3 Bombs",
+          "code": "HGBA-BN1Y"
+        },
+        {
+          "name": "Each Set Of Bs Worth 4 Bombs",
+          "code": "HGBA-BT1Y"
+        },
+        {
+          "name": "Each Set Of Bs Worth 5 Bombs",
+          "code": "HGBA-BY1Y"
+        },
+        {
+          "name": "Each Set Of Ps Worth 2x Normal In Shot Power",
+          "code": "HGBT-BJTR"
+        },
+        {
+          "name": "Each set of Ps worth 3x normal in shot power",
+          "code": "HGBT-BNTR"
+        },
+        {
+          "name": "Each set of Ts worth 2 turbos",
+          "code": "HGBA-BJ1C"
+        },
+        {
+          "name": "Each set of Ts worth 3 turbos",
+          "code": "HGBA-BN1C"
+        },
+        {
+          "name": "Each set of Ts worth 4 turbos",
+          "code": "HGBA-BT1C"
+        },
+        {
+          "name": "Each set of Ts worth 5 turbos",
+          "code": "HGBA-BY1C"
+        },
+        {
+          "name": "Each transceiver item worth 2 calls",
+          "code": "HF9T-BJYN"
+        },
+        {
+          "name": "Each transceiver item worth 3 calls",
+          "code": "HF9T-BNYN"
+        },
+        {
+          "name": "Each transceiver item worth 4 calls",
+          "code": "HF9T-BTYN"
+        },
+        {
+          "name": "Each transceiver item worth 5 calls",
+          "code": "HF9T-BYYN"
+        },
+        {
+          "name": "Each turbo lasts about 1 second",
+          "code": "GNKA-AAA8"
+        },
+        {
+          "name": "Each turbo lasts about 10 seconds",
+          "code": "AAKA-AEA8"
+        },
+        {
+          "name": "Each turbo lasts about 15 seconds",
+          "code": "AAKA-AGA8"
+        },
+        {
+          "name": "Each turbo lasts about 2 seconds",
+          "code": "N2KA-AAA8"
+        },
+        {
+          "name": "Each turbo lasts about 3 seconds",
+          "code": "XJKA-AAA8"
+        },
+        {
+          "name": "Each turbo lasts about 7 seconds",
+          "code": "N2KA-ACA8"
+        },
+        {
+          "name": "Each turbo lasts for the rest of the round",
+          "code": "ATKA-AA4R"
+        },
+        {
+          "name": "Infinite bombs",
+          "code": "AT8A-EA6R"
+        },
+        {
+          "name": "Infinite calls",
+          "code": "ATST-AA5C"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "BAJA-AA2N"
+        },
+        {
+          "name": "Infinite turbos",
+          "code": "ATKA-AA2T"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R0AA-A6TC"
+        },
+        {
+          "name": "Keep shot power level after dying",
+          "code": "ATHT-AA9W"
+        },
+        {
+          "name": "Start with 0 bombs",
+          "code": "ACHT-AAB2"
+        },
+        {
+          "name": "Start with 0 calls",
+          "code": "ACHT-AACJ"
+        },
+        {
+          "name": "Start with 0 turbos",
+          "code": "AAJA-AAAG\nACHT-AACA"
+        },
+        {
+          "name": "Start with 1 bomb",
+          "code": "AGHT-AAB2"
+        },
+        {
+          "name": "Start with 2 bombs",
+          "code": "ALHT-AAB2"
+        },
+        {
+          "name": "Start with 2 calls",
+          "code": "ALHT-AACJ"
+        },
+        {
+          "name": "Start with 2 turbos",
+          "code": "AJJA-AAAG\nALHT-AACA"
+        },
+        {
+          "name": "Start with 3 calls",
+          "code": "ARHT-AACJ"
+        },
+        {
+          "name": "Start with 3 turbos",
+          "code": "ANJA-AAAG\nARHT-AACA"
+        },
+        {
+          "name": "Start with 5 bombs",
+          "code": "A0HT-AAB2"
+        },
+        {
+          "name": "Start with 5 calls",
+          "code": "A0HT-AACJ"
+        },
+        {
+          "name": "Start with 5 turbos",
+          "code": "AYJA-AAAG\nA0HT-AACA"
+        },
+        {
+          "name": "Start with 7 bombs",
+          "code": "A8HT-AAB2"
+        },
+        {
+          "name": "Start with 7 calls",
+          "code": "A8HT-AACJ"
+        },
+        {
+          "name": "Start with 7 turbos",
+          "code": "A6JA-AAAG\nA8HT-AACA"
+        },
+        {
+          "name": "Start with 9 bombs",
+          "code": "BGHT-AAB2"
+        },
+        {
+          "name": "Start with 9 calls",
+          "code": "BGHT-AACJ"
+        },
+        {
+          "name": "Start with 9 turbos",
+          "code": "BEJA-AAAG\nBGHT-AACA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Special (In Chopper)",
+          "code": "FF18AD:0070"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-29023-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Bombs",
+          "code": "AJ8T-EA2E"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATHT-AA9A"
+        },
+        {
+          "name": "Infinite Shields",
+          "code": "AJJT-AA9E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "F2JT-BYVN"
+        }
+      ]
+    }
+  ]
+}

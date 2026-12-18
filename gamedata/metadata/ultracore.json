@@ -1,0 +1,181 @@
+{
+  "title": "Ultracore",
+  "category": "Games",
+  "developer": "Digital Illusions",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Strictly Limited Games",
+      "content": "final",
+      "distribution": "retail",
+      "id": "T-SNAKE-MOD",
+      "regions": [
+        "eu"
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Strictly Limited Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "2019-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "77d3d240",
+          "md5": "d3d42b4291066b9aadd4a363fc324235",
+          "sha1": "ccf9ea27dc7a3e7aa88e56f1902dd0629dc866cf",
+          "sha256": "652b7020219b7d451300b259a12625bfa244819785a73ef031f6433c14f72da2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ultracore (Europe) (Strictly Limited Games)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Columbus Circle",
+      "content": "final",
+      "distribution": "retail",
+      "id": "T-SNAKE-MOD",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ウルトラコア"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Strictly Limited Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "2019-10-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ae7fda5a",
+          "md5": "42781a2d30441e259cec4b4a4ee10097",
+          "sha1": "a7ecac360c0588cb8d4866d2593ca0c94bd6cd00",
+          "sha256": "e8770aa6558be8af8820b672fed324adaf46ad9adfb1c9d45e08e0168405c8cc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ultracore (Japan) (En) (Columbus Circle)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Strictly Limited Games",
+      "content": "final",
+      "distribution": "retail",
+      "id": "T-SNAKE-MOD",
+      "regions": [
+        "us"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Strictly Limited Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4852c1c0",
+          "md5": "fa1039ffa11bbe351ec33f6f8453bfd5",
+          "sha1": "228c14c1e1a6b8de7dd9bf103851910eec8ae5bc",
+          "sha256": "be4e1f88c4d2ce0dbfda7f78de7c6c91f46a85db07ff32e8e68c979d73d695fb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ultracore (USA) (Strictly Limited Games)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Find and destroy Vance... before his evil plan is brought to fruition!\n\n- Five large stages\n- Tons of weapons and upgrades\n- Hardcore Action\n- Optimized for 50Hz!"
+        }
+      ]
+    },
+    {
+      "label": "Switch, PS Vita",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-113066-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Strictly Limited Games"
+        },
+        {
+          "region": "eu",
+          "name": "Strictly Limited Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b270c265",
+          "md5": "9cfa000f071866f439c7acdcf0149fea",
+          "sha1": "4d9b2f48cabfa2cc2d5dd518b650eeea0b608ff9",
+          "sha256": "bc17252f059892e907bcf5e8302236a39a5e8311827c395918b665fe5e804c08",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ultracore (USA, Europe) (Switch, PS Vita)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Run 'N Gun!\n\nFind and destroy Vance... before his evil plan is brought to fruition!\n\n- Five large stages\n- Tons of weapons and upgrades\n- Hardcore action\n- Optimized for 50Hz!"
+        }
+      ]
+    }
+  ]
+}

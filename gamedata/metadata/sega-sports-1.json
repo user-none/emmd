@@ -1,0 +1,68 @@
+{
+  "title": "Sega Sports 1",
+  "category": "Games",
+  "developer": "Sega Europe",
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1183-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1183-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-06-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 2621440,
+          "crc32": "07fedaf1",
+          "md5": "61c6f43629f218f75e9e78ff2e59bf55",
+          "sha1": "ff03bb2aced48c82de0ddfb048b114ec84daf16a",
+          "sha256": "61698bb2959a68a590c52408f0edfc4bfe8b6bc817808a64d3914a827e1317c6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sega Sports 1 (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "overview": "Sega Sports 1 is a compilation of three Mega Drive sports games on one cartridge:\n\n- Super Monaco GP (listed as Super Monaco) - racing\n- Wimbledon Championship Tennis (listed as Wimbledon) - tennis\n- Ultimate Soccer - football\n\nUp to four players can take part using the Team Player adapter."
+}

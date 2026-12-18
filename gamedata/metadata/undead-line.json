@@ -1,0 +1,109 @@
+{
+  "title": "Undead Line",
+  "category": "Games",
+  "developer": "PALSOFT",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.6428
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-74013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アンデッドライン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-74013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "PALSOFT"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-12-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "fb3ca1e6",
+          "md5": "f7e2e19770ff41441f79d014bc963122",
+          "sha1": "cb9f248bfd19b16ed8a11639a73a6e90fa7ee79e",
+          "sha256": "94bfeae423b6b4ec12ef7f0591bcc761181821d006d4c9c470523d3bb9044669",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Undead Line (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "パソコンから移植。縦スクロール・シューティングの名作。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Ported from the PC. A masterpiece of vertical scrolling shooting."
+        }
+      ]
+    }
+  ]
+}

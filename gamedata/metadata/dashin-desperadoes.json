@@ -1,0 +1,168 @@
+{
+  "title": "Dashin' Desperadoes",
+  "category": "Games",
+  "developer": "Data East",
+  "genres": [
+    "Action",
+    "Platform",
+    "Racing"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-13066-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-13066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Data East USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-09"
+        }
+      ],
+      "barcodes": [
+        "0 13252 01407 7"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "dcb76fb7",
+          "md5": "e57518fc56217d300c0d3a49271991c3",
+          "sha1": "1d9a12b0df291a21f1e1070af2b13c1f15dbbe67",
+          "sha256": "5fd6c48275668db838d5fa50187519f7f8d1d06e3ff93ffddb748b56957d50d9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dashin' Desperadoes (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "On Your Marks... Get Set... Dash!\n\nAre you ready for a reckless race that's like nothing you've ever experienced? Dashin' Desperadoes pits you against a friend or the computer in a split-screen speed contest that puts a whole new perspective on \"getting ahead\"!\n\nWill and Rick, a couple of cool cowdudes, were best buds until Jenny came to town. They've been rivals ever since, competing constantly for her attention. Now Jenny's dad has given her a trip around the world for her birthday. Will and Rick are both determined to go along as her bodyguard - and they'll do anything to top each other!\n\nFrom the deserts of the Southwest to the icebergs of the Arctic, through shark-infested seas and haunted ruins, you'll need your fastest footwork, your wits, and a few handy bombs to keep Jenny safe and sound - and to leave your opponent in the dust! So you'd better get dashin', desperadoes - and may the coolest cowdude win!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "30103030-01",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b573e63a",
+          "md5": "a96410d457fcccd0d982b219539521d1",
+          "sha1": "c9bd8599c1d96faf80d9889461cd7ccd08e325b2",
+          "sha256": "d7580019e05b780fd3314a28d014d7ead4d332c39fa7080df51e95be4939dcee",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dashin' Desperadoes (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "T-13093-00",
+      "id_use": "own",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "98d224a5",
+          "md5": "b1225f6afcb23597e665b32a2c463ed0",
+          "sha1": "d5793276f7a07f4dd8a9035dbb70a7f3ef2448a3",
+          "sha256": "220c5a6ca1310bcd3ed9645f51e0ab1eaff5ebf6249f4cf5cf5070e29d941d0c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dashin' Desperadoes (Europe) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Enemies And Open Chest",
+          "code": "ALCA-AA9N"
+        },
+        {
+          "name": "Controllable Jump",
+          "code": "ABVT-BACJ"
+        },
+        {
+          "name": "Enabled Open Secret In Game",
+          "code": "ALJT-AA2J\nALJA-AA9Y"
+        },
+        {
+          "name": "Infinite Earthquake (Asterix & Obelix)",
+          "code": "AKXA-AA74"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AKXT-AA4L"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AL6A-AA6R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AVST-AN2T\nAD4T-AN9R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZXT-A6VA\nRZXT-A6Y8"
+        },
+        {
+          "name": "Keep Earthquake After The Death",
+          "code": "AKXT-AA7C\nAKSA-AA6N"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health (Asterix)",
+          "code": "FFB029:0008"
+        },
+        {
+          "name": "Infinite Lives (Asterix)",
+          "code": "FFB02B:0009"
+        },
+        {
+          "name": "Mega Jump",
+          "code": "FFBA29:00CC"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "title": "Kick Off 3: European Challenge",
+  "category": "Games",
+  "developer": "Anco Games",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 44
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-23086-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-23086-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "VIC Tokai Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-11-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "bc37401a",
+          "md5": "640b900fc064c6962dc6160b8a033bf8",
+          "sha1": "e449cfd4f9d59cf28b4842d465022a399964d0d6",
+          "sha256": "79a6f656c774357828c19827d429d7135b5881360df8fd2b0fda4f735d90a6b5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Kick Off 3 - European Challenge (Europe) (En,Fr,De,Es,It)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Superb \"Game Play\" with instant playability.\n\n100 European and 24 International teams, each with a different style and strength based on the quality of 9 types of key players like playmakers, wingers, liberos etc. A soccer game unlike any other you have ever played."
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "T-150016-00",
+      "id_use": "own",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b69a43b8",
+          "md5": "8c585ecdcc01ce1f3fb4b52949fedc2a",
+          "sha1": "e0fb2c97613e3b49a23a3a3feb5f73caeff30bd3",
+          "sha256": "fff6e7a7d261e5eb48ffdd2d40c728f5b0193cba3fa987a8f835f9149e3e2459",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Kick Off 3 - European Challenge (Europe) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,581 @@
+{
+  "title": "Phantasy Star IV",
+  "category": "Games",
+  "developer": "Sega CS1",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0
+        },
+        {
+          "score": 8.5
+        },
+        {
+          "score": 7.0
+        },
+        {
+          "score": 7.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 97
+        },
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.25
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.0338
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1307-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1307"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "fe236442",
+          "md5": "84cbd0ff47f3c8e9d21d2c2fc39185fa",
+          "sha1": "bc7ff6d6a8408f38562bc610f24645cad6c42629",
+          "sha256": "511f35cc11f88316f8b8940e28ab298bd75a4da193672a80172884d6eb913b6a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star IV (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Final Terror!\n\nLaunch into the biggest RPG ever on Genesis! This is the explosive magic-and-monster packed finale to the incredible Phantasy Star saga. An ancient, hideous Dark Force stalks the Algol star system. You, a young hunter, are destined to become Motavia's greatest warrior and strike the death-blow that destroys evil forever!\n\n- Cast over 200 different magic spells or combine them for even more devastating effects!\n- Hack through hordes of gruesome monsters that morph into even uglier, deadlier foes!\n- Awesome 3-D combat! Toast Dark Force minions from inside incredible combat vehicles like the Land Rover and Ice Digger!\n- 24 megs of fierce role-playing challenge with battery backup! The largest RPG ever for the Genesis!"
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "MK-1307-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "2ee18bc3",
+          "md5": "fb78e5fb68d21e38e5f11fd318db793c",
+          "sha1": "0a872a253790001972c52bb515f7b209bf0c7bed",
+          "sha256": "b1ad52b255c0be01685dc6a4cfea574e28efaca2f4f92a52cb9ad07367ce492a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star IV (USA) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "MK-1307-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-05-30",
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "b32b17e1",
+          "md5": "35649ae4a2b8a282cafd53c8b5af62cf",
+          "sha1": "803877f317eeaaec57af07451a5ccf9309db513c",
+          "sha256": "f435785ab3c1d0127c61f147661fde1fb201e030473ee3e35cbdb7e53e8649b0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star IV (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-1307-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-06-08",
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "dc2e1c0a",
+          "md5": "813c81169353044d2050bf0b6424df47",
+          "sha1": "d72b9d68cfb54b4221f3a2416eac30a94accd427",
+          "sha256": "dc6f2bf88c392caef64c6c5db36dc2af7ff27983aa5d03fa0b9b4445462ee3a3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star IV (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "MK-1307-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-08-15",
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "60137f25",
+          "md5": "2981c138fbfbbf54d2b073bf74490c22",
+          "sha1": "81fe74c288bcf97b70758442c520ec47308cfcee",
+          "sha256": "a786ff99811e61a2044d23c050d485420d4fd45df00b970eda653059c7f9e1ff",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star IV (USA) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 4",
+      "content": "beta",
+      "id": "MK-1307-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-10-27",
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "12a2590a",
+          "md5": "275d54c3579ed3649eb21e4dc1024a47",
+          "sha1": "6720d3afcd28cad06ac15749843d2a6995f403dc",
+          "sha256": "ee41684607b860e5a5342bc0facd8e12d5b6ea7357260f2f1ba69bb6c82c43f2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star IV (USA) (Beta 4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 5",
+      "content": "beta",
+      "id": "MK-1307-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-11-07",
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "bda29cdf",
+          "md5": "7bd2c6584501593d399ce2b943543b54",
+          "sha1": "e0c3de9991a03fd48dc85caae6415aaac016ab4a",
+          "sha256": "d9f41e60191976797f555b4a402ccddaf6dfc66fd9e39aca5406dc69a49ff212",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star IV (USA) (Beta 5)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sample",
+      "content": "sample",
+      "id": "MK-1307-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "1c82e0e3",
+          "md5": "aaaf987b1ebbdc9dac578439b0aefc14",
+          "sha1": "ee5dcb0b381db6a3e33efdf74659503d33a26741",
+          "sha256": "e78198b1b42c7db9da29eea42e3b2405f9dc905d6cbfb8fb668220402ce2a801",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star IV (USA) (Sample)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-5524-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ファンタシースター 千年紀の終りに"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Phantasy Star: Sennenki no Owari ni"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5524"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-12-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "f0bfad42",
+          "md5": "8d72fa4371e4084b645637ec9e5188de",
+          "sha1": "9d330d5e395b7caae11fae92f71d259b8391904b",
+          "sha256": "6d801976c03613156864b8436d3c37fdfb14b3895c2c3fccb24e458aa81d1106",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star - Sennenki no Owari ni (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "成すは絶え無き千年紀…\n\n千年ごとに繰り返される悪夢… そして、再び悪魔が降臨した!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "What it brings is an unending millennium...\n\nA nightmare repeated every thousand years... And now, the devil has descended once again!!"
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "G-5524-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Phantasy Star: Sennenki no Owari ni"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "b23cd7aa",
+          "md5": "705f36f4f50c49cc3dfa0999cc715cd9",
+          "sha1": "e0ebd4ed95eeabb47b2c59b8fb779536fc397974",
+          "sha256": "43a3374478da06843c8b67af6cadfc30794b44fc169e1910043e5c344ce816ca",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star - Sennenki no Owari ni (Japan) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "SEGA Classic Collection",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "G-5524-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Phantasy Star: Sennenki no Owari ni"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "fe45f95d",
+          "md5": "eca2b3133b23e02f29a484d7ae02177e",
+          "sha1": "15f9c3e2756eaa0d83d03d7b0024970b45c44d6a",
+          "sha256": "4a8781e37b6b47ba177dd1fe03fba58a628b94e1f2cffe502c231aa1948a3ac3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star - Sennenki no Owari ni (Japan) (SEGA Classic Collection)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1307",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1307-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "389c2968",
+          "md5": "58646828bbe100f37df663ccdc3ace0e",
+          "sha1": "f055fc02142334ea798c696ec8d4c262ca28d847",
+          "sha256": "bcb45f048018596d4bf3bb4d1a73ecb718eb020c50614c57a2039d3cd1be5906",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star IV (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Launch yourself into the biggest RPG ever! This is the explosive finale to the incredible Phantasy Star saga. An ancient Dark Force stalks the Algol star system. You, a young hunter, are destined to become Motavia's greatest warrior and strike the death blow that destroys evil forever."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "master_codes": [
+    {
+      "code": "R19T-860T",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "3-point baskets worth 10",
+          "code": "BKVA-AAAW"
+        },
+        {
+          "name": "3-point baskets worth 5",
+          "code": "AZVA-AAAW"
+        },
+        {
+          "name": "Baskets worth 3",
+          "code": "AKTT-AAF0"
+        },
+        {
+          "name": "Baskets worth 5",
+          "code": "AZTT-AAF0"
+        },
+        {
+          "name": "Free throws worth 10",
+          "code": "BKTT-AAFG"
+        },
+        {
+          "name": "Free throws worth 2",
+          "code": "AKTT-AAFG"
+        },
+        {
+          "name": "Free throws worth 4",
+          "code": "AVTT-AAFG"
+        },
+        {
+          "name": "Free throws worth 5",
+          "code": "AZTT-AAFG"
+        },
+        {
+          "name": "Player 1 starts with 10 points",
+          "code": "BJCA-AAHY"
+        },
+        {
+          "name": "Player 1 starts with 15 points",
+          "code": "B6CA-AAHY"
+        },
+        {
+          "name": "Player 1 starts with 20 points",
+          "code": "CTCA-AAHY"
+        },
+        {
+          "name": "Player 1 starts with 25 points",
+          "code": "DECA-AAHY"
+        },
+        {
+          "name": "Player 1 starts with 5 points",
+          "code": "AYCA-AAHY"
+        },
+        {
+          "name": "Player 2 starts with 10 points",
+          "code": "BJCA-AAH6"
+        },
+        {
+          "name": "Player 2 starts with 15 points",
+          "code": "B6CA-AAH6"
+        },
+        {
+          "name": "Player 2 starts with 20 points",
+          "code": "CTCA-AAH6"
+        },
+        {
+          "name": "Player 2 starts with 25 points",
+          "code": "DECA-AAH6"
+        },
+        {
+          "name": "Player 2 starts with 5 points",
+          "code": "AYCA-AAH6"
+        },
+        {
+          "name": "Stop shot clock",
+          "code": "ATHA-AA2L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Ball Possession Time P1",
+          "code": "FFA655:0063"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFA645:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FFA647:00"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "a0caf97e"
+      ],
+      "game_genie": [
+        {
+          "name": "Player 1 starts with 0 timeouts",
+          "code": "AA8T-CABE"
+        },
+        {
+          "name": "Player 1 starts with 4 timeouts",
+          "code": "AT8T-CABE"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-14086-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Almost invincible",
+          "code": "AT8T-EA4Y\nAT8T-EA5A"
+        },
+        {
+          "name": "Beating heart is 1/2x normal",
+          "code": "GDCA-AAG8"
+        },
+        {
+          "name": "Beating heart is 2x normal",
+          "code": "2DCA-AAG8"
+        },
+        {
+          "name": "Beating heart is full health",
+          "code": "ADCA-ACG8"
+        },
+        {
+          "name": "Beating heart is worth nothing",
+          "code": "ADCA-AAG8"
+        },
+        {
+          "name": "Clock does not run",
+          "code": "C4XT-EA7W"
+        },
+        {
+          "name": "Clock runs 20% slower",
+          "code": "KCXT-EAF4"
+        },
+        {
+          "name": "Clock runs 50% slower",
+          "code": "MLXT-EAF4"
+        },
+        {
+          "name": "Clock runs twice as slow",
+          "code": "SCXT-EAF4"
+        },
+        {
+          "name": "Ghost Can'T Move",
+          "code": "A2ST-CA8J"
+        },
+        {
+          "name": "Infinite Life/Energy",
+          "code": "AT8T-EA4Y"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "DDBA-AA6A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AJ5T-EJDW"
+        },
+        {
+          "name": "Orbs worth 2x normal",
+          "code": "HHCA-BJVR"
+        },
+        {
+          "name": "Orbs worth 3x normal",
+          "code": "HHCA-BNVR"
+        },
+        {
+          "name": "Orbs worth 4x normal",
+          "code": "HHCA-BTVR"
+        },
+        {
+          "name": "Orbs worth nothing",
+          "code": "AXCA-AA3R"
+        },
+        {
+          "name": "Power does not decrease when you are mutated",
+          "code": "AW5T-AA5G"
+        },
+        {
+          "name": "Power is not lost when you are mutated and you clear the room of enemies",
+          "code": "B45A-AA8C\nB5ET-AA2L"
+        },
+        {
+          "name": "Start with 0 lives",
+          "code": "AAZA-AAFR"
+        },
+        {
+          "name": "Start with 1 lives",
+          "code": "AEZA-AAFR"
+        },
+        {
+          "name": "Start with 100% power",
+          "code": "AT2A-AACY\nLA2A-AAC6"
+        },
+        {
+          "name": "Start with 25% health",
+          "code": "JACT-AAA2"
+        },
+        {
+          "name": "Start with 25% power",
+          "code": "AE2A-AACY\nCT2A-AAC6"
+        },
+        {
+          "name": "Start with 4 lives",
+          "code": "ATZA-AAFR"
+        },
+        {
+          "name": "Start with 50% health",
+          "code": "TACT-AAA2"
+        },
+        {
+          "name": "Start with 50% power",
+          "code": "AJ2A-AACY\nFA2A-AAC6"
+        },
+        {
+          "name": "Start with 75% health",
+          "code": "2ACT-AAA2"
+        },
+        {
+          "name": "Start with 75% power",
+          "code": "AN2A-AACY\nHT2A-AAC6"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BEZA-AAFR"
+        },
+        {
+          "name": "Start with almost no health",
+          "code": "CACT-AAA2"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RY5T-E6ZG"
+        },
+        {
+          "name": "Your Attacks Make Extreme Damage",
+          "code": "HWAA-DAC4\n3CAA-CAC6"
+        },
+        {
+          "name": "Your Throws Make Extreme Damage",
+          "code": "HWMA-DAFG\n3CMA-CAFJ"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF00B2:0100"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF00B4:0300"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF00B6:0168"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-14086-00"
+      ],
+      "crc32": [
+        "00f05d07"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Power",
+          "code": "FF00BA:0050\nFF00BC:0901"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-14163-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AT5T-EA9C"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AW9T-AA4W"
+        },
+        {
+          "name": "Infinite Power",
+          "code": "AW4A-AA3G"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AWVA-EA42"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RY3A-E6VY"
+        }
+      ]
+    }
+  ]
+}

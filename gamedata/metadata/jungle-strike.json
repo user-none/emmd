@@ -1,0 +1,290 @@
+{
+  "title": "Jungle Strike",
+  "category": "Games",
+  "developer": "Granite Bay Software",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        },
+        {
+          "score": 83
+        },
+        {
+          "score": 70
+        },
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 96
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 96
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.8
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50576-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "716201"
+        },
+        {
+          "region": "eu",
+          "number": "E245SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-08"
+        },
+        {
+          "region": "eu",
+          "date": "1993-07-16"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "a5d29735",
+          "md5": "3164c16bab8088a7991857750edaecb6",
+          "sha1": "7a7568e39341b1bb218280ee05c2b37c273317b5",
+          "sha256": "ea4eb94f7b3ecc1815ab2ac5adbd901b0e3a97a69ee2a31ead27600f12b1483a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jungle Strike (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Now the Storm Hits the Jungle!\n\nThe Desert Madman is dead - now his vicious son plots a nuclear strike against the U.S.A. He's enlisted a powerful ally - a ruthless South American Drug Lord with an army of hi-tech mercenaries. It's your mission to take them out!\n\n16 Megs of All New Features:\n- 9 action-packed levels\n- 4 new combat vehicles\n- 26 all-new enemy weapons\n- Faster scrolling & elaborate animations"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-XXXXX-XX",
+      "id_use": "placeholder",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "0cd540d4",
+          "md5": "3fe418d2e1814af8d830f1cb74493fc2",
+          "sha1": "b76be43101e72100b63c107d1710fa8f9ad4cfd6",
+          "sha256": "6dca0e2b149b6ebb98392a36351f5d9f39fbc2e2a5ffede2784928b7c7eeba64",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jungle Strike (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106203-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ジャングルストライク 受け継がれた狂気"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Jungle Strike: Uketsugareta Kyouki"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20020"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-12-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ba7a870b",
+          "md5": "88beb2a76ca723a42fecdf586d90b9c8",
+          "sha1": "e35c554c52ce31de837c0e73bf2014720657f4d5",
+          "sha256": "75599b0bc0bf174587f5219839abccd2724677d541e7639a9e1ea88f780c58fe",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jungle Strike - Uketsugareta Kyouki (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "前作を凌ぐスケールと臨場感!新たなる陰謀を阻止せよ!!\n\nテロリストのリーダー、キルババ将軍は死んだ。しかし今度は、彼の息子がアメリカ合衆国に核攻撃を仕掛けようとたくらんでいた。彼は、残忍きわまりない麻薬シンジケートと手を組み、強大な武装集団とかしていた。実行しなければならない任務は8つ。あらゆる手段を使って彼らの行動を阻止し、武装を解除することにある。\n\n16メガの最新機能を搭載\n\n- 9種類のアクションレベル\n- 4種類の新型戦闘機\n- 敵の26種類の武器をすべて一新\n- より高速になったスクロールと卓越したアニメーション"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Scale and realism that surpass the previous game! Stop the new conspiracy!!\n\nThe terrorist leader, General Kilbaba, is dead. But now his son was plotting a nuclear attack on the United States of America. He had joined hands with a drug syndicate of unparalleled cruelty and become a powerful armed group. There are 8 missions that must be carried out. Your task is to use every means available to stop their actions and disarm them.\n\nPacked with the latest 16-meg features\n\n- 9 action levels\n- 4 new combat vehicles\n- All 26 enemy weapons completely new\n- Faster scrolling and outstanding animation"
+        }
+      ]
+    }
+  ]
+}

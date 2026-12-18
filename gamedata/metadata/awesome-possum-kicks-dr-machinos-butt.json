@@ -1,0 +1,282 @@
+{
+  "title": "Awesome Possum Kicks Dr. Machino's Butt",
+  "category": "Games",
+  "developer": "Tengen",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.4545
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48226-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-48226"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "1f07577f",
+          "md5": "3ad4ffc5046a21b6a7d7f5589c39dd76",
+          "sha1": "a0fe802de7874c95c355ec12b29136651fe0af28",
+          "sha256": "b4366b78e49f91d10433f6e75956e36485ac72f71c019a57f745aef56f053b4d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Awesome Possum Kicks Dr. Machino's Butt (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Ready to Kick a Little Ecological Butt?\n\nAwesome Possum is here to clean up the world. How can you help? Don't worry - Awesome will tell you. With more than 80 different audio phrases, Awesome Possum is the first Genesis cartoon character who really talks... and he's got a lot to say!\n\nYou and Awesome take on the littering Dr. Machino and his chainsaw goons. Clean up rancid rubbish and fight putrid pollution... and collect recyclables to win big points. Test your \"eco\" knowledge - and score bonus points - by answering questions about nature and the environment.\n\nSo if the bad guys pollute, give 'em the boot! And help save the trees, the oceans, and Mother Earth herself!"
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "T-48226-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-07-12",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "a541ac1c",
+          "md5": "3700026bc607a61f6c6bd9b31725cc76",
+          "sha1": "8c1dab306b3b41cedd6a744d25b2111f879eb186",
+          "sha256": "a2f85b841cba22b54431abf45962ad4de71cc7b63372b1bf74a94150cffedcf0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Awesome Possum Kicks Dr. Machino's Butt! (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "T-48096-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "0158dc53",
+          "md5": "3d2e30dc3065ac1f2c7fcb3f03440091",
+          "sha1": "8728f7d18c75e132b98917b96ade5d42c0d4a0cb",
+          "sha256": "23f96aca7af11106351889d36a1d7facace6238c312fde687a2513981e7221e2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Awesome Possum Kicks Dr. Machino's Butt! (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "T-48226-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "65526763",
+          "md5": "2b92685d61c5dc22b73725d17e6bcb27",
+          "sha1": "cc0517e32ea64508c51ad90e8eea3c0d161b5eaa",
+          "sha256": "f74967bdc4622d48e203aec4a4180a49ce86a5c8ccfd41a89abc144d4e856cdc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Awesome Possum Kicks Dr. Machino's Butt! (USA) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48153-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "オーサムポッサム"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Awesome Possum"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-48153"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-12-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "8c64445e",
+          "md5": "34c5206f16d805873cea0907cd1d5913",
+          "sha1": "a34a81e8601d18781b352c1febf9ded6a1c398db",
+          "sha256": "f94c76f0188f3f1030eab9e87b54ef7ada25e61bbb55b2008a8ab84f23d1a4e5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Awesome Possum (Japan) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "自然環境をまもるためオーサムは立ちあがった!!\n\n失われつつある地球の自然を、さらに破壊しようと、狂気の科学者ドクター・マシーノは地球のあらゆる場所に、たくさんのロボットを送り込んでいた。伐採され焼かれるジャングルの木々、汚染されゆく海底洞窟、マシーノの魔の手は北極圏にまで伸びてゆく。もはやこれまで、と、誰もが思ったその時、「あきらめちゃダメだ！」小さな体に大きな勇気を詰めこんだヒーローがあらわれた！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "To protect the natural environment, Awesome Possum rises up!!\n\nIntent on destroying even more of Earth's vanishing nature, the mad scientist Dr. Machino had sent countless robots to every corner of the planet. Jungle trees cut down and burned, undersea caves growing ever more polluted - Machino's evil reach extends even to the Arctic. Just when everyone thought all was lost - \"Don't give up!\" - a hero appeared, packing great courage into a small body!"
+        }
+      ]
+    }
+  ]
+}

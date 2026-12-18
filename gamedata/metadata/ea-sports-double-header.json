@@ -1,0 +1,65 @@
+{
+  "title": "EA Sports Double Header",
+  "category": "Games",
+  "developer": "Park Place Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50536-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "E243SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a0b54cbc",
+          "md5": "0d2bfec1a1f25cad32bf4e9ba2d7587c",
+          "sha1": "499047852b5892fcdaca191a5aab19257d6a85a8",
+          "sha256": "35bbd217ddda9b9a15312f97ad7db6341a9ed2ecd797a9d1b87928018aa32d7b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "EA Sports Double Header (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "EA Hockey\n\nAll the fast-paced action of real hockey - high-speed skating, body-checks, ballistic slap shots and fights!\n\nJohn Madden Football\n\nAll the hard-hitting action of real American Football! Block tackles, dive, jump, and \"sack\" the quarterback!\n- 3D playfield\n- IsoVision passing camera"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Nakajima Satoru Kanshuu: F1 Grand Prix",
+  "category": "Games",
+  "developer": "Varie",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.3067
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-72013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "中島悟監修 Ｆ１ ＧＲＡＮＤ ＰＲＩＸ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-72013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Varie"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-12-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "93be47cf",
+          "md5": "8b2e7224fab19b6a417ce983372a6e88",
+          "sha1": "e108342d53e1542d572d2e45524efbfe9d5dc964",
+          "sha256": "025d11574eaae92687d682562ecabf8e962d152cf8de85e5afd31ca70e5420fe",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Nakajima Satoru Kanshuu - F1 Grand Prix (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "中嶋悟から未来のＦ－１パイロットたちへ、本格参戦の経験を贈ろう。\n\n８メガの大容量をフルに生かして、美しいＦ－１マシン、最新のサーキットを忠実に再現！！常識をぶちやぶる迫力のトップビュー全方向スクロールのゲーム画面！！プレイヤーの所属するチームはテスト走行の成績によって決まる。君の腕の見せどころだ！！各部のセッティングも細かくシミュレート！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "From Satoru Nakajima to the F-1 pilots of the future: the gift of real racing experience.\n\nMaking full use of a large 8 megs, beautiful F-1 machines and the latest circuits are faithfully recreated!! A powerful top-view, all-direction scrolling game screen that smashes conventions!! The team the player belongs to is decided by the results of test runs. Time to show what you can do!! Every part of the setup is simulated in detail!!"
+        }
+      ]
+    }
+  ]
+}

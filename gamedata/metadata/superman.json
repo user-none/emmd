@@ -1,0 +1,197 @@
+{
+  "title": "Superman",
+  "category": "Games",
+  "developer": "Thinking Rabbit",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 30
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-15036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "543a5869",
+          "md5": "d7abe5e449f7fa966d0f6b158eea8ee9",
+          "sha1": "ca14653589fd36e6394ec99f223ed9b18f70fd6a",
+          "sha256": "49eb06f0e7bf1f797b8950fd353aebb654d0809cefec407f11e75ef015e98c89",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Superman (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Metropolis is in turmoil. First the children mysteriously disappeared. Then the operators of the new underground station could not be found. Now Lois Lane has vanished and the deadliest adversaries Superman has ever encountered are running amok. What greater challenge for The Man of Steel, his Heat Vision, Hyper Spin and the might of his Sonic Punch?"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-15036-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "5cd0e1d4",
+          "md5": "115aa2b70eabc255e7d06cd2a454a091",
+          "sha1": "9d94f0e364b5170ac1f1f2098091c3fc89d07389",
+          "sha256": "6f04884285de24621a542805be9fe89d71e1fb403a48188e992bfe8e64f468ba",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Superman (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70126-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Superman: The Man of Steel"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70126-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7db434ba",
+          "md5": "6e3f8fa3e7e3d1d42283f2561fecf152",
+          "sha1": "c956730af44b737ee3d0c1e83c147f32e3504383",
+          "sha256": "e2486caa813c464bd204617d96627488ff9da3a4b082312c5f6f6976f49920de",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Superman - The Man of Steel (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Metropolis is in turmoil. First the children mysteriously disappeared. Then the operators of the new underground station could not be found. Now Lois Lane has vanished and the deadliest adversaries Superman has ever encountered are running amok. What greater challenge for The Man Of Steel, his Heat Vision, Hyper Spin and the Might of his Sonic Punch?"
+        }
+      ]
+    }
+  ]
+}

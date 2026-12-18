@@ -1,0 +1,46 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "9 Tries In High Jump Event [Instead Of Only 3]",
+          "code": "BCMT-CAHW"
+        },
+        {
+          "name": "9 Tries In Javelin Event [Instead Of Only 3]",
+          "code": "BCPA-EAD2"
+        },
+        {
+          "name": "9 Tries In Pole Vault Event [Instead Of Only 3]",
+          "code": "BDJT-CAAL"
+        },
+        {
+          "name": "Knockdowns Don't Count In Equestrian Event",
+          "code": "AV1T-CA62"
+        },
+        {
+          "name": "Missed Gates Don't Count In Kayak Event",
+          "code": "AV0T-EA2G"
+        },
+        {
+          "name": "No Time Limit To Shoot In Archery Event [Instead Of 30 Seconds]",
+          "code": "2D9T-AGHT"
+        },
+        {
+          "name": "You Only Need To Complete 1 Lap In The Cycling Event [Instead Of 4 Laps]",
+          "code": "HETA-DT0J"
+        },
+        {
+          "name": "You Only Need To Complete 2 Laps In The Cycling Event [Instead Of 4 Laps]",
+          "code": "HETA-DJ0J"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Max Total Points (Archery)",
+          "code": "FF1632:00FF"
+        }
+      ]
+    }
+  ]
+}

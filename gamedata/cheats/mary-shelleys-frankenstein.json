@@ -1,0 +1,50 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enabled Cheat Mode Skip Levels, Return To The Previous Level, Energy Replenishment, Light Burning Stick, And Infinite Life. See Note",
+          "code": "AXYA-CA9G"
+        },
+        {
+          "name": "Infinite Burning Stick",
+          "code": "AMZT-CA7L"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AM0T-CA72"
+        },
+        {
+          "name": "Invincibility",
+          "code": "CXLA-CN2W"
+        },
+        {
+          "name": "Skip Intro Screens",
+          "code": "ATGT-AA7Y\nATGT-AA8C"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RYMT-A6TA\nRYLT-A61N\nRYMT-A6ZN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enabled Cheat Code Start On Level 1: Test Room",
+          "code": "FF100D:0000"
+        },
+        {
+          "name": "Enabled Cheat Mode Skip Levels, Return To The Previous Level, Energy Replenishment, Light Burning Stick, And Infinite Life. See Note",
+          "code": "FF1015:0002"
+        },
+        {
+          "name": "Infinite Burning Stick",
+          "code": "FF9261:0001"
+        },
+        {
+          "name": "Invincible",
+          "code": "FF9227:0010"
+        }
+      ]
+    }
+  ]
+}

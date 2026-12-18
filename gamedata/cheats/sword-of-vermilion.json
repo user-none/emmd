@@ -1,0 +1,428 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "9999 AC",
+          "code": "FFC636:270F"
+        },
+        {
+          "name": "9999 DEX",
+          "code": "FFC63A:270F"
+        },
+        {
+          "name": "9999 HP",
+          "code": "FFC62C:270F"
+        },
+        {
+          "name": "9999 INT",
+          "code": "FFC638:270F"
+        },
+        {
+          "name": "9999 LUCK",
+          "code": "FFC63E:270F"
+        },
+        {
+          "name": "9999 MP",
+          "code": "FFC632:270F"
+        },
+        {
+          "name": "9999 STR",
+          "code": "FFC634:270F"
+        },
+        {
+          "name": "Max Dex",
+          "code": "FFC63A:0FFF"
+        },
+        {
+          "name": "Max HP",
+          "code": "FFC62E:270F"
+        },
+        {
+          "name": "Max Intel",
+          "code": "FFC638:0FFF"
+        },
+        {
+          "name": "Max Luck",
+          "code": "FFC63C:0FFF"
+        },
+        {
+          "name": "Max Luck",
+          "code": "FFC63C:270F"
+        },
+        {
+          "name": "Max MP",
+          "code": "FFC630:0FFF"
+        },
+        {
+          "name": "Max MP",
+          "code": "FFC630:270F"
+        },
+        {
+          "name": "Max Strength",
+          "code": "FFC634:0FFF"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "ea1bc9ab"
+      ],
+      "game_genie": [
+        {
+          "name": "Start new game with 80 INT [intelligence points]",
+          "code": "LDPT-DE4J"
+        },
+        {
+          "name": "Start new game with 80 LUK [luck points]",
+          "code": "LDPA-DE8T"
+        },
+        {
+          "name": "Start new game with 80 MP [magic points]",
+          "code": "LDPT-DE5T"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "All Cave Maps (All Levels)",
+          "code": "FFC8C9:00FF"
+        },
+        {
+          "name": "All Overworld Maps",
+          "code": "FFC55F:00FF"
+        },
+        {
+          "name": "Always Have Terrafisi As Your Equipped Combat Spell",
+          "code": "FFC4D8:00FF\nFFC4D7:000D"
+        },
+        {
+          "name": "Enable Slot 1 Spell To Be Readied And Used In Battle",
+          "code": "FFC464:0002"
+        },
+        {
+          "name": "Enable Slot 2 Spell To Be \"Readied\", Used In Battle",
+          "code": "FFC466:0002"
+        },
+        {
+          "name": "Have Aerios Spell",
+          "code": "FFC463:0005\nFFC46D:0001"
+        },
+        {
+          "name": "Have Aries Spell",
+          "code": "FFC463:0004\nFFC46B:000E"
+        },
+        {
+          "name": "Have Extrios Spell",
+          "code": "FFC463:0003\nFFC469:000F"
+        },
+        {
+          "name": "Have Inaudios Spell",
+          "code": "FFC463:0001\nFFC465:0010"
+        },
+        {
+          "name": "Have Luminos Spell",
+          "code": "FFC463:0002\nFFC467:0011"
+        },
+        {
+          "name": "Map Always Lit",
+          "code": "FFC55F:0001"
+        },
+        {
+          "name": "Once Cast, Inaudios Spell Is Infinite (No Enemies Appear On Roads!)",
+          "code": "FFC68F:001E"
+        },
+        {
+          "name": "Permanent Candle 'till Cave Exited",
+          "code": "FFC562:0008"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Area Map/Area Map Cave Always Lit",
+          "code": "RZWA-A6XN\nATWT-AA92\nAJZA-AA20"
+        },
+        {
+          "name": "Area Map/Area Map Cave Always Lit - Vermilion (Japan)",
+          "code": "RZVA-A6ZG\nAJWA-AA7N\nAJYA-AA7N"
+        },
+        {
+          "name": "Blade gives you 0 Kim",
+          "code": "ADGT-EAHE"
+        },
+        {
+          "name": "Blade gives you 9.000 Kim",
+          "code": "ADGT-FBHE"
+        },
+        {
+          "name": "Blade gives you 90,200 Kim",
+          "code": "BHGT-EAHC"
+        },
+        {
+          "name": "Blade gives you 900 Kim",
+          "code": "ADGT-EWHE"
+        },
+        {
+          "name": "Bronze armor costs nothing instead of 400",
+          "code": "AAVT-EAHA"
+        },
+        {
+          "name": "Bronze sword costs nothing instead of 100",
+          "code": "AAVT-EAGT"
+        },
+        {
+          "name": "Candles at Parma cost nothing instead of 15",
+          "code": "AATT-EAHN"
+        },
+        {
+          "name": "Candles at Wyclif cost nothing instead of 10",
+          "code": "AATT-EAG6"
+        },
+        {
+          "name": "Carmine shield costs 2,700 instead of 12,700",
+          "code": "AAWA-EAEC"
+        },
+        {
+          "name": "Crystal armor costs nothing instead of 4,500",
+          "code": "AAWA-EABN"
+        },
+        {
+          "name": "Diamond armor costs nothing instead of 50,000",
+          "code": "AAWA-EAEL"
+        },
+        {
+          "name": "Diamond shield costs nothing instead of 4,100",
+          "code": "AAWA-EACE"
+        },
+        {
+          "name": "Don't lose half your money to charity after you lose your hit points and return to the church",
+          "code": "JJ0A-AA8A"
+        },
+        {
+          "name": "Ferros magic spell book costs nothing instead of 500",
+          "code": "AAVT-EAAN"
+        },
+        {
+          "name": "Fortune telling and a room at the Inn at Parma costs nothing instead of 13",
+          "code": "AAST-EAAR"
+        },
+        {
+          "name": "Fortunetelling and a room at the Inn at Wyclif costs nothing instead of 10",
+          "code": "AAST-EAAL"
+        },
+        {
+          "name": "Gnome stone costs nothing instead of 300",
+          "code": "AATT-EAH6"
+        },
+        {
+          "name": "Gold armor costs 5.000 instead of 15,000",
+          "code": "AAWA-EADG"
+        },
+        {
+          "name": "Gold shield costs nothing instead of 1,500",
+          "code": "AAWA-EABA"
+        },
+        {
+          "name": "Golden sword costs nothing instead of 8,200",
+          "code": "AAWA-EACA"
+        },
+        {
+          "name": "Herbs at Parma cost nothing instead of 25",
+          "code": "AATT-EAHT"
+        },
+        {
+          "name": "Herbs at Wyclif cost nothing instead of 20",
+          "code": "AATT-EAG2"
+        },
+        {
+          "name": "Inffinite HP",
+          "code": "AL4T-AA74"
+        },
+        {
+          "name": "Infinite All Item",
+          "code": "AW2T-CA5W"
+        },
+        {
+          "name": "Infinite HP - Vermilion (Japan)",
+          "code": "AL4A-AA5N"
+        },
+        {
+          "name": "Infinite Item - Vermilion (Japan)",
+          "code": "AWZA-CA6T"
+        },
+        {
+          "name": "Infinite Kim",
+          "code": "ATLT-CA7J"
+        },
+        {
+          "name": "Infinite Kim - Vermilion (Japan)",
+          "code": "ATKT-CA3Y"
+        },
+        {
+          "name": "Infinite Lit Candle/Lantern In Area Map Caves",
+          "code": "AKWT-AA36"
+        },
+        {
+          "name": "Infinite Lit Candle/Lantern In Area Map Caves - Vermilion (Japan)",
+          "code": "AKVT-AA5T"
+        },
+        {
+          "name": "Infinite MP",
+          "code": "ALVA-CA2R"
+        },
+        {
+          "name": "Infinite MP",
+          "code": "R04T-AK74"
+        },
+        {
+          "name": "Infinite MP - Vermilion (Japan)",
+          "code": "ALPT-CA5W"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R0JT-A616\nR1FA-A6X2\nR1FA-A614"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection) - Vermilion (Japan)",
+          "code": "R0JA-A6ZR\nR1ET-A6VW\nR1ET-A6ZY"
+        },
+        {
+          "name": "Invincibility against most enemies and protection from poison",
+          "code": "R04T-A6Z4"
+        },
+        {
+          "name": "Invincible",
+          "code": "SCVA-CYWC\nSCVA-CYTR"
+        },
+        {
+          "name": "Iron sword costs nothing instead of 400",
+          "code": "AAVT-EAHW"
+        },
+        {
+          "name": "Knight armor costs nothing instead of 9,200",
+          "code": "AAWA-EACN"
+        },
+        {
+          "name": "Knight shield costs nothing instead of 6,300",
+          "code": "AAWA-EADE"
+        },
+        {
+          "name": "Lantern costs nothing instead of 65",
+          "code": "AATT-EAH2"
+        },
+        {
+          "name": "Large shield costs nothing instead of 250",
+          "code": "AAVT-EAH4"
+        },
+        {
+          "name": "Leather armor costs nothing instead of 200",
+          "code": "AAVT-EAG6"
+        },
+        {
+          "name": "Leather shield costs nothing instead of 50",
+          "code": "AAVT-EAGY"
+        },
+        {
+          "name": "Long sword costs nothing instead of 1,800",
+          "code": "AAWA-EAA2"
+        },
+        {
+          "name": "Metal armor costs nothing instead of 900",
+          "code": "AAWA-EAAC"
+        },
+        {
+          "name": "No Enemies",
+          "code": "AJXT-AA88"
+        },
+        {
+          "name": "No Enemies - Vermilion (Japan)",
+          "code": "AJXA-AA6G"
+        },
+        {
+          "name": "Odin armor costs 8,000 instead of 38,000",
+          "code": "AAWA-EAEG"
+        },
+        {
+          "name": "Plate armor costs nothing instead of 2,800",
+          "code": "AAWA-EABJ"
+        },
+        {
+          "name": "Platinum shield costs nothing instead of 3,200",
+          "code": "AAWA-EABE"
+        },
+        {
+          "name": "Platinum sword costs 4.800 instead of 14,800",
+          "code": "AAWA-EAC8"
+        },
+        {
+          "name": "Poison balm costs nothing instead of 40",
+          "code": "AATT-EAHY"
+        },
+        {
+          "name": "Prime sword costs nothing instead of 5,100",
+          "code": "AAWA-EAB6"
+        },
+        {
+          "name": "Sangua magic spell book costs nothing instead of 800",
+          "code": "AAVT-EAAT"
+        },
+        {
+          "name": "Scale armor costs nothing instead of 1,100",
+          "code": "AAWA-EAAG"
+        },
+        {
+          "name": "Sharp sword costs nothing instead of 800",
+          "code": "AAVT-EAH0"
+        },
+        {
+          "name": "Silver armor costs nothing instead of 7,000",
+          "code": "AAWA-EACJ"
+        },
+        {
+          "name": "Silver shield costs nothing instead of 500",
+          "code": "AAVT-EAH8"
+        },
+        {
+          "name": "Silver sword costs nothing instead of 3,700",
+          "code": "AAWA-EAA6"
+        },
+        {
+          "name": "Small shield costs nothing instead of 80",
+          "code": "AAVT-EAG2"
+        },
+        {
+          "name": "Ultimate armor costs 4,000 instead of 24.000",
+          "code": "AAWA-EADL"
+        },
+        {
+          "name": "Walk through walls, fences, buildings, etc.",
+          "code": "EA6T-AA94"
+        },
+        {
+          "name": "Walk thru walls, barriers, trees etc in caves, and on maps.",
+          "code": "AKCA-AA9R"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "All Towns Available With Aries Spell",
+          "code": "FFC40D:000A"
+        },
+        {
+          "name": "Infinite, Unlimited Kim",
+          "code": "FFC621:00FF"
+        },
+        {
+          "name": "Lots Of, And Infinite, Money",
+          "code": "FFC622:FFFF"
+        },
+        {
+          "name": "Max EXP",
+          "code": "FFC625:00FF"
+        }
+      ]
+    }
+  ]
+}

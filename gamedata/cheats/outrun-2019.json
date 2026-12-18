@@ -1,0 +1,77 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-1118-00"
+      ],
+      "code": "RYBT-A618"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1118-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Automatically go to the Music Select screen after you select a track",
+          "code": "AK1T-AA4A"
+        },
+        {
+          "name": "Blue water",
+          "code": "AZYA-AEA4"
+        },
+        {
+          "name": "Enables cheat menu",
+          "code": "AAET-CA8L"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "AL5A-AA2T"
+        },
+        {
+          "name": "green road and side walk",
+          "code": "ABYA-AAAC"
+        },
+        {
+          "name": "No Cars",
+          "code": "TCDA-ATCC"
+        },
+        {
+          "name": "No Music",
+          "code": "AADA-AA8R"
+        },
+        {
+          "name": "pink road and side walk",
+          "code": "ABYA-AAAA"
+        },
+        {
+          "name": "Road Changes Colors",
+          "code": "AZYA-AEAG"
+        },
+        {
+          "name": "Road Changes Colors",
+          "code": "AZYA-AJAG"
+        },
+        {
+          "name": "Road Changes Colors",
+          "code": "DZYA-AJAG"
+        },
+        {
+          "name": "side walk is all water",
+          "code": "ABYA-AAA4"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time",
+          "code": "FFF350:0009\nFFF350:0009"
+        },
+        {
+          "name": "Infinite Time (Tens Digit)",
+          "code": "FFF350:0009"
+        }
+      ]
+    }
+  ]
+}

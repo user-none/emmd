@@ -1,0 +1,162 @@
+{
+  "title": "Air Diver",
+  "category": "Games",
+  "developer": "Copya System",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.3888
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-35026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-35026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Seismic Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "2041885e",
+          "md5": "ac08a4c65e1d8d3b307ebd5331a1c285",
+          "sha1": "0ea311e3ed667d5d8b7ca4fad66f9d069f0bcb77",
+          "sha256": "19a7c283a25759cd50b579af831da04ec83c03399bfa977c3dc7b414e3cb0588",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Air Diver (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You Have Been Selected for a Mission of the Utmost Secrecy...\n\nYour mission is to find and eliminate the enemy terrorists. They are extremely well armed, and central intelligence informs us that they may have the backing of several unfriendly extraterrestrial nations..."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-20023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エアダイバー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-20023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Asmik"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-03-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "9e2d5b91",
+          "md5": "924e3ee7dc14644200c817acecc2d899",
+          "sha1": "540460e95f6a82256ca2a16f347a7b6524f3053f",
+          "sha256": "be6d115f383d07a4dce1f4d373d59d54377d1a6defa625303fa6dc8cff4914dd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Air Diver (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "発艦までの数秒間で、必ずステルスのパイロットになりきれる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "In the few seconds before launch, you will without fail become a stealth pilot."
+        }
+      ]
+    }
+  ]
+}

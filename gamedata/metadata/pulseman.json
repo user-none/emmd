@@ -1,0 +1,110 @@
+{
+  "title": "Pulseman",
+  "category": "Games",
+  "developer": "Game Freak",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.72
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4098-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "パルスマン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4098"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-07-22"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "138a104e",
+          "md5": "b0952bec44386411651ad944c67cf86c",
+          "sha1": "5fd76a5f80e4684b5f9d445ddb893679985684e6",
+          "sha256": "0ae94742bc82f01374297e8dc06dae806d7a5e4ed5537e380446e50c1b63715c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pulseman (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "光の中を駆け抜ける、ニューエイジ・ヒーロー登場!!その名は、『パルスマン』\n\nコンピューターの中で生まれた、「C-Life」と呼ばれる人工生命体である「パルスマン」は、現実社会とブラウン管の中の世界を行き来することができる。その能力を使って、ドク・ワルヤマの率いる悪の組織『G.G』にたち向かう！ガール・フレンドのリーチェと一緒に、戦え！ハルスマン!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A new-age hero who races through the light appears!! His name is \"Pulseman\"\n\nBorn inside a computer, Pulseman is an artificial life form called a \"C-Life\" who can travel between the real world and the world inside the cathode ray tube. Using that ability, he takes on the evil organization \"G.G\" led by Doc Waruyama! Fight alongside your girlfriend Ririche, Pulseman!!"
+        }
+      ]
+    }
+  ]
+}

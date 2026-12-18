@@ -1,0 +1,78 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Can't Be Hurt By Normal Attacks",
+          "code": "CR8A-AXDR"
+        },
+        {
+          "name": "Carry your match timer into the bonus rounds",
+          "code": "AAET-AABG"
+        },
+        {
+          "name": "CPU Doesn't Fight Back",
+          "code": "C57A-AANT"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9T4A-DCHC\nNN4A-CAHE\nVY4A-CMSG"
+        },
+        {
+          "name": "Infinite timer",
+          "code": "AAGA-AAA2"
+        },
+        {
+          "name": "Opponent starts with 1/2 energy",
+          "code": "ECKA-AAAJ"
+        },
+        {
+          "name": "Opponent starts with 1/4 energy",
+          "code": "CCKA-AAAJ"
+        },
+        {
+          "name": "Opponent starts with 3/4 energy",
+          "code": "F8KA-AAAJ"
+        },
+        {
+          "name": "Opponent starts with very little energy",
+          "code": "AGKA-AAAJ"
+        },
+        {
+          "name": "Start with 1/2 energy",
+          "code": "ECJT-AAFL"
+        },
+        {
+          "name": "Start with 1/4 energy",
+          "code": "CCJT-AAFL"
+        },
+        {
+          "name": "Start with 3/4 energy",
+          "code": "F8JT-AAFL"
+        },
+        {
+          "name": "Start with very little energy",
+          "code": "AGJT-AAFL"
+        },
+        {
+          "name": "Timer counts by ten",
+          "code": "CAGA-AAAR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P1",
+          "code": "FFA58D:0063"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFA2FD:0098"
+        },
+        {
+          "name": "No Health P2",
+          "code": "FFA60D:0000"
+        }
+      ]
+    }
+  ]
+}

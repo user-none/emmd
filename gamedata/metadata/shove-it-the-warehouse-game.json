@@ -1,0 +1,167 @@
+{
+  "title": "Shove It! ...The Warehouse Game",
+  "category": "Games",
+  "developer": "NCS",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.141
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-25036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-25036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "DreamWorks"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 131072,
+          "crc32": "c51f40cb",
+          "md5": "2c6a960f66d1c87855424e6528d6eac6",
+          "sha1": "e4094c5a575f8d7325e7ec7425ecf022a6bf434e",
+          "sha256": "70caff1e855b370f275f97d3441aef31a78af8bcb5b006db91f0703af08f720c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shove It! ...The Warehouse Game (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You'll need brains and brawn to solve these mind bending puzzles.\n\nYou're Stevedore the warehouse man. You shove boxes for a living. This morning you met the girl of your dreams, but to get to her you'll need the car of your dreams! And that means working overtime and using your head.\n\nNow you've got a big job ahead of you, 16 levels, 160 warehouses that need to have their boxes shoved into order. Each room is a puzzle that takes skill, strategy and your wits to solve. As you progress, the warehouses get harder.\n\nIt's addictive! Once you start you can't stop. Some warehouses may seem impossible, but there is a solution to each one.\n\nTo help you there is a \"trace mode\" to retrace your steps and passwords to access each level, once you've earned that level. You can even design your own warehouses to stump your friends.\n\nIf you can beat all 16 levels, a brand new sports car... and the girl... will be yours. Fail and you'll be yelling Shove It!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-25023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "史上最大の倉庫番"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shijou Saidai no Soukoban"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-25023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Masaya"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-01-30"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "40f4aacc",
+          "md5": "110d17485c49a022cd280cf5194e7d74",
+          "sha1": "4f5341f3cd0b648c2116593b3f706b634a7e0128",
+          "sha256": "67e540f24489c848225ecaecc14b90aae0572200d23a40c3c8b428417a102423",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shijou Saidai no Soukoban (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "今も語り継がれるパズルゲームの名作、メガドライブ版でついに登場！\n\n- 面数は史上最大のタイトルどおり、250！\n- 10面を1ステージとする難易度別の構成\n- メガドライブの特徴を活かしたグラフィックスとサウンド\n- エディットモード、トレースモードを搭載\n- パスワード機能を装備"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The still-celebrated puzzle game masterpiece finally arrives on Mega Drive!\n\n- True to its title, the largest number of rooms in history: 250!\n- Organized by difficulty, with 10 rooms making up 1 stage\n- Graphics and sound that make the most of the Mega Drive\n- Includes Edit Mode and Trace Mode\n- Equipped with a password feature"
+        }
+      ]
+    }
+  ]
+}

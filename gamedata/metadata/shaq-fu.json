@@ -1,0 +1,145 @@
+{
+  "title": "Shaq-Fu",
+  "category": "Games",
+  "developer": "Delphine Software International",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50876-0",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "728301"
+        },
+        {
+          "region": "eu",
+          "number": "E290SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-10-28"
+        },
+        {
+          "region": "eu",
+          "date": "1994-10-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "499955f2",
+          "md5": "72b5848612f80d14bc51807f8c7e239e",
+          "sha1": "1ad8cd54f8fe474da01d1baba98491411c4cedaf",
+          "sha256": "ee91f320bad49cb60acc784eb92a2efb20b8f13f0a4af5747c630f4e975f3eee",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shaq-Fu (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Come Get Yours!\nShaq Brings His Awesome Skill and Size to a Multiworld Fighting Game.\n\nAs Shaq, use your lightning-fast shuriken and other martial art techniques to prevail over 11 intensely evil warriors in the enforcement of justice. Or choose any of the 12 warriors and fight head to head. Summon Voodoo's bone shattering earthquake, rebound with Rajah's shockwave sword or lash out with Sett's terrifying mummy wrap. Scores of secret power moves to discover and master.\n\n- Awesome animation from the designers of Flashback\n- Destroy your opponent with special power moves\n- Choose Shaq or one of the 11 other inter-dimensional martial artists\n- Tournament, duel and story modes\n- Battle against the computer or go head-to-head with another player"
+        }
+      ]
+    }
+  ]
+}

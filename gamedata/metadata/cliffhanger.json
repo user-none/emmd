@@ -1,0 +1,151 @@
+{
+  "title": "Cliffhanger",
+  "category": "Games",
+  "developer": "Malibu Interactive",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 48
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-93036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-93036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sony Imagesoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "9cbf44d3",
+          "md5": "7deb4b6859c115e0c9ad816476237465",
+          "sha1": "bed365b6b7a1ef96cbdf64b35ad42b54d7d3fb1c",
+          "sha256": "6c8b61363303656aa29ec27b1800a494e15b88a12aeb461a34aabf34d042c993",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Cliffhanger (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Based on the white-knuckle action-adventure movie starring Sylvester Stallone, Cliffhanger challenges you to brave thundering avalanches, icy cliffs and the head-spinning heights of the Rocky Mountains while you combat a vicious group of well-armed, extremely dangerous fugitives. You'll hang on for dear life through seven exciting levels requiring all your strength and skill just to survive. Experience wild new forms of game play like mountain climbing and cave exploration, along with all the excitement of incredible hand-to-hand and armed combat action. The adventure isn't over until you find $100 million in stolen loot, defeat the fugitives, and reunite with your friends."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-93036-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-93036-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sony Imagesoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-02-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "eb5e0b28",
+          "md5": "80a9ae4fcf1fbe626efa38a654f4e926",
+          "sha1": "35fe2182de07e324255dd147686cc5798133ba3b",
+          "sha256": "4f084479c83c7a9b0f2bbcb5abd72d752507eb0706eee3ff0ef926d96815ebcc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Cliffhanger (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

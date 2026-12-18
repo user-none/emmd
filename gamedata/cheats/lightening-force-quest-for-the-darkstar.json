@@ -1,0 +1,303 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-1143-50"
+      ],
+      "code": "AABT-AA5J"
+    },
+    {
+      "ids": [
+        "MK-1143"
+      ],
+      "code": "AABT-AA5J\nRZRA-A60N\nAK6A-AA34"
+    },
+    {
+      "ids": [
+        "T-18063-00"
+      ],
+      "code": "AABT-AA4J"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1143-50"
+      ],
+      "game_genie": [
+        {
+          "name": "All extra/bonus music (Ending, Omake, etc) is available in the option screen",
+          "code": "RH9T-A6WG"
+        },
+        {
+          "name": "Enabled Cheat Code Get All Weapons In Pause Press Up",
+          "code": "AJ2T-AA8T"
+        },
+        {
+          "name": "Enabled Hidden Options In Configuration Mode",
+          "code": "A56T-AA4Y\nAX7A-AAET"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AJKT-AA9T"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RZWA-A6WT\nRZVT-A604\nRZWA-A60L"
+        },
+        {
+          "name": "Prevent The Game From Freezing When You Beat Bosses or Get 1-Ups.",
+          "code": "AKMT-AA6W\nAJTA-AA20"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FFF2F1:0004"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1143"
+      ],
+      "game_genie": [
+        {
+          "name": "All Extra/Bonus Music (Ending, Omake, etc) Is Available In The Option Screen",
+          "code": "RH9T-A6VA"
+        },
+        {
+          "name": "Alternater Invincibility",
+          "code": "AJ1T-AA5L"
+        },
+        {
+          "name": "Enable Have All Weapons Cheat (Pause The Game And Press Up)",
+          "code": "AJ2T-AA7L"
+        },
+        {
+          "name": "Enabled Hidden Options In Configuration Mode",
+          "code": "A56T-AA3R\nAX7A-AADL"
+        },
+        {
+          "name": "Extra Life Worth 2",
+          "code": "SBVA-BJY0"
+        },
+        {
+          "name": "Extra Life Worth 3",
+          "code": "SBVA-BNY0"
+        },
+        {
+          "name": "Extra Life Worth 4",
+          "code": "SBVA-BTY0"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKWT-AA7J"
+        },
+        {
+          "name": "Invincibility",
+          "code": "A25T-AA7L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "HKWT-AA5W"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RZWA-A6VL\nRZVT-A6ZY\nRZWA-A6ZE"
+        },
+        {
+          "name": "Practice Level 10",
+          "code": "AHBA-AWFR"
+        },
+        {
+          "name": "Practice Level 2",
+          "code": "AHBA-ACFR"
+        },
+        {
+          "name": "Practice Level 3",
+          "code": "AHBA-AEFR"
+        },
+        {
+          "name": "Practice Level 4",
+          "code": "AHBA-AGFR"
+        },
+        {
+          "name": "Practice Level 5",
+          "code": "AHBA-AJFR"
+        },
+        {
+          "name": "Practice Level 6",
+          "code": "AHBA-ALFR"
+        },
+        {
+          "name": "Practice Level 7",
+          "code": "AHBA-ANFR"
+        },
+        {
+          "name": "Practice Level 8",
+          "code": "AHBA-ARFR"
+        },
+        {
+          "name": "Practice Level 9",
+          "code": "AHBA-ATFR"
+        },
+        {
+          "name": "Start With 11 Lives",
+          "code": "BMBA-AAFC"
+        },
+        {
+          "name": "Start With 21 Lives",
+          "code": "CXBA-AAFC"
+        },
+        {
+          "name": "Start With 7 Lives",
+          "code": "A5BA-AAFC"
+        },
+        {
+          "name": "Start With 8 Lives",
+          "code": "A9BA-AAFC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Weapon - Back Shot",
+          "code": "FFF2DD:01"
+        },
+        {
+          "name": "Weapon - Blade",
+          "code": "FFF2DD:02"
+        },
+        {
+          "name": "Weapon - Free Way",
+          "code": "FFF2DD:05"
+        },
+        {
+          "name": "Weapon - Hunter",
+          "code": "FFF2DD:06"
+        },
+        {
+          "name": "Weapon - Rail Gun",
+          "code": "FFF2DD:03"
+        },
+        {
+          "name": "Weapon - Snake",
+          "code": "FFF2DD:04"
+        },
+        {
+          "name": "Weapon - Twin Shot",
+          "code": "FFF2DD:00"
+        },
+        {
+          "name": "Weapon Highlighter - Back Shot",
+          "code": "FFF2DB:01"
+        },
+        {
+          "name": "Weapon Highlighter - Blade",
+          "code": "FFF2DB:02"
+        },
+        {
+          "name": "Weapon Highlighter - Free Way",
+          "code": "FFF2DB:05"
+        },
+        {
+          "name": "Weapon Highlighter - Hunter",
+          "code": "FFF2DB:06"
+        },
+        {
+          "name": "Weapon Highlighter - Rail Gun",
+          "code": "FFF2DB:03"
+        },
+        {
+          "name": "Weapon Highlighter - Snake",
+          "code": "FFF2DB:04"
+        },
+        {
+          "name": "Weapon Highlighter - Twin Shot",
+          "code": "FFF2DB:00"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1143",
+        "T-18063-00"
+      ],
+      "crc32": [
+        "ca90ff51",
+        "311d9d4a"
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Have all Weapons Cheat (Pause the game and Press Up)",
+          "code": "FFF339:0001"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1143"
+      ],
+      "crc32": [
+        "ca90ff51"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continues",
+          "code": "FFF2D5:0009"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "FFF2D4:0009"
+        },
+        {
+          "name": "Infinite Time To Continue",
+          "code": "FFF165:0099"
+        },
+        {
+          "name": "Infinite Time To Continue",
+          "code": "FFF164:0099"
+        },
+        {
+          "name": "Unlimited Men",
+          "code": "FFF2F1:0003"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-18063-00"
+      ],
+      "game_genie": [
+        {
+          "name": "All extra/bonus music (Ending, Omake, etc) is available in the option screen",
+          "code": "RH9T-A61W"
+        },
+        {
+          "name": "Enabled Cheat Code Get All Weapons, In Paused, Press Up",
+          "code": "AJ2A-AA4R"
+        },
+        {
+          "name": "Enabled Hidden Options In Configuration Mode",
+          "code": "A57A-AA2A\nAX7T-AAB6"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "RYKA-A6T2"
+        },
+        {
+          "name": "Infinite Left",
+          "code": "AKWA-AA4J"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RZVA-A60L\nRZVA-A6WY\nRZVT-A6WE"
+        },
+        {
+          "name": "Prevent The Game From Freezing When You Beat Bosses or Get 1-Ups.",
+          "code": "AKTT-AA44\nAJSA-AA6Y"
+        }
+      ]
+    }
+  ]
+}

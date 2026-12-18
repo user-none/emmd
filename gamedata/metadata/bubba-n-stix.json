@@ -1,0 +1,231 @@
+{
+  "title": "Bubba 'N' Stix",
+  "category": "Games",
+  "developer": "Core Design",
+  "genres": [
+    "Platform",
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        },
+        {
+          "score": 70
+        },
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-115026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-115026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Core Design"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d45cb46f",
+          "md5": "7f6f2774da5fb57435c31708a52d8738",
+          "sha1": "907c875794b8e3836e5811c1f28aa90cc2c8ffed",
+          "sha256": "ab4d97f155994d39094f6174ec048b4c9dc75d6b2b39da6c237c92c18ac7d2b2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bubba 'N' Stix (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Jump into Bubba 'N' Stix, a mind-bender that plays like an interactive cartoon. Bubba is definitely Bubblicious!!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-115026-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-115026-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Core Design"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b467432e",
+          "md5": "444142cbf4012abe02d0d9420a2698e1",
+          "sha1": "4039dfb41c08d17047d2acf90d0ab8bb7932cabd",
+          "sha256": "87c81c01750b84616a868ff54d18e689e7715ae875d49780a6bbb19fa9d15f05",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bubba 'N' Stix (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

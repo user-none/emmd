@@ -1,0 +1,99 @@
+{
+  "title": "MLBPA Baseball",
+  "category": "Games",
+  "developer": "High Score Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50816-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "717401"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "14a8064d",
+          "md5": "87fd7645d1d8f2539a341285fc697aa7",
+          "sha1": "5a85c659db9dd7485ed1463a252f0941346aba24",
+          "sha256": "9594259d482288bd9e42307cd2070399f49f7fd69ddb2d4834d4183f033f00e6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "MLBPA Baseball (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Crush One Outta the Yard!\n\nNever before has a baseball game been created that captures the details of the sport like MLBPA Baseball. Realistic run-downs, accurate cutoff plays, the double switch, multiple defensive alignments, snap throws, even bad hops and booted balls. Throw in every player from Alomar to Zeile and you've got the only baseball game worth playing for the Sega Genesis.\n\n- Every player in the big leagues\n- Huge arcade style graphics\n- Accurate '93 player stats for all 28 teams in the majors\n- Full 162 game season mode\n- 4-player mode with EA Sports 4 Way Play\n- Real baseball - Snap throws, run-downs, the double switch, cutoff men, even bad hops and booted balls!"
+        }
+      ]
+    }
+  ]
+}

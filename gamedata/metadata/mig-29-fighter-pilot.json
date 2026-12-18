@@ -1,0 +1,229 @@
+{
+  "title": "Mig-29 Fighter Pilot",
+  "category": "Games",
+  "developer": "Domark",
+  "genres": [
+    "Flight Simulator",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.1041
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08802600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-48166"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "59ccabb2",
+          "md5": "e7ab4977ef73dd022efb810f5eaa75a1",
+          "sha1": "140245f688c42cb2f6bfd740785742286c71be65",
+          "sha256": "9389e83d98a08ef481355c33b926f04724b9f4e2969f96dc597a3783b6cb8764",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mig-29 Fighter Pilot (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Cold War Is Over. Now the Hottest Soviet Jet Fighter Is Yours to Command!\n\nWith its Mach 2+ top speed, amazing maneuverability and awesome weaponry, the MiG-29 is arguably the world's best fighter aircraft. Until now, it was locked behind the Iron Curtain, inaccessible to anyone but a few elite Soviet pilots.\n\nNow, with the Cold War over, the MiG-29 is ready to fly - this time under your command when you play this superb advanced flight simulator!\n\nStart with the training flight which will teach you how to take-off, fly, bank, fire and land. Then launch into five increasingly dangerous and explosive combat missions in the Middle East!\n\nEverything about MiG-29 Fighter Pilot makes you feel like you're flying the real thing - with actual flight instruments and avionics.\n\nSee your vision dim as you make a high-g roll. Feel your gut tighten when you kick in the afterburners and your hands tremble as you fire air-to-air missiles, air-to-ground rockets and powerful cannons at enemy fighters, tanks and other targets.\n\nThe question is: Can your heart stand all this excitement?"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08802600",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-88026-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Domark"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "nl",
+        "sv",
+        "fi"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "70b0a5d7",
+          "md5": "84fd44b42aa725c3a3132bca77b0a049",
+          "sha1": "5a2e7f8c752dfd8b301d2c044619c003a15894aa",
+          "sha256": "4220567be3fa8caafede2a53e1d6a5393992ed1cf2a51d6dd3e56eef20f83e69",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mig-29 Fighter Pilot (Europe) (En,Fr,De,Es,It,Nl,Sv,Fi)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48133-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ミグ-29"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-48133"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Domark"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-11-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3d239046",
+          "md5": "db69170eaa55e68ca07933ceb308f0d0",
+          "sha1": "ef268701f4bce40174997c3cc8ab5148e2656e91",
+          "sha256": "1afcace3b8191c7e14c91dddd81ce84b9e7cb75b1f1f5f21237c0f146ffb4675",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mig-29 Fighter Pilot (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "史上最強の戦闘機で史上最高のリアル空中バトル!!\n\n軍政アルザリアの侵攻によって、中東地域の軍事バランスは崩壊寸前になっていた。事態を重く見た西側諸国は、NATOとソ連空軍の共同作戦により、侵略されたサウター開放に乗り出す。そして、その作戦の要となるのがロシア製戦闘機ミコヤン・グレビッチMiG-29フルクラムだった。\n\n荒れ果てた市街地に隠されたCCC（通信システム）攻撃作戦、青き海に浮かぶ島々での潜水艦救出、黄昏の敵地での激しい空中戦。戦局の行方は、そう、君の手にかかっているのだ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The greatest realistic air battles ever, in the most powerful fighter ever!!\n\nThe invasion by the military regime of Alzaria had brought the military balance of the Middle East to the brink of collapse. Taking the situation seriously, the Western nations set out to liberate the invaded Sauter through a joint operation of NATO and the Soviet Air Force. And the key to that operation was the Russian-made fighter, the Mikoyan-Gurevich MiG-29 Fulcrum.\n\nAn attack on the CCC (communications system) hidden in a devastated city, a submarine rescue among islands floating on the blue sea, fierce air combat over enemy territory at dusk. The course of the war - yes - is in your hands!"
+        }
+      ]
+    }
+  ]
+}

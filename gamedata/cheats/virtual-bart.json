@@ -1,0 +1,94 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AL9A-EA34\nAKWT-AA24"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ABNT-EAET"
+        },
+        {
+          "name": "Infinite Energy Extra",
+          "code": "AMVT-GA34\nAMTT-GA4G\nAJ6T-JA8T"
+        },
+        {
+          "name": "Infinite Energy In The Baby Bottle Level",
+          "code": "AJ5A-GA5N"
+        },
+        {
+          "name": "Infinite Energy In The Prehistoric Level",
+          "code": "ALNA-GA84"
+        },
+        {
+          "name": "Infinite Lives (Doesn't Work On Levels That Start With Zero Lives)",
+          "code": "AKWA-AA46"
+        },
+        {
+          "name": "Infinite Time (Except The Tomato And Motorcycle Levels)",
+          "code": "AKWT-AA24"
+        },
+        {
+          "name": "Infinite Time On Tomato And Motorcycle Levels",
+          "code": "AL9A-EA34"
+        },
+        {
+          "name": "Infinite Tomatoes In Tomato Level",
+          "code": "AMEA-EA9Y"
+        },
+        {
+          "name": "Protection From Clown With Hammer In Pig Bart Level",
+          "code": "AMVT-GA34"
+        },
+        {
+          "name": "Protection From Clown With Shock Stick In Pig Bart Level",
+          "code": "AMTT-GA4G"
+        },
+        {
+          "name": "Start The Baby Bottle Level With 25 Lives",
+          "code": "DGWA-AAG4"
+        },
+        {
+          "name": "Start The Pig Bart Level With 25 Lives",
+          "code": "DGWA-AAEW"
+        },
+        {
+          "name": "Start The Prehistoric Level With 25 Lives",
+          "code": "DGWT-AADG"
+        },
+        {
+          "name": "Start The Prehistoric Level With 9 Lives (Instead Of 2)",
+          "code": "BGWT-AADG"
+        },
+        {
+          "name": "Start With 99 Lives In The Aquaduct Game",
+          "code": "NRWA-AAC6"
+        },
+        {
+          "name": "Start With 99 Lives In The Moto Game",
+          "code": "NRWT-AAFJ"
+        },
+        {
+          "name": "Untouchable For All Game",
+          "code": "RY5A-G6XL\nR0MA-G6VJ\nRZNT-E6TW\nR1TA-G61E\nRY6T-J6ZJ"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FFC7A2:001F"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFC7A1:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFC759:00FF"
+        }
+      ]
+    }
+  ]
+}

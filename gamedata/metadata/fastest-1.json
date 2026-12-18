@@ -1,0 +1,92 @@
+{
+  "title": "Fastest 1",
+  "category": "Games",
+  "developer": "Human Entertainment",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "XE-1 AP"
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.7923
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-43023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ファステスト・ワン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-43023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Human Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-06-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "bb43f0de",
+          "md5": "691ce650c029476956b413481a584ff1",
+          "sha1": "837a19b4b821076f1cd01d53d90b4553a0252340",
+          "sha256": "d76f7671aefb91ec14418b625cd0f31c9cbf0e1af62908bc8c1ec83d9ed10872",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Fastest 1 (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "F1の魅力を超リアルに再現。よりマニアックなレーシングゲーム。\n\n- ワールドチャンピオンシップ、テストラン、バトルの3つのモードが選べ、バトルモードでは2人同時プレイが可能。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The Appeal of F1 Recreated Ultra-Realistically. An Even More Hardcore Racing Game.\n\n- Choose from three modes - World Championship, Test Run and Battle - with simultaneous 2-player play possible in Battle mode."
+        }
+      ]
+    }
+  ]
+}

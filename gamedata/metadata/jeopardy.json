@@ -1,0 +1,89 @@
+{
+  "title": "Jeopardy!",
+  "category": "Games",
+  "developer": "Park Place Productions",
+  "genres": [
+    "Quiz"
+  ],
+  "max_players": 3,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-83026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-83026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "GameTek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "56cff3f1",
+          "md5": "52cfd0dbafdf1516defb25dddb1ee72e",
+          "sha1": "2a5c5ec5648b1d29768c808ab3c21118dc77fa27",
+          "sha256": "a85bdfe8538a6329fbf750b5e165939c9842976b7f5124044561597f5254f6b3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jeopardy! (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "There is a fine art to watching Jeopardy!, as any know-it-all could tell you. It used to mean shouting at the television (in question form) or turning to anyone within earshot, nodding and calmly saying \"I knew that...\" GameTek changes all that by giving Jeopardy! fans everywhere an opportunity to really buzz in. Alex Trebek hosts this all-new video game version of television's longest-running game show. Featuring the digitized television studio, theme music, voice and photography of Alex himself, this Jeopardy! takes full advantage of the graphic and sound capabilities of the Sega Genesis. With over 3,500 new questions and answers (or is that answers and questions?) and 700 categories, it's sure to last many seasons without re-runs. GameTek's Jeopardy! is the smartest game available on the Sega Genesis."
+        }
+      ]
+    }
+  ]
+}

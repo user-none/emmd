@@ -1,0 +1,50 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Expert Mode (1 Hit And You Are Dead!)",
+          "code": "AJFA-AA9W"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "AJHT-AA6L"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "D6FA-AAHY"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AJFT-AA78"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJFT-AA5W"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "D6FT-AADY"
+        },
+        {
+          "name": "Infinite Special",
+          "code": "D6HT-AAEN"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AADA-AN7G"
+        },
+        {
+          "name": "Start Game Protected",
+          "code": "ATFA-AA8E\nATHT-AA32"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF075D:0004"
+        }
+      ]
+    }
+  ]
+}

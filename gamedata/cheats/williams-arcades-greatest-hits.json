@@ -1,0 +1,63 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-97126-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Bombs P1",
+          "code": "FFA2B9:0003"
+        },
+        {
+          "name": "Infinite Bombs P1",
+          "code": "FFB800:0003"
+        },
+        {
+          "name": "Infinite Bombs P2",
+          "code": "FFA2F6:0003"
+        },
+        {
+          "name": "Infinite Bombs P2",
+          "code": "FFB840:0003"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFB7FE:0003"
+        },
+        {
+          "name": "Infinite Lives Both Players",
+          "code": "FF1F42:0003"
+        },
+        {
+          "name": "Infinite Lives Both Players",
+          "code": "FFDB64:0002"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF299D:0004\nFF299E:0005"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FFA2B7:0003"
+        },
+        {
+          "name": "Infinite Lives P2",
+          "code": "FF29A7:0004\nFF29A8:0005"
+        },
+        {
+          "name": "Infinite Lives P2",
+          "code": "FFA2F4:0003"
+        },
+        {
+          "name": "Infinite Lives P2",
+          "code": "FFB83E:0003"
+        },
+        {
+          "name": "Infinite Sinibombs Both Players",
+          "code": "FF1F5B:0004"
+        }
+      ]
+    }
+  ]
+}

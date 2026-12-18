@@ -1,0 +1,90 @@
+{
+  "title": "Metal Fangs",
+  "category": "Games",
+  "developer": "Sega R&D 8",
+  "genres": [
+    "Action",
+    "Racing"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.2272
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-60033-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "メタルファング"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-60033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Victor Entertainment"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-12-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a8df1c4c",
+          "md5": "2e54c5d255ff54027741a2cbbd699cfc",
+          "sha1": "489e81d2ac81810d571829e8466374f242e81621",
+          "sha256": "8c28ad73952e7b0f0cf527b45e7dba0b8f400619804af1d94ca6aa38f2066352",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Metal Fangs (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "邪魔者ハ破壊セヨ\n\n廃虚にも似たサイバー・シティーに浮かぶサーキット。栄光と死を賭けた熾烈なカー・バトル。力、そして戦略。勝つためには手段を選ばない。\n\nレースのスピードとローラーゲームのバイオレンス。全く新しく強烈に過激なカー・バトル・ゲーム登場。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Destroy All Who Stand in Your Way\n\nA circuit floating in a cyber city that resembles ruins. A fierce car battle staked on glory and death. Power, and strategy. To win, you'll use any means necessary.\n\nThe speed of racing and the violence of a roller game. An all-new, intense and extreme car battle game has arrived."
+        }
+      ]
+    }
+  ]
+}

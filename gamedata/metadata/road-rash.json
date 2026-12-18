@@ -1,0 +1,137 @@
+{
+  "title": "Road Rash",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Action",
+    "Racing"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50116-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "702001"
+        },
+        {
+          "region": "eu",
+          "number": "E176SMX"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-09"
+        },
+        {
+          "region": "eu",
+          "date": "1991-09-27"
+        }
+      ],
+      "media": [
+        {
+          "size": 786432,
+          "crc32": "dea53d19",
+          "md5": "543b64ccb26c18edc6c98c12b1302dc0",
+          "sha1": "8ff2b2a58b09c42eeb95f633bd8ea5227ac71358",
+          "sha256": "f7e95580baf30184d4d18a44042ea7a353308a8ed301d8421aed42f7b0f89663",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Road Rash (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "No Speed Limit? No Rules? No Problem.\n\nBlow 14 opponents off the backroads of California in the most illegal, unofficial and dangerous race there is."
+        }
+      ]
+    }
+  ]
+}

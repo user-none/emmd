@@ -1,0 +1,99 @@
+{
+  "title": "NBA All-Star Challenge",
+  "category": "Games",
+  "developer": "Beam Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 29
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08112600",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81126"
+        },
+        {
+          "region": "eu",
+          "number": "T-81126-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-02"
+        },
+        {
+          "region": "eu",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c4674adf",
+          "md5": "87a599c96e0775141527f0db04b6a619",
+          "sha1": "fc55c83df4318a17b55418ce14619e42805e497f",
+          "sha256": "65acf2482873790669fadc259b376c7af5ce8713a34fe4c7341c58a2aff9602d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NBA All-Star Challenge (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Jam it home with 27 of the hottest NBA All-Stars in the ultimate test of b-ball skill: one-on-one! Downtown or in the paint, driving offense and intense \"D\", take it to the hoop with the likes of Patrick Ewing, Clyde Drexler, Chris Mullin, Hakeem Olajuwon, Dominique Wilkins and Karl Malone. Player stats, realistic courtside sound effects and 5 blistering ways to play:\n\n- One-on-One\n- Free Throw Contest\n- 3 Point Shootout\n- H.O.R.S.E.\n- NBA All-Star Tournament\n\nDon't be denied...take the NBA All-Star Challenge!!!"
+        }
+      ]
+    }
+  ]
+}

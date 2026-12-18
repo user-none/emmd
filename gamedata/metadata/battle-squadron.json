@@ -1,0 +1,53 @@
+{
+  "title": "Battle Squadron",
+  "category": "Prototypes",
+  "developer": "Innerprise Software",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "releases": [
+    {
+      "label": "Sega Channel",
+      "content": "beta",
+      "distribution": "channel",
+      "revision": "Rev 1",
+      "id": "T-50066-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-01-18",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "43a76b45",
+          "md5": "ec695773efefc2efb28d0fe687eedd60",
+          "sha1": "a54b18df5452845b821ddadd59090501901dd2df",
+          "sha256": "8363dd62c2e1de5ad5219e23f4d3e0fe983ea500be6be9fd60175a706c233cd2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Battle Squadron (USA, Europe) (Rev 1) (Beta) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

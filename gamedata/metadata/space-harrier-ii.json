@@ -1,0 +1,176 @@
+{
+  "title": "Space Harrier II",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "XE-1 AP"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.1578
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004002-01",
+      "regions": [
+        "jp",
+        "us",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スペースハリアーII"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4002"
+        },
+        {
+          "region": "us",
+          "number": "1102"
+        },
+        {
+          "region": "eu",
+          "number": "1102"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1989-08-14"
+        },
+        {
+          "region": "jp",
+          "date": "1988-10-29"
+        },
+        {
+          "region": "eu",
+          "date": "1990-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "e5c9cbb0",
+          "md5": "2864c05f9bf67f92af830f2fa7de1d61",
+          "sha1": "db4285e4ffb69aa9f1ca68c4103fbfd0843f7b86",
+          "sha256": "356beab7e21e63b3e23e3619110e63742993d6f91e307c7cce9c02139708bcbe",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Space Harrier II (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "戦いのときがきた。\nふたたび、宇宙へ！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The time for battle has come.\nInto space, once again!!"
+        }
+      ]
+    },
+    {
+      "label": "Launch Cart",
+      "content": "final",
+      "distribution": "bundle",
+      "id": "00004002-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スペースハリアーII"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4002"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "edc0fb28",
+          "md5": "7954ee34b566ed50465359d1e3a4f704",
+          "sha1": "5836fbe907610ff15286911457049933b7cdd49c",
+          "sha256": "77cc8cb6e7d21eaaadee7b80b44cb4130a4b9541d47352320b80bb4f456672d0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Space Harrier II (Japan) (En) (Launch Cart)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

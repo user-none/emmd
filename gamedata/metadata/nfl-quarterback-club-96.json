@@ -1,0 +1,136 @@
+{
+  "title": "NFL Quarterback Club 96",
+  "category": "Games",
+  "developer": "Iguana Entertainment",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 5,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-081586-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81586"
+        },
+        {
+          "region": "eu",
+          "number": "T-81586-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-10-27"
+        },
+        {
+          "region": "eu",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "d5a37cab",
+          "md5": "8b99a84e9e661dccf4f79dbd7b149953",
+          "sha1": "2948419532a6079404f05348bc4bbf2dd989622d",
+          "sha256": "162edaaaf77a3ccdb693c46cf63fdd273eab31ac6b64bc2f450b0c09db9ceef7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NFL Quarterback Club 96 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Ultimate in Football Realism!\n\n- All the teams!\n- All the top quarterbacks!\n- All the players that count!\n- Historic simulation mode lets you change history in over 50 game-breaking situations!\n- Hyper audibles - choose from 54 plays at the line of scrimmage!\n- Break the tackle or be tackled? The power shuck mode puts you in control!"
+        }
+      ]
+    }
+  ]
+}

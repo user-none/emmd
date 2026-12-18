@@ -1,0 +1,113 @@
+{
+  "title": "From TV Animation Slam Dunk: Kyougou Makkou Taiketsu!",
+  "category": "Games",
+  "developer": "SIMS",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 5,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-133037-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "テレビアニメ・スラムダンク 強豪真っ向対決！"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-133023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Bandai"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-04-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "cdf5678f",
+          "md5": "817fceb36d9a454c59253be990779f99",
+          "sha1": "7161a12c2a477cff8e29fa51403eea12c03180c7",
+          "sha256": "c8ab7bdfdca79429851dc8ceb71b01ea009a4c4bdc7bb9a242fbb47f4fc6e1ca",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "From TV Animation Slam Dunk - Kyougou Makkou Taiketsu! (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "人気絶頂の『テレビアニメ スラムダンク』がついにメガドライブに登場！戦略性を重視した2サイドフィールド画面、プレイヤーなりきりのセルフィッシュプレイ、大胆なアクションを簡単操作でなど、ダイレクト感覚でプレイできるスポーツアクションゲーム!また、ストーリーを盛り上げるデモ・グラフィック、美しいビジュアルで再現されるダンク・アリウープ・フェイダウェイなどスーパープレイの数々！セガタップ使用(別売り)で最大5人までの同時プレイも可能！桜木、仙道、流川、君は誰でスーパープレイを魅せる?!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The hugely popular \"TV Animation Slam Dunk\" finally arrives on the Mega Drive! A sports action game you play by direct feel, with a 2-side field screen that emphasizes strategy, selfish play where you become the player, and bold actions with simple controls! Plus, demo graphics that heighten the story, and a host of super plays such as dunks, alley-oops and fadeaways recreated in beautiful visuals! Using the Sega Tap (sold separately), up to 5 players can play at the same time! Sakuragi, Sendoh, Rukawa - who will you use to show off your super plays?!"
+        }
+      ]
+    }
+  ]
+}

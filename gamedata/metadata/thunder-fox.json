@@ -1,0 +1,136 @@
+{
+  "title": "Thunder Fox",
+  "category": "Games",
+  "developer": "Aisystem Tokyo",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.0256
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11066-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "11066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Taito America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "5463f50f",
+          "md5": "ca6f52b094db8bb2c5a4deaebe6b56ce",
+          "sha1": "c1699ccabb89c2877dd616471e80d175434bffe3",
+          "sha256": "da7f7dae04f702c038878d5be94ba7b44a9b0f2d8cfa1af1b302fcc03ebda3f8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Thunder Fox (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Our acrobatic heroes, Thunder and Fox, must battle in the air, sea and on land in order to stop the raging terrorists. Quick reflexes and clever maneuvers will certainly determine your fate.\n\n- Hard hitting hand-to-hand combat.\n- Special weapons are available to aid player's quest.\n- Striking color graphics.\n- Player selects from two uniquely skilled characters."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11113-00",
+      "regions": [
+        "jp"
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-11113"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Taito"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-06-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "eca6cffa",
+          "md5": "8431e1a6744b8994f366a91c9e47377d",
+          "sha1": "4e6dc58327bdbb5d0d885b3cecf89fe139b32532",
+          "sha256": "1dbdf38d04ff8f6760d00cd57f3d1aa836df17bce0cc74f22957d55cdacde419",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Thunder Fox (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "対テロリズム・チーム\n\"サンダーフォックス\"\n\n199X年、テロの嵐が世界を覆った。\n侵略の魔の手は\n陸に、空に、海におよんだ。\n\nだが、それをはばむべく\n勇敢に立ち向かう\n男たちがいた。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Anti-Terrorism Team \"Thunder Fox\"\n\nIn the year 199X, a storm of terror swept over the world. The evil hand of aggression reached across land, sky and sea.\n\nBut there were men who bravely stood up to stop it."
+        }
+      ]
+    }
+  ]
+}

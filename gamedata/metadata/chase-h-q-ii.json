@@ -1,0 +1,171 @@
+{
+  "title": "Chase H.Q. II",
+  "category": "Games",
+  "developer": "I.T.L",
+  "genres": [
+    "Action",
+    "Racing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.6129
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11106-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-11106"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Taito America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "f39e4bf2",
+          "md5": "93cacc2d10b6176afa16e4d08ab6ee1c",
+          "sha1": "47c8c173980749aca075b9b3278c0df89a21303f",
+          "sha256": "360601a07d9a42981de610ebc009998f9d52db6ecf81741533c294d32b7aa54b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Chase H.Q. II (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Hit-N-Bust!\n\nIt's your job to bust suspects that are too fast for the Highway Patrol. As a member of the elite Chase division you have an arsenal of built vehicles to choose from: a screaming sports car, a ferocious 4x4, and a souped Semi. You'll need them all as you nail criminals from the urban jungles to the snow choked mountains. And we mean nail. These bad guys don't give up until you batter their cars into scrap metal. Based on the smash arcade hit, Chase H.Q. II tears up the road.\n\nThree Awesome Vehicles to Choose From!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11163-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーパーＨ.Ｑ."
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Super H.Q."
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-11163"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Taito"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-10-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ab2c52b0",
+          "md5": "1801efc4655e4523f1b7221d6b169ec9",
+          "sha1": "0598e452e3d42b5e714bf5b32834000607483813",
+          "sha256": "43eee822891973acafa7ca532ba4c99bc4d6ee18e440015626e662ec6036ee3c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super H.Q. (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "あの\"CHASE H.Q.\"がバージョンアップしてここに登場!!\n\n前作のスリルと興奮そのままに、新たにカーセレクトの要素をプラス。スポーツ、4WD、セミトラックの3タイプを乗りこなし、全5ステージを駆けぬけろ!!新なる3台のマシンの咆哮がチェイス・スピリッツを呼び醒す。\n\n狙った悪は、逃がさない――。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The famous \"Chase H.Q.\" is here, upgraded!!\n\nWith all the thrills and excitement of the original, a new car select element has been added. Master three types - sports car, 4WD and semi truck - and race through all 5 stages!! The roar of 3 new machines awakens the chase spirit.\n\nOnce targeted, the bad guys won't get away."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1228-00"
+      ],
+      "action_replay": [
+        {
+          "name": "All modes are for 2 Players",
+          "code": "FFFDE7:0001"
+        },
+        {
+          "name": "Infinite Power",
+          "code": "FFF1A0:0D80"
+        },
+        {
+          "name": "Infinite Speed",
+          "code": "FFF1A2:0D80"
+        },
+        {
+          "name": "Infinite Stamina",
+          "code": "FFF1A4:0D80"
+        },
+        {
+          "name": "P1 Infinite Health",
+          "code": "FFF112:0999"
+        },
+        {
+          "name": "P2 Infinite Health",
+          "code": "FFF1F2:0999"
+        },
+        {
+          "name": "Rounds Only Last a Few Seconds",
+          "code": "FFF039:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1228-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Always Win The Fight",
+          "code": "AAYA-AA3R"
+        },
+        {
+          "name": "Attributes aren't reduced after a fight",
+          "code": "RH9A-A6TE"
+        },
+        {
+          "name": "Automatically skips the \"ready to Rumble\" introduction",
+          "code": "BADT-AAMT"
+        },
+        {
+          "name": "Blocks Don't Work",
+          "code": "E3CT-AA74"
+        },
+        {
+          "name": "Can Never Be Knocked Down Or Stun When Hit",
+          "code": "AVJA-AA2J"
+        },
+        {
+          "name": "Fast Mode",
+          "code": "KFKA-AACC"
+        },
+        {
+          "name": "Go to Secret Cheat Menu before every Fight",
+          "code": "ATJA-CA58"
+        },
+        {
+          "name": "Hit The CPU Anywhere",
+          "code": "JVJA-AAXA"
+        },
+        {
+          "name": "Infinite rounds (must win by knockout)",
+          "code": "AJ4T-AA2A"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "ANXT-AACN"
+        },
+        {
+          "name": "Only Created Boxers Fight Fast",
+          "code": "AART-AAT0"
+        },
+        {
+          "name": "Pick as many training items as you want",
+          "code": "RH9T-A6VN\nBM9T-AA9W"
+        },
+        {
+          "name": "Player 1 Is Invincible And Can Hit Anywhere",
+          "code": "3ZCT-B3LC"
+        },
+        {
+          "name": "Player 2 Is Invincible And Can Hit Anywhere",
+          "code": "33CT-BZLC"
+        },
+        {
+          "name": "Player 2's face is missing (while boxing)",
+          "code": "BBAA-BALT"
+        },
+        {
+          "name": "Rounds are infinitely long (must win by knockout)",
+          "code": "CTXT-AA46"
+        },
+        {
+          "name": "Set attributes to whatever you want when creating a new boxer",
+          "code": "RH7A-A6YA"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1228-00"
+      ],
+      "crc32": [
+        "6e3621d5"
+      ],
+      "game_genie": [
+        {
+          "name": "Both Players Has Powerful Punches",
+          "code": "AASA-AAA2"
+        },
+        {
+          "name": "Color code 1",
+          "code": "8JXA-AASJ"
+        },
+        {
+          "name": "Leaves off the last letter of the name of both boxers (don't know if this can be used to rename boxers or not)",
+          "code": "TBAT-AAER"
+        },
+        {
+          "name": "no Introduction On the Gameplay",
+          "code": "AATA-AA1N"
+        },
+        {
+          "name": "Rounds are 1 minute",
+          "code": "BJ6A-ACD6"
+        },
+        {
+          "name": "Rounds are 2 minutes",
+          "code": "BJ6A-AED6"
+        },
+        {
+          "name": "Rounds are 4 minutes",
+          "code": "BJ6A-AJD6"
+        },
+        {
+          "name": "Rounds are 6 minutes",
+          "code": "BJ6A-AND6"
+        },
+        {
+          "name": "Rounds are 9 minutes",
+          "code": "BJ6A-AWD6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enables Picking All Training Items",
+          "code": "FFF951:0008"
+        }
+      ]
+    }
+  ]
+}

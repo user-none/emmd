@@ -1,0 +1,144 @@
+{
+  "title": "Ecco Jr.",
+  "category": "Games",
+  "developer": "Novotrade Interactive",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Education"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1554-00",
+      "regions": [
+        "us",
+        "au"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1554"
+        },
+        {
+          "region": "au",
+          "number": "FECC03SMC"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-04"
+        },
+        {
+          "region": "au",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "6c6f4b89",
+          "md5": "ca7fa198e67d77b348111d57a6ad9df1",
+          "sha1": "0b493ef23874f82606d4fd22c2380b289247aa9f",
+          "sha256": "bc4c5e6571ca8a58996fb92138c4ec0f97a6d69a610331aad2e89267c8cc0bbd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ecco Jr. (USA, Australia)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Ecco The Dolphin's adventurous ocean home is a sea of surprises! Dive into the delights of mini-games, music and comic mischief at just the right speed for young explorers!\n\n- Play a raft of challenging games, like Hide and Seek, Tickle Tag, and What's Missing? Or explore til your fins get floppy in Discovery Mode, where the biggest challenge is which way to go next!\n- Play as Ecco or as one of his two salty new friends - Tara, the young orca or Kitnee, the baby bottlenose dolphin!\n- Sing to colorful crystals in the Sea of Knowledge and find pearls of wisdom. Learn real facts about the ocean and those who live in it!\n- Find the rings and carry them to their special places. Play a melody when Ecco swims through every one!\n- Positive, long-lasting gameplay, specially designed for parents and children to share!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1554-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "au"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3c517975",
+          "md5": "ca8c0a6917554496bf6a08d8f00fb317",
+          "sha1": "636d2fb5f865f916e4a9fe0ff1819fcbc61b4258",
+          "sha256": "1e28f3231e358473b9be00925466e024a60d3317e9054a826922e02fb44d8f9f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ecco Jr. (USA, Australia) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "title": "Stormlord",
+  "category": "Games",
+  "developer": "Punk Development",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.5757
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-56026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "56026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "RazorSoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "39ab50a5",
+          "md5": "73070170122193915b7f8af945ef426c",
+          "sha1": "1bf4b58d50fdc0fdc173ce3dcadcc5d9b58f0723",
+          "sha256": "7d13314df6406e82549383cd1d8789e193066a909c89fe84962496df23f6fcef",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Stormlord (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Prepare to enter worlds of terror, where daylight battles the darkened night.\n\nYou, StormLord, have been summoned to the valley of the Enchanted Realm to rescue the entombed princesses captured by the Evil Rotting Crone.\n\nOnly you possess the power and fury necessary to vanquish all who dare oppose you. Prepare to charge into battle with the Dreaded Draconian Fire Dogs.\n\nRescue the entombed princesses hidden throughout the desolate world. Fight to survive so that the legend of StormLord will be told for centuries."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49113-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ストームロード"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-49113"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Micro World"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-03-27"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "0b440fed",
+          "md5": "689634797f5da35d026593fb240f5fe0",
+          "sha1": "fe06ea2d7fcccecce337a535ae683c31aae4a637",
+          "sha256": "7a7126af58b9bbcc89f31cba27aaa44e8b6142e91726299a773fb2dbf84fe8df",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Stormlord (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "魔王ロッティングクローンに捕らえられ、荒れ果てた世界に隠された妖精たち。この気高い捕らわれ人を救うべく呼び出されたストームロードは、いまもっとも危険な旅人となり、魔法の王国の谷間に向かった……。\n\n待ち受ける謎と試練。アメリカで大ヒットした話題のゲームがここに上陸。スリルと感動はそのままに、メガドライブで楽しめる！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Captured by the demon queen Rotting Crone, fairies have been hidden throughout a devastated world. Summoned to rescue these noble captives, Stormlord has now become the most dangerous of travelers and set out for the valleys of the magic kingdom......\n\nMysteries and trials await. The much-talked-about game that was a big hit in America has landed here. With its thrills and emotion intact, you can enjoy it on the Mega Drive!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "title": "Formula One",
+  "category": "Games",
+  "developer": "Lankhor",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08806600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-88066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Domark"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ccd73738",
+          "md5": "7247829ab401477e4141e5f5b3077f0c",
+          "sha1": "8f8edd8e6846cbba1b46f8eb9015b195ccc4acf9",
+          "sha256": "b71858f50eb126d96fc702cc48c1f9f7ae1b2404a61a7e8960fe3fcb5b58fc63",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Formula One (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "This isn't just a fast game...it's the fastest racing game ever on Genesis! In Formula One, your car could reach a blistering 200mph - and it's speed you can feel. And if that's not fast enough for your lead foot, check out our Turbo Mode - kick in the afterburners and scream past the grandstands at a cool 220! Only Formula One by Domark can give you that rush.\n\nStrap on your helmet and buckle-up 'cause you're gonna race against the real pros of Formula One World Championship - on 12 international circuits including England's super-fast Silverstone raceway and the world famous Monaco track at Monte Carlo. Or, go head-to-head against a friend using our simultaneous split-screen technology. Either way, use your experience to \"dial-in\" wing adjustment and tire style to maximize performance on each track for an experience so real you may forget to take a pit stop...\n\nFormula One. It's faster than fast!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-88066000",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "F1"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-88066-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Domark"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-11-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "fbdd4520",
+          "md5": "b065e4a01adcfd6af4c96b950b832100",
+          "sha1": "a8327157f6537f4cd5daaff648864e8e0bf945f1",
+          "sha256": "473d11cbee0e9d89fa25d64b825f8f300db75089297ecbe4f64ad8ae3dc08c75",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "F1 (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "F1 is an Official Formula One Racing Game. It's also the fastest, most authentic, most thrilling Mega Drive racing game yet. Battle it out on the real Formula One Circuits against the real teams and the real drivers of the FIA Formula One World Championship."
+        }
+      ]
+    }
+  ]
+}

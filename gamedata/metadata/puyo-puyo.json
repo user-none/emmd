@@ -1,0 +1,109 @@
+{
+  "title": "Puyo Puyo",
+  "category": "Games",
+  "developer": "Compile",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.7651
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4082-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ぷよぷよ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4082"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-12-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "7f26614e",
+          "md5": "c723d1079157ab78e160b26ac5091d74",
+          "sha1": "02656b5707cf9452d4cf48378ffd3a95dc84e9c5",
+          "sha256": "963abf6672c5875b26fd4cd010aa6d280ba9fe3081be46ec86b399e61262b167",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Puyo Puyo (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "エキサイティブル100%パズルゲーム"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A 100% excitable puzzle game"
+        }
+      ]
+    }
+  ]
+}

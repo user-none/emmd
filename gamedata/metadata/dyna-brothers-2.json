@@ -1,0 +1,126 @@
+{
+  "title": "Dyna Brothers 2",
+  "category": "Games",
+  "developer": "CRI",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.8007
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-68063-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ダイナブラザーズ２"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-68063"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "CRI"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-12-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "47e0a64e",
+          "md5": "1026ca6fd47327baa2aef68e047dfd55",
+          "sha1": "0d6c3d9eb0cb9a56ab91b7507b09473b078e773c",
+          "sha256": "a74d1033be3193ce398f6f6fe4a9129f1849f45087a5ea4166a49cd2dd88896e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dyna Brothers 2 (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "エコロジカル・アクティブ・シミュレーション　新“弱肉強食”システム完成！めったにない面白さである。\n\n自然界の生態系を超リアルに、そして妙に愉快に再現！！\n\n大自然の力で緑を広げ、恐竜を育て、そして敵を倒すのだ。\n\nキャラクターの動きは最大２００パターン以上！独自開発の人工知能で、全ての生物が生きている！\n\n- 性格が悪いほど有利！？　白熱の２Ｐ対戦！！\n- 超初心者も安心の練習モードあり"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Ecological Active Simulation - the new \"survival of the fittest\" system is complete! It is fun like no other.\n\nThe ecosystem of the natural world, recreated super-realistically, and strangely hilariously!!\n\nSpread greenery with the power of nature, raise dinosaurs, and then defeat the enemy.\n\nCharacters move in up to more than 200 patterns! With proprietary artificial intelligence, every living thing is alive!\n\n- The nastier the personality, the bigger the advantage!? Red-hot 2P versus battles!!\n- A practice mode puts even complete beginners at ease"
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-68063-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Dyna Brothers 2 Special"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2621440,
+          "crc32": "ba3554bc",
+          "md5": "53f0bcf292f2b7a01d11b2061abb92e7",
+          "sha1": "8e10298dfff521397f0e82d1787e701d6928750b",
+          "sha256": "1d3f08e235fa8e51b9656820fabfb5b703acaf36bc34d5378a3f9613d453bb76",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dyna Brothers 2 Special (Japan) (Virtual Console)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

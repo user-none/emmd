@@ -1,0 +1,50 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Default difficulty is Hard",
+          "code": "AAWA-AAFT"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AKXA-AA5R"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKRT-AA8T"
+        },
+        {
+          "name": "Invincibility",
+          "code": "MCWA-AA4R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0WA-A6WL\nR0VT-A60T"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZWT-A6VG"
+        },
+        {
+          "name": "Invincibility after hit",
+          "code": "AK8T-AA2W"
+        },
+        {
+          "name": "Special Attacks dont reduce health",
+          "code": "AKWA-AA5A"
+        },
+        {
+          "name": "Start with 9 Lives",
+          "code": "BEWT-AAF4"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have Fan Weapon",
+          "code": "FFFE34:0001"
+        }
+      ]
+    }
+  ]
+}

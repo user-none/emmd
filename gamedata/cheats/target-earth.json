@@ -1,0 +1,357 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-25013-00"
+      ],
+      "code": "AWAT-AA4E"
+    },
+    {
+      "ids": [
+        "T-25046-00"
+      ],
+      "code": "ALAT-AA4J"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Shot Kill Enemies And Bosses",
+          "code": "ABGT-AADT"
+        },
+        {
+          "name": "Infinite 150BZ",
+          "code": "RHWA-A6TN"
+        },
+        {
+          "name": "Infinite 25-SC",
+          "code": "RHTT-A60A"
+        },
+        {
+          "name": "Infinite 40-SC",
+          "code": "RHVA-A6XN"
+        },
+        {
+          "name": "Infinite BURST",
+          "code": "RHXT-A6V6"
+        },
+        {
+          "name": "Infinite D-D",
+          "code": "RHXA-A6ZN"
+        },
+        {
+          "name": "Infinite E-AS",
+          "code": "RHWT-A61A"
+        },
+        {
+          "name": "Infinite E-CH",
+          "code": "RHXA-A6W8"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9TVA-BCKW\nAAVA-BABY\nJTVA-BBK0"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AKGT-AA8R\nAL8A-AA9R\nAL8A-AA8T\nAKXA-AA4A\nAJ7T-AA20\nAKZT-AA5Y\nAL5T-AA60\nAK0A-AA78\nAL4T-AA92\nAJ8T-AA7J"
+        },
+        {
+          "name": "Infinite GL",
+          "code": "RHVT-A6VL"
+        },
+        {
+          "name": "Infinite HG-GUN",
+          "code": "RHTT-A6WY"
+        },
+        {
+          "name": "Infinite LG-GUN",
+          "code": "AMTA-AA72"
+        },
+        {
+          "name": "Infinite M.POD",
+          "code": "RHWT-A6YA"
+        },
+        {
+          "name": "Infinite MGL",
+          "code": "RHVT-A6ZL"
+        },
+        {
+          "name": "Infinite Missile",
+          "code": "RHWA-A608"
+        },
+        {
+          "name": "Untouchable/Invincibility",
+          "code": "RZGT-A6YN\nR08A-A60R\nRZXA-A6V2\nRY7T-A6T0\nRZZT-A6XY\nRZGT-A6YJ\nR05T-A6Y0\nR04T-A612\nRY8T-A6ZJ"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "01278f1c",
+        "cddf62d3"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Weapons",
+          "code": "FFD09B:0099\nFFD09D:0099\nFFD0A1:0099\nFFD0A3:0099\nFFD0A5:0099"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-25046-00"
+      ],
+      "game_genie": [
+        {
+          "name": "0 continues instead of 2",
+          "code": "ADZT-AAGA"
+        },
+        {
+          "name": "150 BZ weapon carries 25 rounds instead of 50",
+          "code": "EZ8A-AAC6"
+        },
+        {
+          "name": "150 BZ weapon carries 99 rounds",
+          "code": "XF8A-AAC6"
+        },
+        {
+          "name": "150 BZ weapon carries infinite ammo",
+          "code": "THWA-AETE"
+        },
+        {
+          "name": "203 BZ weapon carries 20 rounds instead of 40",
+          "code": "EB8A-AAC8"
+        },
+        {
+          "name": "203 BZ weapon carries 99 rounds",
+          "code": "XF8A-AAC8"
+        },
+        {
+          "name": "203 BZ weapon carries infinite ammo",
+          "code": "THWA-AEYE"
+        },
+        {
+          "name": "25-SC weapon carries 30 rounds instead of 60",
+          "code": "GB8A-AACY"
+        },
+        {
+          "name": "25-SC weapon carries 99 rounds",
+          "code": "XF8A-AACY"
+        },
+        {
+          "name": "25-SC weapon carries infinite ammo",
+          "code": "THTT-AEZ2"
+        },
+        {
+          "name": "4 continues",
+          "code": "AXZT-AAGA"
+        },
+        {
+          "name": "40-SC weapon carries 25 rounds",
+          "code": "EZ8A-AAC0"
+        },
+        {
+          "name": "40-SC weapon carries 99 rounds",
+          "code": "XF8A-AAC0"
+        },
+        {
+          "name": "40-SC weapon carries infinite ammo",
+          "code": "THVA-AEXE"
+        },
+        {
+          "name": "9 continues",
+          "code": "BHZT-AAGA"
+        },
+        {
+          "name": "Burst Attacker carries 5 rounds instead of 10",
+          "code": "AZ8A-AADL"
+        },
+        {
+          "name": "Burst Attacker carries 99 rounds",
+          "code": "XF8A-AADL"
+        },
+        {
+          "name": "Burst Attacker carries infinite ammo",
+          "code": "THXT-AEVY"
+        },
+        {
+          "name": "Chron cyborg cannot harm Rex",
+          "code": "AJ7T-AA20"
+        },
+        {
+          "name": "DD weapon carries 15 rounds instead of 30",
+          "code": "CZ8A-AADJ"
+        },
+        {
+          "name": "DD weapon carries 99 rounds",
+          "code": "XF8A-AADJ"
+        },
+        {
+          "name": "DD weapon carries infinite ammo",
+          "code": "THXA-AEZE"
+        },
+        {
+          "name": "E-AS weapon carries 35 rounds instead of 70",
+          "code": "GZ8A-AADE"
+        },
+        {
+          "name": "E-AS weapon carries 99 rounds",
+          "code": "XF8A-AADE"
+        },
+        {
+          "name": "E-AS weapon carries infinite ammo",
+          "code": "THWT-AE02"
+        },
+        {
+          "name": "E-CN weapon carries 30 rounds instead of 55",
+          "code": "GB8A-AADG"
+        },
+        {
+          "name": "E-CN weapon carries 99 rounds",
+          "code": "XF8A-AADG"
+        },
+        {
+          "name": "E-CN weapon carries infinite ammo",
+          "code": "THXA-AEW0"
+        },
+        {
+          "name": "GL weapon carries 25 grenades instead of 50",
+          "code": "EZ8A-AAC2"
+        },
+        {
+          "name": "GL weapon carries 99 grenades",
+          "code": "XF8A-AAC2"
+        },
+        {
+          "name": "GL weapon carries infinite grenades",
+          "code": "THVT-AEVC"
+        },
+        {
+          "name": "Go to stage 3 after stage 1",
+          "code": "358A-A396"
+        },
+        {
+          "name": "Go to stage 4 after stage 1",
+          "code": "SD8A-A596"
+        },
+        {
+          "name": "Go to stage 5 after stage 1",
+          "code": "KM8A-A996"
+        },
+        {
+          "name": "Go to stage 6 after stage 1",
+          "code": "7M8A-A996"
+        },
+        {
+          "name": "Go to stage 7 after stage 1",
+          "code": "JD8A-BD96"
+        },
+        {
+          "name": "Go to stage 8 after stage 1",
+          "code": "DX8A-BF96"
+        },
+        {
+          "name": "HG gun carries 10 rounds instead of 20",
+          "code": "CB8A-AACW"
+        },
+        {
+          "name": "HG gun carries 99 rounds",
+          "code": "XF8A-AACW"
+        },
+        {
+          "name": "HG gun carries infinite ammo",
+          "code": "THTT-AEWN"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "AMZT-AA4L"
+        },
+        {
+          "name": "M-POD weapon carries 25 rounds instead of 50",
+          "code": "EZ8A-AADC"
+        },
+        {
+          "name": "M-POD weapon carries 99 rounds",
+          "code": "XF8A-AADC"
+        },
+        {
+          "name": "M-POD weapon carries infinite ammo",
+          "code": "THWT-AEX2"
+        },
+        {
+          "name": "MGL weapon carries 20 grenades instead of 45",
+          "code": "EB8A-AAC4"
+        },
+        {
+          "name": "MGL weapon carries 99 grenades",
+          "code": "XF8A-AAC4"
+        },
+        {
+          "name": "MGL weapon carries infinite grenades",
+          "code": "THVT-AEZC"
+        },
+        {
+          "name": "MISSILE weapon carries 25 rounds instead of 50",
+          "code": "EZ8A-AADA"
+        },
+        {
+          "name": "MISSILE weapon carries 99 rounds",
+          "code": "XF8A-AADA"
+        },
+        {
+          "name": "MISSILE weapon carries infinite ammo",
+          "code": "THWA-AE00"
+        },
+        {
+          "name": "Rance's death ray cannot harm Rex",
+          "code": "AL4T-AA92\nAK0A-AA78\nAL5T-AA60"
+        },
+        {
+          "name": "Rex cannot be electrocuted",
+          "code": "AKXA-AA4A"
+        },
+        {
+          "name": "Rex cannot burn up re-entering atmosphere",
+          "code": "AL8A-AA8T\nAL8A-AA9R"
+        },
+        {
+          "name": "Rex is impervious to most enemy fire",
+          "code": "AKGT-AA8R"
+        },
+        {
+          "name": "Rex is invisible to most enemy fire",
+          "code": "2VGT-AA8J"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have LG-Gun",
+          "code": "FFD057:0001"
+        },
+        {
+          "name": "Infinite LG-Gun",
+          "code": "FFD09B:0099"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-25046-00"
+      ],
+      "crc32": [
+        "cddf62d3"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite 25-SC",
+          "code": "FFD09D:0099"
+        },
+        {
+          "name": "Infinite D-D",
+          "code": "FFD09F:0099"
+        }
+      ]
+    }
+  ]
+}

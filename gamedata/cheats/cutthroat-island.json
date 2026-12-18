@@ -1,0 +1,49 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-81516-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AL3V-WA82"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "RFBB-Y6YG"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R02B-W6YW"
+        },
+        {
+          "name": "Stage Select Menu Opens At Title Screen",
+          "code": "1G8B-Y6VJ\nD08B-YABL\nSC8B-Y7BN\n1WHV-58AT\n1WHV-58AY\nFWRV-5AM6\n1WRV-58D8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy P1",
+          "code": "FF07CD:002F"
+        },
+        {
+          "name": "Infinite Energy P2",
+          "code": "FF082B:002F"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF20E5:0009"
+        },
+        {
+          "name": "Infinite Lives P2",
+          "code": "FF20E7:0009"
+        },
+        {
+          "name": "Kill Enemies in 1 Hit",
+          "code": "FF0DAD:0000\nFF0E3B:0000\nFF03C9:0000"
+        }
+      ]
+    }
+  ]
+}

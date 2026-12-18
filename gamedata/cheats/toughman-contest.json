@@ -1,0 +1,72 @@
+{
+  "master_codes": [
+    {
+      "code": "R18D-86XW",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "All the Moves",
+          "code": "9T8A-BCPG"
+        },
+        {
+          "name": "Caffeinated Mode",
+          "code": "9T8A-BCP8"
+        },
+        {
+          "name": "Director's Cut",
+          "code": "9T8A-BCPW"
+        },
+        {
+          "name": "Green Thang",
+          "code": "9T8A-BCPN"
+        },
+        {
+          "name": "Iron Man",
+          "code": "9T8A-BCRT"
+        },
+        {
+          "name": "Little Napoleon",
+          "code": "9T8A-BCR0"
+        },
+        {
+          "name": "Nuclear Waste Man",
+          "code": "9T8A-BCP2"
+        },
+        {
+          "name": "Stealth Mode",
+          "code": "9T8A-BCRL"
+        },
+        {
+          "name": "To the Death",
+          "code": "9T8A-BCR6"
+        },
+        {
+          "name": "Whoop Ass Mode",
+          "code": "9T8A-BCRE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P1",
+          "code": "FFF78B:0063"
+        },
+        {
+          "name": "Infinite Time (Minutes)",
+          "code": "FFFA59:0001"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FFFA5B:0044"
+        },
+        {
+          "name": "No Health P2/CPU",
+          "code": "FFFAC7:0000\nFFFBF5:0000"
+        }
+      ]
+    }
+  ]
+}

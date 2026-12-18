@@ -1,0 +1,223 @@
+{
+  "title": "The Great Circus Mystery Starring Mickey & Minnie",
+  "category": "Games",
+  "developer": "Capcom",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.8181
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-12076-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-12076"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Capcom USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "14744883",
+          "md5": "b51204d15148b5856d41eb29d23d242c",
+          "sha1": "f2df9807fe2659e8f8e6ea43b2031a6abd980873",
+          "sha256": "f0bde1d3fbc04bacc5f523918a045d4d1024bb47470d84065be38f290d20f7d7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Great Circus Mystery Starring Mickey & Minnie, The (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's a Topsy-Turvy World at the Circus!\n\nMickey and Minnie plan to spend a fun-filled day at the circus but to their dismay all the performers have disappeared. Some unknown force has replaced them with crazy characters who are out to make Mickey and Minnie's day an unpleasant one. And on top of that, Donald Duck and Pluto are nowhere to be seen.\n\nAs Mickey and Minnie search for clues, the trail leads them beyond the circus. Travel along with our hero and heroine as they explore 6 hostile levels like the Haunted House, Frozen Plains and the Jungle. Use special Safari or Western outfits to fend off the enemy and climb through treacherous terrain looking for Donald and Pluto. Hopefully along the way the happenings at the circus will begin to make sense.\n\n- The cunning investigative skill of both Mickey and Minnie will surely solve The Great Circus Mystery!\n- Search for clues to the mystery and find secret bonus areas in 6 uniquely Disney levels\n- Non-violent fun for the entire family\n- One or two-player simultaneous action at the Circus!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-12063-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ミッキーとミニー マジカルアドベンチャー２"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Great Circus Mystery: Mickey to Minnie Magical Adventure 2"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-12063"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Capcom"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-12-16"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "5aa0f3a0",
+          "md5": "6ee9350e11ba6a5ac14f6ef9094f68b4",
+          "sha1": "0341c231c268b61add922c5c3bf5ab2f9dfbf88f",
+          "sha256": "09352044b26bf9548a20b3108800caedf2cee9b0b60dc8b1ab0d5ae81aa5246c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Great Circus Mystery - Mickey to Minnie Magical Adventure 2 (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ミッキーとミニーが大活躍。ピート男爵の悪事は許さないぞ！\n\nサーカスが荒らされてしまった！ますます広がるピート男爵の悪事を止めるため、お城へ向かうミッキーとミニー。スイーパー、レンジャー、カウボーイ＆カウガールの３つのコスチュームもうまく使って、闇の支配者ピート男爵を倒そう！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Mickey and Minnie spring into action. Baron Pete's evil deeds will not be forgiven!\n\nThe circus has been wrecked! To stop the ever-spreading evil deeds of Baron Pete, Mickey and Minnie head for the castle. Make good use of the three costumes - Sweeper, Ranger, and Cowboy & Cowgirl - and defeat Baron Pete, the ruler of darkness!"
+        }
+      ]
+    }
+  ]
+}

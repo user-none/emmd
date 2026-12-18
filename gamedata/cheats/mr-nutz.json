@@ -1,0 +1,74 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Controllable Jump",
+          "code": "ADWT-BAFR"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AT2T-EA5T"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AXPT-AA52"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "RHPT-A6XY"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "BJ6A-CA6L"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "HT6A-DAM6\nBJ6A-CAD8"
+        },
+        {
+          "name": "Invincibility",
+          "code": "DWAT-CN4A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "HWAT-DAK6\nALAT-CAB8"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RY2T-C6XW\nR15A-A6XN\nR1FT-C6Y0\nR1FT-C6V6\nR1ZT-A6WC\nR1PA-A610\nRYCT-C6TG\nR11T-A6YE\nAMFT-CA4G\nR1FT-C6WE\nRYWA-E6ZR"
+        },
+        {
+          "name": "Re-Enable Password (AAAAAA)",
+          "code": "NFJT-EC3N\nNFJT-EC3R\nNFJT-EC3T"
+        },
+        {
+          "name": "Skip Levels In Game Hold A+B+C+Left+Down",
+          "code": "AMFT-AA7E"
+        },
+        {
+          "name": "To get rid of the flicker with the above Invincibility cheat",
+          "code": "A4AT-CA40"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "FFF673:000A"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFF545:00B2"
+        },
+        {
+          "name": "Infinite Nuts",
+          "code": "FFE6FF:0009"
+        },
+        {
+          "name": "Jump in mid air with a very slow descent",
+          "code": "FFE05B:0000"
+        }
+      ]
+    }
+  ]
+}

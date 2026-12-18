@@ -1,0 +1,228 @@
+{
+  "title": "Tom and Jerry: Frantic Antics!",
+  "category": "Games",
+  "developer": "Beam Software",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-112016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-112016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Hi-Tech Expressions"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12"
+        }
+      ],
+      "barcodes": [
+        "0 96427 01155 2"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3044460c",
+          "md5": "61246a57e46da52d32d934edea7b628f",
+          "sha1": "09dd23ab18dcaf4e21754992a898504188bd76f2",
+          "sha256": "2aac461f391aeb2b198654761726dd00481871818dcdbdfa973e937503406917",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tom and Jerry - Frantic Antics! (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "They're back! The world's wildest cat and mouse team returns in an all-new animated adventure filled with non-stop action, frantic antics and an outrageous bunch of baddies!\n\nThis time out, it's up to you to help both Tom and Jerry save their new friend, Robyn, from some fiendish foes - including cruel Captain Kiddie and the evil Aunty Figg. Together you'll have to conquer 8 completely chaotic levels filled with awesome obstacles and incredible enemies - all while trying to grab as much cheese and fish as you can get your paws on!\n\nAnything can happen, so keep an eye out for hidden surprises and special bonuses that can boost your power and protect you from harm. If you're fast, smart and lucky, you'll escape from the burning cabin in the woods and reunite Robyn with her father.\n\nAnd remember, you're here to beat the bad guys - not each other! So get it together, guys. Robyn's counting on you!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-112016",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b9992e1c",
+          "md5": "104fa78c21ca6cdae5c5bb8f697dfa53",
+          "sha1": "a785c642bdcce284e6a607bb68e3993a176f4361",
+          "sha256": "d04fe973a8f80258e5ebb39d9b99f5a8897aa8e75b9f3b59867b96e9c704a782",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tom and Jerry - Frantic Antics! (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-166013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "トムとジェリー"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Tom and Jerry"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-166013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Altron"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-12-16"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f800c814",
+          "md5": "f9ba25f978dac5d0bae9170d0ef6fc15",
+          "sha1": "736d015e29fa98980399dfaa8118b4baa5dff393",
+          "sha256": "77218ea8db0e1a4509a1ddf15764a88c4e232db0b88a6b25105b0d6131cceebb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tom and Jerry (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "史上最小にして、最強の2匹!\n\nいつものように、のんきに散歩から帰ってきたトムが見たものは、まさに取り壊されようとしているわが家だった。「なんてこった!中にはまだ、ジェリーがいるんだぞ〜!」ケンカばかりしていても、大切な友達。トムは危険を承知で、ジェリーを救出に向かった!\n\nボクらの家を壊すのは誰?!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The smallest, and strongest, pair in history!\n\nComing home from a leisurely walk as usual, what Tom saw was his house about to be torn down. \"Oh no! Jerry's still inside!\" Even though they're always fighting, he's a precious friend. Knowing the danger, Tom set off to rescue Jerry!\n\nWho's wrecking our house?!"
+        }
+      ]
+    }
+  ]
+}

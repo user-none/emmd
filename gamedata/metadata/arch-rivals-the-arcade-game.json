@@ -1,0 +1,132 @@
+{
+  "title": "Arch Rivals: The Arcade Game",
+  "category": "Games",
+  "developer": "Arc Developments",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 40
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "GM_T-08105600",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81056"
+        },
+        {
+          "region": "eu",
+          "number": "T-81056-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-05"
+        },
+        {
+          "region": "eu",
+          "date": "1992-11-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "e389d7e7",
+          "md5": "d97ddf989c558f01a1da1f23e728f935",
+          "sha1": "2bfbe4698f13ade720dbfe10cebf02fe51e5e6ef",
+          "sha256": "bdebf908ba358312e71a2d5518d2e4675d7a1e6f3c91b56db561269e075afb2c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Arch Rivals - The Arcade Game (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The real arcade action between the Arch Rivals is really hot, 'cause tonight, there're no fouls!\n\nWhat?! No Fouls?\n\nThat's right. No Fouls! This is basketball where breaking the rules is part of the rules! If you can't block a shot - knock your opponent's block off. If you can't steal the ball - steal his shorts! Arch Rivals also takes real B-ball skills like passing, shooting, ball handling, slam dunks, and 3 point shots.\n\nAll the \"in your face\" action and courtside sound effects of the arcade smash. It's not just basketball... it's a basketBRAWL!"
+        }
+      ]
+    }
+  ]
+}

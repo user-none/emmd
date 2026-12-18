@@ -1,0 +1,233 @@
+{
+  "title": "Power Monger",
+  "category": "Games",
+  "developer": "Bullfrog Productions",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.9
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50426-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "710501"
+        },
+        {
+          "region": "eu",
+          "number": "E139SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993"
+        },
+        {
+          "region": "eu",
+          "date": "1993-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "fb599b86",
+          "md5": "72db40c6dd4046e02fa068ccce6f21b1",
+          "sha1": "f088e8cdb90c037b4ce1c5ae600a75f4e4219c87",
+          "sha256": "ca348fe616579f7fe186637b2a5df94d69e7ecd7f19a0b3dcf5ae984a217e4dd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Power Monger (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "In a World Without Kings, Power Is the Only Law\n\nNo leader yet controls the destiny of this new world. Can you? Unite each territory by word or by sword or face bitter defeat at the hands of the other Power Mongers."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106103-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "パワーモンガー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20011"
+        },
+        {
+          "region": "kr",
+          "number": "GM8105JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-06-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "553289b3",
+          "md5": "4096d4e55de03b6999e1663a91b89b74",
+          "sha1": "f0a48f25d87f7a6d17ff76f5e29ea7be2d430ce4",
+          "sha256": "0c1515781a08f22debf9f2c8eee9a177fddfe075907f867d053a26dbc282f701",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Power Monger (Japan, Korea) (Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ある夜、突然襲った天変地異により、強大な勢力をもった国家が消滅した。それまで絶大な権力を握っていた国家は、一夜にして、その力を失ったのである。天変地異を逃れた王は、生き残った家臣とともに大海へと旅立った。新たな大陸を見つけ、もう一度権力を手にすること。それが、王の最後の野望であった。\n\n全195面からなるマップを占領するのがゲームの目的。\n\nひとつのマップに攻め入って人口の3分の2を支配下に治め、占領に成功すると次のマップに進める。時には柔軟に、時には強行に戦いを進める必要がある。\n\nマップ上に登場する小さなキャラクターのひとりひとりが名前、年齢、職業などをもっている。マップ上では、四季が移り変わり、羊や鳥のさえずり、森の木を切る音がゲームを盛り上げる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "One night, a sudden natural cataclysm destroyed a nation of great power. The nation that had until then held absolute power lost that power in a single night. The king, having escaped the cataclysm, set out across the great sea with his surviving retainers. To find a new continent and take power into his hands once more. That was the king's final ambition.\n\nThe goal of the game is to conquer a map made up of 195 areas in all.\n\nInvade a map and bring two thirds of its population under your control; succeed in conquering it and you can advance to the next map. At times you must wage war flexibly, at times by force.\n\nEach of the small characters that appear on the map has a name, an age, an occupation and more. On the map, the four seasons change, and the bleating of sheep, the singing of birds and the sound of trees being felled in the forest liven up the game."
+        }
+      ]
+    }
+  ]
+}

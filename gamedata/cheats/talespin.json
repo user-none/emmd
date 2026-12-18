@@ -1,0 +1,138 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Auto Attack",
+          "code": "AC0A-CA8E"
+        },
+        {
+          "name": "Baloo Jumps Higher",
+          "code": "9LXT-D982\n9LYA-D99C"
+        },
+        {
+          "name": "Baloo Jumps Lower",
+          "code": "90XT-D982\n90YA-D99C"
+        },
+        {
+          "name": "Baloo Jumps Much Higher",
+          "code": "9GXT-D982\n9GYA-D99C"
+        },
+        {
+          "name": "Burger Prize Worth Same As Star Prize",
+          "code": "EX1A-AA38"
+        },
+        {
+          "name": "Invulnerability (Walk Thru Enemies)",
+          "code": "ABGA-AR3N"
+        },
+        {
+          "name": "Kit Jumps Higher",
+          "code": "9SAA-D94Y\n9SAT-D98E"
+        },
+        {
+          "name": "Kit Jumps Lower",
+          "code": "91AA-D94Y\n91AT-D98E"
+        },
+        {
+          "name": "Kit Jumps Much Higher",
+          "code": "9MAA-D94Y\n9MAT-D98E"
+        },
+        {
+          "name": "Player 1 Starts With 1 Life",
+          "code": "AARA-AAAA"
+        },
+        {
+          "name": "Player 1 Starts With 10 Lives",
+          "code": "BERA-AAAA"
+        },
+        {
+          "name": "Player 1 Starts With 2 Lives",
+          "code": "AERA-AAAA"
+        },
+        {
+          "name": "Player 1 Starts With 3 Lives",
+          "code": "AJRA-AAAA"
+        },
+        {
+          "name": "Player 1 Starts With 6 Lives",
+          "code": "AYRA-AAAA"
+        },
+        {
+          "name": "Player 1 Starts With 8 Lives",
+          "code": "A6RA-AAAA"
+        },
+        {
+          "name": "Player 2 Starts With 1 life",
+          "code": "AARA-AAAG"
+        },
+        {
+          "name": "Player 2 Starts With 10 Lives",
+          "code": "BERA-AAAG"
+        },
+        {
+          "name": "Player 2 Starts With 2 Lives",
+          "code": "AERA-AAAG"
+        },
+        {
+          "name": "Player 2 Starts With 3 Lives",
+          "code": "AJRA-AAAG"
+        },
+        {
+          "name": "Player 2 Starts With 6 Lives",
+          "code": "AYRA-AAAG"
+        },
+        {
+          "name": "Player 2 Starts With 8 Lives",
+          "code": "A6RA-AAAG"
+        },
+        {
+          "name": "Star Prize Is Worth Double",
+          "code": "P11A-BJXW"
+        },
+        {
+          "name": "Star Prize Is Worth Triple",
+          "code": "P11A-BNXW"
+        },
+        {
+          "name": "Start Timer Runs Slower",
+          "code": "AEPT-AADY"
+        },
+        {
+          "name": "Trip Timer Is Disabled",
+          "code": "AJSA-AA9N"
+        },
+        {
+          "name": "Unlimited Continues For Both Players",
+          "code": "AJVA-AA5Y\nAJVT-AA2C\nAMWA-AA3R"
+        },
+        {
+          "name": "Unlimited Health For Both Players",
+          "code": "EMST-CA66"
+        },
+        {
+          "name": "Unlimited Lives For Player 1",
+          "code": "ATST-AA92"
+        },
+        {
+          "name": "Unlimited Lives For Player 2",
+          "code": "ATTA-AA66"
+        },
+        {
+          "name": "Walk Thru Walls",
+          "code": "ABCA-AA9Y"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health (Baloo & Kit)",
+          "code": "FF2BAD:0009"
+        },
+        {
+          "name": "Infinite Lives (Baloo & Kit)",
+          "code": "FF27CD:0009"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Always Green Power-Up",
+          "code": "AA9T-AR7Y"
+        },
+        {
+          "name": "Can select 9 lives in the Option menu",
+          "code": "BEHT-AAF8"
+        },
+        {
+          "name": "Getting Hit By Snowball Gives Green Powerup",
+          "code": "AA8A-AR90\nAAXA-CR5W"
+        },
+        {
+          "name": "Have All Powers",
+          "code": "9TDT-BGRT\nAADT-BA8W\nYTDT-BCG0\nAVCT-AA6J"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AT7T-AA7E"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "ATWT-CA2Y"
+        },
+        {
+          "name": "Infinite Lives P2",
+          "code": "AT8A-AA2T"
+        },
+        {
+          "name": "Infinite Lives P3",
+          "code": "ATWT-CA6G"
+        },
+        {
+          "name": "Invincible Princess",
+          "code": "AAXA-CR3G"
+        },
+        {
+          "name": "Invincible Snowman",
+          "code": "AA8A-AR7N"
+        },
+        {
+          "name": "Jump 5x as high",
+          "code": "JBAT-AAFC"
+        },
+        {
+          "name": "Jump twice as high",
+          "code": "FBAT-AAFC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF003B:0009"
+        }
+      ]
+    }
+  ]
+}

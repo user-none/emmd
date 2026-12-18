@@ -1,0 +1,151 @@
+{
+  "master_codes": [
+    {
+      "code": "HJBT-AA34"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "0 HP for enemy.",
+          "code": "8CPT-F954"
+        },
+        {
+          "name": "Enable Debug Mode and Watch Mode Selections on Main Menu",
+          "code": "9WBT-CGLT\nAGBT-CACW\nAGBT-CACY\n98BT-CAC0\nB4BT-D942"
+        },
+        {
+          "name": "Enable Debug Mode Selection on Main Menu",
+          "code": "CATA-AA76\nBYTA-AAE2"
+        },
+        {
+          "name": "Enable Watch Mode Selection on Main Menu",
+          "code": "CATT-AA3E"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AVNA-EA2W"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "AKPA-EA52"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "2YPT-BGL0\n96PT-AAC2\nWJPT-AWC4\nLAPT-BY4L"
+        },
+        {
+          "name": "You can control an enemy using 2nd joystick.",
+          "code": "ALRT-EAHC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1 Hit Kills P2",
+          "code": "FF0B13:0000"
+        },
+        {
+          "name": "Enable Debug Mode Selection on Main Menu",
+          "code": "FFFF0F:0001"
+        },
+        {
+          "name": "Enable Watch Mode Selection on Main Menu",
+          "code": "FFFF11:0001"
+        },
+        {
+          "name": "Fake Infinite Health P1",
+          "code": "FF0991:0080"
+        },
+        {
+          "name": "Fake Infinite Health P2",
+          "code": "FF0B11:0000"
+        },
+        {
+          "name": "Freeze Timer",
+          "code": "FF0611:0000"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "FF051D:0002"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "FF051D:0063"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FF0993:0080"
+        },
+        {
+          "name": "P1 Infinite Health",
+          "code": "FF0993:0050"
+        },
+        {
+          "name": "P1 Max Power",
+          "code": "FF098D:0002"
+        },
+        {
+          "name": "P1 Min Power",
+          "code": "FF098D:0000"
+        },
+        {
+          "name": "P1 No Health",
+          "code": "FF0993:0000"
+        },
+        {
+          "name": "P2 Infinite Health",
+          "code": "FF0B13:0050"
+        },
+        {
+          "name": "P2 Max Power",
+          "code": "FF0B0D:0002"
+        },
+        {
+          "name": "P2 Min Power",
+          "code": "FF0B0D:0000"
+        },
+        {
+          "name": "Stage Select - Stage 1",
+          "code": "FF0527:00"
+        },
+        {
+          "name": "Stage Select - Stage 10",
+          "code": "FF0527:09"
+        },
+        {
+          "name": "Stage Select - Stage 2",
+          "code": "FF0527:01"
+        },
+        {
+          "name": "Stage Select - Stage 3",
+          "code": "FF0527:02"
+        },
+        {
+          "name": "Stage Select - Stage 4",
+          "code": "FF0527:03"
+        },
+        {
+          "name": "Stage Select - Stage 5",
+          "code": "FF0527:04"
+        },
+        {
+          "name": "Stage Select - Stage 6",
+          "code": "FF0527:05"
+        },
+        {
+          "name": "Stage Select - Stage 7",
+          "code": "FF0527:06"
+        },
+        {
+          "name": "Stage Select - Stage 8",
+          "code": "FF0527:07"
+        },
+        {
+          "name": "Stage Select - Stage 9",
+          "code": "FF0527:08"
+        }
+      ]
+    }
+  ]
+}

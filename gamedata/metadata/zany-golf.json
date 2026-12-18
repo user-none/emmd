@@ -1,0 +1,109 @@
+{
+  "title": "Zany Golf",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 56
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50036-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "701101"
+        },
+        {
+          "region": "eu",
+          "number": "E071SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-10"
+        },
+        {
+          "region": "eu",
+          "date": "1990-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "74ed7607",
+          "md5": "e389d35d584f1db39d6abf9d5b21162e",
+          "sha1": "f1c3b211c91edfed9c96f422cd10633afa43fdf0",
+          "sha256": "e149926121a6ded9afa6188529cf89251ea4d32cd3c79195ad227a034ef3633d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zany Golf (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Miniature Golf Turned on Its Head\n\nIt's unbelieve-a-ball! This wacky game breaks all the laws - even the laws of physics! Chase moving holes and avoid devastating laser blasts. It's like nine addicting arcade games in one."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "title": "Doom Troopers",
+  "category": "Games",
+  "developer": "Playmates Interactive Entertainment",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 2
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-132066-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-132066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Playmates Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "11194414",
+          "md5": "5641bc53143ece5de5d9dbd4e2083dc7",
+          "sha1": "aff5e0651fecbc07d718ed3cea225717ce18a7aa",
+          "sha256": "d2fedd7f024571a4a30d241bca2d66fcd5db60283914c792c611f688b83ad3a2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Doom Troopers (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You want the rush from taking on an army of mutated warriors single-handed? Then you may have what it takes to make it as a Doomtrooper!!! Take on worlds infested with the mutated hordes of Dark Legion Necromutants and teach them the true meaning of fear!\n\nJoin Mitch Hunter and Max Steiner as they take on the galaxy - blazing a trail of smoldering Dark Legion Forces in their onslaught to rid the human outposts of the deadly alien threat. Suit up as a Doomtrooper and get ready for the most action-packed combat you've ever seen! The world is counting on you - don't pass this one up!\n\n- Plenty of damage waiting to be done as you arm yourself with the latest in rapid-fire, cyber-punk weaponry!\n- Detailed battle sequences complete with brutal death scenes as the wounded Dark Legion forces sustain massive hits!\n- Eight incredible levels of interplanetary mayhem with tons of secret areas in this fast-paced action and adventure shoot-out!\n- 2-Player simultaneous cooperative and competitive game play modes!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,204 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-1070-50"
+      ],
+      "code": "RECA-A612"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1070-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Cake worth nothing",
+          "code": "RZ5T-A6W8"
+        },
+        {
+          "name": "Candy restores health fully",
+          "code": "FF5T-BAWC"
+        },
+        {
+          "name": "Candy worth nothing",
+          "code": "AK5T-AA4C"
+        },
+        {
+          "name": "Enemy hits cost 2 health points",
+          "code": "A92A-BJYL"
+        },
+        {
+          "name": "Enemy hits cost 3 health points",
+          "code": "A92A-BNYL"
+        },
+        {
+          "name": "Enemy hits cost 4 health points",
+          "code": "A92A-BTYL"
+        },
+        {
+          "name": "Gain an extra try with 10 cards",
+          "code": "BK6A-AAA2"
+        },
+        {
+          "name": "Gain an extra try with 26 cards",
+          "code": "DK6A-AAA2"
+        },
+        {
+          "name": "Gain an extra try with every card instead of 52",
+          "code": "AF6A-AAA2"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AM2A-AA62"
+        },
+        {
+          "name": "Infinite health",
+          "code": "AX2A-AA62\nDM2A-AA8T"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "A52A-AA9T"
+        },
+        {
+          "name": "Infinite tries",
+          "code": "BM2A-AA9R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FX1T-AN8N\nA51T-AR8Y"
+        },
+        {
+          "name": "Start on stage 2",
+          "code": "AJST-EAH2\nHAPA-BEWE"
+        },
+        {
+          "name": "Start on stage 3",
+          "code": "ANST-EAH2\nHAPA-BJWE"
+        },
+        {
+          "name": "Start on stage 4",
+          "code": "ATST-EAH2\nHAPA-BNWE"
+        },
+        {
+          "name": "Start on stage 5",
+          "code": "AYST-EAH2\nHAPA-BTWE"
+        },
+        {
+          "name": "Start with 1 try instead of 3 (player 1)",
+          "code": "AEST-BA30"
+        },
+        {
+          "name": "Start with 25 tries (player 1)",
+          "code": "DEST-BA30"
+        },
+        {
+          "name": "Start with 50 tries (player 1)",
+          "code": "GJST-BA30"
+        },
+        {
+          "name": "Start with 75 tries (player 1)",
+          "code": "KNST-BA30"
+        },
+        {
+          "name": "Start with 9 tries (player 1)",
+          "code": "BEST-BA30"
+        },
+        {
+          "name": "Start with 99 tries (player 1)",
+          "code": "NNST-BA30"
+        },
+        {
+          "name": "Untouchable Mickey & Donald P1, P1 & P2",
+          "code": "R12A-A6VY"
+        },
+        {
+          "name": "Walk Thru Walls",
+          "code": "RHAT-A60N"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Continues",
+          "code": "FFFD53:0003"
+        },
+        {
+          "name": "Unlimited Energy",
+          "code": "FFA038:0005"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1070-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Hit enemies from anywhere",
+          "code": "DM4T-AA3R"
+        },
+        {
+          "name": "Infinite Energy Mickey and Donald",
+          "code": "AM2A-AA6Y"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AX2A-AA6Y\nDM2A-AA8N"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "BM2A-AA9L"
+        },
+        {
+          "name": "Infinite Tries Mickey and Donald",
+          "code": "AM2A-AA9L"
+        },
+        {
+          "name": "Invincibility Mickey and Donald",
+          "code": "R12A-A6VT"
+        },
+        {
+          "name": "Jump higher",
+          "code": "9MVA-B97N"
+        },
+        {
+          "name": "Jump much higher",
+          "code": "9DVA-B97N"
+        },
+        {
+          "name": "Level select",
+          "code": "9AST-FCSW\n02ST-FHHY"
+        },
+        {
+          "name": "Modifies the gravity in the game",
+          "code": "AC8T-BACR"
+        },
+        {
+          "name": "Stage select",
+          "code": "52JA-F96A\nAJST-EA92\nREJT-E6WN"
+        },
+        {
+          "name": "Start on Stage 2",
+          "code": "AJST-EAHY\nHAPA-BEWA"
+        },
+        {
+          "name": "Start on Stage 3",
+          "code": "ANST-EAHY\nHAPA-BJWA"
+        },
+        {
+          "name": "Start on Stage 4",
+          "code": "ATST-EAHY\nHAPA-BNWA"
+        },
+        {
+          "name": "Start on Stage 5",
+          "code": "AYST-EAHY\nHAPA-BTWA"
+        },
+        {
+          "name": "Walk thru walls",
+          "code": "R1CT-A61J"
+        }
+      ]
+    }
+  ]
+}

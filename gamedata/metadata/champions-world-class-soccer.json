@@ -1,0 +1,229 @@
+{
+  "title": "Champions World Class Soccer",
+  "category": "Games",
+  "developer": "Acclaim Entertainment",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 29
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 55
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08129600",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "チャンピオンズ ワールドクラスサッカー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81296"
+        },
+        {
+          "region": "jp",
+          "number": "T-81063"
+        },
+        {
+          "region": "eu",
+          "number": "T-81296-05"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        },
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-06"
+        },
+        {
+          "region": "jp",
+          "date": "1994-06-24"
+        },
+        {
+          "region": "eu",
+          "date": "1994-05-13"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "883e33db",
+          "md5": "c54221bede5aef9e1cbba5b851e0ebdf",
+          "sha1": "2c072aa60c8cec143f5626fde4b704fd13a5f845",
+          "sha256": "4b74951b94d1fdf478b6c627828e0102724347f03ba0a9429b7d05e5bf04d633",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Champions World Class Soccer (World) (En,Fr,De,Es)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Out-tackle the offense... dazzle the defense... go for the goals!! 32 international teams compete in hard-charging soccer action!\n\n- Advanced player control - fast-paced shooting, corners and throw-ins\n- Clear or get possession with tackles and slide tackles\n- Make sensational saves with your fully interactive goalkeeper\n- Realistic bicycle kicks, headers, traps, passes and much more\n- Authentic referee calls - fouls, penalties, yellow and red cards\n- Language select option - choose English, Spanish, French or German\n\nChampions World Class Soccer... it's time to take on the world!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-08129600",
+      "id_use": "retail",
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-03-18",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7b3eb69d",
+          "md5": "f74bfa3a6730941d9442bf1b366244d0",
+          "sha1": "d99c4bc35f3380338f6b69daa527cbd8e0d7b257",
+          "sha256": "5dea6ef827f1a0bebb80dfc882ef7aefd0ecd4f07ae25834434047a9a207c1ee",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Champions World Class Soccer (World) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "title": "Premier Manager",
+  "category": "Games",
+  "developer": "Gremlin Interactive",
+  "genres": [
+    "Construction and Management Simulation",
+    "Sports"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1191-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1191-05"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-11-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "303b889f",
+          "md5": "04f0d76fb267c53f65eae7b2ea2e5a47",
+          "sha1": "2916e5ef628e077cde87be873e0ea2507ef5c844",
+          "sha256": "37ca897424e4bacf9a7346976e4cb45a6bb090bbf868fc994dafadf6210e3590",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Premier Manager (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "- Premier Manager is the first ever Football Management game for the Mega Drive.\n- Based on the most popular management sim of all time. You make the decisions that will take your team to the top of the Premier Division.\n- Complete with all the 1995/96 seasons statistics integrated into the game, from all four professional English Leagues. With an attractive and intuitive interface and 32 Mbit of battery back-up to track your success - find out if you've got what it takes to become a Premier Manager."
+        }
+      ]
+    }
+  ]
+}

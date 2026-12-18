@@ -1,0 +1,114 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Double Velocity",
+          "code": "BBHA-LA7Y"
+        },
+        {
+          "name": "Enable Invincibility Cheat - Both Players",
+          "code": "AD7A-LA2R"
+        },
+        {
+          "name": "Enable Level Select after Character Select Screen",
+          "code": "M3TA-LA42"
+        },
+        {
+          "name": "Gun Ammo Pickups worth 100, instead of 50",
+          "code": "NWJA-NAGA"
+        },
+        {
+          "name": "Infinite AMMO",
+          "code": "ATFA-AA84"
+        },
+        {
+          "name": "Infinite Ammo - Both Players",
+          "code": "AJFA-AA88"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AV4A-LA78"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AM7A-LA3R"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJEA-NA3C"
+        },
+        {
+          "name": "Infinite Lives In 2P Mode",
+          "code": "AAEA-NAC2\nAAEA-NABE"
+        },
+        {
+          "name": "Skip Levels",
+          "code": "AKHA-LA7Y"
+        },
+        {
+          "name": "Start with 200 Gun Ammo, instead of 100 - Both Players",
+          "code": "3CKT-LAB8"
+        },
+        {
+          "name": "Start with 300 Gun Ammo - Both Players",
+          "code": "FWKT-LCB8"
+        },
+        {
+          "name": "Start with 5 Continues, instead of 2",
+          "code": "A13A-LAEN"
+        },
+        {
+          "name": "Start with 5 Lives, instead of 2 - Both Players",
+          "code": "B4KT-LLB6"
+        },
+        {
+          "name": "Start with 500 Gun Ammo - Both Players",
+          "code": "8WKT-LCB8"
+        },
+        {
+          "name": "Start with 9 Continues",
+          "code": "BH3A-LAEN"
+        },
+        {
+          "name": "Start with 9 Lives - Both Players",
+          "code": "B4KT-LWB6"
+        },
+        {
+          "name": "Start with 999 Gun Ammo - Both Players",
+          "code": "68KT-LGB8"
+        },
+        {
+          "name": "Take Less Damage - Both Players",
+          "code": "HX7A-MEBG\nAH7A-LABJ"
+        },
+        {
+          "name": "Temporary Invincibility after being hit lasts 2x longer",
+          "code": "HTBT-NAA8"
+        },
+        {
+          "name": "Temporary Invincibility after being hit lasts 3x longer",
+          "code": "MJBT-NAA8"
+        },
+        {
+          "name": "Temporary Invincibility after being hit lasts 5x longer",
+          "code": "W2BT-NAA8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Level Select after Character Select Screen",
+          "code": "FF009E:0112\nFF00A0:070F\nFF00A2:0E01\nFF00A4:1408"
+        },
+        {
+          "name": "Infinite Gun P1",
+          "code": "FF0054:03E7"
+        },
+        {
+          "name": "Infinite Gun P2",
+          "code": "FF007A:03E7"
+        }
+      ]
+    }
+  ]
+}

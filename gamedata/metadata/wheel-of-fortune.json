@@ -1,0 +1,67 @@
+{
+  "title": "Wheel of Fortune",
+  "category": "Games",
+  "developer": "Imagitec Design",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 3,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-83016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-83016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "GameTek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-07"
+        }
+      ],
+      "barcodes": [
+        "0 43948 00300 9"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "c8d8efc3",
+          "md5": "98ea706cf962844253ebb9863a3213c8",
+          "sha1": "ab00e1caa8c86a37e7766b3102d02d433f77470e",
+          "sha256": "9fed0d1928c425e4cb27aaf5431fa12f40941919ed9d1e0420ba187941b2600c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wheel of Fortune (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "America's favorite game show is now bigger and better than ever on the Sega Genesis. This all-new version features the beautiful Vanna White, and over 4,500 new puzzles. Choose the contestant you want to be, play against the computer, or against up to two friends. Spin the wheel, buy a vowel, or attempt to solve the puzzle. Only Vanna White knows what lies behind the tiles. Watching your favorite game show is fun, but GameTek's Wheel of Fortune puts you right on the stage."
+        }
+      ]
+    }
+  ]
+}

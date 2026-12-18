@@ -1,0 +1,38 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enable Operational Controls In Twearker Menu",
+          "code": "RHTT-E6WT"
+        },
+        {
+          "name": "Enable Scene Selction in Tweaker menu",
+          "code": "RHTT-E6V8"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AM3T-4A9A"
+        },
+        {
+          "name": "Invincibility/Untouchable Against Enemies. See Notes",
+          "code": "R1YA-4602"
+        },
+        {
+          "name": "Press Z for password",
+          "code": "REWT-A6TA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Debug Mode/Level Select Hold A+MODE Start On Screen Start Options",
+          "code": "FF08BB:0001"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FF6F46:0025"
+        }
+      ]
+    }
+  ]
+}

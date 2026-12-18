@@ -1,0 +1,70 @@
+{
+  "title": "TNN Outdoors Bass Tournament '96",
+  "category": "Games",
+  "developer": "Imagitec Design",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T137066-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-137066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "American Softworks"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "5c523c0b",
+          "md5": "d6315eddc8d86f858d894b353d0e585d",
+          "sha1": "0ca72f28e88675066c466246977143599240b09f",
+          "sha256": "ec4015602eebcf3e2826f81f2a640a1d04ceac640e15a370755b5b3dde128f4d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "TNN Outdoors Bass Tournament '96 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "TNN Outdoors Bass Tournament '96 brings you the best fishing game ever! Fish the Tournaments or just settle back and drop your line. It's all the action, fun and challenge of the real thing - Right in your living room.\n\n- 3 New Tournaments that will take you to the edge.\n- 6 Famous U.S. lakes - Thousands of spots to fish with weather conditions that will challenge any real fishing experience.\n- Graphics so real you'll feel the spray when that big one breaks the surface.\n- Specialized overhead viewing screen lets you catch all the action while it's happening!"
+        }
+      ]
+    }
+  ]
+}

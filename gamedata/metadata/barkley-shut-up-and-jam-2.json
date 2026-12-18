@@ -1,0 +1,170 @@
+{
+  "title": "Barkley Shut Up and Jam 2",
+  "category": "Games",
+  "developer": "Accolade",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-119186-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-119186"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "321bb6bd",
+          "md5": "952e40844509c5739f1e84ea7f9dfd90",
+          "sha1": "b13f13ccc1a21dacd295f30c66695bf97bbeff8d",
+          "sha256": "637b400fe79830368feb52c3d21fd5badeddfe6cea08b7e07fa8f6d34822e5b8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Barkley Shut Up and Jam 2 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You Want To Play Or What?\n\n\"You can keep your indoor, shiny-floor, Hollywood cocktail party. Because I got a game for real players... Streetball like they play downtown. In this game, you're up against the toughest blacktop players you've ever met. If you want to play in my house, you gotta put it all on the line.\"\n\n- More than 25 high-flying jams to master.\n- Dozens of intense control pad moves: Behind-the-back passes, double-clutches, alley-oops and more.\n- Extensive player animations - Over 2000 in all.\n- Play single games or tournaments for the 2-on-2 crown.\n- Memory chip stores stats, records and top players."
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-119186-00",
+      "regions": [
+        "world"
+      ],
+      "titles": [
+        {
+          "region": "world",
+          "language": "en",
+          "title": "Hoops Shut Up and Jam 2"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c2dbf2ae",
+          "md5": "9e4b763259e9938012bc6ab6758857cc",
+          "sha1": "290aac39a45168025cf2f93af60250c294411914",
+          "sha256": "e6d2ded2a1a976f3fed8562019a2a24885caf3af32fd2dfd7b352890386ec7ad",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Hoops Shut Up and Jam 2 (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-119066-01",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "de27357b",
+          "md5": "3cd93f58822151c27bb9f7a7d3190396",
+          "sha1": "a9f9fa95106d2e1d00800386ba3d56e1483c83db",
+          "sha256": "3b94a16d93f8d6656a0d4f5e3370dffe510e3d985e20c26b71873beb5403dfd0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Barkley Shut Up and Jam 2 (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

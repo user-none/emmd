@@ -1,0 +1,236 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-15056-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Each star found worth 0 stars",
+          "code": "ABTA-CAHJ"
+        },
+        {
+          "name": "Each star found worth 10 stars",
+          "code": "BKTA-CAHJ"
+        },
+        {
+          "name": "Each star found worth 2 stars",
+          "code": "AKTA-CAHJ"
+        },
+        {
+          "name": "Each star found worth 5 stars",
+          "code": "AZTA-CAHJ"
+        },
+        {
+          "name": "Enable Level Select and other installation in pause, press and hold A + C until you see a choice of stages and other installation",
+          "code": "AJ4T-AA2J\nAJZT-AA50"
+        },
+        {
+          "name": "Finding a clock adds 0 minutes to timer",
+          "code": "ABSA-DA62"
+        },
+        {
+          "name": "Finding a clock adds 2 minutes to timer",
+          "code": "AKSA-DA62"
+        },
+        {
+          "name": "Finding a clock adds 4 minutes to timer",
+          "code": "AVSA-DA62"
+        },
+        {
+          "name": "Finding a clock adds 8 minutes to timer",
+          "code": "BBSA-DA62"
+        },
+        {
+          "name": "Get Extra Lives more Easily",
+          "code": "AYEA-AADR\nAY6A-AAD0"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "AVVA-EA3Y"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AW2A-AA94"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AT4A-AA30"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "RE4A-A6VJ"
+        },
+        {
+          "name": "Infinite Stars",
+          "code": "AXDA-AA6R"
+        },
+        {
+          "name": "Infinite stars even if you have none",
+          "code": "AXDA-AA6J"
+        },
+        {
+          "name": "Infinite stars if you have some",
+          "code": "RHDA-A6YN"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AT8A-AA8E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "A2HT-CN8J\nBJJA-CN2A"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R02A-A604\nRYNA-C6TA\nRYNT-C6T0"
+        },
+        {
+          "name": "Invincibility against Enemies",
+          "code": "RW2A-AA84"
+        },
+        {
+          "name": "Invincibility against Spikes",
+          "code": "LAMT-CA9L"
+        },
+        {
+          "name": "Jump a little higher than normal while running",
+          "code": "9AKA-D93Y"
+        },
+        {
+          "name": "Jump a little higher than normal while standing still",
+          "code": "9ALA-D976"
+        },
+        {
+          "name": "Jump higher than normal while running",
+          "code": "8TKA-D93Y"
+        },
+        {
+          "name": "Jump higher than normal while standing still",
+          "code": "8TLA-D976"
+        },
+        {
+          "name": "Jump in midair (as many times as you want).",
+          "code": "REMA-C60Y"
+        },
+        {
+          "name": "Jump lower than normal while running",
+          "code": "9YKA-D93Y"
+        },
+        {
+          "name": "Jump lower than normal while standing still",
+          "code": "9YLA-D976"
+        },
+        {
+          "name": "Jump much higher than normal while running",
+          "code": "8AKA-D93Y"
+        },
+        {
+          "name": "Jump much higher than normal while standing still",
+          "code": "8ALA-D976"
+        },
+        {
+          "name": "Never lose health",
+          "code": "RG2A-A61W"
+        },
+        {
+          "name": "No extra life for 20,000 points",
+          "code": "RE6A-A6W6"
+        },
+        {
+          "name": "Start with 0 continues",
+          "code": "AB6A-EADL"
+        },
+        {
+          "name": "Start with 1 continue",
+          "code": "AF6A-EADL"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "WNEA-BE4Y"
+        },
+        {
+          "name": "Start with 10 continues",
+          "code": "BK6A-EADL"
+        },
+        {
+          "name": "Start with 11 lives",
+          "code": "TNEA-BE4Y"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "WJEA-BE4Y"
+        },
+        {
+          "name": "Start with 4 lives",
+          "code": "WAEA-BE4Y"
+        },
+        {
+          "name": "Start with 5 continues",
+          "code": "AZ6A-EADL"
+        },
+        {
+          "name": "Start with 8 lives",
+          "code": "WTEA-BE4Y"
+        },
+        {
+          "name": "Timer doesn't run",
+          "code": "RE8A-A6Z2"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Go To End Of Level",
+          "code": "FF00EC:0008"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FF00DC:7290"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFC6B4:C5CA"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF00D0:0259"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-15056-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Level Select and other installation in pause, press and hold A + C until you see a choice of stages and other installation",
+          "code": "AJ4A-AA92\nAJZT-AA5G"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "AT8A-AA6A"
+        },
+        {
+          "name": "Infinite A",
+          "code": "AW2A-AA9L"
+        },
+        {
+          "name": "Infinite Attempts",
+          "code": "AVPA-EA7L"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATWA-AA2T"
+        },
+        {
+          "name": "Infinite Stars",
+          "code": "AXDA-AA58"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R02A-A60L\nRYJA-C6XN\nRYJT-C6YC"
+        }
+      ]
+    }
+  ]
+}

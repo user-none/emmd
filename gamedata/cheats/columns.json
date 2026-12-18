@@ -1,0 +1,77 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "00054035-01"
+      ],
+      "code": "ETBT-AA4T"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "00054035-01"
+      ],
+      "game_genie": [
+        {
+          "name": "Can't pause the game",
+          "code": "DKYA-AA62"
+        },
+        {
+          "name": "Disable preview of next jewels",
+          "code": "RF1T-A608\nRF1T-A60T"
+        },
+        {
+          "name": "Five-minute time trial",
+          "code": "AYMA-AAC8\nFTMA-ACDE"
+        },
+        {
+          "name": "Gameplay background is black",
+          "code": "ACBA-AADG"
+        },
+        {
+          "name": "Jewels completed",
+          "code": "AB5A-AAS2"
+        },
+        {
+          "name": "jewels disappears when hitting the floor",
+          "code": "ABNA-AAV4"
+        },
+        {
+          "name": "jewels never land",
+          "code": "APST-AJEG"
+        },
+        {
+          "name": "Keep leveling up after you complete a stack of jewels",
+          "code": "ABTA-AA90"
+        },
+        {
+          "name": "One-minute time trial",
+          "code": "AEMA-AAC8\nHTMA-AADE"
+        },
+        {
+          "name": "Power jewels",
+          "code": "A73A-A06T"
+        },
+        {
+          "name": "Stay at selected level",
+          "code": "ABTT-BA2W"
+        },
+        {
+          "name": "the 1st and 2nd jewels disappears when they land",
+          "code": "ABNA-AAWT"
+        },
+        {
+          "name": "Two-minute time trial",
+          "code": "AJMA-AAC8\nSAMA-AADE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time To Choose Level of Difficulty",
+          "code": "FFC853:0009\nFFC854:0009"
+        }
+      ]
+    }
+  ]
+}

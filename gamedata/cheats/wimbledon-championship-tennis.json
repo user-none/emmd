@@ -1,0 +1,41 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-1224-00"
+      ],
+      "code": "JABT-AJBT"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1224-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Test Mode",
+          "code": "A52A-AR2W\nCM1T-AN72"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Test Mode",
+          "code": "FF00FD:0001"
+        },
+        {
+          "name": "P1 Can't Win",
+          "code": "FF0C60:0000"
+        },
+        {
+          "name": "P1 Easy Win",
+          "code": "FF0C60:0003"
+        },
+        {
+          "name": "P2 or Computer Easy Win",
+          "code": "FF0C61:0003"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,361 @@
+{
+  "title": "Mega Turrican",
+  "category": "Games",
+  "developer": "Factor 5",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 88
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-13086-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-13086"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Data East USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "fe898cc9",
+          "md5": "8d73db292f0f4c838e72086fb3d5896b",
+          "sha1": "180285dbfc1613489f1c20e9fd6c2b154dec7fe2",
+          "sha256": "e43ad7d23af4da9d51792fe943dee9c7893d1f3aca230e11830ff27dcc875de0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega Turrican (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Return Of The Dark Forces\n\nA Cry For Help\nYou are Bren McGuire, leader of the United Planets Freedom Forces, about to embark on a crucial mission against the dark forces of The Machine in a planet-wide struggle to save the galaxy.\n\nA Fight For Peace\nProtected by your Turrican Assault Suit and equipped with an arsenal of state-of-the-art weaponry, battle your way through fifteen danger-filled levels to defeat the soldiers of evil and secure eternal freedom for the universe.\n\nA Victory For Mankind\nUse your courage, strength, cunning, and the mighty plasma rope to find the Alien Queen's lair for the ultimate confrontation.\n\nThe Challenge Awaits!\n- 5 worlds and 15 levels!\n- 15 boss monsters as big as your screen!\n- Unique weaponry, including the incredible plasma rope!\n- Scrolling speed as fast as a sonic boom!\n- Continuous action that stretches the Sega Genesis' capabilities to its limits!\n- Adjusts automatically to 6-button controller!"
+        }
+      ]
+    },
+    {
+      "label": "Director's Cut",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-13086-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Mega Turrican: Director's Cut"
+        },
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Mega Turrican: Director's Cut"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-13086"
+        },
+        {
+          "region": "eu",
+          "number": "T-93246-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Data East USA"
+        },
+        {
+          "region": "eu",
+          "name": "Sony Electronic Publishing"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "cde15a2a",
+          "md5": "ef94581f72e2c46e8832f3d6fbb92815",
+          "sha1": "1f750a8f2742aa8a28e2158c34121ba1054a15ff",
+          "sha256": "f3be9ef778dbdcbcb7884ed98a8f6dae21fafbbe40f0368e52d9a2ca54722317",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega Turrican - Director's Cut (USA, Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-13086-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "11326504",
+          "md5": "2a69cba305fc404f9e50b3ba1683d3a3",
+          "sha1": "5955517511ac064b66274f60e984d2ffee84a91a",
+          "sha256": "9122c04c63689abd978ec09899d1a96340650646b15f967192ab8b7a68dc552e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega Turrican (USA, Europe) (Virtual Console)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "00000001-00",
+      "id_use": "placeholder",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-05-18",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3ba35acd",
+          "md5": "5878569bf3a7efde76fc7120fb3299de",
+          "sha1": "486fd963b1389806a565dab21c81c46c273c8e5f",
+          "sha256": "7a887a943507a1ab6a0190f740accb67937ab2e086838d372b4ff2f9902773f1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega Turrican (Japan) (En) (Proto)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-93246-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-93246-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sony Electronic Publishing"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b1d15d0f",
+          "md5": "de3c63abb34a54d264f8d5ea1bcb40d9",
+          "sha1": "00ad2cf231bedbd373253b169e170e8b0db4c86a",
+          "sha256": "1670385ef9b737cc4c8e034e5d654f3db02fde9ffa8f7d6cb4b94bcede8c2146",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega Turrican (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Relentlessly destructive, remorselessly evil \"The Machine\" once again casts a shadow of fear over the galaxy. Cocooned in a Turrican assault suit, bristling with hi-tech military hardware, you stand alone. It's going to be a blast."
+        }
+      ]
+    }
+  ]
+}

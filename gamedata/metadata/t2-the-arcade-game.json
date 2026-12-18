@@ -1,0 +1,236 @@
+{
+  "title": "T2: The Arcade Game",
+  "category": "Games",
+  "developer": "Probe Software",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "peripherals": [
+    "Menacer"
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.4117
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08115601",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-81156-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Arena Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Arena Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992"
+        },
+        {
+          "region": "eu",
+          "date": "1992-12-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a1264f17",
+          "md5": "3c2666bcc3c42a4218e46c5aba2bca15",
+          "sha1": "85cc1cf3379d3ce23ca3c03d84fe6e2b3adc9c56",
+          "sha256": "cd2fbb02b42cb0f4e26b4aa5fa1c79ba798c48233ae4e02e19012b08c6848071",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "T2 - The Arcade Game (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The #1 arcade shooting game of all time explodes onto Genesis. You're a T-800 terminator with an awesome array of weapons: rapid fire machine gun, shotgun, rockets and an M-79 grenade launcher. Blast endoskeletons and HKs... terminate the liquid metal T-1000 or be terminated!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-00000000",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-08",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "94255703",
+          "md5": "eac97bb10a17764668a35598fe41de26",
+          "sha1": "87660389d70d73e5f0f68d672a0843712f7c4c85",
+          "sha256": "e05e03f0b33775e5cc844c5adb8fedd41abb721fd3778ff072092112ba5cbcb9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "T2 - The Arcade Game (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08102300",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "Ｔ２ ジ・アーケードゲーム"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-81023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-02-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "5e6fe52c",
+          "md5": "a8116b3d4cb98089cfa78fe4a7f9e5bb",
+          "sha1": "64d0778d38b5eb0664c1b85e0689de637a416654",
+          "sha256": "5263a9297684ce1a685e2442afdcf9f9dce009a1c436e153e82d32dc65974fad",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "T2 - The Arcade Game (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "全編バリバリの撃ちまくりNo.1シューティングゲームがメガドライブに新登場！マシンガン、ショットガン、ロケット弾、そしてM-79グレネドランチャー。キミは最強の武器を自在に操るターミネーターT-800。スケルトン・ロボ軍団、容赦なく襲いかかるハンターキラーを叩き潰せ！人類の未来を決定するのは、キミか…それとも非情な殺人マシンT-1000なのか！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The No. 1 non-stop, all-out blasting shooting game arrives on the Mega Drive! Machine gun, shotgun, rockets, and the M-79 grenade launcher. You are the T-800 Terminator, freely wielding the most powerful weapons. Crush the skeleton robot army and the Hunter-Killers that attack without mercy! Will the one who decides humanity's future be you... or the ruthless killing machine T-1000!"
+        }
+      ]
+    }
+  ]
+}

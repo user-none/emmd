@@ -1,0 +1,195 @@
+{
+  "title": "Yu Yu Hakusho: Makyou Toitsusen",
+  "category": "Games",
+  "developer": "Treasure",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Team Player"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.1343
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-004122-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "幽☆遊☆白書 魔強統一戦"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4122"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-09-30"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "71ceac6f",
+          "md5": "8130283788f82677ec583b7f627dbf0c",
+          "sha1": "89a70d374a3f3e2dc5b430e6d444bea243193b74",
+          "sha256": "c39d52b2e2298b3784ada3de70d64b26b67e172114c7d18494faad70fc4d7c06",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Yu Yu Hakusho - Makyou Toitsusen (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "11人の戦闘マニアがくりひろげる最強の格闘バトル!!\n\n勝つのは、俺だ!!\n\n幽助、桑原、蔵馬、飛影、幻海、陣、酎、戸愚呂(兄)、戸愚呂(弟)、樹、そして仙水。幽★遊★白書の人気キャラクター11人の戦闘マニアがここに集結!!誰が最強かを決めるため、戦闘を開始した!!\n\n最大4人まで同時プレイ可能!ライン移動や攻撃ガード、空中連続技など独自の要素を盛り込み、今までなかった迫真の格闘を演出!!数々の必殺技を使いこなし、キミも最強の格闘マニアを目指すのだ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The ultimate fighting battle waged by 11 battle maniacs!!\n\nThe one who wins is me!!\n\nYusuke, Kuwabara, Kurama, Hiei, Genkai, Jin, Chu, Toguro (Elder), Toguro (Younger), Itsuki, and Sensui. 11 battle maniacs, popular characters from Yu Yu Hakusho, gather here!! To decide who is the strongest, the battle has begun!!\n\nUp to 4 players can play simultaneously! Packed with unique elements such as line movement, attack guards and aerial combos, it delivers realistic fighting like never before!! Master countless special moves, and aim to become the ultimate fighting maniac yourself!!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-004122-00",
+      "regions": [
+        "br"
+      ],
+      "titles": [
+        {
+          "region": "br",
+          "language": "pt",
+          "title": "YuYu Hakusho: Sunset Fighters"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "br",
+          "number": "048380"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "br",
+          "name": "Tec Toy"
+        }
+      ],
+      "languages": [
+        "pt"
+      ],
+      "release_dates": [
+        {
+          "region": "br",
+          "date": "1999-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "fe3fb8ee",
+          "md5": "2a2165b2be91810f5b97e8d7d2f76ad5",
+          "sha1": "e307363837626d47060f5347d0fccfc568a12b18",
+          "sha256": "e5b2c15a6b7546884cd941661d33b1b61d0d3169313e446040c25471a7fa3546",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "YuYu Hakusho - Sunset Fighters (Brazil)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "distribution": "channel",
+      "id": "G-004103-00",
+      "id_use": "reused",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "742ea744",
+          "md5": "4c9a6a99002948aa94d2d9a3cbfb2ce1",
+          "sha1": "2ef59e9825d66d98443eff5cfb1f557689731309",
+          "sha256": "d887616990935400eb57d4a99e0c15c5cf32c588a65458e188575b103faeb165",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Yu Yu Hakusho - Makyou Toitsusen (Japan) (Beta) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

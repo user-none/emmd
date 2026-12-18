@@ -1,0 +1,141 @@
+{
+  "title": "Earnest Evans",
+  "category": "Games",
+  "developer": "Wolf Team",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49176-01",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "49176"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a243816d",
+          "md5": "6a2d2ac410a424fcb66a72ec0dff9484",
+          "sha1": "cb5a2a928e2c2016f915e07e1d148672563183f0",
+          "sha256": "f486384520e2a6f81f75549a003ab611e606490f7b7dd3018c7a4586d2fe52ad",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Earnest Evans (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Warning! Ancient Terror is on the Loose!\n\nIn the 1930's, famed archaeologist Earnest Evans unearthed his greatest challenge: three ancient idols that together could bring an end to life on Earth. The idols were scattered at random throughout the world by the god of the winds, Hastur, before its power was crushed. Yet Evans was injured before he could complete the search.\n\nFifty years pass and now it's up to Dr. Evans' grandson Earnest to save the world. But in his way are giant scorpions, humongous Venus Fly Traps and the thugs controlled by syndicate leader Brady Tresidder.\n\nAs young Earnest Evans you will travel to the furthest reaches of the planet in search of clues to contain the power of Mavur, which, if summoned, can wipe life clean off the surface and use Earth as a taxi to roam the universe forever.\n\n- Make death-defying leaps using your hand-made chain weapon!\n- Beat Tresidder to the punch by finding all three idols then rushing to darkest Peru for the final showdown with Mavur!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-49176-01",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "11475fac",
+          "md5": "88e130fe3401078d64feb4199be44656",
+          "sha1": "6ca1610f2898e5f45343314fbff4ce8df74248a0",
+          "sha256": "3e4c5f6b393aa699df80874ceb6678991f0764c1252bdc2483b2d20cc970a8c3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Earnest Evans (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

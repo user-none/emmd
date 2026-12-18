@@ -1,0 +1,110 @@
+{
+  "title": "Doraemon: Yume Dorobou to 7 Nin no Gozans",
+  "category": "Games",
+  "developer": "Sega CS",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5882
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004094-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ドラえもん 夢どろぼうと７人のゴザンス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4094"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-03-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "eeed1130",
+          "md5": "c78423b48acc46f4cb927665cd9f36c6",
+          "sha1": "aa92c04afd6b1916fcc6c64285d8dffe0b2b895f",
+          "sha256": "54aac77159188dc230b8b6130d5207eb4aadce92a7bf5bd63ee48230510d193a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Doraemon - Yume Dorobou to 7 Nin no Gozans (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "子供たちの夢を吸い取ってしまう夢どろぼう“ワンダラス”とその7人の手下“ゴザンス”たち。みんなの夢を取り戻すためドリームプラネットを舞台にドラえもんが大活躍！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The dream thief \"Wondarus\" and his seven henchmen, the \"Gozans\", steal away children's dreams. To take back everyone's dreams, Doraemon springs into action on the stage of the Dream Planet!!"
+        }
+      ]
+    }
+  ]
+}

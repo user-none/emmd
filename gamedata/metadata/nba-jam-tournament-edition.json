@@ -1,0 +1,199 @@
+{
+  "title": "NBA Jam: Tournament Edition",
+  "category": "Games",
+  "developer": "Iguana Entertainment",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81406-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "NBA JAM トーナメントエディション"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81406"
+        },
+        {
+          "region": "jp",
+          "number": "T-81143"
+        },
+        {
+          "region": "eu",
+          "number": "T-81406-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "jp",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-02-23"
+        },
+        {
+          "region": "jp",
+          "date": "1995-02-24"
+        },
+        {
+          "region": "eu",
+          "date": "1995-02-23"
+        }
+      ],
+      "barcodes": [
+        "0 21481 80012 5"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "e9ffcb37",
+          "md5": "edeb01f0aa8aed3868db1179670db22f",
+          "sha1": "ddbf09c5e6ed5d528ef5ec816129a332c685f103",
+          "sha256": "5b735b443102f771bc7db49dcf34de640c10d212f5cb4af1251d956751f21072",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NBA Jam - Tournament Edition (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "NBA Jam Tournament Edition brings you more senses-shattering slam dunking excitement than ever! More than twice as many NBA superstars, more than double the secret characters, Hot Spots, Super Jam Power-Ups, AutoStat back-up and - oh my - nine all-new rim-rattling slam dunks plus all the original jams! NBA Jam Tournament Edition... it's on fire!!!"
+        }
+      ]
+    }
+  ]
+}

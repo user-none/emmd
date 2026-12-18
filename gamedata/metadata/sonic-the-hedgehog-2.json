@@ -1,0 +1,642 @@
+{
+  "title": "Sonic The Hedgehog 2",
+  "category": "Games",
+  "developer": "Sonic Team",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 10
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 98
+        },
+        {
+          "score": 99
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        },
+        {
+          "score": 9.25
+        },
+        {
+          "score": 9.25
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 96
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5914
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001051-00",
+      "regions": [
+        "us",
+        "eu",
+        "jp",
+        "asia"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ソニック・ザ・ヘッジホッグ 2"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1051"
+        },
+        {
+          "region": "eu",
+          "number": "1051"
+        },
+        {
+          "region": "jp",
+          "number": "G-4088"
+        },
+        {
+          "region": "asia",
+          "number": "1051-40"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-11-24"
+        },
+        {
+          "region": "jp",
+          "date": "1992-11-21"
+        },
+        {
+          "region": "eu",
+          "date": "1992-11-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "24ab4c3a",
+          "md5": "8e2c29a1e65111fe2078359e685e7943",
+          "sha1": "14dd06fc3aa19a59a818ea1f6de150c9061b14d4",
+          "sha256": "07329f4561044a504923eb0742894485c61fc42ebb0891eebff247ca2e086d61",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Sonic and \"Tails\" Team Up!\n\nSuper Speed!\n\nSonic's back and better than ever. He's a blur in blue! A blaze of action! With his new Super Spin Dash. And a new, fabulous friend, \"Tails\" the Fox. You won't believe it 'til you see it. And when you play, you won't stop.\n\nSuper Play!\n\nDefy gravity in hair-raising loop-de-loops. Grab Power Sneakers and race like lightning through the mazes. Dash in a dizzying whirl across corkscrew speedway. Bounce like a pinball through the bumpers and springs of the amazing Zones. All at break-neck speed!\n\nSuper Power!\n\nSonic's attitude is can-do. The mad scientist Dr. Robotnik is planning a world takeover. Sonic gets tough in the fight to save his friends and squash Robotnik for good!\n\n- Sonic and \"Tails\" race for the goal in an incredible 2 Player Competition.\n- Grab the Ring and find the 7 Chaos Emeralds to end Robotnik's quest to conquer the world."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00001051-01",
+      "regions": [
+        "us",
+        "eu",
+        "jp",
+        "asia"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ソニック・ザ・ヘッジホッグ 2"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1051"
+        },
+        {
+          "region": "eu",
+          "number": "1051"
+        },
+        {
+          "region": "jp",
+          "number": "G-4088"
+        },
+        {
+          "region": "asia",
+          "number": "1051-40"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "barcodes": [
+        "0 69044 01051 2",
+        "4 974365 540883",
+        "4 974365 610517"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7b905383",
+          "md5": "9feeb724052c39982d432a7851c98d3e",
+          "sha1": "8bca5dcef1af3e00098666fd892dc1c2a76333f9",
+          "sha256": "193bc4064ce0daf27ea9e908ed246d87ec576cc294833badebb590b6ad8e8f6b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Rev A)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sonic Classic Collection",
+      "content": "final",
+      "distribution": "compilation",
+      "revision": "Rev A",
+      "id": "00001051-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "582e0bf7",
+          "md5": "30506b6577a8022a065abeeff6accfa4",
+          "sha1": "fdc2caf8e450481b090fdcae025a90d817c13144",
+          "sha256": "cfa21bfa47d3a20d92e978299c9e570214bf2578705fb0e951b4de3723bda49a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Rev A) (Sonic Classic Collection)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sonic Mega Collection",
+      "content": "final",
+      "distribution": "compilation",
+      "revision": "Rev A",
+      "id": "00001051-01",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "92d8817d",
+          "md5": "2a4cc74873d3117629e454666e39e654",
+          "sha1": "4050c7ba90a53138407c66dcae9891e5a5c73e8f",
+          "sha256": "14a348f411cc3d9f42496c74740279de8d3415dea7782ee6025f772f95fc9cc5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Rev A) (Sonic Mega Collection)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sonic Compilation / Sonic Classics",
+      "content": "final",
+      "distribution": "compilation",
+      "revision": "Rev B",
+      "id": "00001051-02",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f23ad4b3",
+          "md5": "da75878c193293c2e0801a61ea4ce8c0",
+          "sha1": "2af1003247aec262089c8df22d05e80d04a1b5e4",
+          "sha256": "568e5e9557c4c1ef67305fcda429ce503149144e80de6f9aba80e709a8fcde66",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Rev B) (Sonic Compilation ~ Sonic Classics)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "00004049-01",
+      "id_use": "reused",
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-06",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "39faaa70",
+          "md5": "a460bf633579a80eebbc09d6809e1b09",
+          "sha1": "5b51b4d98cb4a7a38157dc4ab9462164dd224bfd",
+          "sha256": "2d04fd2ef3dacbeaf2c8ef03a4cc614020dace9f519b4db95029b20328210349",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "00004049-01",
+      "id_use": "reused",
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-07",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "eea21b5c",
+          "md5": "51c1eee9dd79db9ef0d8b0aa36957b16",
+          "sha1": "2f3228088b000260c2e00961efb0ed76629c84e9",
+          "sha256": "c2e63635703e4dac7b0a2bb383abe5a001c128ab8ab98d33519c31d75b59cc8d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "00004049-01",
+      "id_use": "reused",
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-08-21",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "370b3ce5",
+          "md5": "4f779c3e0ee0bd0686aab8f9e16a4002",
+          "sha1": "c337d2f11a0630d61fc3c4f95d6e7970bb1f7910",
+          "sha256": "cd1f37fb244f200531b5c93378115fcf2f665fa78ba41548a10bff0ee64f0473",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 4",
+      "content": "beta",
+      "id": "00001051-00",
+      "id_use": "retail",
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-09-14",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0be8afa7",
+          "md5": "ef4148440b61bf101286f9e410da2740",
+          "sha1": "24d6451a1ac72837cc2d88b93138677b5d043ae6",
+          "sha256": "e84e1342c1caf6d54fa69f3462763007c83974d4b3ae4f6674349556675a701c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Beta 4)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 5",
+      "content": "beta",
+      "id": "00001051-00",
+      "id_use": "retail",
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-09-18",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "8fda5cc5",
+          "md5": "87dfce45e665fa34104067cae1a74d5e",
+          "sha1": "66ec1392f13a6e8ed8d0837492ca32daad769900",
+          "sha256": "0b56949aee3f75cacaf877ab62963b013c74a0b672bdac81f78d591f5c321120",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Beta 5)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 6",
+      "content": "beta",
+      "id": "00001051-00",
+      "id_use": "retail",
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-09-21",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "066b9a89",
+          "md5": "df7d6c4fa1899d45405654b1250b4330",
+          "sha1": "b60f424e77be28ffa6937de3a08256ca55e6fe40",
+          "sha256": "3775316791ad10e4ecb14c816ad16cc4cb6473e8b63e8aa6d04134b937f1d47b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Beta 6)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 7",
+      "content": "beta",
+      "id": "00001051-00",
+      "id_use": "retail",
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-09-22",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "cb036e6c",
+          "md5": "0ad4b54b426eb0b0d0360d0453233a0a",
+          "sha1": "c9fdce433de4661e5f6f276a9b8c1b2b139b6709",
+          "sha256": "90b6170db8ec086b0d050871bbd16ca4b025e3e3b376e74dd80381a86bf8a8e5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Beta 7)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 8",
+      "content": "beta",
+      "id": "00001051-0",
+      "id_use": "own",
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-09-24",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "dc7be12c",
+          "md5": "d39416089539e379f4c8ee7900f636b8",
+          "sha1": "14c6ec07bcc1450d7ed3afcc9994c7d994a9b52d",
+          "sha256": "d2d4169ea269194ddc9cddef485429d207620f45a66a06feabcb179d567d1fed",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Beta 8)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 9",
+      "content": "beta",
+      "id": "00001051-00",
+      "id_use": "retail",
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-09-24",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "6089fadd",
+          "md5": "0cc77d8f87bc9e6dc990bbe126b4701e",
+          "sha1": "5f2dce167d03566d356dbdbcdd38b1b1dfb56b09",
+          "sha256": "a22a4c9cb7c2fe6e4650401b0df9f66fb362a01798949f4d9246ba73ba1252c5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Beta 9)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 10",
+      "content": "beta",
+      "id": "00001051-00",
+      "id_use": "retail",
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-09",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "5667eced",
+          "md5": "f90f777f544720d9c76986212ae70ea1",
+          "sha1": "9bebfb78049e7556fbef30f4a43d204fbf4c64f0",
+          "sha256": "e9191b1f4bb341beedc4ed70627a4963302423381a66bdab069771283868d838",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sonic The Hedgehog 2 (World) (Beta 10)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

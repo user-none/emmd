@@ -1,0 +1,39 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FFC04F:0005"
+        },
+        {
+          "name": "Infinite Papers P1 + P2",
+          "code": "FFC04B:0014"
+        },
+        {
+          "name": "Scenery & Obstacles change quickly",
+          "code": "FFC01B:0000"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "0a44819b"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Lives",
+          "code": "RFLA-A6Y4"
+        },
+        {
+          "name": "Infinite Papers",
+          "code": "AVLT-AA7G"
+        },
+        {
+          "name": "Invincibility",
+          "code": "BBWA-AA4N\nDVWA-AA3L"
+        }
+      ]
+    }
+  ]
+}

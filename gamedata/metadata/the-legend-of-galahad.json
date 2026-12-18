@@ -1,0 +1,133 @@
+{
+  "title": "The Legend of Galahad",
+  "category": "Games",
+  "developer": "Traveller's Tales",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50406-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "711401"
+        },
+        {
+          "region": "eu",
+          "number": "E064SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-09"
+        },
+        {
+          "region": "eu",
+          "date": "1992-10-21"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "679557bc",
+          "md5": "536e5a1ffb50d33632a9978b35db5df6",
+          "sha1": "3368af01da1f3f9e0ea7c80783170aeb08f5c24d",
+          "sha256": "8ff3db39ab55868c9c39a1be6a9e1b595dddca681f240cbe25f6fa831a424c07",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Legend of Galahad, The (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "A Real Knightmare\n\nMiragorn, the Wicked Wiz of the East, has looted Camelot's treasure and made off with the fair Princess Leandra. To cover his escape, he's cast all the knights of the Round Table into a deep sleep - leaving you, Galahad, son of Lancelot, as Camelot's only hope.\n\n- 8 megs of seamless parallax-scrolling, arcade quality graphics\n- 21 levels of challenging arcade action\n- 100's of menacing enemies and 21 brutal bosses to conquer\n- Countless treasure pick-ups along the way\n- Buy swords, armor and potions at the Infernal Weapons Shop\n- Passwords and continues let you carry on the epic quest"
+        }
+      ]
+    }
+  ]
+}

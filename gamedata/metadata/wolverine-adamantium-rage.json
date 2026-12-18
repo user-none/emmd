@@ -1,0 +1,173 @@
+{
+  "title": "Wolverine: Adamantium Rage",
+  "category": "Games",
+  "developer": "Marvel Software",
+  "genres": [
+    "Beat 'em Up",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 2
+        },
+        {
+          "category": "FunFactor",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-8141600",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81416"
+        },
+        {
+          "region": "eu",
+          "number": "T-81416-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-11"
+        },
+        {
+          "region": "eu",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d2437bb7",
+          "md5": "edcab9581877ad444db121e1badd45f9",
+          "sha1": "261f8ed75586ca7cdec176eb81550458bf1ff437",
+          "sha256": "1d9438aed9d3d7cb8298038d592e4c12c83423852ff56e0790cd4c29770b6b56",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wolverine - Adamantium Rage (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Unbreakable... Unstoppable... Uncontrollable...\n\nIt's Wolverine in Adamantium Rage! Armed with an arsenal of slashing combat moves, the lone X-Men battles his way from the Weapon X lab to the sewers of New York City, searching for clues to his mysterious past in the most dangerous adventure of his life. But remember, Bub... he's the best at what he does! 'Nuf said!"
+        }
+      ]
+    }
+  ]
+}

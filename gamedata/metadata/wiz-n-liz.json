@@ -1,0 +1,196 @@
+{
+  "title": "Wiz 'N' Liz",
+  "category": "Games",
+  "developer": "Raising Hell Software",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-113026",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-113026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Psygnosis"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-01-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "df036b62",
+          "md5": "01c9742b0a83a7c135f9ed6948dc7576",
+          "sha1": "1cbd0f820aaf35dd6328a865ecc4b9eedc740807",
+          "sha256": "d65718df893f16cc5114b2d94944f5005d0ec2e471b74dd6dcee371bed11a161",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wiz 'N' Liz (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Catch'em if you can.\n\nJoin Wiz 'N' Liz, those crazy wizards, in their frantic race to rescue their wayward wabbits. Dash across the screen collecting rabbits, gaining bonus points by scooping up ingredients for spells.\n\nYou Can Play With A Friend.\nThis one or two-player game is a fast, smooth playing, non-violent adventure that keeps you going at a furious pace.\n\nChock full of hidden levels, puzzles and bonus games, Wiz 'N' Liz grabs your attention. Multiple sound tracks, 360 pixel/second scrolling for super smooth animation and 56 levels of colorful graphics make this search for bunnies an exciting, whirlwind chase."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-113026-50",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Wiz 'n' Liz: The Frantic Wabbit Wescue"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-113026-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Psygnosis"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f09353b4",
+          "md5": "8c0a97a07867e5a9406d45e682d0cde8",
+          "sha1": "2e7a1724a72e89a3f9a66720d9a7c6f293263798",
+          "sha256": "21d0a3a78388fc4d5eaa6fc5ac47919c07e9c6390780126b8520e608659a9249",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wiz 'n' Liz - The Frantic Wabbit Wescue (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Wiz 'n' Liz and the Frantic Wabbit Wescue kicks the Mega Drive into warp speed and smashes onto your screens like a tidal wave in the fastest fun-filled fiasco ever created. There's exploding Wabbits, a crazy cauldron, hundreds of spells and heaps of sensational sub games - not to mention two totally maniac magicians. You want action? Boy have we got action!!!"
+        }
+      ]
+    }
+  ]
+}

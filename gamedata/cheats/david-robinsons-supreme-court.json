@@ -1,0 +1,28 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Fake Infinite Time",
+          "code": "FF90FF:0059"
+        },
+        {
+          "name": "Infinite Time (Minutes)",
+          "code": "FF90F6:0063"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FF90F7:0073"
+        },
+        {
+          "name": "P1 Score Always 0",
+          "code": "FF91D9:00"
+        },
+        {
+          "name": "P2 Score Always 0",
+          "code": "FF91DB:00"
+        }
+      ]
+    }
+  ]
+}

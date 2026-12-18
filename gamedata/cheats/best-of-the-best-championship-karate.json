@@ -1,0 +1,29 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "GMT-107016-00A"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "9WLT-BGHC\n98LT-AAHE\n98LT-AAHG\n08LT-A0HJ\nALLT-AA9L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Characters Are Stuck Together",
+          "code": "FFFEF1:0000"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FF0BB7:00FF"
+        },
+        {
+          "name": "No Health P2",
+          "code": "FF0BB8:0000"
+        }
+      ]
+    }
+  ]
+}

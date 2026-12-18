@@ -1,0 +1,224 @@
+{
+  "title": "Best of the Best: Championship Karate",
+  "category": "Games",
+  "developer": "Loriciel",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Activator"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        },
+        {
+          "score": 66
+        },
+        {
+          "score": 70
+        },
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.6078
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "GMT-107016-00A",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-107016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electro Brain"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c3d6a5d4",
+          "md5": "6f94c4d0e8591f11f03fd8710124fbab",
+          "sha1": "1fafc2d289215d0f835fa6c74a8bf68f8d36bcc8",
+          "sha256": "3e632dc6acff1e037d8492f0278885d10e02c013037c5b8cfba227419fd1f32a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Best of the Best - Championship Karate (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Concentration of Spirit... \"One must climb the mountain in order to determine the height of Heaven... One must search himself that he might find the way to reach it...\"\n\nThe ancient art of Karate, you've been obsessed with its magic and power. Since you were a young child you've dreamed of entering the arenas, matching your skills against the \"Best of the Best.\" Your dream has turned to reality, you've been ranked sixteenth in the world and ready to enter the International World Championships. Training doesn't stop here, continue to master your moves, focus on a style or create your own. Choose between 55 possible moves and program your favorites into your style. You'll meet many tough fighters as obsessed with being the best as you are and they can't wait to see what you're made of. Rewatch your past bouts with the new VCR mode. Stun your opponent with your amazing \"Smart Hits.\"\n\nAs your skills sharpen you'll be invited to fight in the deadly \"Kumate,\" a full contact no holds barred match requiring much thought and training. The spirit must lead the body. Never forget the essence of the Martial Spirit: \"Dedication, obedience, honor, faith and perseverance in battle.\" Welcome to the opportunity to be the Best of the Best!\n\nBest of the Best is now Activated! Plug in your new Sega Activator peripheral and take on the competition in a whole new way... with your body! Throw real kicks and punches, and fight your way to the championship belt. Added realism for added fun!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49143-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ザ・キックボクシング"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "The Kick Boxing"
+        },
+        {
+          "region": "kr",
+          "language": "en",
+          "title": "The Kick Boxing"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-49143"
+        },
+        {
+          "region": "kr",
+          "number": "GM8084JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Micro World"
+        },
+        {
+          "region": "kr",
+          "name": "Micro World"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-01-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "9bdc230c",
+          "md5": "bb98f63238f108c1aedda815493c44c6",
+          "sha1": "c3f74c01e8124d5d08f817ff6e0c9416545b8302",
+          "sha256": "0dddcf179f03ce423d5c17cdadac3dcf7e523df3c5f4b50c1f1d22e63df0787a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Kick Boxing, The (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "闘いのゴングを鳴らせ！！\n\n数ある格闘技のなかにあって、鋭利な技と熱いスピリットが高い次元でスパークするキックボクシング。この至高の格闘技を１２０％シミュレートした『ザ・キックボクシング』がいよいよメガドライブの世界に登場した。マッチメイクから賞金稼ぎ、緻密なトレーニングやボクサーの性格づけまで完ペキに楽しめる。そしてジャブ、キック、ソバット……リアルかつ大迫力でヒットする大ワザの数々。さあ、キミもリングに上がり、闘いのゴングを打ち鳴らせ！！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Ring the Bell for Battle!!\n\nAmong the many martial arts, kickboxing is the one where sharp technique and fiery spirit spark at the highest level. \"The Kick Boxing,\" which simulates this supreme martial art at 120%, has finally arrived in the world of the Mega Drive. From matchmaking and prize-money hunting to meticulous training and shaping your boxer's personality, you can enjoy it all to perfection. And then jabs, kicks, savate...... a host of big moves that hit with realism and tremendous power. Now, step into the ring yourself and ring the bell for battle!!"
+        }
+      ]
+    },
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "T-49143-00",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "The Kick Boxing"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f842240b",
+          "md5": "cf51fc9636aeef801b918f2d98831219",
+          "sha1": "c7ffaa2af35d0365340075555b6a5c3f252d33b3",
+          "sha256": "6cc08d354da10a6ba583513d952b8c109aadd8b2fddaecf078bb9e702b6a6755",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Best of the Best - Championship Karate (Europe) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

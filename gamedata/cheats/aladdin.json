@@ -1,0 +1,453 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "G-4111-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Continue",
+          "code": "AM4B-YA38"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AX1B-YA36"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "RF7B-Y61A"
+        },
+        {
+          "name": "Innfinite Apples",
+          "code": "AX0V-YA6R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1HV-Y6VA"
+        },
+        {
+          "name": "Jump On Any Height",
+          "code": "ACAV-YADN"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1058-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "'Lose!' does not count in genie bonus round",
+          "code": "ATPB-0A6W"
+        },
+        {
+          "name": "Access the Debug menu by pressing A in the Option menu",
+          "code": "D2GB-0A58"
+        },
+        {
+          "name": "Access the Debug menu by pressing A in the Option menu",
+          "code": "D2GB-0A5C"
+        },
+        {
+          "name": "Each gem found worth 0 gems",
+          "code": "ATBV-0A68"
+        },
+        {
+          "name": "Each gem found worth 10 gems",
+          "code": "6JBV-097C"
+        },
+        {
+          "name": "Each genie token found worth 0 genie tokens",
+          "code": "AX4B-YA82"
+        },
+        {
+          "name": "Each genie token found worth 2 genie tokens",
+          "code": "HH4B-ZJ02"
+        },
+        {
+          "name": "Each genie token found worth 4 genie tokens",
+          "code": "HH4B-ZT02"
+        },
+        {
+          "name": "Each genie token found worth 8 genie tokens",
+          "code": "HH4B-ZA02"
+        },
+        {
+          "name": "Genie hearts do not increase health",
+          "code": "D51V-YA32"
+        },
+        {
+          "name": "Genie hearts restore health to maximum",
+          "code": "CM1V-YA32"
+        },
+        {
+          "name": "Genie tokens never decrease in genie bonus round",
+          "code": "ATNV-0A68"
+        },
+        {
+          "name": "Infinite apples",
+          "code": "ATBV-0A5L"
+        },
+        {
+          "name": "Infinite apples",
+          "code": "ATBV-0A6G"
+        },
+        {
+          "name": "Infinite Apples",
+          "code": "ATBV-0A6J"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "ATFB-0A32"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "ATFB-0A26"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ATCB-0A30"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "RGJB-Y608"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "RGJB-Y6Z8"
+        },
+        {
+          "name": "Skip to the next level by pausing the game and pressing A",
+          "code": "ABAT-B93L"
+        },
+        {
+          "name": "The apple thief won't steal your apples",
+          "code": "BMYV-YA6G"
+        },
+        {
+          "name": "Throwing An Apple Uses All Apples",
+          "code": "9TBV-1GMA\nRYBV-06XJ"
+        },
+        {
+          "name": "Tries Are 1 Gem At Peddler's Stall",
+          "code": "GH9B-ZALJ\nB59B-YA5E"
+        },
+        {
+          "name": "Tries Are 3 Gems At Peddler's Stall",
+          "code": "GS9B-ZALJ\nA59B-YA5E"
+        },
+        {
+          "name": "Tries Are Free At Peddler's Stall",
+          "code": "GD9B-ZALJ\nCM9B-YA5E"
+        },
+        {
+          "name": "Wishes Are 1 Gem At Peddler's Stall",
+          "code": "GH9B-ZAPC\nEM9B-YA7W"
+        },
+        {
+          "name": "Wishes Are 3 Gems At Peddler's Stall",
+          "code": "GS9B-ZAPC\nDM9B-YA7W"
+        },
+        {
+          "name": "Wishes Are 5 Gems At Peddler's Stall",
+          "code": "G19B-ZAPC\nCM9B-YA7W"
+        },
+        {
+          "name": "Wishes Are 7 Gems At Peddler's Stall",
+          "code": "G99B-ZAPC\nBM9B-YA7W"
+        },
+        {
+          "name": "Wishes Are Free At Peddler's Stall",
+          "code": "GD9B-ZAPC\nE59B-YA7W"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1058-00"
+      ],
+      "crc32": [
+        "d1845e8f",
+        "ed427ea9",
+        "e4a7aa54"
+      ],
+      "game_genie": [
+        {
+          "name": "Jump higher",
+          "code": "D4RB-YAC6"
+        },
+        {
+          "name": "Jump much higher",
+          "code": "CLRB-YAC6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have 17 Apples",
+          "code": "FFEFE1:0037"
+        },
+        {
+          "name": "Always Have 9 Gems",
+          "code": "FFEFE3:0039"
+        },
+        {
+          "name": "Hyper Mode (Sky)",
+          "code": "FFF09E:0000"
+        },
+        {
+          "name": "Infinite Apples",
+          "code": "FFEFE0:3130"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFEFFA:0008"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFEFFA:0808"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1058-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have Three Lives",
+          "code": "FF7E3C:0033"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF7E3C:3300"
+        },
+        {
+          "name": "Pause the game and press A to skip levels",
+          "code": "FF7279:0036"
+        },
+        {
+          "name": "Press B in the Options Menu for Debug Menu",
+          "code": "FF7279:0050"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1058-00"
+      ],
+      "crc32": [
+        "ed427ea9",
+        "e4a7aa54"
+      ],
+      "game_genie": [
+        {
+          "name": "Blink 2x longer after being hit",
+          "code": "LACB-0ABC"
+        },
+        {
+          "name": "Blink 3x longer after being hit",
+          "code": "SACB-0ABC"
+        },
+        {
+          "name": "Each apple found worth 0 apples",
+          "code": "ATBV-0A4A"
+        },
+        {
+          "name": "Each apple found worth 10 apples",
+          "code": "6ABV-094E"
+        },
+        {
+          "name": "High Jump with slower descent",
+          "code": "FCRB-YAC6\nNCRB-YABL"
+        },
+        {
+          "name": "Infinite Controllable Jump",
+          "code": "ACMV-YACL"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ATCB-0A24"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ADWB-YR98"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ADWV-YA26"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1WV-Y6T4"
+        },
+        {
+          "name": "Jump On Any Height",
+          "code": "ACMV-YADG"
+        },
+        {
+          "name": "Moon Jump with slower descent",
+          "code": "CLRB-YAC6\nNCRB-YABL"
+        },
+        {
+          "name": "Picking up an apple kills all enemies on screen",
+          "code": "GJRT-BM8A"
+        },
+        {
+          "name": "Picking up an apple refills some of your health",
+          "code": "F2RT-A98A"
+        },
+        {
+          "name": "Some enemies attack themselves when they get close to you",
+          "code": "AMXV-YA82"
+        },
+        {
+          "name": "Start at Abu in the Cave",
+          "code": "A4WB-YACN\nX4WB-YAWE"
+        },
+        {
+          "name": "Start at Cave of Wonders",
+          "code": "A0WB-YACN\nXLWB-YAWE"
+        },
+        {
+          "name": "Start at Inside the Lamp",
+          "code": "BGWB-YACN\nZLWB-YAWE"
+        },
+        {
+          "name": "Start at Jafar's Palace",
+          "code": "BRWB-YACN\n04WB-YAWE"
+        },
+        {
+          "name": "Start at Rug Ride",
+          "code": "BCWB-YACN\nY4WB-YAWE"
+        },
+        {
+          "name": "Start at Sultan's Dungeon",
+          "code": "AWWB-YACN\nW4WB-YAWE"
+        },
+        {
+          "name": "Start at Sultan's Palace",
+          "code": "BLWB-YACN\nZ4WB-YAWE"
+        },
+        {
+          "name": "Start at The Escape",
+          "code": "A8WB-YACN\nYLWB-YAWE"
+        },
+        {
+          "name": "Start with 0 apples",
+          "code": "GCXB-ZAM8"
+        },
+        {
+          "name": "Start with 1 health unit instead of 8",
+          "code": "AGXB-YAE2"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "GEAB-0AC0"
+        },
+        {
+          "name": "Start with 10 gems",
+          "code": "GCXB-ZCMG"
+        },
+        {
+          "name": "Start with 12 health units instead of 8",
+          "code": "BWXB-YAE2"
+        },
+        {
+          "name": "Start with 16 health units instead of 8",
+          "code": "CCXB-YAE2"
+        },
+        {
+          "name": "Start with 2 health units instead of 8",
+          "code": "ALXB-YAE2"
+        },
+        {
+          "name": "Start with 20 apples",
+          "code": "GCXB-ZEM8"
+        },
+        {
+          "name": "Start with 20 gems",
+          "code": "GCXB-ZEMG"
+        },
+        {
+          "name": "Start with 32 health units instead of 8",
+          "code": "ECXB-YAE2"
+        },
+        {
+          "name": "Start with 4 health units instead of 8",
+          "code": "AWXB-YAE2"
+        },
+        {
+          "name": "Start with 5 apples",
+          "code": "G0XB-ZAM8"
+        },
+        {
+          "name": "Start with 5 gems",
+          "code": "G0XB-ZAMG"
+        },
+        {
+          "name": "Start with 50 apples",
+          "code": "GCXB-ZLM8"
+        },
+        {
+          "name": "Start with 50 gems",
+          "code": "GCXB-ZLMG"
+        },
+        {
+          "name": "Start with 7 lives",
+          "code": "G6AB-0AC0"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "HEAB-0AC0"
+        },
+        {
+          "name": "Start with 99 apples",
+          "code": "HGXB-ZWM8"
+        },
+        {
+          "name": "Start with 99 gems",
+          "code": "HGXB-ZWMG"
+        },
+        {
+          "name": "Super Jump with slower descent",
+          "code": "DWRB-YAC6\nNCRB-YABL"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Invincibility",
+          "code": "FFF0F2:0200\n1ABB60:6606"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1058-00"
+      ],
+      "crc32": [
+        "ed427ea9"
+      ],
+      "action_replay": [
+        {
+          "name": "Play The Three Abu Bonus Levels",
+          "code": "FFF176:00FF"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1058-00"
+      ],
+      "crc32": [
+        "d1845e8f"
+      ],
+      "game_genie": [
+        {
+          "name": "Start at Jafar's Quarters",
+          "code": "BWWB-YACN\n0LWB-YAWE"
+        }
+      ]
+    }
+  ]
+}

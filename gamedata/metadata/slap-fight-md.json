@@ -1,0 +1,136 @@
+{
+  "title": "Slap Fight MD",
+  "category": "Games",
+  "developer": "Toaplan",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5648
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48093-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スラップファイト"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-48093"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-06-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d6695695",
+          "md5": "989f8effd6fbbd93dcabd0be8fd41f8a",
+          "sha1": "3cb992c70b4a5880a3e5f89211f29fe90486c0e0",
+          "sha256": "26a0908bbfa1cfc51200eea17e6f94466e72bd283a300fec95d71e7b91e3b8a0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Slap Fight MD (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "機械惑星を攻撃せよ！終わりなき戦いが、いま再び始まる…\n\nシューティング・ゲームの雄、“東亜プラン”の移植作！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Attack the mechanical planet! The endless battle begins once again...\n\nA port from the giant of shooting games, \"Toaplan\"!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-40___-00",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "dbb62949",
+          "md5": "ea2d65c39e67519ecb1e5615ffb9c93b",
+          "sha1": "2add264816b97ca20d3efc5ae541997aa1b82a59",
+          "sha256": "aa74fe52814b2cffe999bb6cabce051b6ac18eee97c4d7bbd921005bdb49fe58",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Slap Fight MD (Japan) (En) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

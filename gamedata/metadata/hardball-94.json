@@ -1,0 +1,138 @@
+{
+  "title": "HardBall '94",
+  "category": "Games",
+  "developer": "MindSpan",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-119086-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-119086"
+        },
+        {
+          "region": "eu",
+          "number": "T-119086-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Accolade"
+        },
+        {
+          "region": "eu",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-07"
+        },
+        {
+          "region": "eu",
+          "date": "1994-07-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ea9c4878",
+          "md5": "5cc105549176d6d56e7e8899dc27647a",
+          "sha1": "eceeecb3d520f9b350e41d0dd010abefbcfbbdab",
+          "sha256": "0934b756aaefa76e60683b8495bbd0cc7d920f6b788256564f880ab350994d85",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "HardBall '94 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Slug It Out With 700 MLBPA Stars\n\nDig in at the dish with Bonds, Belle, Justice, Mattingly, Henderson, Gonzalez, Van Slyke and Kruk. Real major leaguers, swinging for the fences of 28 real big league ballparks found in all-new HardBall '94. What makes '94 great? Unsurpassed baseball realism. 1994 division re-alignment. Improved, true-to-the-ballplayer animations. Plus a gutsy computer opponent. HardBall '94 is as close as you can get to The Show without a multi-year contract.\n\n- 700 MLBPA Players. Actual color photos on their own baseball card!\n- New 1994 League / Division Re-Alignment.\n- 28 authentically rendered big league ballparks.\n- 162 game season - with exhibition, all-star, post-season & world championship play.\n- Battery Back-Up - saves data after game is turned off!\n- Tracks league leaders in over 20 categories.\n- Saves accumulated stats of every player in the league.\n- Saves team standings of a season in progress.\n- Saves your favorite instant replays to your personal \"Highlight Reel.\"\n- Tough Computer Opponent - can you out-play this crafty veteran?\n- Player Editor - modify player stats, attributes, batting averages, pitch selections.\n- Practice Cage and Home Run Derby.\n- Two Different Playing Views - pitcher or batter."
+        }
+      ]
+    }
+  ]
+}

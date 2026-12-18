@@ -1,0 +1,143 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50296-00"
+      ],
+      "code": "R1RT-R6X0",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-106123-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Continue",
+          "code": "ALZA-AA5A"
+        },
+        {
+          "name": "Infinite Controllable Jump",
+          "code": "AA0T-AA1G\nAA0T-AA06"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJ8T-AA20\nAJ8A-AA76"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJ8T-AA9A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RY8T-A6TT\nRY8A-A6YY"
+        },
+        {
+          "name": "Jumps In Mid Air (Multi-Jumps)",
+          "code": "RE0T-A6ZT"
+        },
+        {
+          "name": "Keep Wings Round To Round",
+          "code": "AJYT-AA2T"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FFB3FF:0005"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FFB3F1:0010"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-50296-00"
+      ],
+      "game_genie": [
+        {
+          "name": "8 continues",
+          "code": "BADA-AAAE"
+        },
+        {
+          "name": "Bad guys don't hurt when you have 2 or more energy units on the \"fish-o-meter\"",
+          "code": "AJ8T-AA26"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "ALZA-AA5A"
+        },
+        {
+          "name": "Infinite Controllable Jump",
+          "code": "AA0T-AA1N\nAA0T-AA1C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "RY8A-A60C\nAJ8T-AA26"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AJ8T-AA9G"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "RENT-A6TL"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FT7T-AN3J\nG27T-AN6L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RY8T-A6TL\nRY8A-A6Y4"
+        },
+        {
+          "name": "Invincibility (bad guys explode when you touch them!)",
+          "code": "968T-B93C"
+        },
+        {
+          "name": "Jumps In Mid Air (Multi-Jumps)",
+          "code": "RE0T-A6ZY"
+        },
+        {
+          "name": "Keep wings from round to round",
+          "code": "AJYT-AA20"
+        },
+        {
+          "name": "Most bad guys die after 1 hit",
+          "code": "AVAA-AA90"
+        },
+        {
+          "name": "Press Start on Title Screen for Cheat Screen",
+          "code": "ACVA-AA40"
+        },
+        {
+          "name": "Restart with 5 chances",
+          "code": "AY8T-AAHN"
+        },
+        {
+          "name": "Spikes don't hurt",
+          "code": "AJ8A-AA8C"
+        },
+        {
+          "name": "Start with 5 chances",
+          "code": "AYDA-AAA2"
+        },
+        {
+          "name": "Start with 6 lives",
+          "code": "A2DA-AAAW"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FFB3FD:0005"
+        }
+      ]
+    }
+  ]
+}

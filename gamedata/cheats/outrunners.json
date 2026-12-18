@@ -1,0 +1,146 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "G-4119-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Virtua Formula And Extra Songs",
+          "code": "ABPT-AA54\nACPT-AA6W"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13096-00"
+      ],
+      "game_genie": [
+        {
+          "name": "60 seconds to choose your car in Arcade mode",
+          "code": "HZAA-AADJ"
+        },
+        {
+          "name": "Infinite time to choose your car (Arcade and Original modes)",
+          "code": "AKPT-AA44"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Virtua Formula And Extra Songs",
+          "code": "FF807F:0001"
+        },
+        {
+          "name": "Infinite Time To Choose A Car P1",
+          "code": "FFB6B0:0099"
+        },
+        {
+          "name": "Infinite Time To Choose A Car P2",
+          "code": "FFB6B1:0099"
+        },
+        {
+          "name": "Infinite Time To Race P1",
+          "code": "FF81CC:0099"
+        },
+        {
+          "name": "Infinite Time To Race P2",
+          "code": "FF81D4:0099"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13096-00"
+      ],
+      "crc32": [
+        "ede636b9"
+      ],
+      "game_genie": [
+        {
+          "name": "60 seconds to choose your car in Original mode",
+          "code": "HZLA-LADJ"
+        },
+        {
+          "name": "Auto Accelerate",
+          "code": "ADTT-AR2R"
+        },
+        {
+          "name": "Player 1 has 30 seconds (Ignore Counter)",
+          "code": "CWNA-B6BT"
+        },
+        {
+          "name": "Player 1 has 35 seconds (Ignore Counter)",
+          "code": "CWNA-AGKT"
+        },
+        {
+          "name": "Player 1 has 45 seconds",
+          "code": "CWNA-A4KT"
+        },
+        {
+          "name": "Player 1 has 50 seconds",
+          "code": "CWNA-BEKT"
+        },
+        {
+          "name": "Player 1 has 60 seconds",
+          "code": "CWNA-B2KT"
+        },
+        {
+          "name": "Player 1 has 90 seconds",
+          "code": "CWNA-BYVT"
+        },
+        {
+          "name": "Player 1 has infinite time",
+          "code": "EMVA-AA9W"
+        },
+        {
+          "name": "Player 2 has 30 seconds (Ignore Counter)",
+          "code": "CWNT-B6BW"
+        },
+        {
+          "name": "Player 2 has 35 seconds (Ignore Counter)",
+          "code": "CWNT-AGKW"
+        },
+        {
+          "name": "Player 2 has 45 seconds (Ignore Counter)",
+          "code": "CWNT-A4KW"
+        },
+        {
+          "name": "Player 2 has 50 seconds (Ignore Counter)",
+          "code": "CWNT-BEKW"
+        },
+        {
+          "name": "Player 2 has 60 seconds (Ignore Counter)",
+          "code": "CWNT-B2KW"
+        },
+        {
+          "name": "Player 2 has 90 seconds (Ignore Counter)",
+          "code": "CWNT-BYVW"
+        },
+        {
+          "name": "Player 2 has infinite time",
+          "code": "EMVT-AA3A"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13096-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Enable Virtua Formula And Extra Songs",
+          "code": "ABGT-AA7Y\nACFA-AA7T"
+        },
+        {
+          "name": "Select up to +60 seconds in the options screen",
+          "code": "HWHA-AAA0"
+        },
+        {
+          "name": "Select up to -60 seconds in the options screen",
+          "code": "2WHA-AABN"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "sets": [
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Infinite Time (Minutes Digit)",
+          "code": "FF17CC:0009"
+        },
+        {
+          "name": "Infinite Time (Seconds - Ones Digit)",
+          "code": "FF17CE:0009"
+        },
+        {
+          "name": "Infinite Time (Seconds - Tens Digit)",
+          "code": "FF17CD:0009"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FF166D:00"
+        }
+      ]
+    }
+  ]
+}

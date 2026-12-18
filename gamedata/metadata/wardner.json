@@ -1,0 +1,175 @@
+{
+  "title": "Wardner",
+  "category": "Games",
+  "developer": "Dragnet",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.1066
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-58016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "58016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Mentrix Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1e369ae2",
+          "md5": "03fcaef50c6a5e889690a25b1433499a",
+          "sha1": "23bd6421f0e3710350e12f9322e75160a699ace8",
+          "sha256": "588d0034be91fa322426521cebb8e6d1a94f849aa7ed246f05dd4f097cb018d4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wardner (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Get Ready for the Adventure of Your Lifetime!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-58013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ワードナの森ＳＰＥＣＩＡＬ"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Wardner no Mori Special"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-58013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Visco"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-04-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "80f1035c",
+          "md5": "473332d97eb0bf9b16490379c57a1ada",
+          "sha1": "28844399b73628a3507ca38e855d0afe24c59f4b",
+          "sha256": "229a3c66949f9e565180f5b8d2275419ea40492af9cbccfe7fcbfd72d27a914f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wardner no Mori Special (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "強悪な大敵ワードナから少女を救い出せ！\n\n昼下がり、少年と少女が話をしている。と、突然ローブを着た魔法使いが現れ、二人についてこいと誘う。気が付くとそこは深い森である。そこで少女が水晶玉に変えられてしまう。少年は少女が連れ去られた方向に、少女を求めて走る――。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Rescue the Girl from the Fearsome Archenemy Wardner!\n\nOne early afternoon, a boy and a girl are talking. Suddenly a robed sorcerer appears and beckons the two to follow him. When they come to their senses, they are in a deep forest. There, the girl is turned into a crystal ball. The boy runs off in the direction she was taken, searching for her..."
+        }
+      ]
+    }
+  ]
+}

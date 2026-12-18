@@ -1,0 +1,391 @@
+{
+  "title": "Eternal Champions",
+  "category": "Games",
+  "developer": "Sega Interactive Development Division",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Activator"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        },
+        {
+          "score": 77
+        },
+        {
+          "score": 78
+        },
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 97
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.647
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1145-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1145"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "48f1a42e",
+          "md5": "bde8b2396241aa27463ca875e604b8d3",
+          "sha1": "5e978217c10b679a42d7d2966a4ccb77e1715962",
+          "sha256": "6d8bdaf8c994d9f718c8f991900c58cdf1af84e030524b57f6dda263cc4ea247",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Eternal Champions (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Prepare for the Ultimate Game!\n\nNine huge warriors battle for the right to face the Eternal Champion and win the supreme prize - the life that fate stole. Kick, punch and smash through friends and foes alike in the punishing 32-player tournament."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1145-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1145"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-01-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "b9512f5e",
+          "md5": "c8e1cd8e715e92f19f91e073ca9ffae1",
+          "sha1": "578475a736bef8c76ba158110cebadf495c2f252",
+          "sha256": "51ed73ce4395c1edc4982d359390e0f3496945f8da4148886a420b29d7beb36f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Eternal Champions (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1145-00",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "e0665f06",
+          "md5": "1f6621e0892cbd3705e8d2157013b69b",
+          "sha1": "c06f2d9ff29b6e6ec2dbec06eab2eac21e80e423",
+          "sha256": "50ee870b6a1b40fb16c04323f00bc59c42b1d1d2a85640ee0381ae89be09d5b2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Eternal Champions (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4114-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エターナルチャンピオンズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4114"
+        },
+        {
+          "region": "kr",
+          "number": "GM93041JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-02-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "66aa3c64",
+          "md5": "9f72a583823d839d6e2d68a8d418fc5f",
+          "sha1": "1b115e64e138ca045acfe64e2337fc68172be576",
+          "sha256": "ac31d072cef0d46648677ddc41d8d014957ca5795c1fff72bf18e4e87deab2b3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Eternal Champions (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "アメリカからやってきた最強の格闘アクションゲームここに見参!!\n\n華麗なキック、鋭いパンチ、パワー全開の必殺技!! 9人のキャラクターを自在に操り、世界の最高峰を目指して戦いを繰り広げるのだ。2人での対戦はもちろん、コンテスト、トーナメントなどモードは多彩。充実した練習メニューもあるから、技の体得もバッチリできるぞ! キミの、勇気あるチャレンジを待つ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The strongest fighting action game, here from America, has arrived!!\n\nGraceful kicks, sharp punches, and full-power special moves!! Freely control nine characters and battle your way toward the world's highest peak. Besides two-player battles, there are many modes, including Contest and Tournament. There is also a full practice menu, so you can master the techniques perfectly! We await your brave challenge!!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "G-4114-00",
+      "id_use": "retail",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-11-17",
+      "media": [
+        {
+          "size": 3142832,
+          "crc32": "c486b439",
+          "md5": "b61eab3ef7055625e5dcbc1ecb12b8b3",
+          "sha1": "ba82947bef2c42021cc35512c21d91430c6fc55c",
+          "sha256": "3d4b88316e823ba82bca0c3b48d6c5917eafd128822e3c68523e8b724f8f9027",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Eternal Champions (Japan, Korea) (En) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

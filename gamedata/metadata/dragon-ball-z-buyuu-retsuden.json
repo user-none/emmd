@@ -1,0 +1,188 @@
+{
+  "title": "Dragon Ball Z: Buyuu Retsuden",
+  "category": "Games",
+  "developer": "Bandai",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.3415
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 62
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-133013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ドラゴンボールZ 武勇烈伝"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-133013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Bandai"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-04-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "af8f3371",
+          "md5": "ae9347eeea41c1a02565a187a4bf28f7",
+          "sha1": "dc6336dfbbe76c24ada735009d0d667ce27843f6",
+          "sha256": "217fc312deeced6bbe3caa02ed3f72e067d6dbd6a0ee64a281ebf2e60f479557",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dragon Ball Z - Buyuu Retsuden (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "悟空に悟飯、そしてライバルのピッコロ、ベジータ、フリーザやセルと、スーパーバトルを繰り広げる格闘アクションゲーム「ドラゴンボールZ 武勇烈伝」がメガドライブに登場!様々な展開が楽しめる「ストーリーモード」、CPや2P相手に自由に戦える「対戦モード」と、コマンド操作による必殺技での猛攻で君はこの「武勇烈伝」の真のヒーローになれるか?!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "\"Dragon Ball Z: Buyuu Retsuden\", the fighting action game where Goku and Gohan unleash super battles against rivals Piccolo, Vegeta, Frieza and Cell, arrives on the Mega Drive! With a \"Story Mode\" full of varied developments, a \"Versus Mode\" where you can freely fight the computer or a second player, and fierce attacks using special moves performed with commands, can you become the true hero of \"Buyuu Retsuden\"?!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-133016-00",
+      "regions": [
+        "fr"
+      ],
+      "titles": [
+        {
+          "region": "fr",
+          "language": "fr",
+          "title": "Dragon Ball Z: L'Appel du Destin"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "fr",
+          "number": "T-133016-09"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "fr",
+          "name": "Bandai"
+        }
+      ],
+      "languages": [
+        "fr"
+      ],
+      "release_dates": [
+        {
+          "region": "fr",
+          "date": "1994-05-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f035c737",
+          "md5": "9386f82fc9ab95294ca35961db80d0b9",
+          "sha1": "5ff71986f4911b5dfd16598a5a3a9ba398c92c60",
+          "sha256": "75d57c003fed09c725a4a05ca2fd540b4b8f92631dbb731780f278603b9bc489",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dragon Ball Z - L'Appel du Destin (France)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "fr",
+          "language": "fr",
+          "text": "La Legende des Super Combattants\n\nVoici enfin le jeu d'action et de combat tant attendu. L'ecran dual, systeme tout a fait inedit dont est dote ce jeu, donne un realisme spectaculaire aux combats terrestres et spatiaux et les fait se succeder a unrythme enflamme. C'est a un veritable feu d'artificesonore et visuel que nous convie ce jeu."
+        },
+        {
+          "region": "fr",
+          "language": "en",
+          "translated_from": "fr",
+          "text": "The Legend of the Super Fighters\n\nHere at last is the long-awaited action and fighting game. The dual screen, an entirely new system featured in this game, gives spectacular realism to the ground and space battles and makes them follow one another at a blazing pace. This game invites us to a true sound and visual fireworks display."
+        }
+      ]
+    }
+  ]
+}

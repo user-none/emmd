@@ -1,0 +1,208 @@
+{
+  "title": "Lethal Enforcers II: Gun Fighters",
+  "category": "Games",
+  "developer": "Konami",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "peripherals": [
+    "The Justifier"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 58
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95136-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-95136"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e5fdd28b",
+          "md5": "6847fb802bd0cb9500af865a493896df",
+          "sha1": "823a59b1177665313a1114a622ee98a795141eec",
+          "sha256": "aab816a2f433713eb4fc5377ae265341bd2c72bef9bc7fc41026425944a70ad3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lethal Enforcers II - Gun Fighters (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "\"Strap on yer shootin' irons, greenhorn...\"\n\nStraight from the smash arcade hit to your home! This state-of-the-art shooting game follows the tradition of the first Lethal Enforcers home & coin-op hit. It features superior digitized graphics, better character movement, powerful sound effects and awe-inspiring music.\n\nYou're a brave sheriff challenged to protect innocent citizens. Powerful weapons like a shotgun, Gatling gun, 12-round rifle and even a cannon can make your job easier.\n\nYou'll need all the firepower you can muster in five heated stages: the Bank Robbery, Stagecoach Holdup, Saloon Showdown, Train Robbery and The Hideout. Between rounds you'll be treated to the Bonus Stages where you can shoot bottles or face-off with some bad hombres in an old-fashioned showdown.\n\nThrow out the accuracy scores - the goal here is to survive! If you hit an opponent with a grazing shot, you'll have to shoot again quick to put 'em out of commission before they retaliate. When the dust settles and the tumbleweeds roll by, only the most skilled Gun Fighters will be left standing.\n\nFor 1 or 2 seasoned sheriffs."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95136-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-95136-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-12-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "4bfe045c",
+          "md5": "dcc6c7a80292cfb2ac6700d9f750f77f",
+          "sha1": "0c99f93ef90d6242b198c99a1e940be432ec861f",
+          "sha256": "1e2786f1757efd8ff0674a90cf33bfc5a16395de698105db2ef04e425d756e7d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lethal Enforcers II - Gun Fighters (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

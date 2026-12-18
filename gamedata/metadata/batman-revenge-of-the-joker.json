@@ -1,0 +1,84 @@
+{
+  "title": "Batman: Revenge of the Joker",
+  "category": "Games",
+  "developer": "Ringler Studios",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-015046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-15046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "caa044a1",
+          "md5": "6c31495e2f75c4643837558488b03947",
+          "sha1": "e780c949571e427cf1444e1e35efe33fc9500c81",
+          "sha256": "fe9cde5ba22a661420014caf98aad6e3d9803e1a4fa87fef2951709bc0164029",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Batman - Revenge of the Joker (USA)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "overview": "A side-scrolling action platformer based on the Batman comics. The Joker has stolen metals from Gotham City, one of them toxic and meant for missile explosives, and Batman follows the trail toward the Joker's hideout on the Island of Ha-Hacienda.\n\nBatman jumps, kicks and slides, and fires a wrist projector whose ammunition changes when he picks up weapon icons such as Batarangs, a crossbow and spreading darts; most of these can be charged for a stronger effect. Gathering eight energy capsules lets him turn invincible for a few seconds. Health carries over between stages with no way to refill it, and bosses are fought with a separate numbered life meter.\n\nThe game runs across seven stages for one player, with passcodes for continuing."
+}

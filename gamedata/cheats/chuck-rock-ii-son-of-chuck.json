@@ -1,0 +1,192 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-115016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Bosses",
+          "code": "CLLT-EA5N\nBBHT-GA7J\nBC5T-GA36"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "ALWT-EA4L"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AWWA-EA4J"
+        },
+        {
+          "name": "Freeze Time Frog On Level The River Race",
+          "code": "AXYA-GA2T\nAMYA-GA32"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "ALWT-EA62"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "PZYA-FE1C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "RFYA-E618"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALVT-EA94"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "P0VA-FE12"
+        },
+        {
+          "name": "Invincibility",
+          "code": "M4LT-ER9J"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZYA-E6WE\nRZRT-E6T4\nRZ1A-E6WN"
+        },
+        {
+          "name": "Skip Levels Pause Right+A And Moving The Character On The Screen Hold A+B+C And D-pad",
+          "code": "RGXA-E6TN\nRFMA-E6XL"
+        },
+        {
+          "name": "Start With 99 Lives",
+          "code": "XEVT-EAA2"
+        },
+        {
+          "name": "Take Less Damage",
+          "code": "BVYA-EA9L\nABYA-EAH4"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time Frog On Level The River Race",
+          "code": "FF0CF5:00A0"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "FF00B7:0001"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-115016-00",
+        "T-70063-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Life",
+          "code": "FF0A85:0008"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF0A95:0003"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-115016-50"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Bosses",
+          "code": "CLLT-EA6T"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "ALWA-EA4T"
+        },
+        {
+          "name": "Hit enemies from anywhere (as long as they are anywhere in front of or behind you)",
+          "code": "RGLT-E6VA"
+        },
+        {
+          "name": "Hit enemies from anywhere (when they are below you)",
+          "code": "RGLT-E6VN"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "ALWA-EA68"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "RFYT-E6TG"
+        },
+        {
+          "name": "Infinite lives on 2nd snow level (with the moose).",
+          "code": "ALVA-EA20"
+        },
+        {
+          "name": "Infinite lives. Doesn't work on 2nd snow level.",
+          "code": "ALVT-EA2A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZYA-E6XJ\nRZRT-E6V8\nRZ1A-E6XT"
+        },
+        {
+          "name": "Invincibility (flashing)",
+          "code": "RFLT-E6W6"
+        },
+        {
+          "name": "Invincibility (non flashing)",
+          "code": "CLMA-EA4A"
+        },
+        {
+          "name": "Jump higher. See notes.",
+          "code": "9BTA-F95L"
+        },
+        {
+          "name": "Jump much higher. See notes.",
+          "code": "83TA-F95L"
+        },
+        {
+          "name": "Skip Levels Pause Right+A And Moving The Character On The Screen Hold A+B+C And D-pad",
+          "code": "RGXA-E6TY\nRFMA-E6YR"
+        },
+        {
+          "name": "Start on Butterfly Grove level",
+          "code": "ARRT-EABC"
+        },
+        {
+          "name": "Start on Dippy the Dinosaur level",
+          "code": "ALRT-EABC"
+        },
+        {
+          "name": "Start on In the Smelly Sewers level",
+          "code": "A4RT-EABC"
+        },
+        {
+          "name": "Start on Lively Lava level",
+          "code": "AWRT-EABC"
+        },
+        {
+          "name": "Start on Statue Carving level",
+          "code": "BGRT-EABC"
+        },
+        {
+          "name": "Start on The Apple Tree level",
+          "code": "A8RT-EABC"
+        },
+        {
+          "name": "Start on The Fruit Mountain level",
+          "code": "A0RT-EABC"
+        },
+        {
+          "name": "Start on The River Race level",
+          "code": "BCRT-EABC"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BEVT-EAB8"
+        }
+      ]
+    }
+  ]
+}

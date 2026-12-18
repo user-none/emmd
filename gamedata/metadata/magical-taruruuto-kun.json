@@ -1,0 +1,110 @@
+{
+  "title": "Magical Taruruuto-kun",
+  "category": "Games",
+  "developer": "Game Freak",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.917
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4068-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "まじかる☆タルるートくん"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4068"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-04-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "f11060a5",
+          "md5": "f676dfdd836199352f105465905c25de",
+          "sha1": "208f1d83bb410f9cc5e5308942b83c0e84f64294",
+          "sha256": "dfeff1b64e372b91fd795c73cd5574f23401d5aa34395df2ce034e225011cd2f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Magical Taruruuto-kun (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "南野小学校を突然襲ったあやしい光。校舎内を暴れまわるおかしな生き物。いったい何が起こったんだ！小さなおちこぼれ魔法使いタルるートの冒険が今、始まろうとしている！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A mysterious light suddenly strikes Minamino Elementary School. Strange creatures run wild inside the school building. What on earth has happened! The adventure of Taruruuto, a little dropout wizard, is about to begin!"
+        }
+      ]
+    }
+  ]
+}

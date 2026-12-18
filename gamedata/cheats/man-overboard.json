@@ -1,0 +1,30 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Lives",
+          "code": "AK8T-AA7T"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AK5T-AA5L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF0751:0009"
+        },
+        {
+          "name": "Infinite Time For Level Preview",
+          "code": "FF10E3:0063"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF0767:0010"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-104036-03"
+      ],
+      "code": "EJET-6A8E"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-104036-03"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Resupply Option in the In-Game Options Menu",
+          "code": "CD4T-4A5T"
+        },
+        {
+          "name": "Infinite Air Missiles",
+          "code": "AV7T-NA4N"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Ammo In Cannon",
+          "code": "FF280E:00FF"
+        }
+      ]
+    }
+  ]
+}

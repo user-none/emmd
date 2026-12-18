@@ -1,0 +1,91 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Enemies And Bosses",
+          "code": "AKXT-CA6A"
+        },
+        {
+          "name": "Doesn't Stumble Over",
+          "code": "RZNT-C60C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AFZT-CAET"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AFCT-AADT"
+        },
+        {
+          "name": "Infinite Lives (Alternate)",
+          "code": "ABCT-AADR"
+        },
+        {
+          "name": "Infinite Shot",
+          "code": "AKEA-AA9E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AE7T-AAEC\nA27T-AR6Y"
+        },
+        {
+          "name": "Invincible Against Throws",
+          "code": "AA1A-CA76"
+        },
+        {
+          "name": "Invincible To All Attacks With The Exception of Throws",
+          "code": "ABYA-CA6Y"
+        },
+        {
+          "name": "Once You Are Knocked Down Or Shot, You Will Be Invincible For The Rest of The Level",
+          "code": "AT7T-AA6R"
+        },
+        {
+          "name": "Take No Damage From Some Enemies",
+          "code": "AVZT-CA6R"
+        },
+        {
+          "name": "Turbo Mode",
+          "code": "AAWA-AA52"
+        },
+        {
+          "name": "You Die With One Hit",
+          "code": "AKYT-CAV2"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "eb5e0b28"
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have Knife",
+          "code": "FF237E:0001"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FF00B9:0038"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF00BE:0009"
+        },
+        {
+          "name": "Infinite Shot",
+          "code": "FF055D:000C"
+        },
+        {
+          "name": "No Health Enemies",
+          "code": "FF178A:0000\nFF178C:0000\nFF178E:0000"
+        },
+        {
+          "name": "Untouchable",
+          "code": "FF04E0:000C"
+        }
+      ]
+    }
+  ]
+}

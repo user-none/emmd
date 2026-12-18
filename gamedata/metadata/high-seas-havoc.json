@@ -1,0 +1,330 @@
+{
+  "title": "High Seas Havoc",
+  "category": "Games",
+  "developer": "Data East",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        },
+        {
+          "score": 86
+        },
+        {
+          "score": 81
+        },
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 62
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.2631
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-13076-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-13076"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Data East USA"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "17be551c",
+          "md5": "5479601228fd14fefbd1d1fd5fceebed",
+          "sha1": "0dc1969098716ba332978b89356f62961417682b",
+          "sha256": "85ca766c9d4ca4070e4558dbd3dc0767fd9580eaa7c0e457755f320e8cdb787c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "High Seas Havoc (USA) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Set Sail Into A Swashbuckling Adventure Across The Seven Seas\n\nAhoy, lads and ladies! Plunge ye'selves into action on a high seas adventure to rescue yer maties and uncover the treasure every buccaneer is after!\n\nAs young Capt'n Havoc, ye must conquer Bernard the Brutal and his plundering pirates. These scoundrels are after the secret map leading to Emeralda, the legendary magic emerald - if they find it first, no ship shall sail the ocean safely! The wind carries tales that Bernard has yer maties and plans to make them walk the plank into shark infested waters. Ye better be swift as the stingray and slippery as an eel if you dare try to save them!\n\nComical capers and death-defying perils await you on a whale of an adventure that spans 'cross land, ship and the ocean blue!\n\n- Discover Thirteen Challenging Levels\n- A Treasure Trove of Rollicking Surprise\n- Classic Cartoon Animation and Sidesplitting Humor"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "89418d48",
+          "md5": "236fa212d395717076dad9ea1892a11a",
+          "sha1": "47307d1a7ea1e813547c94700885595c6e8d156a",
+          "sha256": "1dc94f7466d4299acc03bcc2fd5a9fb79873b30ad54471e177424b6b77451453",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "High Seas Havoc (USA) (En,Ja) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-120056-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Havoc"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-120035"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Codemasters"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-09-16"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "76e6d20d",
+          "md5": "232874913a8c74deecb24145d60917aa",
+          "sha1": "6e0344aace03b703cb05a9a0e10c47ebe404a247",
+          "sha256": "f6c300632c2bdcd9c6ba76fddf64306f6ff1bdc9c5a86cfc8b521a8d8bc1a3de",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Havoc (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Avast Ye, Maties, jump aboard and set sail on an adventure to a magical land of dastardly pirates and buried treasure, a treasure that could make its owner the ruler of the world, the mighty lost gem Emeralda. Gamers play dashing Capt'n Havoc on a bold and fearless quest to rescue their captured friends, Tide and Bridget, from Bernard the Brutal, the most ruthless and wretched scourge of the seven seas. It's a race against black-hearted Bernard and his heinous henchman who will stop at nothing to defeat Capt'n Havoc.\n\n- 8 Meg cartridge.\n- Challenging levels from snow-covered mountain tops to underground caverns.\n- 3 difficulty settings.\n- Hundreds of diamonds and treasures to collect.\n- Mysterious hidden areas to explore.\n- Numerous Power-Ups to discover.\n- Amazing music and sound effects."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-13103-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "キャプテンラング"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Captain Lang"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-13103"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Data East"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-04-22"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "61ba8199",
+          "md5": "c2aa79a9bdfccf691ff07b9fc0e34355",
+          "sha1": "7c305a4b8cc220f5321eac80ea3fc104a9f5897a",
+          "sha256": "5e26cb3a7bb266612a98400664404aeb78205d7c94d6ca0b2ed06f6640c3a457",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Captain Lang (Japan) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "海賊どもをやっつけろ!\n\n世界を支配できるほどのパワーを秘めた魔法石\"エスメラルダ\"!そのありかが示された地図を巡って、大海賊・ベルナルドと若き海賊・ラングとの戦いが始まった。岬、水中、船の上…、海賊どもとの戦いは、七つの海を越えて行く…!?がんばれ、ラング!負けるな、ラング!得意のジャンプで跳ね回れ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Take down the pirates!\n\nThe magic stone \"Esmeralda\", hiding enough power to rule the world! Over the map that shows its location, a battle has begun between the great pirate Bernardo and the young pirate Lang. Capes, underwater, on board ships... the battle with the pirates will cross the seven seas...!? Go for it, Lang! Don't give up, Lang! Bounce around with your trademark jump!!"
+        }
+      ]
+    }
+  ]
+}

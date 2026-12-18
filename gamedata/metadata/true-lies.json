@@ -1,0 +1,205 @@
+{
+  "title": "True Lies",
+  "category": "Games",
+  "developer": "Beam Software",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "18"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        },
+        {
+          "score": 65
+        },
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 54
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81386-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "トゥルーライズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81386"
+        },
+        {
+          "region": "jp",
+          "number": "T-81163"
+        },
+        {
+          "region": "eu",
+          "number": "T81386-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995"
+        },
+        {
+          "region": "jp",
+          "date": "1995-04-28"
+        },
+        {
+          "region": "eu",
+          "date": "1995-03-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "18c09468",
+          "md5": "2fee5ef253faebaff73c017a7bda1cff",
+          "sha1": "d39174bed46ede85531b86df7ba49123ce2f8411",
+          "sha256": "dcf74cd6f61070d875469215c510a010ba7bc19230c4d34e3611cbdb86ceecae",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "True Lies (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's not like he's saving the world or anything. Oh, yes it is! As special agent Harry Tasker, it's up to you to prevent a nuclear holocaust and stop the Crimson Jihad! Experience all the explosive intensity of True Lies - including never-before-seen secret missions! All the action of the movie mega-hit - and none of the romance!"
+        }
+      ]
+    }
+  ]
+}

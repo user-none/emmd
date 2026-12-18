@@ -1,0 +1,252 @@
+{
+  "title": "Burning Force",
+  "category": "Games",
+  "developer": "Nova",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 40
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 28
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.8675
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-14026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Namco Hometek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "bdc8f02c",
+          "md5": "da536d20ac0f0e3a62d9709078690032",
+          "sha1": "28fcb1c9b5c72255443ab5bb950a52030baaf409",
+          "sha256": "dad854a5e2dc5ae9f74038cbb250ec6ca346adc61ca5c635459f5ce48e9197d0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Burning Force (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Blast Through Earth Terrain and Space\n\nDeep space. The ultimate combat arena. Only pilots who call themselves \"Space Fighter\" do battle there. That's why you train at Earth University with fellow-student Hiromi. For five rigorous testing days, you maneuver high-speed airbikes and lethal spacefighters within extraordinary 3-D-like graphic environments. You skim earth terrain and the ruins of an alien civilization, firing missiles and lasers to blaze a trail through hostile robots. Defeat boss enemies by upgrading and replenishing your armaments, and picking up invincibility shielding.\n\nIf you choose your weapons well and deftly maneuver your vehicle, you'll pass these tests. Then comes deep space combat on the 6th day. Your final exam. Ace this one and the title \"Space Fighter\" is yours."
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-14026-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 561120,
+          "crc32": "0c8581f7",
+          "md5": "95b9bfe4bd860f67897078672c558f3e",
+          "sha1": "92cc7f21a76ea4e6894dc2e1395798f24182249e",
+          "sha256": "597bd77b816bd32afcd2b0ea1dd4684da223523d64046d3beace476b7b494a4e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Burning Force (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1029-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1029"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1991-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "776ff6ff",
+          "md5": "623b2c54f05869ffb3aac936f4a4182a",
+          "sha1": "a25930ee55a2d88838e3999fb5939d9392fd0efa",
+          "sha256": "912165569bb570188812dc9587f356af24636f7c17aedbe543bbd27145967489",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Burning Force (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "The training program at Earth University is grueling. But the title of \"Space Fighter\" is well worth it. You and Hiromi must withstand five days of intense testing before the final exam - deep-space combat!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バーニングフォース"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Namco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-10-19"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "0c1deb47",
+          "md5": "62e665f85281a33fb17cecd27674684a",
+          "sha1": "8849253262f545fbaf6140bfa5ca67a3caac9a80",
+          "sha256": "e4b2308b4719b6e572eaf7ad244e0a8a8ac46e201b1ac46c1bb7038e990f1552",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Burning Force (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "栄光のスペースファイターを目指し卒業試験を突破せよ!!\n\nパイロット志願の女学生ひろみが挑む卒業試験は、スピード感溢れる空中戦の世界だ！　必殺マシンを操ってロボット軍団を倒すことが合格への道だ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Aiming to become a glorious space fighter, break through the graduation exam!!\n\nThe graduation exam that Hiromi, a schoolgirl who dreams of becoming a pilot, takes on is a world of aerial combat overflowing with speed! Piloting a deadly machine and defeating the robot army is the road to passing!"
+        }
+      ]
+    }
+  ]
+}

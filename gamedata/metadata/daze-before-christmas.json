@@ -1,0 +1,92 @@
+{
+  "title": "Daze Before Christmas",
+  "category": "Games",
+  "developer": "Funcom",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-015156-50",
+      "regions": [
+        "au"
+      ],
+      "product_numbers": [
+        {
+          "region": "au",
+          "number": "FDAZ00SMC"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "au",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "au",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b95e25c9",
+          "md5": "334d109c48ed477ad00eaaf7e38c6813",
+          "sha1": "240c0d9487d7659a4b2999e0394d552ab17bee8a",
+          "sha256": "64dea0166f4cc0511da2db040df6b02c16c905cded3872d5674691d2bf7b862c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Daze Before Christmas (Australia)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "au",
+          "language": "en",
+          "text": "'Twas but Daze Before Christmas and at Santa's shop\nwork on the toys has suddenly stopped!\n\nThe elves are on strike as Christmas draws near,\nbut much worse than that, there's something to fear!\n\nGive Santa the potion to drink and he'll change,\nhe'll become \"Anti Claus\" on a rampage of rage!\n\nHe'll break all the toys, he'll ignore his good work.\nCould it be Santa is just a fat jerk?\n\nYou must help Santa find his way,\nfix all the toys and take off in his sleigh.\n\nThrough 24 levels you'll put up a fight.\nCan you help save Christmas? Let's find out tonight!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "au"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "317c9491",
+          "md5": "cc52c1838eb1a7e2bb968e6ff619e6ce",
+          "sha1": "a63cdb54c31b1c1219467987a81e761ee92feee3",
+          "sha256": "e6ef02a2ba7cf0a6956442cfe785d21316bf79022eef7bfa430e929c6fceddba",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Daze Before Christmas (Australia) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

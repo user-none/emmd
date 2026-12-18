@@ -1,0 +1,264 @@
+{
+  "title": "ToeJam & Earl",
+  "category": "Games",
+  "developer": "Johnson Voorsanger Productions",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2517
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1020-00",
+      "regions": [
+        "us",
+        "eu",
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1020"
+        },
+        {
+          "region": "eu",
+          "number": "1020"
+        },
+        {
+          "region": "kr",
+          "number": "GM8027JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-10"
+        },
+        {
+          "region": "eu",
+          "date": "1991-11-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d1b36786",
+          "md5": "0a6af20d9c5b3ec4e23c683f083b92cd",
+          "sha1": "7f82d8b57fff88bdca5d8aff85b01e231dc1239a",
+          "sha256": "2bdfb89bcc8483cf69285c1bca7afa7a41cda59d36da0f068e8f60a923043228",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "ToeJam & Earl (USA, Europe, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Two hip aliens in a serious jam.\n\nCheck it out... We're ToeJam and Earl. And we ran into a small problem. More specifically, a large planet (I shoulda never let Earl drive...). Help us hunt down the pieces to our rocket ship and we'll let you jam out some tunes on our megawatt rapmaster. Deal?\n\nWhoah!!! We're bumpin' into some of the weirdest creatures in the universe: Earthlings. Boogie down with bewitching hula girls. Block a nerd herd. Or hurl tomatoes at a crazed dentist with a drill.\n\nSplit up and scope things out. Or hang together to share your stuff. Pick up presents you can use - like wings, rocket skates and inner tubes. Or ones you'll wish you hadn't opened - like bees, tomato rain and school books. So grab a friend - or join the jamminest party you'll ever play.\n\nAlways new: No two levels are ever the same in any game."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "MK-1020-02",
+      "regions": [
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "トージャム＆アール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4066"
+        },
+        {
+          "region": "eu",
+          "number": "1020"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-03-13"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7a588f4b",
+          "md5": "72dc91fd2c5528b384f082a38db9ddda",
+          "sha1": "85e8d0a4fac591b25b77c35680ac4175976f251b",
+          "sha256": "65ea2386f5f4eda45335d8298ab30bc19d38b9bd5483ffa592818b645c14c163",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "ToeJam & Earl (Japan, Europe) (En) (Rev A)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

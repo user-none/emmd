@@ -1,0 +1,89 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50636-00"
+      ],
+      "code": "RH9V-860T",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-106273-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time Select Game/Select League/Select Team/Select Starting Pitcher",
+          "code": "AKLT-CA7W"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Team 1 Has Max Money",
+          "code": "FF864A:0099\nFF864B:0099\nFF864C:0099\nFF864D:0099"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FF9944:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FF9945:00"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-50636-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Ball For A Walk",
+          "code": "AF0T-AAE0"
+        },
+        {
+          "name": "1 Strike For An Out",
+          "code": "AF0T-AAAY"
+        },
+        {
+          "name": "5 Strikes For An Out",
+          "code": "AZ0T-AAAY"
+        },
+        {
+          "name": "6 Balls For A Walk",
+          "code": "A30T-AAE0"
+        },
+        {
+          "name": "All Power-ups Are Free, Even If You Don't Have Enough Money",
+          "code": "ALAA-CA7L\nRF5T-C6WC"
+        },
+        {
+          "name": "Balls Don't Count",
+          "code": "AK0T-AA6L"
+        },
+        {
+          "name": "Don't Get Charged For Power-ups",
+          "code": "ALAA-CA7L"
+        },
+        {
+          "name": "Outs Don't Count For Batter Outs In The Outfield Still Count",
+          "code": "AK0T-AA5A"
+        },
+        {
+          "name": "Strikes Don't Count",
+          "code": "AK0T-AA2J"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Team 1 Has Max Money",
+          "code": "FF864A:0099\nFF864A:0099\nFF864C:0099\nFF864C:0099"
+        }
+      ]
+    }
+  ]
+}

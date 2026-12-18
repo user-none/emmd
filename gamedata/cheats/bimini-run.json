@@ -1,0 +1,123 @@
+{
+  "master_codes": [
+    {
+      "code": "CTBT-AA36"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "0 continues instead of 4",
+          "code": "ACDA-CAB6\nACET-CAHE"
+        },
+        {
+          "name": "1 continue",
+          "code": "AGDA-CAB6\nAGET-CAHE"
+        },
+        {
+          "name": "2 continues",
+          "code": "ALDA-CAB6\nALET-CAHE"
+        },
+        {
+          "name": "9 continues",
+          "code": "BGDA-CAB6\nBGET-CAHE"
+        },
+        {
+          "name": "Don't lose boats from accidents and enemy fire",
+          "code": "RGVT-C6TY"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "RGJA-C60G"
+        },
+        {
+          "name": "Infinite fuel supply",
+          "code": "RHKT-A61L"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALVT-CA20"
+        },
+        {
+          "name": "Start at chapter 2",
+          "code": "ACDA-CAEJ"
+        },
+        {
+          "name": "Start at chapter 3",
+          "code": "AGDA-CAEJ"
+        },
+        {
+          "name": "Start at chapter 4",
+          "code": "ALDA-CAEJ"
+        },
+        {
+          "name": "Start at chapter 5",
+          "code": "ARDA-CAEJ"
+        },
+        {
+          "name": "Start at chapter 6",
+          "code": "AWDA-CAEJ"
+        },
+        {
+          "name": "Start with 1 boat",
+          "code": "ACDT-DA4N"
+        },
+        {
+          "name": "Start with 10 boats",
+          "code": "BGDT-DA4N"
+        },
+        {
+          "name": "Start with 2 boats",
+          "code": "AGDT-DA4N"
+        },
+        {
+          "name": "Top Speed Is 105 Mph",
+          "code": "FDHA-A4B2"
+        },
+        {
+          "name": "Top speed is 105 mph",
+          "code": "FDHA-A4B2\nFDHA-A4B8"
+        },
+        {
+          "name": "Top Speed Is 105 Mph",
+          "code": "FDHA-A4B8"
+        },
+        {
+          "name": "Top Speed Is 125 Mph",
+          "code": "ZDHA-A8B2"
+        },
+        {
+          "name": "Top speed is 125 mph",
+          "code": "ZDHA-A8B2\nZDHA-A8B8"
+        },
+        {
+          "name": "Top Speed Is 125 Mph",
+          "code": "ZDHA-A8B8"
+        },
+        {
+          "name": "Top Speed Is 80 Mph Instead Of 93",
+          "code": "BDHA-AYB2"
+        },
+        {
+          "name": "Top speed is 80 mph instead of 93",
+          "code": "BDHA-AYB2\nBDHA-AYB8"
+        },
+        {
+          "name": "Top Speed Is 80 Mph Instead Of 93",
+          "code": "BDHA-AYB8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continues",
+          "code": "FF53BD:0009"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF3BA5:0006"
+        }
+      ]
+    }
+  ]
+}

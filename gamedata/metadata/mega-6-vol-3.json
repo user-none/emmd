@@ -1,0 +1,65 @@
+{
+  "title": "Mega 6 Vol. 3",
+  "category": "Games",
+  "developer": "Sega Europe",
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1195",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1195-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "80174799",
+          "md5": "7a87e2e7bb4535603d1f07240b47cd0d",
+          "sha1": "63f556af6678f1dba5a2ee57ec68ad0dff948a90",
+          "sha256": "65882768ef70d2595a052c91e71dab0acf6f4f691995e4210c982043b4835696",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega 6 Vol. 3 (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "overview": "Mega 6 Vol. 3 is a compilation of six Mega Drive games, chosen from a game selection screen:\n\n- Columns (1-2 players)\n- The Revenge of Shinobi (1 player)\n- Sega Soccer (1-2 players)\n- Sonic the Hedgehog (1 player)\n- Streets of Rage (1-2 players)\n- Super Monaco GP (1-2 players)"
+}

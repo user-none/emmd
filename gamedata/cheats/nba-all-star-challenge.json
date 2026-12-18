@@ -1,0 +1,40 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Ball Possession Time",
+          "code": "FF90CD:00FF"
+        },
+        {
+          "name": "Infinite Time (\":\" Digit)",
+          "code": "FF90C6:0009"
+        },
+        {
+          "name": "Infinite Time (Seconds - Ones Digit)",
+          "code": "FF90C8:0009"
+        },
+        {
+          "name": "Infinite Time (Seconds - Tens Digit)",
+          "code": "FF90C7:0009"
+        },
+        {
+          "name": "Infinite Time (Ten Thousands Digit)",
+          "code": "FF90C4:0009"
+        },
+        {
+          "name": "Infinite Time (Thousands Digit)",
+          "code": "FF90C5:0009"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FF90BE:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FF90CB:00"
+        }
+      ]
+    }
+  ]
+}

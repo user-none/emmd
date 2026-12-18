@@ -1,0 +1,259 @@
+{
+  "title": "Davis Cup World Tour",
+  "category": "Games",
+  "developer": "Loriciel",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.8125
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48206-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-48206"
+        },
+        {
+          "region": "eu",
+          "number": "T-48206-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        },
+        {
+          "region": "eu",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-07"
+        },
+        {
+          "region": "eu",
+          "date": "1993-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "894686f0",
+          "md5": "d1acc657850f56f19d0a027e8ea54a75",
+          "sha1": "735cf7c84869bfa795114f5eff835a74252a4adc",
+          "sha256": "c0e6cf15e5e5f52768bda67d0545f84726d1ac25347de9a0765e5b7d66d4e82f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Davis Cup World Tour (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Get a Grip!\n\nWanna go pro? Prepare to do some smashin', some servin' and a whole lotta slammin' - in the hottest split-screen tennis game on the video-game market.\n\nDevelop a wicked backhand against the automatic serving machine in Training Mode. Then serve and volley against the world's best in a country-wide run for the Davis Cup - the most coveted prize in all of tennis. Or live the life of an international tennis star and smash your way to the big bucks...and the world championship.\n\nCome on, Ace. It's your serve - Get A Grip!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-48206-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-06",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7c6b0646",
+          "md5": "a9b4642a5b5d22f565222d2d8a4e04f9",
+          "sha1": "bce5937d930e016bb14eca80c833071df4bdc0f8",
+          "sha256": "7ee287fee1021422552a4b1bf30a036b274a80cad2bdf5031d7456eb632622ba",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Davis Cup World Tour (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48163-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "デビスカップ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Davis Cup Tennis"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-48163"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-02-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "802cd123",
+          "md5": "f9e896decfe685123b1c22839807fbf3",
+          "sha1": "2de936513aefed35591eb1667a54b4298ccd12b9",
+          "sha256": "c5cecb9fb62861429f9745cb6e198ff057abfeeaeabaca61348f49e354c21b01",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Davis Cup Tennis (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "めざせ、ナンバー1プロテニスプレイヤー!!\n\n多彩なゲームモードでテニスの面白さを100%満喫できる!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Aim to be the number 1 pro tennis player!!\n\nEnjoy 100% of the fun of tennis with a wide variety of game modes!!"
+        }
+      ]
+    }
+  ]
+}

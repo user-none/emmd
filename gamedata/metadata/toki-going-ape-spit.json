@@ -1,0 +1,221 @@
+{
+  "title": "Toki: Going Ape Spit",
+  "category": "Games",
+  "developer": "Santos",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.0833
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 47
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1127-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1127"
+        },
+        {
+          "region": "eu",
+          "number": "1127"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1991"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "7362c3f4",
+          "md5": "56ba94382fe6f06d05baf77261644ad4",
+          "sha1": "77270a6ded838d0263284dcc075aa4b2b2aef234",
+          "sha256": "d5d404e0707601b229b937980f008310e213f2edc34b05e54853a0d7d8163339",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Toki - Going Ape Spit (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Go Ape With Toki!\n\nDr. Stark, the evil genetic engineer, kidnaps your girlfriend then turns you into an ape. You've got to find her before it's too late.\n\nOpen your mouth and let it fly! Scorch Stark's weird hordes with fireballs and laser blasts.\n\nSlog through disgusting ooze bogs, explore lush jungles, jump boiling lava pits, and swim beneath sparkling seas.\n\nGo wild! Score a super simian success on your way through this fantastic adventure."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1127-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "JuJu Densetsu"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "JuJu伝説"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4064"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-01-31"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "d09b1ef1",
+          "md5": "051de9d4ce9da17032bfe5db6e9c54c6",
+          "sha1": "1a94cde6392d385271797a6b21ad0eaad920a8da",
+          "sha256": "5726db434bcdfb625276069464687bfb4cccad92702461f3481067e64cbee488",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "JuJu Densetsu (Japan) (En)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

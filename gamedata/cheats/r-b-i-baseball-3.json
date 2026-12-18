@@ -1,0 +1,130 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Balls do not count (batter never walks)",
+          "code": "AK9A-AA9G"
+        },
+        {
+          "name": "Batter walks on 2 balls",
+          "code": "AK9T-AAA4\nALAA-AAEN\nAJET-CABG"
+        },
+        {
+          "name": "Batter walks on 3 balls",
+          "code": "AP9T-AAA4\nARAA-AAEN\nANET-CABG"
+        },
+        {
+          "name": "Batter walks on 5 balls",
+          "code": "AZ9T-AAA4\nA0AA-AAEN\nAYET-CABG"
+        },
+        {
+          "name": "Batter walks on 6 balls",
+          "code": "A39T-AAA4\nA4AA-AAEN\nA2ET-CABG"
+        },
+        {
+          "name": "Game begins with inning 2",
+          "code": "AJKA-CAHR"
+        },
+        {
+          "name": "Game begins with inning 3",
+          "code": "ANKA-CAHR"
+        },
+        {
+          "name": "Game begins with inning 4",
+          "code": "ATKA-CAHR"
+        },
+        {
+          "name": "Game begins with inning 5",
+          "code": "AYKA-CAHR"
+        },
+        {
+          "name": "Game begins with inning 6",
+          "code": "A2KA-CAHR"
+        },
+        {
+          "name": "Game begins with inning 7",
+          "code": "A6KA-CAHR"
+        },
+        {
+          "name": "Game begins with inning 8",
+          "code": "BAKA-CAHR"
+        },
+        {
+          "name": "Game begins with inning 9",
+          "code": "BEKA-CAHR"
+        },
+        {
+          "name": "Game begins with player 1 leading 1-0",
+          "code": "AAKT-CCA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Game begins with player 1 leading 2-0",
+          "code": "AAKT-CEA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Game begins with player 1 leading 3-0",
+          "code": "AAKT-CGA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Game begins with player 1 leading 4-0",
+          "code": "AAKT-CJA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Game begins with player 1 leading 5-0",
+          "code": "AAKT-CLA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Game begins with player 1 leading 7-0",
+          "code": "AAKT-CRA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Game begins with player 1 leading 9-0",
+          "code": "AAKT-CWA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Game begins with player 2 or computer leading 1-0",
+          "code": "AEKT-CAA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Game begins with player 2 or computer leading 2-0",
+          "code": "AJKT-CAA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Game begins with player 2 or computer leading 3-0",
+          "code": "ANKT-CAA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Game begins with player 2 or computer leading 4-0",
+          "code": "ATKT-CAA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Game begins with player 2 or computer leading 5-0",
+          "code": "AYKT-CAA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Game begins with player 2 or computer leading 7-0",
+          "code": "A6KT-CAA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Game begins with player 2 or computer leading 9-0",
+          "code": "BEKT-CAA8\nSTKT-D0J6\n8TKT-CLBA\nREKT-C6VC"
+        },
+        {
+          "name": "Unrestricted substitutions for fielding team [except pitchers]",
+          "code": "ABAA-AAA0"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FF05F4:00"
+        },
+        {
+          "name": "Team 2 Score Always 0",
+          "code": "FF05F5:00"
+        }
+      ]
+    }
+  ]
+}

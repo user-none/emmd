@@ -1,0 +1,109 @@
+{
+  "title": "NHK Taiga Drama: Taiheiki",
+  "category": "Games",
+  "developer": "TOSE",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.3037
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-1D5511-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "NHK大河ドラマ 太平記"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5511"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-12-13"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "09fbb30e",
+          "md5": "ce9185671cd9a03b712ed152010d2cf2",
+          "sha1": "67358048fc9bc93d8835af852bc437124e015a61",
+          "sha256": "46f4167f33e9513dcaaaaaac138177d3864533d5e41e9459073272bd9b6195ae",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NHK Taiga Drama - Taiheiki (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "時代の英雄たちが相討つ壮大な戦いのドラマ!\n\nNHK大河ドラマ戦記シミュレーション"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A grand drama of battle in which the heroes of the age clash!\n\nAn NHK Taiga Drama war chronicle simulation"
+        }
+      ]
+    }
+  ]
+}

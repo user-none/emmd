@@ -1,0 +1,109 @@
+{
+  "title": "Master of Weapon",
+  "category": "Games",
+  "developer": "KID",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.2195
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11063-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "マスターオブウエポン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-11063"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Taito"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-09-27"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "12ad6178",
+          "md5": "6d28b0c2d6cf454328a8dcd24b5afc0d",
+          "sha1": "574da95ab171b12546daa56dc28761c6bcc4a5fc",
+          "sha256": "74855aad0e12ca37480cd47d96be66454072784f1a33fe4e6169ae7056300e19",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Master of Weapon (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "武器の選択が生死を分ける!!\n\nSHOT, BOMB, さらに5種類のスーパーウェポンを駆使して狂った《ゴッドシステム》の支配を打ち破れ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Your choice of weapon decides life or death!!\n\nMake full use of SHOT, BOMB and 5 kinds of super weapons, and break the rule of the deranged \"God System\"!!"
+        }
+      ]
+    }
+  ]
+}

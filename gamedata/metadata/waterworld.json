@@ -1,0 +1,45 @@
+{
+  "title": "Waterworld",
+  "category": "Prototypes",
+  "developer": "Ocean Software",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "T-8142650",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Ocean Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "51c80498",
+          "md5": "1b578a6a735966aa8ccfd677eaa3812a",
+          "sha1": "35e4186654a677a43d16861f9832199c5cb5e0ef",
+          "sha256": "d91972bc43f3e6bf8c892b3e2a4d0f7f861e513141ce70e2930b6110f6f1cf12",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Waterworld (Europe) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

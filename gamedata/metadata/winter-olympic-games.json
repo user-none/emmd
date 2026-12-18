@@ -1,0 +1,318 @@
+{
+  "title": "Winter Olympic Games",
+  "category": "Games",
+  "developer": "Tiertex",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 2
+        },
+        {
+          "category": "FunFactor",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.475
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 58
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-79096",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-79096"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "pt",
+        "sv",
+        "no"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c5834437",
+          "md5": "fbdd0aecdee18be64b1e7dd93b31821a",
+          "sha1": "da5a2a0c1a0a6b7b29492f8845eca1167158ebea",
+          "sha256": "b3cc2b2f773443d7e2b6769cbe9be8e24e0c9a98c1932a454c0d712332008782",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Winter Olympic Games (USA) (En,Fr,De,Es,It,Pt,Sv,No)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Play the hottest game on ice and snow - Winter Olympic Games, the official licensed version of the 1994 Lillehammer Olympic Winter Games.\n\n- 10 events with actual courses used in Lillehammer\n- Compete with 1-4 players, or challenge Olympic Game records\n- 8 languages including English, French, Spanish, German and Norwegian\n- 16 countries to represent including Canada, United States, France and Japan"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-411500",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ウィンターオリンピック"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Winter Olympics"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4115"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "pt",
+        "sv",
+        "no"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-02-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "654a4684",
+          "md5": "39f01609531a8bd256f44a17b2dfcad8",
+          "sha1": "aa2fc21eaa833640eaf882d66ca6ceb4f8adabcf",
+          "sha256": "69f93a20aea5de3f51f9a401c10838ee4673e368f628cc1fda59352ddce50adb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Winter Olympics (Japan) (En,Fr,De,Es,It,Pt,Sv,No)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "1994年 第17回ウインターオリンピック開催。\n\n- 全10種類の競技はリレハンメルのコースをリアルに再現!\n- 世界各国の強豪を相手に金メダルをめざせ!\n\n愛と平和の五輪の花よ 白く輝く大地に咲け!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "1994: The 17th Winter Olympics are held.\n\n- All 10 events realistically recreate the courses of Lillehammer!\n- Aim for the gold medal against the best athletes from countries around the world!\n\nO Olympic flower of love and peace, bloom on the shining white land!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-79096-50",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Winter Olympics"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "79096-05"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "pt",
+        "sv",
+        "no"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "fa537a45",
+          "md5": "b8aac09c5d011c15ff3b32f45b04af87",
+          "sha1": "84528efaf0729637167774d59a00694deadd5d6d",
+          "sha256": "b8bd3eefed82326b8aa2e789eb78840e879d664ce28475808500f1d3a55f446b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Winter Olympics (Europe) (En,Fr,De,Es,It,Pt,Sv,No)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "de",
+          "text": "WINTER OLYMPICS - die ultimative Simulation der spannendsten Wintersport-Disziplinen! Treten Sie gegen die Besten der Welt an ... und gegen die Zeit! Gewinnen Sie GOLD in 10 spektakulären Disziplinen, die Ihre volle Leistungsfähigkeit, Schnelligkeit, Ausdauer und Konzentration fordern. Sie sind dabei! Sie haben die Chance, im weltgrößten Wintersport-Ereignis GOLD zu gewinnen!\n\n- BUCKELPISTE - Kraft und Technik sowie Anmut und Präzision bei den Sprüngen sind erforderlich, um sich hier ganz vorn zu plazieren.\n- SKISPRINGEN - Nur wer Mut hat, kann hier gewinnen. Sind Sie erstmal in der Spur, gibt es kein Zurück mehr!\n- ZWEIER-BOB - Erleben Sie die Faszination von Beschleunigung und Schwerkraft beim Bobfahren im 1.000 Meter langen Eiskanal.\n- ALPINE SKIRENNEN - Nur die Besten erreichen Geschwindigkeiten von 80km/h und mehr. Je nach Disziplin sind Geschick, Technik, Kraft und besonders Mut gefordert.\n- BIATHLON - Höchste Ausdauerbelastung im Langlauf, gepaart mit absoluter Präzision beim Schießen verlangen von den Athleten maximalen Einsatz und volle Konzentration.\n- EISSCHNELLAUF - Bei der Geschwindigkeit ist absolute Körperbeherrschung Voraussetzung für eine schnelle Zeit.\n- RODELN - Sie, Ihr Rodelschlitten und eine Eisbahn! Eine Zerreißprobe für die Nerven, die Ihnen alles abverlangt!"
+        },
+        {
+          "region": "eu",
+          "language": "en",
+          "translated_from": "de",
+          "text": "Winter Olympics - the ultimate simulation of the most exciting winter sports disciplines! Compete against the best in the world... and against the clock! Win gold in 10 spectacular disciplines that demand all your performance, speed, stamina and concentration. You are there! You have the chance to win gold at the world's biggest winter sports event!\n\n- Moguls - Strength and technique as well as grace and precision on the jumps are needed to finish right at the front here.\n- Ski Jumping - Only those with courage can win here. Once you are on the track, there is no turning back!\n- Two-Man Bobsleigh - Experience the fascination of acceleration and gravity in bobsledding down the 1,000 meter ice channel.\n- Alpine Skiing - Only the best reach speeds of 80 km/h and more. Depending on the discipline, skill, technique, strength and above all courage are demanded.\n- Biathlon - Maximum endurance in cross-country skiing, paired with absolute precision in shooting, demands maximum effort and full concentration from the athletes.\n- Speed Skating - At this speed, absolute body control is a prerequisite for a fast time.\n- Luge - You, your luge and an ice track! A test of nerves that demands everything of you!"
+        }
+      ]
+    }
+  ]
+}

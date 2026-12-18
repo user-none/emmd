@@ -1,0 +1,147 @@
+{
+  "title": "NBA Live 96",
+  "category": "Games",
+  "developer": "Hitmen Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play",
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172056-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "758601"
+        },
+        {
+          "region": "eu",
+          "number": "E340SMYI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995"
+        },
+        {
+          "region": "eu",
+          "date": "1995-11-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "49de0062",
+          "md5": "3a3399aba2f0c9eb693e9d2acc4f673b",
+          "sha1": "5fca106c839d3dea11cbf6842d1d7650db06ca72",
+          "sha256": "a9d9a9a67e1dadf220c6a1bc7780b8f671120804571777c917acabe34759eec7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NBA Live 96 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Back to Back Champion\n\nNBA Live 96 returns for another championship season. New player animations and realistic strategy make it the coolest hoops game ever created on the Sega Genesis.\n\nAction\n- New animations - check out the one on one moves\n- New dunks include tip slams & power dunks\n- Passing on the run and turbo features let you fast break\n- Alley oops, blocked dunks, and mid-air passes\n- New crowd chants & interactive crowd free throw action\n\nStrategy\n- Real NBA strategy\n- New on-the-fly play calling\n- New animated play diagrams\n- Over 60 offensive plays & 10 defensive sets\n\nDepth\n- New create, draft, edit, & trade players feature\n- Team, player and user stats are saved all season long\n- Play in full season, exhibition or go direct to playoffs anytime\n- All 29 NBA teams, 2 All-Star and 4 Custom teams\n- 4 player action"
+        }
+      ]
+    }
+  ]
+}

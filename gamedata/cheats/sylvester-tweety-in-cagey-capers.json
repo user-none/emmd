@@ -1,0 +1,19 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-048346-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health (Sylvester)",
+          "code": "FF7B43:0064"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFFBCB:0009"
+        }
+      ]
+    }
+  ]
+}

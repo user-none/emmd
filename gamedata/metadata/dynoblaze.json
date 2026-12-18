@@ -1,0 +1,39 @@
+{
+  "title": "DynoBlaze",
+  "category": "Prototypes",
+  "developer": "Bonsai Entertainment",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "T-860XX00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-05-24",
+      "media": [
+        {
+          "size": 1511878,
+          "crc32": "d625e584",
+          "md5": "be8b51f8186f9d73f7d3971dd26417ee",
+          "sha1": "c5f01dcfbf01d9a3b08e4d6ebe0c460cc3508413",
+          "sha256": "57084f7cd53c4702dc1dff70d372b7fa325eda649523edc301b1449c6c137e40",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "DynoBlaze (USA) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

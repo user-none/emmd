@@ -1,0 +1,260 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-95106-00"
+      ],
+      "code": "CTBT-AA6J"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-95106-00"
+      ],
+      "action_replay": [
+        {
+          "name": "99 Lives in Options",
+          "code": "FFFA53:0063"
+        },
+        {
+          "name": "Activates Start With All Weapons",
+          "code": "FFFA0F:001E"
+        },
+        {
+          "name": "Activates The 99 Lives Cheat",
+          "code": "FFFA53:0070"
+        },
+        {
+          "name": "Enable All Weapon Slots (Player 2)",
+          "code": "FFFA2F:003E"
+        },
+        {
+          "name": "Enable Have all Weapons Cheat (Pause the game and Press C)",
+          "code": "FFA0E4:0F14"
+        },
+        {
+          "name": "Enable Start with 70 Lives Cheat",
+          "code": "FFFA53:0046"
+        },
+        {
+          "name": "Infinite \"Time-Bombs\" P1",
+          "code": "FFFA11:0009"
+        },
+        {
+          "name": "Infinite Bombs (Player 2)",
+          "code": "FFFA31:0064"
+        },
+        {
+          "name": "Invincibility (Player 1)",
+          "code": "FFD759:0047"
+        },
+        {
+          "name": "Player 1 Starts Every Life with 99 Bombs",
+          "code": "FFFA11:0063"
+        },
+        {
+          "name": "Player 2 Starts Every Life with 99 Bombs",
+          "code": "FFFA31:0063"
+        },
+        {
+          "name": "Stage select (Turn code off after the stage loads)",
+          "code": "FFFA48:0100"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95106-00"
+      ],
+      "crc32": [
+        "bc597d48",
+        "5e42179d",
+        "c14f4e78"
+      ],
+      "game_genie": [
+        {
+          "name": "All Weapons",
+          "code": "H9HT-AADL"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "AMCT-AA4T"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AJTA-CA2R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1WT-A6WY"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95106-00"
+      ],
+      "crc32": [
+        "c579f45e",
+        "74dded00"
+      ],
+      "game_genie": [
+        {
+          "name": "Both players can choose same character",
+          "code": "RGJT-A606\nRGJT-A6ZA"
+        },
+        {
+          "name": "Each bomb found is worth 99 bombs",
+          "code": "RFTT-C614"
+        },
+        {
+          "name": "Enable Have all Weapons Cheat (Pause the game and Press any Button)",
+          "code": "RHKT-A6XC\nRHKT-A6XW"
+        },
+        {
+          "name": "Enable Level Select",
+          "code": "BLJA-AA86"
+        },
+        {
+          "name": "Enable Start with 70 Lives Cheat",
+          "code": "HXGA-B2M2\nJ5GA-AAD4"
+        },
+        {
+          "name": "Enables Slow Motion Cheat",
+          "code": "BACT-AN2C"
+        },
+        {
+          "name": "Fang Allways Shoot Full Charged His Charge Shot",
+          "code": "AAYA-CAEE"
+        },
+        {
+          "name": "Fang can Double Jump",
+          "code": "AACT-CA7T\nYACT-CF7W"
+        },
+        {
+          "name": "Have all Weapons - Both Players (Press A once to activate)",
+          "code": "HXFT-BNHC\nH5FT-AAHE"
+        },
+        {
+          "name": "Hit Anywhere Both Players",
+          "code": "CK9T-AA4E"
+        },
+        {
+          "name": "Infinite Bombs",
+          "code": "AJWT-CA7C"
+        },
+        {
+          "name": "Infinite bombs on pick-up",
+          "code": "AJVA-CA8Y"
+        },
+        {
+          "name": "Infinite Double Jump",
+          "code": "ADYA-AAGN"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "RERT-C6X4"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "RETA-C6WJ"
+        },
+        {
+          "name": "Invincibility",
+          "code": "9TET-BCB0\nAEET-AAB2\nMEET-BSV4"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1VA-A6YG"
+        },
+        {
+          "name": "Invincibility - Both Players",
+          "code": "E5VA-AA6E"
+        },
+        {
+          "name": "Invincible",
+          "code": "RHVA-A6WR"
+        },
+        {
+          "name": "Multi-Jump - All Characters",
+          "code": "ADXT-AA34\nAACT-CA7T\nYACT-CF7W\nADYA-AAGN"
+        },
+        {
+          "name": "No continues",
+          "code": "ADAA-AAG6"
+        },
+        {
+          "name": "Ray and Sheena can Double Jump",
+          "code": "ADXT-AA34"
+        },
+        {
+          "name": "Ray and Sheena have double jump",
+          "code": "AHYA-AACT"
+        },
+        {
+          "name": "Restore Health Bar Functionality (You Can Take 3 Hits Before Dying) That Was Present In The Japanese Version",
+          "code": "FJRT-DHCA"
+        },
+        {
+          "name": "Start on Debug Stage",
+          "code": "ADAA-AAG0"
+        },
+        {
+          "name": "Start with 10 Continues",
+          "code": "BMAA-AAG6"
+        },
+        {
+          "name": "Start with 10 lives",
+          "code": "BJCT-AAH4"
+        },
+        {
+          "name": "Start with 25 lives",
+          "code": "DECT-AAH4"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "AYCT-AAH4"
+        },
+        {
+          "name": "Start with 50 lives",
+          "code": "GJCT-AAH4"
+        },
+        {
+          "name": "Start with 99 lives",
+          "code": "NNCT-AAH4"
+        },
+        {
+          "name": "Start with all weapons",
+          "code": "H9GA-AAE6"
+        },
+        {
+          "name": "Super High Jump",
+          "code": "ADXT-A60L"
+        },
+        {
+          "name": "You don't lose a weapon when you die",
+          "code": "AM4A-AA8C"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95106-00"
+      ],
+      "crc32": [
+        "c579f45e"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continues",
+          "code": "FFFA45:000A"
+        },
+        {
+          "name": "Invincibility (Player 2)",
+          "code": "FFD7D9:0001"
+        }
+      ]
+    }
+  ]
+}

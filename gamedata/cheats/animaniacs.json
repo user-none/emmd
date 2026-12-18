@@ -1,0 +1,131 @@
+{
+  "master_codes": [
+    {
+      "code": "CTBT-AA66"
+    }
+  ],
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Dot Constantly Floats Up",
+          "code": "FFC114:FFFF"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFFB17:003F"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFFB71:000A"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFFB0E:705E"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFFB0F:003D"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FFB362:0100"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "92b6f255"
+      ],
+      "game_genie": [
+        {
+          "name": "Dot does her kiss attack much faster when on the ground",
+          "code": "EWWA-CAH2"
+        },
+        {
+          "name": "High jump",
+          "code": "1LKT-D97W"
+        },
+        {
+          "name": "Infinite time",
+          "code": "AK3A-CA5J"
+        },
+        {
+          "name": "Walk off ledges without falling (Walk on Air)",
+          "code": "AWTT-CA5W"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "86224d86"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AW1T-CA9J"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJNA-AA8J"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AJNA-AA9A"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AK1A-CA94"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AC1T-CN7E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AL3T-CA26"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R01T-C61J\nR08T-C6W6\nR08T-C6ZC"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R03T-C6W0\nR1AA-C60L\nR1AT-C6TT"
+        },
+        {
+          "name": "Jump in Midair",
+          "code": "HBVA-CTBG\nAVVA-CVBJ\nRFVA-DBKL\nSVVA-DGBR\n8BVA-CVBT\nCVVA-CABW"
+        },
+        {
+          "name": "Password screen music modifier",
+          "code": "AHZT-GAHT"
+        },
+        {
+          "name": "Pull crates twice as fast",
+          "code": "93WT-D93G\nAKWT-CAC6"
+        },
+        {
+          "name": "Push crates twice as fast",
+          "code": "93WA-D99J\nAKWA-CAGC"
+        },
+        {
+          "name": "Take stars anywhere",
+          "code": "ADNT-CA3A"
+        },
+        {
+          "name": "Wacko does his hammer attack much faster when on the ground",
+          "code": "CWRA-CAA8\nRWRA-D7BN"
+        },
+        {
+          "name": "Walk faster",
+          "code": "ALZT-CABA\n90ZT-D92J\nYCZT-DE3C\nNCZT-C5AL"
+        },
+        {
+          "name": "Walk much faster",
+          "code": "ALZT-CABA\n90ZT-D92J"
+        }
+      ]
+    }
+  ]
+}

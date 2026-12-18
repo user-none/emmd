@@ -1,0 +1,256 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-95046-00"
+      ],
+      "code": "CTBT-AA4Y"
+    },
+    {
+      "ids": [
+        "T-95063-00"
+      ],
+      "code": "EABT-AA4J"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-95046-00"
+      ],
+      "crc32": [
+        "8eedfd51"
+      ],
+      "game_genie": [
+        {
+          "name": "2x Faster Rocket Charging",
+          "code": "PH5A-BJTL"
+        },
+        {
+          "name": "3x Charge Speed",
+          "code": "PH5A-BNTL"
+        },
+        {
+          "name": "4x Charge Speed",
+          "code": "PH5A-BTTL"
+        },
+        {
+          "name": "8x Charge Speed (Nearly Instantaneous)",
+          "code": "PH5A-BATL"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATNA-CA64"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95046-00"
+      ],
+      "crc32": [
+        "a6efec47"
+      ],
+      "game_genie": [
+        {
+          "name": "Autofire In The Flying Mode",
+          "code": "RHPT-A6Y4"
+        },
+        {
+          "name": "Enabled Very Hard And Crazy Hard In Options",
+          "code": "DBPT-AA9T"
+        },
+        {
+          "name": "Higher Jump",
+          "code": "9D0T-B97C"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AKWA-AA46"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AM4T-AA4L"
+        },
+        {
+          "name": "Infinite Energy in Pig Droid Battle",
+          "code": "LL9A-EJEA"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AX4T-AA4L"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "RENA-C6Y8"
+        },
+        {
+          "name": "Infinite Lives (Alt)",
+          "code": "AJNA-CA6Y"
+        },
+        {
+          "name": "Invincibility Flying stages",
+          "code": "AD4A-AA48"
+        },
+        {
+          "name": "Invincibility normal stages",
+          "code": "AD4A-AA5L"
+        },
+        {
+          "name": "Invincible Against Falling Off The Screen And Against Being Crushed Between Big Pig Robot's Body And A Wall (Stage 5)",
+          "code": "ADDT-AA2W\n0XDT-ATJY"
+        },
+        {
+          "name": "Invincible Against Moving Wall (Stage 1-3)",
+          "code": "3BRA-C96Y"
+        },
+        {
+          "name": "Invincible In The Battle With Pig Robot",
+          "code": "E48T-EA82"
+        },
+        {
+          "name": "Invincible To Pig Robot",
+          "code": "EL3T-EA50"
+        },
+        {
+          "name": "Invincible To Pig Robot Battle",
+          "code": "GC8T-ETSE"
+        },
+        {
+          "name": "Keep Charge When Hit",
+          "code": "LX4T-AA90"
+        },
+        {
+          "name": "Rocket Knight Can Go Through The Spikes On The Railroad Level",
+          "code": "RZWT-C608"
+        },
+        {
+          "name": "Rocket Knight Can't Be Crushed By The Moving Floor (Stage 5)",
+          "code": "ACTA-CA3G"
+        },
+        {
+          "name": "Rocket Knight Can't Be Dropped Off The Spaceship In His Final Battle With Another Knight (Without Switching Into The Flying Mode)",
+          "code": "R0VT-G6W0"
+        },
+        {
+          "name": "Rocket Knight Hits All The Enemies On The Screen",
+          "code": "E53T-AA9E"
+        },
+        {
+          "name": "Rocket Knight Is Invincible Against Touching Big Pig Robot While Running of From It",
+          "code": "R03T-E6XC"
+        },
+        {
+          "name": "Start with 9 Continues in Children difficulty",
+          "code": "BFRA-AABY"
+        },
+        {
+          "name": "Start with 9 Continues in Easy difficulty",
+          "code": "BFRA-AAB0"
+        },
+        {
+          "name": "Start With 9 Continues In Hard Difficulty",
+          "code": "BFRA-AAB4"
+        },
+        {
+          "name": "Start With 9 Continues In Normal difficulty",
+          "code": "BFRA-AAB2"
+        },
+        {
+          "name": "Start with 99 Lives in Children difficulty",
+          "code": "XFRA-AABN"
+        },
+        {
+          "name": "Start with 99 Lives in Easy difficulty",
+          "code": "XFRA-AABR"
+        },
+        {
+          "name": "Start with 99 Lives in Normal difficulty",
+          "code": "XFRA-AABT"
+        },
+        {
+          "name": "Start With More Energy",
+          "code": "P6FA-AAF4\nP7LT-AACG"
+        },
+        {
+          "name": "Start With MUCH More Energy",
+          "code": "76FA-AAF4\n77LT-AACG"
+        },
+        {
+          "name": "Switches Flying Rocket Knight Into 'Just Walking' One",
+          "code": "9DPT-A57N"
+        },
+        {
+          "name": "Switches Flying Rocket Knight Into 'Just Walking' One (But After Pressing Hit And Jump Buttons Together)",
+          "code": "HD1T-ATHL\nAX1T-AAHN\nRH1T-BBSR\nAX1T-AR9T\nAD1T-AC9W\nAX1T-B79Y\nR11T-A610"
+        },
+        {
+          "name": "walk very fast",
+          "code": "AD3A-AAVG\nAD3A-AAJW"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enabled Very Hard And Crazy Hard In Options",
+          "code": "FFFB1D:0002"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95046-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Start on Level 2",
+          "code": "ATFA-AAET"
+        },
+        {
+          "name": "Start on Level 3",
+          "code": "HJFA-AAET"
+        },
+        {
+          "name": "Start on Level 4",
+          "code": "FYFA-AAET"
+        },
+        {
+          "name": "Start on Level 5",
+          "code": "GAFA-AAET"
+        },
+        {
+          "name": "Start on Level 6",
+          "code": "GEFA-AAET"
+        },
+        {
+          "name": "Start on Level 7",
+          "code": "F6FA-AAET"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FFFB0C:0009"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95063-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Stage Select Hold A+Start On Screen Start Options",
+          "code": "AAFA-AAFE"
+        },
+        {
+          "name": "Enable Stage Select Menu after Title Screen",
+          "code": "AJFA-AA7E"
+        },
+        {
+          "name": "Unlock Very Hard and Crazy Hard Difficulties in Options",
+          "code": "DBRA-AA32"
+        }
+      ]
+    }
+  ]
+}

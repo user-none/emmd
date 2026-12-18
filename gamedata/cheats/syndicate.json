@@ -1,0 +1,80 @@
+{
+  "master_codes": [
+    {
+      "code": "R1CB-860T",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Don't get charged for mods (legs, arms, brains, etc)",
+          "code": "AXPT-CA7R"
+        },
+        {
+          "name": "Don't get charged for weapons and other equipment",
+          "code": "AXRA-CA8J"
+        },
+        {
+          "name": "Energy shield lasts 4 times as long (on initial use)",
+          "code": "NB8V-2WGN"
+        },
+        {
+          "name": "Energy Shield lasts twice as long (on initial use)",
+          "code": "0B8V-2JGN"
+        },
+        {
+          "name": "Infinite Gauss Gun ammo",
+          "code": "ALTA-CA6T"
+        },
+        {
+          "name": "Infinite Long Range ammo",
+          "code": "ALWA-CA68"
+        },
+        {
+          "name": "Infinite Mini-gun ammo",
+          "code": "ALVA-CA5E"
+        },
+        {
+          "name": "Infinite pistol ammo",
+          "code": "ALTA-CA26"
+        },
+        {
+          "name": "Infinite shotgun ammo",
+          "code": "ALTA-CA8R"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R0FT-A6XJ"
+        },
+        {
+          "name": "Persuadertron only costs $1 (instead of $5000)",
+          "code": "AF8B-2AEL"
+        },
+        {
+          "name": "Shotgun has 50 rounds of ammo (instead of only 12)",
+          "code": "GF8B-2AGJ"
+        },
+        {
+          "name": "Start a new game with $9,008,432 (instead of $30,000)",
+          "code": "VHWA-AAH0"
+        },
+        {
+          "name": "Start a new game with $95,536 (instead of $30,000)",
+          "code": "AHWA-AAH0"
+        },
+        {
+          "name": "Start a new game with $99,775,792 (instead of $30,000)",
+          "code": "8MWA-ALH0"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have Tons of Money",
+          "code": "FF052E:00FF"
+        }
+      ]
+    }
+  ]
+}

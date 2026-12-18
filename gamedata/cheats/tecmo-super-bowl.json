@@ -1,0 +1,195 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-36016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 play to get a 1st down",
+          "code": "AEYA-EAGR"
+        },
+        {
+          "name": "2 plays to get a 1st down",
+          "code": "AJYA-EAGR"
+        },
+        {
+          "name": "7 plays to get a 1st down (choose not to punt on 4th down)",
+          "code": "A6YA-EAGR"
+        },
+        {
+          "name": "Always 1st down",
+          "code": "ATYA-EA8G"
+        },
+        {
+          "name": "Clock stops after each play",
+          "code": "A2YA-CA7T"
+        },
+        {
+          "name": "Extra pts. for player 1 worth 0 pts.",
+          "code": "AAHA-FA74"
+        },
+        {
+          "name": "Extra pts. for player 1 worth 3 pts.",
+          "code": "ANHA-FA74"
+        },
+        {
+          "name": "Extra pts. for player 1 worth 5 pts.",
+          "code": "AYHA-FA74"
+        },
+        {
+          "name": "Extra pts. for player 1 worth 9 pts.",
+          "code": "BEHA-FA74"
+        },
+        {
+          "name": "Extra pts. for player 2 worth 0 pts.",
+          "code": "AASA-FA5L"
+        },
+        {
+          "name": "Extra pts. for player 2 worth 3 pts.",
+          "code": "ANSA-FA5L"
+        },
+        {
+          "name": "Extra pts. for player 2 worth 5 pts.",
+          "code": "AYSA-FA5L"
+        },
+        {
+          "name": "Extra pts. for player 2 worth 9 pts.",
+          "code": "BESA-FA5L"
+        },
+        {
+          "name": "Field goals for player 1 worth 0 pts.",
+          "code": "AAFA-EAF6"
+        },
+        {
+          "name": "Field goals for player 1 worth 1 pt.",
+          "code": "AEFA-EAF6"
+        },
+        {
+          "name": "Field goals for player 1 worth 5 pts.",
+          "code": "AYFA-EAF6"
+        },
+        {
+          "name": "Field goals for player 1 worth 9 pts.",
+          "code": "BEFA-EAF6"
+        },
+        {
+          "name": "Field goals for player 2 worth 0 pts.",
+          "code": "AAPA-FA5E"
+        },
+        {
+          "name": "Field goals for player 2 worth 1 pt.",
+          "code": "AEPA-FA5E"
+        },
+        {
+          "name": "Field goals for player 2 worth 5 pts.",
+          "code": "AYPA-FA5E"
+        },
+        {
+          "name": "Field goals for player 2 worth 9 pts.",
+          "code": "BEPA-FA5E"
+        },
+        {
+          "name": "Neither player's timeouts reset at halftime",
+          "code": "B2WA-CA30"
+        },
+        {
+          "name": "Player 1 gets 0 timeouts for the first half",
+          "code": "AAVA-CAE6"
+        },
+        {
+          "name": "Player 1 gets 0 timeouts for the second half",
+          "code": "AAWA-CAB2"
+        },
+        {
+          "name": "Player 1 gets 9 timeouts for the first half",
+          "code": "BEVA-CAE6"
+        },
+        {
+          "name": "Player 1 gets 9 timeouts for the second half",
+          "code": "BEWA-CAB2"
+        },
+        {
+          "name": "Player 1's timeouts not reset at halftime",
+          "code": "A2WA-CA30"
+        },
+        {
+          "name": "Player 2 gets 0 timeouts for the first half",
+          "code": "AAVA-CAFE"
+        },
+        {
+          "name": "Player 2 gets 0 timeouts for the second half",
+          "code": "AAWA-CACA"
+        },
+        {
+          "name": "Player 2 gets 9 timeouts for the first half",
+          "code": "BEVA-CAFE"
+        },
+        {
+          "name": "Player 2 gets 9 timeouts for the second half",
+          "code": "BEWA-CACA"
+        },
+        {
+          "name": "Player 2's timeouts not reset at halftime",
+          "code": "A2WA-CA38"
+        },
+        {
+          "name": "Safeties for player 1 worth 0 pts.",
+          "code": "AARA-FA42"
+        },
+        {
+          "name": "Safeties for player 1 worth 5 pts.",
+          "code": "AYRA-FA42"
+        },
+        {
+          "name": "Safeties for player 1 worth 9 pts.",
+          "code": "BERA-FA42"
+        },
+        {
+          "name": "Safeties for player 2 worth 0 pts.",
+          "code": "AADA-EAH2"
+        },
+        {
+          "name": "Safeties for player 2 worth 5 pts.",
+          "code": "AYDA-EAH2"
+        },
+        {
+          "name": "Safeties for player 2 worth 9 pts.",
+          "code": "BEDA-EAH2"
+        },
+        {
+          "name": "Touchdowns for player 1 worth 0 pts.",
+          "code": "AAGT-FA2G"
+        },
+        {
+          "name": "Touchdowns for player 1 worth 3 pts.",
+          "code": "ANGT-FA2G"
+        },
+        {
+          "name": "Touchdowns for player 1 worth 5 pts.",
+          "code": "AYGT-FA2G"
+        },
+        {
+          "name": "Touchdowns for player 1 worth 9 pts.",
+          "code": "BEGT-FA2G"
+        },
+        {
+          "name": "Touchdowns for player 2 worth 0 pts.",
+          "code": "AARA-FA7J"
+        },
+        {
+          "name": "Touchdowns for player 2 worth 3 pts.",
+          "code": "ANRA-FA7J"
+        },
+        {
+          "name": "Touchdowns for player 2 worth 5 pts.",
+          "code": "AYRA-FA7J"
+        },
+        {
+          "name": "Touchdowns for player 2 worth 9 pts.",
+          "code": "BERA-FA7J"
+        }
+      ]
+    }
+  ]
+}

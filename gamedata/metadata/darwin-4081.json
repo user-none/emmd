@@ -1,0 +1,131 @@
+{
+  "title": "Darwin 4081",
+  "category": "Games",
+  "developer": "Sega Enterprises",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.9582
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4033-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ダーウィン４０８１"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4033"
+        },
+        {
+          "region": "kr",
+          "number": "GM4029JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "kr",
+          "name": "Samsung"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-04-07"
+        },
+        {
+          "region": "kr",
+          "date": "1990"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "7a33b0cb",
+          "md5": "70b6289a3857f411361ef8cfd4bba4bf",
+          "sha1": "e9decc48451aba62d949a7710e466e1d041a2210",
+          "sha256": "1a52f9d3bb190f95f1ffb16ce100d834675b6379aa35cd72cf8bbe19c9006eb9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Darwin 4081 (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "攻撃！進化!!突然変異!!!\n超過激進化型宇宙戦闘伝説、誕生!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Attack! Evolve!! Sudden mutation!!!\nThe legend of hyper-extreme evolutionary space combat is born!!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "G-4033-00",
+      "id_use": "retail",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-02-21",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "db68d1ac",
+          "md5": "30b8d95e8d11baa846b97442d3f755dd",
+          "sha1": "a4e5d757fb734ab3b8ece62340d7687d92efa0e4",
+          "sha256": "f90d10ef6cd7ee6416806e7c40004a8f613447e0bd7b011975cc5b481896d3c8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Darwin 4081 (Japan, Korea) (En) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

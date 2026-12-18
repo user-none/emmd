@@ -1,0 +1,134 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50236-00"
+      ],
+      "code": "RH9A-R6ZN",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-50236-00"
+      ],
+      "crc32": [
+        "2641653f"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze penalty timers",
+          "code": "ACSA-AA58"
+        },
+        {
+          "name": "Freeze timer",
+          "code": "ADBT-AAHE"
+        },
+        {
+          "name": "Penalty timers run at 1/10x normal speed",
+          "code": "8CSA-AAEN"
+        },
+        {
+          "name": "Penalty timers run at 1/2x normal speed",
+          "code": "GCSA-AAEN"
+        },
+        {
+          "name": "Penalty timers run at 1/3x normal speed",
+          "code": "KCSA-AAEN"
+        },
+        {
+          "name": "Penalty timers run at 10x normal speed",
+          "code": "ALSA-AAEN"
+        },
+        {
+          "name": "Penalty timers run at 2x normal speed",
+          "code": "BWSA-AAEN"
+        },
+        {
+          "name": "Penalty timers run at 3x normal speed",
+          "code": "BCSA-AAEN"
+        },
+        {
+          "name": "Play 4-on-4 instead of 6-on-6",
+          "code": "AVDA-AAF4\nAWPA-BE42"
+        },
+        {
+          "name": "Play 5-on-5 instead of 6-on-6",
+          "code": "AZDA-AAF4\nA0PA-BE42"
+        },
+        {
+          "name": "Timer runs at 1/10x normal speed",
+          "code": "CHBT-ACHE"
+        },
+        {
+          "name": "Timer runs at 1/2x normal speed",
+          "code": "L1BT-ALHE"
+        },
+        {
+          "name": "Timer runs at 1/3x normal speed",
+          "code": "V5BT-AGHE"
+        },
+        {
+          "name": "Timer runs at 10x normal speed",
+          "code": "YXBT-AY9E"
+        },
+        {
+          "name": "Timer runs at 2x normal speed",
+          "code": "LXBT-BLHE"
+        },
+        {
+          "name": "Timer runs at 3x normal speed",
+          "code": "95BT-B8HE"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-50236-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time (Minutes)",
+          "code": "FFC468:0009"
+        },
+        {
+          "name": "Infinite Time (Minutes)",
+          "code": "FFD8E8:0009"
+        },
+        {
+          "name": "Infinite Time (Minutes)",
+          "code": "FFD8FA:0009"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FFC469:0079"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FFD8E9:0079"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FFD8FB:0079"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFD903:00"
+        },
+        {
+          "name": "Team 1 Score Always 0 (Alternate)",
+          "code": "FFD915:00"
+        },
+        {
+          "name": "Team 2 Score Always 0",
+          "code": "FFD98B:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (Alternate)",
+          "code": "FFD99D:00"
+        }
+      ]
+    }
+  ]
+}

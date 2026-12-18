@@ -1,0 +1,85 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-24046-00"
+      ],
+      "code": "BKDA-AA4R"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-24046-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Controllable Enemies",
+          "code": "AJAT-CA5Y"
+        },
+        {
+          "name": "Controllable Freezed Commanders",
+          "code": "REAT-C60E"
+        },
+        {
+          "name": "Controllable Freezed Troops",
+          "code": "AJBA-CA2A"
+        },
+        {
+          "name": "Controllable NPC",
+          "code": "AJAT-CA4J"
+        },
+        {
+          "name": "Enemies Can Attack Enemies",
+          "code": "BCYT-CA5N"
+        },
+        {
+          "name": "Enemies Think That Your Troops Are Their Allies (Never Attacks Them And Can Heal)",
+          "code": "7LYT-CN6C"
+        },
+        {
+          "name": "Start a new game with $65536",
+          "code": "97YT-B984"
+        },
+        {
+          "name": "You Can Select Level 1-20 In The Battle Select Cheat",
+          "code": "CP3T-AADJ\nCP3T-AAC8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "2nd character always has 10hp & infinite actions and movement",
+          "code": "FF558E:080A"
+        },
+        {
+          "name": "3rd character always has 10hp & infinite actions and movement",
+          "code": "FF559E:080A"
+        },
+        {
+          "name": "4th character always has 10hp & infinite actions and movement",
+          "code": "FF55AE:080A"
+        },
+        {
+          "name": "5th character always has 10hp & infinite actions and movement",
+          "code": "FF55BE:080A"
+        },
+        {
+          "name": "6h character always has 10hp & infinite actions and movement",
+          "code": "FF55CE:080A"
+        },
+        {
+          "name": "7th character always has 10hp & infinite actions and movement",
+          "code": "FF55DE:080A"
+        },
+        {
+          "name": "8th character always has 10hp & infinite actions and movement",
+          "code": "FF55EE:080A"
+        },
+        {
+          "name": "Garett always has 10hp & infinite actions and movement",
+          "code": "FF557E:080A"
+        }
+      ]
+    }
+  ]
+}

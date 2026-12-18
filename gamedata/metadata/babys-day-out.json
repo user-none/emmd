@@ -1,0 +1,66 @@
+{
+  "title": "Baby's Day Out",
+  "category": "Prototypes",
+  "developer": "Designer Software",
+  "genres": [
+    "Action",
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Proto 1",
+      "content": "proto",
+      "id": "TSNEAKE-RS",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "459b891c",
+          "md5": "1412b2ee0dcc0cd191edf1cc3c3631f6",
+          "sha1": "99983282e75e1cf01a47d00f0be15e20eaae0907",
+          "sha256": "cd82a1a0cb1e9f04c60fc5aba8a7e1f9eac31df18b80c5d34f7640e1b9867c81",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Baby's Day Out (USA) (Proto 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Proto 2",
+      "content": "proto",
+      "id": "T-112056-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b2e7cc49",
+          "md5": "4414423f27efd460b578833a270ee04c",
+          "sha1": "5cc32a2826b3cc5c581043fe6c481ffb753321dd",
+          "sha256": "fbb5ed91c02c4c65cb10158a73d1a567dc09b75f2dee512bbbc18b8efd3f0a0d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Baby's Day Out (USA) (Proto 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

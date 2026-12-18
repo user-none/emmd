@@ -1,0 +1,89 @@
+{
+  "title": "Heavy Unit: Mega Drive Special",
+  "category": "Games",
+  "developer": "Funari",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.4255
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-27013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ヘビーユニット メガドライブスペシャル"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-27013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Toho"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-12-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1acbe608",
+          "md5": "6b60e70252280b1cc22d80cb4c70d54a",
+          "sha1": "198e243cc21e4aea97e2c6aca376cb2ae70bc1c9",
+          "sha256": "3c1b8a64b74dbe3f09edea36153cec240ead670b103ab710c96b8ff227e03350",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Heavy Unit - Mega Drive Special (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "警告か、復讐か!?\nそれは植物群の生態系異常から始まった…\n\nこれぞシューティング！シックなグラフィックを背景として、謎の機動メカ「ヘビーユニット」がシュールなエネミー群を突き抜ける！\n\n敵生体機動兵器の攻撃を受け、滅亡の危機にある植民星「ル・ダウ」。それは行きすぎた惑星改造計画がもたらした悲惨な結末だった。連邦宇宙軍がもはや絶望と見棄てた「ル・ダウ」を救うべく、今ヘビーユニットが跳ぶ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A warning, or revenge!?\nIt began with an ecological anomaly among the plant life...\n\nThis is shooting! Against a backdrop of chic graphics, the mysterious mobile mecha \"Heavy Unit\" breaks through hordes of surreal enemies!\n\nThe colony planet \"Ru-Dau\", under attack by enemy biological mobile weapons, faces the threat of destruction. It was the tragic result of a planetary modification project that went too far. To save \"Ru-Dau\", already abandoned in despair by the Federation Space Forces, the Heavy Unit now takes flight!"
+        }
+      ]
+    }
+  ]
+}

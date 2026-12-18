@@ -1,0 +1,193 @@
+{
+  "title": "World Trophy Soccer",
+  "category": "Games",
+  "developer": "Krisalis Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 8,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70046-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "European Club Soccer"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70046-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "6a5cf104",
+          "md5": "150e6205d8acb22bd4034f90eeda0229",
+          "sha1": "03e1a6c7fb8003e196c0f0bf787276a14daa313e",
+          "sha256": "50762411fc0e1b87b82721398203c7e3f3f9d9c332b1fee0946d3434a332c742",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "European Club Soccer (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70046-00",
+      "regions": [
+        "us"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "6e3edc7c",
+          "md5": "dbf5f8e9346a4bd2eb84dc5dd2dd1ea8",
+          "sha1": "0a0ac6d37d284ec29b9331776bbf6b78edcdbe81",
+          "sha256": "ad9a3b788122b0e931d7651f66e2c750eeeb969d4fa9b4e9b47d78d8ecbf2c61",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World Trophy Soccer (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Why wait to watch the most exciting event in soccer on TV when you can play the ultimate championship games in your own home with World Trophy Soccer?\n\nPass, dribble, tackle and shoot your way through the qualifying rounds with national dream teams from all over the world.\n\nWorld Trophy Soccer kicks all other soccer games off the pitch with:\n- Complete directional control allows for perfectly-placed free kicks, goal kicks, corner kicks, and throw-ins\n- Ability to save your game at any point in the tournament\n- Multiple strategic formations to choose from\n- Soccer played to World League rules, enforced by on-screen referee\n- Single player or two player simultaneous action\n- Fast and smooth multidirectional scrolling\n- Adjustable difficulty levels and match lengths\n- Arcade or simulation-style play\n- And most importantly, the ability to alter the color of any team's uniforms"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-70046-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "6121e009",
+          "md5": "de2dd3b74e58f84b9403d582b45f8ca3",
+          "sha1": "5928eb9d7fda57ae71176a36b97a5a2412b5b7c6",
+          "sha256": "1011c6a6e9ddd7cee9d36353bcc0e8c505c3c076009232af8af8a4287d423435",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World Trophy Soccer (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00000001-01",
+      "id_use": "own",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-10-25",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4e63f90a",
+          "md5": "be41641e9045d8ae4f07c68874a57510",
+          "sha1": "a61607762a691b9bf29eb43e24d2aa7cad92c521",
+          "sha256": "33b16edbe374c5c5be354b57650c602dc65475226513de2734350427fe3de1bb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "European Club Soccer (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

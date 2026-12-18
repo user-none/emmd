@@ -1,0 +1,115 @@
+{
+  "title": "Liberty or Death",
+  "category": "Games",
+  "developer": "Koei",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 2
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76106-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-76106"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "2adb0364",
+          "md5": "8ce95e5651cb94755a42986de74e0f65",
+          "sha1": "c0ddfc2149cd84fbb0c5860b98c3a16f6000b85e",
+          "sha256": "5a1b58377d4026f47ba691814315010dc99dde0effd4ff56b4ce7d25b208b5ac",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Liberty or Death (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Crush the Rebel Resistance!\n\nIt's the summer of 1775 and the colonists in America are fed up with higher taxes, no representation and pledging loyalty to a King an ocean away. As George Washington, Commander-in-Chief of the Colonial forces, here's your chance to relive the great battles of the American Revolution.\n\nIt's up to you to raise the funds needed to back up your generals, supply your troops, build forts and forge new weapons. On the tactical side, the decision is yours on how to inflict the most damage to your British counterpart Thomas Gage and his army of Red Coats. Consult your advisor on plans to either launch outright attacks on the battlefield or damaging guerrilla ambushes. You can also take control of the seas with your fleet or dispatch fire boats to wreak havoc on the British Navy.\n\nThe smell of revolution is in the air. Are you ready to lead the fight for freedom?\n\n- Lead British or Revolutionary Divisions into battle\n- Choose George Washington or Thomas Gage as Commander-in-Chief\n- Use your fleets to gain control of the seas\n- Experience historical events as they happen"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,73 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1021-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Don't fall when you walk off ledges (walk on air)",
+          "code": "BA3T-AA2J"
+        },
+        {
+          "name": "Get double the normal points from enemies/items",
+          "code": "JVTT-BVT8"
+        },
+        {
+          "name": "Infinite Health. Falling into the abyss have to disable the code",
+          "code": "AJVA-AA6G"
+        },
+        {
+          "name": "Infinite large spells",
+          "code": "RFVA-A6VJ"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "ATVA-AA78"
+        },
+        {
+          "name": "Infinite small spells",
+          "code": "RFVA-A6WT"
+        },
+        {
+          "name": "Infinite strength against obstacles",
+          "code": "RFRT-A6XR"
+        },
+        {
+          "name": "Infinite strength under water",
+          "code": "JBRT-AEYW"
+        },
+        {
+          "name": "Invincible",
+          "code": "RYVA-A6V6"
+        },
+        {
+          "name": "Longer invincibility after getting hit (about 2 seconds)",
+          "code": "YAVA-AAD8"
+        },
+        {
+          "name": "Most Enemies Will Give You Energy",
+          "code": "HVRT-BACY\nRFRT-A6W2"
+        },
+        {
+          "name": "Walk/accelerate faster",
+          "code": "CEWT-BJXE\nCAWT-BJV4"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF07D9:0004"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF07DB:0009"
+        },
+        {
+          "name": "Infinite Magic",
+          "code": "FF0837:0009"
+        }
+      ]
+    }
+  ]
+}

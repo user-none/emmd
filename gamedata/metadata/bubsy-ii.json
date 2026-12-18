@@ -1,0 +1,169 @@
+{
+  "title": "Bubsy II",
+  "category": "Games",
+  "developer": "Accolade",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 50
+        },
+        {
+          "score": 56
+        },
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-119136-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-119136"
+        },
+        {
+          "region": "eu",
+          "number": "T-119136-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Accolade"
+        },
+        {
+          "region": "eu",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-10-15"
+        },
+        {
+          "region": "eu",
+          "date": "1994-10-21"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f8beff56",
+          "md5": "87352883152efc168d1950cc0bbc73ab",
+          "sha1": "0cfb6c619798ba47f35069dea094fbc96f974ecb",
+          "sha256": "c714fa8d8570c397be504405f0bad23c782141d8faa17acfadd1be6abfcd4f5c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bubsy II (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Bubsy's back and ready to roll through 30 levels of turbo-powered sheep, flying pigs and dive-bombing penguins. Take our fab feline through five worlds and three mind-boggling mini-games in a bid to rescue the lost Bubsy Twins from a bazillion bad guys, including the selfish swine Oinker P. Hamm. Using Bubsy's unique 'portable hole', you can wander through your worlds at will, bashing those baddies with Nerf balls, smart bombs, custard pies and wicked wisecracks. So get into Bubsy 2 - these are megs with legs."
+        }
+      ]
+    }
+  ]
+}

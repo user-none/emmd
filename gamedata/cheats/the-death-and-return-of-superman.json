@@ -1,0 +1,313 @@
+{
+  "sets": [
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Air Attacks Does 3X Damage",
+          "code": "ACJA-A2LJ"
+        },
+        {
+          "name": "Back Throw Does 3X Damage",
+          "code": "ACWT-A2MC"
+        },
+        {
+          "name": "Bullets",
+          "code": "ADBA-A214"
+        },
+        {
+          "name": "Destruction Ball",
+          "code": "155A-A2Z4"
+        },
+        {
+          "name": "Disable KO",
+          "code": "ACEA-AAGJ"
+        },
+        {
+          "name": "Down+B Grab Does 11X Damage",
+          "code": "ACXA-AGKE"
+        },
+        {
+          "name": "Engine's Core Asteroids",
+          "code": "96WA-D96W"
+        },
+        {
+          "name": "Engine's Core Bots",
+          "code": "MEYA-C4WR"
+        },
+        {
+          "name": "Engine's Core Bots Autodestruct Themselves",
+          "code": "ANXT-C2X6"
+        },
+        {
+          "name": "Engine's Core Gas",
+          "code": "AETT-C20N"
+        },
+        {
+          "name": "Engine's Core Rays",
+          "code": "AAVT-CCGA"
+        },
+        {
+          "name": "Falling Rocks",
+          "code": "KX4A-AAH0"
+        },
+        {
+          "name": "Flying Stages",
+          "code": "KWTT-AABJ"
+        },
+        {
+          "name": "Forward Throw Does 3X Damage",
+          "code": "ACWT-A2S6"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "ACDT-ANPE"
+        },
+        {
+          "name": "Infinite special attacks",
+          "code": "ACLT-ANLC"
+        },
+        {
+          "name": "Level 10 - The Return of Superman",
+          "code": "KJ0T-DYFR"
+        },
+        {
+          "name": "Level 2 - Doomsday in Metropolis",
+          "code": "ET0T-DYFR"
+        },
+        {
+          "name": "Level 4 - The Last Son of Krypton",
+          "code": "F20T-DYFR"
+        },
+        {
+          "name": "Level 5 - Ambush at Coast City",
+          "code": "F60T-DYFR"
+        },
+        {
+          "name": "Level 6 - The Metropolis Kid",
+          "code": "GY0T-DYFR"
+        },
+        {
+          "name": "Level 6-2 - Coast City",
+          "code": "G20T-DYFR"
+        },
+        {
+          "name": "Level 9 - The Engine's Core",
+          "code": "J60T-DYFR"
+        },
+        {
+          "name": "Mines",
+          "code": "AD3T-ACAL"
+        },
+        {
+          "name": "Molotov",
+          "code": "AH3A-ACC2"
+        },
+        {
+          "name": "Motorbikes",
+          "code": "K1JA-AAAN"
+        },
+        {
+          "name": "Powerups Behind Walls Show Up Automatically",
+          "code": "AATT-CAAA"
+        },
+        {
+          "name": "Punches",
+          "code": "AW9A-AATE"
+        },
+        {
+          "name": "Sentinel Hits",
+          "code": "AD1T-AAYE"
+        },
+        {
+          "name": "Sentinel Shots",
+          "code": "J11T-A4V4"
+        },
+        {
+          "name": "Shots Does 20X Damage",
+          "code": "ED2T-BYGT\nED2T-BYG2"
+        },
+        {
+          "name": "Start with 1/2 health after your first life",
+          "code": "ECDT-BYFT"
+        },
+        {
+          "name": "Start with 3/4 health after your first life",
+          "code": "GCDT-BYFT"
+        },
+        {
+          "name": "Start with double health after your first life",
+          "code": "TCDT-BYFT"
+        },
+        {
+          "name": "Superman Walks Faster",
+          "code": "CWFT-AABA\n84FT-AACE\nD0FT-AYCY"
+        },
+        {
+          "name": "Tick",
+          "code": "K5DT-AACY"
+        },
+        {
+          "name": "Upward Throw Does 3X Damage",
+          "code": "FWMT-BYA6"
+        },
+        {
+          "name": "Warbot Grab",
+          "code": "0MST-A4ZA"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "cfc440e8"
+      ],
+      "game_genie": [
+        {
+          "name": "Electricity",
+          "code": "ACDT-AAG2"
+        },
+        {
+          "name": "Warbot Uppercut",
+          "code": "ACDT-AEGW"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Almost No Health Some Enemies",
+          "code": "FF9585:0001"
+        },
+        {
+          "name": "Infinite Lives Superman",
+          "code": "FF9346:0009"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Auto Finish Boss Battles",
+          "code": "AABT-CCDR"
+        },
+        {
+          "name": "Start with 1/2 health on your first life",
+          "code": "ACBA-AANL"
+        },
+        {
+          "name": "Start with 3/4 health on your first life",
+          "code": "ACBA-BANL"
+        },
+        {
+          "name": "Start with double health on your first life",
+          "code": "ACBA-ABEL"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Fake Health Superman",
+          "code": "FF84EB:002D"
+        },
+        {
+          "name": "Infinite Special Move",
+          "code": "FF84F7:0005"
+        },
+        {
+          "name": "Music Instrument Screwer",
+          "code": "FF8032:0009"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "982242d3"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "9TFT-BCEN\nNTFT-AAER\nTEFT-BMET"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "JBZA-BWJR\nMVZA-AN20"
+        },
+        {
+          "name": "Infinite Special",
+          "code": "JBZA-BWM0"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AT6T-AA2N\nST6T-BWKG\nTA6T-BLBL"
+        },
+        {
+          "name": "Invincibility",
+          "code": "B26T-AR3E\nGJ6T-AN2N"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RE6T-A6TN"
+        },
+        {
+          "name": "Level 3 - Assault on Cadmus",
+          "code": "E60T-DYFR"
+        },
+        {
+          "name": "Level 6-3 - Engine City",
+          "code": "G60T-DYFR"
+        },
+        {
+          "name": "Level 7 - Steel Reign",
+          "code": "HY0T-DYFR"
+        },
+        {
+          "name": "Level 8 - Metropolis: Ground Zero",
+          "code": "JN0T-DYFR"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "AA0T-DYFC"
+        },
+        {
+          "name": "Start with 1 special attack",
+          "code": "AE0T-DYE0"
+        },
+        {
+          "name": "Start with 10 lives",
+          "code": "BE0T-DYFC"
+        },
+        {
+          "name": "Start with 2 special attacks",
+          "code": "AJ0T-DYE0"
+        },
+        {
+          "name": "Start with 3 lives",
+          "code": "AJ0T-DYFC"
+        },
+        {
+          "name": "Start with 4 lives",
+          "code": "AN0T-DYFC"
+        },
+        {
+          "name": "Start with 5 special attacks",
+          "code": "AY0T-DYE0"
+        },
+        {
+          "name": "Start with 6 lives",
+          "code": "AY0T-DYFC"
+        },
+        {
+          "name": "Start with 9 special attacks",
+          "code": "BE0T-DYE0"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health Superman",
+          "code": "FF9581:0064"
+        },
+        {
+          "name": "Invincible",
+          "code": "FF8519:0010"
+        }
+      ]
+    }
+  ]
+}

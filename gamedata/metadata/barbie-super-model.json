@@ -1,0 +1,99 @@
+{
+  "title": "Barbie Super Model",
+  "category": "Games",
+  "developer": "Tahoe Software Productions",
+  "genres": [
+    "Action",
+    "Construction and Management Simulation"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-112026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-112026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Hi-Tech Expressions"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "81c9662b",
+          "md5": "57705b055973733e8b9c25373a80f28c",
+          "sha1": "490f4f7a45ca7f3e13069a498218ae8eaa563e85",
+          "sha256": "5b7e0af3d5aa2f61a05ab447c849c861cfc76360d20b8999a7b0652aaa1f2828",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Barbie Super Model (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Nobody said becoming a world famous Super Model would be easy. And that's what you and Barbie find out as you take off on a wonderful whirlwind fashion tour of the hottest cities in the USA!\n\nThe excitement starts on Hollywood Boulevard behind the wheel of your ultra cool pink sports car convertible. Can you get from the restaurant to the theater in time for your first big fashion show?\n\nThen it's off to Hawaii, on to Aspen and, finally, arrival in New York for the ultimate runway competition that just might earn you Super Model status!\n\nEach exotic location is filled with a variety of playful challenges and delightful surprises. Plus, all-important fantasy bonus sections provide you with plenty of time to practice dressing up for each fashion show, applying make up and styling hair - even walking the runway like a true Super Model!\n\nThe glamorous world of high fashion is waiting for you. Go for it!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-06-30",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d4823175",
+          "md5": "ec12d3cc11daaab593c0a24595e5a078",
+          "sha1": "38fb22e2750db566b1f5004b59f3400a8dfffe1e",
+          "sha256": "260ec9c8128c8e9e0179b2569424b5cfceb3271998a0297ddb92325737fb1544",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Barbie Super Model (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,274 @@
+{
+  "title": "Super Hydlide",
+  "category": "Games",
+  "developer": "Asmik",
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 40
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 43
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.3732
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-35016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-35016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Seismic Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1335ddaa",
+          "md5": "bc8ffce6de6406116d49f8b5e3ed77ab",
+          "sha1": "5ff65139c7e10539dd5a12bdf56073504c998471",
+          "sha256": "e66fca912212b26e36e22c01687d58ad839891272920cd8c5d0e878ff03d4cb8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Hydlide (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Enter the Realm of Myths and Legends with Super Hydlide.\n\nThe Fairyland Council feared that the same evil in the legends was back again. A wise old oracle was among them. He predicted the second coming of evil. He also spoke of a young man who could save Fairyland from its gravest crisis. A young man was chosen to find the reason and source of the evil. As the people gathered to bid him good luck, they couldn't help but wonder if they had chosen the right one. What fate awaits our hero and Fairyland? Only you can answer those questions.\n\n- Unique Combination of Action and Role Playing\n- Character's Graphics Change with Equipment\n- Realistic Physics of Time and Weights\n- Specially Created Music in Stereo Sound"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1300-00",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1989-10-16",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "52e717ac",
+          "md5": "ab49404369e1ff4f9be5b90411af90eb",
+          "sha1": "ba2064def261d0fd6dfa4c5e06b4fa7a14773503",
+          "sha256": "4de350d4bccf26444c228ede763835dd99bec380e10014480c53ba9258566feb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Hydlide (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1311-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1311"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1991"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1fe2d90b",
+          "md5": "6ba8d8f9d7bbdd3064bc093f22aa7c0a",
+          "sha1": "6c0a4b72b90ecfe8c324691bc6e54243746043c1",
+          "sha256": "bdc1239df3b6394870cefb6ae68cccb1baf25a9e405a216101a1480ffe4fb1b3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Hydlide (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Enter the realm of myths and legends with Super Hydlide.\n\nThe Fairyland Council feared that the same evil in the legends was back again. A wise old oracle was among them. He predicted the second coming of evil. He also spoke of a young man who could save Fairyland from its gravest crisis. A young man was chosen to find the reason and source of the evil. As the people gathered to bid him good luck, they couldn't help but wonder if they had chosen the right one. What fate awaits our hero and Fairyland? Only you can answer those questions.\n\n- Unique Combination of Action and Role Playing\n- Character's Graphics Change with Equipment\n- Realistic Physics of Time and Weights\n- Specially Created Music in Stereo Sound"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-20013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーパーハイドライド"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-20013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Asmik"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-10-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "599be386",
+          "md5": "9c86376aabd8035036c9c7c416a9ec75",
+          "sha1": "76bceb5915f3546c68c1fdb5fb0e205cd56a3fe6",
+          "sha256": "30749097096807abf67cd1f7b2392f5789f5149ee33661e6d13113396f06a121",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Hydlide (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "伝説に出会う。狂気に出会う。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Encounter a legend. Encounter madness."
+        }
+      ]
+    }
+  ]
+}

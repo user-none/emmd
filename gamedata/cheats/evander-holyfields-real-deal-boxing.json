@@ -1,0 +1,50 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Always round 1",
+          "code": "AJWA-AA64"
+        },
+        {
+          "name": "Rounds are 1 minute long",
+          "code": "BJWA-ACFN\nBJNA-ACHW"
+        },
+        {
+          "name": "Rounds are 2 minutes long",
+          "code": "BJWA-AEFN\nBJNA-AEHW"
+        },
+        {
+          "name": "Rounds are 4 minutes long",
+          "code": "BJWA-AJEN\nBJNA-AJHW"
+        },
+        {
+          "name": "Rounds are 6 minutes long",
+          "code": "BJWA-ANFN\nBJNA-ANHW"
+        },
+        {
+          "name": "Rounds are 9 minutes long",
+          "code": "BJWA-AWFN\nBJNA-AWHW"
+        },
+        {
+          "name": "Rounds never end",
+          "code": "CTRA-AA2L"
+        },
+        {
+          "name": "Set up new career any way you want",
+          "code": "RGKT-A6VW\nTCKT-A4AN\nTCKT-A4BR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P1",
+          "code": "FFF1A5:0099"
+        },
+        {
+          "name": "No Health P2/CPU",
+          "code": "FFF223:0000"
+        }
+      ]
+    }
+  ]
+}

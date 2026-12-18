@@ -1,0 +1,89 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-63013-03"
+      ],
+      "code": "REBT-A6WN"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-63013-03"
+      ],
+      "crc32": [
+        "91354820"
+      ],
+      "game_genie": [
+        {
+          "name": "'MASTER' Is Selectable In The 'CAMP-1' And 'CAMP-2' Modes",
+          "code": "AKKA-AA2W"
+        },
+        {
+          "name": "'PLAYER' Is Selectable In The 'CAMP-1' And 'CAMP-2' Modes",
+          "code": "AKKA-AA3E"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Max Blue Magic",
+          "code": "FF212E:00FF"
+        },
+        {
+          "name": "Max Green Magic",
+          "code": "FF2130:00FF"
+        },
+        {
+          "name": "Max Red Magic",
+          "code": "FF212F:00FF"
+        },
+        {
+          "name": "Max Yellow Magic",
+          "code": "FF2131:00FF"
+        },
+        {
+          "name": "Red towers",
+          "code": "FF2101:0000"
+        },
+        {
+          "name": "Yellow towers",
+          "code": "FF2103:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-63013-03"
+      ],
+      "game_genie": [
+        {
+          "name": "You Can Use Magic More Than One Time",
+          "code": "AJ1A-AA4Y"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Blue HP Mod",
+          "code": "FF280A:E703"
+        },
+        {
+          "name": "Blue MP Mod",
+          "code": "FF2126:FFFF"
+        },
+        {
+          "name": "Green MP Mod",
+          "code": "FF212A:FFFF"
+        },
+        {
+          "name": "Red MP Mod",
+          "code": "FF2128:FFFF"
+        },
+        {
+          "name": "Yellow MP Mod",
+          "code": "FF212C:FFFF"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Kid Worth 5",
+          "code": "HGZA-BYW0\nHGZA-BYW6"
+        },
+        {
+          "name": "1 Kid Worth 5 (Alt)",
+          "code": "HGZA-BYX2\nHGZA-BYX8"
+        },
+        {
+          "name": "1 Present Worth 5",
+          "code": "HGTA-BY16\nHGTT-BYTC"
+        },
+        {
+          "name": "1 Present Worth 5 (Alt)",
+          "code": "HGWA-BYWA\nHGWA-BYV4"
+        },
+        {
+          "name": "Makes most of the intro screens go by MUCH faster",
+          "code": "1BET-BAW6"
+        },
+        {
+          "name": "Skip all intros",
+          "code": "1BET-BCW6\nAA0A-AABW"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have All Kids Found",
+          "code": "FFDBFD:0005\nFFDBFE:0005\nFFDC08:0005"
+        },
+        {
+          "name": "Level Select - Level 1",
+          "code": "FFDBFB:00"
+        },
+        {
+          "name": "Level Select - Level 2",
+          "code": "FFDBFB:01"
+        },
+        {
+          "name": "Level Select - Level 3",
+          "code": "FFDBFB:02"
+        },
+        {
+          "name": "Level Select - Level 4",
+          "code": "FFDBFB:03"
+        }
+      ]
+    }
+  ]
+}

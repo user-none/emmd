@@ -1,0 +1,129 @@
+{
+  "title": "Flicky",
+  "category": "Games",
+  "developer": "Sega R&D 9",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 37
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001022-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1022"
+        },
+        {
+          "region": "eu",
+          "number": "1022"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-04"
+        },
+        {
+          "region": "eu",
+          "date": "1991-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 131072,
+          "crc32": "4291c8ab",
+          "md5": "805cc0b3724f041126a57a4d956fd251",
+          "sha1": "83d8bbf0a9b38c42a0bf492d105cc3abe9644a96",
+          "sha256": "4df1a91e08376ae773a6eb8e5abe310f94ca39d8f81583b91a9477fedcb68c11",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Flicky (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The feathers really start to fly when Flicky the Bluebird meets Tiger the treacherous cat and Iggy the instigating lizard in this zany, fun-filled arcade hit. See, it's like this: Tiger and Iggy are trying to trap the crazy Chirps.\n\nTiger and Iggy will stop at nothing. So hop over them. Or fling anything handy at them - a tea cup, a flower pot, an apple. Then shuffle, scuttle and fly through maze after maze - dazzling ones, dark ones, silly ones, scary ones - gathering up Chirps as you go.\n\nLead as many Chirps as you can to safety. The more Chirps you rescue, the higher your score. And the closer you get to the Bonus Round where you catch catapulted Chirps with your net. So come join the fun. But don't count your chickens before you catch them..."
+        }
+      ]
+    }
+  ]
+}

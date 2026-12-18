@@ -1,0 +1,218 @@
+{
+  "title": "The Terminator",
+  "category": "Games",
+  "developer": "Probe Software",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 43
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "70026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "31a629be",
+          "md5": "de0e4f5e3c45a42959defc1de97a79ff",
+          "sha1": "2a1894e7f40b9001961f7bf1c70672351aa525f9",
+          "sha256": "89a6ce1eeb77495111c49a45944cc9bb1abfe7f60de366ae19f5118c03c742f9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Terminator, The (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Welcome to Los Angeles in the year 2029. A post-nuclear hell where robotic machines rule the planet and the elimination of humans is the priority.\n\nYou assume the role of Kyle Reese, a battle-hardened commando from this holocaust future sent back in time to modern-day LA. Your mission: to protect Sarah Connor - the young woman who holds the key to the future survival of the human race. Your enemy is The Terminator, a cyborg killing machine sent back to destroy her.\n\nYou must protect Sarah at any cost. But you'd better be fast and smart, because The Terminator doesn't give second chances! Good luck, the fate of the world's future lies in your hands today!\n\n- Movie-like soundtrack complete with realistic sound effects.\n- 8 MEG of futuristic firepower."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70026-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70026-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "15f4d302",
+          "md5": "677b0afb84b0828a7c304784d73983a9",
+          "sha1": "c8ee275f2e30aaf6ad713c6cd915a4ede65328e0",
+          "sha256": "2e68da0d2ad8b5e32bbb26b363abb6b1d2743644edd11df958699d84450e9705",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Terminator, The (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-70026-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-04-14",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7350a152",
+          "md5": "c8617114519ce73d3deb182c15c37734",
+          "sha1": "c57fc68252709ce63a59aac9031f58e4cfb31329",
+          "sha256": "bb09e0e17aab0f3c81e57c9873d5241589c714bb3bb946eefc397377250ba25b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Terminator, The (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

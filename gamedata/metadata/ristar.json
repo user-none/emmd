@@ -1,0 +1,454 @@
+{
+  "title": "Ristar",
+  "category": "Games",
+  "developer": "Sega CS1",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 98
+        },
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.25
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.3076
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1555-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1555"
+        },
+        {
+          "region": "eu",
+          "number": "1555-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-01"
+        },
+        {
+          "region": "eu",
+          "date": "1995-02-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "6511aa61",
+          "md5": "ecf9d0bac130fed7b6a54a67d7b27df7",
+          "sha1": "1d15ff596dd4f3b2c1212a2e0c6e2b72f62c001e",
+          "sha256": "1debdd6853a5630fb5602fbc2f5f03a4a929f833d00e072e733cac573414f05a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ristar (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Catch a Rising Star!\n\nRistar, the son of a legendary hero who's been captured, is the solar system's last hope against the evil space pirate Greedy. Ristar must travel to the seven planets of his home system to restore peace to their once happy worlds and ultimately free his father.\n\n- Ristar stretches his long elastic arms to grab enemies and head-butt them! His long limbs help him climb up walls or swing out of danger.\n- Discover totally different worlds and new creatures on each planet! Battle strange beings who aren't always what they seem!\n- Shoot through a variety of gameplay! Action, puzzle and strategy combine to challenge Ristar at every turn."
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "MK-1555-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-08-12",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "4371f046",
+          "md5": "bcd30ad949ac4fb71bd74cf6ed96ea9a",
+          "sha1": "078846cd7a6f86c6fe71c95b1d13e89e66bd9b25",
+          "sha256": "5260129362a6d617f7933cbff2d897c1dfbbf278c4896c9348a48b0e9a70df1b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dexstar (USA, Europe) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-1555-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-08-26",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d0c74fdd",
+          "md5": "0cdf27d24a6b65e255e0d660a47eda53",
+          "sha1": "a54553ffa55fbdfc43cfb61af10ca0a79683ec75",
+          "sha256": "14dceadfcca134329b17ce14268817aab4c9812bf2185fc77bbe2b5b0552cd6a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dexstar (USA, Europe) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1555-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-01-06",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9700139b",
+          "md5": "62e40b8c8012d02df4fac1c68f10eb16",
+          "sha1": "cf0215feddd38f19cd2d27bfa96dd4d742ba8bf7",
+          "sha256": "64de3fc37697b04be8fe7af04a6be2435b61014717ef589b361177115bc18d6c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ristar (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4126-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "リスター・ザ・シューティングスター"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Ristar: The Shooting Star"
+        },
+        {
+          "region": "kr",
+          "language": "en",
+          "title": "Ristar: The Shooting Star"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4126"
+        },
+        {
+          "region": "kr",
+          "number": "GM95001JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-02-17"
+        },
+        {
+          "region": "kr",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ce464f0e",
+          "md5": "376f344f8ef5a4f8365867c9e94efb3e",
+          "sha1": "a4dd8dc0b673afe7372ba9c05c8d6090302dcf4e",
+          "sha256": "5a2f3cb5c8fe6bd98da1152889f12be44481714c276a3d35d91c972579ba5383",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ristar - The Shooting Star (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "元気! 勇気! 好奇心!\n\n人々の強い願いによって誕生したニューヒーロー・リスターがバルジ星系で大暴れ!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Energy! Courage! Curiosity!\n\nRistar, the new hero born from the strong wishes of the people, runs wild in the Valdi star system!"
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "00004126-00",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Ristar: The Shooting Star"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-07-01",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7c5c7a0a",
+          "md5": "ed51ed819a7521f512c38146ebf0c30f",
+          "sha1": "d887378bed61a5be60664d3fe6559f78cc95d119",
+          "sha256": "c1d9e0ea14ceb369ac6097bc9b5fbf23df64003ad6c65f936f9fa4047a2c2f51",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ristar - The Shooting Star (Japan) (En) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "00004126-00",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Ristar: The Shooting Star"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-07-18",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "6becccc9",
+          "md5": "1a85211604a4ad278fdc511e20534a0d",
+          "sha1": "85b82470e5395e96e01a7339c81b60832ea3ab1a",
+          "sha256": "40f07388944685f3fafb6c876732d3437ddb85a420e275c95e11a484fd52eaf2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ristar - The Shooting Star (Japan) (En) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

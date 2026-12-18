@@ -1,0 +1,227 @@
+{
+  "title": "Bugs Bunny in Double Trouble",
+  "category": "Games",
+  "developer": "Probe Entertainment",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5.5
+        },
+        {
+          "score": 5.5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1840-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1840"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "365305a2",
+          "md5": "3d6dc43a998301c6a9ed2fc1a7e8db40",
+          "sha1": "50b18d9f9935a46854641c9cfc5b3d3b230edd5e",
+          "sha256": "a21e4deab23e7afa1735b0d126b02f73dd9ed895ec1aba209b918417c2c1dcd7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bugs Bunny in Double Trouble (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "\"What's Up, Doc?\"\n\nBugs Bunny has dreamed his way into double trouble. A Mad Scientist is after Bugs' brain! To escape, Bugs must use the Scientist's Televisor to travel through dreamland and outwit his Looney Tunes pals including Daffy Duck, Elmer Fudd, and Yosemite Sam. But Bugs' nightmare doesn't end there. Before he can rest, Bugs must rocket to Mars to battle Marvin the Martian and his trusty dog K-9.\n\nMove fast or... \"That's all Folks!\""
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1840-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "MK-1840-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-08-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "cec0a0bb",
+          "md5": "e8336804126e38e118be63262c6aa763",
+          "sha1": "ee079f3cbb168bab62d5f0643709d840a9b5d2d5",
+          "sha256": "0bd034cc4c5af389e210cd87bd65c33b0c8f83c1d5ff1ce8097c7f3e5fb51db7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bugs Bunny in Double Trouble (Europe) (En,Fr,De,Es,It)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Demo",
+      "content": "demo",
+      "distribution": "channel",
+      "id": "MK-1840-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "3db3d8e9",
+          "md5": "40f72c7e48dfd952011fca8d89d055cb",
+          "sha1": "c3fc073fa74007d72c93cce0b0b7091c6c7a362c",
+          "sha256": "c28eec754e86ff3874e22ca57941787b9f03eca8b745dc6b7766fd24e771cb32",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bugs Bunny in Double Trouble (USA) (Demo) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

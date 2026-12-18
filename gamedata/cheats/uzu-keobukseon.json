@@ -1,0 +1,30 @@
+{
+  "master_codes": [
+    {
+      "code": "ATBT-AA7A",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Bomb",
+          "code": "AK8T-AA8L"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "RZJA-A6ZY"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKRT-AA44"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RZCT-A6WJ\nRZCA-A61J"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "title": "Boogerman: A Pick and Flick Adventure",
+  "category": "Games",
+  "developer": "Interplay Productions",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-125066-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-125066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Interplay Productions"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-11-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "1a7a2bec",
+          "md5": "265a10bf2ea2d1ee30e6cde631d54474",
+          "sha1": "bb1d23ca4c48d37bf3170d320cc30bfbc2acdfff",
+          "sha256": "60750de4ba7f07ee4c8d2bb01ff4b0b5555736d35865bd2d33b34631328954c9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Boogerman - A Pick and Flick Adventure (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Two Thumbs Up - To The Knuckle!\n\nHe thinks he's a hero, but he's snot! He's mean. He's green. And he nose how to pick a fight!\n\nHe's Boogerman, as slick as he is deep, and he's on a pick 'n flick adventure to save the world. He's stretched to the limit of blowing away the vile slimebags who are bent on sticking it to Planet Earth, any way, every way, and everywhere they can.\n\nYou're his first pick to help him rescue the whole world before it's flushed down the toilet. Join the flick-or-be-flicked race to pull the plug on the Booger Meister and his gang of filthy stinkers who aren't afraid to fight dirty... because yours is the only finger which can wipe 'em out!\n\nDig It!\n- Created from over 1,800 hand drawn animated cells packed on a 24 meg cart - giving the game smooth cartoon animation of up to 30 frames per second!\n- 20 plus levels in such worlds as The Pits, Mucous Mountain, Flatulent Swamps, Sewer City, Boogerville, and more!\n- Using only his natural defenses, Boogerman locks snot with Booger Meister, 4 bogus bosses and over 20 other stenchmen.\n- This game is a gas! No blood and guts, just everyday clean, gross fun."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-125066-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-125066-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Interplay Productions"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-12-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "dbc4340c",
+          "md5": "7b144947f6e8842dd4419d5166cddff6",
+          "sha1": "4fd33eeaf1e804d005793a6e1185122fd7e9a751",
+          "sha256": "17ab05924cca35495bbb67d9f748f44cc47bf4bddfd0640ebad72f9188f56c38",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Boogerman - A Pick and Flick Adventure (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

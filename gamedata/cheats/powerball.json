@@ -1,0 +1,77 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-14036-00"
+      ],
+      "game_genie": [
+        {
+          "name": "10 minutes per quarter",
+          "code": "AAHT-BAGA"
+        },
+        {
+          "name": "15 minutes per quarter",
+          "code": "AAHT-BLGA"
+        },
+        {
+          "name": "30 seconds per quarter",
+          "code": "GAHT-AAGA"
+        },
+        {
+          "name": "Goals worth 3 points",
+          "code": "APXA-BE42"
+        },
+        {
+          "name": "Goals worth 7 points",
+          "code": "A7XA-BE42"
+        },
+        {
+          "name": "Infinite bonus points",
+          "code": "AKBA-AA8T"
+        },
+        {
+          "name": "Start all other teams with 200 bonus points instead of 50",
+          "code": "B22T-ATL2"
+        },
+        {
+          "name": "Start Japan team with 200 bonus points instead of 60",
+          "code": "FJ2T-AYC2"
+        },
+        {
+          "name": "Touchdowns worth 1 point",
+          "code": "AFXA-BE5L"
+        },
+        {
+          "name": "Touchdowns worth 7 points",
+          "code": "A7XA-BE5L"
+        },
+        {
+          "name": "Unlocked Teams Mexico, Germany, Canada, France",
+          "code": "RE6A-A6X2"
+        },
+        {
+          "name": "Wrestleball (Japan) Unlocked Team Kung Fu, Muaythay, Sumo, Martial",
+          "code": "RE6T-A6XR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time (Minutes)",
+          "code": "FFF532:0009"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FFF533:0021"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFF539:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FFF53B:00"
+        }
+      ]
+    }
+  ]
+}

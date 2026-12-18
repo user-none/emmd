@@ -1,0 +1,70 @@
+{
+  "title": "Uzu Keobukseon",
+  "category": "Games",
+  "developer": "Samsung",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-102013-00",
+      "regions": [
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "kr",
+          "number": "GM4054KS"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "kr",
+          "name": "Samsung"
+        }
+      ],
+      "languages": [
+        "ko"
+      ],
+      "release_dates": [
+        {
+          "region": "kr",
+          "date": "1993-05-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a7255ba8",
+          "md5": "7a3e28e8befbc5134cc0e61614b2023b",
+          "sha1": "1d59864916be04640a117082c62453c09bcbf8b8",
+          "sha256": "8dd5093c157cfc80e838f0171b67f32d744ff5fb06a0eaf69d9864aacf321227",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Uzu Keobukseon (Korea)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "kr",
+          "language": "ko",
+          "text": "특명 1호, 파워컴퓨터를 공격하라!\n\n전쟁 바이러스의 침투로 제어능력을 잃고 인간을 공격해온 파워컴퓨터! 최강의 무기, 우주거북선으로 파워컴퓨터를 공격하여 지구의 평화를 지켜라!\n\n- 국내 최초로 자체개발한 16비트 한글게임.\n- 박진감 넘치는 8라운드 슈팅게임.\n- 흥미만점의 플레이어 캐릭터 3단계 변신."
+        },
+        {
+          "region": "kr",
+          "language": "en",
+          "translated_from": "ko",
+          "text": "Special Order No. 1: Attack the Power Computer!\n\nThe Power Computer has lost control through the infiltration of a war virus and has been attacking humans! Attack the Power Computer with the strongest weapon, the Space Turtle Ship, and protect the peace of Earth!\n\n- The first 16-bit Korean-language game developed in Korea.\n- A thrilling 8-round shooting game.\n- Player character with an exciting 3-stage transformation."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-08806600"
+      ],
+      "game_genie": [
+        {
+          "name": "11 speed transmission",
+          "code": "BTRT-6AB0\nBTRT-6AB6"
+        },
+        {
+          "name": "Accelerate faster, and have a higher top speed.",
+          "code": "J6VT-6NCT\nRTVT-6ACW"
+        },
+        {
+          "name": "Accelerate much faster, and have a higher top speed.",
+          "code": "J6VT-6NCT\n92VT-6ACW"
+        },
+        {
+          "name": "Each race is 1 lap",
+          "code": "AJ2A-6A5L"
+        },
+        {
+          "name": "Each race is infinite laps [lap never counts up]",
+          "code": "AJ2A-6A48"
+        },
+        {
+          "name": "Highest gear with manual transmission is 1st",
+          "code": "AERT-6AB0\nAERT-6AB6"
+        },
+        {
+          "name": "Highest gear with manual transmission is 2nd",
+          "code": "AJRT-6AB0\nAJRT-6AB6"
+        },
+        {
+          "name": "Highest gear with manual transmission is 3rd",
+          "code": "ANRT-6AB0\nANRT-6AB6"
+        },
+        {
+          "name": "Highest gear with manual transmission is 4th",
+          "code": "ATRT-6AB0\nATRT-6AB6"
+        },
+        {
+          "name": "Highest gear with manual transmission is 5th",
+          "code": "AYRT-6AB0\nAYRT-6AB6"
+        },
+        {
+          "name": "No Tire Wear from bumping cars or other rough driving",
+          "code": "ABBA-6ACC"
+        },
+        {
+          "name": "No Tire Wear from bumping some cars & some rough driving",
+          "code": "ABBT-6AD0"
+        },
+        {
+          "name": "No warning to pit when tires are worn",
+          "code": "AT5A-6A4J"
+        },
+        {
+          "name": "Pit crew time is 0",
+          "code": "AA9T-6A8A"
+        },
+        {
+          "name": "Pit crew time is 1/2x normal",
+          "code": "JA9T-7TZ4"
+        },
+        {
+          "name": "Pit crew time is 1/4x normal",
+          "code": "JA9T-7AZ4"
+        },
+        {
+          "name": "Pit crew time is 2x normal",
+          "code": "JA9T-7EZ4"
+        },
+        {
+          "name": "Take corners at full speed! [only lasts 3 - 4 laps.]",
+          "code": "CVKT-7JG4\nCT9T-6ECA"
+        },
+        {
+          "name": "Tires don't wear out from hitting other trees, signs, etc.",
+          "code": "ABBA-6AF8"
+        },
+        {
+          "name": "Tires don't wear out from hitting some trees, signs, etc.",
+          "code": "ABAT-6ADR"
+        },
+        {
+          "name": "Tires don't wear out from normal driving",
+          "code": "AJ5A-6A2N"
+        },
+        {
+          "name": "Tires last 1/2x long as normal",
+          "code": "ABKT-6JG4\nAA9T-6JCA"
+        },
+        {
+          "name": "Tires last 1/4x long as normal",
+          "code": "ABKT-6EG4\nAA9T-6ECA"
+        },
+        {
+          "name": "Tires last 2x long as normal",
+          "code": "ABKT-7AG4\nAA9T-7ACA"
+        },
+        {
+          "name": "Tires last 3x long as normal",
+          "code": "ABKT-7TG4\nAA9T-7TCA"
+        },
+        {
+          "name": "When you hit an obstacle (bridge, sign, etc), you'll get back on the track faster.",
+          "code": "AJ0T-6A6L"
+        }
+      ]
+    }
+  ]
+}

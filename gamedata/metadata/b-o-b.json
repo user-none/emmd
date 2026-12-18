@@ -1,0 +1,292 @@
+{
+  "title": "B.O.B.",
+  "category": "Games",
+  "developer": "Foley Hi-Tech",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.4285
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50586-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "719201"
+        },
+        {
+          "region": "eu",
+          "number": "E241SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-09"
+        },
+        {
+          "region": "eu",
+          "date": "1993-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "eaa2acb7",
+          "md5": "6dd99077ae4e896155a88363b0649080",
+          "sha1": "84d63c848d68d844dbcf360040a87a0c93d67f74",
+          "sha256": "4a73d4b7a9950a03739611109bb525a0a00d1ebaeb8a35061f26c0f2f42ae7b9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "B.O.B. (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Just When He Thinks It's Safe to Date...\n\nHe totals the car! When the star dust settles B.O.B. finds himself marooned on a hostile, back water planet, light years from home. Worse yet, the planet is inhabited by the gnarliest creatures and killer machines he's ever seen. You've got to help B.O.B. blast his way through the alien goon squads and onward to the rendezvous with his galactic babe!\n\n- Over 45 grueling levels\n- Six tricked out gadgets\n- Six grades of ammo, including fire and lasers\n- More than 40 menacing enemies\n- Bosses galore\n- Lightning fast rocket rides"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-xxxx-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e3e8421e",
+          "md5": "ac007195a983cf2c8057f144e3c58206",
+          "sha1": "eb5e4221b13372f2155ac80e88eb1114a6e2ccc7",
+          "sha256": "4e2280160b3b05054cecef743526d9dc8ac67f558b7fbb1ed8d24dc8b9b3aa2b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "B.O.B. (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106193-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スペースファンキー ビー・オー・ビー"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Space Funky B.O.B."
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20019"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-11-19"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e9310d3b",
+          "md5": "26b5f14afbacb91fec2c461298ad2e86",
+          "sha1": "2d0e4423e28d7175fc27a9c5b1cb86f1d5cedd3e",
+          "sha256": "5be1dff013b09ac1ec425818eb1eb57945e3dd002da28940caf834e9993b3f39",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Space Funky B.O.B. (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "正義のために戦う?そんなの古い、古い。大魔王を倒して世界を救う?そんなのダサイ、ダサイ。ボクはただ、デートに遅刻したくないだけなんだ。\n\n車の事故で惑星におっこちてしまったボブは、ロボットやモンスターたちと戦わなくてはなりません。\n\n惑星の中のエリアは、複雑な迷路になっています。ハシゴを上ったり、下りたり、ロープにつかまったり、エレベーターを利用したり、いろんなことをしながら、どんどん先に進むのです。\n\n通路に落ちているガンを拾い、敵をいっぱいやっつけます。8種類のガンをうまく使い分けるのがコツです。\n\nアイテムたちがボブの戦いを助けてくれます。大ジャンプや空中飛行なども、アイテムを使えば可能になります。\n\nうっひょ~。ゴールに着いたー!!と思っても、ボブの身体は次の迷路へとワープしていきます。彼女に会うためには、もっともっと苦労が必要です。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Fight for justice? That's old, so old. Defeat the great demon lord and save the world? That's lame, so lame. I just don't want to be late for my date.\n\nBob, who crash-landed on a planet in a car accident, has to fight robots and monsters.\n\nThe areas inside the planet are complex mazes. Climbing up and down ladders, hanging on ropes, using elevators and doing all sorts of things, you keep pushing forward.\n\nPick up guns lying in the passages and take out lots of enemies. The trick is to make good use of the 8 kinds of guns.\n\nItems help Bob in his fight. Big jumps, flying through the air and more become possible when you use items.\n\nWoo-hoo! I made it to the goal!! Or so you think, but Bob's body warps on to the next maze. To meet his girlfriend, he will need to work much, much harder."
+        }
+      ]
+    }
+  ]
+}

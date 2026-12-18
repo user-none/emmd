@@ -1,0 +1,297 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-103016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 globe required for opponent to win match (1 player mode only)",
+          "code": "AGGT-AAH2"
+        },
+        {
+          "name": "1 globe required for you to win match (1 player mode only)",
+          "code": "AGGT-AAHY"
+        },
+        {
+          "name": "10 globes required for opponent to win match (1 player mode only)",
+          "code": "BLGT-AAH2"
+        },
+        {
+          "name": "10 globes required for you to win match (1 player mode only)",
+          "code": "BLGT-AAHY"
+        },
+        {
+          "name": "20 globes required for opponent to win match (1 player mode only)",
+          "code": "CWGT-AAH2"
+        },
+        {
+          "name": "20 globes required for you to win match (1 player mode only)",
+          "code": "CWGT-AAHY"
+        },
+        {
+          "name": "3 globes required for opponent to win match (1 player mode only)",
+          "code": "ARGT-AAH2"
+        },
+        {
+          "name": "3 globes required for you to win match (1 player mode only)",
+          "code": "ARGT-AAHY"
+        },
+        {
+          "name": "5 globes required for opponent to win match (1 player mode only)",
+          "code": "A0GT-AAH2"
+        },
+        {
+          "name": "5 globes required for you to win match (1 player mode only)",
+          "code": "A0GT-AAHY"
+        },
+        {
+          "name": "50 globes required for opponent to win match (1 player mode only)",
+          "code": "GLGT-AAH2"
+        },
+        {
+          "name": "50 globes required for you to win match (1 player mode only)",
+          "code": "GLGT-AAHY"
+        },
+        {
+          "name": "All hits are average",
+          "code": "BMJT-DA6N"
+        },
+        {
+          "name": "All hits are lethal",
+          "code": "S5JT-DA6N"
+        },
+        {
+          "name": "All hits are nothing",
+          "code": "ADJT-CEYN"
+        },
+        {
+          "name": "All hits are strong",
+          "code": "CMJT-DA6N"
+        },
+        {
+          "name": "All hits are very strong",
+          "code": "EDJT-DA6N"
+        },
+        {
+          "name": "All hits are very weak",
+          "code": "AHJT-DA6N"
+        },
+        {
+          "name": "All hits are weak",
+          "code": "A1JT-DA6N"
+        },
+        {
+          "name": "Geese Howard (hidden character) is always available in the VS mode",
+          "code": "AKFA-AA3A"
+        },
+        {
+          "name": "Hit Anywhere P1",
+          "code": "ALJT-AA8J\nALKT-AA3J"
+        },
+        {
+          "name": "Hit Anywhere P2",
+          "code": "ALKA-AA3C\nALKA-AA56"
+        },
+        {
+          "name": "Infinite credits",
+          "code": "AXBA-AA3C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9TKT-BCGW\nMAKT-AAGY\nC2KT-BV00"
+        },
+        {
+          "name": "Infinite time to fight",
+          "code": "ACVA-AAAA"
+        },
+        {
+          "name": "Initial Health For Opponent At 1%",
+          "code": "AGAT-AAB2\nAGAT-AACJ"
+        },
+        {
+          "name": "Initial Health For Opponent At 144% (Maximum)",
+          "code": "S8AT-AAB2\nS8AT-AACJ"
+        },
+        {
+          "name": "Initial Health For Opponent At 20%",
+          "code": "CLAT-AAB2\nCLAT-AACJ"
+        },
+        {
+          "name": "Initial Health For Opponent At 40%",
+          "code": "ERAT-AAB2\nERAT-AACJ"
+        },
+        {
+          "name": "Initial Health For Opponent At 60%",
+          "code": "G0AT-AAB2\nG0AT-AACJ"
+        },
+        {
+          "name": "Initial Health For Opponent At 80%",
+          "code": "J4AT-AAB2\nJ4AT-AACJ"
+        },
+        {
+          "name": "Initial Health For You At 1%",
+          "code": "AGAT-AABT\nAGAT-AACA"
+        },
+        {
+          "name": "Initial Health For You At 144% (Maximum)",
+          "code": "S8AT-AABT\nS8AT-AACA"
+        },
+        {
+          "name": "Initial Health For You At 20%",
+          "code": "CLAT-AABT\nCLAT-AACA"
+        },
+        {
+          "name": "Initial Health For You At 40%",
+          "code": "ERAT-AABT\nERAT-AACA"
+        },
+        {
+          "name": "Initial Health For You At 60%",
+          "code": "G0AT-AABT\nG0AT-AACA"
+        },
+        {
+          "name": "Initial Health For You At 80%",
+          "code": "J4AT-AABT\nJ4AT-AACA"
+        },
+        {
+          "name": "Invincibility P1",
+          "code": "ACKA-AA3C\nACKA-AA56"
+        },
+        {
+          "name": "Invincibility P2",
+          "code": "ACJT-AA8J\nACKT-AA3J"
+        },
+        {
+          "name": "With Duck King",
+          "code": "CBSA-AADW"
+        },
+        {
+          "name": "With Duck King",
+          "code": "CBST-AAFN"
+        },
+        {
+          "name": "With Duck King",
+          "code": "CBST-AAHC"
+        },
+        {
+          "name": "With Duck King",
+          "code": "CBTA-AACE"
+        },
+        {
+          "name": "With Duck King",
+          "code": "CBTA-AAD4"
+        },
+        {
+          "name": "With Geese Howard",
+          "code": "EBSA-AADW"
+        },
+        {
+          "name": "With Geese Howard",
+          "code": "EBST-AAFN"
+        },
+        {
+          "name": "With Geese Howard",
+          "code": "EBST-AAHC"
+        },
+        {
+          "name": "With Geese Howard",
+          "code": "EBTA-AACE"
+        },
+        {
+          "name": "With Geese Howard",
+          "code": "EBTA-AAD4"
+        },
+        {
+          "name": "With Micheal Max",
+          "code": "CVSA-AADW"
+        },
+        {
+          "name": "With Micheal Max",
+          "code": "CVST-AAFN"
+        },
+        {
+          "name": "With Micheal Max",
+          "code": "CVST-AAHC"
+        },
+        {
+          "name": "With Micheal Max",
+          "code": "CVTA-AACE"
+        },
+        {
+          "name": "With Micheal Max",
+          "code": "CVTA-AAD4"
+        },
+        {
+          "name": "With Raiden",
+          "code": "DVSA-AADW"
+        },
+        {
+          "name": "With Raiden",
+          "code": "DVST-AAFN"
+        },
+        {
+          "name": "With Raiden",
+          "code": "DVST-AAHC"
+        },
+        {
+          "name": "With Raiden",
+          "code": "DVTA-AACE"
+        },
+        {
+          "name": "With Raiden",
+          "code": "DVTA-AAD4"
+        },
+        {
+          "name": "With Richard Meyer",
+          "code": "DBSA-AADW"
+        },
+        {
+          "name": "With Richard Meyer",
+          "code": "DBST-AAFN"
+        },
+        {
+          "name": "With Richard Meyer",
+          "code": "DBST-AAHC"
+        },
+        {
+          "name": "With Richard Meyer",
+          "code": "DBTA-AACE"
+        },
+        {
+          "name": "With Richard Meyer",
+          "code": "DBTA-AAD4"
+        },
+        {
+          "name": "With Tu Fu Rue",
+          "code": "BVSA-AADW"
+        },
+        {
+          "name": "With Tu Fu Rue",
+          "code": "BVST-AAFN"
+        },
+        {
+          "name": "With Tu Fu Rue",
+          "code": "BVST-AAHC"
+        },
+        {
+          "name": "With Tu Fu Rue",
+          "code": "BVTA-AACE"
+        },
+        {
+          "name": "With Tu Fu Rue",
+          "code": "BVTA-AAD4"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time",
+          "code": "FF00BF:0060"
+        },
+        {
+          "name": "P1 Infinite Health",
+          "code": "FFD816:0058"
+        }
+      ]
+    }
+  ]
+}

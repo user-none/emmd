@@ -1,0 +1,222 @@
+{
+  "title": "Zero Wing",
+  "category": "Games",
+  "developer": "Toaplan",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5382
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1138-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1138-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "89b744a3",
+          "md5": "5f4f2fb8c7b8c50efbc6eed57ce3dae3",
+          "sha1": "98335b97c5e21f7f8c5436427621836660b91075",
+          "sha256": "fe37576adb73aa1825ee47687146e3d1a903cf2ae3dd1933e67bc4fd71ddd5a4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zero Wing (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Cats, the leader of a band of swashbuckling space pirates, is terrorizing the galaxy. You must pilot the only remaining Milky Way attack craft into combat and stop Cats and his buccaneers!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-40023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ゼロウイング"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-40023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Toaplan"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-05-31"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7e203d2b",
+          "md5": "9647d8ec9183f3ec9f944d5ea49a99a9",
+          "sha1": "fad499e21ac55a3b8513110dc1f6e3f6cdeca8dd",
+          "sha256": "a79f8cabe09bab50332612c0ccc5a5c2a13f10477a3609d306cc5d0e3db90883",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zero Wing (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "捕まえろ!投げろ!破壊しろ! ――新・宇宙戦闘伝説!\n\n西暦2101年。銀河系宇宙連邦政府は銀河系防衛のため、8個所に防衛基地を建設するプロジェクトをすすめていた。だがその裏では、連邦政府と宇宙海賊「キャッツ」が手を組み、アンドロメダ略奪を企てる…という陰謀がうごめいていたのだ。\n\nところが、2年後。完成した基地に向かう宇宙空母が、爆破された。「キャッツ」が連邦政府を裏切ったのだ!!…。\n\nだが、その時、空母から1機の戦闘機が、炎に包まれながら発進した!超次元宇宙戦闘機「ZIG-01」!…今、壮絶な戦いが始まろうとしている!そしてその運命は、きみの手にかかっているのだっ!!戦え、『ZERO-WING』!銀河系の平和の為に。戦いは、もう始まっている。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Catch! Throw! Destroy! - A New Space Battle Legend!\n\nThe year 2101 AD. For the defense of the galaxy, the Galactic Space Federation Government was pushing forward a project to build defense bases in 8 locations. But behind the scenes, a conspiracy was stirring: the Federation Government had joined hands with the space pirates \"CATS\" in a plot to plunder Andromeda...\n\nHowever, two years later, a space carrier headed for the completed bases was blown up. \"CATS\" had betrayed the Federation Government!!...\n\nBut at that moment, a single fighter launched from the carrier, wrapped in flames! The hyper-dimensional space fighter \"ZIG-01\"! ...Now, a fierce battle is about to begin! And its fate rests in your hands!! Fight, \"Zero Wing\"! For the peace of the galaxy. The battle has already begun."
+        }
+      ]
+    },
+    {
+      "label": "Retro-Bit",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-40023-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "barcodes": [
+        "8 49172 01296 7"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d525babb",
+          "md5": "1e88ddbafd310eda65c506d0175f34d6",
+          "sha1": "49336f51e047e58aeb079845760732d09e06047c",
+          "sha256": "a9cb3f72744ef6109d19e64c6c18815ca2d2b2211728053bc239f2be80cceb1f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zero Wing (World) (Retro-Bit)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,207 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "G-005545-00"
+      ],
+      "code": "AJBT-AA7N"
+    },
+    {
+      "ids": [
+        "MK-01187-00"
+      ],
+      "code": "AJBT-AA7N"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "G-005545-00"
+      ],
+      "crc32": [
+        "237076a4"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Magic",
+          "code": "AMSA-AA3J"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1WA-A60L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1WA-A6WT"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-01187-00"
+      ],
+      "crc32": [
+        "beb715dc"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kills Most Enemies",
+          "code": "AESA-DA5E"
+        },
+        {
+          "name": "Almost Invincible Except Fire From Pillars",
+          "code": "JMWA-AR68"
+        },
+        {
+          "name": "Any Heal method",
+          "code": "G6TA-CAF4"
+        },
+        {
+          "name": "Debug Load",
+          "code": "TBSA-FWLN"
+        },
+        {
+          "name": "Eat Food Anytime",
+          "code": "RETA-C6Z0"
+        },
+        {
+          "name": "Enable Debug Menu",
+          "code": "A34A-EN9W\nA34T-EN6N"
+        },
+        {
+          "name": "Expand Mode Menu",
+          "code": "A3XA-EADW"
+        },
+        {
+          "name": "Infinite Boots effect and costume effect",
+          "code": "F1ST-ATCW"
+        },
+        {
+          "name": "Infinite Cubes",
+          "code": "AKZA-EA8Y"
+        },
+        {
+          "name": "Infinite Gold",
+          "code": "AL4A-CA84"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AMWT-AA2J\nR1WT-A6TT"
+        },
+        {
+          "name": "Infinite Magic",
+          "code": "R1RT-A61L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1WA-A61L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1WA-A6ZA"
+        },
+        {
+          "name": "Invincible To Fire From Pillars",
+          "code": "GJ1A-CA2C"
+        },
+        {
+          "name": "Items In Shops Are Free, Even If You Don't Have Enough Gold",
+          "code": "AL4T-CA4A"
+        },
+        {
+          "name": "Jump Higher",
+          "code": "A1RA-AABJ"
+        },
+        {
+          "name": "Jump much higher",
+          "code": "A5RA-AABJ"
+        },
+        {
+          "name": "Long Sword (Starting Weapon) Does 5x As Much Damage",
+          "code": "DKTT-BT8T"
+        },
+        {
+          "name": "Long Sword (Starting Weapon) Does Twice As Much Damage",
+          "code": "DKTT-BART"
+        },
+        {
+          "name": "Mega Jump",
+          "code": "AA4T-ATHR"
+        },
+        {
+          "name": "Start A New Game With Green And Odd Potions",
+          "code": "BA0A-EREA"
+        },
+        {
+          "name": "Start A New Game With Twice As Much Life/Health",
+          "code": "3A0A-EADA"
+        },
+        {
+          "name": "Start With All The Equipment",
+          "code": "96ZT-F99A\n96ZT-F99C"
+        },
+        {
+          "name": "Start with Costume and Crest",
+          "code": "G60A-FLJ4"
+        },
+        {
+          "name": "Take No Damage From Floor Spikes Or Flames Shooting Out Of Pillars.",
+          "code": "AAVT-CAFW"
+        },
+        {
+          "name": "Take No Damage From Most Enemies",
+          "code": "AJDA-CA7N"
+        },
+        {
+          "name": "The Bartender Sells Cubes Instead Of Wine",
+          "code": "EHHA-CAS0"
+        },
+        {
+          "name": "Walk Though Locked Doors And Barriers",
+          "code": "BKJA-AA3J"
+        },
+        {
+          "name": "Walk Through Doors, Enemies And Some Objects",
+          "code": "BKHT-AA94"
+        },
+        {
+          "name": "Walk Through Walls",
+          "code": "AKFA-AA98\nBBAA-AA2J"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "All Armour",
+          "code": "FFF135:00FF"
+        },
+        {
+          "name": "Infinite Fire",
+          "code": "FFF131:0063"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFD059:00C8"
+        },
+        {
+          "name": "Infinite Water",
+          "code": "FFF133:0063"
+        },
+        {
+          "name": "Jump in mid-air",
+          "code": "FFD029:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-01187-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Gold",
+          "code": "FFF028:FFFF"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "title": "Zoom!",
+  "category": "Games",
+  "developer": "Sigma Pro-Tech",
+  "genres": [
+    "Action",
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.0537
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 45
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 47
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 45
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4023-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ズーム"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1004"
+        },
+        {
+          "region": "jp",
+          "number": "G-4023"
+        },
+        {
+          "region": "eu",
+          "number": "1004"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-01"
+        },
+        {
+          "region": "jp",
+          "date": "1990-01-13"
+        },
+        {
+          "region": "eu",
+          "date": "1990-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "724d6965",
+          "md5": "dcb24422572d9acf8dc158aa734ebb79",
+          "sha1": "05efc300b3f68496200cb73a2a462a97f930a011",
+          "sha256": "3199b6fc274835c9e0559852a99c8ed75dfc5d01abd4c4d82bf8eb0688df6cf1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zoom! (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "ja",
+          "text": "急げ！スマート。地球を救え！魔界陣を消滅させろ。"
+        },
+        {
+          "region": "us",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Hurry, Smart. Save the Earth! Wipe out the demon grids."
+        }
+      ]
+    }
+  ]
+}

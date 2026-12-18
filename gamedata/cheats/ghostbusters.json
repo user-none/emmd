@@ -1,0 +1,223 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "00004030-01"
+      ],
+      "game_genie": [
+        {
+          "name": "$10 ghosts worth $1,000",
+          "code": "ACTT-BAH6"
+        },
+        {
+          "name": "$10 ghosts worth $100",
+          "code": "ACTT-ACH6"
+        },
+        {
+          "name": "$10 ghosts worth $3,000",
+          "code": "ACTT-BAS6"
+        },
+        {
+          "name": "$20 ghosts worth $2,000",
+          "code": "ACTT-AAS8"
+        },
+        {
+          "name": "$20 ghosts worth $200",
+          "code": "ACTT-AEH8"
+        },
+        {
+          "name": "$20 ghosts worth $5,000",
+          "code": "ACTT-BA18"
+        },
+        {
+          "name": "$30 ghosts worth $3,000",
+          "code": "ACVA-BAJA"
+        },
+        {
+          "name": "$30 ghosts worth $300",
+          "code": "ACVA-AGAA"
+        },
+        {
+          "name": "$30 ghosts worth $5,000",
+          "code": "ACVA-BATA"
+        },
+        {
+          "name": "$50 ghosts worth $5,000",
+          "code": "ACVA-BATC"
+        },
+        {
+          "name": "$50 ghosts worth $500",
+          "code": "ACVA-ALAC"
+        },
+        {
+          "name": "Gives You Lots of Money For Use In Shops",
+          "code": "BBGT-CA3T"
+        },
+        {
+          "name": "Gives Your Player Infinite Lives",
+          "code": "AWEA-AA9C"
+        },
+        {
+          "name": "Infinite bombs",
+          "code": "AV0T-AA4C"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AVST-CA4W"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AWST-AA54"
+        },
+        {
+          "name": "Infinite Energy Shield Barrier",
+          "code": "ATRA-AA4A"
+        },
+        {
+          "name": "Infinite Energy Shield Special Suit",
+          "code": "A2PT-AA4A"
+        },
+        {
+          "name": "Infinite Energy Weapon 3 - Way Shot",
+          "code": "A2NA-AA20"
+        },
+        {
+          "name": "Infinite Energy Weapon Bubble Projectile",
+          "code": "A2LT-AA5L"
+        },
+        {
+          "name": "Infinite Energy Weapon Explosives",
+          "code": "ATKT-AA7Y"
+        },
+        {
+          "name": "Infinite Energy Weapon Phaser Shell",
+          "code": "A2PA-AA26"
+        },
+        {
+          "name": "Infinite Item Infrared Scope",
+          "code": "AT2A-CA9Y"
+        },
+        {
+          "name": "Infinite Item Peking Duck",
+          "code": "AT2A-CA60"
+        },
+        {
+          "name": "Infinite Life",
+          "code": "AWST-AA54\nAV8A-AA2L"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "D8EA-AAHE"
+        },
+        {
+          "name": "Infinite Money",
+          "code": "GAXA-D2LA"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AF0A-AADY"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0SA-A61C\nRZ7T-A6Z2"
+        },
+        {
+          "name": "Invincibility (Walk Thru Enemies, Enemy Fire, etc). See notes",
+          "code": "ACSA-AA82"
+        },
+        {
+          "name": "Jump Higher",
+          "code": "E31A-AABN"
+        },
+        {
+          "name": "Jump Much Higher",
+          "code": "C31A-AABN"
+        },
+        {
+          "name": "Protection from most damage",
+          "code": "BWST-AA54"
+        },
+        {
+          "name": "Start A New Game With All Weapons And Shields. See notes",
+          "code": "S6CT-AABY"
+        },
+        {
+          "name": "Start with 0 bombs",
+          "code": "AACT-AABN"
+        },
+        {
+          "name": "Start with 10 rounds",
+          "code": "BECT-AAAG"
+        },
+        {
+          "name": "Start with 12 energy bar ticks",
+          "code": "96CT-A2A0"
+        },
+        {
+          "name": "Start with 12 life bar ticks",
+          "code": "96CT-A2AR"
+        },
+        {
+          "name": "Start with 18 bombs",
+          "code": "CJCT-AABN"
+        },
+        {
+          "name": "Start with 24 life bar ticks instead of 16",
+          "code": "96CT-BTAR"
+        },
+        {
+          "name": "Start with 26 energy bar ticks",
+          "code": "96CT-BYA0"
+        },
+        {
+          "name": "Start with 37 bombs",
+          "code": "EYCT-AABN"
+        },
+        {
+          "name": "Start with 4 life bar ticks",
+          "code": "96CT-AJAR"
+        },
+        {
+          "name": "Start with 5 rounds",
+          "code": "ATCT-AAAG"
+        },
+        {
+          "name": "Start with 6 rounds",
+          "code": "AYCT-AAAG"
+        },
+        {
+          "name": "Start with 7 rounds",
+          "code": "A2CT-AAAG"
+        },
+        {
+          "name": "Start with 8 life bar ticks",
+          "code": "96CT-ATAR"
+        },
+        {
+          "name": "Start with 8 rounds",
+          "code": "A6CT-AAAG"
+        },
+        {
+          "name": "Start with 9 rounds",
+          "code": "BACT-AAAG"
+        },
+        {
+          "name": "Start with 99 bombs",
+          "code": "NNCT-AABN"
+        },
+        {
+          "name": "Start with only 4 energy bar ticks",
+          "code": "96CT-AJA0"
+        },
+        {
+          "name": "Walk thru walls. See notes.",
+          "code": "REWA-A6V8\nRYWA-A6XL"
+        },
+        {
+          "name": "Won All Levels Without Play Them",
+          "code": "A37A-AN90"
+        }
+      ]
+    }
+  ]
+}

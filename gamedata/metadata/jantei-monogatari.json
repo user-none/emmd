@@ -1,0 +1,89 @@
+{
+  "title": "Jantei Monogatari",
+  "category": "Games",
+  "developer": "Atlus",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.8103
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49033-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "雀偵物語"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-49033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Renovation Game"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-03-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "8a1b19ad",
+          "md5": "576deb909f11bcc8703a91dd049f5960",
+          "sha1": "8e109961a89e1366c83808fb0bb33333f88a82b7",
+          "sha256": "0f0287518f7b8921743d8bd788d1f62e9f0a280deaecd2c4462e16ca4b3c4288",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jantei Monogatari (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "驚異のアニメ処理で実現！超リアルタイプ麻雀ゲーム\n\n男子禁制の女子校・聖白河学園に起こった、理事長の娘・本条優の失踪事件。事件捜査の依頼を受けた私立探偵は、１枚の写真を手に、学園の女の子たちに聞き込みを始めた…。\n\n次々と登場する女の子と麻雀して捜査を進める、アドベンチャー型麻雀ゲーム「雀偵物語」。女の子たちはすべて膨大なアニメパターンを持っており、今までの麻雀ゲームでは体験できなかったリアリティを実現。麻雀そのものも、レベル制や技の設定によって充実した内容だ。これはもう究極の「シネマチック麻雀ゲーム」なのだ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Realized with Amazing Animation Processing! A Super-Real Type Mahjong Game\n\nAt Seishirakawa Academy, a girls' school where boys are forbidden, Yu Honjo, the daughter of the board chairman, has gone missing. The private detective who has been asked to investigate the case begins questioning the girls of the academy with a single photograph in hand...\n\nJantei Monogatari is an adventure-style mahjong game in which you advance your investigation by playing mahjong with the girls who appear one after another. Every girl has an enormous number of animation patterns, achieving a realism never before experienced in a mahjong game. The mahjong itself is full of content too, with a level system and special techniques. This is the ultimate \"cinematic mahjong game\"!"
+        }
+      ]
+    }
+  ]
+}

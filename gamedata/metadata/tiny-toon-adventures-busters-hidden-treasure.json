@@ -1,0 +1,232 @@
+{
+  "title": "Tiny Toon Adventures: Buster's Hidden Treasure",
+  "category": "Games",
+  "developer": "Konami",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        },
+        {
+          "score": 95
+        },
+        {
+          "score": 92
+        },
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-95036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a26d3ae0",
+          "md5": "4831cb1b067887a086467ec51653af48",
+          "sha1": "d8d159c7c5a365242f989cc3aad2352fb27e3af3",
+          "sha256": "de4aae332898cad6977e2965bcff43285d4c03553a50b0ecb7c5ad7e1072280b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tiny Toon Adventures - Buster's Hidden Treasure (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Make A Fortune Playing A Cartoon!\n\nHit it big when you join Buster Bunny on a 33 stage hunt for treasure. So loaded with hare raising animation, it's like playing in a wacked out Tiny Toon cartoon! Do you dare to set paw on this mysterious island?\n\nTrip through seven tangly territories that include an overly enchanted forest, caverns of bubbling lava-lava, secret underground seas, plains that are just plain crazy, a freaky factory, a mega mountain and a spooky shipwreck rumored to be dripping in 14 carrot gold! Save Babs Bunny and the rest of your pals along the way and you'll really see some kooky island hopping. With Gogo Dodo as your guide, you can be sure this adventure is packed with tricks, traps and hidden bonus areas.\n\nBut be very sure to watch out for the fortune-hungry folks who will try to throw you off the trail - Elmyra, Plucky Duck, Hamton, Dizzy Devil, Calamity Coyote, Montana Max and his Robot. (Whew!) No one said fame and fortune was easy!\n\nFor one Treasure Buster."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95036-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-95036-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "d10fba51",
+          "md5": "f34b286c0abd5eaab6a2e98a1c4c5176",
+          "sha1": "9e63b150cc2ec0ef141e68ffda862aa8db604441",
+          "sha256": "6c6609860b95bbdbb90febd86b024731d8161a63ad1bb819d1a1a483aebfb6a9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tiny Toon Adventures - Buster's Hidden Treasure (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95036-00",
+      "regions": [
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "kr",
+          "language": "ko-Latn",
+          "title": "Tiny Toon Adventures"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "kr",
+          "number": "GM8092JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "kr",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4ca3a8fb",
+          "md5": "c1e16666cac05be073583ce0c4869dc9",
+          "sha1": "365d190088d78813f65610ff2b5b50c0e4060e24",
+          "sha256": "17f6996b768ab8187fe5d24aa02cf2f3ff2c99079e6d6e1c55fe922fdbdfc0cf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tiny Toon Adventures (Korea) (En)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "title": "688 Attack Sub",
+  "category": "Games",
+  "developer": "MicroProse",
+  "genres": [
+    "Shooter",
+    "Vehicle Simulation"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1401-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1401"
+        },
+        {
+          "region": "eu",
+          "number": "1401"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-07"
+        },
+        {
+          "region": "eu",
+          "date": "1991-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f2c58bf7",
+          "md5": "7a43a9b9a1fd951ada76d0baf2f8ff26",
+          "sha1": "6795b9fc9a21167d94a0b4c9c38d4e11214e1ea7",
+          "sha256": "21808f8bb13ed832d5b9318a1bca6b09f5b83532ec78a4a0320161411f7fab72",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "688 Attack Sub (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Take command of the Los Angeles, a powerful 688 SSN nuclear attack sub. Your top-secret mission: destroy a Soviet Typhoon-class missile sub. At periscope depth you scan a peaceful surface sea of merchant ships. You order a dive to 150 feet, activate the HUD (heads-up display) and search the 3-D contour map for the boomer.\n\nSonar reports two submerged contacts at bearing 350°. You load wire-guided torpedoes and hide under an ocean thermal layer... waiting. Navigation orders a waypoint maneuver to intercept the contacts. You creep through the water to avoid making noise.\n\nSuddenly an active sonar ping vibrates through the hull. You, too, are being hunted! Your towed-array listening devices and audio analysis ID the target - a Soviet Alfa-class attack sub at 9.8 miles. You lock-on and launch a Mark 48 torpedo, then order a hard turn to keep him out of your baffles.\n\nYou wait. It'll take minutes for sonar to confirm the kill. You sweat out the time, hoping you and your crew make it through this deadly mission alive... and that your Mark 48 sends the enemy to crush depth - and a watery grave."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,149 @@
+{
+  "title": "F-117 Night Storm",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Flight Simulator",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 51
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50716-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "720801"
+        },
+        {
+          "region": "eu",
+          "number": "E263SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12"
+        },
+        {
+          "region": "eu",
+          "date": "1994-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "1bf67a07",
+          "md5": "36074c70a52f1dd2569ad309c6f7bc5b",
+          "sha1": "906c7ac3ea3c460e9093d5082c68e35f1bb1bb0e",
+          "sha256": "c7cbbbdcc69a9f631cc5d142e6ae781eaf9ac6e61610527092185b9d36e19eaf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "F-117 Night Storm (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Strike Without Warning\n\nTear through the world's toughest air defenses totally invisible. Roll in and unload laser guided bombs on target. Watch as enemy targets vaporize in the fire of your weapons. Rule the skies in your F-117 Stealth Fighter.\n\n- 2 modes of play: Arcade - instant action. Campaign - full career.\n- 16 megs of explosive combat action filled with digitized speech and bit mapped explosions.\n- Infra-red displays and laser targeting - gives you astonishing weapons accuracy.\n- 9 real world battle areas - filled with authentic missions and targets."
+        }
+      ]
+    }
+  ]
+}

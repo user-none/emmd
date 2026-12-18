@@ -1,0 +1,109 @@
+{
+  "title": "Dragon's Eye Plus: Shanghai III",
+  "category": "Games",
+  "developer": "Home Data",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.3333
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-67023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ドラゴンズアイ プラス 上海III"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-67023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Home Data"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-11-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "81f0c3cf",
+          "md5": "3e92d413ca258268cc138e545cea52b1",
+          "sha1": "b5a2a3b0b65058614d24853c525505b709f00851",
+          "sha256": "52ff6ab1b826f801f25a24b7de9f17785f4deca2c12019a94f16b52806dea9ef",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dragon's Eye Plus - Shanghai III (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "不朽の名作が今、ドラゴンとなり甦る！！\n\n- 不朽の名作パズルゲーム「上海」が「ドラゴンズアイ」という新しいモードを加えて、メガドライブに新登場！\n- 今回加わった「ドラゴンズアイ」は、２手に分かれて、一方はドラゴンを育てる事を目的とし、もう一方はそのドラゴンを倒す事を目的とした、対戦パズルゲームです。\n- 当然「上海」も牌の種類や配列、更にクリアー時のデモも豊富に用意し、従来の「上海」をパワーアップしています。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "An immortal masterpiece now revives as a dragon!!\n\n- The immortal masterpiece puzzle game \"Shanghai\" arrives on the Mega Drive with a new mode added, \"Dragon's Eye\"!\n- The newly added \"Dragon's Eye\" is a versus puzzle game played in two roles: one side aims to raise the dragon, and the other aims to defeat that dragon.\n- Of course \"Shanghai\" also comes with a wealth of tile types and layouts, plus demos on clearing, powering up the classic \"Shanghai\"."
+        }
+      ]
+    }
+  ]
+}

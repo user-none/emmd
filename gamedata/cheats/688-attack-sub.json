@@ -1,0 +1,205 @@
+{
+  "master_codes": [
+    {
+      "code": "EJCT-AA24"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "16 missiles (Cat Walk mission)",
+          "code": "A2LT-DAF4"
+        },
+        {
+          "name": "16 missiles (Escape mission)",
+          "code": "A2LT-DAFR"
+        },
+        {
+          "name": "16 missiles (Goulash mission)",
+          "code": "A2LT-DAFY"
+        },
+        {
+          "name": "16 missiles (Hit and Run mission)",
+          "code": "CALT-CAGL"
+        },
+        {
+          "name": "16 missiles (Homecoming mission)",
+          "code": "A2LT-DAGG"
+        },
+        {
+          "name": "16 missiles (Mumar Cadaver mission)",
+          "code": "A2LT-DAFJ"
+        },
+        {
+          "name": "16 missiles (Shake 'Em mission)",
+          "code": "A2LT-DAFC"
+        },
+        {
+          "name": "16 missiles (Surprise Party mission)",
+          "code": "A2LT-DAGA"
+        },
+        {
+          "name": "16 missiles (Torpex '89 mission)",
+          "code": "A2LT-DAE6\nA2LT-DAGW"
+        },
+        {
+          "name": "32 torpedoes (Cat Walk mission)",
+          "code": "AALT-CAP0\nEALT-CAHG"
+        },
+        {
+          "name": "32 torpedoes (Escape mission)",
+          "code": "AALT-CAPL\nEALT-CAHA"
+        },
+        {
+          "name": "32 torpedoes (Goulash mission)",
+          "code": "AALT-CAPT"
+        },
+        {
+          "name": "32 torpedoes (Hit and Run mission)",
+          "code": "AALT-CARJ"
+        },
+        {
+          "name": "32 torpedoes (Homecoming mission)",
+          "code": "AALT-CARC\nEALT-CAHW"
+        },
+        {
+          "name": "32 torpedoes (Mumar Cadaver mission)",
+          "code": "AALT-CAPE"
+        },
+        {
+          "name": "32 torpedoes (Shake 'Em mission)",
+          "code": "AALT-CAN8\nEALT-CAGY"
+        },
+        {
+          "name": "32 torpedoes (Sub Ops mission)",
+          "code": "EALT-CAG4"
+        },
+        {
+          "name": "32 torpedoes (Surprise Party mission)",
+          "code": "AALT-CAP6\nEALT-CAHN"
+        },
+        {
+          "name": "32 torpedoes (Torpex '89 mission)",
+          "code": "AALT-CAN2\nAALT-CARR"
+        },
+        {
+          "name": "6 torpedoes (Cat Walk mission)",
+          "code": "AALT-CNF0\nA2LT-CAHG"
+        },
+        {
+          "name": "6 torpedoes (Escape mission)",
+          "code": "AALT-CNFL\nA2LT-CAHA"
+        },
+        {
+          "name": "6 torpedoes (Goulash mission)",
+          "code": "AALT-CNFT"
+        },
+        {
+          "name": "6 torpedoes (Hit and Run mission)",
+          "code": "AALT-CNGJ"
+        },
+        {
+          "name": "6 torpedoes (Homecoming mission)",
+          "code": "AALT-CNGC\nA2LT-CAHW"
+        },
+        {
+          "name": "6 torpedoes (Mumar Cadaver mission)",
+          "code": "AALT-CNFE"
+        },
+        {
+          "name": "6 torpedoes (Shake 'Em mission)",
+          "code": "AALT-CNE8\nA2LT-CAGY"
+        },
+        {
+          "name": "6 torpedoes (Sub Ops mission)",
+          "code": "A2LT-CAG4"
+        },
+        {
+          "name": "6 torpedoes (Surprise Party mission)",
+          "code": "AALT-CNF6\nA2LT-CAHN"
+        },
+        {
+          "name": "6 torpedoes (Torpex '89 mission)",
+          "code": "AALT-CNE2\nAALT-CNGR"
+        },
+        {
+          "name": "All subs carry 0 torpedoes",
+          "code": "AALT-CAE2\nAALT-CAE6\nREHT-A6ZY"
+        },
+        {
+          "name": "All subs carry 10 torpedoes, 0 missiles and 0 noisemakers",
+          "code": "BJLT-CYE2\nAALT-CAE6\nREHT-A6ZY"
+        },
+        {
+          "name": "All subs carry 10 torpedoes, 10 missiles and 10 noisemakers",
+          "code": "BJLT-CYE2\nBJLT-CYE6\nREHT-A6ZY"
+        },
+        {
+          "name": "All subs carry 15 torpedoes, 15 missiles and 15 noisemakers",
+          "code": "B6LT-C8E2\nB6LT-C8E6\nREHT-A6ZY"
+        },
+        {
+          "name": "All subs carry 25 torpedoes, 25 missiles and 25 noisemakers",
+          "code": "DELT-DWE2\nDELT-DWE6\nREHT-A6ZY"
+        },
+        {
+          "name": "All subs carry 5 torpedoes",
+          "code": "AYLT-CLE2\nAALT-CAE6\nREHT-A6ZY"
+        },
+        {
+          "name": "All Subs Carry 5 Torpedoes, 5 Missiles And 5 Noisemakers",
+          "code": "AYLT-CLE2\nAYLT-CLE6"
+        },
+        {
+          "name": "All subs carry 5 torpedoes, 5 missiles and 5 noisemakers",
+          "code": "AYLT-CLE2\nAYLT-CLE6\nREHT-A6ZY"
+        },
+        {
+          "name": "Emergency Surface manuever can be performed 2x instead of only 1x",
+          "code": "AJHA-BT8L\nHF9T-AJGL\nAF9T-AAGN\n2THT-BGA4"
+        },
+        {
+          "name": "Emergency Surface manuever can be performed 4x",
+          "code": "ATHA-BT8L\nHF9T-AJGL\nAF9T-AAGN\n2THT-BGA4"
+        },
+        {
+          "name": "Emergency Surface manuever can be performed 8x",
+          "code": "BAHA-BT8L\nHF9T-AJGL\nAF9T-AAGN\n2THT-BGA4"
+        },
+        {
+          "name": "Emergency Surface manuever can be performed infinite times",
+          "code": "A39T-AA8L"
+        },
+        {
+          "name": "Emergency Surface Manuever Cannot Be Performed At All",
+          "code": "HEHT-AET4"
+        },
+        {
+          "name": "Enemies can't see you or detect you when you surface, as long as your periscope is down.",
+          "code": "AMMA-AA3Y"
+        },
+        {
+          "name": "Infinite missiles, torpedoes, and noisemakers",
+          "code": "ALGA-AA94"
+        },
+        {
+          "name": "No cavitation",
+          "code": "NWBT-AA62"
+        },
+        {
+          "name": "Towed Array Already Cut (Unavailable) At Start Of Mission",
+          "code": "9THT-BGKA\nAAHT-B73C\nSAHT-A6VG"
+        },
+        {
+          "name": "Towed Array May Be Redeployed After It Has Been Cut",
+          "code": "ACAA-AAE8"
+        },
+        {
+          "name": "Unlimited speed. See notes.",
+          "code": "ADJT-AA72"
+        }
+      ]
+    }
+  ]
+}

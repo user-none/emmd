@@ -1,0 +1,18 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Debug menu is always available in the pause menu",
+          "code": "RGCT-A6WT"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Press Left on Main Menu to enable Debug Options in Pause Menu during gameplay",
+          "code": "FF08BB:000B"
+        }
+      ]
+    }
+  ]
+}

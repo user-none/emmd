@@ -1,0 +1,271 @@
+{
+  "title": "Sorcerer's Kingdom",
+  "category": "Games",
+  "developer": "Technical Wave",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        },
+        {
+          "score": 68
+        },
+        {
+          "score": 75
+        },
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5464
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-24076-01",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-24076"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Treco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "bb1fc9ce",
+          "md5": "587c51be6c60b82514e928f951e730b1",
+          "sha1": "87759abb603f1f97c2e136682dc78eea545338ce",
+          "sha256": "f8002ecd74d35613cd2a2a28340cce8ad15696362bbbe5e1c934d022db363f23",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sorcerer's Kingdom (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Dare to Escape!\n\nThe ear-splitting cry of a Griffin wracks your brain and echoes down the long dark corridors of Sorcerer's Kingdom. Only your sense of duty to your King gives you the courage to venture forth. As you defeat foe after foe in this precarious land, you feel your muscles growing stronger and your reflexes getting swifter. Up ahead you finally glimpse the daylight and run for fear of what is closing in behind you. You find yourself at the edge of a towering cliff where your only hope for escape is to don your magical wings and fly...\n\n- Multi-Quest oriented Role-Playing Simulation\n- New Analog growth system - The more your characters use their fighting and magic skills, the more powerful they become.\n- A tactical battle system allows you to maneuver individual characters on the battlefield.\n- 8 Megs of adventure with battery back-up."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-24076-00",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "cbe6c1ea",
+          "md5": "8ab847680c35b89e4f7883cb216efdd6",
+          "sha1": "57322c1714fd4e42e1a10d56bfd795bcbc3380d7",
+          "sha256": "a89357b1c9552d86265ea7118faabccbaf32995eb2cd5ce9408e72f1022544e2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sorcerer's Kingdom (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-25113-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ソーサルキングダム"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Sorcer Kingdom"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-25113"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Masaya"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-02-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "944135ca",
+          "md5": "c5290a39f86cff65ddf10f9913e94d4a",
+          "sha1": "16394aebece9d03f43505eab0827889e1c61857f",
+          "sha256": "63d99751e0a5212f8a82f3e6a7885f0780a286d961db798fc032fb784e8a8b65",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sorcer Kingdom (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "- タクティカルバトルを採用。シミュレーションの要素をプラスした新タイプのロールプレイングゲーム。\n- バックアップメモリー搭載"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "- Features tactical battles. A new type of role-playing game with added simulation elements.\n- Backup memory included"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-25113-00",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Sorcer Kingdom"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1991-11-08",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3dbc3130",
+          "md5": "0b1cc08ca6020c00bafbf623b7c79d23",
+          "sha1": "f969f7def85fb1a994a1041c72028a35978c9659",
+          "sha256": "a1f961b13ddfc5b554ee6ffeed40c7295e9013c9e15abf47c7f6328d02e0415a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sorcer Kingdom (Japan) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

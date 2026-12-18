@@ -1,0 +1,850 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50576-00"
+      ],
+      "code": "R13B-861A",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-50576-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Can choose any co-pilot, even when using password",
+          "code": "ACGA-GAEA\nBCFT-GA2Y"
+        },
+        {
+          "name": "Choose any Copilot",
+          "code": "ACHT-GA60"
+        },
+        {
+          "name": "Converts the Gun (button C) to AIM-92 missiles in the helicopter",
+          "code": "2XDV-VRE2"
+        },
+        {
+          "name": "Converts the Gun (button C) to Iron Bombs in the helicopter",
+          "code": "75DV-VRE2"
+        },
+        {
+          "name": "F-117 Stealth flies much slower (easier to hit targets).",
+          "code": "AKBA-JA4G"
+        },
+        {
+          "name": "Fly through buildings",
+          "code": "AA1T-JA3C"
+        },
+        {
+          "name": "Guns (button C) are 3x stronger.",
+          "code": "B6MV-WACN"
+        },
+        {
+          "name": "Guns (button C) are MUCH stronger. Can kill most enemies with one hit.",
+          "code": "XAMV-WACN"
+        },
+        {
+          "name": "Hydras (button B) are MUCH stronger. Can kill most enemies with one hit.",
+          "code": "XAMV-WADY"
+        },
+        {
+          "name": "Hydras (button B) are twice as strong.",
+          "code": "GJMV-WADY"
+        },
+        {
+          "name": "Infinite ammo",
+          "code": "AKFT-JA9C"
+        },
+        {
+          "name": "Infinite Armor",
+          "code": "AJYT-JA7L\nAJVA-JA3A"
+        },
+        {
+          "name": "Infinite Armor",
+          "code": "RYNT-J6WA"
+        },
+        {
+          "name": "Infinite fuel",
+          "code": "AXDA-GA3N"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "D5DT-GA7A"
+        },
+        {
+          "name": "Infinite Load",
+          "code": "ABMA-JA9T"
+        },
+        {
+          "name": "Maximum armor for helicopter is 1,200",
+          "code": "0DEB-TJA4"
+        },
+        {
+          "name": "Maximum armor for helicopter is 1,500",
+          "code": "5XEB-TLA4"
+        },
+        {
+          "name": "Maximum Armor For Helicopter is 10,239",
+          "code": "99EB-TRJ4"
+        },
+        {
+          "name": "Maximum armor for helicopter is 2,000",
+          "code": "4DEB-TRA4"
+        },
+        {
+          "name": "Maximum armor for helicopter is 200",
+          "code": "3DEB-TAA4"
+        },
+        {
+          "name": "Maximum armor for helicopter is 3,000",
+          "code": "1DEB-T0A4"
+        },
+        {
+          "name": "Maximum armor for helicopter is 400",
+          "code": "WDEB-TCA4"
+        },
+        {
+          "name": "Maximum armor for helicopter is 5,000",
+          "code": "VDEB-VGA4"
+        },
+        {
+          "name": "Maximum armor for helicopter is 600",
+          "code": "MDEB-TEA4"
+        },
+        {
+          "name": "Maximum armor for helicopter is 800",
+          "code": "EDEB-TGA4"
+        },
+        {
+          "name": "Maximum armor for helicopter is 9,999",
+          "code": "B9EB-TRJ4"
+        },
+        {
+          "name": "Maximum armor for hovercraft is 1,000",
+          "code": "7DFB-TGFN"
+        },
+        {
+          "name": "Maximum armor for hovercraft is 2,000",
+          "code": "4DFB-TRFN"
+        },
+        {
+          "name": "Maximum armor for hovercraft is 200",
+          "code": "3DFB-TAFN"
+        },
+        {
+          "name": "Maximum armor for hovercraft is 300",
+          "code": "FXFB-TCFN"
+        },
+        {
+          "name": "Maximum armor for hovercraft is 5,000",
+          "code": "VDFB-VGFN"
+        },
+        {
+          "name": "Maximum armor for hovercraft is 9,999",
+          "code": "B9FB-TRPN"
+        },
+        {
+          "name": "Maximum armor for motorcycle is 1,000",
+          "code": "7DFV-TGC4"
+        },
+        {
+          "name": "Maximum armor for motorcycle is 100",
+          "code": "NXFV-TAC4"
+        },
+        {
+          "name": "Maximum armor for motorcycle is 2,000",
+          "code": "4DFV-TRC4"
+        },
+        {
+          "name": "Maximum armor for motorcycle is 200",
+          "code": "3DFV-TAC4"
+        },
+        {
+          "name": "Maximum armor for motorcycle is 5,000",
+          "code": "VDFV-VGC4"
+        },
+        {
+          "name": "Maximum armor for motorcycle is 750",
+          "code": "75FV-TEC4"
+        },
+        {
+          "name": "Maximum armor for motorcycle is 9,999",
+          "code": "B9FV-TRL4"
+        },
+        {
+          "name": "Maximum armor for stealth is 2,000",
+          "code": "4DGV-TRE6"
+        },
+        {
+          "name": "Maximum armor for stealth is 250",
+          "code": "9MGV-TAE6"
+        },
+        {
+          "name": "Maximum armor for stealth is 3,000",
+          "code": "1DGV-T0E6"
+        },
+        {
+          "name": "Maximum armor for stealth is 5,000",
+          "code": "VDGV-VGE6"
+        },
+        {
+          "name": "Maximum armor for stealth is 500",
+          "code": "8XGV-TCE6"
+        },
+        {
+          "name": "Maximum armor for stealth is 800",
+          "code": "EDGV-TGE6"
+        },
+        {
+          "name": "Maximum armor for stealth is 9,999",
+          "code": "B9GV-TRN6"
+        },
+        {
+          "name": "Maximum fuel is 150",
+          "code": "W4TT-GAG2"
+        },
+        {
+          "name": "Maximum fuel is 25",
+          "code": "DGTT-GAG2"
+        },
+        {
+          "name": "Maximum fuel is 250",
+          "code": "9LTT-GAG2"
+        },
+        {
+          "name": "Maximum fuel is 50",
+          "code": "GLTT-GAG2"
+        },
+        {
+          "name": "Maximum fuel is 500",
+          "code": "8WTT-GCG2"
+        },
+        {
+          "name": "Maximum fuel is 75",
+          "code": "KRTT-GAG2"
+        },
+        {
+          "name": "Maximum fuel is 999",
+          "code": "68TT-GGG2"
+        },
+        {
+          "name": "Maximum guns is 0 for helicopter",
+          "code": "AAMV-WACL"
+        },
+        {
+          "name": "Maximum guns is 0 for hovercraft",
+          "code": "AANB-WABC"
+        },
+        {
+          "name": "Maximum guns is 0 for motorcycle",
+          "code": "AANB-WADY"
+        },
+        {
+          "name": "Maximum guns is 1,500 for helicopter",
+          "code": "5TMV-WLCL"
+        },
+        {
+          "name": "Maximum guns is 1,500 for hovercraft",
+          "code": "5TNB-WLBC"
+        },
+        {
+          "name": "Maximum guns is 1,500 for motorcycle",
+          "code": "5TNB-WLDY"
+        },
+        {
+          "name": "Maximum guns is 2,000 for helicopter",
+          "code": "4AMV-WRCL"
+        },
+        {
+          "name": "Maximum guns is 2,000 for hovercraft",
+          "code": "4ANB-WRBC"
+        },
+        {
+          "name": "Maximum guns is 2,000 for motorcycle",
+          "code": "4ANB-WRDY"
+        },
+        {
+          "name": "Maximum guns is 250 for helicopter",
+          "code": "9JMV-WACL"
+        },
+        {
+          "name": "Maximum guns is 250 for hovercraft",
+          "code": "9JNB-WABC"
+        },
+        {
+          "name": "Maximum guns is 250 for motorcycle",
+          "code": "9JNB-WADY"
+        },
+        {
+          "name": "Maximum guns is 5,000 for helicopter",
+          "code": "VAMV-XGCL"
+        },
+        {
+          "name": "Maximum guns is 5,000 for hovercraft",
+          "code": "VANB-XGBC"
+        },
+        {
+          "name": "Maximum guns is 5,000 for motorcycle",
+          "code": "VANB-XGDY"
+        },
+        {
+          "name": "Maximum guns is 500 for helicopter",
+          "code": "8TMV-WCCL"
+        },
+        {
+          "name": "Maximum guns is 500 for hovercraft",
+          "code": "8TNB-WCBC"
+        },
+        {
+          "name": "Maximum guns is 500 for motorcycle",
+          "code": "8TNB-WCDY"
+        },
+        {
+          "name": "Maximum guns is 750 for helicopter",
+          "code": "72MV-WECL"
+        },
+        {
+          "name": "Maximum guns is 750 for hovercraft",
+          "code": "72NB-WEBC"
+        },
+        {
+          "name": "Maximum guns is 750 for motorcycle",
+          "code": "72NB-WEDY"
+        },
+        {
+          "name": "Maximum guns is 9,999 for helicopter",
+          "code": "B6MV-WRLL"
+        },
+        {
+          "name": "Maximum guns is 9,999 for hovercraft",
+          "code": "B6NB-WRKC"
+        },
+        {
+          "name": "Maximum guns is 9,999 for motorcycle",
+          "code": "B6NB-WRMY"
+        },
+        {
+          "name": "Maximum hellfires is 0 for helicopter",
+          "code": "AAMV-WAE6"
+        },
+        {
+          "name": "Maximum hellfires is 100 for helicopter",
+          "code": "NTMV-WAE6"
+        },
+        {
+          "name": "Maximum hellfires is 15 for helicopter",
+          "code": "B6MV-WAE6"
+        },
+        {
+          "name": "Maximum hellfires is 25 for helicopter",
+          "code": "DEMV-WAE6"
+        },
+        {
+          "name": "Maximum hellfires is 3 for helicopter",
+          "code": "ANMV-WAE6"
+        },
+        {
+          "name": "Maximum hellfires is 50 for helicopter",
+          "code": "GJMV-WAE6"
+        },
+        {
+          "name": "Maximum hellfires is 500 for helicopter",
+          "code": "8TMV-WCE6"
+        },
+        {
+          "name": "Maximum hellfires is 6 for helicopter",
+          "code": "A2MV-WAE6"
+        },
+        {
+          "name": "Maximum hellfires is 999 for helicopter",
+          "code": "66MV-WGE6"
+        },
+        {
+          "name": "Maximum hydras is 0 for helicopter",
+          "code": "AAMV-WADW"
+        },
+        {
+          "name": "Maximum hydras is 100 for helicopter",
+          "code": "NTMV-WADW"
+        },
+        {
+          "name": "Maximum hydras is 20 for helicopter",
+          "code": "CTMV-WADW"
+        },
+        {
+          "name": "Maximum hydras is 200 for helicopter",
+          "code": "3AMV-WADW"
+        },
+        {
+          "name": "Maximum hydras is 40 for helicopter",
+          "code": "FAMV-WADW"
+        },
+        {
+          "name": "Maximum hydras is 500 for helicopter",
+          "code": "8TMV-WCDW"
+        },
+        {
+          "name": "Maximum hydras is 80 for helicopter",
+          "code": "LAMV-WADW"
+        },
+        {
+          "name": "Maximum hydras is 999 for helicopter",
+          "code": "66MV-WGDW"
+        },
+        {
+          "name": "Maximum mines is 0 for hovercraft and motorcycle",
+          "code": "AANB-WAGG"
+        },
+        {
+          "name": "Maximum mines is 100 for hovercraft and motorcycle",
+          "code": "NTNB-WAGG"
+        },
+        {
+          "name": "Maximum mines is 15 for hovercraft and motorcycle",
+          "code": "B6NB-WAGG"
+        },
+        {
+          "name": "Maximum mines is 25 for hovercraft and motorcycle",
+          "code": "DENB-WAGG"
+        },
+        {
+          "name": "Maximum mines is 3 for hovercraft and motorcycle",
+          "code": "ANNB-WAGG"
+        },
+        {
+          "name": "Maximum mines is 50 for hovercraft and motorcycle",
+          "code": "GJNB-WAGG"
+        },
+        {
+          "name": "Maximum mines is 500 for hovercraft and motorcycle",
+          "code": "8TNB-WCGG"
+        },
+        {
+          "name": "Maximum mines is 6 for hovercraft and motorcycle",
+          "code": "A2NB-WAGG"
+        },
+        {
+          "name": "Maximum mines is 999 for hovercraft and motorcycle",
+          "code": "66NB-WGGG"
+        },
+        {
+          "name": "Maximum missiles is 0 for motorcycle",
+          "code": "AANB-WAE6"
+        },
+        {
+          "name": "Maximum missiles is 10 for motorcycle",
+          "code": "BJNB-WAE6"
+        },
+        {
+          "name": "Maximum missiles is 100 for motorcycle",
+          "code": "NTNB-WAE6"
+        },
+        {
+          "name": "Maximum missiles is 20 for motorcycle",
+          "code": "CTNB-WAE6"
+        },
+        {
+          "name": "Maximum missiles is 250 for motorcycle",
+          "code": "9JNB-WAE6"
+        },
+        {
+          "name": "Maximum missiles is 50 for motorcycle",
+          "code": "GJNB-WAE6"
+        },
+        {
+          "name": "Maximum missiles is 500 for motorcycle",
+          "code": "8TNB-WCE6"
+        },
+        {
+          "name": "Maximum missiles is 999 for motorcycle",
+          "code": "66NB-WGE6"
+        },
+        {
+          "name": "Maximum rockets is 0 for hovercraft",
+          "code": "AANB-WACL"
+        },
+        {
+          "name": "Maximum rockets is 100 for hovercraft",
+          "code": "NTNB-WACL"
+        },
+        {
+          "name": "Maximum rockets is 200 for hovercraft",
+          "code": "3ANB-WACL"
+        },
+        {
+          "name": "Maximum rockets is 25 for hovercraft",
+          "code": "DENB-WACL"
+        },
+        {
+          "name": "Maximum rockets is 500 for hovercraft",
+          "code": "8TNB-WCCL"
+        },
+        {
+          "name": "Maximum rockets is 75 for hovercraft",
+          "code": "KNNB-WACL"
+        },
+        {
+          "name": "Maximum rockets is 999 for hovercraft",
+          "code": "66NB-WGCL"
+        },
+        {
+          "name": "Start on Campaign 10: Win Screen",
+          "code": "BGGA-GAEY"
+        },
+        {
+          "name": "Start on Campaign 2: Sub Hunt",
+          "code": "AGGA-GAEY"
+        },
+        {
+          "name": "Start on Campaign 3: Training Ground",
+          "code": "ALGA-GAEY"
+        },
+        {
+          "name": "Start on Campaign 4: Night Strike",
+          "code": "ARGA-GAEY"
+        },
+        {
+          "name": "Start on Campaign 5: Puloso City",
+          "code": "AWGA-GAEY"
+        },
+        {
+          "name": "Start on Campaign 6: Snow Fortress",
+          "code": "A0GA-GAEY"
+        },
+        {
+          "name": "Start on Campaign 7: River Raid",
+          "code": "A4GA-GAEY"
+        },
+        {
+          "name": "Start on Campaign 8: Mountains",
+          "code": "A8GA-GAEY"
+        },
+        {
+          "name": "Start on Campaign 9: Return Home",
+          "code": "BCGA-GAEY"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "AGGA-GABT"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "ALGA-GABT"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "A0GA-GABT"
+        },
+        {
+          "name": "Start with 7 lives",
+          "code": "A8GA-GABT"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BGGA-GABT"
+        },
+        {
+          "name": "Start with ?? lives (when using a password)",
+          "code": "A0GA-GABT\nBCFT-GA28"
+        },
+        {
+          "name": "You can choose any co-pilot",
+          "code": "ACGA-GAEA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Campaign 1 - Infinite Armor",
+          "code": "FFBD80:270F\nFFF86A:270F"
+        },
+        {
+          "name": "Campaign 1 - Infinite Guns",
+          "code": "FFBF46:270F"
+        },
+        {
+          "name": "Campaign 1 - Infinite Hellfires",
+          "code": "FFBFC7:0009"
+        },
+        {
+          "name": "Campaign 1 - Infinite Hydras",
+          "code": "FFBF87:0063"
+        },
+        {
+          "name": "Campaign 2 - Infinite Armor (Comanche)",
+          "code": "FFB3C0:270F\nFFF576:270F"
+        },
+        {
+          "name": "Campaign 2 - Infinite Armor (Hovercraft)",
+          "code": "FFB780:270F\nFFF5A0:270F"
+        },
+        {
+          "name": "Campaign 2 - Infinite Guns (Comanche)",
+          "code": "FFB586:270F"
+        },
+        {
+          "name": "Campaign 2 - Infinite Guns (Hovercraft)",
+          "code": "FFB8E6:270F"
+        },
+        {
+          "name": "Campaign 2 - Infinite Hellfires (Comanche)",
+          "code": "FFB607:0009"
+        },
+        {
+          "name": "Campaign 2 - Infinite Hydras (Comanche)",
+          "code": "FFB5C7:0063"
+        },
+        {
+          "name": "Campaign 2 - Infinite Mines (Hovercraft)",
+          "code": "FFB967:0009"
+        },
+        {
+          "name": "Campaign 2 - Infinite Rockets (Hovercraft)",
+          "code": "FFB927:0063"
+        },
+        {
+          "name": "Campaign 3 - Infinite Armor",
+          "code": "FFCAC8:270F\nFFFBB2:270F"
+        },
+        {
+          "name": "Campaign 3 - Infinite Guns",
+          "code": "FFCC8E:270F"
+        },
+        {
+          "name": "Campaign 3 - Infinite Hellfires",
+          "code": "FFCD0F:0009"
+        },
+        {
+          "name": "Campaign 3 - Infinite Hydras",
+          "code": "FFCCCF:0063"
+        },
+        {
+          "name": "Campaign 4 - Infinite Armor",
+          "code": "FFBD3E:270F\nFFF4A4:270F"
+        },
+        {
+          "name": "Campaign 4 - Infinite Guns",
+          "code": "FFBF04:270F"
+        },
+        {
+          "name": "Campaign 4 - Infinite Hellfires",
+          "code": "FFBF85:0009"
+        },
+        {
+          "name": "Campaign 4 - Infinite Hydras",
+          "code": "FFBF45:0063"
+        },
+        {
+          "name": "Campaign 5 - Infinite Armor (Comanche)",
+          "code": "FFC226:270F\nFFF300:270F"
+        },
+        {
+          "name": "Campaign 5 - Infinite Armor (Motorcycle)",
+          "code": "FFC926:270F\nFFF8BE:270F"
+        },
+        {
+          "name": "Campaign 5 - Infinite Guns (Comanche)",
+          "code": "FFC3EC:270F"
+        },
+        {
+          "name": "Campaign 5 - Infinite Hellfires (Comanche)",
+          "code": "FFC46D:0009"
+        },
+        {
+          "name": "Campaign 5 - Infinite Hydras (Comanche)",
+          "code": "FFC42D:0063"
+        },
+        {
+          "name": "Campaign 5 - Infinite Mines (Motorcycle)",
+          "code": "FFCAAD:0009"
+        },
+        {
+          "name": "Campaign 5 - Infinite Missiles (Motorcycle)",
+          "code": "FFCA6D:0063"
+        },
+        {
+          "name": "Campaign 6 - Infinite Armor",
+          "code": "FFBCC4:270F\nFFF93C:270F"
+        },
+        {
+          "name": "Campaign 6 - Infinite Guns",
+          "code": "FFBE8A:270F"
+        },
+        {
+          "name": "Campaign 6 - Infinite Hellfires",
+          "code": "FFBF0B:0009"
+        },
+        {
+          "name": "Campaign 6 - Infinite Hydras",
+          "code": "FFBECB:0063"
+        },
+        {
+          "name": "Campaign 7 - Infinite Armor (Comanche)",
+          "code": "FFB006:270F\nFFFBB2:270F"
+        },
+        {
+          "name": "Campaign 7 - Infinite Armor (Stealth Fighter)",
+          "code": "FFB8C6:270F\nFFFB0A:270F"
+        },
+        {
+          "name": "Campaign 7 - Infinite Guns (Comanche)",
+          "code": "FFB1CC:270F"
+        },
+        {
+          "name": "Campaign 7 - Infinite Hellfires (Comanche)",
+          "code": "FFB24D:0009"
+        },
+        {
+          "name": "Campaign 7 - Infinite Hydras (Comanche)",
+          "code": "FFB20D:0063"
+        },
+        {
+          "name": "Campaign 8 - Infinite Armor",
+          "code": "FFB202:270F\nFFFBB2:270F"
+        },
+        {
+          "name": "Campaign 8 - Infinite Guns",
+          "code": "FFB3C8:270F"
+        },
+        {
+          "name": "Campaign 8 - Infinite Hellfires",
+          "code": "FFB449:0009"
+        },
+        {
+          "name": "Campaign 8 - Infinite Hydras",
+          "code": "FFB409:0063"
+        },
+        {
+          "name": "Campaign 9 - Infinite Armor",
+          "code": "FFB806:270F\nFFF894:270F"
+        },
+        {
+          "name": "Campaign 9 - Infinite Guns",
+          "code": "FFB9CC:270F"
+        },
+        {
+          "name": "Campaign 9 - Infinite Hellfires",
+          "code": "FFBA4D:0009"
+        },
+        {
+          "name": "Campaign 9 - Infinite Hydras",
+          "code": "FFBA0D:0063"
+        },
+        {
+          "name": "Campaign Select - Campaign 1",
+          "code": "FF10B3:00"
+        },
+        {
+          "name": "Campaign Select - Campaign 2",
+          "code": "FF10B3:01"
+        },
+        {
+          "name": "Campaign Select - Campaign 3",
+          "code": "FF10B3:02"
+        },
+        {
+          "name": "Campaign Select - Campaign 4",
+          "code": "FF10B3:03"
+        },
+        {
+          "name": "Campaign Select - Campaign 5",
+          "code": "FF10B3:04"
+        },
+        {
+          "name": "Campaign Select - Campaign 6",
+          "code": "FF10B3:05"
+        },
+        {
+          "name": "Campaign Select - Campaign 7",
+          "code": "FF10B3:06"
+        },
+        {
+          "name": "Campaign Select - Campaign 8",
+          "code": "FF10B3:07"
+        },
+        {
+          "name": "Campaign Select - Campaign 9",
+          "code": "FF10B3:08"
+        },
+        {
+          "name": "Infinite Ammo",
+          "code": "FFBF47:00FF"
+        },
+        {
+          "name": "Infinite Armor",
+          "code": "FFBD81:00FF"
+        },
+        {
+          "name": "Infinite Armor - Jungle Strike (USA) (Beta)",
+          "code": "FFF817:00BB"
+        },
+        {
+          "name": "Infinite Armor [Mountains]",
+          "code": "FFB203:00E8\nFFFBB3:00E8"
+        },
+        {
+          "name": "Infinite Armor [Night Strike]",
+          "code": "FFBD3F:00E8\nFFF4A5:00E8"
+        },
+        {
+          "name": "Infinite Armor [Puloso City]",
+          "code": "FFC227:00E8\nFFF301:00E8"
+        },
+        {
+          "name": "Infinite Armor [Return Home]",
+          "code": "FFB807:00E8\nFFF895:00E8"
+        },
+        {
+          "name": "Infinite Armor [River Raid]",
+          "code": "FFB1C7:00E8\nFFFBB3:00E8"
+        },
+        {
+          "name": "Infinite Armor [Snow Fortress]",
+          "code": "FFBCC5:00E8\nFFF93D:00E8"
+        },
+        {
+          "name": "Infinite Armor [Sub Hunt]",
+          "code": "FFB3C1:00E8\nFFF577:00E8"
+        },
+        {
+          "name": "Infinite Armor [Training Ground]",
+          "code": "FFCAC9:00E8\nFFFBB3:00E8"
+        },
+        {
+          "name": "Infinite Armor [Washington D.C.]",
+          "code": "FFBD81:00E8\nFFF86B:00E8"
+        },
+        {
+          "name": "Infinite Fuel",
+          "code": "FF10C6:03E7"
+        },
+        {
+          "name": "Infinite Fuel",
+          "code": "FF10C7:00FF"
+        },
+        {
+          "name": "Infinite Hellfires",
+          "code": "FF10BF:0009"
+        },
+        {
+          "name": "Infinite Hydras",
+          "code": "FF1087:00FF"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF10CF:0063"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF10CF:00FF"
+        },
+        {
+          "name": "Infinite Passenger Load",
+          "code": "FF10CB:0000"
+        }
+      ]
+    }
+  ]
+}

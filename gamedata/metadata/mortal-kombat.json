@@ -1,0 +1,302 @@
+{
+  "title": "Mortal Kombat",
+  "category": "Games",
+  "developer": "Probe Software",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 84
+        },
+        {
+          "score": 87
+        },
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.25
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.6
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-8118600",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "モータルコンバット"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81186"
+        },
+        {
+          "region": "jp",
+          "number": "T-81013"
+        },
+        {
+          "region": "eu",
+          "number": "T-81186-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Arena Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Arena Entertainment"
+        },
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-09-13"
+        },
+        {
+          "region": "jp",
+          "date": "1994-05-27"
+        },
+        {
+          "region": "eu",
+          "date": "1993-09-13"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "1aa3a207",
+          "md5": "a1dd8a3e4b8c98dee49d5e90d6b87903",
+          "sha1": "c098bf38ddd755ab7caa4612d025be2039009eb2",
+          "sha256": "658547d3115c52f165a269099a9f7eaf66e5303a5004abf4a8774bcce6565bd2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mortal Kombat (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Prepare Yourself...\n\nThe #1 arcade hit is here: from Sub-Zero, Rayden and the rest of the Kombat Warriors to the grueling endurance and intense mirror matches! Execute bone-shattering combos and awesome finishing moves! Defeat the half-human dragon Goro, and destroy the shape-changing Shang Tsung to become the Supreme Mortal Kombat Warrior!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-081156-01",
+      "id_use": "own",
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "195b0397",
+          "md5": "68c5004b8c3c6a8158f5060d86f84744",
+          "sha1": "802840b135ab778c749cb6fb27bbb595a263a1c3",
+          "sha256": "1e4b588b90ce1beb508b19369f94492d7e9ef5aea273ef7fbc6696a81d7e914c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mortal Kombat (World) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-81186-01",
+      "id_use": "placeholder",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "33f19ab6",
+          "md5": "e0bb4d00ea95b75aac52851fb4d8ee47",
+          "sha1": "2c4a0618cc93ef7be8329a82ca6d2d16f49b23e0",
+          "sha256": "42e33ffbabbcfefe60267d53215621e64dd9c3f0e336bc72ca43c0009bd53c05",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mortal Kombat (USA, Europe) (Rev A) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-1706-00"
+      ],
+      "code": "E24A-EA9T"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1706-00"
+      ],
+      "game_genie": [
+        {
+          "name": "In Scenario Mode, The Computer Players Will Constantly Have 2 Clear/Refugee Beans Dropped On Them Every Few Seconds",
+          "code": "9WDA-BCLR\nALDA-AACT\nLWDA-AB4W"
+        },
+        {
+          "name": "In Scenario Mode, The Computer Players Will Constantly Have 4 Clear/Refugee Beans Dropped On Them Every Few Seconds",
+          "code": "9WDA-BCLR\nAWDA-AACT\nLWDA-AB4W"
+        },
+        {
+          "name": "Makes The Game Easier For Colorblind People",
+          "code": "AAYA-AABJ\nAAYA-AABL\nAAYA-AABN\n96XT-A8H6\n96XT-A8H8"
+        },
+        {
+          "name": "Refugee beans are disabled",
+          "code": "ALNT-AA66"
+        },
+        {
+          "name": "Refugee Beans Come in Larger Amounts",
+          "code": "ERNT-AAHE"
+        },
+        {
+          "name": "Refugee Beans Come In Larger Amounts v2",
+          "code": "C8NT-AAHE"
+        },
+        {
+          "name": "Refugee Beans Come in Smaller Amounts",
+          "code": "VWNT-AAHE"
+        },
+        {
+          "name": "Start on Stage 10",
+          "code": "BW9A-AAH8"
+        },
+        {
+          "name": "Start on Stage 11",
+          "code": "B09A-AAH8"
+        },
+        {
+          "name": "Start on Stage 12",
+          "code": "B49A-AAH8"
+        },
+        {
+          "name": "Start on Stage 13",
+          "code": "B89A-AAH8"
+        },
+        {
+          "name": "Start on Stage 2",
+          "code": "AW9A-AAH8"
+        },
+        {
+          "name": "Start on Stage 3",
+          "code": "A09A-AAH8"
+        },
+        {
+          "name": "Start on Stage 4",
+          "code": "A49A-AAH8"
+        },
+        {
+          "name": "Start on Stage 5",
+          "code": "A89A-AAH8"
+        },
+        {
+          "name": "Start on Stage 6",
+          "code": "BC9A-AAH8"
+        },
+        {
+          "name": "Start on Stage 7",
+          "code": "BG9A-AAH8"
+        },
+        {
+          "name": "Start on Stage 8",
+          "code": "BL9A-AAH8"
+        },
+        {
+          "name": "Start on Stage 9",
+          "code": "BR9A-AAH8"
+        },
+        {
+          "name": "The game only uses 3 colors instead of 5 (no red or yellow)",
+          "code": "AY7T-AGB0"
+        },
+        {
+          "name": "The game only uses 4 colors instead of 5 (no purple)",
+          "code": "AN7T-AGB2"
+        },
+        {
+          "name": "Unlock Sound Test",
+          "code": "ADTT-AAAE"
+        },
+        {
+          "name": "You Can Drop Clear/Refugee Beans On The CPU, but the CPU Can't Drop Clear/Refugee Beans on You.",
+          "code": "9WDA-BCJW\nACDA-AAAY\nCWDA-AB20"
+        },
+        {
+          "name": "Your next pair of beans are always the same 2 colors for the entire level",
+          "code": "AVBT-AA8J"
+        }
+      ]
+    }
+  ]
+}

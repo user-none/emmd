@@ -1,0 +1,105 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-081046-00"
+      ],
+      "crc32": [
+        "d0e7a0b6"
+      ],
+      "game_genie": [
+        {
+          "name": "Blink ?? longer after being hit",
+          "code": "HXPA-AACL"
+        },
+        {
+          "name": "Enable Start with 99 Bombs Cheat",
+          "code": "AC2A-EA2R"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AXPA-AA3T"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-081046-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Strengthening Weapons Up to level 20. On controller 2 Press Button B",
+          "code": "AJCT-AA5E"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Start with 99 Bombs Cheat",
+          "code": "FFBFD3:0006"
+        },
+        {
+          "name": "Enable Start with 99 Lives Cheat",
+          "code": "FFE3F0:FFFF"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "FFFF87:0009"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFCB71:0063"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFCB51:0009"
+        },
+        {
+          "name": "Infinite Secondary Attack",
+          "code": "FFCB57:0009"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-081046-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Enable Start with 99 Lives Cheat",
+          "code": "AKET-EA8E"
+        },
+        {
+          "name": "Enabled Cheat Code Round Select Levels In Options",
+          "code": "ABDA-EA56\nAKDT-EA7E"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "AWKT-CA6Y"
+        },
+        {
+          "name": "Infinite Vital Extra",
+          "code": "AXPA-AA9E"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-081046-00"
+      ],
+      "crc32": [
+        "e5517b77"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Bombs",
+          "code": "AVBA-CA56"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AXPT-AA52"
+        }
+      ]
+    }
+  ]
+}

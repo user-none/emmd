@@ -1,0 +1,249 @@
+{
+  "title": "LHX Attack Chopper",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Flight Simulator"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.0789
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50416-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "707701"
+        },
+        {
+          "region": "eu",
+          "number": "E143SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-11"
+        },
+        {
+          "region": "eu",
+          "date": "1992-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "70c3428d",
+          "md5": "605cf449c578869cb229cd38c0499da5",
+          "sha1": "f23c6d0bc6daae11a3398d73961f621e508c9229",
+          "sha256": "bce8c6cf85d5abfce5734c52c6766afc2b74483957557f2bd52184daa4b8526a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "LHX Attack Chopper (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Ultimate Gunship\n\nBe the first to fly the high-tech LHX, America's next generation combat helicopter. LHX Attack Chopper delivers unparalleled realism in the most advanced 3-D polygon flight simulator ever for the Sega Genesis!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106153-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＬＨＸアタックチョッパー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-06-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "224ff103",
+          "md5": "98522160b9f62470bf2597d98f5e6964",
+          "sha1": "4e98a59fbd25db9fa9a05c84ecfa79154dd49d12",
+          "sha256": "30b66cf7fc56898e6cb69ae26f4caab26e3c8952a1db2ff5d3891bdb7d6bd862",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "LHX Attack Chopper (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "諸君の勇気を、待っている。\n\n祖国と大切なもののために闘う勇気があり、危険に果敢に挑戦し、かつ、誰にも負けない栄光を手に入れたいという意志があるならば、陸軍航空騎兵隊に登録してくれたまえ。選べるヘリは2種類。任務に合わせて選んでくれ。\n\nポリゴン技術採用による、超リアル・フライト・シミュレーションゲーム。ゲームの舞台はすべて、実際の地形データをもとに作成。また、実在の兵器群がゲームをよりリアルに。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "We are waiting for your courage.\n\nIf you have the courage to fight for your homeland and all that is dear to you, the will to boldly take on danger, and the desire to win glory second to none, then enlist in the Army Air Cavalry. There are 2 helicopters to choose from. Choose according to your mission.\n\nAn ultra-realistic flight simulation game using polygon technology. Every game setting is built from real terrain data. And real-world weaponry makes the game even more realistic."
+        }
+      ]
+    }
+  ]
+}

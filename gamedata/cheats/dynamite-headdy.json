@@ -1,0 +1,152 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "G-004117-00"
+      ],
+      "code": "NTBT-AA5R",
+      "required": true
+    },
+    {
+      "ids": [
+        "MK-1543-00"
+      ],
+      "code": "AJBT-AA5R",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "G-004117-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Continues",
+          "code": "AMST-AA6C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "A2EA-CA7W"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKRA-CA3E"
+        },
+        {
+          "name": "Input Secret Number 0000",
+          "code": "AK8A-LA8Y"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RYEA-C6ZR\nRZNT-C6Z6\nRZPT-C6WW"
+        },
+        {
+          "name": "Not die under press obstacles rising up on platform",
+          "code": "RYFA-C6TC"
+        },
+        {
+          "name": "Select Game Start on Title Screen to enable Stage Select",
+          "code": "RE2T-C6Y6"
+        },
+        {
+          "name": "Start with ?? Lives",
+          "code": "AZ5A-AAHN"
+        },
+        {
+          "name": "Take Less Damage",
+          "code": "HTEA-DAEY\nAEEA-CAE0"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1543-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Automatically go to the level select screen when you start the game",
+          "code": "RE3T-C6W6"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "DJGT-CA8Y"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AMTA-AA78"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AVRT-CA76"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "REFA-C6TT"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKSA-CA8T"
+        },
+        {
+          "name": "Input Secret Number 0000",
+          "code": "AK9A-LA7E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "KKRA-CN5C"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RYFA-C6TN\nRZRA-C6XJ\nRZRT-C618"
+        },
+        {
+          "name": "Not die under press obstacles rising up on platform",
+          "code": "RYFT-C6XA"
+        },
+        {
+          "name": "Protection From Most Enemies",
+          "code": "SAFA-CYTT"
+        },
+        {
+          "name": "Start with 2 Continues, instead of none, like the Japanese version",
+          "code": "SCCA-BJ0J"
+        },
+        {
+          "name": "Start With 9 Lives",
+          "code": "BF5T-AAEG"
+        },
+        {
+          "name": "Start With ?? Lives",
+          "code": "AZ5T-AAEG"
+        },
+        {
+          "name": "Take Less Damage",
+          "code": "HTET-DAHW\nAEET-CAHY"
+        },
+        {
+          "name": "Take No Damage When Falling Down Most Holes",
+          "code": "SBRT-CYZ6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always Have Hammer",
+          "code": "FFEE0B:0020"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFD201:0020"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFE8ED:0009"
+        },
+        {
+          "name": "Untouchable",
+          "code": "FFD203:0002"
+        }
+      ]
+    }
+  ]
+}

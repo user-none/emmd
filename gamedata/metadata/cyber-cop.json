@@ -1,0 +1,192 @@
+{
+  "title": "Cyber-Cop",
+  "category": "Games",
+  "developer": "Core Design",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "70016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "01e719c8",
+          "md5": "0d4d655d51f1e2343c655bb1e95d6654",
+          "sha1": "72470ea83064046a0b1dfba3047032c26d610df8",
+          "sha256": "98838ed8d69349ab64a99e4a4e0ea72843d47b175b69fda36957283932f0aba9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Cyber-Cop (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Universal Cybernetics Corporation's got a huge PR problem. Seems some morbid folks are calling the new domestic robot they've designed \"The Ripper\" due to a nasty little technical defect - this robot likes to kill.\n\nOr is it an accident that the UCC happened to create a genetically engineered killing machine who also happens to have an insatiable appetite for human beings?\n\nTranslated from the number one European hit Corporation, you're the Cyber Cop who's been chosen by the government to crack the complex security system of the UCC. Your mission: Confiscate the mutant robot they've designed as the ultimate weapon.\n\nJust remember Cyber Cop - you're completely on your own. Of course, you'll arm yourself with a whole arsenal of fire power - everything from hologram projectors to infra-red image intensifiers.\n\nIf all goes well, you'll be a national hero. But if the droid guards, sleeping gas and autolock doors get the best of you - even your own mom will deny that she ever knew you!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70016-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Corporation"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70016-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-10-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a80d18aa",
+          "md5": "62f68ff2a01035f415f0911d9afb28f6",
+          "sha1": "520e01abe76120dbd680b9fc34eb1303c780b069",
+          "sha256": "226368b1693af2db21bb1cc640b94d5b021c9ff20fcb86207d2b76590503cc98",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Corporation (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "master_codes": [
+    {
+      "code": "RH9T-R60T",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 attempt instead of 3",
+          "code": "ANMA-ACBY\nACET-AABW"
+        },
+        {
+          "name": "2 attempts",
+          "code": "ANMA-AEBY\nAGET-AABW"
+        },
+        {
+          "name": "4 attempts",
+          "code": "ANMA-AJBY\nARET-AABW"
+        },
+        {
+          "name": "5 attempts",
+          "code": "ANMA-ALBY\nAWET-AABW"
+        },
+        {
+          "name": "7 attempts",
+          "code": "ANMA-ARBY\nA4ET-AABW"
+        },
+        {
+          "name": "9 attempts",
+          "code": "ANMA-AWBY\nBCET-AABW"
+        },
+        {
+          "name": "Bonus multiplier always 2",
+          "code": "AJRA-BA2T"
+        },
+        {
+          "name": "Bonus multiplier always 4",
+          "code": "ATRA-BA2T"
+        },
+        {
+          "name": "Bonus multiplier always 6",
+          "code": "A2RA-BA2T"
+        },
+        {
+          "name": "Bonus multiplier always 8",
+          "code": "BARA-BA2T"
+        },
+        {
+          "name": "Clock runs faster",
+          "code": "1B2T-BNY0"
+        },
+        {
+          "name": "Clock runs faster",
+          "code": "1B7T-BNTA"
+        },
+        {
+          "name": "Clock runs faster",
+          "code": "1B9A-BNV8"
+        },
+        {
+          "name": "Clock runs faster",
+          "code": "1CBA-BTZG"
+        },
+        {
+          "name": "Clock runs faster",
+          "code": "1CHT-BNVR"
+        },
+        {
+          "name": "Clock runs faster",
+          "code": "1CST-BNYJ"
+        },
+        {
+          "name": "Clock runs faster",
+          "code": "1CXT-BTYR"
+        },
+        {
+          "name": "Clock runs slower",
+          "code": "1B2T-BEY0"
+        },
+        {
+          "name": "Clock runs slower",
+          "code": "1B7T-BETA"
+        },
+        {
+          "name": "Clock runs slower",
+          "code": "1B9A-BEV8"
+        },
+        {
+          "name": "Clock runs slower",
+          "code": "1CBA-BEZG"
+        },
+        {
+          "name": "Clock runs slower",
+          "code": "1CHT-BEVR"
+        },
+        {
+          "name": "Clock runs slower",
+          "code": "1CST-BEYJ"
+        },
+        {
+          "name": "Clock runs slower",
+          "code": "1CXT-BEYR"
+        },
+        {
+          "name": "Feed bag can be filled only half way",
+          "code": "BCDA-AAFG\nBCDA-AAFR"
+        },
+        {
+          "name": "Feed bag fills faster",
+          "code": "SCDA-BJZA"
+        },
+        {
+          "name": "Feed bag never gets empty once filled",
+          "code": "ALBT-AA3N"
+        },
+        {
+          "name": "Never miss qualification",
+          "code": "ALXT-AA9G\nALXT-AA9Y"
+        },
+        {
+          "name": "Never miss qualification",
+          "code": "BLBA-AA90"
+        },
+        {
+          "name": "Style points worth 6 times",
+          "code": "GCVT-B2X0"
+        },
+        {
+          "name": "Style points worth double",
+          "code": "GCVT-BJX0"
+        },
+        {
+          "name": "Style points worth triple",
+          "code": "GCVT-BNX0"
+        },
+        {
+          "name": "Substitute juggling bonus event for kipper watching",
+          "code": "AEMT-AAFY"
+        },
+        {
+          "name": "Substitute long jump bonus Event for kipper watching",
+          "code": "AYMT-AAFY"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Always On 1st Attempt",
+          "code": "FFB667:0000"
+        },
+        {
+          "name": "Have Great Acceleration P1",
+          "code": "FFB4BA:00FF"
+        },
+        {
+          "name": "Infinite Feeding Bar",
+          "code": "FFB56B:0016\nFFB56D:0016"
+        },
+        {
+          "name": "Low Time (Seconds)",
+          "code": "FFB4D2:0000"
+        }
+      ]
+    }
+  ]
+}

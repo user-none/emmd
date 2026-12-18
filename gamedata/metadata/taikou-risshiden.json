@@ -1,0 +1,110 @@
+{
+  "title": "Taikou Risshiden",
+  "category": "Games",
+  "developer": "Koei",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.2923
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76123-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "太閤立志伝"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-76123"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-05-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 1310720,
+          "crc32": "f96fe15b",
+          "md5": "ef127d6c09f56274822771e83487be37",
+          "sha1": "a96d6492d4e89687d970bc010eb0b93ee2481a44",
+          "sha256": "b9c90c26ea2dc2b43d5da67fa1ed7fe5349e9e4af4ab8f4529e47fe7a2acb9b3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Taikou Risshiden (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "草履取りから太閤の座へ\n猿のごとく駆け昇った男――その名も豊臣秀吉。\n世に知られる彼の見事な立身出世ぶり、\nあなたならどこまで高みに行けるだろうか?\n\nまず木下藤吉郎となったあなたは、数々の任務をこなし身分をあげて乱世の覇者をめざします。ロールプレイングゲームとシミュレーションゲームをミックスした『リコエイションゲーム』の魅力、何度でもプレイできるおもしろさを楽しんでください。\n\n- 多彩なキャラクター\n- 歴史イベント満載\n- 120を越える城\n- 300種以上のアイテム\n- オリジナルBGM22曲"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "From sandal bearer to the seat of Taiko - the man who climbed like a monkey, his name was Toyotomi Hideyoshi. How high can you climb in his famously brilliant rise to success?\n\nFirst you become Kinoshita Tokichiro, carrying out numerous missions and raising your rank as you aim to become ruler of an age of chaos. Enjoy the appeal of a \"Recoeition Game\" that mixes role-playing and simulation games, and the fun of a game you can play again and again.\n\n- A wide variety of characters\n- Packed with historical events\n- Over 120 castles\n- Over 300 kinds of items\n- 22 original BGM tracks"
+        }
+      ]
+    }
+  ]
+}

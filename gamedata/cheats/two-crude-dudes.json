@@ -1,0 +1,675 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-13026-00"
+      ],
+      "code": "AJBA-AA4Y"
+    },
+    {
+      "ids": [
+        "T-13063-00"
+      ],
+      "code": "AJBA-AA4Y"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-13026-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kills For Enemies",
+          "code": "AG9A-AAHC"
+        },
+        {
+          "name": "2 Players",
+          "code": "ABZT-AACT"
+        },
+        {
+          "name": "All Enemies Die From Throws",
+          "code": "ADBT-AAC8"
+        },
+        {
+          "name": "Almost Invincible",
+          "code": "AWYA-AABE\nAKWT-AASA"
+        },
+        {
+          "name": "Always At The Soda Machine",
+          "code": "AJXA-AAS8"
+        },
+        {
+          "name": "Always Get Hit",
+          "code": "A7XA-ABCA"
+        },
+        {
+          "name": "Always Go To The Soda Machine",
+          "code": "AJWT-AAPJ"
+        },
+        {
+          "name": "Can't Be Stun",
+          "code": "AVBA-AASC"
+        },
+        {
+          "name": "Can't Be Stun And Infinite Energy",
+          "code": "AWYT-AA26"
+        },
+        {
+          "name": "Can't Pick Up Enemies",
+          "code": "A09T-AAR8"
+        },
+        {
+          "name": "Can't Roll",
+          "code": "ABET-AABT"
+        },
+        {
+          "name": "Cant Hit Walls",
+          "code": "AWZT-AAFY"
+        },
+        {
+          "name": "Commander is easier to kill",
+          "code": "AHDA-CAG0"
+        },
+        {
+          "name": "Commander is harder to kill",
+          "code": "CDDA-CAG0"
+        },
+        {
+          "name": "Cyborg D is easier to kill",
+          "code": "AHDT-CAC4"
+        },
+        {
+          "name": "Cyborg D is harder to kill",
+          "code": "DDDT-CAC4"
+        },
+        {
+          "name": "Disc cutter is easier to kill",
+          "code": "AHDT-CAAC"
+        },
+        {
+          "name": "Disc cutter is harder to kill",
+          "code": "A5DT-CAAC"
+        },
+        {
+          "name": "Enemies Always Bounce Off The Ground When Thrown",
+          "code": "ADBT-AADN"
+        },
+        {
+          "name": "enemies and walls are invincible to your punches and kicks",
+          "code": "AWYT-AAFL"
+        },
+        {
+          "name": "Enemies And Walls Can't Be Hit",
+          "code": "AWYT-AAFT"
+        },
+        {
+          "name": "Enemies And Weapons And Players Can't Be Hit by Throws",
+          "code": "ADBT-AATJ"
+        },
+        {
+          "name": "Enemies And Weapons Are Not Thrown",
+          "code": "ADBT-AAEL"
+        },
+        {
+          "name": "Enemies And Weapons Are Thrown Fast",
+          "code": "ADBT-AAE0"
+        },
+        {
+          "name": "Enemies And Weapons Are Thrown Very Hard",
+          "code": "ADBT-AAFN"
+        },
+        {
+          "name": "Enemies And Weapons Bounce On The Ground When Thrown",
+          "code": "ADBT-AASN"
+        },
+        {
+          "name": "Enemies And Weapons Disappear When Thrown",
+          "code": "ADBT-AAEE"
+        },
+        {
+          "name": "Enemies And Weapons Don't Move When Thrown",
+          "code": "ADBT-AAEA"
+        },
+        {
+          "name": "Enemies And Weapons Fall Down When Thrown",
+          "code": "ADBT-AAEJ"
+        },
+        {
+          "name": "Enemies And Weapons Hit In The Air When Thrown",
+          "code": "ADBT-AAET"
+        },
+        {
+          "name": "Enemies Are Invincible When Hit",
+          "code": "A09A-AAR8"
+        },
+        {
+          "name": "Enemies Can't Die",
+          "code": "AG9A-AAPT"
+        },
+        {
+          "name": "Enemies Can't Die From Throws",
+          "code": "ADBT-AAC4"
+        },
+        {
+          "name": "Enemies Can't Leave The Screen",
+          "code": "AFNT-AA1N"
+        },
+        {
+          "name": "Enemies Can't Throw or Shoot Things",
+          "code": "AWVT-AAX8"
+        },
+        {
+          "name": "Enemies do not hurt",
+          "code": "AWYT-AA22"
+        },
+        {
+          "name": "Enemies Don't Flicker When Hit",
+          "code": "A09A-AAR2"
+        },
+        {
+          "name": "Enemies Drag On The Ground When Thrown",
+          "code": "ADBT-AAD4"
+        },
+        {
+          "name": "Enemies No Invincibility",
+          "code": "AC9A-AAG8"
+        },
+        {
+          "name": "Flickering Invincibility",
+          "code": "AFMT-AAH2"
+        },
+        {
+          "name": "Game Over",
+          "code": "AA1T-AABN"
+        },
+        {
+          "name": "Get Thrown In To The Air When Hit",
+          "code": "ARYT-AAVR"
+        },
+        {
+          "name": "Grease Monkey is easier to kill",
+          "code": "AHDA-CAFL"
+        },
+        {
+          "name": "Grease Monkey is harder to kill",
+          "code": "C5DA-CAFL"
+        },
+        {
+          "name": "Hand Sniper is easier to kill",
+          "code": "AHDT-CADT"
+        },
+        {
+          "name": "Hand Sniper is harder to kill",
+          "code": "D9DT-CADT"
+        },
+        {
+          "name": "Heavy Snake is easier to kill",
+          "code": "AHDT-CAE6"
+        },
+        {
+          "name": "Heavy Snake is harder to kill",
+          "code": "DXDT-CAE6"
+        },
+        {
+          "name": "Hit A B or c To Go Back To The Title Screen",
+          "code": "AA1A-AACY"
+        },
+        {
+          "name": "Hit Enemies From Anywhere",
+          "code": "ACYT-AASL\nACYT-AAST"
+        },
+        {
+          "name": "Hunchback is easier to kill",
+          "code": "AHDA-CAGA"
+        },
+        {
+          "name": "Hunchback is harder to kill",
+          "code": "A5DA-CAGA"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AFMT-AAH8"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKXA-AA52"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ABMT-AAH4"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0YT-A6TJ"
+        },
+        {
+          "name": "invincible to bumps",
+          "code": "ABWT-AAH4"
+        },
+        {
+          "name": "Invincible To Wall Crawlers Goo",
+          "code": "AGXT-AAXN"
+        },
+        {
+          "name": "Invisible Mode",
+          "code": "AA1A-AAGL"
+        },
+        {
+          "name": "Level Skip",
+          "code": "AA1A-AAC0"
+        },
+        {
+          "name": "Mad Bomber is easier to kill",
+          "code": "AHDT-CAA2"
+        },
+        {
+          "name": "Mad Bomber is harder to kill",
+          "code": "CDDT-CAA2"
+        },
+        {
+          "name": "Master Reaper is easier to kill",
+          "code": "AHDT-CAFN"
+        },
+        {
+          "name": "Master Reaper is harder to kill",
+          "code": "D5DT-CAFN"
+        },
+        {
+          "name": "Mutanted Spider Can't Grab You",
+          "code": "AFNT-AAV6"
+        },
+        {
+          "name": "Never Drop Weapon/Enemy",
+          "code": "RZVT-A6XL\nRZWA-A6T2"
+        },
+        {
+          "name": "No Flickering When Hit",
+          "code": "AVBA-AAHG"
+        },
+        {
+          "name": "No Music",
+          "code": "AAYT-ACPT"
+        },
+        {
+          "name": "No Sound When Killed",
+          "code": "AWYT-AAXE"
+        },
+        {
+          "name": "No Tanks,Dogs,Santa,Tech Thrower",
+          "code": "A0SA-AA34"
+        },
+        {
+          "name": "No Wrestlers",
+          "code": "AD2A-AAAG"
+        },
+        {
+          "name": "Now It Looks Like The Wall Crawlers Are Pooping",
+          "code": "AD8T-AA8T"
+        },
+        {
+          "name": "Now You Go In The Ground",
+          "code": "ABTA-AABN"
+        },
+        {
+          "name": "One Hit And Your Invincible",
+          "code": "AVBA-AASG"
+        },
+        {
+          "name": "One Hit Kill",
+          "code": "RG9A-A6Y0"
+        },
+        {
+          "name": "One Hit Kill Walls",
+          "code": "RGZT-A6VL"
+        },
+        {
+          "name": "Pick Up Anything",
+          "code": "ADAA-AACN"
+        },
+        {
+          "name": "Pick Up Enemies And Weapons From Anywhere",
+          "code": "ADAT-AA2R"
+        },
+        {
+          "name": "Pick Up Weapons And Enemies Differently",
+          "code": "ABVT-AAAA"
+        },
+        {
+          "name": "Push A To Do A Pick Up Animation",
+          "code": "ABKT-AAC6"
+        },
+        {
+          "name": "Push Any Button To Control Player 2",
+          "code": "A2CA-AANR"
+        },
+        {
+          "name": "Pyromaniac is easier to kill",
+          "code": "AHFT-CAGW"
+        },
+        {
+          "name": "Pyromaniac is harder to kill",
+          "code": "DDFT-CAGW"
+        },
+        {
+          "name": "Rabid Hounds are easier to kill",
+          "code": "AHDA-CAHN"
+        },
+        {
+          "name": "Rabid Hounds are harder to kill",
+          "code": "CDDA-CAHN"
+        },
+        {
+          "name": "Rhino-man is easier to kill",
+          "code": "AHDT-CAGJ"
+        },
+        {
+          "name": "Rhino-man is harder to kill",
+          "code": "EDDT-CAGJ"
+        },
+        {
+          "name": "Santa Imposter is easier to kill",
+          "code": "AHET-CAAW"
+        },
+        {
+          "name": "Santa Imposter is harder to kill",
+          "code": "DMET-CAAW"
+        },
+        {
+          "name": "Start on level 2",
+          "code": "AJ0A-AABG"
+        },
+        {
+          "name": "Start on level 3",
+          "code": "AN0A-AABG"
+        },
+        {
+          "name": "Start on level 4",
+          "code": "AT0A-AABG"
+        },
+        {
+          "name": "Start on level 5, first part",
+          "code": "AY0A-AABG"
+        },
+        {
+          "name": "Start on level 5, second part",
+          "code": "A20A-AABG"
+        },
+        {
+          "name": "Start with 6 continues",
+          "code": "A2BA-AAFJ"
+        },
+        {
+          "name": "Start with 6 lives (each player)",
+          "code": "A2BA-AAFT"
+        },
+        {
+          "name": "Start with 7 continues",
+          "code": "A6BA-AAFJ"
+        },
+        {
+          "name": "Start with 7 lives (each player)",
+          "code": "B6BA-AAFT"
+        },
+        {
+          "name": "Start with 8 continues",
+          "code": "BABA-AAFJ"
+        },
+        {
+          "name": "Start with 8 lives (each player)",
+          "code": "BABA-AAFT"
+        },
+        {
+          "name": "Start with 9 continues",
+          "code": "BEBA-AAFJ"
+        },
+        {
+          "name": "Start with 9 lives (each player)",
+          "code": "BEBA-AAFT"
+        },
+        {
+          "name": "Tech Thrower Can't Throw Weapon",
+          "code": "ACVA-AAXW"
+        },
+        {
+          "name": "Tech Thrower Only Throw His Weapon Once",
+          "code": "ACVA-AAYW"
+        },
+        {
+          "name": "Tech Thrower Weapon is Invisible",
+          "code": "ACVA-AAYE"
+        },
+        {
+          "name": "The Game Fades Out When Punching or Kicking",
+          "code": "AWYT-AAFE"
+        },
+        {
+          "name": "Wall Crawlers Cant Shoot Goo",
+          "code": "AGVA-AADL"
+        },
+        {
+          "name": "Wall Crawlers Shoots Invisible Goo",
+          "code": "AGVA-AANE"
+        },
+        {
+          "name": "When You Die You Roll",
+          "code": "AWYT-AAYJ"
+        },
+        {
+          "name": "When You Kick You Get Thrown To The Ground After Eack Punch",
+          "code": "ABHA-AAEL"
+        },
+        {
+          "name": "Wrestlers Always Grab",
+          "code": "AD2A-AADC"
+        },
+        {
+          "name": "Wrestlers Always Walk",
+          "code": "AD2A-AADA"
+        },
+        {
+          "name": "Wrestlers Can't Be Thrown",
+          "code": "AD4A-AA5W"
+        },
+        {
+          "name": "Wrestlers Cant Jump Towards You When You Got Your Back Turn Against Them",
+          "code": "AD3A-AA42"
+        },
+        {
+          "name": "Wrestlers Don't Move",
+          "code": "AD2A-AADJ"
+        },
+        {
+          "name": "Wrestlers Jump Backwards When You Got Your Back Turn Against Them",
+          "code": "AD3A-AAPW"
+        },
+        {
+          "name": "Wrestlers Stand Up When Picking Them Up",
+          "code": "AD4A-AA4J"
+        },
+        {
+          "name": "Wrestlers Won't Attack You",
+          "code": "AD2A-AASL"
+        },
+        {
+          "name": "You And Enemies Are Hyper",
+          "code": "ABWT-AAD4\nABWT-AAD8"
+        },
+        {
+          "name": "You And Enemies Are Less Hyper",
+          "code": "ABWT-AAEC"
+        },
+        {
+          "name": "You And The Enemies Can Climb Anywhere",
+          "code": "AA1A-AAAR"
+        },
+        {
+          "name": "You And The Enemies Can Hit And Get Bumped And Grab Weapons Only You Can Anywhere",
+          "code": "A01A-AAA6"
+        },
+        {
+          "name": "You Can Do A Pick Up Animation",
+          "code": "A5AA-AAXY"
+        },
+        {
+          "name": "You Can Leave The Screen",
+          "code": "AFNT-AA1T"
+        },
+        {
+          "name": "You Can Throw Enemies And Weapons Straight",
+          "code": "ADBT-AAD8"
+        },
+        {
+          "name": "You Can't Pick Up Weapons And Enemies",
+          "code": "ABVT-AAXJ"
+        },
+        {
+          "name": "You Die One Time",
+          "code": "AWYT-AA2W"
+        },
+        {
+          "name": "You Get Hurt When Punching",
+          "code": "AWYT-AAPG"
+        },
+        {
+          "name": "You Never Die",
+          "code": "ARYT-AAXR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "P1 Invincibility",
+          "code": "FF46C7:001B"
+        },
+        {
+          "name": "Unlimited Energy",
+          "code": "FF4757:0032"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13026-00"
+      ],
+      "crc32": [
+        "721b5744"
+      ],
+      "action_replay": [
+        {
+          "name": "P1 Infinite Continues",
+          "code": "FF46CD:0009"
+        },
+        {
+          "name": "P2 Invincibility",
+          "code": "FF4777:001B"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13026-00",
+        "T-13063-00"
+      ],
+      "action_replay": [
+        {
+          "name": "P1 Infinite Health",
+          "code": "FF4757:0036"
+        },
+        {
+          "name": "P1 Infinite Lives",
+          "code": "FF46CB:000A"
+        },
+        {
+          "name": "Stage Modifier",
+          "code": "FF2575:0001"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13026-00",
+        "T-13063-00"
+      ],
+      "crc32": [
+        "721b5744",
+        "affb4b00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "P2 Infinite Continues",
+          "code": "FF477D:0009"
+        },
+        {
+          "name": "P2 Infinite Health",
+          "code": "FF4807:0036"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13026-00",
+        "T-13063-00"
+      ],
+      "crc32": [
+        "721b5744",
+        "affb4b00"
+      ],
+      "action_replay": [
+        {
+          "name": "P2 Infinite Lives",
+          "code": "FF477B:000A"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13063-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Can select 9 lives in the Options menu",
+          "code": "BF1T-BA74"
+        },
+        {
+          "name": "Can select up to 9 continues in the Option menu",
+          "code": "BF1T-AAG4"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AKFA-AA46"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AKFA-AA76"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AWYA-AA8N"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKXA-AA46"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FF46CB:0003"
+        },
+        {
+          "name": "Invincible",
+          "code": "FF46C7:0010"
+        },
+        {
+          "name": "P1 Invincibility (blinking)",
+          "code": "FF46C7:001B"
+        },
+        {
+          "name": "P2 Invincibility (blinking)",
+          "code": "FF4777:001B"
+        }
+      ]
+    }
+  ]
+}

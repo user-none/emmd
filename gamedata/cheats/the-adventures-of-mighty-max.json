@@ -1,0 +1,83 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "55f13a00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "D69A-AAGE"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "ATZA-AA4L\nATZT-AA28"
+        },
+        {
+          "name": "Invincibility",
+          "code": "BLMA-AN48\nDBMT-AN52"
+        },
+        {
+          "name": "Moon jump (slow descent)",
+          "code": "97VA-B942"
+        },
+        {
+          "name": "Moon jump (super slow descent)",
+          "code": "97VA-B940"
+        },
+        {
+          "name": "Untouchable",
+          "code": "RYYT-A6WE\nRYZA-A6WN"
+        },
+        {
+          "name": "Walk thru walls",
+          "code": "RZWA-C6Z6"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "24f1a3bb"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite health",
+          "code": "ATZA-AA7C\nATYT-AA8R"
+        },
+        {
+          "name": "Infinite time",
+          "code": "AT9A-AA90"
+        },
+        {
+          "name": "Moon jump (slow descent)",
+          "code": "97VA-B96L"
+        },
+        {
+          "name": "Moon jump (super slow descent)",
+          "code": "97VA-B96J"
+        },
+        {
+          "name": "Walk thru walls",
+          "code": "RZWA-C61R"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Infinite health",
+          "code": "ATZA-AA80\nATZA-AA2C"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "ATZA-AA20\nATZA-AA9L"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "D6ZA-AAA2"
+        }
+      ]
+    }
+  ]
+}

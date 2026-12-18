@@ -1,0 +1,106 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AMNA-AA6T"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ADNT-AADN"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "C5NT-AA5L"
+        },
+        {
+          "name": "Infinite Power Of Weapon",
+          "code": "ALRA-NA8Y"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "F4ZT-AA4T"
+        },
+        {
+          "name": "Infinite time for weapons",
+          "code": "ALMA-LA7L"
+        },
+        {
+          "name": "Multi-Jump",
+          "code": "AX1T-AA6N"
+        },
+        {
+          "name": "Pause the game and press A to enable free movement",
+          "code": "AANT-EAFN\nJANT-EAFL"
+        },
+        {
+          "name": "Pause the game and Press Right for an Extra Life, Up for Level Select Menu, C to change Weapons, and B for a Health Refill",
+          "code": "REMA-E6WA"
+        },
+        {
+          "name": "Pause the game and press UP for level select screen (when you unpause)",
+          "code": "AANT-EAEC"
+        },
+        {
+          "name": "Pause the game and press UP to enable free movement",
+          "code": "AANT-EAFN"
+        },
+        {
+          "name": "Start a new game with the auto-fire laser",
+          "code": "AMDT-AAGY\nALMA-LA7L"
+        },
+        {
+          "name": "Start a new game with the multi-directional laser",
+          "code": "A1DT-AAGY\nALMA-LA7L"
+        },
+        {
+          "name": "Start a new game with the ricochet laser",
+          "code": "AXDT-AAGY\nALMA-LA7L"
+        },
+        {
+          "name": "Start With 10 Energy Balls (Only Works On The Cool Difficulty Setting)",
+          "code": "BLXT-AAG6"
+        },
+        {
+          "name": "Start With 7 Energy Balls (Only Works On The Cool Difficulty Setting)",
+          "code": "A8XT-AAG6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Disable Enemies",
+          "code": "FFE3E7:0012"
+        },
+        {
+          "name": "Infinite Ammo (All Weapons)",
+          "code": "FFE9C9:0064"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFE9BB:000B"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFE9BF:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFE9D3:003B"
+        },
+        {
+          "name": "Max Health",
+          "code": "FFE9BD:000A"
+        },
+        {
+          "name": "Pause the game and press B for an Extra Life and Down for Level Select Menu",
+          "code": "FFED02:0908"
+        },
+        {
+          "name": "Pause the game and press Mode for Free Movement Mode",
+          "code": "FFED05:0007"
+        }
+      ]
+    }
+  ]
+}

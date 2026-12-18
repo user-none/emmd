@@ -1,0 +1,284 @@
+{
+  "title": "Rolling Thunder 2",
+  "category": "Games",
+  "developer": "Namco",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.0944
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14066-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-14066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Namco Hometek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3ace429b",
+          "md5": "3753ae738edf6f37203763f3a8a6e406",
+          "sha1": "1b451389910e6b353c713f56137863ce2aff109d",
+          "sha256": "b60696ae908c113f6e6130e8e6ec97603d5b0adc70575e3e1467315b3e475567",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rolling Thunder 2 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Brutal Business: Infiltrate and Destroy\n\nJackhammering machine-gun fire forces you to dive for cover through exploding grenades and spent shell casings. Wiping off powder burns, choking on smoky air; it's now or never. Take aim, and empty your magazine, spinning to drop that last terrorist creep behind you. Fingers numb from recoil you slam your last clip into your pistol... time to move on.\n\nAs super agent Leila or Albatross, only you command the street smarts and weapons expertise to thwart Geldra's plan for world domination. In Rolling Thunder 2, you'll infiltrate an evil empire that spans the globe from Miami's palm trees to Giza's towering pyramids.\n\n- Eight smoking megabits.\n- Team up with a fellow agent for killer two player simultaneous action.\n- Infinite continues with password."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1140-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1140"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c440f292",
+          "md5": "be1185a2620c2d64d75e8827e00e8b3d",
+          "sha1": "e8ae09b2945eac555d6f0d39a1f768724b221357",
+          "sha256": "532fa3f2700308d688ab22bd46bc31b4a389f61c0734d1dddf539dc2488bba03",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rolling Thunder 2 (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Bullets whiz past you... you dive into piles of spent shell casings to avoid exploding grenades... fingers numb from recoil, you slam your last clip into your pistol and take aim... you must destroy the terrorist organization called Geldra, or the world will never be the same!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14133-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ローリングサンダー２"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14133"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Namco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-11-19"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "965b2628",
+          "md5": "0a8fa7fc184a55b522e728e395699ec4",
+          "sha1": "6e15ce792fbe01b918b197deea320f953aa989cc",
+          "sha256": "04d7da205ce1bac0d131e75e5996873dcfa17b7dbf54bb88c42028cc3f821696",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rolling Thunder 2 (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "緊急指令!!………秘密組織「ネオゲルドラ」ヲ撃滅セヨ！\n\n世界を大混乱に陥れた「ネオゲルドラ」の恐怖の陰謀!! 特殊作戦部隊「ローリングサンダー」の出動だ！……戦いの舞台は、マイアミから灼熱のエジプトへとダイナミックに展開。２人同時プレイで戦力もアップ。イカす相棒と組んで悪の組織の野望をたたけ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Emergency orders!!........ Destroy the secret organization \"Neo Geldra\"!\n\nThe terrifying conspiracy of \"Neo Geldra\", which has thrown the world into chaos!! The special operations unit \"Rolling Thunder\" is deployed!..... The battle unfolds dynamically from Miami to scorching Egypt. Boost your fighting power with 2-player simultaneous play. Team up with a cool partner and crush the evil organization's ambitions!!"
+        }
+      ]
+    }
+  ]
+}

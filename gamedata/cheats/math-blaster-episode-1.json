@@ -1,0 +1,34 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AL0A-AA2Y\nAL1T-AA66\nAK9T-AA96\nAKAT-AA28\nAT4A-AA32\nAT4T-AA52"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AWDA-AA8W\nAV4A-AA2C\nAT4T-AA5W"
+        },
+        {
+          "name": "Infinite S",
+          "code": "AWPA-AA4N\nAWPA-AA7R"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite \"S\"",
+          "code": "FF0CD3:003F"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FF0D05:0009"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF0E47:0009"
+        }
+      ]
+    }
+  ]
+}

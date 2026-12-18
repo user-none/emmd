@@ -1,0 +1,138 @@
+{
+  "title": "The Ottifants",
+  "category": "Games",
+  "developer": "Graftgold",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 54
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK1531-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1531"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "41ac8003",
+          "md5": "651d4307d7feae3e7342ee2f3d824ef8",
+          "sha1": "4bb7cfc41ea7eaaed79ec402ec0d551c1e5c5bb6",
+          "sha256": "64efb1d013f5fcd8616dcc0b9d1cca245053b9b85988a8ae9112804211706cbe",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ottifants, The (Europe) (En,Fr,De,Es,It)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Bruno, the baby Ottifant, is in a fix. Father kidnapped by Aliens! Or so he thinks as he sets off along a trail of sweets that fell from dad's briefcase on the way to the office. Before his mission of mercy is over, he must brave a mutant army of toys, plants and machines - monsters through baby Otti-eyes."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK1531-00",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "de"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c6e3dd23",
+          "md5": "92c37e268b00bc8b3c5f5c7630c72874",
+          "sha1": "76d2606d12a94b10208324ad1ff3e295ef89f5f4",
+          "sha256": "d5fed78f3501678c8c1594667c744cfa16d8842ef24bd668324506d5e3cf63c6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ottifants, The (Europe) (De) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

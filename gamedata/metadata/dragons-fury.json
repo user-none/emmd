@@ -1,0 +1,233 @@
+{
+  "title": "Dragon's Fury",
+  "category": "Games",
+  "developer": "Technosoft",
+  "genres": [
+    "Pinball"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.1534
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48116-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "301034-0150"
+        },
+        {
+          "region": "eu",
+          "number": "301034-0150"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        },
+        {
+          "region": "eu",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-07"
+        },
+        {
+          "region": "eu",
+          "date": "1992-09-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "58037bc6",
+          "md5": "5fabe199a9dbc28df33598944140e1db",
+          "sha1": "bcbafa6c4ab0b16ddb4f316a1ef8c0eecd0cd990",
+          "sha256": "0817b65803bc206ee88f346b6ce0699ebee37b5175b7b995c7b30b1ccd43d165",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dragon's Fury (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Battle the Dark Forces of a Supernatural World in the Ultimate Video Pinball Game!\n\nPrepare yourself for the most fantastic time of your life! The wildly careening chrome ball is your only weapon in a gothic chamber of horrors filled with sorcerers, skeletal undeads and other unearthly creatures. Incredible graphics paint three action-packed scrolling playfields as well as six awesome bonus rounds where you'll battle dragons, vampire bats, live skulls and other evil monsters. Lose a ball and hear the chamber echo with taunting laughter. Do you have what it takes to score one billion points and defeat the Final Boss?"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-18053-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "デビルクラッシュＭＤ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Devil Crash MD"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18053"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Technosoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-10-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4c4caad8",
+          "md5": "f93c0545385edce6ccef288ac767c670",
+          "sha1": "58d447ecd6a6af9845cdd90ac3df0b5503535117",
+          "sha256": "9e9734a2904d61d27585496edad830e329dd6bfe4e5859c11535532046d07262",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Devil Crash MD (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "悪魔たちに呪われし世界を\n邪悪の呪縛より絶ち切れ！\nそして、取り戻せ、\n輝ける世界を！\n\n- 驚異の映像新世界！メガドライブ衝撃のピンボール・ゲームデビュー！\n- エキサイティングに進化した 最強のグラフィック＆ＢＧＭ！\n- 感性あふれる、華麗なオリジナルステージ＆サウンドの数々！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Sever the world cursed by demons from its evil bonds! And then, take back the shining world!\n\n- An astonishing new world of visuals! The Mega Drive's shocking pinball game debut!\n- The strongest graphics & BGM, evolved to be exciting!\n- Many gorgeous original stages & sounds, full of feeling!"
+        }
+      ]
+    }
+  ]
+}

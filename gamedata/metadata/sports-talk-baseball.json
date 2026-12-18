@@ -1,0 +1,89 @@
+{
+  "title": "Sports Talk Baseball",
+  "category": "Games",
+  "developer": "Sega CS2",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 6,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001211-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1211"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0deb79c2",
+          "md5": "dda511735e821d69c58ab19c4c9e5465",
+          "sha1": "e223513d9bcecb49a6798720f3195dbd1c34681c",
+          "sha256": "553eb97741c52e2c3ce668960c1f70231514f7fa3532f7cadcf370bb28ff1efe",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sports Talk Baseball (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Bottom of the ninth. Two outs, two on. The pitcher takes a long look and delivers. The steal is on! The catcher throws to second. Safe! Here's the three-two pitch. Ball four. This is trouble!\n\nSports Talk Baseball Delivers!\n\nNon-stop play-by-play announcing pulls you off your seat and into the batter's box. Slug with your bat high like Ruben Sierra or hammer with Cecil Fielder's wide-open stance. Watch Ken Griffey, Jr. scramble for shoe-string catches! \"Ironman\" Cal Ripken, Jr. dives for hard shots in the hole!\n\n500 Pro Players, 1991 Stats!\n\nGo to bat with Kirby Puckett, Roger \"The Rocket\" Clemens, and \"Doc\" Gooden. Sharpen your team with pinch hitters and ace relievers like Dennis Eckersley. Seasons stretch up to 162 games including pennant race. A bench-full of batting styles, searing pitcher control and Sega Sports Talk hit home with all the big league baseball you can handle. And Canseco's up next...\n\nReady at the plate. The wind-up. A fast ball! He swings... a-a-and... it's a long drive to deep center! Grand Slam!"
+        }
+      ]
+    }
+  ]
+}

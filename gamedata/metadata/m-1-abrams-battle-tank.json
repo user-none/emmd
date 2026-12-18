@@ -1,0 +1,110 @@
+{
+  "title": "M-1 Abrams Battle Tank",
+  "category": "Games",
+  "developer": "Realtime Games Software",
+  "genres": [
+    "Shooter",
+    "Vehicle Simulation"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1402-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1402"
+        },
+        {
+          "region": "eu",
+          "number": "1402"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991"
+        },
+        {
+          "region": "eu",
+          "date": "1991"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1e2f74cf",
+          "md5": "5377f8f1c83c521ccfb96457be9b2c78",
+          "sha1": "65248727b0b52106007ec1193832f16545db5378",
+          "sha256": "ff83dc53b33252d42ac624e11a2ce717428b75f48f2e56a20b3d38f78e6ca4ea",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "M-1 Abrams Battle Tank (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "World War III. You command the Abrams Battle Tank, 63 tons of mechanized fury and a highly-trained crew of four. Your bearing: 197. The recon map indicates an enemy base straight ahead, with hills rising steeply on either side. It's time to move out - zero hour in a 3-D world.\n\nThe Abrams Tank carries HEAT, AX and armor-piercing SABOT rounds for the 120mm cannon, plus a 7.62mm COAX machine gun. Easing around the hill, you scan the horizon. A column of Soviet T-62s at 2500 meters - just within range. Choose your ammo, load, and lock-on. Fire!\n\nThe enemy tank's armor shatters. You call up thermal imaging and strike out for the main road at 40 mph, while the fire-on-the-move TADS system frames the next tank with deadly accuracy. Unleash armor-melting HEAT shells at close range. Bull's eye! Enemy fire is all around, but it can't penetrate your Chobham armor.\n\nCheck the map at the Commander's Station, and review the mission status. But look out. There's an enemy relief column ahead. Prepare to lay smoke and reload, soldier, while Soviet choppers scream over the treetops."
+        }
+      ]
+    }
+  ]
+}

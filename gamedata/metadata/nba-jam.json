@@ -1,0 +1,349 @@
+{
+  "title": "NBA Jam",
+  "category": "Games",
+  "developer": "Iguana Entertainment",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Mega Net 2",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 97
+        },
+        {
+          "score": 96
+        },
+        {
+          "score": 93
+        },
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.1282
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-08132600",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81326"
+        },
+        {
+          "region": "eu",
+          "number": "T-81326-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Arena Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Arena Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-03-04"
+        },
+        {
+          "region": "eu",
+          "date": "1994-03-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "10fa248f",
+          "md5": "338b8ed45e02d96f1ed31eaab59eaf43",
+          "sha1": "99c5bc57fdea7f9df0cd8dec54160b162342344d",
+          "sha256": "9ee77c144505a10940976bb48e32600c83d5910c737612868ff6088faf3eb7f4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NBA Jam (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Boomshakalaka!\n\nThe ultimate arcade jam comes home! You control the super moves, amazing blocks and awesome slam dunks of the NBA's hottest stars!\n\n- Sky-walking slams - Cannonball, Tomahawk, Helicopter and more\n- Turbo boost for lightning-fast steals and intense rejections\n- 4-Player adaptable for true arcade competition\n- AutoStat saves your records and stats as you drive to the Championship\n\nNBA Jam puts you on the court and above-the-rim!\n\nFeaturing 54 NBA Stars from All 27 Teams"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev 1",
+      "id": "T-08132601",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81326"
+        },
+        {
+          "region": "eu",
+          "number": "T-81326-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Arena Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Arena Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "eb8360e6",
+          "md5": "234bf02f7f7b6fdad65890424d3a8a8f",
+          "sha1": "55f2b26a932c69b2c7cb4f24f56b43f24f113a7c",
+          "sha256": "d90d4ca8d00b4dade6d21650da2264fa64016daa779215ac06adfc04da31d610",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NBA Jam (USA, Europe) (Rev 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-XXXXX-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-04",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e35f7eee",
+          "md5": "b39d40a0c6779c1fc999a983d811b7ee",
+          "sha1": "1aad8b146ec1eb2a9823878fbfddc02efe3f6ad9",
+          "sha256": "90299d02aadedc823d6685992b32f172c7d71ffb4ba4e9bf18f92410224ed16a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NBA Jam (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-8103300",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ＮＢＡ ジャム"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-81033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-04-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "a6c6305a",
+          "md5": "d72f13bc94ad76c90deef86d5a138ff6",
+          "sha1": "2a88b2e1ecf115fa6246397d829448b755a5385e",
+          "sha256": "5aa7e5ccb1931c688f4f0cadea5d4b41440c6c4bbaad83b6bab547ceede31c1d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NBA Jam (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "NBA27チームのスーパープレイヤー54人が集まった、とってもホットなエキサイティングスポーツアクションゲーム・NBA JAM!\n\n- スラムダンク、キャノンボール何でもありのスーパープレーだ!\n- ターボを使えば、スーパーダンクや真正面からのブロックもできる!\n- 4人プレーもできる、みんなでやれば興奮まちがいなし!\n\nホットで熱いNBA JAM……あの臨場感が今!\n\nスラムダンクでフープを揺さぶれ!スリーポイントシュートでテクニックを見せつけろ!今までにない超ど派手なスーパーダンクを決めろ!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "54 superstar players from 27 NBA teams come together in NBA Jam, a really hot, exciting sports action game!\n\n- Slam dunks, cannonballs - anything goes in these super plays!\n- Use turbo and you can pull off super dunks and blocks head-on!\n- 4 players can play too - play with everyone and the excitement is guaranteed!\n\nHot and fiery NBA Jam... that sense of being there, now!\n\nShake the hoop with slam dunks! Show off your technique with three-point shots! Nail outrageous super dunks like never before!"
+        }
+      ]
+    }
+  ]
+}

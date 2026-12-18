@@ -1,0 +1,195 @@
+{
+  "title": "Wayne Gretzky and the NHLPA All-Stars",
+  "category": "Games",
+  "developer": "Time Warner Interactive",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 53
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-048416-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-48416"
+        },
+        {
+          "region": "eu",
+          "number": "T-48416-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Time Warner Interactive"
+        },
+        {
+          "region": "eu",
+          "name": "Time Warner Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-04"
+        },
+        {
+          "region": "eu",
+          "date": "1995-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c2c13b81",
+          "md5": "7841791f8e0d6cb6d776f7fcb338377f",
+          "sha1": "0b068f684e206139bcd592daba4613cbf634dd56",
+          "sha256": "49826617bc6ac5fdec027003a2abaa4bef01e50a6c82c9377169f7010718f728",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wayne Gretzky and the NHLPA All-Stars (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "If you're looking for the fastest, most realistic, action-packed ice-hockey game in the world, you don't have to take a slap-shot in the dark. Just team up with the legendary Wayne Gretzky and enjoy the hottest sport ever to hit the ice!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b963d264",
+          "md5": "2fc23c2ee4ec92583a1f4cb3dfd7cf68",
+          "sha1": "840e6d38f9ef3e56b093921d862a55e73c4a6e6c",
+          "sha256": "b5e991ca9f779fe8fc8ff6fd84894d30081a39ea6de52f7d91f47e11b27a0faa",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wayne Gretzky and the NHLPA All-Stars (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

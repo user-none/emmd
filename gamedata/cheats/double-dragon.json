@@ -1,0 +1,174 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "All Enemies Are Abobos",
+          "code": "SWLA-BCN0\nAWLA-AAE2\nACLA-AAE4"
+        },
+        {
+          "name": "All Enemies Are Lindas",
+          "code": "SWLA-BCN0\nARLA-AAE2\nACLA-AAE4"
+        },
+        {
+          "name": "All Enemies Are Rowpers",
+          "code": "SWLA-BCN0\nA4LA-AAE2\nACLA-AAE4"
+        },
+        {
+          "name": "All Enemies Are Williams",
+          "code": "SWLA-BCN0\nA0LA-AAE2\nACLA-AAE4"
+        },
+        {
+          "name": "Can reuse barrels, boxes, and rocks as many times as you want",
+          "code": "ABST-AAGR"
+        },
+        {
+          "name": "Enemies Are More Defensive",
+          "code": "LD0T-ADDR"
+        },
+        {
+          "name": "Enemies Don't Attack Nearly As Much",
+          "code": "ACCT-AMVE"
+        },
+        {
+          "name": "Enemies Move Faster On Missions 1, 2, & 4 / Enemies Move Slower On Mission 3",
+          "code": "BBNA-BNTE"
+        },
+        {
+          "name": "Enemies move faster on Missions 2 & 4 / Enemies move slower on Missions 1 & 3",
+          "code": "ABNA-BBTE"
+        },
+        {
+          "name": "Enemies Move Slower On All Stages",
+          "code": "BBNA-BNTJ"
+        },
+        {
+          "name": "Enemies Moves Faster On All Stages",
+          "code": "BBNA-BNTC"
+        },
+        {
+          "name": "Enemies Moves Slower",
+          "code": "BBNA-BNTR"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJ1A-AA7E"
+        },
+        {
+          "name": "Infinite Energy P1",
+          "code": "FDJA-AEZ6"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AVKT-AA7G"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AXKT-AA9A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "NT0A-AGDT"
+        },
+        {
+          "name": "Jump Higher",
+          "code": "EKET-AAG8"
+        },
+        {
+          "name": "Jump Much Higher",
+          "code": "MVET-AAG8"
+        },
+        {
+          "name": "Players & enemies land on their feet when thrown",
+          "code": "DEBA-ABTJ"
+        },
+        {
+          "name": "Start On Mission 2",
+          "code": "AECA-AAEW"
+        },
+        {
+          "name": "Start On Mission 3",
+          "code": "AJCA-AAEW"
+        },
+        {
+          "name": "Start On Mission 4",
+          "code": "ANCA-AAEW"
+        },
+        {
+          "name": "Teleport To The Top. See notes.",
+          "code": "JLWA-AA7C"
+        },
+        {
+          "name": "Tighter camera when walking left",
+          "code": "NAET-AADY\nNAET-AAE4"
+        },
+        {
+          "name": "Tighter camera when walking right",
+          "code": "2AET-AAGE\n2AET-AAHL"
+        },
+        {
+          "name": "Victory music is played on the title screen instead of the Opening theme",
+          "code": "DEGA-BCBN"
+        },
+        {
+          "name": "Walk Faster",
+          "code": "APNT-AAA2"
+        },
+        {
+          "name": "Walk Slower",
+          "code": "AFNT-AAA2"
+        },
+        {
+          "name": "Weapons Dissapear When Thrown Up Against A Wall",
+          "code": "4PCA-ALYG"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Able To Use Dynamite Over & Over Again",
+          "code": "FF0DD5:0000\nFF0E05:0000"
+        },
+        {
+          "name": "Boss theme music is never played",
+          "code": "009944:0000"
+        },
+        {
+          "name": "Boss theme music is played throughout the entire game",
+          "code": "009944:8158"
+        },
+        {
+          "name": "Enemy modifiers",
+          "code": "FF0A47:0002\nFF0B87:0002\nFF0CC7:0002\nFF0E07:0002\nFF0F47:0002\nFF1087:0002\nFF11C7:0002\nFF1307:0002\nFF1447:0002\nFF1587:0002"
+        },
+        {
+          "name": "Kill Enemies With 1 Hit - Player 1",
+          "code": "FF081D:00FF"
+        },
+        {
+          "name": "Kill Enemies With 1 Hit - Player 2",
+          "code": "FF095D:00FF"
+        },
+        {
+          "name": "Most attacks don't knock enemies down",
+          "code": "002F50:046D"
+        },
+        {
+          "name": "Rapid Score Gain P1",
+          "code": "FF088C:0800"
+        },
+        {
+          "name": "Rapid Score Gain P2",
+          "code": "FF09CC:0800"
+        },
+        {
+          "name": "Super Strength - Player 1",
+          "code": "FF081D:0008"
+        },
+        {
+          "name": "Super Strength - Player 2",
+          "code": "FF095D:0008"
+        }
+      ]
+    }
+  ]
+}

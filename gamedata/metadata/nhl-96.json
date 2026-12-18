@@ -1,0 +1,156 @@
+{
+  "title": "NHL 96",
+  "category": "Games",
+  "developer": "High Score Entertainment",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172036-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "748001"
+        },
+        {
+          "region": "eu",
+          "number": "E334SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-10-06"
+        },
+        {
+          "region": "eu",
+          "date": "1995-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "8135702c",
+          "md5": "89e7e0fbe8db82b1f2dd7beafcc4e7fb",
+          "sha1": "7204633fbb9966ac637e7966d02ba15c5acdee6b",
+          "sha256": "dce28c858bb368d8095267e04a8bdff17d913787efd783352334b0dba1e480da",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NHL 96 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Puck Stops Here\n\nStrap on your helmet and cinch up your skates because this is ice hockey, not nice hockey, a fast and furious all-out assault on your senses, where breakaways are met with bone-quaking body checks and the five hole looks more like a buttonhole. Skate faster, stop quicker, line it up and let it fly - this is the ultimate in breakneck, blistering sports action.\n\nNew in '96\n- Smarter skaters: Teammates break to the slot when you're blazing up the wing and cover for players out of position on D.\n- Tougher goalies: Stingy goalies make these opponents tougher to beat.\n- Five minute major penalties\n- New moves and more ways to score: One-time passing, give and go and the Spin-O-Rama.\n- All-new sound effects and music: Pucks clanging off the post, chanting crowds and the rocking sports anthem \"Get Ready for This.\"\n- Elaborate on-ice Stanley Cup ceremony: If you want to see the ceremony, you have to win the Cup."
+        }
+      ]
+    }
+  ]
+}

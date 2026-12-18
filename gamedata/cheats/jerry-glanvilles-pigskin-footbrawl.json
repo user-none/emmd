@@ -1,0 +1,20 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Time",
+          "code": "FFB981:00CD"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFB79D:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FFB79F:00"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "title": "Splatterhouse 3",
+  "category": "Games",
+  "developer": "Now Production",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        },
+        {
+          "score": 81
+        },
+        {
+          "score": 77
+        },
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.1835
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14086-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-14086"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Namco Hometek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "00f05d07",
+          "md5": "8c2a9b15ba24b611c895efd49c175ebe",
+          "sha1": "7f29f00ec724e20cb93907f1e33ac4af16879827",
+          "sha256": "8c7737912cf948a606a683e32f4b6a0a4303215cdc99b39fbc5976c196c45710",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Splatterhouse 3 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "He's Back...\n\n- 16 megs of terror!\n- Multiple endings!\n- Non-linear game play!\n- Nasty new weapons!\n- Password support!"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-14086-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2150368,
+          "crc32": "42b8b1c2",
+          "md5": "213ea4f6ca943feae9572dbb98440871",
+          "sha1": "f28fe57be9880e1c3200bad7726521e18695235b",
+          "sha256": "15a77771d27bfd7b36e50f22574e28840f7751069fe2a4bfa319ffe05bd25bb5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Splatterhouse 3 (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14163-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スプラッターハウスPART3"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Splatterhouse Part 3"
+        },
+        {
+          "region": "kr",
+          "language": "en",
+          "title": "Splatterhouse Part 3"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14153"
+        },
+        {
+          "region": "kr",
+          "number": "GM1690JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Namco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-03-19"
+        },
+        {
+          "region": "kr",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "31b83d22",
+          "md5": "7277b3202363800a03e6790d3810f362",
+          "sha1": "1fcb8adfdb19cb772adabac14e78c560d4f2e718",
+          "sha256": "5711073c57dcbd999cb89a74fe1aee0662ba147f10d7db9b52656dfa2e822220",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Splatterhouse Part 3 (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "満月の夜に闇が降る・・・\n\n魔窟と化した我家、姿を消した妻ジェニファーと息子ディビッド。変身による強力なパワーと多彩な技を身につけた新生リックが、家族への愛がため、憎むべき邪神の一族に立ち向かう。死闘の夜が、君を戦慄の渦に巻き込んでいく・・・！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "On the night of the full moon, darkness falls...\n\nHis home turned into a den of evil, his wife Jennifer and son David vanished. Reborn with powerful strength and a variety of moves through transformation, Rick stands against the hateful clan of the evil god for the love of his family. A night of deadly combat draws you into a whirlpool of terror...!"
+        }
+      ]
+    }
+  ]
+}

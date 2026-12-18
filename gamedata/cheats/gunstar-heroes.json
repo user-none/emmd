@@ -1,0 +1,344 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "G-004103-00"
+      ],
+      "code": "AJBT-AA5R"
+    },
+    {
+      "ids": [
+        "MK-01077-00"
+      ],
+      "code": "AJBT-AA5R"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "G-004103-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Life",
+          "code": "AL4T-AA4W\nATLT-CA9J\nATKA-CA3T"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R04A-A61R\nR03A-A6XN\nRYKA-C6VY\nRYKA-C6ZR"
+        },
+        {
+          "name": "Invincibility - Both Players (Blinking)",
+          "code": "AM5A-AA7T"
+        },
+        {
+          "name": "Keep Second Slot Weapon After The Death",
+          "code": "AM0A-AA6W"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-01077-00"
+      ],
+      "crc32": [
+        "b813cf0d"
+      ],
+      "game_genie": [
+        {
+          "name": "Always have 999 vitality (infinite vitality)",
+          "code": "AM2T-AA4N"
+        },
+        {
+          "name": "Infinite Vitality",
+          "code": "AL4T-AA3W\nATLT-CA5J\nATJT-CA7T"
+        },
+        {
+          "name": "Invincibility - Both Players (Blinking)",
+          "code": "AM5A-AA28"
+        },
+        {
+          "name": "Keep Second Slot Weapon After The Death",
+          "code": "AM0A-AA2A"
+        },
+        {
+          "name": "Pink Roader starts with 1 HP",
+          "code": "ACMT-LAFE"
+        },
+        {
+          "name": "Pink Roader starts with 9999 HP",
+          "code": "B4MT-LRPE"
+        },
+        {
+          "name": "Protection from falling off screen",
+          "code": "AAJT-CAFA"
+        },
+        {
+          "name": "Start stage 1 with 500 vitality instead of 100",
+          "code": "8X1T-ACGJ"
+        },
+        {
+          "name": "Start stage 1 with 999 vitality instead of 100",
+          "code": "691T-AGGJ"
+        },
+        {
+          "name": "Start stage 2 with 500 vitality instead of 120",
+          "code": "8X1T-ACGL"
+        },
+        {
+          "name": "Start stage 2 with 999 vitality instead of 120",
+          "code": "691T-AGGL"
+        },
+        {
+          "name": "Start stage 3 with 500 vitality instead of 140",
+          "code": "8X1T-ACGR"
+        },
+        {
+          "name": "Start stage 3 with 999 vitality instead of 140",
+          "code": "691T-AGGR"
+        },
+        {
+          "name": "Start stage 4 with 500 vitality instead of 160",
+          "code": "8X1T-ACG0"
+        },
+        {
+          "name": "Start stage 4 with 999 vitality instead of 160",
+          "code": "691T-AGG0"
+        },
+        {
+          "name": "Start stage 5 with 500 vitality instead of 180",
+          "code": "8X1T-ACHT"
+        },
+        {
+          "name": "Start stage 5 with 999 vitality instead of 180",
+          "code": "691T-AGHT"
+        },
+        {
+          "name": "Start stage 6 with 500 vitality instead of 200",
+          "code": "8X1T-ACHW"
+        },
+        {
+          "name": "Start stage 6 with 999 vitality instead of 200",
+          "code": "691T-AGHW"
+        },
+        {
+          "name": "Start with chaser weapon",
+          "code": "BXTT-CAF6"
+        },
+        {
+          "name": "Start with fire weapon",
+          "code": "CDTT-CAF6"
+        },
+        {
+          "name": "Start with lightning weapon instead of force",
+          "code": "BDTT-CAF6"
+        },
+        {
+          "name": "Valvalion Starts With 1 HP",
+          "code": "AAWA-JABC"
+        },
+        {
+          "name": "Valvalion Starts With 9999 HP",
+          "code": "B2WA-JRKC"
+        },
+        {
+          "name": "Vitality-up worth much more",
+          "code": "HX6T-BAKN"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-01077-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Boss becomes Duck Battlation",
+          "code": "FFC980:0398"
+        },
+        {
+          "name": "Boss becomes Green",
+          "code": "FFC980:0564"
+        },
+        {
+          "name": "Boss becomes seven force",
+          "code": "FFC980:0488"
+        },
+        {
+          "name": "Control P1 in Demostration Mode",
+          "code": "FFA475:0000"
+        },
+        {
+          "name": "Infinite Life P1",
+          "code": "FFA424:03E7"
+        },
+        {
+          "name": "Infinite Life P2",
+          "code": "FFA625:00FF"
+        },
+        {
+          "name": "P1 controlled by CPU",
+          "code": "FFA475:0010"
+        },
+        {
+          "name": "Player 1 always has 999999999 score",
+          "code": "FFA464:0999\nFFA466:9999\nFFA468:9900"
+        },
+        {
+          "name": "Player 2 always has 999999999 score",
+          "code": "FFA664:0999\nFFA666:9999\nFFA668:9900"
+        },
+        {
+          "name": "Primary Weapon P1 - Chaser",
+          "code": "FFA46F:0C"
+        },
+        {
+          "name": "Primary Weapon P1 - Fire",
+          "code": "FFA46F:10"
+        },
+        {
+          "name": "Primary Weapon P1 - Force",
+          "code": "FFA46F:04"
+        },
+        {
+          "name": "Primary Weapon P1 - Lightning",
+          "code": "FFA46F:08"
+        },
+        {
+          "name": "Primary Weapon P2 - Chaser",
+          "code": "FFA66F:0C"
+        },
+        {
+          "name": "Primary Weapon P2 - Fire",
+          "code": "FFA66F:10"
+        },
+        {
+          "name": "Primary Weapon P2 - Force",
+          "code": "FFA66F:04"
+        },
+        {
+          "name": "Primary Weapon P2 - Lightning",
+          "code": "FFA66F:08"
+        },
+        {
+          "name": "Secondary Weapon P1 - Chaser",
+          "code": "FFA471:0C"
+        },
+        {
+          "name": "Secondary Weapon P1 - Fire",
+          "code": "FFA471:10"
+        },
+        {
+          "name": "Secondary Weapon P1 - Force",
+          "code": "FFA471:04"
+        },
+        {
+          "name": "Secondary Weapon P1 - Lightning",
+          "code": "FFA471:08"
+        },
+        {
+          "name": "Secondary Weapon P2 - Chaser",
+          "code": "FFA671:0C"
+        },
+        {
+          "name": "Secondary Weapon P2 - Fire",
+          "code": "FFA671:10"
+        },
+        {
+          "name": "Secondary Weapon P2 - Force",
+          "code": "FFA671:04"
+        },
+        {
+          "name": "Secondary Weapon P2 - Lightning",
+          "code": "FFA671:08"
+        },
+        {
+          "name": "Stage Select - Stage 1",
+          "code": "FFA205:00"
+        },
+        {
+          "name": "Stage Select - Stage 2",
+          "code": "FFA205:04"
+        },
+        {
+          "name": "Stage Select - Stage 3",
+          "code": "FFA205:08"
+        },
+        {
+          "name": "Stage Select - Stage 4",
+          "code": "FFA205:0C"
+        },
+        {
+          "name": "Stage Select - Stage 5",
+          "code": "FFA205:10"
+        },
+        {
+          "name": "Stage Select - Stage 6",
+          "code": "FFA205:14"
+        },
+        {
+          "name": "Stage Select - Stage 7",
+          "code": "FFA205:18"
+        },
+        {
+          "name": "Untouchable",
+          "code": "FFA47D:0015"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-01077-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Control P2 in Demostration Mode",
+          "code": "FFA675:0000"
+        },
+        {
+          "name": "P2 controlled by CPU",
+          "code": "FFA675:0010"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-01077-00"
+      ],
+      "crc32": [
+        "866ed9d0"
+      ],
+      "game_genie": [
+        {
+          "name": "Hit Anywhere",
+          "code": "AC4T-AA6L\nFL4T-AAEN\nAW4T-AA76"
+        },
+        {
+          "name": "Infinite Vitality",
+          "code": "AL4T-AA3A\nATLT-CA40\nATJT-CA68"
+        },
+        {
+          "name": "Invincibility",
+          "code": "A42T-AA60"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "R04A-A6Z6\nR03A-A6V4\nRYJT-C6ZC\nRYKA-C6T6"
+        },
+        {
+          "name": "Invincibility - Both Players (Blinking)",
+          "code": "AM5A-AA3T"
+        },
+        {
+          "name": "Keep Second Slot Weapon After The Death",
+          "code": "AM0A-AA2W"
+        },
+        {
+          "name": "Protection against most hits",
+          "code": "AL4T-AA3A"
+        }
+      ]
+    }
+  ]
+}

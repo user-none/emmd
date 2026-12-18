@@ -1,0 +1,110 @@
+{
+  "title": "Frogger",
+  "category": "Games",
+  "developer": "Morning Star Multimedia",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "E"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50901-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-50901"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Majesco Sales"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1998-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ea2e48c0",
+          "md5": "a5ef16bf634e12cb959da662858bae94",
+          "sha1": "c0ccfec43ea859ab1e83293a38cfb302c0191719",
+          "sha256": "8292a47c043cbac14c61db3b7d43f78c0bc0eea3277f7d2ea76eeac415382ddc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Frogger (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Why Did the Frog Cross the Road?\n\nCertainly not to be splattered by high-speed traffic, raging rivers, hungry alligators, slithering snakes, and crazy crocodiles!\n\nIn Frogger, the timeless arcade classic, the goal of the game is simple, to safely maneuver 5 frogs across five lanes of busy traffic, a fast moving river, three lanes of treacherous logs, two lanes of swimming turtles, while avoiding snakes, alligators and crocodiles. Sounds easy? You'll need lots of skill, and a bit of luck, as you hop to victory, while trying not to become a highway statistic by leaving your \"mark\" on the roadway!\n\n- Classic arcade style game play!\n- Multiple levels!\n- For one or two players!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev 1",
+      "id": "T-50901-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-50901"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Majesco Sales"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "fd75bc31",
+          "md5": "d3c5e6f66394fb4fb5bbdf52c6ccbd4e",
+          "sha1": "23ba1eefb2023d014e22712a0c4f19ca34384636",
+          "sha256": "acad5256839bcb17274dc4fbca68f75fff8ed60b5618f0f60920e728c85a3425",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Frogger (USA) (Rev 1)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

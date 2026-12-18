@@ -1,0 +1,135 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Balls",
+          "code": "FFF5A3:0003"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "5fe351b8",
+        "6e5aee10"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite lives for player 1 (1-player game)",
+          "code": "R1GA-A6ZT"
+        },
+        {
+          "name": "Infinite lives for player 1 (2-player game)",
+          "code": "J35T-AA7R"
+        },
+        {
+          "name": "Infinite lives Player 2",
+          "code": "C35T-AA88"
+        },
+        {
+          "name": "Player 1 starts with 1 life",
+          "code": "AF1T-AAGR"
+        },
+        {
+          "name": "Player 1 starts with 100 bonus points",
+          "code": "NV1T-AAGJ"
+        },
+        {
+          "name": "Player 1 starts with 2 lives",
+          "code": "AK1T-AAGR"
+        },
+        {
+          "name": "Player 1 starts with 20 bonus points",
+          "code": "CV1T-AAGJ"
+        },
+        {
+          "name": "Player 1 starts with 4 lives",
+          "code": "AV1T-AAGR"
+        },
+        {
+          "name": "Player 1 starts with 5 bonus points",
+          "code": "AZ1T-AAGJ"
+        },
+        {
+          "name": "Player 1 starts with 5 lives",
+          "code": "AZ1T-AAGR"
+        },
+        {
+          "name": "Player 1 starts with 50 bonus points",
+          "code": "GK1T-AAGJ"
+        },
+        {
+          "name": "Player 1 starts with 6 lives",
+          "code": "A31T-AAGR"
+        },
+        {
+          "name": "Player 1 starts with 7 lives",
+          "code": "A71T-AAGR"
+        },
+        {
+          "name": "Player 1 starts with 8 lives",
+          "code": "BB1T-AAGR"
+        },
+        {
+          "name": "Player 1 starts with 9 lives",
+          "code": "BF1T-AAGR"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "81f939de"
+      ],
+      "game_genie": [
+        {
+          "name": "Player 2 starts with 1 life",
+          "code": "AF1T-AAG4"
+        },
+        {
+          "name": "Player 2 starts with 100 bonus points",
+          "code": "NV1T-AAGY"
+        },
+        {
+          "name": "Player 2 starts with 2 lives",
+          "code": "AK1T-AAG4"
+        },
+        {
+          "name": "Player 2 starts with 20 bonus points",
+          "code": "CV1T-AAGY"
+        },
+        {
+          "name": "Player 2 starts with 4 lives",
+          "code": "AV1T-AAG4"
+        },
+        {
+          "name": "Player 2 starts with 5 bonus points",
+          "code": "AZ1T-AAGY"
+        },
+        {
+          "name": "Player 2 starts with 5 lives",
+          "code": "AZ1T-AAG4"
+        },
+        {
+          "name": "Player 2 starts with 50 bonus points",
+          "code": "GK1T-AAGY"
+        },
+        {
+          "name": "Player 2 starts with 6 lives",
+          "code": "A31T-AAG4"
+        },
+        {
+          "name": "Player 2 starts with 7 lives",
+          "code": "A71T-AAG4"
+        },
+        {
+          "name": "Player 2 starts with 8 lives",
+          "code": "BB1T-AAG4"
+        },
+        {
+          "name": "Player 2 starts with 9 lives",
+          "code": "BF1T-AAG4"
+        }
+      ]
+    }
+  ]
+}

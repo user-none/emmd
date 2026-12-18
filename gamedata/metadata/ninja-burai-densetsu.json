@@ -1,0 +1,137 @@
+{
+  "title": "Ninja Burai Densetsu",
+  "category": "Games",
+  "developer": "SIMS",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.8649
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4524-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "忍者武雷伝説"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4524"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-12-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a8d828a0",
+          "md5": "d1263fb5efd1af669a0df2a45689c3f5",
+          "sha1": "9cc3419ca7ecaf0d106aa896ffc0266c7145fff7",
+          "sha256": "212c70be20c8a29f11c5392a06207e43c2bff07e716a4d3cbf2d046f684a3cef",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ninja Burai Densetsu (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "妖魔と化した信長を倒すのだ!!\n\n草薙の剣の魔力に負け、妖魔と化してしまった信長を倒し、戦乱の世に平和をとり戻すため、武雷は、今旅立った!!\n\n- 戦国RPGシミュレーション 装備や戦力を増強し、各地で仲間も増やしながら戦を繰り返し、武雷と\"風の軍団\"は、最終目的地の信長の居城を目指す。\n- 戦闘はアニメーション 戦闘は、奥行きある横スクロールのアニメーション。サンプリングによるリアルな音声とも相まって、臨場感は極めつけ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Defeat Nobunaga, who has become a demon!!\n\nTo defeat Nobunaga, who succumbed to the magic power of the Kusanagi sword and turned into a demon, and to restore peace to a war-torn age, Burai has now set out on his journey!!\n\n- Sengoku RPG simulation: Strengthening their equipment and forces and gaining allies in each region as they fight battle after battle, Burai and the \"Wind Army\" head for their final destination, Nobunaga's castle.\n- Battles are animated: Battles are side-scrolling animations with depth. Combined with realistic sampled voices, the sense of presence is second to none!!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00005502-00",
+      "id_use": "reused",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1991-05-28",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "49089471",
+          "md5": "cf1e43413cea0a0dbedaa814a4afe1ec",
+          "sha1": "5c7bf27ec6cc81b9a9888025fbfa6dcb57d3eae5",
+          "sha256": "fa13865618c331cdfeb0948d6198cfa88e3696e7462b5c9099c133905bc3f781",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ninja Burai Densetsu (Japan) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

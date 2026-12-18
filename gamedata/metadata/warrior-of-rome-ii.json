@@ -1,0 +1,177 @@
+{
+  "title": "Warrior of Rome II",
+  "category": "Games",
+  "developer": "Micronet",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.95
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-22056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "22056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Micronet"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "cd8c472a",
+          "md5": "8ab12498223286f3a4e519ce34f93e49",
+          "sha1": "fe4e3684212f1e695bdf4a4c41999fac773259f4",
+          "sha256": "d480661cd7ac3cf4c74f10b0dae642921b1668d9e9a75fcf0f1d43fb5afd6efd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Warrior of Rome II (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The danger and action of the Roman era are recreated in this 8-Meg, 1 or 2-player military simulation spectacular! Plot and maneuver your forces as they battle the menacing armies of ancient Persia, Egypt and Arabia. Sail the Mediterranean in search of new lands to master in glorious triumph!\n\n- Over 15 maps to conquer for hundreds of hours of game play\n- Message and status windows to plot strategy\n- 2-Player simultaneous \"Real-Time\" action\n- Split screen for head to head action\n- Game save feature with battery back-up\n- 3 different game play modes"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-22056-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Caesar no Yabou II"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "シーザーの野望II"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-22063"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Micronet"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-05-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4f327b3a",
+          "md5": "7d24825ec576fea887989b48338877e3",
+          "sha1": "cdb2f47bde3ff412c7b1f560637f2ccec023980f",
+          "sha256": "5cf06e2295be5cdcc029c5432fc048a7907b272747fc4a29ab47e9cd0768dd60",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Caesar no Yabou II (Japan)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

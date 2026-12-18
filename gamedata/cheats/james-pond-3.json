@@ -1,0 +1,124 @@
+{
+  "master_codes": [
+    {
+      "code": "RHRB-8606",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Each Moon You Collect is Worth 4 [Instead Of Only 1]",
+          "code": "SCWA-1TWC"
+        },
+        {
+          "name": "Each Moon You Collect is Worth 8 [Instead Of Only 1]",
+          "code": "SCWA-1AWC"
+        },
+        {
+          "name": "Enabled Cheat Code Cheese/Mines Destroyed- All/Stiltonium Machines Disabled-All",
+          "code": "RF2T-06WL"
+        },
+        {
+          "name": "Enabled Cheat Code Level Select - All Map Game Open",
+          "code": "BTVA-YA4C\nAAWT-YA30"
+        },
+        {
+          "name": "Enabled Cheat Code Music Test/Sfx Test/Start Level/In Options",
+          "code": "RH7T-W600\nRH8A-W6W8\nRH8A-W6TT\nRH8A-W6XG\nRF2T-06W0"
+        },
+        {
+          "name": "Enabled Cheat Code Play As Frog",
+          "code": "RE2A-06WC"
+        },
+        {
+          "name": "Enabled Cheat Code Start Game Invincibility",
+          "code": "RFAT-060Y"
+        },
+        {
+          "name": "Enabled Cheat Code Start Game The X-Ray Specs",
+          "code": "RE2T-06T0"
+        },
+        {
+          "name": "Enabled Cheat Code Start Game With 1 Fish",
+          "code": "RF2T-06V8"
+        },
+        {
+          "name": "Enabled Cheat Code Start Game With 5 Fish",
+          "code": "RF2T-06VT"
+        },
+        {
+          "name": "Enabled Cheat Code Start Game With 9 Lives",
+          "code": "RFAT-06ZC"
+        },
+        {
+          "name": "Enabled Cheat Code Start Game With Homing Cupcakes/Need To Have A Weapon",
+          "code": "RF2T-06VG"
+        },
+        {
+          "name": "Enabled Unused Feature Cheat Code Moon Gravity",
+          "code": "RG2T-06X8"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AA4T-0AGW"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AA5A-0AGW"
+        },
+        {
+          "name": "Invincibility",
+          "code": "A63A-137R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "D3AT-0N9A\nDXNT-0N46"
+        },
+        {
+          "name": "Start a new game with springs",
+          "code": "RFJT-06VY"
+        },
+        {
+          "name": "Super Slow Descent",
+          "code": "WVBT-0GDR"
+        },
+        {
+          "name": "Ultra High Jump",
+          "code": "AKAT-0AAW"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enabled Cheat Code Level Select - All Map Game Open",
+          "code": "FFFD05:00FF"
+        },
+        {
+          "name": "Enabled Cheat Code Start Game Invincibility",
+          "code": "FFFCFD:00FF"
+        },
+        {
+          "name": "Enabled Cheat Code Start Game With 1 Fish",
+          "code": "FFFD01:00FF"
+        },
+        {
+          "name": "Infinite Crescents",
+          "code": "FFFCD1:0063"
+        },
+        {
+          "name": "Infinite Fish",
+          "code": "FFFAA1:0003"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFFA9F:0009"
+        },
+        {
+          "name": "Infinite Orange Fish (Health Bar)",
+          "code": "FFFAA1:0004"
+        }
+      ]
+    }
+  ]
+}

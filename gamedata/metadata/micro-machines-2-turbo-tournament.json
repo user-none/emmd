@@ -1,0 +1,169 @@
+{
+  "title": "Micro Machines 2: Turbo Tournament",
+  "category": "Games",
+  "developer": "Big Red Software",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 8,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 95
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 62
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-120096-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-120096-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Codemasters"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-11-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "42bfb7eb",
+          "md5": "a145194b26c433c8a7159a00bafaba06",
+          "sha1": "ab29077a6a5c2ccc777b0bf22f4d5908401f4d47",
+          "sha256": "57fa3662f589929d180648090104f8c802894602a6f660755121cb44918f382c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Micro Machines 2 - Turbo Tournament (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Micro Machines Is The Overhead Arcade Racer!\n\nOnly with a Sega 4 Player Adapter: 3 or 4 players simultaneously or by sharing your joypads up to 8 players can race. Enjoy Party Mode!\n\n2 Player Share Option\n\n- 2 Players simultaneously\n- Head to Head, Challenge, Knockouts, Super League, Time Trials\n- Over 50 interactive courses with animated hazards\n- All new mini micros option\n- 16 player knockout tournament\n- 1-8 player action with a Sega 4 player adapter\n- Wild music and FX"
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "T-120096-50",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "01c22a5d",
+          "md5": "37a2f11d27e7e51e62e98626c88b9094",
+          "sha1": "cb5fb33212592809639b37c2babd72a7953fa102",
+          "sha256": "9209241472f0e78f23405bb265c7c108c25413d9a01ec1455f4e2d17d80c188c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Micro Machines 2 - Turbo Tournament (Europe) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "51c9f851",
+          "md5": "0980fec3d90834b4c7656b8a6f9bb394",
+          "sha1": "b845c091379fd24dbe7bf93ae840dfe3b9a60ce4",
+          "sha256": "6716babc20ce337eea23035d98edaaaeca83b591bce9859cf8adc27356b064c7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Micro Machines 2 - Turbo Tournament (Europe) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

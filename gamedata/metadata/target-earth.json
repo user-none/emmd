@@ -1,0 +1,309 @@
+{
+  "title": "Target Earth",
+  "category": "Games",
+  "developer": "NCS",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0967
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-25046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-25046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "DreamWorks"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "cddf62d3",
+          "md5": "ae816c5017578267060fd4733586cba7",
+          "sha1": "e19f7a02f140882e0364f11cd096aec712e56f83",
+          "sha256": "3fdb9dd4e1c98760ec2c57af08f1c172a9f964a695c3f07e8a28c4eb5819082d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Target Earth (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Earth Needs You!\n\nEnemy Chron cyborgs are attacking Earth and its space bases with lightning fury. Everyone you know and love is about to be captured and turned into cyborgs by Chron... unless you come to Earth's defense.\n\nYou are Rex, Commander of the Earth Defense League Assault Suit Unit. The Assault Suit is twelve feet of mechanized plated battle armor. Inside you control the most powerful weapons known to man. But... your enemy is half machine!\n\nThe story of Target Earth unfolds through eight separate missions of combat fun, action and excitement. From the battle for control of Jupiter's Ganymede Space Base to the final destruction of the Chron Flagship, each level confronts you with awesome challenges and discoveries.\n\nComplete all eight missions and you will save Earth and uncover the true legacy of Chron. But fail and Earth will become a robotic nightmare. With Target Earth, the power to win is in your hands!"
+        }
+      ]
+    },
+    {
+      "label": "Switch Online",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-25046-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1d822c3a",
+          "md5": "109cec8f208a5a99f09b3f878c5d735d",
+          "sha1": "e9a02fb63f017115de977c199f6da9a5d7ed31ea",
+          "sha256": "7df1feedf0875137f4995a535ce0ef58584a102c93ebd0690d4de24aff046071",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Target Earth (USA, Europe) (Switch Online)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-25013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "重装騎兵レイノス"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Juusou Kihei Leynos"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-25013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Masaya"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-03-16"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "81a2c800",
+          "md5": "ea778ca85d7a5d0d1b69ae0c44c54204",
+          "sha1": "332886d9fe7823092fed6530781269b60f24d792",
+          "sha256": "db851cc12d7adbe238008cf2a66d750c89f03f36f88649ee1b1128d43b9e9f27",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Juusou Kihei Leynos (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "第3次世界大戦から数年たった西暦2096年。平和を取り戻した地球、及び惑星では枯渇した資源を補給すべく、大規模な外惑星資源探査計画が進められていた。しかし主要各国間にその権利をめぐる争いが絶えず、ついに人類は第4次世界大戦という悲しい道を選択してしまう。その戦争のかげで外宇宙探査隊は見捨てられ、連絡が途絶えてしまったことを、いったい幾人の人が知っていただろうか。そして終戦。今度こそ戦争の悲劇をくり返さぬようにと、治安維持のため、外惑星条約機構軍が結成されたが、そんな折、木星の衛星「ガニメデ」の資源採掘基地が何者かによって攻撃された……。\n\nテンションの高いストーリー設定の中、ロボットアクションに主眼をおいたシューティングゲームです。多方向スクロールによって迫力のある広大なバトルフィールドを再現し、リアルタイムのストーリーに沿って、①敵襲　②脱出　③大気圏突入　④前線基地　⑤奇襲　⑥総攻撃　⑦スペースコロニー　⑧終局の8つのバリエーションを楽しむことができます。その他、豊富なオプション武器によるパワーアップも大きな特徴のひとつです。美しいグラフィックとエキサイティングなBGMの中で繰り広げられる、アクションシューティングゲームの決定版！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The year 2096, several years after World War III. On an Earth where peace had been restored, and on its planets, a large-scale outer-planet resource exploration program was underway to replenish depleted resources. But disputes over those rights among the major nations never ceased, and humanity finally chose the sad path of World War IV. How many people knew that, in the shadow of that war, the outer space exploration corps had been abandoned and all contact with them lost? Then the war ended. To keep the peace and ensure the tragedy of war would never be repeated, the Outer Planet Treaty Organization forces were formed - but just then, the resource mining base on Jupiter's moon \"Ganymede\" was attacked by someone...\n\nSet within a high-tension story, this is a shooting game focused on robot action. Multi-directional scrolling recreates a vast, powerful battlefield, and following the real-time story you can enjoy 8 variations: (1) Enemy Attack (2) Escape (3) Atmospheric Entry (4) Front Line Base (5) Surprise Attack (6) All-Out Attack (7) Space Colony (8) Finale. Another major feature is power-ups from a wealth of optional weapons. Unfolding amid beautiful graphics and exciting BGM, this is the definitive action shooting game!"
+        }
+      ]
+    },
+    {
+      "label": "Switch Online",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-25013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Juusou Kihei Leynos"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "01278f1c",
+          "md5": "1d93a0b3b7c86b9957036677557c9efd",
+          "sha1": "026d78be4549e3cfac64c08ebd2e43f634f5aa49",
+          "sha256": "9da2b830ced7756a3d366669aec6e787de39ae7c922cae5000cbd8160f3b7190",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Juusou Kihei Leynos (Japan) (Switch Online)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-25013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Juusou Kihei Leynos"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "af5018f6",
+          "md5": "72b17b0e8991bbe8c6bd2a8ca3b66683",
+          "sha1": "32cf5a881dcd660f421a4ab7fff6fed78bf05779",
+          "sha256": "fdeeda2c0033c1af669414fd3943a47ed86380df0d6da1287b3c8c433a5f5870",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Juusou Kihei Leynos (Japan) (Virtual Console)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-25013-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Juusou Kihei Leynos"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-02-16",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ebaa609d",
+          "md5": "29ed0a6f1f9d93882652b1a649daa53c",
+          "sha1": "6c36c96fd7ecf0cb8a6ef04d28f23729038f6123",
+          "sha256": "9429619862d413e5157f286ef17342189d0167e957901d9552f411eceb242abe",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Target Earth (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,237 @@
+{
+  "title": "Devilish: The Next Possession",
+  "category": "Games",
+  "developer": "Aisystem Tokyo",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.2564
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-47066-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-47066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sage's Creation"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "d3f300ac",
+          "md5": "6fa7cd092a175c9040b318d289ffff93",
+          "sha1": "bc6f346a162cf91a788a88e44daa246d3d31ee8b",
+          "sha256": "f886381812e534843db9c391f5c1684b706df8453f03712dfd278d896b84cb2a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Devilish - The Next Possession (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Breaking the spells that bind is what you'll need to do in this new game from Sage's Creation. Gamma, the evil spell master has changed you and your princess into stone pillars in his evil kingdom of the damned. Your only hope is to correctly deflect the glowing power sphere through a hellish maze. You'll need to topple stone walls, cut down spell bound trees that come to life, gallop through gates of ghouls, and dance with demons, while traveling through worlds of fire and ice. Most importantly you'll have to keep moving forward to escape the fiery depths. Not only will you need skill, but each tick of the clock brings you closer to eternal damnation! Possess Devilish for the Sega Genesis, before it possesses you!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-47066-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-01-16",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "6c8eb5a2",
+          "md5": "55478f7c52fdd4839296cd9660a89370",
+          "sha1": "a4c800c658bc15cc905eb0b063b4afa426da6a8d",
+          "sha256": "ade754f9aff95158d7079089459b859ac24eaff36437c9200555aa911badc4a5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Devilish (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-28043-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バッドオーメン"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Bad Omen"
+        },
+        {
+          "region": "kr",
+          "language": "en",
+          "title": "Bad Omen"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-28043"
+        },
+        {
+          "region": "kr",
+          "number": "GM4046JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "HOT-B"
+        },
+        {
+          "region": "kr",
+          "name": "HOT-B"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-04-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "975693ce",
+          "md5": "81b14012e083985135ca8f1420074d0e",
+          "sha1": "5378af243fb6f592f1e1cd17e3722e2c5e807e72",
+          "sha256": "fb9e9bc9c45e7cb6908e8c4498df673e287bb62fbe01ff53b01ffbe2951dd024",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bad Omen (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "石柱と化した二人に与えられた時は僅か。天球を操り、暗黒神を撃破せよ！\n\n2枚のパドルでボールを操りながら、縦横にスクロールするステージを進み、ブロックを、敵キャラをシューティング。美しい映像と鮮明なサウンドが作り出す、ファンタジックホラーの世界。一風変わったニュータイプ・ゲーム。ブロックシューティング・ゲーム誕生！\n\n- 3種類のパドル・フォーメーション。\n- 1人プレイ、1人タイムトライアル、2人協力プレイの遊び方3通り。\n- 緊迫感を高めるストック&タイム制。\n- 難易度で変わるマルチエンディング。\n\n想像を超えたトラップの数々！息をもつけぬ面白さ！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Little time is left to the two who were turned into stone pillars. Control the celestial orb and defeat the god of darkness!\n\nControlling the ball with 2 paddles, advance through stages that scroll vertically and horizontally, shooting blocks and enemy characters. A world of fantastic horror created by beautiful visuals and vivid sound. An unusual new type of game. The block shooting game is born!\n\n- 3 types of paddle formation.\n- 3 ways to play: 1-player, 1-player time trial, and 2-player cooperative.\n- A stock & time system that heightens the tension.\n- Multiple endings that change with the difficulty level.\n\nTraps beyond your imagination! Breathtaking fun!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Zhongguo Xiangqi",
+  "category": "Games",
+  "developer": "Dragons Team",
+  "genres": [
+    "Board Game"
+  ],
+  "max_players": 2,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "GTX420-8M05",
+      "regions": [
+        "tw"
+      ],
+      "publishers": [
+        {
+          "region": "tw",
+          "name": "Realtec"
+        }
+      ],
+      "languages": [
+        "zh"
+      ],
+      "release_dates": [
+        {
+          "region": "tw",
+          "date": "1992"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "475215a0",
+          "md5": "eae446341ffc7e825c2d7c79222fedc1",
+          "sha1": "3907bf058493e7b9db9720493030f0284797908c",
+          "sha256": "dcedaf8c93dc043d111021c6d068719d8d12f7ebff27029db944188c6db28ce9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zhongguo Xiangqi (Taiwan) (Unl)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "tw",
+          "language": "zh",
+          "text": "「楚漢疆界小 棋韻乾坤大」\n\n值得珍藏！\n\n龍的傳承・・・傲世鉅作！"
+        },
+        {
+          "region": "tw",
+          "language": "en",
+          "translated_from": "zh",
+          "text": "The Chu-Han border is small, but the world of chess is vast.\n\nWorth treasuring!\n\nThe heritage of the dragon... a peerless masterpiece!"
+        }
+      ]
+    }
+  ]
+}

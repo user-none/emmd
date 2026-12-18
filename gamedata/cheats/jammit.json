@@ -1,0 +1,130 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite \"pump-ups\"",
+          "code": "AKET-AA4C"
+        },
+        {
+          "name": "Opponents only have $100",
+          "code": "NTLT-AAGN"
+        },
+        {
+          "name": "Opponents only have $200",
+          "code": "3ALT-AAGN"
+        },
+        {
+          "name": "Player 1 starts with 1 point",
+          "code": "HE7A-BEVR"
+        },
+        {
+          "name": "Player 1 starts with 2 points",
+          "code": "HE7A-BJVR"
+        },
+        {
+          "name": "Player 1 starts with 3 points",
+          "code": "HE7A-BNVR"
+        },
+        {
+          "name": "Player 1 starts with 4 points",
+          "code": "HE7A-BTVR"
+        },
+        {
+          "name": "Player 1 starts with 5 points",
+          "code": "HE7A-BYVR"
+        },
+        {
+          "name": "Player 1 starts with 6 points",
+          "code": "HE7A-B2VR"
+        },
+        {
+          "name": "Player 1 starts with 7 points",
+          "code": "HE7A-B6VR"
+        },
+        {
+          "name": "Player 1 starts with 8 points",
+          "code": "HE7A-BAVR"
+        },
+        {
+          "name": "Player 2 starts with 1 point",
+          "code": "HE7A-BEVJ"
+        },
+        {
+          "name": "Player 2 starts with 2 points",
+          "code": "HE7A-BJVJ"
+        },
+        {
+          "name": "Player 2 starts with 3 points",
+          "code": "HE7A-BNVJ"
+        },
+        {
+          "name": "Player 2 starts with 4 points",
+          "code": "HE7A-BTVJ"
+        },
+        {
+          "name": "Player 2 starts with 5 points",
+          "code": "HE7A-BYVJ"
+        },
+        {
+          "name": "Player 2 starts with 6 points",
+          "code": "HE7A-B2VJ"
+        },
+        {
+          "name": "Player 2 starts with 7 points",
+          "code": "HE7A-B6VJ"
+        },
+        {
+          "name": "Player 2 starts with 8 points",
+          "code": "HE7A-BAVJ"
+        },
+        {
+          "name": "Start at 2nd game in tournament mode",
+          "code": "AELA-AAGG"
+        },
+        {
+          "name": "Start at 3rd game",
+          "code": "AJLA-AAGG"
+        },
+        {
+          "name": "Start at 4th game",
+          "code": "ANLA-AAGG"
+        },
+        {
+          "name": "Start At 5th Game",
+          "code": "AALA-AAGG"
+        },
+        {
+          "name": "Start at 5th game",
+          "code": "ATLA-AAGG"
+        },
+        {
+          "name": "Start at 6th game",
+          "code": "AYLA-AAGG"
+        },
+        {
+          "name": "Start at 7th game",
+          "code": "A2LA-AAGG"
+        },
+        {
+          "name": "Start at 8th game",
+          "code": "A6LA-AAGG"
+        },
+        {
+          "name": "Start at 9th game (The Judge)",
+          "code": "BALA-AAGG"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "P1 Score Always 0",
+          "code": "FF342A:00"
+        },
+        {
+          "name": "P2 Score Always 0",
+          "code": "FF342B:00"
+        }
+      ]
+    }
+  ]
+}

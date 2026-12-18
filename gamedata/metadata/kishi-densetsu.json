@@ -1,0 +1,109 @@
+{
+  "title": "Kishi Densetsu",
+  "category": "Games",
+  "developer": "Kodansha Souken",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.2419
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-46033-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "騎士伝説"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-46033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Kodansha Souken"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-07-30"
+        }
+      ],
+      "media": [
+        {
+          "size": 1572864,
+          "crc32": "22e1f04a",
+          "md5": "02fe0ed289a6cc0bd64d383e805b9471",
+          "sha1": "2884f79b8f717fc9e244dac0fb441bdc44c68203",
+          "sha256": "512cc2620c0890bfd13cbe69a10e55579570f703d8d85c86be0a4eff42081189",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Kishi Densetsu (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "戦場を駆け抜け生き延びろ!\n\n「騎士伝説」はリアルなビジュアルと史実に正確かつ詳細なデータに基づく戦車・自走砲によるタンクバトルシミュレーションゲームだ。\n\n君はドイツ軍の戦車隊長となって戦車中隊を指揮し、戦闘に勝利し、苛酷な戦場で生き延びることを目的とする。\n\n名誉ある騎士十字章を手にできるかは君の腕次第だ。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Charge Across the Battlefield and Survive!\n\n\"Kishi Densetsu\" is a tank battle simulation game with tanks and self-propelled guns, based on realistic visuals and historically accurate, detailed data.\n\nYou become a tank commander in the German army, leading a tank company, with the goal of winning battles and surviving on the brutal battlefield.\n\nWhether you can earn the honored Knight's Cross is up to your skill."
+        }
+      ]
+    }
+  ]
+}

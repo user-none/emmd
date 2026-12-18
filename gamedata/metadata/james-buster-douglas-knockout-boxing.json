@@ -1,0 +1,247 @@
+{
+  "title": "James 'Buster' Douglas Knockout Boxing",
+  "category": "Games",
+  "developer": "Whiteboard",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 2
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        },
+        {
+          "category": "Challenge",
+          "score": 2
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 32
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.3347
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1204-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1204"
+        },
+        {
+          "region": "eu",
+          "number": "1204"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-12"
+        },
+        {
+          "region": "eu",
+          "date": "1991-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "87bbcf2a",
+          "md5": "9635abe009beffdff9954c4214e8cc8d",
+          "sha1": "617b61da9bceb6f4d8362d074dc1dad3f7304584",
+          "sha256": "84dfef87da59f2e084571c7df2969ef9d219abf07f1455dc176c8b26b0384e87",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "James 'Buster' Douglas Knockout Boxing (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You're a contendah! James \"Buster\" Douglas Boxing throws you into the ring with the meanest power-punchers around. Pummel your way to the title in a game designed with all the toughness of James \"Buster\" Douglas, the Columbus, Ohio boxer who beat Mike Tyson.\n\nSlug and jab with devastating real-life accuracy. Dodge, block, and crouch! Slam your opponent to the canvas with vicious uppercuts, or flatten him on the ropes with a storm of straight shots and hooks.\n\nBe one of five boxers, including Heavyweight Title Holder \"Buster\" Douglas. Each bruiser challenges the ring with a different murderous style. Battle Dynamite Joe and slugger Gomez. Trade furious fists with Kim Nang and King Jason.\n\nWin the title, then defend it when opponents return madder and meaner! Then, as uncontested champ, match your mettle in the toughest challenge of a boxing career. The slugfest begins!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11033-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ファイナルブロー"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Final Blow"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-11033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Taito"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-03-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "48ad505d",
+          "md5": "f2c1ca2b1ab0febcf6d244785d477a50",
+          "sha1": "610c3136e6ddccc41ab216affd07034fa46341a8",
+          "sha256": "577aad20bd9193fae69f9297298eab3a8c4fc2929582c75c42b3d45fe21ad2f5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Final Blow (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "en",
+          "text": "You're a contendah! James \"Buster\" Douglas Boxing throws you into the ring with the meanest power-punchers around. Pummel your way to the title in a game designed with all the toughness of James \"Buster\" Douglas, the Columbus, Ohio boxer who beat Mike Tyson.\n\nSlug and jab with devastating real-life accuracy. Dodge, block, and crouch! Slam your opponent to the canvas with vicious uppercuts, or flatten him on the ropes with a storm of straight shots and hooks.\n\nBe one of five boxers, including Heavyweight Title Holder \"Buster\" Douglas. Each bruiser challenges the ring with a different murderous style. Battle Dynamite Joe and slugger Gomez. Trade furious fists with Kim Nang and King Jason.\n\nWin the title, then defend it when opponents return madder and meaner! Then, as uncontested champ, match your mettle in the toughest challenge of a boxing career. The slugfest begins!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-11033-00",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Final Blow"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-01-16",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a26e957d",
+          "md5": "46832fb41605671ef4574a26c09ee854",
+          "sha1": "edb14efe9f18a8072c7932759d6cc9cb5eaaf30d",
+          "sha256": "d83fbb23f77a209334e4b2da8a3d49983d211be006e32cb3d89d76e86fecc632",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Final Blow (Japan) (En) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

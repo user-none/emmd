@@ -1,0 +1,95 @@
+{
+  "title": "Jeopardy!: Sports Edition",
+  "category": "Games",
+  "developer": "Park Place Productions",
+  "genres": [
+    "Quiz"
+  ],
+  "max_players": 3,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-83126-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-83126"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "GameTek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "13f924d2",
+          "md5": "bf90809f22e6be0ce0c693613d488bb0",
+          "sha1": "bc20e31c387ed091fe0288e86ea9b421063953bb",
+          "sha256": "be708e5b5e1e7495edd825cfdbb2ad7ab3b58f6099757be0463e033bb9251219",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jeopardy! - Sports Edition (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Listen up, sports fans! Here's your chance to prove that armchair athletes have the most fun. If you're a sports trivia buff, or you just love the challenge of a good contest, then this edition of Jeopardy! is just for you. Delve into past and current trivia in Baseball, Basketball, Football and Hockey, or explore categories like Bowl Games, Boxing, Coaches, College Standouts, Equipment, Golf Greats, Horse Racing, Olympic Events, Pitchers, Players, Rookies and Rules. The Sports Edition of Jeopardy! is a whole new ball game! With over 3,500 questions in sports-related categories, Jeopardy! Sports Edition will challenge your brain cells and leave you cheering. This new edition of Jeopardy! contains a variety of sports contestants, photography of Jeopardy's set, and Alex Trebek's digitized voice. It's a truly authentic Jeopardy! experience. Take the Jeopardy! challenge today."
+        }
+      ]
+    }
+  ]
+}

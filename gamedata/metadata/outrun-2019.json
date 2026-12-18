@@ -1,0 +1,344 @@
+{
+  "title": "OutRun 2019",
+  "category": "Games",
+  "developer": "Hertz",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2
+        },
+        {
+          "category": "Sound",
+          "score": 2
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        },
+        {
+          "score": 80
+        },
+        {
+          "score": 70
+        },
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 36
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.6734
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1118-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1118"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e32e17e2",
+          "md5": "402a6b80a138eefc426b27c24d4aa3f5",
+          "sha1": "d4a9f1992d69d849f7d4d770a1f4f665a5352c78",
+          "sha256": "993908ec2bfd4ced318f8284f6450a591809195986dd49d957e077fd399440e3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "OutRun 2019 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Road Racing in the 21st Century\n\nIn the 21st Century, if you're doing 200mph, you're holding up traffic.\n\nWelcome to Outrun 2019 - a worldwide racing tour where gutsy drivers compete over death-defying tracks in a survival of the fastest.\n\n- Hazardous Gameplay - Turbo boosts, swerving tunnels, 360° spins, end-over-end flips, speed ramps & more.\n- Multiple Tracks - 25 different routes across 5 levels of road racing action.\n- Stunning Graphics - Compete across futuristic cities, icy roads, snow-capped mountains, desert sands... even ancient ruins."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1118-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d2ecddfa",
+          "md5": "f195611a11ab32096a0014c04cc7d1c0",
+          "sha1": "6aca01bd23b99ffbcbd135f7c1dcaa42b8f89e61",
+          "sha256": "db9050afe8cf3a054a78205f29c601149bb5ffde132eb2e625aeb9e1de4f332b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "OutRun 2019 (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1118-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1118-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "5cb3536a",
+          "md5": "df66b228101eeb987734fe9f547cefb5",
+          "sha1": "f1a26bd827e9a674cf1dde74dc2c36f61c827c76",
+          "sha256": "10c526f40d04ea25d755e9c49a8ca611d78dd16a2ffda376c2b42927ea565e55",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "OutRun 2019 (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Welcome to the 21st century! Strap yourself into a rocket powered supercar and scream through twisting tunnels, dodge through packs of competing drivers, and leap from level to level! Test your skills on four of the most beautiful and treacherous courses ever devised!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-44033-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アウトラン 2019"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-44033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "SIMS"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-03-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "0eac7440",
+          "md5": "f9e6d205c1a4d8b8e8f9ede5d4de9677",
+          "sha1": "3b26b50f4194408cccd3fb9484ac83b97e94e67f",
+          "sha256": "e197247aff96235525bb2aec4128054b4f508077888a5888042b6a56af87ca05",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "OutRun 2019 (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "- あのアウトランが“アウトラン2019”として、さらに進化!\n- スクロールスピードはさらに速く(当社比120%)ルートはさまざまな分岐を見せてプレイヤーを魅了する。\n- 世界の都市を走破せよ!全部で30の個性的なコース。\n- この疾走感は、まるでジェットコースター・フィーリング!トンネル、隠し道路、ジャンプ台、落とし穴など、見たこともないトラップの連続で、息もつかせぬスリリングな展開!\n- 焼けつく路面、軋むホイール!ハイパーブーストの咆哮が未来都市を突き抜ける!これが、ドライブゲームの決定版だ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "- OutRun evolves even further as \"OutRun 2019\"!\n- The scroll speed is even faster (120% compared with our previous work), and the routes captivate the player with all kinds of branches.\n- Race through the cities of the world! 30 distinctive courses in all.\n- This sense of speed is just like a roller coaster! With a continuous series of never-before-seen traps such as tunnels, hidden roads, jump ramps and pits, the thrills unfold without a moment to breathe!\n- Scorching road surfaces, squealing wheels! The roar of the hyper boost tears through the future city! This is the definitive driving game!!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-13016-00"
+      ],
+      "code": "AJBA-AA4G"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-13016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "0 Continues",
+          "code": "AA2T-AADA\nJJ2T-AJDC"
+        },
+        {
+          "name": "1-up worth 0 lives",
+          "code": "RHRA-E6T2"
+        },
+        {
+          "name": "1-up worth 2 lives",
+          "code": "JDRA-FJT2"
+        },
+        {
+          "name": "1-up worth 5 lives",
+          "code": "JDRA-FYT2"
+        },
+        {
+          "name": "1-up worth 8 lives",
+          "code": "JDRA-FAT2"
+        },
+        {
+          "name": "7 Continues",
+          "code": "AA2T-AADA\nLJ2T-ALDC"
+        },
+        {
+          "name": "9 Continues",
+          "code": "AA2T-AADA\nFA2T-AJDC"
+        },
+        {
+          "name": "All Supply Room Items Are Free",
+          "code": "RHXA-E6XG\nAMXA-EA64"
+        },
+        {
+          "name": "Continue With 1 Life",
+          "code": "ABGA-AABN\nJKGA-AJBR"
+        },
+        {
+          "name": "Continue With 10 Lives",
+          "code": "ABGA-AABN\nFBGA-AJBR"
+        },
+        {
+          "name": "Continue With 8 Lives",
+          "code": "ABGA-AABN\nLKGA-ALBR"
+        },
+        {
+          "name": "Infinite ammo for 3-way weapon",
+          "code": "JGAT-EEY2"
+        },
+        {
+          "name": "Infinite ammo for flame thrower",
+          "code": "JGKA-EET4"
+        },
+        {
+          "name": "Infinite ammo for full-auto weapon",
+          "code": "JGAT-EEVR"
+        },
+        {
+          "name": "Infinite ammo for homing missile",
+          "code": "JGAA-EEZJ"
+        },
+        {
+          "name": "Infinite ammo for nitro weapon",
+          "code": "JGBT-EEVJ"
+        },
+        {
+          "name": "Infinite ammo for shotgun",
+          "code": "JGAT-EE1Y"
+        },
+        {
+          "name": "Infinite ammo for shower weapon",
+          "code": "JGBT-EEYE"
+        },
+        {
+          "name": "Infinite Ammo For Special Weapons",
+          "code": "AWAT-EA46\nAWAT-EA8E\nAWKA-EA32\nAWBA-EA3C\nAWBT-EA4G\nAWBT-EA7A\nAWAA-EA8E"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "AVGA-AA34"
+        },
+        {
+          "name": "Infinite Keys",
+          "code": "AXXA-EA68"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATWA-AA2Y"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "CAWA-AA2Y"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACWA-ER2G"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0VT-E610"
+        },
+        {
+          "name": "Keep Keys After The Death",
+          "code": "AXLT-EA4W\nAX8T-CA7N"
+        },
+        {
+          "name": "Skip Levels In Game Pause And Press A",
+          "code": "RFGA-A6W8"
+        },
+        {
+          "name": "Start at stage 2",
+          "code": "AE2T-BA4A"
+        },
+        {
+          "name": "Start at stage 3",
+          "code": "AJ2T-BA4A"
+        },
+        {
+          "name": "Start at stage 4",
+          "code": "AN2T-BA4A"
+        },
+        {
+          "name": "Start at stage 5",
+          "code": "AT2T-BA4A"
+        },
+        {
+          "name": "Start at stage 6",
+          "code": "AY2T-BA4A"
+        },
+        {
+          "name": "Start at stage 7",
+          "code": "A22T-BA4A"
+        },
+        {
+          "name": "Start at stage 8",
+          "code": "A62T-BA4A"
+        },
+        {
+          "name": "Start at stage 9",
+          "code": "BA2T-BA4A"
+        },
+        {
+          "name": "Start With 1 Life",
+          "code": "AA2T-AADL\nJJ2T-AJDN"
+        },
+        {
+          "name": "Start With 10 Lives",
+          "code": "AA2T-AADL\nFA2T-AJDN"
+        },
+        {
+          "name": "Start With 8 Lives",
+          "code": "AA2T-AADL\nLJ2T-ALDN"
+        },
+        {
+          "name": "Supply Room Items Require 1 Key Each",
+          "code": "HXXA-FAC6\nAHXA-EAC8\nHXXA-FBE4\nAHXA-EAE6"
+        },
+        {
+          "name": "Supply Room Items Require 2 Keys Each",
+          "code": "HXXA-FAC6\nAMXA-EAC8\nHXXA-FBE4\nAMXA-EAE6"
+        },
+        {
+          "name": "Supply Room Items Require 6 Keys Each",
+          "code": "HXXA-FAC6\nA5XA-EAC8\nHXXA-FBE4\nA5XA-EAE6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Hammers? P1",
+          "code": "FF6457:0009"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF6451:0009"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13016-00"
+      ],
+      "crc32": [
+        "187c6af6"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite 'Spreadgun' Ammo P1",
+          "code": "FF6467:0075"
+        },
+        {
+          "name": "Infinite Chaingun Ammo P1",
+          "code": "FF6463:0075"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13043-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Ammo For Special Weapons",
+          "code": "AWAA-EA7N\nAWAT-EA2Y\nAWJT-EA6J\nAWAT-EA5W\nAWBA-EA6W\nAWBA-EA9T\nAWAA-EA2Y"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AVFT-AA6R"
+        },
+        {
+          "name": "Infinite Keys",
+          "code": "AXWT-EA9R"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATVT-AA6Y"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R0VT-E6ZE"
+        },
+        {
+          "name": "Keep Keys After The Death",
+          "code": "AXLA-EA7C\nAX8A-CA96"
+        },
+        {
+          "name": "Skip Levels In Game Pause And Press A",
+          "code": "RFFT-A6ZW"
+        }
+      ]
+    }
+  ]
+}

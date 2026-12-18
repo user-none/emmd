@@ -1,0 +1,62 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "All Wrestlers Heal Quickly",
+          "code": "SE9T-D3RC"
+        },
+        {
+          "name": "Infinite Energy P1",
+          "code": "9V9T-BCDC\nYB9T-AADE\nK79T-BPDG"
+        },
+        {
+          "name": "Opponents Die with 1 Hit",
+          "code": "SB9T-CEV8\nLB9T-DPCA\nSB9T-CEWC\nLV9T-DPCE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy P1",
+          "code": "FF964F:00A0"
+        },
+        {
+          "name": "Infinite Energy P2",
+          "code": "FF9651:00A0"
+        },
+        {
+          "name": "Infinite Ring Out Time P1",
+          "code": "FF9193:0000"
+        },
+        {
+          "name": "Infinite Ring Out Time P2",
+          "code": "FF9195:0000"
+        },
+        {
+          "name": "Number of wrestlers to choose modifier",
+          "code": "FFF275:0006"
+        },
+        {
+          "name": "P1 Can't Be Pinned",
+          "code": "FF919D:0000"
+        },
+        {
+          "name": "P2 Can't Be Pinned",
+          "code": "FF919F:0000"
+        },
+        {
+          "name": "Take More Damage P1",
+          "code": "FF964F:0000"
+        },
+        {
+          "name": "Take More Damage P2",
+          "code": "FF9651:0000"
+        },
+        {
+          "name": "WWF Raw Theme is heard during character selection instead of wrestler's themes",
+          "code": "FFF3FB:0001"
+        }
+      ]
+    }
+  ]
+}

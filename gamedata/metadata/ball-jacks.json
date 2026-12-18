@@ -1,0 +1,146 @@
+{
+  "title": "Ball Jacks",
+  "category": "Games",
+  "developer": "Namco",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.283
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 40
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 58
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1078-50",
+      "regions": [
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ボールジャックス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-14163"
+        },
+        {
+          "region": "eu",
+          "number": "1078-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Namco"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-04-23"
+        },
+        {
+          "region": "eu",
+          "date": "1993-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "f5c3c54f",
+          "md5": "4e1dea42312f072440322da246e8bbdf",
+          "sha1": "c8aa71c5632a5cc59da430ca3870cffb37fbd30f",
+          "sha256": "deed4d864ad1302f5845589c9bf636142abc568666fa0bde4d1f8d3581fe5b8c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ball Jacks (Japan, Europe) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Humans control robots in this fierce head-to-head competition set in the distant future! Hone your skills in a Time Trial, then face off against the most advanced bots in the universe in the World Championship! The future is now!"
+        }
+      ]
+    }
+  ]
+}

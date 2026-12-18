@@ -1,0 +1,106 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Money (Both Players)",
+          "code": "AK6A-AA7J"
+        },
+        {
+          "name": "Infinite Nitros P1",
+          "code": "AJ4T-AA32"
+        },
+        {
+          "name": "P2 Start With $2,000,000",
+          "code": "CVWT-AAF6"
+        },
+        {
+          "name": "P2 Start With $300,000 Instead Of $100,000",
+          "code": "APWT-AAF6"
+        },
+        {
+          "name": "P2 Start With $900,000",
+          "code": "BFWT-AAF6"
+        },
+        {
+          "name": "Player 1 Only Has To Do 1 Lap To Finish The Race, But All The Other Cars Have To Do 4 Laps To Finish",
+          "code": "AECA-AJGL"
+        },
+        {
+          "name": "Player 1 Only Has To Do 2 Laps To Finish The Race, But All The Other Cars Have To Do 4 Laps To Finish",
+          "code": "AECA-AGGL"
+        },
+        {
+          "name": "Player 1 Starts A New Game With $2,000,000 [Instead Of $100,000]",
+          "code": "CVWA-AAAE"
+        },
+        {
+          "name": "Player 1 Starts A New Game With $300,000 [Instead Of $100,000]",
+          "code": "APWA-AAAE"
+        },
+        {
+          "name": "Player 1 Starts A New Game With $900,000 [Instead Of $100,000]",
+          "code": "BFWA-AAAE"
+        },
+        {
+          "name": "Start On Track 10",
+          "code": "BFET-AAHC"
+        },
+        {
+          "name": "Start On Track 15",
+          "code": "B3ET-AAHC"
+        },
+        {
+          "name": "Start On Track 5",
+          "code": "AVET-AAHC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have Best Engines",
+          "code": "FF0CEE:0006"
+        },
+        {
+          "name": "Have Best Shocks",
+          "code": "FF0CFA:0006"
+        },
+        {
+          "name": "Have Best Speed Gauge",
+          "code": "FF0CF6:0006"
+        },
+        {
+          "name": "Have Best Tires",
+          "code": "FF0CF2:0006"
+        },
+        {
+          "name": "Infinite Money (Hundreds Digit)",
+          "code": "FF0852:0009"
+        },
+        {
+          "name": "Infinite Money (Hundreds Digit)",
+          "code": "FF0858:0009"
+        },
+        {
+          "name": "Infinite Money (Ten Thousands Digit)",
+          "code": "FF0850:0009"
+        },
+        {
+          "name": "Infinite Money (Ten Thousands Digit)",
+          "code": "FF0856:0009"
+        },
+        {
+          "name": "Infinite Nitros",
+          "code": "FF0CEA:0099"
+        },
+        {
+          "name": "No Nitro",
+          "code": "FF0CEB:0000\nFF0CEC:0000\nFF0CED:0000"
+        },
+        {
+          "name": "Orange Car Has No Nitros",
+          "code": "FF0CEC:0000"
+        }
+      ]
+    }
+  ]
+}

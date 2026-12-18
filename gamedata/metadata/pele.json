@@ -1,0 +1,198 @@
+{
+  "title": "Pele!",
+  "category": "Games",
+  "developer": "Radical Entertainment",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 30
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 36
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 41
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-119046-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-119046"
+        },
+        {
+          "region": "eu",
+          "number": "T-119056-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Accolade"
+        },
+        {
+          "region": "eu",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12"
+        },
+        {
+          "region": "eu",
+          "date": "1994-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "5a8abe51",
+          "md5": "0b71940ba552e76ff16ac6e9cf619f0d",
+          "sha1": "c0a91e2d10b98174faa647fb732c335d7438abf7",
+          "sha256": "5adf28ad772d885569a50a4e48408004da37a2d425a8fe90a5f2a3cba9a01d94",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pele! (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Bicycle Kicks. Headers. Slides. Dives. Tackles. This Is Soccer The Way Pele Plays It.\n\nPele! soccer is the ultimate battle for international soccer supremacy from the sport's most celebrated star. Who's got what it takes to finish on top? South America? Europe? The U.S.? With 40 international clubs to choose from, there's only one way to find out. Pele's way.\n\n- Realistic soccer moves - bicycle kicks, headers, dives, traps - the list goes on and on.\n- 30°-35° slanted field perspective allows you to experience just how enormous a real soccer field is.\n- Extra-large rotoscoped players - straight from video footage of real athletes.\n- Adjust individual player attributes like speed, aggressiveness, shot accuracy, ball control and stamina while in exhibition play.\n- \"Memory chip\" allows you to save season and tournament play, win, loss and tie records, as well as goals for, goals against and total points. Plus, for your team, the memory chip also saves individual player stats including games played, goals, assists and fouls.\n- Choose from dozens of international clubs, playing either a full 18-game season in your division or world-class tournament play."
+        }
+      ]
+    },
+    {
+      "label": "Sample",
+      "content": "sample",
+      "id_use": "none",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d2bbb00e",
+          "md5": "80b30c06742f931cafaf92d965aa6328",
+          "sha1": "9b4ed13c6a89f0ca7187a2641916d03752da4d07",
+          "sha256": "f2f43fc025e1c92a586e1ca8888550e2cde75e758cbce8b50f8015195ff29107",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pele! (USA, Europe) (Sample)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

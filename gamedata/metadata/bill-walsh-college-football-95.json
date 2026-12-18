@@ -1,0 +1,99 @@
+{
+  "title": "Bill Walsh College Football 95",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50826-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "734801"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "a582f45a",
+          "md5": "585030d462ab6de4c79dc434141d16e2",
+          "sha1": "2ae000f45474b3cdedd08eeca7f5e195959ba689",
+          "sha256": "81a62d8ac659b1be6572220da7722ff73a55802407742d8e6fef3bcc873b9c20",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bill Walsh College Football 95 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "All New\n- 36 Division 1A teams\n- In-depth \"Walsh Reports\" scout each team\n- Customize a season; 1-16 weeks\n- Deep player stats throughout season\n- Windowless passing mode\n- Choose from bowl games or playoff system\n- Weekly national and divisional rankings\n- On-screen player ratings with fatigue factor\n- 36 new plays & formations include Veer, Tee Offense & 4-4 D\n- Unique team traditions"
+        }
+      ]
+    }
+  ]
+}

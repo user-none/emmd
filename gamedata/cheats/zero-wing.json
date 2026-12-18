@@ -1,0 +1,104 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1138-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Allways Have Level 4 Weapons",
+          "code": "BTYA-A6ER\nTTMA-BA4A\nTAMA-BACC"
+        },
+        {
+          "name": "Homing Powerups Worth Level 4",
+          "code": "ANPT-AACN"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATYA-AA3T"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AAZA-AA96\nAJZT-AACW"
+        },
+        {
+          "name": "Invincibility Against Enemies, And Enemy Fire",
+          "code": "ATLT-AA8C"
+        },
+        {
+          "name": "Laser Powerups Worth Level 4",
+          "code": "AJPT-AACN"
+        },
+        {
+          "name": "Makes Your Ship Move Faster",
+          "code": "DTYA-AACA"
+        },
+        {
+          "name": "Makes Your Ship Move Much Faster",
+          "code": "FAYA-AACA"
+        },
+        {
+          "name": "Power Up Mod",
+          "code": "P2NT-BJ16"
+        },
+        {
+          "name": "Power Up Mod Alternate",
+          "code": "A2NT-AAH0"
+        },
+        {
+          "name": "Speed Powerups Worth Level 4",
+          "code": "ATPT-AACN"
+        },
+        {
+          "name": "Spread Powerups Worth Level 4",
+          "code": "AEPT-AACN"
+        },
+        {
+          "name": "Start With Weapons at Level 3",
+          "code": "A2YT-AABA"
+        },
+        {
+          "name": "The dome-shaped enemy with a skull inside (that you fight several of at the last boss on stage 8) gives you zero points (instead of 15,000)",
+          "code": "ABYA-AACW"
+        },
+        {
+          "name": "Weapon Power-Ups Level-Up Your Weapon Faster",
+          "code": "ANRA-AAA0"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Ships",
+          "code": "FF00FD:0003"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Pause the game, press C, then unpause for Debug menu",
+          "code": "AAHA-BE9N"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-40023-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Invincibility",
+          "code": "AAZT-AA2R\nAJZT-AADE"
+        },
+        {
+          "name": "Makes Your Ship Move Faster",
+          "code": "DTYA-AACW"
+        },
+        {
+          "name": "Makes Your Ship Move Much Faster",
+          "code": "FAYA-AACW"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-24056-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Access Valgasu on Character Select screen",
+          "code": "ABJT-LAGC\nAB6T-LA5E"
+        },
+        {
+          "name": "access valgasu on character select screen",
+          "code": "ABJT-LAGC\nAB6T-LA5J"
+        },
+        {
+          "name": "always get a victory",
+          "code": "AMFT-LAMW"
+        },
+        {
+          "name": "Hit Anywhere P1",
+          "code": "3HBT-MMJC\nBDBT-LL2E\n3HBT-MMMW\nBDBT-LL5Y\n3HBT-MMPE\nBDBT-LL7G"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AXWT-LA7T"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "987T-M6F0\nTC7T-LEF4"
+        },
+        {
+          "name": "Select Up To 9 Continues At The Option Screen",
+          "code": "BJLT-LAH6"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "master_codes": [
+    {
+      "code": "AM9T-RR8T",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enable Extra options when paused",
+          "code": "AE9A-AABY"
+        },
+        {
+          "name": "Enabled Hidden Options In Game Paused",
+          "code": "RFGA-A6WJ\nRFGA-A6XY\nRFGA-A6YR\nRFGA-A6ZY\nRFGA-A600\nAKHA-AA3N\nABET-AA3T"
+        },
+        {
+          "name": "Infinite Bonus",
+          "code": "ABEA-AA4R"
+        },
+        {
+          "name": "Infinite Elixir",
+          "code": "AXHT-AA34"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AWKA-AA6J\nAWKA-AA4W\nAWKA-AA8E"
+        },
+        {
+          "name": "Infinite Rocks",
+          "code": "AV9A-AA30"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1HT-A6TA\nR1HA-A6V0\nR1HA-A6XC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Alternate Code",
+          "code": "FF130B:0030"
+        },
+        {
+          "name": "Enabled Hidden Options In Game Paused",
+          "code": "FF0003:0001"
+        },
+        {
+          "name": "Infinite Elixir",
+          "code": "FF1307:0002"
+        },
+        {
+          "name": "Unlimited Lives",
+          "code": "FF130B:0003"
+        }
+      ]
+    }
+  ]
+}

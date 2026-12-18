@@ -1,0 +1,328 @@
+{
+  "title": "Phantasy Star III: Generations of Doom",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.2967
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "1303-01",
+      "regions": [
+        "us",
+        "eu",
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1303"
+        },
+        {
+          "region": "eu",
+          "number": "1303"
+        },
+        {
+          "region": "kr",
+          "number": "GM6067JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-07-13"
+        },
+        {
+          "region": "eu",
+          "date": "1991-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 786432,
+          "crc32": "c6b42b0f",
+          "md5": "82c7bc027685cc8fc6c9e077beb1a75a",
+          "sha1": "59d4914e652672fd1e453c76b8250d17e8ca154e",
+          "sha256": "cb837a2b10b8d219d844a55d8ec25581a57152f5ee8361ab62389354170a21d5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star III - Generations of Doom (USA, Europe, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Vanquish the Dark Forces\nIt's been a millennium since Laya's hordes battled Orakio's cyborg armies. And civilized man was almost destroyed. But the Dark Forces still remain. Conquer these monstrous mutations. Fight them with swords, knives, bows - even your wits. You live and die by them.\n\nExplore the Planet and Beyond\nTrek through 7 distant lands - some friendly, some not. Transform into an aerojet and fly over snow-capped mountains. Or become a submersible or aquaskimmer and cross vast oceans and raging rivers. Then find and fight your way through danger-laden dungeons.\n\nCome Forth Now\nEmbark on a journey so vast, it spans the lives of three generations. Begin with Maia, spirited away by a winged dragon on your wedding day. Experience one of our four endings that will surprise new and former Phantasy Star players alike."
+        }
+      ]
+    },
+    {
+      "label": "SEGA Classic Collection",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "1303-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 786432,
+          "crc32": "1d1c62fb",
+          "md5": "ea7f5732cc220f46960aa2b0f691aa4e",
+          "sha1": "75a139b9f93413753aa512f53bb8da8932f4f24b",
+          "sha256": "1100092b49a19ae49b0fd986ce57d2df01f09996bc1593715f804d7a3b453497",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star III - Generations of Doom (USA, Europe) (SEGA Classic Collection)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "5503-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "時の継承者 ファンタシースターIII"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Toki no Keishousha: Phantasy Star III"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5503"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-04-21"
+        }
+      ],
+      "barcodes": [
+        "4 974365 555030"
+      ],
+      "media": [
+        {
+          "size": 786432,
+          "crc32": "6c48c06f",
+          "md5": "359958755d967864711bb503a125ccc7",
+          "sha1": "68b0f8e73dea5dca1b6ac8c0e12bc1d9761edf32",
+          "sha256": "6ee4b1a5fc6c7fb21670caefdee7f1a323a79c254af93dde4bc84cc15f16388a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Toki no Keishousha - Phantasy Star III (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "永劫の時を越え、はるかな空間を越えて時を継ぐ者たちの冒険が、いま始まる!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Beyond eons of time, across distant space, the adventure of those who inherit time begins now!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1303-00",
+      "regions": [
+        "br"
+      ],
+      "product_numbers": [
+        {
+          "region": "br",
+          "number": "048220"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "br",
+          "name": "Tec Toy"
+        }
+      ],
+      "languages": [
+        "pt"
+      ],
+      "release_dates": [
+        {
+          "region": "br",
+          "date": "1998-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 786432,
+          "crc32": "2e9b4c23",
+          "md5": "43b322e74938969b6736c620f9fa6fc3",
+          "sha1": "59ccfc6b85b95666d0e2c85e3e08c847c4a7ad34",
+          "sha256": "c9071512b56d92a35e204fb29c752aa2cb94fb1b59acb9bf2bca4147fe7dcc5d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Phantasy Star III - Generations of Doom (Brazil)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "br",
+          "language": "pt",
+          "text": "Destrua as Forças do Mal\n\nJá se passou um milênio desde que o exército de Laya e os Ciborgs de Orakio se enfrentaram. E a civilização, por pouco, não se viu extinta. Mas as Forças do Mal ainda existem. E estão mais fortes do que nunca! Lute com toda a sua força e pela sua vida, usando facas, espadas, arcos e poderes mágicos.\n\nUm Mundo Inteiro Para Ser Explorado\n\nPercorra 7 terras diferentes - algumas pacíficas, outras hostis. Voe sobre montanhas e desertos sem vida, navegue por mares e mergulhe até as profudenzas de oceanos. Lute pelo seu destino e encontre seu caminho através de catacumbas e calaboços.\n\nTotalmente em Português\n\nPhantasy Star é sem dúvida a mais famosa série de RPGs do mundo dos games... e agora ela ficou melhor ainda: a Tec Toy apresenta Phantasy Star III totalmente em português. Agora você não tem desculpa para não erguer sua espada e entrar neste maravilhoso mundo de mistério e magia."
+        },
+        {
+          "region": "br",
+          "language": "en",
+          "translated_from": "pt",
+          "text": "Destroy the Forces of Evil\n\nA millennium has passed since the army of Laya and the Cyborgs of Orakio faced each other. And civilization barely escaped extinction. But the Forces of Evil still exist. And they are stronger than ever! Fight with all your strength and for your life, using knives, swords, bows and magic powers.\n\nA Whole World to Explore\n\nTravel through 7 different lands - some peaceful, others hostile. Fly over mountains and lifeless deserts, sail the seas and dive to the depths of the oceans. Fight for your destiny and find your way through catacombs and dungeons.\n\nCompletely in Portuguese\n\nPhantasy Star is without a doubt the most famous RPG series in the world of games... and now it has gotten even better: Tec Toy presents Phantasy Star III completely in Portuguese. Now you have no excuse not to raise your sword and enter this wonderful world of mystery and magic."
+        }
+      ]
+    }
+  ]
+}

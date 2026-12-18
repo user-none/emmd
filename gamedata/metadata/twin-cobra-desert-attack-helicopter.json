@@ -1,0 +1,167 @@
+{
+  "title": "Twin Cobra: Desert Attack Helicopter",
+  "category": "Games",
+  "developer": "GRC",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1128",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1128"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 655360,
+          "crc32": "2c708248",
+          "md5": "0006c0c0db9b334b79f1ed20eeb8b9bf",
+          "sha1": "c386c617703a3f5278d24b310c6bc15e3e180bdf",
+          "sha256": "23c1dd768c455067ad614c6c054db59176b0bda0f6531fff56da023e224cd512",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Twin Cobra - Desert Attack Helicopter (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You're an elite chopper jockey, ready to launch your Cobra against the coastal defenses of an evil superpower. They've got the numbers. You've got the might and the fight! You're Twin Cobra, the most awesome attack weapon in the skies!\n\nBank in low over the desert and start pounding. The enemy's all over you! Knock out swarms of attack copters while you avoid smoking sheets of ground fire! Blast battalions of tanks into smoking craters.\n\nThen it's open ocean warfare! Machine-gun a fiery trail through wave after wave of heavily armed gunboats. Bomb huge battleships and destroyers. Strafe gigantic armored carriers as they pour on the firepower.\n\nThe longer you live, the tougher you get. Your weapons fire faster and harder. But the hostiles keep coming! See how much you can make the ground grunts scream! It's your war now."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-24033-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "究極タイガー"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Kyuukyoku Tiger"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-24033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Treco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-02-22"
+        }
+      ],
+      "media": [
+        {
+          "size": 655360,
+          "crc32": "61276d21",
+          "md5": "c7a3369029237556a342532ffc786a18",
+          "sha1": "cbe207732c6ce5e5e5846e44847ce902315f2bc3",
+          "sha256": "78d5520290735d91f37b18741b3e66f2d6bdc18d8301b5a9e5afaeb0b09e41db",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Kyuukyoku Tiger (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "一瞬も気を抜けない\nこれぞ究極シューティング\n\nいわずと知れた究極のシューティングゲーム。ゲームセンターの興奮もそのままに、君を熱くさせる。武器パワーアップの醍醐味を存分に味わい、襲い来る敵を打ち倒せ！シューティングの真髄ともいうべき撃ちまくる痛快さを満たしてくれる大ヒットゲーム〝究極タイガー〟ついにメガドライブに登場！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "You can't let your guard down for an instant - this is the ultimate shooter\n\nThe ultimate shooting game that needs no introduction. It will fire you up with all the excitement of the arcade. Savor the thrill of weapon power-ups to the fullest, and shoot down the enemies that come at you! The big hit game \"Kyuukyoku Tiger\", which delivers the exhilaration of shooting everything in sight that is the very essence of shooting games, finally arrives on the Mega Drive!"
+        }
+      ]
+    }
+  ]
+}

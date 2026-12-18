@@ -1,0 +1,392 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "00107026-00"
+      ],
+      "code": "REBT-A6TN"
+    },
+    {
+      "ids": [
+        "T-137036-00"
+      ],
+      "code": "REBT-A6TN"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "00107026-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Alternate Infinite Punch Attribute Beads",
+          "code": "RE4T-C6WN"
+        },
+        {
+          "name": "Attribute Bar doesnt Drain from Power",
+          "code": "RERT-C6WT"
+        },
+        {
+          "name": "Attribute Bar doesnt Drain from Stamina",
+          "code": "REPT-C60L"
+        },
+        {
+          "name": "Chin starts at half of maximum",
+          "code": "FAMA-DA2Y"
+        },
+        {
+          "name": "Chin starts at maximum",
+          "code": "LAMA-DA2Y"
+        },
+        {
+          "name": "Chin starts at zero",
+          "code": "AAMA-DA2Y"
+        },
+        {
+          "name": "CPU doesn't come out to fight",
+          "code": "ABMA-AA8C"
+        },
+        {
+          "name": "CPU doesn't fight back",
+          "code": "APSA-AAWT"
+        },
+        {
+          "name": "CPU is invisible",
+          "code": "ABTA-AA00"
+        },
+        {
+          "name": "Each knockdown worth 2 superpunches to Player 1",
+          "code": "SEVA-BJZT"
+        },
+        {
+          "name": "Each knockdown worth 2 superpunches to Player 2",
+          "code": "SEVA-BJY4"
+        },
+        {
+          "name": "Each knockdown worth 3 superpunches to Player 1",
+          "code": "SEVA-BNZT"
+        },
+        {
+          "name": "Each knockdown worth 3 superpunches to Player 2",
+          "code": "SEVA-BNY4"
+        },
+        {
+          "name": "Each round is 1 minute (only in Career Mode only)",
+          "code": "AF1A-AAG8"
+        },
+        {
+          "name": "Each round is 2 minutes (only in Career Mode only)",
+          "code": "AK1A-AAG8"
+        },
+        {
+          "name": "Each round is 4 minutes (only in Career Mode only)",
+          "code": "AV1A-AAG8"
+        },
+        {
+          "name": "Each round is 5 minutes (only in Career Mode only)",
+          "code": "AZ1A-AAG8"
+        },
+        {
+          "name": "Each round is 7 minutes (only in Career Mode only)",
+          "code": "A71A-AAG8"
+        },
+        {
+          "name": "Each round is 9 minutes (only in Career Mode only)",
+          "code": "BF1A-AAG8"
+        },
+        {
+          "name": "Infinite stamina for Player 1",
+          "code": "AXLA-AA9R"
+        },
+        {
+          "name": "Infinite stamina for Player 2",
+          "code": "AXGT-AA6Y"
+        },
+        {
+          "name": "Infinite strength beads",
+          "code": "RE3T-C6TW"
+        },
+        {
+          "name": "Infinite time per round--must get a knockout",
+          "code": "AVGA-AA2W"
+        },
+        {
+          "name": "Makes it possible to have no punch attributes assigned",
+          "code": "RE4T-C6TL"
+        },
+        {
+          "name": "mirror match",
+          "code": "AB1A-AAXG"
+        },
+        {
+          "name": "mirror match",
+          "code": "APSA-AAPC"
+        },
+        {
+          "name": "P1 Infinite Health",
+          "code": "AXLT-AA9E"
+        },
+        {
+          "name": "P2 Infinite Health",
+          "code": "AXMA-AA50"
+        },
+        {
+          "name": "player 1 color is changed",
+          "code": "APSA-AARC"
+        },
+        {
+          "name": "Player 1 gets infinite superpunches",
+          "code": "ATVA-AA90"
+        },
+        {
+          "name": "player 1 is blue",
+          "code": "1VSA-AASE"
+        },
+        {
+          "name": "Player 1 regains stamina faster than normal",
+          "code": "SFGA-BGY6"
+        },
+        {
+          "name": "Player 1 starts with 0 superpunches",
+          "code": "ABVT-AABY"
+        },
+        {
+          "name": "Player 1 starts with 2 superpunches",
+          "code": "AKVT-AABY"
+        },
+        {
+          "name": "Player 1 starts with 3 superpunches",
+          "code": "APVT-AABY"
+        },
+        {
+          "name": "Player 2 gets infinite superpunches",
+          "code": "ATVA-AA9C"
+        },
+        {
+          "name": "Player 2 regains stamina faster than normal",
+          "code": "SFGA-BGWL"
+        },
+        {
+          "name": "Player 2 starts with 0 superpunches",
+          "code": "ABVT-AACA"
+        },
+        {
+          "name": "Player 2 starts with 2 superpunches",
+          "code": "AKVT-AACA"
+        },
+        {
+          "name": "Player 2 starts with 3 superpunches",
+          "code": "APVT-AACA"
+        },
+        {
+          "name": "Punch Power is Beyond Maxed Out When Creating A New Boxer",
+          "code": "SALT-DA7N"
+        },
+        {
+          "name": "Punch power starts at half of maximum",
+          "code": "FALT-DA7W"
+        },
+        {
+          "name": "Punch power starts at maximum",
+          "code": "LALT-DA7W"
+        },
+        {
+          "name": "Punch power starts at zero",
+          "code": "AALT-DA7W"
+        },
+        {
+          "name": "Referee moonwalks",
+          "code": "AVPA-AAYG"
+        },
+        {
+          "name": "Stamina starts at half of maximum",
+          "code": "GALT-CAHE"
+        },
+        {
+          "name": "Stamina starts at maximum",
+          "code": "NALT-CAHE"
+        },
+        {
+          "name": "Stamina starts at zero",
+          "code": "AALT-CAHE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Difficulty Modifier (In options)",
+          "code": "FFAA79:0001"
+        },
+        {
+          "name": "Exhibition CPU Is Like A Punching Bag",
+          "code": "FFAA79:0009"
+        },
+        {
+          "name": "Far Boxer Modifier",
+          "code": "FFBD91:0001"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FFCBBE:0063"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFCBBE:0040"
+        },
+        {
+          "name": "Left Hook Body Attribute Modifier",
+          "code": "FFC1A5:0028"
+        },
+        {
+          "name": "Left Hook Head attribute modifier",
+          "code": "FFC1A7:0028"
+        },
+        {
+          "name": "Left Jab attribute modifier",
+          "code": "FFC1A3:0028"
+        },
+        {
+          "name": "Left Uppercut Attribute Modifier",
+          "code": "FFC1A9:0028"
+        },
+        {
+          "name": "Max Stamina",
+          "code": "FFC0CA:0230"
+        },
+        {
+          "name": "Number of Exhibition Rounds in Options Modifier",
+          "code": "FFB5B7:0012"
+        },
+        {
+          "name": "Number of Players Modifier",
+          "code": "FFB5B1:0001"
+        },
+        {
+          "name": "P1 Infinite Health",
+          "code": "FFBD50:0898"
+        },
+        {
+          "name": "P1 Infinite Stamina",
+          "code": "FFB42B:00FF"
+        },
+        {
+          "name": "P1 Infinite Super Punches",
+          "code": "FFB429:0003"
+        },
+        {
+          "name": "P1 No Stamina",
+          "code": "FFB42B:0000"
+        },
+        {
+          "name": "P1 No Super Punches",
+          "code": "FFB429:0000"
+        },
+        {
+          "name": "P2 Infinite Health",
+          "code": "FFBD6E:0898"
+        },
+        {
+          "name": "P2 Infinite Stamina",
+          "code": "FFBDAD:00FF"
+        },
+        {
+          "name": "P2 Infinite Super Punches",
+          "code": "FFB427:0003"
+        },
+        {
+          "name": "P2 No Stamina",
+          "code": "FFBDAD:0000"
+        },
+        {
+          "name": "P2 No Super Punches",
+          "code": "FFB427:0000"
+        },
+        {
+          "name": "Play as ranked competitor modifier",
+          "code": "FFC293:000A"
+        },
+        {
+          "name": "Play Career Mode as a Legend Modifier",
+          "code": "FFC067:000B\n01350A:7050"
+        },
+        {
+          "name": "Player 1 wins by KO Instantly",
+          "code": "FFBC15:000A"
+        },
+        {
+          "name": "Player 2 wins by KO Instantly",
+          "code": "FFBC13:000A"
+        },
+        {
+          "name": "Right Cross Body attribute modifier",
+          "code": "FFC1AB:0028"
+        },
+        {
+          "name": "Right Cross Head attribute modifier",
+          "code": "FFC1AD:0028"
+        },
+        {
+          "name": "Right Uppercut attribute modifier",
+          "code": "FFC1AF:0028"
+        },
+        {
+          "name": "Special Punch Modifier",
+          "code": "FFC229:00BE"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-137036-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Chavez's Head Temporarily Appears On Created Boxer Before Selecting Attribute Style",
+          "code": "LALA-DA7W"
+        },
+        {
+          "name": "No Poder *Punch Power*/ No Aguante *Stamina*/ Barba *Chin* is Beyond Maxed Out A Little When Creating A New Boxer",
+          "code": "LAMA-CA2Y"
+        },
+        {
+          "name": "Poder *Punch Power* is Beyond Maxed Out When Creating A New Boxer",
+          "code": "LALA-DA2Y"
+        },
+        {
+          "name": "Poder *Punch Power* is Empty When Creating A New Boxer",
+          "code": "LAMA-DA22"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Control Player 1 and Player 2 at the same time",
+          "code": "FFEF5B:0002"
+        },
+        {
+          "name": "Freezes P2/CPU (Can't Punch P2)",
+          "code": "FFBE45:0000"
+        },
+        {
+          "name": "Infinite Boxing Glove Boxer P1",
+          "code": "FFBE99:009D"
+        },
+        {
+          "name": "Infinite Health Boxer P1",
+          "code": "FFBE3A:0007"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFCCA8:0033"
+        },
+        {
+          "name": "No Health P2/CPU",
+          "code": "FFBE58:0000"
+        },
+        {
+          "name": "Player 1 wins by KO Instantly",
+          "code": "FFBCFF:000A"
+        }
+      ]
+    }
+  ]
+}

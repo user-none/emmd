@@ -1,0 +1,450 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-132036-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Crows (above you) Can't Fly Down (low enough to reach you)",
+          "code": "CAVC-LA7N"
+        },
+        {
+          "name": "Health power-ups worth 2 on Practice, 1 on Normal, 0 on HARD",
+          "code": "SE9C-MJT4"
+        },
+        {
+          "name": "Health power-ups worth 3 on Practice, 2 on Normal, 1 on HARD",
+          "code": "SE9C-MNT4"
+        },
+        {
+          "name": "Health power-ups worth 8 on Practice, 7 on Normal, 6 on HARD",
+          "code": "SE9C-MAT4"
+        },
+        {
+          "name": "High Jump",
+          "code": "YKXW-JAA4"
+        },
+        {
+          "name": "Hyper Game Speed",
+          "code": "R1EW-J606"
+        },
+        {
+          "name": "Infinite ammo",
+          "code": "GC3C-JA4C"
+        },
+        {
+          "name": "Infinite Ammo",
+          "code": "RG3C-J61J"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "AW6C-JA2T"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AL3W-JA7E"
+        },
+        {
+          "name": "Infinite health (may cause graphic errors)",
+          "code": "GC3C-JA9W"
+        },
+        {
+          "name": "Infinite Jump",
+          "code": "ABXW-JAAG"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "D7RC-JAA6"
+        },
+        {
+          "name": "Infinite Mega Plasma Ammo",
+          "code": "AVSW-JA9E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "974W-JAGT\nZK4W-JPRY\nAV4W-JA80"
+        },
+        {
+          "name": "Invincibility",
+          "code": "A4GC-JN5C\nACFC-JR9G\nACGC-JN6N"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACFC-JA9G\nG4FC-JCHJ\nRGGC-J6XC"
+        },
+        {
+          "name": "Invincibility",
+          "code": "F43W-JA9W\nAC4C-JAB8"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R02C-J6WC\nR04C-J6WE\nR03W-J61Y\nR0EC-L61G"
+        },
+        {
+          "name": "Jim Is Invisible",
+          "code": "ACFC-JA9N"
+        },
+        {
+          "name": "No air loss in Sea Pod",
+          "code": "CT3W-LA9T"
+        },
+        {
+          "name": "No damage to Sea Pod from running into walls",
+          "code": "J4BW-LA4Y"
+        },
+        {
+          "name": "Pause the game and press any button to enter the debug menu",
+          "code": "AC6C-JA7L\nH46C-K8FN"
+        },
+        {
+          "name": "Pause the game and press any button to enter the debug menu",
+          "code": "AG6C-JAFE\nAC6C-JAGN\nAW6C-JA8T"
+        },
+        {
+          "name": "Pause the game and press any buttons 8 times to enter the debug menu",
+          "code": "AW6C-JA8T"
+        },
+        {
+          "name": "Plasma gun power-ups worth 100",
+          "code": "NT1W-LAC8"
+        },
+        {
+          "name": "Plasma gun power-ups worth 1000",
+          "code": "7A1W-LGC8"
+        },
+        {
+          "name": "Plasma gun power-ups worth 300",
+          "code": "FT1W-LCC8"
+        },
+        {
+          "name": "Plasma gun power-ups worth 500",
+          "code": "8T1W-LCC8"
+        },
+        {
+          "name": "Plasma gun power-ups worth 750",
+          "code": "721W-LEC8"
+        },
+        {
+          "name": "Start on Chicken Fly",
+          "code": "BP5C-JADY"
+        },
+        {
+          "name": "Start on Darkness 1",
+          "code": "C75C-JADY"
+        },
+        {
+          "name": "Start on Darkness 2",
+          "code": "DB5C-JADY"
+        },
+        {
+          "name": "Start on Darkness 3",
+          "code": "DF5C-JADY"
+        },
+        {
+          "name": "Start on Darkness 4",
+          "code": "DK5C-JADY"
+        },
+        {
+          "name": "Start on Darkness 5",
+          "code": "DP5C-JADY"
+        },
+        {
+          "name": "Start on Evil Boss",
+          "code": "AP5C-JADY"
+        },
+        {
+          "name": "Start on Helicopter",
+          "code": "BF5C-JADY"
+        },
+        {
+          "name": "Start on Intestines",
+          "code": "BZ5C-JADY"
+        },
+        {
+          "name": "Start on Naked Worm",
+          "code": "BV5C-JADY"
+        },
+        {
+          "name": "Start on Peter Puppy",
+          "code": "A75C-JADY"
+        },
+        {
+          "name": "Start on Pod Races",
+          "code": "B75C-JADY"
+        },
+        {
+          "name": "Start on Professor's Lab",
+          "code": "BK5C-JADY"
+        },
+        {
+          "name": "Start on Psy-crow level [between levels 1 and 2]",
+          "code": "DV5C-JADY"
+        },
+        {
+          "name": "Start on Sea Tunnels",
+          "code": "B35C-JADY"
+        },
+        {
+          "name": "Start on Slug For Butt",
+          "code": "BB5C-JADY"
+        },
+        {
+          "name": "Start on Snot a Problem 1",
+          "code": "AV5C-JADY"
+        },
+        {
+          "name": "Start on Snot a Problem 2",
+          "code": "AZ5C-JADY"
+        },
+        {
+          "name": "Start on Snot a Problem 3",
+          "code": "A35C-JADY"
+        },
+        {
+          "name": "Start on Snowman Boss",
+          "code": "AK5C-JADY"
+        },
+        {
+          "name": "Start on What the Heck",
+          "code": "AF5C-JADY"
+        },
+        {
+          "name": "Start with 1 life on Difficult level",
+          "code": "GG3C-JABL"
+        },
+        {
+          "name": "Start with 1 life on Normal level",
+          "code": "GG3C-JAA6"
+        },
+        {
+          "name": "Start with 1 life on Practice level",
+          "code": "GG3C-JAAR"
+        },
+        {
+          "name": "Start with 150% health",
+          "code": "G03W-JAGA"
+        },
+        {
+          "name": "Start with 1500 Plasma shots (1st life only)",
+          "code": "G02W-JAH4"
+        },
+        {
+          "name": "Start with 1500 Plasma shots (After 1st life)",
+          "code": "GZRC-KCME"
+        },
+        {
+          "name": "Start with 2 lives on Normal level",
+          "code": "GL3C-JAA6"
+        },
+        {
+          "name": "Start with 200% health",
+          "code": "GL3W-JAF6"
+        },
+        {
+          "name": "Start with 2000 Plasma shots (1st life only)",
+          "code": "GL2W-JAH0"
+        },
+        {
+          "name": "Start with 2000 Plasma shots (After 1st life)",
+          "code": "GBRC-KEME"
+        },
+        {
+          "name": "Start with 3 continues on Normal level",
+          "code": "AP5C-JAE2"
+        },
+        {
+          "name": "Start with 3 lives on Difficult level",
+          "code": "GR3C-JABL"
+        },
+        {
+          "name": "Start with 3 lives on Practice level",
+          "code": "GR3C-JAAR"
+        },
+        {
+          "name": "Start with 300% health",
+          "code": "GR3W-JAF6"
+        },
+        {
+          "name": "Start with 3000 Plasma shots (1st life only)",
+          "code": "GR2W-JAH0"
+        },
+        {
+          "name": "Start with 3000 Plasma shots (After 1st life)",
+          "code": "GBRC-KGME"
+        },
+        {
+          "name": "Start with 400% health",
+          "code": "GW3W-JAF6"
+        },
+        {
+          "name": "Start with 5 continues on Normal level",
+          "code": "AZ5C-JAE2"
+        },
+        {
+          "name": "Start with 5 lives on Difficult level",
+          "code": "G03C-JABL"
+        },
+        {
+          "name": "Start with 5 lives on Normal level",
+          "code": "G03C-JAA6"
+        },
+        {
+          "name": "Start with 500% health",
+          "code": "G03W-JAF6"
+        },
+        {
+          "name": "Start with 5000 Plasma shots (1st life only)",
+          "code": "G02W-JAH0"
+        },
+        {
+          "name": "Start with 5000 Plasma shots (After 1st life)",
+          "code": "GBRC-KLME"
+        },
+        {
+          "name": "Start with 7 continues on Normal level",
+          "code": "A75C-JAE2"
+        },
+        {
+          "name": "Start with 7 lives on Difficult level",
+          "code": "G83C-JABL"
+        },
+        {
+          "name": "Start with 7 lives on Normal level",
+          "code": "G83C-JAA6"
+        },
+        {
+          "name": "Start with 7 lives on Practice level",
+          "code": "G83C-JAAR"
+        },
+        {
+          "name": "Start with 700% health",
+          "code": "G83W-JAF6"
+        },
+        {
+          "name": "Start with 7000 Plasma shots (1st life only)",
+          "code": "G82W-JAH0"
+        },
+        {
+          "name": "Start with 7000 Plasma shots (After 1st life)",
+          "code": "GBRC-KRME"
+        },
+        {
+          "name": "Start with 9 continues on Normal level",
+          "code": "BF5C-JAE2"
+        },
+        {
+          "name": "Start with 9 lives on Difficult level",
+          "code": "HG3C-JABL"
+        },
+        {
+          "name": "Start with 9 lives on Normal level",
+          "code": "HG3C-JAA6"
+        },
+        {
+          "name": "Start with 9 lives on Practice level",
+          "code": "HG3C-JAAR"
+        },
+        {
+          "name": "Start with 900% health",
+          "code": "HG3W-JAF6"
+        },
+        {
+          "name": "Start with 9000 Plasma shots (1st life only)",
+          "code": "HG2W-JAH0"
+        },
+        {
+          "name": "Start with 9000 Plasma shots (After 1st life)",
+          "code": "GBRC-KWME"
+        },
+        {
+          "name": "Super High Jump",
+          "code": "43XW-JAA4"
+        },
+        {
+          "name": "Walk Thru Walls",
+          "code": "ACRC-JA5Y"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Map View Mode",
+          "code": "FF993D:00FF"
+        },
+        {
+          "name": "Infinite Ammo",
+          "code": "FFFBF4:3939\nFFFBF6:3939"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFFBFD:0039\nFFFBFE:3939"
+        },
+        {
+          "name": "Invulnerable",
+          "code": "FFFBFF:0034"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-132036-00"
+      ],
+      "crc32": [
+        "df3acf59"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Super Plasma Shots",
+          "code": "FFFDED:0009"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-70386-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Ammo",
+          "code": "AL3W-JA30"
+        },
+        {
+          "name": "Coninue",
+          "code": "AW6C-JA5A"
+        },
+        {
+          "name": "Freeze Time To Sea Pod From Running Intro Walls",
+          "code": "AT4W-LA6L"
+        },
+        {
+          "name": "Health Always 100%",
+          "code": "AL3W-JA9N"
+        },
+        {
+          "name": "Infinite Ammo for Weapon Plasma",
+          "code": "AVTC-JA3W"
+        },
+        {
+          "name": "Infinite Jump",
+          "code": "ABXW-JACY"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AVRC-JA5J"
+        },
+        {
+          "name": "Infinite Shield In The Level Asteroids",
+          "code": "AV2C-JA70"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R02C-J6YT\nR04C-J6YW\nR04C-J6WC\nR0FC-L6X6"
+        },
+        {
+          "name": "No Damage To Sea Pod From Running Intro Walls",
+          "code": "AWCC-LA9L"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-49113-00"
+      ],
+      "code": "F25A-AA5T"
+    },
+    {
+      "ids": [
+        "T-56026-00"
+      ],
+      "code": "RT5A-AA3R"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-49113-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AWJT-LA5W"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALDA-LA6L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AVTT-LR4E"
+        },
+        {
+          "name": "Untouchable",
+          "code": "R1CA-L6W8\nR0FA-L6V8"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-56026-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1/2x normal time to complete round",
+          "code": "CB8A-LAB6"
+        },
+        {
+          "name": "2x normal time to complete round",
+          "code": "JB8A-LAB6"
+        },
+        {
+          "name": "Bonus lives worth 2",
+          "code": "PZ8A-M504"
+        },
+        {
+          "name": "Bonus lives worth 3",
+          "code": "PZ8A-MN04"
+        },
+        {
+          "name": "Bonus lives worth 4",
+          "code": "PZ8A-MT04"
+        },
+        {
+          "name": "Don't need keys to open doors",
+          "code": "BVZT-LA7G"
+        },
+        {
+          "name": "High moon jump",
+          "code": "ACAT-LARL"
+        },
+        {
+          "name": "High moon jump with slow descent",
+          "code": "ALAT-LAGA\nACAT-LTGL"
+        },
+        {
+          "name": "Increase Stormlord's speed after first ride with Thortos",
+          "code": "ALAT-LAA4"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "A4DA-LA6L"
+        },
+        {
+          "name": "Infinite time to complete round",
+          "code": "AK8A-LA30"
+        },
+        {
+          "name": "Invincibility",
+          "code": "98EA-M932"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R01T-L6TN\nRZ4A-L61N"
+        },
+        {
+          "name": "Less than 1/2x normal time to complete round",
+          "code": "BB8A-LAB6"
+        },
+        {
+          "name": "Pause the game and press C to skip to the next level",
+          "code": "ABVA-LA42\nB3VA-LCC4"
+        },
+        {
+          "name": "Start with 6 lives, normal level",
+          "code": "A3XA-LAAE"
+        },
+        {
+          "name": "Start with 7 lives, normal level",
+          "code": "A7XA-LAAE"
+        },
+        {
+          "name": "Start with 8 lives, normal level",
+          "code": "BBXA-LAAE"
+        },
+        {
+          "name": "Start with 9 lives, normal level",
+          "code": "BFXA-LAAE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FF0255:0005"
+        }
+      ]
+    }
+  ]
+}

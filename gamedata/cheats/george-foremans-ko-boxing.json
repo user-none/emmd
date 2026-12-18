@@ -1,0 +1,30 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "bd556381"
+      ],
+      "game_genie": [
+        {
+          "name": "Stop Timer",
+          "code": "AKFA-AA7C"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Power Punches",
+          "code": "FF81A1:0008"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Invincibility P2/CPU Europe Version",
+          "code": "RYXA-A6VY"
+        }
+      ]
+    }
+  ]
+}

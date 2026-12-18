@@ -1,0 +1,147 @@
+{
+  "title": "Space Invaders '91",
+  "category": "Games",
+  "developer": "Taito",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.349
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "11036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Taito America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "bb83b528",
+          "md5": "b12002f1e35c5116dc4a2a8d64b4687e",
+          "sha1": "d8046f1c703ea7c2d7f9f3f08702db7706f56cb4",
+          "sha256": "001e9dfa16433c16ea6ca4a405140f007eee3ea7197257a51dc46afaa1de0171",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Space Invaders '91 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Thirteen years ago, Space Invaders, the legendary arcade hit, rocked the video game world. Now the legend is about to become the sequel with no equal. And it's available for play on the Sega Genesis system.\n\nIt's 1991, 13 years since those pesky space invaders were turned back from Earth in a near-cataclysmic laser battle. But they've simply been biding their time and now they're ready to try again. This time, however, Planet Earth and all its people are ready to respond to the alien onslaught swiftly and decisively.\n\nPlayers join Earth's elite fighting squadrons and venture into deep space with their sights set on blasting any and all enemy fortresses from the face of the galaxy. Only through their unending diligence can they hope to make history repeat itself."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11053-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スペースインベーダー９０"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Space Invaders 90"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-11053"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Taito"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-09-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "22adbd66",
+          "md5": "9b77f861e9a75bfd2eb5b27137f17e3b",
+          "sha1": "d15830fd1070960d1696c1a9d48c9f7db3aa89e4",
+          "sha256": "d8fd0ab8a7bffd5743b598928148bd625c81bc8f10c525db6c77444a7fa23881",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Space Invaders 90 (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "いま、インベーダーの逆襲がはじまる。キミよ、宇宙の平和を守れ!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Now, the Invaders' counterattack begins. You there, protect the peace of the universe!"
+        }
+      ]
+    }
+  ]
+}

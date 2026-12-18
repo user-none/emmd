@@ -1,0 +1,109 @@
+{
+  "title": "Pro Striker: Final Stage",
+  "category": "Games",
+  "developer": "Sega CS3",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-5547",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "プロストライカー ファイナルステージ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5547"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1995-08-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e35e25fb",
+          "md5": "1f8e7897522b6e645f4b8123bff23654",
+          "sha1": "74e4a3ac4b93e25ace6ec8c3818e0df2390cffa2",
+          "sha256": "f6f79f6ccf4489dc73d4f90de6a4b9a523a0d47f94233760fff3ed7c7f933c03",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pro Striker - Final Stage (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "あの興奮が最新のデータとともに帰ってきた!!\n\nあのプロストライカーが全14クラブとなり最新の選手データと共にここにカムバック!! スタジアムを揺るがすゴールラッシュでライバルを蹴散らせ!!\n\n14CLUBs\nThe Complete Guide of 14 CLUBs"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "That excitement is back, with the latest data!!\n\nPro Striker returns here with all 14 clubs and the latest player data!! Scatter your rivals with a goal rush that shakes the stadium!!\n\n14 Clubs\nThe Complete Guide of 14 Clubs"
+        }
+      ]
+    }
+  ]
+}

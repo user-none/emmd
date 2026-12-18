@@ -1,0 +1,106 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Bonus stages have infinite time",
+          "code": "REYA-E6Y6"
+        },
+        {
+          "name": "Bonus stages start with more time",
+          "code": "TAVA-EACJ"
+        },
+        {
+          "name": "Enable level select in the Option menu",
+          "code": "C2VT-AA44"
+        },
+        {
+          "name": "High moon jump",
+          "code": "AAAA-EJPE"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AWEA-AA7W"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AXLA-CA2N"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "8RDA-AAD8"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ATJT-EA4Y"
+        },
+        {
+          "name": "Infinite Voltteccer once you have it",
+          "code": "A2DA-EA7A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "A5YT-CN3E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1AT-C6XJ\nR1AT-C60C"
+        },
+        {
+          "name": "Jump in mid-air (multi-jump)",
+          "code": "RHMA-C6VG"
+        },
+        {
+          "name": "Keep your power-ups when you change screens/areas",
+          "code": "ATDA-EA94"
+        },
+        {
+          "name": "Less gravity when falling (can use with jump codes for slower descent)",
+          "code": "AJAA-EAFN"
+        },
+        {
+          "name": "Much less gravity when falling (can use with jump codes for super slow descent)",
+          "code": "AEAA-EAFN"
+        },
+        {
+          "name": "Pulseman accelerates instantly",
+          "code": "BJGA-EA3J"
+        },
+        {
+          "name": "Pulseman accelerates much faster",
+          "code": "REGA-E6VW"
+        },
+        {
+          "name": "Start with 9 Credits",
+          "code": "BEXA-AABL"
+        },
+        {
+          "name": "Start with 9 Lives",
+          "code": "BGDA-AADY"
+        },
+        {
+          "name": "Start With 99 Lives",
+          "code": "XGDA-AADY"
+        },
+        {
+          "name": "Super high moon jump",
+          "code": "AAAA-FJFE"
+        },
+        {
+          "name": "Walk thru walls/blocks, etc.",
+          "code": "ADGT-AA6L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Stage Select in Options Menu",
+          "code": "FFFD31:00C6"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "FFFD49:0005"
+        }
+      ]
+    }
+  ]
+}

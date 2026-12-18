@@ -1,0 +1,221 @@
+{
+  "title": "Judge Dredd",
+  "category": "Games",
+  "developer": "The Black Team",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "T"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    },
+    {
+      "system": "Sega",
+      "rating": "All"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81306-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ジャッジ・ドレッド"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81306"
+        },
+        {
+          "region": "jp",
+          "number": "T-81203"
+        },
+        {
+          "region": "eu",
+          "number": "T-81306-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "jp",
+          "name": "Acclaim Japan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-06-16"
+        },
+        {
+          "region": "jp",
+          "date": "1995-09-01"
+        },
+        {
+          "region": "eu",
+          "date": "1995-06-16"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ea342ed8",
+          "md5": "2ef10c0e326f830d9f1fd61de928f958",
+          "sha1": "6553b4eabcba9d2823cbffd08554408a9f1067c9",
+          "sha256": "4ee4e4fb3ca15c1fd5a156f06b64136078948d5a53533f3a9f09a06f4e02ed02",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Judge Dredd (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Mega-City One is in ruins. Corruption is rampant. It's time to take the law into your own hands. Armed with explosive Lawgiver firepower - heat seekers, ricochet rockets, incendiary missiles and more - take on Mean Machine, the ABC Robot and other brutal barriers to justice. Take to the skies on your high speed Lawmaster motorcycle and pacify even the most persistent perps! You're not above the law. You are the law!!!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "XXXXXXXX-XX",
+      "id_use": "placeholder",
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "8d46f4da",
+          "md5": "e99630f4ff63cca1ad99e278e4c8fc75",
+          "sha1": "84bb0ee7c42612abfd41c5676e7ecb1b828ee42a",
+          "sha256": "8c2bcf8b9b69af8025693cdb79dad2c4d381aec995a524a47c9826782305bcfb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Judge Dredd (World) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

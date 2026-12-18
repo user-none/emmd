@@ -1,0 +1,152 @@
+{
+  "title": "Al Michaels Announces HardBall III",
+  "category": "Games",
+  "developer": "MindSpan",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "ACLD012-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "ACLD012"
+        },
+        {
+          "region": "eu",
+          "number": "ACLD012"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Accolade"
+        },
+        {
+          "region": "eu",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993"
+        },
+        {
+          "region": "eu",
+          "date": "1993-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "a4f2f011",
+          "md5": "6263d2270f97cc7e16bb380f1af28c0f",
+          "sha1": "88812ae494288fbf3dda86ccc69161ad960a2e3b",
+          "sha256": "bba8186e38d0d0938a439bda4fc2325c1b2c9760a643717fa4f372ebf9058fc2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Al Michaels Announces HardBall III (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "HardBall III Makes You the MVP\n\nYou'll smash towering home runs, break base stealing records, pitch great games and make sensational fielding plays in the most realistic baseball game ever!\n\nAnd every one of your MVP hits, pitches and plays is called by Emmy award-winning Sportscaster Al Michaels."
+        }
+      ]
+    }
+  ]
+}

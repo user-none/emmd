@@ -1,0 +1,129 @@
+{
+  "title": "Goofy's Hysterical History Tour",
+  "category": "Games",
+  "developer": "Imagineering",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-8606600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-86066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Absolute Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4e1cc833",
+          "md5": "426471b87024c7b1e688fa8474390624",
+          "sha1": "caaeebc269b3b68e2a279864c44d518976d67d8b",
+          "sha256": "2ff25184c0921b636f66d5105b50ddad10725f956b50259bbae7b2cee9502d52",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Goofy's Hysterical History Tour (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "\"Gawrsh!\"\n\nPoor Goofy! His arch-rival - that nasty Pete - is out to get him again! This time he's trying to get Goofy fired from his janitor's job at the Ludwig von Drake History Museum by sabotaging the exhibits!\n\nBut not to worry! Goofy's latest invention, the trusty Extend-O-Hand, is more than up to the task of keeping Pete and his mean minions at bay while Goofy blunders his way through time on a quest for misplaced museum pieces!\n\nFrom Prehistoric and Medieval days to Colonial America and the Wild West, Goofy's first Sega Genesis adventure is the most hysterical history tour there ever was!\n\nCan our daydreaming hero save the museum exhibits, history as we know it, and his job all in the same night? He'll need your help to do it!"
+        }
+      ]
+    }
+  ]
+}

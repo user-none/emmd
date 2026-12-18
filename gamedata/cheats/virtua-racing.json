@@ -1,0 +1,128 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1229-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "1 lap in Virtua Racing mode instead of 5",
+          "code": "AFDT-EABR"
+        },
+        {
+          "name": "15 sec. added for checkpoints on Beginner and Medium courses",
+          "code": "B4SA-FA54"
+        },
+        {
+          "name": "2 laps in Virtua Racing mode",
+          "code": "AKDT-EABR"
+        },
+        {
+          "name": "20 sec. added for checkpoints on Beginner and Medium courses",
+          "code": "CWSA-FA54"
+        },
+        {
+          "name": "20 sec. added for checkpoints on Expert course",
+          "code": "CWSA-FA6E"
+        },
+        {
+          "name": "25 sec. added for checkpoints on Beginner and Medium courses",
+          "code": "DGSA-FA54"
+        },
+        {
+          "name": "25 sec. added for checkpoints on Expert course",
+          "code": "DGSA-FA6E"
+        },
+        {
+          "name": "3 laps in Virtua Racing mode",
+          "code": "APDT-EABR"
+        },
+        {
+          "name": "30 sec. added for checkpoints on Beginner and Medium courses",
+          "code": "D4SA-FA54"
+        },
+        {
+          "name": "30 sec. added for checkpoints on Expert course",
+          "code": "D4SA-FA6E"
+        },
+        {
+          "name": "4 laps in Virtua Racing mode",
+          "code": "AVDT-EABR"
+        },
+        {
+          "name": "6 laps in Virtua Racing mode (lap counter gets weird after 5)",
+          "code": "A3DT-EABR"
+        },
+        {
+          "name": "Accelerate and decelerate extremely fast",
+          "code": "NCLT-EAGT"
+        },
+        {
+          "name": "Accelerate and decelerate faster",
+          "code": "0CLT-EAGT"
+        },
+        {
+          "name": "Accelerate and decelerate instantly",
+          "code": "ECLT-EAGT"
+        },
+        {
+          "name": "Accelerate and decelerate much faster",
+          "code": "XCLT-EAGT"
+        },
+        {
+          "name": "Accelerate and decelerate slightly faster",
+          "code": "3CLT-EAGT"
+        },
+        {
+          "name": "Accelerate and decelerate very quickly",
+          "code": "TCLT-EAGT"
+        },
+        {
+          "name": "Backwards tracks (select backwards logo in mode select screen)",
+          "code": "C5NA-EA4E"
+        },
+        {
+          "name": "Finish 1st in every race you complete",
+          "code": "ALRT-EA2W"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "SC3A-FBSL"
+        },
+        {
+          "name": "Skip Rom Check",
+          "code": "RYBA-E61G"
+        },
+        {
+          "name": "Start with 75 sec. on hard level",
+          "code": "AC6A-E00E"
+        },
+        {
+          "name": "Start with 85 sec. on hard level",
+          "code": "AC6A-FL0E"
+        },
+        {
+          "name": "Start with 85 sec. on normal level",
+          "code": "L06A-FA0C"
+        },
+        {
+          "name": "Start with 95 sec. on easy level",
+          "code": "KR6A-F80C"
+        },
+        {
+          "name": "Start with 99 sec. on hard level",
+          "code": "AC6A-EG8E"
+        },
+        {
+          "name": "Start with 99 sec. on normal level",
+          "code": "NR6A-FA0C"
+        },
+        {
+          "name": "Timer doesn't count down (lap counter still does)",
+          "code": "AL3A-EA9L"
+        }
+      ]
+    }
+  ]
+}

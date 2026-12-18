@@ -1,0 +1,230 @@
+{
+  "title": "Golden Axe II",
+  "category": "Games",
+  "developer": "Sega CS1",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2315
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 69
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001122-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ゴールデンアックスII"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1122"
+        },
+        {
+          "region": "jp",
+          "number": "G-4062"
+        },
+        {
+          "region": "eu",
+          "number": "1122"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-01"
+        },
+        {
+          "region": "jp",
+          "date": "1991-12-27"
+        },
+        {
+          "region": "eu",
+          "date": "1991-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "725e0a18",
+          "md5": "2cd3573172961fa52f622f14ccff4e1a",
+          "sha1": "31f12a21af018cdf88b3f2170af5389b84fba7e7",
+          "sha256": "5fb310a3b4f25121d4340ad9e7d1ca8a305032d74a6a14b151d6911e41dd1005",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Golden Axe II (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Chop down the forces of evil in this intense sequel to Golden Axe. Battle the dreaded Dark Guld with the Barbarian, the Amazon and the Dwarf. Use tough new warrior skills and dazzling magic. Kick, hack, and hurl away enemies in the struggle to recapture that legendary symbol of peace, the Golden Axe.\n\nSo let the battle begin! Lift your mighty blade high to crush the demon Dark Guld!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id_use": "none",
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "e62ea1bb",
+          "md5": "b27a54c8ac3671e72e853875ef6073eb",
+          "sha1": "97e49394321e97b8488e6cf57bade4dc20aec0f4",
+          "sha256": "9ce034af0873f273adbdf12f42875df8950e2a5ea5e9170f9d30de99aa373306",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Golden Axe II (World) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

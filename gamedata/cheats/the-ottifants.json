@@ -1,0 +1,50 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time Bonus",
+          "code": "BCMT-AA22"
+        },
+        {
+          "name": "Freeze Time Special Items",
+          "code": "ALMT-AA5N\nABYT-AADL"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AKZA-AA28"
+        },
+        {
+          "name": "Infinite Hearts",
+          "code": "AKFT-AA3W"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALEA-AA5R"
+        },
+        {
+          "name": "Keep Flight Round To Round And After The Death",
+          "code": "ABBT-AAGA\nACBT-AAGN\nACET-AAG8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Flight Mode Timer",
+          "code": "FFB470:02CB"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FF87B1:0060"
+        },
+        {
+          "name": "Infinite Hearts",
+          "code": "FF8779:0005"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF8799:0009"
+        }
+      ]
+    }
+  ]
+}

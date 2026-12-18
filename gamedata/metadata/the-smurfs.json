@@ -1,0 +1,166 @@
+{
+  "title": "The Smurfs",
+  "category": "Games",
+  "developer": "Infogrames",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-151016-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-151016-05"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Infogrames"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-01-27"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "88b30eff",
+          "md5": "4206c52e6e96b6fa301e890e6a9d3337",
+          "sha1": "0da7e621e05dc9160122d728e1fca645ff11e670",
+          "sha256": "bed0d911d36cb19ab17e950ca5e18d02a36c299e9c93ff038551aa9934b84a28",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Smurfs, The (Europe) (En,Fr,De,Es,It)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Gargamel has just perfected a terrible plot to kidnap ALL the Smurfs. Four of them have disappeared already. You will have to brave the Angry Smurfs and Buzz flies before smurfing the mountain riding on a sledge, travel on the back of a stork and finally challenge the infamous Gargamel!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-151016-00",
+      "regions": [
+        "br"
+      ],
+      "product_numbers": [
+        {
+          "region": "br",
+          "number": "048190"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "br",
+          "name": "Infogrames"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it"
+      ],
+      "release_dates": [
+        {
+          "region": "br",
+          "date": "1996-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c991668d",
+          "md5": "e79af120eb0498b37343b34011191497",
+          "sha1": "7168a203e5e8391f2e17488fca59cd1a6a0c626b",
+          "sha256": "b6ab270bc86012d793c473fedd76783b99c55b9d7ad71085224710ec5176cfe2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Smurfs, The (Brazil) (En,Fr,De,Es,It)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

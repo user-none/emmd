@@ -1,0 +1,89 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1201-00"
+      ],
+      "crc32": [
+        "3d9318a7"
+      ],
+      "game_genie": [
+        {
+          "name": "+ AY9T-NAHN + 969T-NAHR Player 2 starts with 5 points in exhibition game",
+          "code": "9T9T-PGSL"
+        },
+        {
+          "name": "Player 1 starts with 10 points in exhibition game",
+          "code": "9T9T-PGSL\nBJ9T-NAHN\n969T-NAHR\nHA9T-NAHT"
+        },
+        {
+          "name": "Player 1 starts with 15 points in exhibition game",
+          "code": "9T9T-PGSL\nB69T-NAHN\n969T-NAHR\nHA9T-NAHT"
+        },
+        {
+          "name": "Player 1 starts with 20 points in exhibition game",
+          "code": "9T9T-PGSL\nCT9T-NAHN\n969T-NAHR\nHA9T-NAHT"
+        },
+        {
+          "name": "Player 1 starts with 5 points in exhibition game",
+          "code": "9T9T-PGSL\nAY9T-NAHN\n969T-NAHR\nHA9T-NAHT"
+        },
+        {
+          "name": "Player 2 Starts With 10 Points In Exhibition Game",
+          "code": "9T9T-PGSL\nBJ9T-NAHN\n969T-NAHR"
+        },
+        {
+          "name": "Player 2 Starts With 15 Points In Exhibition Game",
+          "code": "9T9T-PGSL\nB69T-NAHN\n969T-NAHR"
+        },
+        {
+          "name": "Player 2 Starts With 20 Points In Exhibition Game",
+          "code": "9T9T-PGSL\nCT9T-NAHN\n969T-NAHR"
+        },
+        {
+          "name": "Player 2 starts with 5 points in exhibition game",
+          "code": "9T9T-PGSL\nAY9T-NAHN\n969T-NAHR"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1201-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "All 3-point shots worth 5 (both players)",
+          "code": "A0ET-NAFE"
+        },
+        {
+          "name": "All 3-point shots worth 7 (both players)",
+          "code": "A8ET-NAFE"
+        },
+        {
+          "name": "All 3-point shots worth 9 (both players)",
+          "code": "BGET-NAFE"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1201-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time",
+          "code": "FF0037:00B3"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FF0039:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FF003B:00"
+        }
+      ]
+    }
+  ]
+}

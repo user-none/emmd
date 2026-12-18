@@ -1,0 +1,72 @@
+{
+  "title": "3 Ninjas Kick Back",
+  "category": "Games",
+  "developer": "Malibu Interactive",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-113076-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-113076"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Psygnosis"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e5a24999",
+          "md5": "df666774c0b73e112739b68c8841658b",
+          "sha1": "d634e3f04672b8a01c3a6e13f8722d5cbbc6b900",
+          "sha256": "8cfdc448d06259ade9390aead7b997872f99bf88a89e4b247d8ccb4ce180f70b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "3 Ninjas Kick Back (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You first saw Rocky, Colt and Tum Tum on the silver screen when their martial arts skills and extreme exploits saved the honor of Grandfather Mori and defeated an evil arms dealer. Now, it's up to you! In this action-packed adventure, you become any one of the 3 Ninjas. And that's when the fun begins. Wild animals and even wilder ninjas attack! A trio of spaced-out heavy metal rockers join forces with the evil Koga in an all-out effort to do you dirty. But if you rescue Grandfather Mori and his ceremonial dagger, you'll have the last laugh... and unlock a secret room filled with more gold than Fort Knox!\n\n-Scorching hot graphics\n- Interact with various items throughout your quest and use them to your benefit\n- Intense two-player action\n- Tons of hidden passages and areas\n- Awesome sound effects\n- Many nasty-looking bosses to defeat\n- Over 12 huge areas filled with fast-paced excitement and dozens of secret rooms to discover"
+        }
+      ]
+    }
+  ]
+}

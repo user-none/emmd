@@ -1,0 +1,22 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enable Debug Opitions",
+          "code": "AB5A-AN3T\nACXT-AN8N"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FF8C19:00"
+        },
+        {
+          "name": "Team 2 Score Always 0",
+          "code": "FF8C17:00"
+        }
+      ]
+    }
+  ]
+}

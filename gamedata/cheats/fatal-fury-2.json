@@ -1,0 +1,200 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-103046-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Dipswitches",
+          "code": "9T2A-BGBC\nYA2A-AABE"
+        },
+        {
+          "name": "Faster Charaters",
+          "code": "HXFT-DEAN\nADFT-CAAR"
+        },
+        {
+          "name": "Hit Anywhere P1",
+          "code": "AMJA-AA8R\nAMKA-AA60"
+        },
+        {
+          "name": "Hit Anywhere P2",
+          "code": "AMJT-AA36\nAMJT-AA74"
+        },
+        {
+          "name": "Infinite credits",
+          "code": "ATTT-CA4Y"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9TNT-BCEJ\nNANT-AAEL\nCENT-B5YN"
+        },
+        {
+          "name": "Invincibility P1",
+          "code": "ADJT-AA36\nADJT-AA74"
+        },
+        {
+          "name": "Invincibility P2",
+          "code": "ADJA-AA8R\nADKA-AA60"
+        },
+        {
+          "name": "Partial Invincibility",
+          "code": "9V8T-DCG2\nHB8T-C106"
+        },
+        {
+          "name": "Player 1 needs 1 victory for a win (1P games only)",
+          "code": "AG3A-AAGA"
+        },
+        {
+          "name": "Player 1 needs 3 victories for a win (1P games only)",
+          "code": "AR3A-AAGA"
+        },
+        {
+          "name": "Player 1 needs 4 victories for a win (1P games only)",
+          "code": "AW3A-AAGA"
+        },
+        {
+          "name": "Player 1 needs 5 victories for a win (1P games only)",
+          "code": "A03A-AAGA"
+        },
+        {
+          "name": "Player 1's health starts at 1% (1P and VS games)",
+          "code": "AG3A-AAD2"
+        },
+        {
+          "name": "Player 1's health starts at 1% (Survival games)",
+          "code": "AG3A-AABL\nAG2T-AAGN"
+        },
+        {
+          "name": "Player 1's health starts at 132% (1P and VS games)",
+          "code": "S83A-AAD2"
+        },
+        {
+          "name": "Player 1's health starts at 132% (Survival games)",
+          "code": "S83A-AABL\nS82T-AAGN"
+        },
+        {
+          "name": "Player 1's health starts at 25% (1P and VS games)",
+          "code": "DC3A-AAD2"
+        },
+        {
+          "name": "Player 1's health starts at 25% (Survival games)",
+          "code": "DC3A-AABL\nDC2T-AAGN"
+        },
+        {
+          "name": "Player 1's health starts at 50% (1P and VS games)",
+          "code": "GC3A-AAD2"
+        },
+        {
+          "name": "Player 1's health starts at 50% (Survival games)",
+          "code": "GC3A-AABL\nGC2T-AAGN"
+        },
+        {
+          "name": "Player 1's health starts at 75% (1P and VS games)",
+          "code": "KC3A-AAD2"
+        },
+        {
+          "name": "Player 1's health starts at 75% (Survival games)",
+          "code": "KC3A-AABL\nKC2T-AAGN"
+        },
+        {
+          "name": "Player 2 needs 1 victories for a win (1P games only)",
+          "code": "AG3A-AAGE"
+        },
+        {
+          "name": "Player 2 needs 3 victories for a win (1P games only)",
+          "code": "AR3A-AAGE"
+        },
+        {
+          "name": "Player 2 needs 4 victories for a win (1P games only)",
+          "code": "AW3A-AAGE"
+        },
+        {
+          "name": "Player 2 needs 5 victories for a win (1P games only)",
+          "code": "A03A-AAGE"
+        },
+        {
+          "name": "Player 2's health starts at 1% (1P and VS games)",
+          "code": "AG3A-AAEJ"
+        },
+        {
+          "name": "Player 2's health starts at 1% (Survival games)",
+          "code": "AG3A-AACY\nAG2T-AAG6"
+        },
+        {
+          "name": "Player 2's health starts at 132% (1P and VS games)",
+          "code": "S83A-AAEJ"
+        },
+        {
+          "name": "Player 2's health starts at 132% (Survival games)",
+          "code": "S83A-AACY\nS82T-AAG6"
+        },
+        {
+          "name": "Player 2's health starts at 25% (1P and VS games)",
+          "code": "DC3A-AAEJ"
+        },
+        {
+          "name": "Player 2's health starts at 25% (Survival games)",
+          "code": "DC3A-AACY\nDC2T-AAG6"
+        },
+        {
+          "name": "Player 2's health starts at 50% (1P and VS games)",
+          "code": "GC3A-AAEJ"
+        },
+        {
+          "name": "Player 2's health starts at 50% (Survival games)",
+          "code": "GC3A-AACY\nGC2T-AAG6"
+        },
+        {
+          "name": "Player 2's health starts at 75% (1P and VS games)",
+          "code": "KC3A-AAEJ"
+        },
+        {
+          "name": "Player 2's health starts at 75% (Survival games)",
+          "code": "KC3A-AACY\nKC2T-AAG6"
+        },
+        {
+          "name": "Turbo Buttons",
+          "code": "AANA-AFZC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy P1",
+          "code": "FFDD11:0060"
+        },
+        {
+          "name": "Infinite Energy P2",
+          "code": "FFDF11:0060"
+        },
+        {
+          "name": "Win One Round To Win Battle P1",
+          "code": "FFDCBB:0002"
+        },
+        {
+          "name": "Win One Round To Win Battle P2",
+          "code": "FFDEBB:0002"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-146023-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Boss Select",
+          "code": "EB9T-AAHR"
+        },
+        {
+          "name": "Enable Dipswitches",
+          "code": "9T2A-BGA8\nTA2A-AABA"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9WBT-DGJG\nNCBT-CAAJ\n98BT-CAAL\nCCBT-D5TN"
+        }
+      ]
+    }
+  ]
+}

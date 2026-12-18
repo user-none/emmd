@@ -1,0 +1,433 @@
+{
+  "title": "Ecco: The Tides of Time",
+  "category": "Games",
+  "developer": "Novotrade",
+  "genres": [
+    "Action",
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        },
+        {
+          "score": 92
+        },
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.2178
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1553-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1553-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-11-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7b1bf89c",
+          "md5": "e138c4df98a14625b64aff0f0f435801",
+          "sha1": "cb7d44a40992cff6c31d685866814d6cb85add59",
+          "sha256": "3761ce873981b8bca76d4ce055d146aba77861037d629d33d64404c565c7e3cd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ecco - The Tides of Time (Europe) (En,Fr,De,Es)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1553-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1553"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ccb21f98",
+          "md5": "3b28a4ddddb6ff6ea3bfb3c8b117522a",
+          "sha1": "82ec466a81b95942ad849c5e2f88781bef28acc8",
+          "sha256": "f185a304522cb3dddb7459c85d429d61ac15f11760fa057d3f8857b717164df7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ecco - The Tides of Time (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Ecco is older, stronger and engulfed by dangers! The evil Vortex has shattered the mystical Asterite. Ecco and Trellia, a beautiful dolphin of the future, cross 100 million years of time to save the dolphins and all life on Earth!\n\n- Ecco morphs! Charge a metasphere to become a shark with all its fighting power! Change into a seagull and fly! Safely swim past dangers as a jellyfish!\n- Over 40 levels of spectacular aquatic adventure, with password save.\n- Five levels of challenging 3-D travel through the vast waters of the open ocean!"
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "MK-1553-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "0bdf05a8",
+          "md5": "abc37a97271deacc3427d2a2a9a7c7e5",
+          "sha1": "62936c6a63e504f151392a4ccc6278ebc172ff53",
+          "sha256": "c8ef286b6acdb49ca416517326400fa9d456f73ca3c5c5672dbc803c180fc7d5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ecco - The Tides of Time (USA) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "MK-1042-01",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-03",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "8db60749",
+          "md5": "267e4ca8fa4303e6ae49f6251ec949f2",
+          "sha1": "3120625e8ff6b289ae6c398b8afe1ab5ff6396e3",
+          "sha256": "73de571d1c2ee44175a534be5a2afb4040d9a778c40266ec974fde888af80973",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ecco - The Tides of Time (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-1042-01",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-04-13",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b5d64817",
+          "md5": "207aac421f6e9fda4a28b41a452d6e71",
+          "sha1": "6cc1ea0b6c4be29ed7a02cd5e01f9504d272323e",
+          "sha256": "997357eb8dc8330b45fc54d5310e020ef19ff4fa31d0e1fb6070f2d8fbb9b60f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ecco - The Tides of Time (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "MK-1042-01",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-04-29",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "5af83ecb",
+          "md5": "f65406eb4961c0e4d7fad24ef7fb90b2",
+          "sha1": "3c653329c897e369198425e99e76ff53688d245b",
+          "sha256": "966b613f23161167ee280a615c4492e79790ea39eb108b58c7a5ce943d8ba652",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ecco - The Tides of Time (USA) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4123-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エコー・ザ・ドルフィン２"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Ecco the Dolphin II"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4123"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-08-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "062d439c",
+          "md5": "0a18051c31d44d61cbf7a27dfc2a8d32",
+          "sha1": "0ca535d0e0d430c67e413ab904ef867516ce9fad",
+          "sha256": "21dbe91a0bd48853555e2748e637868d60701a7926c9f0aa673125a10ce81099",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ecco the Dolphin II (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "はるかな時を越えて、エコーが行く…\n\n頭に5つの星をもつイルカのエコー。そのエコーと仲間たちがくらす平和の海に、またしても危険が迫っていた。そして現れた未来からの使者…5つの星の運命に導かれ、時空を越えた壮大な旅が始まる。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Across distant time, Ecco goes...\n\nEcco, the dolphin with five stars on his head. Once again, danger was closing in on the peaceful sea where Ecco and his friends live. And then a messenger from the future appeared... Guided by the destiny of the five stars, a grand journey across time and space begins."
+        }
+      ]
+    }
+  ]
+}

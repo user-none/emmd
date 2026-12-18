@@ -1,0 +1,266 @@
+{
+  "title": "Prince of Persia",
+  "category": "Games",
+  "developer": "Domark",
+  "genres": [
+    "Action",
+    "Platform",
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-048286-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-48286"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "13c181a4",
+          "md5": "a942e336b5d2e9f962b289fc08b890c6",
+          "sha1": "30080c7a8617ba3aaf67587970f32cd846234611",
+          "sha256": "42a28e7d88db6bb7fcfc4ddb63fab45328e7c328029da148d6ce653a7ecc0712",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Prince of Persia (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Hottest Action Adventure Hit Comes to Your Genesis!\n\nLocked deep in the dark castle dungeons by the evil Grand Vizier, you search desperately for a way to escape - and to rescue the beautiful Princess!\n\nThe awesome graphics and fantastic animation make the action come alive! Slash through twelve increasingly dangerous levels. Solve challenging puzzles. Find and drink magic potions. Reach the top of the palace and fight the Grand Vizier in a sword duel to the finish - before the sands of time run out!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-88076-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-88076-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Domark"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "61de6fe0",
+          "md5": "bb8dede1a266d8c48a8f2ea1e4d12e58",
+          "sha1": "6e645b791e6e2b84a206dca6cf47e8f955e60a72",
+          "sha256": "d4ab0b0a7b1ade490ed5329bb5508878cef9c0d9b60bb37a908dd3658a506bde",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Prince of Persia (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Journey through a multitude of Persian dungeons, battle with evil guards and discover magic potions in 16 action packed levels. The classic swashbuckling tale has been enhanced with fluid animations, a gripping soundtrack and treacherous new puzzles."
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id_use": "none",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "425e6a87",
+          "md5": "fe2be04df0ce13ae11863eaae5dca9c5",
+          "sha1": "224516e54a4bac00089e61c8e0a4794eac92d8df",
+          "sha256": "a0f747e7cf6aec41d4af88250b2e44cbbffb96214e7446e9d3f5db4e7394e616",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Prince of Persia (Europe) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "MK-0000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "505314b6",
+          "md5": "961d60986c98f6ccd4b19a75d85b8854",
+          "sha1": "addd33ce2f9c022433be1c3ea803371e7f6b694b",
+          "sha256": "559f2ae08b7abe18116cc7605483b4f153405fc907d8d9936eca01c8548a5048",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Prince of Persia (Europe) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

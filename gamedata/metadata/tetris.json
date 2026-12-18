@@ -1,0 +1,70 @@
+{
+  "title": "Tetris",
+  "category": "Games",
+  "developer": "Sanritsu",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "releases": [
+    {
+      "label": "Mega 6",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "00004007-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "テトリス"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "4ce90db0",
+          "md5": "ab307f2a1d9f7b42a49f27445f711ba3",
+          "sha1": "2f2b559c5855e34500e43fb5cc8aff04dd72eb56",
+          "sha256": "87801f642d9adf00948565a695c4f74f4320f7cb085bd8fcb7667abce59e2979",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tetris (Japan) (En) (Mega 6)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "次々と落ちてくる7種類のブロック。それをすばやく動かして、すき間なく並べていく。『テトリス』のルールは簡単です。でも、いざプレイしてみると、実にエキサイティング。シンプルだからこそ、奥の深いゲームといえるでしょう。ソ連で生まれたパズルゲーム『テトリス』に、あなたも夢中になるにちがいありません。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Seven kinds of blocks fall one after another. Move them quickly and line them up without gaps. The rules of Tetris are simple. But once you actually play, it is truly exciting. Precisely because it is simple, it could be called a game of great depth. You are sure to become hooked on Tetris, the puzzle game born in the Soviet Union."
+        }
+      ]
+    }
+  ]
+}

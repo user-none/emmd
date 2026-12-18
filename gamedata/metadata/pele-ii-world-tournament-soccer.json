@@ -1,0 +1,116 @@
+{
+  "title": "Pele II: World Tournament Soccer",
+  "category": "Games",
+  "developer": "Radical Entertainment",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-119096-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-119096"
+        },
+        {
+          "region": "eu",
+          "number": "T-119096-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Accolade"
+        },
+        {
+          "region": "eu",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-06"
+        },
+        {
+          "region": "eu",
+          "date": "1994-11-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "05a486e9",
+          "md5": "0faab2309047b85de82a62e0230ec9f4",
+          "sha1": "96498065545ed122aa29471d762a2ae1362b2dea",
+          "sha256": "6e3aa98a12385d1215b5608e2f4267eea0efec2879e9c0a21620b355eb6aa2ab",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pele II - World Tournament Soccer (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Top International Soccer Powers. But Only One Will Win The Championship.\n\nNow you are a part of the World Tournament, playing for Brazil, Italy, Germany - or any other of the super powers of soccer. There is no luxury of losing a single game. Will you crack under the pressure? Can you beat the odds? The eyes of the world are fixed solely on you.\n\n- Championship Tournament Format - The world's top international teams battle to reign supreme.\n- New Player Logic based on strategies and plays of Pele - the world's greatest soccer player.\n- New Kick Meter adds to the combativeness and athleticism of penalty kicks, corner kicks and kicks made by the goalie.\n- 16 Megs of memory offers more true-to-athlete animations and soccer action.\n- One Timers brings new speed and excitement to video soccer. Shoot on a volley without having to trap!"
+        }
+      ]
+    }
+  ]
+}

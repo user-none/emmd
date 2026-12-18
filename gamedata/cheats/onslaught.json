@@ -1,0 +1,34 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enable Cheat Mode",
+          "code": "REET-N6YL"
+        },
+        {
+          "name": "Infinite Energy Blue Scroll",
+          "code": "RZDA-L60T"
+        },
+        {
+          "name": "Infinite Energy Orange Scroll",
+          "code": "RZDA-L6X8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Cheat Mode",
+          "code": "FF32BB:00FF"
+        },
+        {
+          "name": "Infinite Energy Blue Scroll",
+          "code": "FF2533:00FF"
+        },
+        {
+          "name": "Infinite Energy Orange Scroll",
+          "code": "FF2537:00FF"
+        }
+      ]
+    }
+  ]
+}

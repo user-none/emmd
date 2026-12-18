@@ -1,0 +1,25 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enemies won't start building anything for several minutes",
+          "code": "992A-6AEN"
+        },
+        {
+          "name": "Start a new game with your first fortress already built.",
+          "code": "992A-6VEL"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "You can build fortresses much faster",
+          "code": "SXFT-AAGC"
+        }
+      ]
+    }
+  ]
+}

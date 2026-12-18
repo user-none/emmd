@@ -1,0 +1,192 @@
+{
+  "title": "Lemmings 2: The Tribes",
+  "category": "Games",
+  "developer": "DMA Design",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Sega Mouse"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-113036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-113036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Psygnosis"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994"
+        }
+      ],
+      "barcodes": [
+        "0 53203 01365 0"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "de59a3a3",
+          "md5": "95bc829e8a054853ca2f953a68dc531d",
+          "sha1": "1de84f5c9b25f6af4c2c3e18bb710b9572fc0a10",
+          "sha256": "a0b6e03d6ad4dac6124e32c5370c6b060ac31df8fe057fb1f7d400b633952ca4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lemmings 2 - The Tribes (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "A Whole New World\n\nThose lovable green haired Lemmings are back with a whole new bunch of skills, levels and mayhem to challenge your dexterity and tax your wits.\n\nYou've gotta save those goofy critters.\nThe Lemmings have split into twelve different tribes and are spread all over Lemming Island. It's up to you to lead them on. With your brains and their magic, you'll be unstoppable as you blaze through tons of awesome puzzles!! Take the adventure to a higher level and reunite The Tribes.\n\n- Thrill to the radical moves of the Beach Lemmings as they surf past danger, dude\n- Chill with the Polar Lemmings as they shred the hazards of their icy land\n- Cheer as the Sport Lemmings run and jump to victory\n- Chuckle at the Circus Lemmings floating across the screen with their clown balloons\n- Champion for the helpless Lemmings. You're their only hope for survival!!\n\nLemmings 2 Features:\n- 12 completely different Lemmings Tribes, each with their own set of skills.\n- 120 Levels of Lemmings madness for hours and hours of hair pulling fun!\n- Wacky, challenging puzzles keep those Lemmings hoppin'\n- Silky-Smooth 8 way scrolling with Lock-on Lemmings control\n- Eye poppin' graphics and toe tappin' tunes that bring it all together"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-113036-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-113036-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Psygnosis"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-10-28"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "741eb624",
+          "md5": "be93aaaaa9911651befda50cb916d6b9",
+          "sha1": "b56f9e78dee0186c8f8103c7d125e8b497eb0196",
+          "sha256": "afdcc69e3630c4a395bc1c2cf026fd2af53d59006c789d2b23105fc34dbd5165",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lemmings 2 - The Tribes (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,136 @@
+{
+  "title": "Super Daisenryaku",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.0844
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004501-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーパー大戦略"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4501"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-04-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "d50a166f",
+          "md5": "91d40557943ca9a2dd085292fc40e03a",
+          "sha1": "56d9366b50cea65b16ed621b9a5bf355ef89e6b5",
+          "sha256": "fc303473ea4b7e7f96811313f279b2ab8271ed13856fc1897e7083fd790c6e66",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Daisenryaku (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "よりリアルに、よりあざやかに、\nいま、戦略が加速する！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "More realistic, more vivid,\nnow strategy accelerates!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00004501-02",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーパー大戦略"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4501"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "11645d6e",
+          "md5": "0fd4f2492a5c550d47a143546bae6e92",
+          "sha1": "21ef9d2b425a8dc084c21c88cca2c610d035d75d",
+          "sha256": "3b425a5fe411ff68b5a72a4f749ff28691bd73da265d0ad5e046bd962d1e38e4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Daisenryaku (Japan) (Rev A)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

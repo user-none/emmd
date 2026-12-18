@@ -1,0 +1,57 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "00004028-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enabled Cheat Code Level Select",
+          "code": "EBWT-AA6Y"
+        },
+        {
+          "name": "Infinite Controllable Jump",
+          "code": "AD0A-AAF4"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AKSA-AA70"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "RZSA-A6Z0"
+        },
+        {
+          "name": "Infinite HP",
+          "code": "JBCT-CE0J"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AXRT-AA92"
+        },
+        {
+          "name": "Invincibility",
+          "code": "EM3A-AN24"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RZCT-C6YG\nRZCT-C6X6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Gives Michael Increased Dance Ability",
+          "code": "005F1E:31FC\n005F20:0040"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FFDE47:0045"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FFDE45:0009"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Auto-Fire",
+          "code": "ACBT-AA6W"
+        },
+        {
+          "name": "Die and go to the next stage",
+          "code": "AJYA-AAYY"
+        },
+        {
+          "name": "Enemies die with 1 shot",
+          "code": "BA5T-AA28"
+        },
+        {
+          "name": "Infinite AMMO [For All The Gun Weapons]",
+          "code": "ALDT-AA2R"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJYA-AA64"
+        },
+        {
+          "name": "Infinite Grenades",
+          "code": "ALHT-AA80"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALKA-AA6N"
+        },
+        {
+          "name": "Infinite Mines",
+          "code": "ALJT-AA9J"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RGRA-A6ZN"
+        },
+        {
+          "name": "Shoot thru walls",
+          "code": "RY0A-A6TT"
+        },
+        {
+          "name": "Stay invincible (flashing) much longer after getting shot",
+          "code": "8CMT-AABA"
+        },
+        {
+          "name": "Walk thru walls",
+          "code": "RY5T-A6WT"
+        },
+        {
+          "name": "Walk Thru Walls (Enemies Too)",
+          "code": "MJHT-CA72"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Fake Infinite Health",
+          "code": "FFFBF7:0012"
+        },
+        {
+          "name": "Infinite Grenades",
+          "code": "FFFB77:0009"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFC69F:0012"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFFB8B:0009"
+        },
+        {
+          "name": "Infinite Mines",
+          "code": "FFFB79:0009"
+        },
+        {
+          "name": "Infinite Pistol Bullets",
+          "code": "FFFB71:0015"
+        },
+        {
+          "name": "Infinite Sub-Machine Gun",
+          "code": "FFFB75:001A"
+        }
+      ]
+    }
+  ]
+}

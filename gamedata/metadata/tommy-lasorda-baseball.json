@@ -1,0 +1,277 @@
+{
+  "title": "Tommy Lasorda Baseball",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.1858
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 65
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004006-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Super League"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1200"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1990"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "55baec6e",
+          "md5": "fe966e29f7dda9084261fdfd648c3f50",
+          "sha1": "fefc7abc2f9fbcc7992b1420b62eb3eb3d5ad1bb",
+          "sha256": "9b72eaeba85a14f7d1784e51df28aba346b593cfeeb902be5be32b6fdeb7b138",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super League (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004006-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Super League"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーパーリーグ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4006"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-04-22"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "ea13cb1d",
+          "md5": "731d1675352961fa7254a720432c0bbb",
+          "sha1": "9e975ba4c396617ff9535d51d0929f6d592478fc",
+          "sha256": "f322f810a4005def4f656071722e68b890d335a1d00dfb8161d0f2375cce7d69",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super League (Japan)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004006-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1200"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1989-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "aa3965db",
+          "md5": "1d4e55cb51b89942e12d27f9794122c2",
+          "sha1": "057004754c9bfd8bbbc107a69681ae0977b664de",
+          "sha256": "4f26311d801ec41f94074f0212827b5f141ec62ea5c21181dfac02f9e70a284d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tommy Lasorda Baseball (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Batter up for Tommy Lasorda's version of baseball. And that means tough! Whether you're at the plate or on the mound, stealing bases or catching flies, the competition's hot and you're hotter!\n\nYou've got control! Pitch curves, fast balls and sliders to outwit the batter. When he connects, think fast to make your team perform like a well-oiled machine. Are you up for a single, double or triple play? It all depends on how you throw the ball.\n\nAt bat, thwack the ball with a quick swing for a hard line drive to third. Or crack it overhead with a powerful swing - going, going, gone! It's pennant fever, so you better get Tommy on your side. Now pick your team, set your line-up and let's play ball!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00004006-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1200"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4fb50304",
+          "md5": "9edf4e2024d5bba29748b580930a1ea4",
+          "sha1": "dde1b2465f54f4f6f485c1ba063ff47c5d1baf27",
+          "sha256": "77ba96b81d2996c9c286615e9d47f1e3b9bf3f9dcf01525497b89fe2a17dd616",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tommy Lasorda Baseball (USA) (Rev A)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

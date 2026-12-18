@@ -1,0 +1,109 @@
+{
+  "title": "Pro Yakyuu Super League '91",
+  "category": "Games",
+  "developer": "Sega R&D 6",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.8835
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004529-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "プロ野球スーパーリーグ'９１"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4529"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-08-30"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a948ab7e",
+          "md5": "a70348b2fb13c4f1527cc04c42bbcfc4",
+          "sha1": "9d446471b8fe37b08dc7c4a99de22de9d56a1d16",
+          "sha256": "4460b8b98dec334a15111e441a506c0a34e48bb0f0cf35f12194aedb513326bb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pro Yakyuu Super League '91 (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "テレビ中継の臨場感をそのまま再現。\n超リアル野球ゲームが今、プレイボール！\n\nセ・パ両リーグ実在の選手が、投げる、打つ、走る。混戦のペナントレース、６チームまで対戦できるオープンゲーム、自分だけのチームが作れるオールスターゲーム。３つのモードで熱戦が繰り広げられる！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The excitement of a TV broadcast, faithfully recreated.\nAn ultra-realistic baseball game - play ball!\n\nReal players from both the Central and Pacific Leagues pitch, hit and run. A hard-fought pennant race, open games where up to 6 teams can compete, and all-star games where you can build your very own team. Fierce battles unfold across 3 modes!"
+        }
+      ]
+    }
+  ]
+}

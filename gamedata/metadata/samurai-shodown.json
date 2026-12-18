@@ -1,0 +1,319 @@
+{
+  "title": "Samurai Shodown",
+  "category": "Games",
+  "developer": "Saurus",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.8813
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 61
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-103066-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-103066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Takara"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "5bb8b2d4",
+          "md5": "d50b365a99d5efae6164ef084e808ff2",
+          "sha1": "504cc7a948f96ce1989f8e91ffb42acc6a956e47",
+          "sha256": "e57fbd0d52ed6cfad0638ff2c375a902b814600600be2e96e17677e7258ed99e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Samurai Shodown (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You Played It in the Arcades, Now Play It on Your Genesis...\n\nIt's Showdown Time!\n\nThe world is in chaos. Society has been turned upside down. In this lawless world, samurai, ninja masters, knights and soldiers fight using all the skills and secret techniques at their command. It's a cruel and brutal world - if you lose hold of your sword, fight with your bare hands! Use your anger to defeat your enemies! In a world without order, the samurai stands alone against the forces of chaos...\n\n- Violent, heart-pounding sword fighting! Carefully judge your timing for each character. Get in close and flip away your opponent's weapon. Discover the true spirit of the samurai!\n- Check out the new \"Rage Gauge\"! You store up extra energy each time you are injured, and rage forth with extra attack power when the gauge hits maximum.\n- Use the bombs dropped into the screen to corner and destroy your enemy. Pick up old gold coins to increase your point score, and food items to restore life.\n- Lots of attack methods! Fight with swords, punch and kick, and use the many and varied special attacks and special sword attacks. Some characters even use deadly attack animals to defeat opponents!\n- Control the boss character Shiro Tokisada Amakusa in the VS game, making a total of 12 selectable characters for sizzling game play!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4127-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サムライスピリッツ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Samurai Spirits"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4127"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-11-19"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "0ea2ae36",
+          "md5": "bbca32ba74536e859db9eda1a046fbd7",
+          "sha1": "54a54996035b220ce72aa7e725f99860e3cd66a0",
+          "sha256": "3689489e0e2c6a5ecf94afafa04a3ca262c4bd40e6e402f271a5d3d1d8beb959",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Samurai Spirits (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "刀と刀が火花散る! 超過激カタナバトル!\n\n斬る、怒る、殴る、蹴る。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Sparks fly as blade meets blade! An ultra-extreme katana battle!\n\nSlash, rage, strike, kick."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1184-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1184-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "c972014f",
+          "md5": "907559061c6a1eafb3763cf6f223f8bf",
+          "sha1": "86384123c49c05b6f90cffd7327c11882f01e9c0",
+          "sha256": "b9db982f4fccf9b93f51edc777256eac4b5ab2ed98e585a9e8886562e106cd42",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Samurai Shodown (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Draw your sword and prepare to defend your honour against the world's supreme 11 Samurai warriors. Clash with an opponent in 2 player versus mode or enter the ultimate showdown in arcade mode, packed with special power moves and interactive scenery."
+        }
+      ]
+    }
+  ]
+}

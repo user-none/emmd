@@ -1,0 +1,134 @@
+{
+  "title": "Ka-Ge-Ki: Fists of Steel",
+  "category": "Games",
+  "developer": "Mecano Associates",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.3155
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-47026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-47026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sage's Creation"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "effc0fa6",
+          "md5": "31ca6dabd0443625f0c7ce3c1a6229c6",
+          "sha1": "893b1bae5242f25494b6de64a861b1aa1dc6cf14",
+          "sha256": "002e8b499f02b5787a5c12529cb9f780660cc6ba5d2e28b659ab463a2715ef1d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ka-Ge-Ki - Fists of Steel (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "An Awesome Left, an Explosive Right!\n\nYour Fists vs. the Street Gangs\n\nThey'll come at you with everything from martial arts to bombs, so don't expect a fair fight. Even for a Heavy Hitter, you'll need timing and speed to survive the onslaught of the Nine Bosses. You're in for the Fight of Your Life... are you Tuff Enuff!!??"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-47026-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Ka-Ge-Ki"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "火激"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-28013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "HOT-B"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-04-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "391866a1",
+          "md5": "1e593b65ce45c68692d4d49b266a1727",
+          "sha1": "9424e8b759609004748dd6cd4779f917211264ae",
+          "sha256": "1344b714591f948fccf62825af1cfcd9116e329c864571427dce07220d1a59e2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ka-Ge-Ki (Japan)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

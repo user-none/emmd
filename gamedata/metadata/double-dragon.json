@@ -1,0 +1,137 @@
+{
+  "title": "Double Dragon",
+  "category": "Games",
+  "developer": "Software Creations",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 13
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "ACLD009-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "ACLD009"
+        },
+        {
+          "region": "eu",
+          "number": "ACLD009"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Ballistic"
+        },
+        {
+          "region": "eu",
+          "name": "Ballistic"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-04"
+        },
+        {
+          "region": "eu",
+          "date": "1992-05-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "054f5d53",
+          "md5": "6c34e2fd2b6800194dfad16fadaef820",
+          "sha1": "f054fb2c16a78ce5f5ce20a36bf0f2634f169969",
+          "sha256": "e7ddd28035a97c09cc5dcc6e7c8ce264f3667776741808e3302935c41e143c6a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Double Dragon (USA, Europe) (Unl)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The #1 Arcade Smash of All Time Hits Sega Genesis\n\nLive the legend.\n\nTwin brothers Billy and Jimmy Lee learned to fight before they could walk. Martial arts and street smarts carved them into the baddest fighting machines in the big city.\n\nBut now Billy is faced with his greatest challenge - to save his girlfriend Marian from the evil clutches of the mysterious Shadow Boss and the lethal gang of thugs known as the \"Black Warriors.\"\n\nAs a master Ninja you'll punch, head-butt and high-kick gutter slime into submission.\n\nKnives, whips, baseball bats, rocks, oil drums and dynamite are your weapons. Rat-infested slums, toxic factories and brutal back alleys are your combat zones.\n\nIt's non-stop, high-voltage action culminating in an epic battle with the Shadow Boss - Billy's own twin brother Jimmy!"
+        }
+      ]
+    }
+  ]
+}

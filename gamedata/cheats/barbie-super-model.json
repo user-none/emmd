@@ -1,0 +1,22 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Chance Hearts B",
+          "code": "ATMT-AA9J"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite \"B\" Hearts (Hits)",
+          "code": "FF450B:0004"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF453D:0010"
+        }
+      ]
+    }
+  ]
+}

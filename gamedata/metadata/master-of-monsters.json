@@ -1,0 +1,157 @@
+{
+  "title": "Master of Monsters",
+  "category": "Games",
+  "developer": "ISCO",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.6645
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-63013-03",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "49156"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "91354820",
+          "md5": "6fd2ba6b00c102debe3dcbe6257656c1",
+          "sha1": "28f38617911a99504542b30f70c0d9c81996ef65",
+          "sha256": "f6f19744315921ed03cb5c07613a55b4749d72d09bcf0a20d0cf0be80746551b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Master of Monsters (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Gaya, king of the Dark World, summoned five of his loyal subjects - a fierce warlock, a sorcerer with healing powers, an evil wizard, Nechromensa the master of chaos and confusion, and Samona, who possesses power over all good and evil subjects. Gaya looked over his five masters of magic and spoke: \"The time has come to choose a new king, but only one of you will reign. You will use your magical powers to create fighting monsters and ultimately you will live or die. Whoever remains will conquer and inherit my kingdom. Though you may win or lose, each of you must fight to the end to be worthy of ruling my kingdom.\"\n\nAfter Gaya spoke, he pointed to a door behind the five masters of magic. \"On the other side of the door, I have created a world of the Master of Monsters,\" roared King Gaya. \"Go and fight to your victory!\""
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-63013-03",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "マスター・オブ・モンスターズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-63013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Toshiba EMI"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-07-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "d51ee8c2",
+          "md5": "1b6e81696b813d5dfe3528df043f86ba",
+          "sha1": "ca62d376be5cc7b944bbe9b5f2610f8bb55a2fed",
+          "sha256": "0d6977cf94c96873af2d14eba2532ac0d60bb345d6db78bac12b2a21d376c259",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Master of Monsters (Japan)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-63013-00",
+      "id_use": "own",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "build_date": "1991-04-26",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "bd1683a8",
+          "md5": "2abec974405f7c6ab4cb46f370fc910e",
+          "sha1": "40ea66a271f3d91d48188ba09113977943c9626d",
+          "sha256": "a6c3b0ef4ae3386183e986c436109070258ebb0f815e9484355f7d58029bc8cd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Master of Monsters (Japan) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

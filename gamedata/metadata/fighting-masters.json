@@ -1,0 +1,175 @@
+{
+  "title": "Fighting Masters",
+  "category": "Games",
+  "developer": "Aicom",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.9624
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-24056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-24056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Treco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "5f51983b",
+          "md5": "b6813ec7475012936d017c3c93412282",
+          "sha1": "2a860f06473e436041c2017342deb9125c1c7af5",
+          "sha256": "338ffb936ad0c8abb1829ed8ef3401866eff9f56313f2f46ac7e056307cb2e53",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Fighting Masters (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "A Giant Red Sun will go Nova within hours... 12 Star systems will be destroyed... One contest will decide who, or what survives...\n\nClimb into the interstellar ring!\nGo One-on-One with another player, or battle for the survival of your civilization!\n\n12 different Alien champions to select!\nFrom the snapping, tearing claws of Zygrunt to the bludgeoning ecto-clubs of Rotundo, each warrior has a deadly force all their own!\n\n65 Devastating Attacks!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-24063-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ファイティングマスターズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-24063"
+        },
+        {
+          "region": "kr",
+          "number": "GM4026JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Treco"
+        },
+        {
+          "region": "kr",
+          "name": "Treco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-12-06"
+        },
+        {
+          "region": "kr",
+          "date": "1992"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "39be80ec",
+          "md5": "baf3777249a1bbb03efb3dd419e4d589",
+          "sha1": "f944a8314d615ef58f0207e5760767fb417cbeb9",
+          "sha256": "8f4b3029b80249ee235f83257064f3302b1040ce5fdc27951e0ee8817dbee5cb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Fighting Masters (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "最後の闘士は誰だ!!\n全12キャラクターから選択できる格闘アクションゲーム。\n\n- 独自のバトルスタイルを持つ個性的な12体のプレイキャラクター。\n- 変化にとんだ技と動きで、多彩なファイティングアクションを実現。\n- 壁、床、障害物など地形を利用した攻撃が可能。\n- ２プレイヤーによる対戦可能。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Who will be the last fighter standing!!\nA fighting action game in which you can choose from 12 characters.\n\n- 12 distinctive playable characters, each with their own battle style.\n- Varied fighting action through a wide range of moves and motions.\n- Attacks that use the terrain, such as walls, floors and obstacles, are possible.\n- Two-player versus play possible."
+        }
+      ]
+    }
+  ]
+}

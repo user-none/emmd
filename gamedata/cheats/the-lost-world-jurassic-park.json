@@ -1,0 +1,87 @@
+{
+  "master_codes": [
+    {
+      "code": "82BT-AA6A"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 shot kills most enemies",
+          "code": "PHAD-4EXY"
+        },
+        {
+          "name": "Enable level select in Option menu",
+          "code": "AFXX-1A52"
+        },
+        {
+          "name": "Have all weapons and infinite ammo for them",
+          "code": "RGXD-46X0\nA1DD-3N66"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AL6X-4A2G"
+        },
+        {
+          "name": "Infinite health",
+          "code": "D5AX-2A3J"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AM8D-0A58"
+        },
+        {
+          "name": "Infinite Weapon [Gun]",
+          "code": "AXDD-2A9R"
+        },
+        {
+          "name": "Instead title START - RECORD",
+          "code": "RF6D-06Z6"
+        },
+        {
+          "name": "Makes the Shotgun 5x as strong",
+          "code": "EMAD-4CDN"
+        },
+        {
+          "name": "Makes the Shotgun twice as strong",
+          "code": "RXAD-4ADN"
+        },
+        {
+          "name": "Start a new game with 5 of every weapon",
+          "code": "A0ZX-0ACE"
+        },
+        {
+          "name": "Walk/drive thru most trees, bushes, walls, rocks, etc",
+          "code": "REED-26XC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Level Select In Option Menu",
+          "code": "FFFE15:0001"
+        },
+        {
+          "name": "Infinite Energy P1",
+          "code": "FF00DB:00FD"
+        },
+        {
+          "name": "Infinite Energy P2",
+          "code": "FF01BF:00FD"
+        },
+        {
+          "name": "Infinite Gun P1",
+          "code": "FFC243:0009"
+        },
+        {
+          "name": "Infinite Gun P2",
+          "code": "FFC263:0009"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFA849:0009"
+        }
+      ]
+    }
+  ]
+}

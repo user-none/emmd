@@ -1,0 +1,302 @@
+{
+  "title": "Wimbledon Championship Tennis",
+  "category": "Games",
+  "developer": "SIMS",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.1153
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1224-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1224"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f9142aee",
+          "md5": "7978bb18dc7c6269f6b5c2178b93b407",
+          "sha1": "db9083fd257d7cb718a010bdc525980f254e2c66",
+          "sha256": "817f94373b8be4c5a924ac43c719d2e2442ad09cb760cd7061674647ceb86c12",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wimbledon Championship Tennis (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Take Centre Court at Tennis' Most Prestigious Event!\n\nGreat Features...\n- 24 Players: Select from 12 world class men and women pros. Each player has different strengths: serve, volley, forehand, backhand, & court coverage.\n- Play Options: Choose singles or doubles on grass, clay, or hardcourts. Play with 1, 2, 3, or 4 players. Select exhibition play or an 8-player Wimbledon Championship draw.\n- Skill Levels: Select from 10 different skill levels for competitors. Exciting play for everyone from beginners to experts."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1224-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "9febc760",
+          "md5": "3ae5317fa28ff2b5aed7dd6e8d5eba2f",
+          "sha1": "402bdc507647d861ee7bb80599f528d3d5aeaf0f",
+          "sha256": "78a32401823744ea3eaf2062d9fcb8a5740252ee37c3550c9d92d04220b57a3a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wimbledon Championship Tennis (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4110-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ウィンブルドン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4110"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-05-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3e0c9daf",
+          "md5": "dd43c4cfd5958baeb9b4ddd5619f7255",
+          "sha1": "73a6dad0bedc5552459e8a74a9b8ae242ad5a78e",
+          "sha256": "67e3fe80d342e30a8fef82a5f02164b8f3a9cbb3777b229b1b37ad45daf9a2fb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wimbledon Championship Tennis (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "トッププレイヤーの熱き思いをキミに!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The burning passion of the top players, now yours!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1224-50",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Wimbledon"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1224-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b791a435",
+          "md5": "7bb99ff11b04544600ffe56dc79d72b3",
+          "sha1": "6b7d8aa9d4b9d10c26dc079ab78e11766982cef2",
+          "sha256": "3c93c5a61d76e6a627530d9327fc861d9efaec48adec6f7da71826be7c44db91",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wimbledon (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "24 Players: Select from 12 world class men and women pros. Each player has different strengths: serve, volley, forehand, backhand, & court coverage. Choose singles or doubles on grass, clay, or hardcourts. Select from 10 different skill levels for competitors."
+        }
+      ]
+    }
+  ]
+}

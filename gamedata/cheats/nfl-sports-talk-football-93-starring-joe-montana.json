@@ -1,0 +1,287 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1216-00"
+      ],
+      "game_genie": [
+        {
+          "name": "0 timeouts per half (home team)",
+          "code": "ADRA-CAFW"
+        },
+        {
+          "name": "1 timeout per half (home team)",
+          "code": "AHRA-CAFW"
+        },
+        {
+          "name": "1 timeout per half (visiting team)",
+          "code": "AHRA-CAFN"
+        },
+        {
+          "name": "2 timeouts per half (home team)",
+          "code": "AMRA-CAFW"
+        },
+        {
+          "name": "2 timeouts per half (visiting team)",
+          "code": "AMRA-CAFN"
+        },
+        {
+          "name": "4 timeouts per half (home team)",
+          "code": "AXRA-CAFW"
+        },
+        {
+          "name": "4 timeouts per half (visiting team)",
+          "code": "AXRA-CAFN"
+        },
+        {
+          "name": "5 timeouts per half (home team)",
+          "code": "A1RA-CAFW"
+        },
+        {
+          "name": "5 timeouts per half (visiting team)",
+          "code": "A1RA-CAFN"
+        },
+        {
+          "name": "Always goal-to-go--must get a TD",
+          "code": "AK9A-EA6Y"
+        },
+        {
+          "name": "Each quarter is 1 minute",
+          "code": "ABMA-ECC4"
+        },
+        {
+          "name": "Each quarter is 2 minutes",
+          "code": "ABMA-EEC4"
+        },
+        {
+          "name": "Each quarter is 20 minutes",
+          "code": "ABMA-EAL4"
+        },
+        {
+          "name": "Each quarter is 25 minutes",
+          "code": "ABMA-ELL4"
+        },
+        {
+          "name": "Each quarter is 30 minutes",
+          "code": "ABMA-FAL4"
+        },
+        {
+          "name": "Each quarter is 45 minutes",
+          "code": "ABMA-ELW4"
+        },
+        {
+          "name": "Each quarter is 60 minutes",
+          "code": "ABMA-EA44"
+        },
+        {
+          "name": "Each quarter is 75 minutes",
+          "code": "ABMA-FL44"
+        },
+        {
+          "name": "Extra points worth 0 points",
+          "code": "AB9T-EAAL"
+        },
+        {
+          "name": "Extra points worth 2 points",
+          "code": "AK9T-EAAL"
+        },
+        {
+          "name": "Extra points worth 3 points",
+          "code": "AP9T-EAAL"
+        },
+        {
+          "name": "Extra points worth 4 points",
+          "code": "AV9T-EAAL"
+        },
+        {
+          "name": "Extra points worth 5 points",
+          "code": "AZ9T-EAAL"
+        },
+        {
+          "name": "Extra points worth 6 points",
+          "code": "A39T-EAAL"
+        },
+        {
+          "name": "Extra points worth 7 points",
+          "code": "A79T-EAAL"
+        },
+        {
+          "name": "Extra points worth 8 points",
+          "code": "BB9T-EAAL"
+        },
+        {
+          "name": "Extra points worth 9 points",
+          "code": "BF9T-EAAL"
+        },
+        {
+          "name": "Field goals worth 0 points",
+          "code": "AB9T-EAAY"
+        },
+        {
+          "name": "Field goals worth 1 point",
+          "code": "AF9T-EAAY"
+        },
+        {
+          "name": "Field goals worth 2 points",
+          "code": "AK9T-EAAY"
+        },
+        {
+          "name": "Field goals worth 4 points",
+          "code": "AV9T-EAAY"
+        },
+        {
+          "name": "Field goals worth 5 points",
+          "code": "AZ9T-EAAY"
+        },
+        {
+          "name": "Field goals worth 6 points",
+          "code": "A39T-EAAY"
+        },
+        {
+          "name": "Field goals worth 7 points",
+          "code": "A79T-EAAY"
+        },
+        {
+          "name": "Field goals worth 8 points",
+          "code": "BB9T-EAAY"
+        },
+        {
+          "name": "Field goals worth 9 points",
+          "code": "BF9T-EAAY"
+        },
+        {
+          "name": "Have infinite plays to make a first down",
+          "code": "AK8T-EA5T"
+        },
+        {
+          "name": "Infinite timeouts (home team)",
+          "code": "ATLT-CA8J"
+        },
+        {
+          "name": "Infinite timeouts (visiting team)",
+          "code": "ATMA-CA2C"
+        },
+        {
+          "name": "Must get 15 yards to get a 1st down",
+          "code": "AB9A-E8D4"
+        },
+        {
+          "name": "Must get 20 yards to get a 1st down",
+          "code": "AB9A-FJD4"
+        },
+        {
+          "name": "Must get 30 yards to get a 1st down",
+          "code": "AB9A-F6D4"
+        },
+        {
+          "name": "Only have 1 play to make a first down",
+          "code": "AK8T-EAD0"
+        },
+        {
+          "name": "Only have 2 plays to make a first down",
+          "code": "AP8T-EAD0"
+        },
+        {
+          "name": "Only have 3 plays to make a first down",
+          "code": "AV8T-EAD0"
+        },
+        {
+          "name": "Only need 5 yards to get a 1st down",
+          "code": "AB9A-ELD4"
+        },
+        {
+          "name": "Play clock is 15 seconds long",
+          "code": "C1PT-CAEY"
+        },
+        {
+          "name": "Play clock is 30 seconds long",
+          "code": "GDPT-CAEY"
+        },
+        {
+          "name": "Play clock is 60 seconds long",
+          "code": "NDPT-CAEY"
+        },
+        {
+          "name": "Play clock is 90 seconds long",
+          "code": "WDPT-CAEY"
+        },
+        {
+          "name": "Play clock is infinite",
+          "code": "AANA-AACT"
+        },
+        {
+          "name": "Safeties worth 0 points",
+          "code": "AB9T-EACL"
+        },
+        {
+          "name": "Safeties worth 1 point",
+          "code": "AF9T-EACL"
+        },
+        {
+          "name": "Safeties worth 3 points",
+          "code": "AP9T-EACL"
+        },
+        {
+          "name": "Safeties worth 4 points",
+          "code": "AV9T-EACL"
+        },
+        {
+          "name": "Safeties worth 5 points",
+          "code": "AZ9T-EACL"
+        },
+        {
+          "name": "Safeties worth 6 points",
+          "code": "A39T-EACL"
+        },
+        {
+          "name": "Safeties worth 7 points",
+          "code": "A79T-EACL"
+        },
+        {
+          "name": "Safeties worth 8 points",
+          "code": "BB9T-EACL"
+        },
+        {
+          "name": "Safeties worth 9 points",
+          "code": "BF9T-EACL"
+        },
+        {
+          "name": "Touchdowns worth 0 points",
+          "code": "AB9T-EAA8"
+        },
+        {
+          "name": "Touchdowns worth 1 point",
+          "code": "AF9T-EAA8"
+        },
+        {
+          "name": "Touchdowns worth 2 points",
+          "code": "AK9T-EAA8"
+        },
+        {
+          "name": "Touchdowns worth 3 points",
+          "code": "AP9T-EAA8"
+        },
+        {
+          "name": "Touchdowns worth 4 points",
+          "code": "AV9T-EAA8"
+        },
+        {
+          "name": "Touchdowns worth 5 points",
+          "code": "AZ9T-EAA8"
+        },
+        {
+          "name": "Touchdowns worth 7 points",
+          "code": "A79T-EAA8"
+        },
+        {
+          "name": "Touchdowns worth 8 points",
+          "code": "BB9T-EAA8"
+        },
+        {
+          "name": "Touchdowns worth 9 points",
+          "code": "BF9T-EAA8"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Boot The Game With Invincibility Difficulty Active",
+          "code": "AN3A-EAHE"
+        },
+        {
+          "name": "Don't lose energy when you fall off screen",
+          "code": "AA5T-EAC4"
+        },
+        {
+          "name": "Energy icon does nothing",
+          "code": "ACBT-CAGR"
+        },
+        {
+          "name": "Energy icon restores energy to full",
+          "code": "JCBT-CGGR"
+        },
+        {
+          "name": "Extra life worth 2",
+          "code": "ALBT-CAHE"
+        },
+        {
+          "name": "Extra life worth nothing",
+          "code": "ACBT-CAHE"
+        },
+        {
+          "name": "Infinite alien grenades",
+          "code": "AAEA-EAE2"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "AA5T-EAD2"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AT7A-CA6W"
+        },
+        {
+          "name": "Infinite Energy - Stargate (Europe) (Beta)",
+          "code": "ATNT-CA9A\nA2PT-CA6Y"
+        },
+        {
+          "name": "Infinite Energy - Stargate (USA) (Sample) (NGen)",
+          "code": "AT7T-CA3E\nAT7A-CA6W"
+        },
+        {
+          "name": "Infinite Granades",
+          "code": "A2EA-EA7E"
+        },
+        {
+          "name": "Infinite grenades",
+          "code": "AAEA-EAFG"
+        },
+        {
+          "name": "Infinite Grenades - Stargate (Europe) (Beta)",
+          "code": "A51T-CA6Y"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AA5A-EAH6"
+        },
+        {
+          "name": "Infinite Lives - Stargate (Europe) (Beta)",
+          "code": "A21A-EA52"
+        },
+        {
+          "name": "Invincibility",
+          "code": "DL0T-AN8W"
+        },
+        {
+          "name": "Invincible after you get hit",
+          "code": "AC0T-AAG0"
+        },
+        {
+          "name": "Machine gun cools off instantly",
+          "code": "RHXT-C61A"
+        },
+        {
+          "name": "Machine gun does not heat up",
+          "code": "ADXT-CAGA"
+        },
+        {
+          "name": "Machine gun heats up quicker",
+          "code": "LDXT-CAGA"
+        },
+        {
+          "name": "Pick up five mission objectives for each 1 you get",
+          "code": "A0NA-AAHC"
+        },
+        {
+          "name": "Protection against floor spikes",
+          "code": "ACHT-CAHL"
+        },
+        {
+          "name": "Protects against most enemies",
+          "code": "C27A-CA6W\nBT7T-CA3E"
+        },
+        {
+          "name": "Start with 0 grenades",
+          "code": "ABEA-EADY"
+        },
+        {
+          "name": "Start with 3 lives",
+          "code": "AKEA-EADW"
+        },
+        {
+          "name": "Start with 99 alien grenades",
+          "code": "NPEA-EAD0"
+        },
+        {
+          "name": "Start with 99 continues",
+          "code": "NPEA-EADT"
+        },
+        {
+          "name": "Start with 99 grenades",
+          "code": "NPEA-EADY"
+        },
+        {
+          "name": "Start with 99 lives",
+          "code": "NPEA-EADW"
+        },
+        {
+          "name": "Weapon Does Not Overheat - Stargate (Europe) (Beta)",
+          "code": "AXKA-CA4G"
+        },
+        {
+          "name": "Weapon Doesn't Heat",
+          "code": "AXXT-CA8N"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Gun Never Heats Up",
+          "code": "FFFC64:0000"
+        },
+        {
+          "name": "Infinite Alien Grenades",
+          "code": "FFC892:000A"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFFC62:0340"
+        },
+        {
+          "name": "Infinite Energy - Stargate (Europe) (Beta)",
+          "code": "FFFC40:0340"
+        },
+        {
+          "name": "Infinite Grenades",
+          "code": "FFC891:0063"
+        },
+        {
+          "name": "Infinite Grenades - Stargate (Europe) (Beta)",
+          "code": "FFC86F:0063"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFFC79:0006"
+        },
+        {
+          "name": "Infinite Lives - Stargate (Europe) (Beta)",
+          "code": "FFFC53:0006"
+        },
+        {
+          "name": "Mission Select - Mission 1",
+          "code": "FFFFA5:00"
+        },
+        {
+          "name": "Mission Select - Mission 10",
+          "code": "FFFFA5:09"
+        },
+        {
+          "name": "Mission Select - Mission 2",
+          "code": "FFFFA5:01"
+        },
+        {
+          "name": "Mission Select - Mission 3",
+          "code": "FFFFA5:02"
+        },
+        {
+          "name": "Mission Select - Mission 4",
+          "code": "FFFFA5:03"
+        },
+        {
+          "name": "Mission Select - Mission 5",
+          "code": "FFFFA5:04"
+        },
+        {
+          "name": "Mission Select - Mission 6",
+          "code": "FFFFA5:05"
+        },
+        {
+          "name": "Mission Select - Mission 7",
+          "code": "FFFFA5:06"
+        },
+        {
+          "name": "Mission Select - Mission 8",
+          "code": "FFFFA5:07"
+        },
+        {
+          "name": "Mission Select - Mission 9",
+          "code": "FFFFA5:08"
+        },
+        {
+          "name": "Turbo Mode",
+          "code": "FFC935:0063"
+        },
+        {
+          "name": "Weapon Does Not Overheat - Stargate (Europe) (Beta)",
+          "code": "FFFC43:0000"
+        }
+      ]
+    }
+  ]
+}

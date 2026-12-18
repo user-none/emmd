@@ -1,0 +1,215 @@
+{
+  "title": "Herzog Zwei",
+  "category": "Games",
+  "developer": "Technosoft",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5338
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1400-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1400"
+        },
+        {
+          "region": "eu",
+          "number": "1400"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-04"
+        },
+        {
+          "region": "eu",
+          "date": "1990-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a605b65b",
+          "md5": "e812002daafb264fc2ab1dff9bd06ac2",
+          "sha1": "8f7262102c2b2334f0bc88ee6fd6b08797919176",
+          "sha256": "3f891f8ce99d673313d6e49aafa329ee2b0cc464f9be779c5115f645a4baea73",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Herzog Zwei (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "\"Eins! Zwei! Drei!\" In the murky dawn the tyrant's troops scuffle towards foxholes and tanks. Taking battle position, they quickly check their equipment and load cannons. Then they hunker down, awaiting the cry: \"Attacke!\"\n\n\"Hup! Two! Three! Four!\" On your order, rebel soldiers race to their war machines! Jets blast into the dawn, afterburners roaring. Convoys rumble toward the advance bases. Their single purpose: Attack!\n\nWar! You and your opponent face off for control of the world! You're equally matched, man for man, weapon for weapon. You sweat as you order out heavy metal, mobilize troops, and plot the attack!\n\nYou collide in dogfights, ground frays, and naval clashes! At last, you advance to their home base. Now! Crush the enemy - and become Supreme Commander of the free world!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-18023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ヘルツォーク ツヴァイ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Technosoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-12-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4cf676b3",
+          "md5": "cf5984ce943babe3e8551ee0e9b771a8",
+          "sha1": "851be7abad64a4fb05e4c51ce26fbe5efe12ea42",
+          "sha256": "e933563bac8c23e3d72f782f8c40b8e1f010dff91a0fefc618b98a8973319f42",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Herzog Zwei (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "時代が生んだ驚異の体験！Newジャンル！\nアクティブ・シミュレーションここに誕生！\n\n- すべてがリアル!\nプレイヤーが激戦中でも、指令を受けた兵器キャラクターは自ら敵に立ち向かうリアルタイム・フルオートシステム\n- 非ターン制・非HEX制を実現!\nターン制・ＨＥＸ制を排除し、スピーディーでスムーズなゲーム進行を図り、よりリアルで迫力ある臨場感を再現\n- 本格的グラフィック＆クリアネスサウンド！\nビジュアル・サウンドを超一級品にセンスアップ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "An astonishing experience born of the times! A new genre! Active simulation is born here!\n\n- Everything is real!\nA real-time, fully automatic system in which weapon units that have received orders take on the enemy by themselves, even while the player is in the thick of battle.\n- No turns, no hexes!\nTurn-based and hex-based systems have been eliminated for speedy, smooth game progress, recreating a more real and powerful sense of presence.\n- Full-fledged graphics & clear sound!\nVisuals and sound refined to first-class quality."
+        }
+      ]
+    }
+  ]
+}

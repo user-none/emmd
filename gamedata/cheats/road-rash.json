@@ -1,0 +1,552 @@
+{
+  "master_codes": [
+    {
+      "code": "RH9T-R60T",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "All Bikes Accelerate Faster And Have An Unlimited Top Speed",
+          "code": "9TLA-BGRJ\nAELA-AAGL\n96LA-AAGN\n2JLA-B6GR"
+        },
+        {
+          "name": "All Bikes Are Free, Even If You Don't Have Enough Money",
+          "code": "C37T-AA8W"
+        },
+        {
+          "name": "All Rashers Start Every Race With The Club, Including Human Rashers",
+          "code": "AMFT-AA4C"
+        },
+        {
+          "name": "All Traffic Is Gone (No Cars)",
+          "code": "AJ7A-CA4N"
+        },
+        {
+          "name": "Always Finish In 1st Place (As Long As You Finish The Race)",
+          "code": "ADBT-BJ88"
+        },
+        {
+          "name": "Always Have The Club",
+          "code": "SVVA-DGG4\nAKVA-CAG6"
+        },
+        {
+          "name": "Always Win 1st Place",
+          "code": "AA1T-CABJ"
+        },
+        {
+          "name": "Another Super Fast Bike",
+          "code": "AEPA-BAGW"
+        },
+        {
+          "name": "Banzai 750 has slightly better Top-End Acceleration",
+          "code": "CKRA-EABC\nCFRA-EABC"
+        },
+        {
+          "name": "Banzai 750 Is Free",
+          "code": "ACBT-AAA0"
+        },
+        {
+          "name": "Bike Starts Out And Stays In Overdrive!",
+          "code": "3JPA-AAGW"
+        },
+        {
+          "name": "Bike Takes Less Damage",
+          "code": "KBBT-CV5E"
+        },
+        {
+          "name": "Bike Takes No Damage",
+          "code": "ABBT-DA5E"
+        },
+        {
+          "name": "Can race Palm Desert with no Cops, and traffic on one side only!",
+          "code": "BAPA-BAFG"
+        },
+        {
+          "name": "Cops Can't Bust You",
+          "code": "AARA-CA7T"
+        },
+        {
+          "name": "Cops Never Appear",
+          "code": "AJ8A-CA98"
+        },
+        {
+          "name": "Cops Will Never Show Up When Standing Still On Your Bike, Or Walking",
+          "code": "AC7A-AAAG"
+        },
+        {
+          "name": "Diablo 1000 is free",
+          "code": "ACBT-AABA"
+        },
+        {
+          "name": "Don't Get Charged For Fines",
+          "code": "RHCA-A6Z4"
+        },
+        {
+          "name": "Don't Get Charged For Repairs",
+          "code": "RHCA-A61A"
+        },
+        {
+          "name": "Faster Bike",
+          "code": "7JPA-BAGW"
+        },
+        {
+          "name": "Ferruci 850 has slightly higher Top Speed",
+          "code": "1VRA-FJPC"
+        },
+        {
+          "name": "Ferruci 850 is Free",
+          "code": "ACBT-AAA6"
+        },
+        {
+          "name": "Finish 1st Place On Palm Desert Track",
+          "code": "AEPA-AAHW"
+        },
+        {
+          "name": "Finish 1st Place On Sierra Nevada",
+          "code": "AEPA-AAG4"
+        },
+        {
+          "name": "Freeze Cpu Racers",
+          "code": "AJMT-CA2A"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AC7A-AA3J"
+        },
+        {
+          "name": "Invincibility Against Almost Everything",
+          "code": "RZAA-C61R\nRZCA-C6YG\nRZGA-C61N\nRYPT-C6X4"
+        },
+        {
+          "name": "Kamikaze 750 has slightly better Handling",
+          "code": "CBPA-EAH2\nE3PA-EAH4\n0BPA-EAH6\n6BPA-EAH8"
+        },
+        {
+          "name": "Kamikaze 750 is Free",
+          "code": "ACBT-AAA2"
+        },
+        {
+          "name": "Knockdown Other Bikers With One Hit",
+          "code": "AKGA-CA7J"
+        },
+        {
+          "name": "Most tracks are much straighter.",
+          "code": "CLVA-AA8A"
+        },
+        {
+          "name": "New Level, goes beyond normal end of Tracks [only on Sierra Nevada and Pacific Coast].",
+          "code": "BAPA-AAFG"
+        },
+        {
+          "name": "NITRO Bike!",
+          "code": "BJPA-ABGW"
+        },
+        {
+          "name": "Nitrous Oxide Bike! Super Fast",
+          "code": "ATPA-AN0W"
+        },
+        {
+          "name": "No Damage From Hitting Cars Head On",
+          "code": "AVCA-CA7W"
+        },
+        {
+          "name": "No Damage From Hitting Road Signs",
+          "code": "AVAT-CA6L"
+        },
+        {
+          "name": "Pacific Coast & Sierra Nevada are much straighter. [16 miles long]",
+          "code": "A2PA-BAFG"
+        },
+        {
+          "name": "Palm Desert is almost straight",
+          "code": "AYPA-BAFG"
+        },
+        {
+          "name": "Palm Desert is only 2.4 miles long [instead of 5.7]",
+          "code": "ANPA-AAZG"
+        },
+        {
+          "name": "Panda 600 has slightly higher Top Speed",
+          "code": "4VRA-FAJL\nEVRA-E2J0"
+        },
+        {
+          "name": "Panda 600 is Free",
+          "code": "ACBT-AAAY"
+        },
+        {
+          "name": "Panda 750 has slightly better Top-End Acceleration and slightly higher Top Speed",
+          "code": "CVRA-EAF4\nCVRA-EAF6\nTVRA-FLRJ\nABRA-FERY"
+        },
+        {
+          "name": "Panda 750 is free",
+          "code": "ACBT-AAA8"
+        },
+        {
+          "name": "Player 1 starts with $623,900",
+          "code": "02PA-BH8L"
+        },
+        {
+          "name": "Player A starts at level 2",
+          "code": "AJPA-AAFG"
+        },
+        {
+          "name": "Player A starts at level 3",
+          "code": "ANPA-AAFG"
+        },
+        {
+          "name": "Player A starts at level 4",
+          "code": "ATPA-AAFG"
+        },
+        {
+          "name": "Player A starts at level 5",
+          "code": "AYPA-AAFG"
+        },
+        {
+          "name": "Player A starts with $10,000",
+          "code": "7APA-AGGL"
+        },
+        {
+          "name": "Player A starts with $25,000",
+          "code": "2TPA-AWGL"
+        },
+        {
+          "name": "Player A starts with $5,000 instead of $1,000",
+          "code": "8TPA-ACGL"
+        },
+        {
+          "name": "Player A starts with $50,000",
+          "code": "VAPA-BGGL"
+        },
+        {
+          "name": "Player A starts with Bonzai 750 bike",
+          "code": "AJPA-AAGW"
+        },
+        {
+          "name": "Player A starts with Diablo 1000 bike",
+          "code": "A6PA-AAGW"
+        },
+        {
+          "name": "Player A starts with Ferruci 850 bike",
+          "code": "AYPA-AAGW"
+        },
+        {
+          "name": "Player A starts with Kamikaze 750 bike",
+          "code": "ANPA-AAGW"
+        },
+        {
+          "name": "Player A starts with no money",
+          "code": "AAPA-AAGL"
+        },
+        {
+          "name": "Player A starts with Panda 600 bike instead of Shuriken 400",
+          "code": "AEPA-AAGW"
+        },
+        {
+          "name": "Player A starts with Panda 750 bike",
+          "code": "A2PA-AAGW"
+        },
+        {
+          "name": "Player A starts with Shuriken 1000 bike",
+          "code": "ATPA-AAGW"
+        },
+        {
+          "name": "Player B starts at level 2",
+          "code": "AJPT-AAGC"
+        },
+        {
+          "name": "Player B starts at level 3",
+          "code": "ANPT-AAGC"
+        },
+        {
+          "name": "Player B starts at level 4",
+          "code": "ATPT-AAGC"
+        },
+        {
+          "name": "Player B starts at level 5",
+          "code": "AYPT-AAGC"
+        },
+        {
+          "name": "Player B starts with $10,000",
+          "code": "7APT-AGHG"
+        },
+        {
+          "name": "Player B starts with $25,000",
+          "code": "2TPT-AWHG"
+        },
+        {
+          "name": "Player B starts with $5,000 instead of $1,000",
+          "code": "8TPT-ACHG"
+        },
+        {
+          "name": "Player B starts with $50,000",
+          "code": "VAPT-BGHG"
+        },
+        {
+          "name": "Player B starts with Bonzai 750 bike",
+          "code": "AJPT-AAHR"
+        },
+        {
+          "name": "Player B starts with Diablo 1000 bike",
+          "code": "A6PT-AAHR"
+        },
+        {
+          "name": "Player B starts with Ferruci 850 bike",
+          "code": "AYPT-AAHR"
+        },
+        {
+          "name": "Player B starts with Kamikaze 750 bike",
+          "code": "ANPT-AAHR"
+        },
+        {
+          "name": "Player B starts with no money",
+          "code": "AAPT-AAHG"
+        },
+        {
+          "name": "Player B starts with Panda 600 bike instead of Shuriken 400",
+          "code": "AEPT-AAHR"
+        },
+        {
+          "name": "Player B starts with Panda 750 bike",
+          "code": "A2PT-AAHR"
+        },
+        {
+          "name": "Player B starts with Shuriken 1000 bike",
+          "code": "ATPT-AAHR"
+        },
+        {
+          "name": "Players don't need to run Grass Valley road",
+          "code": "BMCT-AA54"
+        },
+        {
+          "name": "Players don't need to run Pacific Coast road",
+          "code": "BMCT-AA4L"
+        },
+        {
+          "name": "Players don't need to run Palm Desert road",
+          "code": "BMCT-AA5L"
+        },
+        {
+          "name": "Players don't need to run Redwood Forest road",
+          "code": "BMCT-AA44"
+        },
+        {
+          "name": "Players don't need to run Sierra Nevada road",
+          "code": "BMCT-AA34"
+        },
+        {
+          "name": "Players need to finish 15th or better on Grass Valley road",
+          "code": "B9CT-AAEA"
+        },
+        {
+          "name": "Players need to finish 15th or better on Pacific Coast road",
+          "code": "B9CT-AACT"
+        },
+        {
+          "name": "Players need to finish 15th or better on Palm Desert road",
+          "code": "B9CT-AADT"
+        },
+        {
+          "name": "Players need to finish 15th or better on Redwood Forest road",
+          "code": "B9CT-AADA"
+        },
+        {
+          "name": "Players need to finish 15th or better on Sierra Nevada road",
+          "code": "B9CT-AACA"
+        },
+        {
+          "name": "Players need to finish 8th or better [instead of 4th] on Grass Valley road",
+          "code": "BDCT-AAEA"
+        },
+        {
+          "name": "Players need to finish 8th or better [instead of 4th] on Pacific Coast road",
+          "code": "BDCT-AACT"
+        },
+        {
+          "name": "Players need to finish 8th or better [instead of 4th] on Palm Desert road",
+          "code": "BDCT-AADT"
+        },
+        {
+          "name": "Players need to finish 8th or better [instead of 4th] on Redwood Forest road",
+          "code": "BDCT-AADA"
+        },
+        {
+          "name": "Players need to finish 8th or better [instead of 4th] on Sierra Nevada road",
+          "code": "BDCT-AACA"
+        },
+        {
+          "name": "Redwood is much straighter",
+          "code": "ANPA-BAFG"
+        },
+        {
+          "name": "Redwood is only 2.7 miles long [instead of 5.4]",
+          "code": "AEPA-BAZG"
+        },
+        {
+          "name": "Ride During A Thunderstorm",
+          "code": "AELA-AA0W"
+        },
+        {
+          "name": "Road looks like it's frozen solid",
+          "code": "AELA-AAGW"
+        },
+        {
+          "name": "Shuriken 1000 has slightly better Handling",
+          "code": "B7PT-EAAJ\nEPPT-EAAL\n0BPT-EAAN\n8BPT-EAAR"
+        },
+        {
+          "name": "Shuriken 1000 Is Free",
+          "code": "ACBT-AAA4"
+        },
+        {
+          "name": "Shuriken 400 has slightly better Top-End Acceleration and slightly higher Top Speed",
+          "code": "CKPT-EAG0\nCBPT-EAG2\nZBPT-E8SE\n9BPT-EYST"
+        },
+        {
+          "name": "Shuriken 400 Is Free",
+          "code": "ACBT-AAAW"
+        },
+        {
+          "name": "Sierra Nevada & Grass Valley tracks are straight. And left lane has no cars.",
+          "code": "ATPA-AAZG"
+        },
+        {
+          "name": "Sierra Nevada Is Perfectly Straight, And 16 Miles. Left lane is clear of traffic.",
+          "code": "ATPA-BAFG"
+        },
+        {
+          "name": "Sierra Nevada track is 12 Miles long, and perfectly straight",
+          "code": "AJPA-BAFG"
+        },
+        {
+          "name": "Slowed Game Down When Action Replay Is On",
+          "code": "AL7A-AA56"
+        },
+        {
+          "name": "Slows Down All The Other Riders So It's Much Easier To Win 1st Place",
+          "code": "WMFT-AEVL"
+        },
+        {
+          "name": "Start every race with the Club",
+          "code": "ADJT-ABEN"
+        },
+        {
+          "name": "Test Bike #1",
+          "code": "72PA-AAGW"
+        },
+        {
+          "name": "Test Bike #2",
+          "code": "ATPA-ANGW"
+        },
+        {
+          "name": "Test Bike #3",
+          "code": "AEPA-BA0W"
+        },
+        {
+          "name": "Test Bike #4",
+          "code": "ATPA-AP0W"
+        },
+        {
+          "name": "Test Bike #5",
+          "code": "AEPA-BB0W"
+        },
+        {
+          "name": "Test Bike #6",
+          "code": "ATPA-AA0W"
+        },
+        {
+          "name": "Test Bike #7",
+          "code": "AYPA-AA0W"
+        },
+        {
+          "name": "Test Bike #8",
+          "code": "AEPA-AB0W"
+        },
+        {
+          "name": "Test Bike #9",
+          "code": "3JPA-AA0W"
+        },
+        {
+          "name": "The road is yellow instead of black",
+          "code": "AELA-AT0W"
+        },
+        {
+          "name": "The Starting Bike (Shuriken 400) Will Accelerate Much Faster From A Standing Start",
+          "code": "M3PT-EAGR"
+        },
+        {
+          "name": "The Starting Bike Will Accelerate Much Faster On Top End (6th Gear)",
+          "code": "LVPT-EAG2"
+        },
+        {
+          "name": "The Starting Bike Will Have A Top Speed Of 150 MPH (Instead Of Only 120)",
+          "code": "XBPT-FYSE"
+        },
+        {
+          "name": "The Starting Bike Will Have A Top Speed Of 210 MPH (Instead Of Only 120)",
+          "code": "BBPT-FE1E"
+        },
+        {
+          "name": "The Starting Bike Will Not Slide Out (Much Better Traction On Turns)",
+          "code": "EBPA-EAGR"
+        },
+        {
+          "name": "Walk (Run) MUCH Faster",
+          "code": "4AJA-DNSR"
+        },
+        {
+          "name": "Walk Faster",
+          "code": "4AJA-DYHR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Auto Race At 200+ MPH",
+          "code": "FF1EBC:0050"
+        },
+        {
+          "name": "Bike can reach Max Possible Speed",
+          "code": "FF1EC3:0001"
+        },
+        {
+          "name": "Freeze Timer",
+          "code": "FF1EA3:0000"
+        },
+        {
+          "name": "Infinite Bike Health",
+          "code": "FF1B27:0000"
+        },
+        {
+          "name": "No One Can Pass You",
+          "code": "FF1E99:0001"
+        },
+        {
+          "name": "P1 Infinite Money",
+          "code": "FF051A:270F"
+        },
+        {
+          "name": "P1 Level Modifier",
+          "code": "FF050D:0001"
+        },
+        {
+          "name": "P2 Infinite Money",
+          "code": "FF051E:270F"
+        },
+        {
+          "name": "P2 Level Modifier",
+          "code": "FF050F:0001"
+        },
+        {
+          "name": "Player is the same color as the other Rashers",
+          "code": "FF1F1D:0002"
+        },
+        {
+          "name": "Switch F/X On To Instantly Win Race",
+          "code": "FF1EAE:0034"
+        }
+      ]
+    }
+  ]
+}

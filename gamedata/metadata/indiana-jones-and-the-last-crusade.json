@@ -1,0 +1,130 @@
+{
+  "title": "Indiana Jones and the Last Crusade",
+  "category": "Games",
+  "developer": "Tiertex",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-79046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-79046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3599a3fd",
+          "md5": "e927417e67f1ff3170cc027ff1e96726",
+          "sha1": "82758a8a47c4f1f0e990bd50b773b2c4300f616e",
+          "sha256": "8ca662474aa318d775f04e2fc9aa49a43e1972474897ba3b2819e07e19bf58da",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Indiana Jones and the Last Crusade (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Germany, 1938. Hitler craves his first conquest: Stealing the sacred Holy Grail. It's up to you to get it first - if you can find it. Explore five treacherous levels in a fierce race against time, numerous enemies, rats, and ancient puzzles. Even worse: Jones, Sr. is in evil hands. Be fast, smart and steady, and you might have a chance. Blow it... mankind is doomed!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-79046-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "79046-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "U.S. Gold"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "eb8f4374",
+          "md5": "bc40ee0ea033ba893f4f2ee17368f2b6",
+          "sha1": "70b5b4bc3f6d7ee7fbc77489bcfa4a96a831b88d",
+          "sha256": "393cfd813137d01d9d918c2dfc6eec0d330ee504c50413a491d2276524d569c4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Indiana Jones and the Last Crusade (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "The chase is on... all the way to the greatest treasure in history - the Holy Grail. And if you can survive the treacherous caves of Colorado, a savage rat attack and overcome the deadly traps of the Grail temple then you're ready for anything the Luftwaffe can throw at you!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-70166"
+      ],
+      "game_genie": [
+        {
+          "name": "Activate debug menu.",
+          "code": "AL5B-RA3A"
+        },
+        {
+          "name": "Almost Invincible",
+          "code": "R0MB-T6XW"
+        },
+        {
+          "name": "Die Instantly",
+          "code": "C4MB-TP22"
+        },
+        {
+          "name": "Don't flash when you come back to life",
+          "code": "A4NB-TJD4"
+        },
+        {
+          "name": "Don't get hurt by touching the enemies",
+          "code": "A4CB-T3RA"
+        },
+        {
+          "name": "Don't lose special weapons when you die",
+          "code": "DLLB-TA3N"
+        },
+        {
+          "name": "Each Robocop head worth 0 extra lives",
+          "code": "RGAV-T6TR"
+        },
+        {
+          "name": "Each Robocop head worth 2 extra lives",
+          "code": "ACAV-VJTR"
+        },
+        {
+          "name": "Each Robocop head worth 4 extra lives",
+          "code": "ACAV-VTTR"
+        },
+        {
+          "name": "Each Robocop head worth 8 extra lives",
+          "code": "ACAV-VATR"
+        },
+        {
+          "name": "Enabled Cheat Code Violence Mode",
+          "code": "AK4V-TA7J"
+        },
+        {
+          "name": "Enemies killed with 1 shot, except boss enemies",
+          "code": "AJ5B-TA32"
+        },
+        {
+          "name": "Hold 'Down' then press C to drop through floor.",
+          "code": "RH7V-R61Y"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "A4RB-TA20"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AC7B-RN4T"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "RHEV-R60A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "A4MB-TA6C"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RY0B-T6WJ"
+        },
+        {
+          "name": "Invincibility against Flames",
+          "code": "ACGB-TA9R"
+        },
+        {
+          "name": "Mega-jump",
+          "code": "AD8B-SV6J"
+        },
+        {
+          "name": "Never stop flashing when you come back to life",
+          "code": "A4NB-TJD2"
+        },
+        {
+          "name": "Pause the game and press A B to clear the stage (go to next level).",
+          "code": "ABET-B92E"
+        },
+        {
+          "name": "Pause the game and press C B to activate the violent mode.",
+          "code": "ABET-B94Y"
+        },
+        {
+          "name": "Press Down + A + B + C together to cycle through all the weapons.",
+          "code": "AM7V-RA36"
+        },
+        {
+          "name": "Robolegs",
+          "code": "XNHB-TYRW"
+        },
+        {
+          "name": "Start with 0 continues",
+          "code": "AC4V-RABR"
+        },
+        {
+          "name": "Start with 1 continues",
+          "code": "AG4V-RABR"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "ACLB-TAC8"
+        },
+        {
+          "name": "Start with 100 lives",
+          "code": "NRLB-TAC8"
+        },
+        {
+          "name": "Start with 11 lives",
+          "code": "BLLB-TAC8"
+        },
+        {
+          "name": "Start with 3 lives",
+          "code": "ALLB-TAC8"
+        },
+        {
+          "name": "Start with 5 continues",
+          "code": "A04V-RABR"
+        },
+        {
+          "name": "Start with 61 lives",
+          "code": "HWLB-TAC8"
+        },
+        {
+          "name": "Start with 9 continues",
+          "code": "BG4V-RABR"
+        },
+        {
+          "name": "Start with life at 1/2 full",
+          "code": "EAGB-TAD4\nEAJB-TAFL"
+        },
+        {
+          "name": "Start with life at 1/4 full",
+          "code": "CAGB-TAD4\nCAJB-TAFL"
+        },
+        {
+          "name": "Start with life at 2x full",
+          "code": "TAGB-TAD4\nTAJB-TAFL"
+        },
+        {
+          "name": "Start with life at 3/4 full",
+          "code": "GAGB-TAD4\nGAJB-TAFL"
+        },
+        {
+          "name": "Start with life at near 0",
+          "code": "AEGB-TAD4\nAEJB-TAFL"
+        },
+        {
+          "name": "Super jump",
+          "code": "AD8B-S16J"
+        },
+        {
+          "name": "Super Jump",
+          "code": "AX7V-RA7A"
+        },
+        {
+          "name": "Turbo cop",
+          "code": "C8VV-V3SG"
+        },
+        {
+          "name": "Walk Faster",
+          "code": "HELB-VYWE"
+        },
+        {
+          "name": "When You Come Back To Life Only The Bottom Of You Is Flashing",
+          "code": "A4MB-T55L"
+        },
+        {
+          "name": "When You Come Back To Life, Only The Top Part Of You Is Flashing",
+          "code": "A4MB-T55C"
+        },
+        {
+          "name": "White Robocop",
+          "code": "DRSB-TAER"
+        },
+        {
+          "name": "Your health decreases",
+          "code": "A4MB-T55T"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Automatically Advance To The Next Stage",
+          "code": "FFF19D:0001"
+        },
+        {
+          "name": "Can Fall Thru Floors (Push Down And Jump)",
+          "code": "FFF1BA:00FF"
+        },
+        {
+          "name": "Disable Alternate/Original Graphics",
+          "code": "FFF1B6:0000"
+        },
+        {
+          "name": "Disable Jump Down From Platforms",
+          "code": "FFF1BA:0000"
+        },
+        {
+          "name": "Disable The Debug Menu",
+          "code": "FFF1B1:0000"
+        },
+        {
+          "name": "Disable Turbo Mode",
+          "code": "FFF1B7:0000"
+        },
+        {
+          "name": "Enable The Debug Menu",
+          "code": "FFF1B1:00FF"
+        },
+        {
+          "name": "Enable Turbo Mode",
+          "code": "FFF1B7:00FF"
+        },
+        {
+          "name": "Enable Weapon Select",
+          "code": "FFF1B4:00FF"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFF08C:0040"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF009C:0009"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FFF1B8:00FF"
+        },
+        {
+          "name": "Phase Mode",
+          "code": "FFF0F0:00FF"
+        },
+        {
+          "name": "Relock The Hidden Doors",
+          "code": "FFF1B3:0000"
+        },
+        {
+          "name": "Turbo Mode",
+          "code": "FFF1B6:00FF"
+        },
+        {
+          "name": "Unlock The Hidden Doors",
+          "code": "FFF1B3:00FF"
+        }
+      ]
+    }
+  ]
+}

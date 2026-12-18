@@ -1,0 +1,132 @@
+{
+  "title": "Jack Nicklaus' Power Challenge Golf",
+  "category": "Games",
+  "developer": "Microsmiths",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 53
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-119016-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-119016"
+        },
+        {
+          "region": "eu",
+          "number": "T-119016-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Accolade"
+        },
+        {
+          "region": "eu",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-03"
+        },
+        {
+          "region": "eu",
+          "date": "1993-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "5545e909",
+          "md5": "6d607c3e7b9ff4801d568763328613ce",
+          "sha1": "8d7edfe87da732ecd9820a6afbb9c5700cce43b2",
+          "sha256": "21274f87c50a7c774b87833becc4e6c3736e12349c6b8abc81b92d041fd17554",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jack Nicklaus' Power Challenge Golf (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Real Golf. Real Power. Real Fun.\n\n- Compete against Jack Nicklaus himself\n- Create computer opponents with specific skills\n- 3 famous courses, including Baltusrol, site of the 1993 U.S. Open\n- Stroke, skins and tournament play\n- Complete player statistics\n- Full swing or punch shots\n- Dynamic wind conditions\n- Control how hard you hit, and whether you fade or draw\n- Driving range and putting green"
+        }
+      ]
+    }
+  ]
+}

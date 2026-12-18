@@ -1,0 +1,136 @@
+{
+  "title": "Bill Walsh College Football",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50606-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "714501"
+        },
+        {
+          "region": "eu",
+          "number": "E247SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-08"
+        },
+        {
+          "region": "eu",
+          "date": "1993-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3ed83362",
+          "md5": "1d51bbd116b76c6fdd6b7dd4c80e4957",
+          "sha1": "2bbb454900ac99172a2d72d1e6f96a96b8d6840b",
+          "sha256": "b90e9d7ecd74980c422ed72575a36d4d378302136faafbc365474e5d037b30fa",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bill Walsh College Football (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "College Football's Hottest Debate: Who's #1\nNow You Decide\n\nNo time left...your wishbone QB dives in from the two but you're still down by one...gut check...kick for the tie? or go for two and the national title.\n\n48 Teams! Top 24 from '92, top 24 since '78\n\nAll New Game Play!\n- Quick one step play calling\n- 68 classic college plays: triple option, student body, wishbone and more\n- 16 team national championship playoff tournaments; 1992 and all time teams\n- 4 way play: 2 on 1, 2 on 2, 3 on 1, or even 4 vs. computer\n- Walsh Report scouts each team\n- Automatic or manual pass catch mode\n- Play call \"bluff mode\" to disguise your play\n- Set your own audibles anytime during the game\n- 48 team cards; 35 players rated per team\n- Reverse angle replay\n\nSouthern Speed... Midwestern Power... West Coast Skill... East Coast Tradition."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50486-00"
+      ],
+      "code": "REZA-86YY",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-50486-00"
+      ],
+      "game_genie": [
+        {
+          "name": "0 penalty strokes for hitting in water hazard",
+          "code": "AKYT-AA3E"
+        },
+        {
+          "name": "1 penalty stroke for hitting in water hazard",
+          "code": "PZYT-BGVE"
+        },
+        {
+          "name": "14 clubs plus putter in set instead of 13",
+          "code": "B8PA-AADL"
+        },
+        {
+          "name": "15 clubs plus putter in set instead of 13",
+          "code": "CCPA-AADL"
+        },
+        {
+          "name": "16 clubs plus putter in set instead of 13",
+          "code": "CGPA-AADL"
+        },
+        {
+          "name": "2 penalty strokes for hitting in water hazard",
+          "code": "PZYT-BJVE"
+        },
+        {
+          "name": "2 penalty strokes for hitting in water hazard\"",
+          "code": "PZYT-BLVE"
+        },
+        {
+          "name": "3 penalty strokes for hitting in water hazard",
+          "code": "PZYT-BNVE"
+        },
+        {
+          "name": "Always on same Stroke (Disable for CPU)",
+          "code": "AKZT-AA4E"
+        },
+        {
+          "name": "Round ends after hole 1",
+          "code": "AE9T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 10",
+          "code": "BJ9T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 11",
+          "code": "BN9T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 12",
+          "code": "BT9T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 13",
+          "code": "BY9T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 14",
+          "code": "B29T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 15",
+          "code": "B69T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 16",
+          "code": "CA9T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 17",
+          "code": "CE9T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 2",
+          "code": "AJ9T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 3",
+          "code": "AN9T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 4",
+          "code": "AT9T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 5",
+          "code": "AY9T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 6",
+          "code": "A29T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 7",
+          "code": "A69T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 8",
+          "code": "BA9T-AAC2"
+        },
+        {
+          "name": "Round ends after hole 9",
+          "code": "BE9T-AAC2"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "P1 Always on 1st Stroke",
+          "code": "FF4841:0000"
+        }
+      ]
+    }
+  ]
+}

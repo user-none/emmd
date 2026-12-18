@@ -1,0 +1,36 @@
+{
+  "master_codes": [
+    {
+      "code": "R0PB-86X6",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Start A New Game With $396,000 (Instead of $200,000)",
+          "code": "A2BA-RAF4"
+        },
+        {
+          "name": "Start A New Game With About $15,000,000",
+          "code": "6YBA-RAF4"
+        },
+        {
+          "name": "Start A New Game With About $5,000,000",
+          "code": "KYBA-RAF4"
+        },
+        {
+          "name": "Start A New Game With Over $2,000,000 (Instead of Only $200,000)",
+          "code": "EABA-RAF4"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Money",
+          "code": "FF2D82:00FF"
+        }
+      ]
+    }
+  ]
+}

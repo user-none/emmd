@@ -1,0 +1,222 @@
+{
+  "title": "Traysia",
+  "category": "Games",
+  "developer": "Riot",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.7538
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49166-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "49166"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "96184f4f",
+          "md5": "98d97dcf65dc2e9489539b9c74ac1af4",
+          "sha1": "ff0efe6da308919f843a7593e8af7fae82160b0b",
+          "sha256": "00b4146147fab04c16bb5881f2bd8e5282f67232595163ad3e30a7a95af6afff",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Traysia (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Save the World From Sorcerous Chaos!\n\nYoung Roy is left by his uncle at the gates of the mysterious Kingdom of Salon. \"I will see you again at Johanna, and I expect you to be a strong, grown-up man by then!\" Thus begins an adventure of a lifetime as Roy seeks his destiny as a fortune hunter!\n\nAs Roy makes friends and gains experience as a swordsman, he uncovers a horrible plot! A group of wizards are determined to unleash chaos and destruction throughout the world. Only Roy and his team of adventurers have the magic and the might to stop the wicked sorcerers!\n\n- Travel through several Kingdoms filled with magical beasts and amazing challenges!\n- Search for powerful magic spells to defeat the evil wizards!\n- Use hard-earned gold and gems to upgrade your weapons and fortify your defenses!"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-49166-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a6353f13",
+          "md5": "9d833a16ffd5e27fa556f8fb271ddaee",
+          "sha1": "6528d595ed6dd39922dfd76348166c75f7f7c118",
+          "sha256": "0adc613db7dc39d9118f03401da00ee66855f2fab25ab4c78ab79f0ba44a786f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Traysia (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-49166-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-01-22",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "daa83cb5",
+          "md5": "ba86aa750145ca451ed34a8d5a0e284a",
+          "sha1": "284c7a67843be8b56bba8d9050a6cbaeae3c896b",
+          "sha256": "f97b65e21611739af0c94395ed6d774c04d3d23b31527bf09a9bfaa7f044c8f7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Traysia (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49073-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "港のトレイジア"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Minato no Traysia"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-49073"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Riot"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-02-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "bd89fd09",
+          "md5": "75d911e5dc04c429c2f6d64332021b2b",
+          "sha1": "dea227a41a5ba28f8c8ea75cba12965bbc5ff8da",
+          "sha256": "87f89fbf3164afe215c96f7af7ea4a5152a16ea1c4b32c3abe3e6179d16e8725",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Minato no Traysia (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "いつの日か世界中を渡り歩く冒険家になることを夢見て、故郷の街を後にした少年ロイ。旅も、戦いも知らなかった、少年の冒険が、いま始まる。\n\n故郷の街を出て、いくつもの山を越え、いくつもの森を抜け、少年ロイは小さな国サロンに着いた。\n\n故郷の港街ヨハンナで、ロイの帰りをひとり待ち続けている少女トレイジア。\n\n恋と冒険のファンタジーロマンの決定版の「港のトレイジア」は、５つのシナリオで構成された本格的ロールプレイングゲームだ。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Dreaming of one day becoming an adventurer who travels the whole world, the boy Roy left his hometown behind. Knowing nothing of journeys or of battle, the boy's adventure now begins.\n\nLeaving his hometown, crossing many mountains and passing through many forests, the boy Roy arrived in the small kingdom of Salon.\n\nIn his home port town of Johanna, the girl Traysia waits alone for Roy's return.\n\nThe definitive fantasy romance of love and adventure, \"Minato no Traysia\" is a full-fledged role-playing game made up of 5 scenarios."
+        }
+      ]
+    }
+  ]
+}

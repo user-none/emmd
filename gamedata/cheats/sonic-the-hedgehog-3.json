@@ -1,0 +1,706 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1079-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Blue sphere needed for chaos emerald",
+          "code": "ACGA-AA8T"
+        },
+        {
+          "name": "10 Rings needed for a free guy",
+          "code": "BLGT-CAE0"
+        },
+        {
+          "name": "20 Rings needed for a free guy",
+          "code": "CWGT-CAE0"
+        },
+        {
+          "name": "30 Rings needed for a free guy",
+          "code": "D4GT-CAE0"
+        },
+        {
+          "name": "50 Rings needed for a free guy",
+          "code": "GLGT-CAE0"
+        },
+        {
+          "name": "75 Rings needed for a free guy",
+          "code": "KRGT-CAE0"
+        },
+        {
+          "name": "Become Super Sonic with 0 Emeralds",
+          "code": "AAYT-CAHR"
+        },
+        {
+          "name": "Become Super Sonic with 0 Rings",
+          "code": "AAYT-CAH0"
+        },
+        {
+          "name": "Blue Spheres Worth 2",
+          "code": "SCGA-BL0N\nA4GA-A28T"
+        },
+        {
+          "name": "Blue Spheres Worth 3",
+          "code": "SCGA-BR0N\nA4GA-A28T"
+        },
+        {
+          "name": "Blue Spheres Worth 4",
+          "code": "SCGA-BW0N\nA4GA-A28T"
+        },
+        {
+          "name": "Blue Spheres Worth 5",
+          "code": "SCGA-B00N\nA4GA-A28T"
+        },
+        {
+          "name": "Blue Spheres Worth 6",
+          "code": "SCGA-B40N\nA4GA-A28T"
+        },
+        {
+          "name": "Blue Spheres Worth 7",
+          "code": "SCGA-B80N\nA4GA-A28T"
+        },
+        {
+          "name": "Blue Spheres Worth 8",
+          "code": "SCGA-BC0N\nA4GA-A28T"
+        },
+        {
+          "name": "Bonus jump",
+          "code": "TAYA-CRB6"
+        },
+        {
+          "name": "Can Access 'Sound Test' Menu From Title Screen",
+          "code": "D3AT-AR2E"
+        },
+        {
+          "name": "Can collect rings from farther away",
+          "code": "RH5A-A61J"
+        },
+        {
+          "name": "Can Run Right Thru The Red Spheres Or The White With Red Star Spheres In Special Stages. See notes.",
+          "code": "J4DA-AA3N"
+        },
+        {
+          "name": "Can't Collect Rings (Only from TV box)",
+          "code": "ACGT-CAEE"
+        },
+        {
+          "name": "Chaos Emerald Stage No Speed Up",
+          "code": "ALJA-AA5E"
+        },
+        {
+          "name": "Disable Super Sonic Transformation Music",
+          "code": "AJZA-CA56\nRG6A-C604\nAKAA-LA7A"
+        },
+        {
+          "name": "Don't Die When Timer Reaches 10 Minutes",
+          "code": "AMZA-AA9W"
+        },
+        {
+          "name": "Don't lose rings",
+          "code": "AWHA-CA92"
+        },
+        {
+          "name": "Don't use up Rings to maintain the transformation",
+          "code": "AAZA-CAEY"
+        },
+        {
+          "name": "Enable Debugger",
+          "code": "AE5A-AABL"
+        },
+        {
+          "name": "Fast run",
+          "code": "ABLT-CA9Y"
+        },
+        {
+          "name": "Get 2 free guys for 100 rings instead of 1",
+          "code": "HCGT-DJZY"
+        },
+        {
+          "name": "Get 3 free guys for 100 rings",
+          "code": "HCGT-DNZY"
+        },
+        {
+          "name": "Get 4 free guys for 100 rings",
+          "code": "HCGT-DTZY"
+        },
+        {
+          "name": "Get 5 free guys for 100 rings",
+          "code": "HCGT-DYZY"
+        },
+        {
+          "name": "Get 6 free guys for 100 rings",
+          "code": "HCGT-D2ZY"
+        },
+        {
+          "name": "Get 7 free guys for 100 rings",
+          "code": "HCGT-D6ZY"
+        },
+        {
+          "name": "Get 8 free guys for 100 rings",
+          "code": "HCGT-DAZY"
+        },
+        {
+          "name": "Get hit for 999 Rings",
+          "code": "68HA-CGH4"
+        },
+        {
+          "name": "Get Rings From Anywhere",
+          "code": "F55T-AA36"
+        },
+        {
+          "name": "Have 10:00 Min (Restores the normal game time)",
+          "code": "BHZA-AAHR"
+        },
+        {
+          "name": "Have 11:00 Min (Infinite time, due only exist 10 min)",
+          "code": "BMZA-AAHR"
+        },
+        {
+          "name": "Have 1:00 Min Instead Of 10",
+          "code": "ADZA-AAHR"
+        },
+        {
+          "name": "Have 2:00 Min Instead Of 10",
+          "code": "AHZA-AAHR"
+        },
+        {
+          "name": "Have 3:00 Min Instead Of 10",
+          "code": "AMZA-AAHR"
+        },
+        {
+          "name": "Have 4:00 Min Instead Of 10",
+          "code": "ASZA-AAHR"
+        },
+        {
+          "name": "Have 5:00 Min Instead Of 10",
+          "code": "AXZA-AAHR"
+        },
+        {
+          "name": "Have 6:00 Min Instead Of 10",
+          "code": "A1ZA-AAHR"
+        },
+        {
+          "name": "Have 7:00 Min Instead Of 10",
+          "code": "A5ZA-AAHR"
+        },
+        {
+          "name": "Have 8:00 Min Instead Of 10",
+          "code": "A9ZA-AAHR"
+        },
+        {
+          "name": "Have 9:00 Min Instead Of 10",
+          "code": "BDZA-AAHR"
+        },
+        {
+          "name": "Hold Down to Spin Dash",
+          "code": "A2ZT-CA32"
+        },
+        {
+          "name": "Idiot A.I. CPU Tails",
+          "code": "RZFA-C6YY"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AJ3A-CA7A"
+        },
+        {
+          "name": "Infinite Tails Flight",
+          "code": "BBLA-CA4E"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "RHZT-A6TC"
+        },
+        {
+          "name": "Infinite Time In Debugger",
+          "code": "RHZT-A602"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ATLA-CARA"
+        },
+        {
+          "name": "Invincibility",
+          "code": "JALT-CR5G\nZTLA-CR7Y\nATYT-EA22"
+        },
+        {
+          "name": "Invincibility lasts 1/4 as long",
+          "code": "E06A-CAB6"
+        },
+        {
+          "name": "Invincibility lasts almost twice as long",
+          "code": "986A-CAB6"
+        },
+        {
+          "name": "Invincibility lasts half as long",
+          "code": "KR6A-CAB6"
+        },
+        {
+          "name": "Invincibility power-ups last forever",
+          "code": "AJRT-CA8R"
+        },
+        {
+          "name": "Jump in Midair - Sonic",
+          "code": "CTYA-CA88\nHTYA-DESY\nAAYA-DZ90\nANYA-DP94\nATYT-CR2A\nC2YT-CA2G"
+        },
+        {
+          "name": "Jump in Midair - Tails",
+          "code": "BVRA-CA36\nABRA-DZ4N\nRFRA-C6WW\nPPRA-DP40\nAVRA-CR46"
+        },
+        {
+          "name": "Kill Tails Instantly",
+          "code": "AKPA-CA9T"
+        },
+        {
+          "name": "Mega-jump",
+          "code": "AAYA-C0B6"
+        },
+        {
+          "name": "Monitors Reappear when offscreen",
+          "code": "AW4A-CR50"
+        },
+        {
+          "name": "Never drown [must switch off for some occasions]",
+          "code": "ATST-CA38"
+        },
+        {
+          "name": "One Blue Sphere To Win Emeralds",
+          "code": "9WGA-BCGN"
+        },
+        {
+          "name": "Only need 2 chaos emeralds",
+          "code": "SCFT-B2T4"
+        },
+        {
+          "name": "Only need 3 chaos emeralds",
+          "code": "SCFT-BTT4"
+        },
+        {
+          "name": "Only need 4 chaos emeralds",
+          "code": "SCFT-BNT4"
+        },
+        {
+          "name": "Only need 6 chaos emeralds",
+          "code": "SCFT-BJT4"
+        },
+        {
+          "name": "Pause The Game And Press A For Level Select Screen",
+          "code": "REMA-A60E"
+        },
+        {
+          "name": "Pause the game to enable debugger (alternate version). See notes.",
+          "code": "BAMA-B76W"
+        },
+        {
+          "name": "Pause The Game To Enable Debugger. See notes.",
+          "code": "9JMA-B96W"
+        },
+        {
+          "name": "Red Spheres do nothing in special stages (won't make you exit them)",
+          "code": "HWDA-AA3T"
+        },
+        {
+          "name": "Red Spheres Have No Effect",
+          "code": "A4DA-AA32"
+        },
+        {
+          "name": "Release Spin Dash Automatically",
+          "code": "A2ZT-CA3L"
+        },
+        {
+          "name": "Ring Glitter After Effect Lingers",
+          "code": "R15A-A6WY"
+        },
+        {
+          "name": "Rings Are Always Drawn To You Like a Magnet",
+          "code": "RH5A-A61J\nFM5T-AA5L\nCLHT-CA9C"
+        },
+        {
+          "name": "Rings Are Invisible",
+          "code": "BX6A-AA32"
+        },
+        {
+          "name": "Rings are pulled to you like a magnet from almost anywhere on the screen.",
+          "code": "RH5A-A61J\nFM5T-AA5L\nCLHT-CA9C\nAD5A-AAHY"
+        },
+        {
+          "name": "Rings worth 2",
+          "code": "SCGT-DJYL"
+        },
+        {
+          "name": "Rings worth 3",
+          "code": "SCGT-DNYL"
+        },
+        {
+          "name": "Rings worth 4",
+          "code": "SCGT-DTYL"
+        },
+        {
+          "name": "Rings worth 5",
+          "code": "SCGT-DYYL"
+        },
+        {
+          "name": "Rings worth 6",
+          "code": "SCGT-D2YL"
+        },
+        {
+          "name": "Rings worth 7",
+          "code": "SCGT-D6YL"
+        },
+        {
+          "name": "Rings worth 8",
+          "code": "SCGT-DAYL"
+        },
+        {
+          "name": "Shield can be activated multiple times",
+          "code": "ACAT-CAB6"
+        },
+        {
+          "name": "Skip Intro Screens",
+          "code": "F25A-AA8J\nHA5T-AA5E"
+        },
+        {
+          "name": "Sonic 1 Mode (Can't spin)",
+          "code": "B2ZT-CA3R"
+        },
+        {
+          "name": "Sonic always spins on-ground",
+          "code": "B2ZT-CA3N"
+        },
+        {
+          "name": "Sonic Can Always Double Jump (Alternate). See notes.",
+          "code": "NJYT-CA32"
+        },
+        {
+          "name": "Sonic Can Do The Electric Bounce",
+          "code": "AAYT-CAN4"
+        },
+        {
+          "name": "Sonic Can Double Jump. See notes.",
+          "code": "REYT-C6Y4"
+        },
+        {
+          "name": "Sonic can now use Bubble Bounce",
+          "code": "AAYT-CAGC"
+        },
+        {
+          "name": "Sonic can now use Electric Jump",
+          "code": "AAYT-CAY4"
+        },
+        {
+          "name": "Sonic can now use Fireball",
+          "code": "AAYT-CAWT"
+        },
+        {
+          "name": "Sonic Jumps Higher On His Second Jump When Using the Double Jump",
+          "code": "AAYT-DS7L"
+        },
+        {
+          "name": "Sonic Jumps Much Higher On His Second Jump When Using the Double Jump",
+          "code": "TAYT-DK7L"
+        },
+        {
+          "name": "Sonic's Flash attack, Fire ball, Bubble bounce are disable",
+          "code": "AAYT-CAA8"
+        },
+        {
+          "name": "Special Stages Don't Speed Up",
+          "code": "AB9T-AAF0"
+        },
+        {
+          "name": "Spin dash once to get a different animation (keep changing the 1st slot to get different animations)",
+          "code": "A2ZT-CA4E"
+        },
+        {
+          "name": "Spin dash once to roll super fast",
+          "code": "A2ZT-CA46"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "AG4T-AAH4"
+        },
+        {
+          "name": "Start with 10 lives",
+          "code": "BL4T-AAH4"
+        },
+        {
+          "name": "Start With 2 Lives",
+          "code": "AL4T-AAH4"
+        },
+        {
+          "name": "Start with 25 lives",
+          "code": "DG4T-AAH4"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "A04T-AAH4"
+        },
+        {
+          "name": "Start with 50 lives",
+          "code": "GL4T-AAH4"
+        },
+        {
+          "name": "Start with 99 lives",
+          "code": "NR4T-AAH4"
+        },
+        {
+          "name": "Super jump",
+          "code": "AAYA-CWB6"
+        },
+        {
+          "name": "Super Ring Powerup Worth 0",
+          "code": "AC5A-CAHN"
+        },
+        {
+          "name": "Super Ring Powerup Worth 100 [1-Up Every Time]",
+          "code": "NW5A-CAHN"
+        },
+        {
+          "name": "Super Ring Powerup Worth 15",
+          "code": "B85A-CAHN"
+        },
+        {
+          "name": "Super Ring Powerup Worth 20",
+          "code": "CW5A-CAHN"
+        },
+        {
+          "name": "Super Ring Powerup Worth 25",
+          "code": "DG5A-CAHN"
+        },
+        {
+          "name": "Super Ring Powerup Worth 30",
+          "code": "D45A-CAHN"
+        },
+        {
+          "name": "Super Ring Powerup Worth 5 Instead Of 10",
+          "code": "A05A-CAHN"
+        },
+        {
+          "name": "Super Ring Powerup Worth 50",
+          "code": "GL5A-CAHN"
+        },
+        {
+          "name": "Tails Always Swims",
+          "code": "AFLA-CARE"
+        },
+        {
+          "name": "Tails can't Spin Dash",
+          "code": "ABRT-CATN"
+        },
+        {
+          "name": "Tails is very light",
+          "code": "ABLT-CAR2"
+        },
+        {
+          "name": "Tails Never Get Tired of Flying",
+          "code": "VPLA-CACG"
+        },
+        {
+          "name": "Tails Runs Differently #1",
+          "code": "GVWA-CA42"
+        },
+        {
+          "name": "Tails Runs Differently #2",
+          "code": "GVWA-CA4E"
+        },
+        {
+          "name": "Tails Runs Differently #3",
+          "code": "GVWA-CA40"
+        },
+        {
+          "name": "Tails Runs Differently #4",
+          "code": "GVWA-CA44"
+        },
+        {
+          "name": "Tails Swims In Air Instead of Flying",
+          "code": "NBLA-CA8L"
+        },
+        {
+          "name": "Timer Runs At Half Speed (2x Slower Than Normal)",
+          "code": "SDZA-AAH4"
+        },
+        {
+          "name": "Timer Runs At One Quarter Speed (4x Slower Than Normal)",
+          "code": "8DZA-AAH4"
+        },
+        {
+          "name": "Toxic Water (Instantly Drown)",
+          "code": "BK3A-CA3N"
+        },
+        {
+          "name": "Untouchable Sonic and Tails",
+          "code": "RYLA-C60W\nRYLT-C6TE"
+        },
+        {
+          "name": "Walk Thru Solid Objects (Rocks, Spikes etc.)",
+          "code": "AC8T-CA8C"
+        },
+        {
+          "name": "White & Red Star Spheres don't bump you backwards",
+          "code": "ELDA-AN5W\nR0DA-A6YN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Debug Mode",
+          "code": "FFFFFA:0100"
+        },
+        {
+          "name": "Enable Stage Select",
+          "code": "FFFFD0:0100"
+        },
+        {
+          "name": "Zone Select - Angel Island Act 1",
+          "code": "FFFE10:00\nFFFE11:00\nFFEE4E:00\nFFEE4F:00"
+        },
+        {
+          "name": "Zone Select - Angel Island Act 2",
+          "code": "FFFE10:00\nFFFE11:01\nFFEE4E:00\nFFEE4F:01"
+        },
+        {
+          "name": "Zone Select - Carnival Night Act 1",
+          "code": "FFFE10:0300\nFFEE4E:0300"
+        },
+        {
+          "name": "Zone Select - Carnival Night Act 2",
+          "code": "FFFE10:0301\nFFEE4E:0301"
+        },
+        {
+          "name": "Zone Select - Hydrocity Act 1",
+          "code": "FFFE10:0100\nFFEE4E:0100"
+        },
+        {
+          "name": "Zone Select - Hydrocity Act 2",
+          "code": "FFFE10:0101\nFFEE4E:0101"
+        },
+        {
+          "name": "Zone Select - IceCap Act 1",
+          "code": "FFFE10:0500\nFFEE4E:0500"
+        },
+        {
+          "name": "Zone Select - IceCap Act 2",
+          "code": "FFFE10:0501\nFFEE4E:0501"
+        },
+        {
+          "name": "Zone Select - Launch Base Act 1",
+          "code": "FFFE10:0600\nFFEE4E:0600"
+        },
+        {
+          "name": "Zone Select - Launch Base Act 2",
+          "code": "FFFE10:0601\nFFEE4E:0601"
+        },
+        {
+          "name": "Zone Select - Marble Garden Act 1",
+          "code": "FFFE10:0200\nFFEE4E:0200"
+        },
+        {
+          "name": "Zone Select - Marble Garden Act 2",
+          "code": "FFFE10:0201\nFFEE4E:0201"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1079-00"
+      ],
+      "crc32": [
+        "f4951d1f",
+        "9bc192ce"
+      ],
+      "action_replay": [
+        {
+          "name": "All Emeralds Collected",
+          "code": "FFFFB0:0007"
+        },
+        {
+          "name": "Hyper Mode P2",
+          "code": "FFB06E:0000"
+        },
+        {
+          "name": "Only Need 1 Blue Sphere For Chaos Emerald",
+          "code": "FFE438:0001"
+        },
+        {
+          "name": "Only Need 1 Blue Sphere For Chaos Emerald (On An Actual System)",
+          "code": "FFE439:0001"
+        },
+        {
+          "name": "Super Fast",
+          "code": "FFF760:1600\nFFF762:0046"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1079-00"
+      ],
+      "crc32": [
+        "6a632503",
+        "f4951d1f",
+        "9bc192ce"
+      ],
+      "action_replay": [
+        {
+          "name": "All Powerful! [Invincible, Aqua Breathe, Magnetism]",
+          "code": "FFB02A:006E"
+        },
+        {
+          "name": "Hacc's Difficulty Mode",
+          "code": "FFF730:0000"
+        },
+        {
+          "name": "Hyper Mode P1",
+          "code": "FFB024:0000"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFFE12:0009"
+        },
+        {
+          "name": "Infinite Rings",
+          "code": "FFFE20:00C8"
+        },
+        {
+          "name": "Level Select Automatically Highlighted On Start Menu",
+          "code": "FFFF86:0002"
+        },
+        {
+          "name": "Stop Timer",
+          "code": "FFFE24:000F"
+        },
+        {
+          "name": "Switch F/X On For Levitate Jump For Sonic",
+          "code": "FFB01A:00FE"
+        },
+        {
+          "name": "Switch F/X On For Levitate Jump For Tails",
+          "code": "FFB05A:00FE"
+        },
+        {
+          "name": "Ultimate Invincibility! (On An Actual System)",
+          "code": "FFB02B:0066"
+        },
+        {
+          "name": "Yellow & Flashes, As If Super Sonic",
+          "code": "FFF65E:04FF"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1079-00"
+      ],
+      "crc32": [
+        "9bc192ce"
+      ],
+      "action_replay": [
+        {
+          "name": "Special Ring Always Available",
+          "code": "FFFF95:0000"
+        }
+      ]
+    }
+  ]
+}

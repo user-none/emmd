@@ -1,0 +1,312 @@
+{
+  "title": "Alex Kidd in the Enchanted Castle",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4.6029
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00054004-01",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1005"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "47dba0ac",
+          "md5": "6dee3627fa7a28267efd07c51a467ad6",
+          "sha1": "bbb204c1eb5ca1b6d180c32722955b2c39d2c17b",
+          "sha256": "451a3cde30a36eb6b3449139f8af8ffddae4cbb73017e0c28ce09c2791e7aa7b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alex Kidd in the Enchanted Castle (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Bash! Biff! Pow! Alex Kidd is punching, kicking, and leaping through Paperock Planet, trying to save his dad! He's having a tough time, what with scorpions, pufferfish, monkeys, and mummies blocking his way!\n\nThud! Splat! Boom! Alex knocks down a rock pile and grabs the gold! Every time he gets gold, he's got a better chance to win! Then he bounces high in the sky and dives deep under the ocean to snare more!\n\nPaper! Scissors! Rock! Alex gets dragged into a frantic game of Janken. He's got to make the right sign - paper, scissors, or rock - to beat his bully opponent and escape with all his money!\n\nUp! Up! And away! Alex speeds in his Pedicopter, right up to the Enchanted Castle! Now he can save his dad by tricking Ashra, the ruler of Paperock. But what's the winning sign? Guess quick!!"
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "00054004-01",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-06-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "602fb6cc",
+          "md5": "8bc3489147d516edbb2d299791974abd",
+          "sha1": "05fc5a8c72647567d693f61eab5c6be4bbcad4a4",
+          "sha256": "d8076b18d5fa913b423c90c73b3c084627eb42a13a8f64f92d9ff9ad9a82d619",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alex Kidd in the Enchanted Castle (USA) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00054004-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "アレックスキッド天空魔城"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Alex Kidd: Tenkuu Majou"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4004"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-02-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "8a5ed856",
+          "md5": "fdfc9df027de832b93d6f88e8bb2f819",
+          "sha1": "0bd83099edd3938a0f127ed399cb01046e36ac32",
+          "sha256": "bd412e0c8861db976e3ed7ded7389080e54fc29895e4325295297786fdac519e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alex Kidd - Tenkuu Majou (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "するどいカンで、じゃんけん勝負。\n勝てばアイテム、負ければ×××。\nさあ、アレクといっしょに冒険の旅へ!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Play rock-paper-scissors with your sharp intuition.\nWin and you get an item; lose and... xxx.\nNow, set off on an adventure with Alex!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00054004-02",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1005"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1990-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "778a0f00",
+          "md5": "cdcabca95b071e06eb278f67d700557c",
+          "sha1": "b7e96b33ab1715fe265ed0de81a26dde969698d5",
+          "sha256": "2350db9a337486a673dcc82e6ca9885dc47793759b5ca884607448bd0259a948",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alex Kidd in the Enchanted Castle (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Bash! Biff! Pow! Alex Kidd is punching, kicking, and leaping through Paperock Planet, trying to save his dad! He's having a tough time, what with scorpions, pufferfish, monkeys, and mummies blocking his way!\n\nPaper! Scissors! Rock! Alex gets dragged into a frantic game of Janken."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00054004-02",
+      "regions": [
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "kr",
+          "language": "ko-Latn",
+          "title": "Alex Kidd: Cheongong Maseong"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "kr",
+          "number": "GM2021KS"
+        }
+      ],
+      "languages": [
+        "ko"
+      ],
+      "release_dates": [
+        {
+          "region": "kr",
+          "date": "1990-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "5b0678fb",
+          "md5": "088bdda3f56e794f06c02eeea1c033b6",
+          "sha1": "aa9f686045fe83ee5f86640e5a711f80cad16b1e",
+          "sha256": "c5beb64c5f710a145670a5fe136533b72432a5ae26c836b0f30a40b50da21500",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Alex Kidd - Cheongong Maseong (Korea)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

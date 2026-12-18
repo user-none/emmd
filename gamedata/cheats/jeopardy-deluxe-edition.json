@@ -1,0 +1,28 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Time To Buzz In",
+          "code": "FF4085:0009"
+        },
+        {
+          "name": "Player 1 Has A Great Score",
+          "code": "FF3EA2:00FF\nFF3EA2:00FF"
+        },
+        {
+          "name": "Player 1 Has A Great Score",
+          "code": "FF3EA2:00FF\nFF3EA3:00FF"
+        },
+        {
+          "name": "Player 2 Has No Score",
+          "code": "FF3EA7:0000"
+        },
+        {
+          "name": "Player 3 Has No Score",
+          "code": "FF3EAB:0000"
+        }
+      ]
+    }
+  ]
+}

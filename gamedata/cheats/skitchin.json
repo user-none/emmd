@@ -1,0 +1,92 @@
+{
+  "master_codes": [
+    {
+      "code": "ATDA-AA6T",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Don't Get Charged For Beginner Skates",
+          "code": "ACDB-8AF6"
+        },
+        {
+          "name": "Don't Get Charged For Beginner Wheels",
+          "code": "ACDB-8AFW"
+        },
+        {
+          "name": "Don't Get Charged For Entering Races",
+          "code": "AXLV-EA3N"
+        },
+        {
+          "name": "Don't Get Charged For Equipment.",
+          "code": "AL5V-GA4J"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "R16T-66VG"
+        },
+        {
+          "name": "Infinite Food",
+          "code": "AM7B-CA8T"
+        },
+        {
+          "name": "Makes You Jump Higher",
+          "code": "PHLB-DJTE"
+        },
+        {
+          "name": "Makes You Jump Much Higher",
+          "code": "PHLB-DETE"
+        },
+        {
+          "name": "No Traffic",
+          "code": "AL1B-CA7E"
+        },
+        {
+          "name": "Skate Much Faster",
+          "code": "ADEV-CA4W"
+        },
+        {
+          "name": "Slows The Game Down, And Makes You Jump Much Higher",
+          "code": "AT8B-EA9R"
+        },
+        {
+          "name": "Start With $10,000",
+          "code": "CA7V-GRNE"
+        },
+        {
+          "name": "Start With $25,000",
+          "code": "ZA7V-GC6E"
+        },
+        {
+          "name": "Start With $500",
+          "code": "8T7V-GCEE"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Auto Race At 200+ MPH",
+          "code": "FF0768:007F"
+        },
+        {
+          "name": "BADASS Cheat is Active",
+          "code": "FFF0B9:0001"
+        },
+        {
+          "name": "Infinite Cash",
+          "code": "FFEF58:03E8"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFDC06:0008"
+        },
+        {
+          "name": "Set Max./Infinite Money ($32767)",
+          "code": "FFEF58:00A8\nFFEF59:0061"
+        }
+      ]
+    }
+  ]
+}

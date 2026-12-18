@@ -1,0 +1,70 @@
+{
+  "title": "Jeopardy!: Deluxe Edition",
+  "category": "Games",
+  "developer": "Park Place Productions",
+  "genres": [
+    "Quiz"
+  ],
+  "max_players": 3,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-83116-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-83116"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "GameTek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "25e2f9d2",
+          "md5": "2cb0aa5c63727cd36ae861c02b93ab64",
+          "sha1": "1817433ac701c407eb748e87f01a0bc8639e3ac2",
+          "sha256": "603ccf8ce0ec6a6d7a521893fa5bc91ca4c007e1387bcd185789f82390134381",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jeopardy! - Deluxe Edition (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "So you think you're good enough to be on Jeopardy! Well, here's your chance. Gametek's new Jeopardy! Deluxe Edition featuring Alex Trebek puts you on stage, against computer-generated opponents or up to two friends. Choose a category and an amount, and if you can ring in fast enough with the right answer, you're on your way to becoming the new Jeopardy! champion. Features include digitized photography of the television studio, contestants, and Alex Trebek himself, as well as Alex's digitized voice and that oh-so-familiar theme music. Over 3,500 questions and answers from television's longest-running game show will provide you with hours of entertainment, from your very first question all the way to Final Jeopardy!"
+        }
+      ]
+    }
+  ]
+}

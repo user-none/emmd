@@ -1,0 +1,57 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-32023-00"
+      ],
+      "code": "AJBT-AA4E"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-32023-00"
+      ],
+      "game_genie": [
+        {
+          "name": "For Each Target That You Destroy, 2 Points Will Be Subtracted From The Target Total (In Top Right Corner)",
+          "code": "SCWT-BLW8"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "AKKA-AA9E"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKXA-AA4Y"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKYT-AA3J"
+        },
+        {
+          "name": "Infinite Shield",
+          "code": "AK5T-AA5Y"
+        },
+        {
+          "name": "Infinite Shields",
+          "code": "AK4A-AA7A"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AKLT-AA72"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FFB455:0025"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFB457:0009"
+        }
+      ]
+    }
+  ]
+}

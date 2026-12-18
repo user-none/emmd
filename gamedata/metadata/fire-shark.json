@@ -1,0 +1,308 @@
+{
+  "title": "Fire Shark",
+  "category": "Games",
+  "developer": "Toaplan",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.8983
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-34016-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-34016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1991-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "2351ce61",
+          "md5": "de1cab62facb121904d0cb1da9cc00a8",
+          "sha1": "54b9060699187bf32048c005a3379fda72c0fb96",
+          "sha256": "cc8340ed5bbff2fd5dd4735c01a8e35123c8d5c972f6b2b4c59ebe30dbd79a6b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Fire Shark (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-34016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "34016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "DreamWorks"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "9c175146",
+          "md5": "c00981929f3eca882d123809e81185df",
+          "sha1": "020169eb2a4b3ad63fa2cbaa1927ab7c33b6add4",
+          "sha256": "603030d2054701a6129eb3d8f4762f8888b9a1d75802fe6d175210fe364d9dad",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Fire Shark (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Enemy forces attack a small South Pacific island. Communications lines are cut. Military bases destroyed. All is lost, when... from out of the smokey haze, a phantom biplane emerges.\n\nThe people watch in awed amazement as a gleaming \"Fire Shark\" flies dead-on toward their enemies. Inside, the ghostly aviator begins his assault against those who threaten Earth - his home from another time and place.\n\nYou are \"Fire Shark!\" Within your control is the awesome power of air-to-ground/air-to-air missiles, rapid-fire machine guns, free-falling bombs and high-tech lasers. Only your skill can safeguard the destiny of millions. Defeat the enemy forces and accept your place of honor. Die, and the world dies with you."
+        }
+      ]
+    },
+    {
+      "label": "Retro-Bit",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-34016-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "barcodes": [
+        "8 49172 01295 0"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "54b072a1",
+          "md5": "366624eaec370c1be4d64a96dd4b626b",
+          "sha1": "2cfac486b8eaecc2b5069bd91c4cfc0a254efe35",
+          "sha256": "4339306f63f31755704fe9fa12bf1d494e3aeb5bd3e62a8d99053c7799bae995",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Fire Shark (World) (Retro-Bit)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-40013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "鮫！鮫！鮫！"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Same! Same! Same!"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-40013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Toaplan"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-11-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "77bbd841",
+          "md5": "9b399dee13e33613a4bed61b76d0233d",
+          "sha1": "b0d2552c5aae75dbe2d63600c0dbd64868c2f2c5",
+          "sha256": "bf78228abd10196cdeb0cb5ce008036726f7bb4b24ab8c502b1b8256247c164a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Same! Same! Same! (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "あのアーケードの感動がついにメガドライブに!\n\n今、君は飛び立つ時!コードネームは「鮫!鮫!鮫!」、君は死力を尽して撃ちまくれ!\n\n残虐非道の侵略を繰り返すS軍に追い込まれた大民国解放軍「憂民」は、前聖戦の英雄機「フライング・シャーク」に最後の力を注ぎ、「ファイヤー・シャーク」として蘇らせた。君は今「ファイヤー・シャーク」のパイロットとして飛び立つ時がきた。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The Thrill of the Arcade Finally Comes to the Mega Drive!\n\nNow is the time for you to take flight! Your code name is \"Same! Same! Same!\" - give it everything you've got and shoot them all down!\n\nDriven to the brink by the S Army and its repeated, ruthless invasions, the Great Republic Liberation Army \"Yuumin\" poured the last of its strength into \"Flying Shark,\" the hero plane of the previous holy war, and revived it as \"Fire Shark.\" Now the time has come for you to take flight as the pilot of \"Fire Shark.\""
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-34016-00",
+      "id_use": "reused",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Same! Same! Same!"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-07-30",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "6fd46dc2",
+          "md5": "bbb6f58eae06f574fcdfb010cc1e3c22",
+          "sha1": "798646ff94c867077ebd7188a3c87dbad1a23844",
+          "sha256": "e67b44f96437b564a4e603f1a018a2fc56661aaa6b19a5ff51a98e1498377037",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Same! Same! Same! (Japan) (En) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

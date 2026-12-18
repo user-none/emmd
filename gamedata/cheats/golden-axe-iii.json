@@ -1,0 +1,288 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Hit Kills Enemy",
+          "code": "PAHA-AETE"
+        },
+        {
+          "name": "Always Do Level 3 Magic",
+          "code": "B55A-AA2N"
+        },
+        {
+          "name": "Bird Can't Block",
+          "code": "FA3T-GAC4"
+        },
+        {
+          "name": "Control Enemie (Alternate)",
+          "code": "DT6T-AA2R\nGT6T-AA3W\nAA6T-AADL"
+        },
+        {
+          "name": "Control Enemies",
+          "code": "RY6T-A6TR"
+        },
+        {
+          "name": "Dinosaurs Never Escapes When Get Hit",
+          "code": "RE4A-A6XR"
+        },
+        {
+          "name": "Dinosaurs Never Escapes When Sleeping",
+          "code": "FA4A-AYTL"
+        },
+        {
+          "name": "Each Magic Pick-Up (Vial) Is Worth 3 (Instead of 1)",
+          "code": "FEFA-BNVA"
+        },
+        {
+          "name": "Guards Drop Meat",
+          "code": "BLJA-AA2T\nALJA-AA3A"
+        },
+        {
+          "name": "Infinite Double Jump For Sara Baan And Kuronosu Reito",
+          "code": "AKKA-AAF2"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AJHA-AA5Y"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKYT-AA54"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RYHA-A6WJ\nRYFA-A6WE\nRYFT-A6T0"
+        },
+        {
+          "name": "Kain Gurindaa Walks Faster Horizontally",
+          "code": "AA5T-GGHR"
+        },
+        {
+          "name": "Kain Gurindaa Walks Faster Vertically",
+          "code": "AA5T-GGHT"
+        },
+        {
+          "name": "Knights Can't Block",
+          "code": "FA4T-GAF2"
+        },
+        {
+          "name": "Kuronosu Reito Walks Faster Horizontally",
+          "code": "AA5T-GGHW"
+        },
+        {
+          "name": "Kuronosu Reito Walks Faster Vertically",
+          "code": "AA5T-GGHY"
+        },
+        {
+          "name": "Maximum Damage",
+          "code": "1AFT-A6VN\nSJFT-A6BR\nS6GT-BE96"
+        },
+        {
+          "name": "Ogres Can't Block",
+          "code": "FA4T-GABW"
+        },
+        {
+          "name": "Puraudo Kuragga Walks Faster Horizontally",
+          "code": "AA5T-GGHG"
+        },
+        {
+          "name": "Puraudo Kuragga Walks Faster Vertically",
+          "code": "AA5T-GGHJ"
+        },
+        {
+          "name": "Sara Baan Walks Faster Horizontally",
+          "code": "AA5T-GGH0"
+        },
+        {
+          "name": "Sara Baan Walks Faster Vertically",
+          "code": "AA5T-GGH2"
+        },
+        {
+          "name": "Skeletons Can't Block",
+          "code": "FA4T-GAHW"
+        },
+        {
+          "name": "Some Of Your Attacks Are Much More Powerfull",
+          "code": "96GT-ACH4"
+        },
+        {
+          "name": "Thiefs Never Escape",
+          "code": "ALPA-AA4N"
+        },
+        {
+          "name": "Untouchable By Regular Hits",
+          "code": "9JHA-AA4J"
+        },
+        {
+          "name": "Untouchable By Special Hits",
+          "code": "RYFA-A6WC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Dinosaurs Never Escapes when sleeping",
+          "code": "FFD022:013B"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFC8E6:4B4B"
+        },
+        {
+          "name": "Infinite Energy (Take No Damage From Enemies)",
+          "code": "FFC8E6:3300"
+        },
+        {
+          "name": "Infinite Magic",
+          "code": "FFC8E4:0606"
+        },
+        {
+          "name": "Max Score",
+          "code": "FFC73C:FFFF"
+        },
+        {
+          "name": "Stage Select - Stage 1",
+          "code": "FFC777:00"
+        },
+        {
+          "name": "Stage Select - Stage 10",
+          "code": "FFC777:09"
+        },
+        {
+          "name": "Stage Select - Stage 11",
+          "code": "FFC777:0A"
+        },
+        {
+          "name": "Stage Select - Stage 12",
+          "code": "FFC777:0B"
+        },
+        {
+          "name": "Stage Select - Stage 13",
+          "code": "FFC777:0C"
+        },
+        {
+          "name": "Stage Select - Stage 14",
+          "code": "FFC777:0D"
+        },
+        {
+          "name": "Stage Select - Stage 2",
+          "code": "FFC777:01"
+        },
+        {
+          "name": "Stage Select - Stage 3",
+          "code": "FFC777:02"
+        },
+        {
+          "name": "Stage Select - Stage 4",
+          "code": "FFC777:03"
+        },
+        {
+          "name": "Stage Select - Stage 5",
+          "code": "FFC777:04"
+        },
+        {
+          "name": "Stage Select - Stage 6",
+          "code": "FFC777:05"
+        },
+        {
+          "name": "Stage Select - Stage 7",
+          "code": "FFC777:06"
+        },
+        {
+          "name": "Stage Select - Stage 8",
+          "code": "FFC777:07"
+        },
+        {
+          "name": "Stage Select - Stage 9",
+          "code": "FFC777:08"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "1 Hit/Use Magic Kill All Enemies/Bosses",
+          "code": "ATHA-AA2E\nAX6A-AA76\nATHA-AA5Y"
+        },
+        {
+          "name": "Always Do Level 4 Magic",
+          "code": "CX4T-AA8W"
+        },
+        {
+          "name": "Dont Loose Mp After Casting Super Magic",
+          "code": "AM5A-AA5Y\nAM5A-AA56"
+        },
+        {
+          "name": "Go To Cursed City After Ride The Whirlwind",
+          "code": "B1TT-AYD0"
+        },
+        {
+          "name": "Go To Death Mountain After A Voyage To Castle",
+          "code": "BXTT-ATDY"
+        },
+        {
+          "name": "Go To Dim Jungle After Cave Of Crystal",
+          "code": "A9TT-AJDT"
+        },
+        {
+          "name": "Infinite Magic",
+          "code": "AM5A-AA44"
+        },
+        {
+          "name": "Super Magic Allways Avalaible",
+          "code": "RH4T-A602\nRH4T-A61G"
+        },
+        {
+          "name": "Thiefs can't steal magic from you",
+          "code": "AM8A-AA8Y"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "c7862ea3"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Level Select",
+          "code": "RFRA-C6X6"
+        },
+        {
+          "name": "Invincibility",
+          "code": "9TET-DCFE\nATET-CAFG\nKYET-CVZJ"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AT8T-AA78\n26HA-DCGC\nKTHA-CV0E"
+        },
+        {
+          "name": "Invincibility (Flickering)",
+          "code": "9TET-DCFE\nBAET-CAFG\nKTET-CVZJ"
+        },
+        {
+          "name": "Start Each Life With Stronger Magic",
+          "code": "ASWA-AAD8"
+        },
+        {
+          "name": "Start with 9 Lives",
+          "code": "BHWA-AABC"
+        },
+        {
+          "name": "Start with Max Magic",
+          "code": "A5WA-AAD8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enable Level Select",
+          "code": "FFF18B:0001"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFC8E0:0909"
+        }
+      ]
+    }
+  ]
+}

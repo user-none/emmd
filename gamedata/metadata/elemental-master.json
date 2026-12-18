@@ -1,0 +1,165 @@
+{
+  "title": "Elemental Master",
+  "category": "Games",
+  "developer": "Technosoft",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.4723
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-492360.0",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-49236"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "390918c6",
+          "md5": "9b04970a603ace521c7cca2acaf69804",
+          "sha1": "fd47e4f8c2d6cc82860ae281faad50e3dee2d033",
+          "sha256": "38e7f32e3874e2b516c584bbcb206326daec6f3e3a00261aa277578a76d9d809",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Elemental Master (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Blast Your Enemies With The Power Of The Elements!\n\nGyra has taken the throne from its rightful ruler. His followers are ravaging the countryside. You must destroy them. Your body shoots out energy. Fire, water, wind and even the earth are your weapons. Smiling, you stride towards the city with visions of retribution. You will show no mercy. Elemental Master takes spell-shooting adventure to new heights.\n\n- 8 levels of daring action!\n- Five fearsome magic spells!\n- Hordes of armed enemies!\n- Intimidating boss encounters!\n- Detailed multiple scrolling backgrounds!\n- Captivating animation draws you into the story!\n- Blast forward or backward with intense vertical scrolling action!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-18043-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エレメンタルマスター"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18043"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Technosoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-12-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "5f553e29",
+          "md5": "32e1a15161ef1f070b023738353bde51",
+          "sha1": "6cbe2cd607aa9850306970a8a61cb9fa82445293",
+          "sha256": "56a378efe6ec3d84181e2c0b411a773da35271cf27f2354c5771a1257bc72b24",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Elemental Master (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ラディンよ\n闇の魔導師 骸羅王を倒し、\n精霊の都ローライルに再び\n平和を取り戻せ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Laden, defeat Gairaou, the sorcerer of darkness, and bring peace back to Lorail, the city of spirits!!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,370 @@
+{
+  "title": "Teenage Mutant Ninja Turtles: Tournament Fighters",
+  "category": "Games",
+  "developer": "Konami",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 65
+        },
+        {
+          "score": 64
+        },
+        {
+          "score": 49
+        },
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 54
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.3409
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95066-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Teenage Mutant Hero Turtles: Tournament Fighters"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-95066-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "3cd2b7e6",
+          "md5": "4a123a906db13ac79e881bb35c7a1a0c",
+          "sha1": "6a6c4ae9d944ad1d459d46ae40d3af09e60b5d7d",
+          "sha256": "d5f2e9e20ad15595648ab5e609ceb7c9088f7e65332ec0ca609697823213198c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Teenage Mutant Hero Turtles - Tournament Fighters (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95066-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-95066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "95b5484d",
+          "md5": "4cabf79a9e4783ff4e5c1294bcb6129c",
+          "sha1": "1a27be1e7f8f47eb539b874eaa48586fe2dab9c0",
+          "sha256": "f5e51ff6e03d79337cf45b08c18a35bd420da8cca83a8ee0fbb7118f692895d6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Teenage Mutant Ninja Turtles - Tournament Fighters (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "No Street Fighter Has Ever Seen Fighters Or Fighting Like This!\n\nTrash the surf board and heave the 'za. It's a whole new breed of Turtles and they're fixated on fighting. We're dead serious, Tournament Fighters takes dude-on-dude demolition to new heights of intensity with 4 modes of pain producing battles (Story, 2-Player, Tournament and Practice), deadly warriors, secret arenas, astounding graphics and sound effects that'll make you cringe.\n\n11 Brutal Opponents, 11 Awesome Battlegrounds.\n\nClash with Krang-created clones of the Turtles, Casey Jones, April O'Neil, Ray Filet and Sisyphus, plus bosses Triceraton, Krang's Android and Karai. There's flying body presses, knee drops, head butts, rocket punches, elbow smashes, somersault throws, you'll feel and inflict them all. And the settings include Magma Ocean Planet, Jungle Planet and every other bizarre corner of Dimension X.\n\nAlter Your Fighting Style To Ensure Survival.\n\nAny given fighter starts out with equally balanced speed and attacking skill. But Tournament Fighters' exclusive Fighting Profile Adjustment lets you create different combinations of speed and power. And that's on top of the fighter's many special attack techniques and dreaded Ultra-Desperation Attack Move.\n\nRepeat The Punishment With Instant Replay.\n\nSometimes the bodily abuse is so fast and so furious you'll want to watch it unfold all over again. Engage the Instant Replay and shriek with delight as you re-live the action. You may even discover an undocumented new move you missed the first time!\n\nFor 1 or 2 Street Hardened Warriors."
+        }
+      ]
+    },
+    {
+      "label": "The Cowabunga Collection",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-95066-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "61c5a73a",
+          "md5": "64feee462a59cf4af17304bc5a2f99be",
+          "sha1": "b7b8bbe53f16f572d5443dd2862e805643c3902d",
+          "sha256": "3dc8901441698f7ba8468c60c5a3fa638d2ad3a74ab3d6742bb6ceecfe9b439d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Teenage Mutant Ninja Turtles - Tournament Fighters (USA) (Cowabunga Collection, The)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-95053-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "Ｔ.Ｍ.Ｎ.Ｔ. トーナメントファイターズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-95053"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Konami"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-12-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "8843f2c9",
+          "md5": "1a72e14977672c6fb1cdbc5a50d8c4a2",
+          "sha1": "5be86d03abdb49b824104e9bbf0ac80023e4908c",
+          "sha256": "0684b5a10c321884ef795313edadb4cf693e76c2dec7b115b4c618bc2ba4172a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Teenage Mutant Ninja Turtles - Tournament Fighters (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "タートルズvsタートルズ!?\n本物の格闘はコレだぜ。\n\n武道と忍術の達人、タートルズが対戦格闘にチャレンジ。相手は何と自分たちのクローン!スピード、パワー、テクニック、すべてが互角。激戦必至。容赦しないで叩きのめすぜ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Turtles vs Turtles!?\nThis is real fighting.\n\nThe Turtles, masters of martial arts and ninjutsu, take on the challenge of versus fighting. Their opponents are none other than their own clones! Speed, power, technique - everything is evenly matched. A fierce battle is guaranteed. Show no mercy and knock them flat!!"
+        }
+      ]
+    },
+    {
+      "label": "The Cowabunga Collection",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "T-95053-00",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ffa5a829",
+          "md5": "6eac1ced2225f9d496141d885c30cd08",
+          "sha1": "44d61ee6c072b9e8c9c509b3f0eddf2cc91b653f",
+          "sha256": "c2ec283fffced30c52db6395d47f9b91b5a9afab14f4437b60d86bbeecab2975",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Teenage Mutant Ninja Turtles - Tournament Fighters (Japan) (Cowabunga Collection, The)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

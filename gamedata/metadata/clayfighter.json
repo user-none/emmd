@@ -1,0 +1,211 @@
+{
+  "title": "ClayFighter",
+  "category": "Games",
+  "developer": "Visual Concepts Entertainment",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 56
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 55
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 49
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 54
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-125036-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-125036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Interplay Productions"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b12c1bc1",
+          "md5": "c7a12f405a2120594254fce61ea0c516",
+          "sha1": "9cd15c84f4ee85ad8f3a512a0fed000724251758",
+          "sha256": "832d01399fea1416340ac6137f8cda54ba7f0b9496417b0848e27c5ad6a86c15",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "ClayFighter (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Let's Kick Some Clay!\n\nSticks and stones might make him groan but clay really ticks him off! Bad Mister Frosty is the name, and action is the game. Fists and feet will fly (and other parts) as Frosty and his friends smack it out in head-to-head fighting action.\n\nThis 16-meg cartridge gives you enormous larger-than-life characters and graphics that will knock the clay right out of you. Join Bad Mister Frosty, Taffy, Bonker, Helga, Ickybod Clay, Tiny, and Blue Suede Goo as they slug it out in true ClayFighter fashion.\n\n- Clay flies in this major 16-meg cart with unreal graphics.\n- Hilarious head-to-head 1 or 2-player fighting action.\n- Bad Mister Frosty, Taffy, Bonker, Blob, Helga, Ickybod Clay, Tiny and Blue Suede Goo talk to you in digitized speech.\n- Loads of mind-boggling hidden moves and combos.\n- Versus mode to match your wits against your friends.\n- No blood & guts here.\n- Huge clay animated characters come to life with amazing digitized sound and voice.\n- Speedy combination sequences mean more slaps per second"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-125036-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-125036-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Interplay Productions"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "1aaf7707",
+          "md5": "98191aadab9bf8d02e8a6e3be1f73a36",
+          "sha1": "1cde95b5c2571555dfd6461c3fd7f15912197d0d",
+          "sha256": "fa0baf1832039c7625fe1428669ec025a272dbf309b5513c038c2b2a3456d1c9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "ClayFighter (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

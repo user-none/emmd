@@ -1,0 +1,89 @@
+{
+  "title": "Dyna Brothers",
+  "category": "Games",
+  "developer": "CRI",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.035
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-68033-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ダイナブラザーズ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-68033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "CRI"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-07-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "360c1b20",
+          "md5": "909e835620e1ee74862b759a3bf81ff6",
+          "sha1": "7e57c6fd5c20e356f9c967dbf168db53574eda84",
+          "sha256": "b4918a9156365d500ff415ce2a5197798d7529c3be91ce8370c6900df57d893c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dyna Brothers (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "まったく新しいコミカル戦略シミュレーションゲーム！！\n\n- 弱肉強食の世界を再現！！食物連鎖生態系シミュレーションシステム。\n- 思わずニッコリしてしまう、超かわいいキャラクター登場。\n- 多種多彩な美しいマップが、ダイナミックに変化。\n- いろいろなキャラクターの性格から、抜群の戦略性を体感。\n- プレイヤーの攻撃に、様々に動きを変える宇宙人ロジック。\n- あの香山リカ先生が監修。\n- ルール理解のために‘れんしゅう’面も挿入。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A completely new comical strategy simulation game!!\n\n- Recreates a world where the strong eat the weak!! A food chain ecosystem simulation system.\n- Super cute characters appear that will make you smile in spite of yourself.\n- A wide variety of beautiful maps change dynamically.\n- Experience outstanding strategy through the personalities of the various characters.\n- Alien logic that changes its moves in various ways in response to the player's attacks.\n- Supervised by the well-known Rika Kayama.\n- \"Practice\" stages are included to help you understand the rules."
+        }
+      ]
+    }
+  ]
+}

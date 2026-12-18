@@ -1,0 +1,48 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-01146-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Every Hit Refills Your Life",
+          "code": "9X2T-BGJJ\nND2T-AAAL\n992T-AAAN\n0D2T-BBAR"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-114600"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Level Select",
+          "code": "AAHT-AN3J"
+        },
+        {
+          "name": "Every Hit Refills Your Life",
+          "code": "9X2T-BGPT\nND2T-AAFW\n992T-AAFY\n0D2T-BBF0"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9TTT-BCCY\nNATT-AAC0\n0ATT-BBC2"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time",
+          "code": "FF02B2:0600"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF02B3:0009"
+        },
+        {
+          "name": "Remove Status Bars From The Play Screen",
+          "code": "FF01F5:0000"
+        }
+      ]
+    }
+  ]
+}

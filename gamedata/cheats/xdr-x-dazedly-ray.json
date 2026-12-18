@@ -1,0 +1,58 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Credit",
+          "code": "AJLA-AA5R"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJLA-AA4Y"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AB6A-AR3N"
+        },
+        {
+          "name": "Invulnerability Option Accessible (Options Menu)",
+          "code": "ATVT-AAAT"
+        },
+        {
+          "name": "Programmer's Invulnerability Cheat Enabled",
+          "code": "PYSA-AMF6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Credit",
+          "code": "FFF4D3:0003"
+        },
+        {
+          "name": "Freeze Time Continue. See Note",
+          "code": "FFF593:0009"
+        },
+        {
+          "name": "Fully Powered Gun",
+          "code": "FFDBDF:0004"
+        },
+        {
+          "name": "Ground Missiles",
+          "code": "FFDBE1:0001"
+        },
+        {
+          "name": "Helper Ship",
+          "code": "FFDC0F:0018"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFF495:0063"
+        },
+        {
+          "name": "Invincible (Cannot Collect Items)",
+          "code": "FFDBDD:0023"
+        }
+      ]
+    }
+  ]
+}

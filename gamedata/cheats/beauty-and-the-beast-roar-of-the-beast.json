@@ -1,0 +1,66 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time Energy The Finall",
+          "code": "A40A-LA84"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AAZT-JAHG"
+        },
+        {
+          "name": "Infinite Hp",
+          "code": "BAZT-JA9E"
+        },
+        {
+          "name": "Infinite Jump",
+          "code": "AA5A-JAGC"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AAEA-JAGJ"
+        },
+        {
+          "name": "Infinite Roars",
+          "code": "AAXT-JAHN"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AAZT-JR9A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZ4A-J6YA\nRYNT-L6ZJ\nRZPT-J6X2\nRZNA-J6WT\nRZLA-J61T\nRZ0T-J6W8\nR0RA-J6W0"
+        },
+        {
+          "name": "Press A For Cheat Mode (Press Start screen)",
+          "code": "DANA-JA42"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FF2897:00FF"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF2895:0004"
+        },
+        {
+          "name": "Infinite Roars",
+          "code": "FF28A1:0004"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF16BB:0010"
+        },
+        {
+          "name": "Press A For Level Select (\"Press Start\" Screen)",
+          "code": "FF2923:001A"
+        }
+      ]
+    }
+  ]
+}

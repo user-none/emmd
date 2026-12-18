@@ -1,0 +1,220 @@
+{
+  "title": "Arnold Palmer Tournament Golf",
+  "category": "Games",
+  "developer": "Sega R&D 6",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.7799
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00001203-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1203"
+        },
+        {
+          "region": "eu",
+          "number": "1203"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1989-10"
+        },
+        {
+          "region": "eu",
+          "date": "1991-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "35b995ef",
+          "md5": "c77d184d22c4e6a5a365e99a0721aebb",
+          "sha1": "76ab194beafcf9e9d5bc40a8e70e2a01d7e42a5b",
+          "sha256": "bd9770385accfe5c3f4e670c2557d123694dde86cdeda17ade360b8ac3dfdc0e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Arnold Palmer Tournament Golf (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Tee off in the Arnold Palmer Tournament! With only 16 golfers allowed, it's not easy. The courses are lush but obstacles abound, from water hazards to sand traps to the ever-present rough!\n\nChoose your club carefully. Check the weather vane for the wind, settle your feet and angle your shoulders. Then go for the pin on any one of three quality courses.\n\nStudy the hole. Is it an impossible dog leg? Will you need to hook or slice down the fairway? Whether it's the precision of a par three, or the power of a long drive, you can rely on your caddy for professional advice. And remember, Arnie is keeping score!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "distribution": "channel",
+      "id": "00001203-01",
+      "id_use": "own",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-03-22",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "09b67c70",
+          "md5": "bca822ac1361480ed4474444eafb78d5",
+          "sha1": "9aa39a64741347d11c8556326596e09c1a4193ef",
+          "sha256": "16bc2dc1e6b7b9c0cfe48078a3d21545a3fe7486af22d0496a1302461c5b1b3e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Arnold Palmer Tournament Golf (USA, Europe) (Rev A) (Beta) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004014-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "尾崎直道のスーパーマスターズ"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Ozaki Naomichi no Super Masters"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4014"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-09-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "088ba825",
+          "md5": "da0c9622e14da9c9aa9a45a99fc9e791",
+          "sha1": "662a87d679066aad0638b2ffb01c807d9f376121",
+          "sha256": "3f817d17b3b4cb7c632ab7d3346d97b834c52243ffd8dffe5777c8d17860748e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ozaki Naomichi no Super Masters (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ファン待望！ゴルフゲームの決定版。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The one fans have been waiting for! The definitive golf game."
+        }
+      ]
+    }
+  ]
+}

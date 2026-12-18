@@ -1,0 +1,124 @@
+{
+  "title": "Captain Planet and the Planeteers",
+  "category": "Games",
+  "developer": "NovaLogic",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 31
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 44
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 59
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1031-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1031"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "7672efa5",
+          "md5": "4f95573c08f905466e01cf8e1bc59a73",
+          "sha1": "b048f922db83802a4a78d1e8197a5ec52b73a89f",
+          "sha256": "a56b87942d1aa192ebcb6e11aae0571454ed45c9e156498fbd7531f795198d60",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Captain Planet and the Planeteers (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Fight real ecological threats through 9 levels of deadly pollution. Five eco-heroes summon Earth, Fire, Wind, Water and Heart to defend our planet from destruction! With magic energy they combine forces to summon Captain Planet, the champion crusader for Earth safety!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-95026-00",
+      "id_use": "reused",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "bf2cbd3a",
+          "md5": "0edcef2bc04f338a5c7362f3007be037",
+          "sha1": "750770bb43a2d1310b9011f7588cc91e0476826b",
+          "sha256": "ff6c43f36a0170c8e17d62f40043278439179ae9f5ed6a8ce1b0470f1acf6a35",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Captain Planet and the Planeteers (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

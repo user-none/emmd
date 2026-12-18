@@ -1,0 +1,1424 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Hit Kills Bosses",
+          "code": "FEAT-CEWW"
+        },
+        {
+          "name": "1 hit kills bosses (alternate code).",
+          "code": "KCHT-NA5N"
+        },
+        {
+          "name": "1 ring needed to become Super Knuckles",
+          "code": "AF6A-CADA"
+        },
+        {
+          "name": "1 ring needed to become Super Sonic",
+          "code": "AENT-CAHL"
+        },
+        {
+          "name": "10 rings needed to become Super Knuckles",
+          "code": "BK6A-CADA"
+        },
+        {
+          "name": "10 rings needed to become Super Sonic",
+          "code": "BJNT-CAHL"
+        },
+        {
+          "name": "100 rings needed to become Super Knuckles instead of 50",
+          "code": "NV6A-CADA"
+        },
+        {
+          "name": "100 rings needed to become Super Sonic instead of 50",
+          "code": "NTNT-CAHL"
+        },
+        {
+          "name": "25 rings needed to become Super Knuckles",
+          "code": "DF6A-CADA"
+        },
+        {
+          "name": "25 rings needed to become Super Sonic",
+          "code": "DENT-CAHL"
+        },
+        {
+          "name": "40 rings needed to become Super Knuckles",
+          "code": "FB6A-CADA"
+        },
+        {
+          "name": "40 rings needed to become Super Sonic",
+          "code": "FANT-CAHL"
+        },
+        {
+          "name": "all characters invincible",
+          "code": "AEBA-CA7W"
+        },
+        {
+          "name": "All in one Invincibility (No Flashing)",
+          "code": "RYBA-C6ZY"
+        },
+        {
+          "name": "Anytime Knuckles Lands On A Wall, The Ground Shakes Killing All Enemies On Screen",
+          "code": "BBYT-CA7N"
+        },
+        {
+          "name": "Become Hyper Knuckles without collecting Emeralds first",
+          "code": "AB6A-CACL\nAB6A-CAHR"
+        },
+        {
+          "name": "Become Hyper Sonic without collecting Emeralds first",
+          "code": "AANT-CAGY\nAAPA-CAB8"
+        },
+        {
+          "name": "Become Super Knuckles without collecting Emeralds first",
+          "code": "AB6A-CACW"
+        },
+        {
+          "name": "Become Super Sonic without collecting Emeralds first",
+          "code": "AANT-CAG6"
+        },
+        {
+          "name": "Become Super Tails With 0 Rings",
+          "code": "ABJT-CACJ"
+        },
+        {
+          "name": "Become Super Tails Without Collecting Emeralds First",
+          "code": "ABJT-CACA"
+        },
+        {
+          "name": "Become Super/Hyper Knuckles with 0 rings",
+          "code": "AB6A-CADA"
+        },
+        {
+          "name": "Become Super/Hyper Sonic with 0 rings",
+          "code": "AANT-CAHL"
+        },
+        {
+          "name": "Blue Knuckles (Palette Only)",
+          "code": "HWDT-YZC0"
+        },
+        {
+          "name": "Blue Knuckles In Level Select",
+          "code": "AV8A-AAE6"
+        },
+        {
+          "name": "Blue Spheres Disappear And Count As Rings",
+          "code": "RGSA-A6WY"
+        },
+        {
+          "name": "Bonus round always activated after every checkpoint",
+          "code": "RHJA-E60L"
+        },
+        {
+          "name": "Bonus round is always Glowing Spheres",
+          "code": "A5LA-EA5G"
+        },
+        {
+          "name": "Bonus round is always Slot Machine",
+          "code": "BXLA-EA5G"
+        },
+        {
+          "name": "Can Access 'Sound Test' Menu From Title Screen",
+          "code": "AVFA-AR74"
+        },
+        {
+          "name": "Can Always Stand On Platforms (Read Note)",
+          "code": "R00A-C6ZW"
+        },
+        {
+          "name": "Can Become Hyper Knuckles At Any Time By Doing a Double Jump. See notes.",
+          "code": "C36A-CA4R\nRF6A-C61W"
+        },
+        {
+          "name": "Can Become Hyper Sonic At Any Time By Doing a Double Jump. See notes.",
+          "code": "C2NT-CA82\nREPA-C6WC"
+        },
+        {
+          "name": "Can Become Super Knuckles At Any Time By Doing a Double Jump. See Notes.",
+          "code": "C36A-CA4R"
+        },
+        {
+          "name": "Can Become Super Sonic At Any Time By Doing a Double Jump. See notes.",
+          "code": "C2NT-CA82"
+        },
+        {
+          "name": "Can Become Super Tails At Any Time By Doing a Double Jump. See notes.",
+          "code": "CBJT-CA36"
+        },
+        {
+          "name": "Can Carry Fire Bubble Underwater!",
+          "code": "RGMA-C6VJ"
+        },
+        {
+          "name": "Can Carry Ring Magnet underwater!",
+          "code": "ACMT-CA4T"
+        },
+        {
+          "name": "Can Run At Full Speed In Water",
+          "code": "RYHA-C6W6"
+        },
+        {
+          "name": "Can't drown",
+          "code": "ACCT-CA2R"
+        },
+        {
+          "name": "Cliffs Don't Kill",
+          "code": "RYMA-C61N"
+        },
+        {
+          "name": "Disable Transformation Music",
+          "code": "A2PA-CA6R\nA3JT-CA9Y\nA36T-CA30\nA5PA-CA30\nA5PT-CA3E\nRFPT-T6YC"
+        },
+        {
+          "name": "Disable Various Stuff",
+          "code": "AC5A-CAHN"
+        },
+        {
+          "name": "Don't lose rings when hit",
+          "code": "AWXT-CA4C"
+        },
+        {
+          "name": "Don't lose rings when hit (my alternate version)",
+          "code": "ALXT-CA36"
+        },
+        {
+          "name": "Don't Lose Rings When Hit, No Ring Scatter Either",
+          "code": "R0XA-C606"
+        },
+        {
+          "name": "Don't use up rings to maintain the transformation of any Super/Hyper character",
+          "code": "AAPT-CAB8"
+        },
+        {
+          "name": "Double Jump For Invincible (Sonic Only)",
+          "code": "AX9A-A59C"
+        },
+        {
+          "name": "Double jump to make Sonic do a Super Glide and kill all enemies on screen. See notes.",
+          "code": "RENT-C6T8\nAANT-CA3A"
+        },
+        {
+          "name": "Each Ring Is Worth 3",
+          "code": "SCWT-DNZR"
+        },
+        {
+          "name": "Each Ring Is Worth 8",
+          "code": "SCWT-DAZR"
+        },
+        {
+          "name": "Enable Debugger",
+          "code": "RFTT-A6XW"
+        },
+        {
+          "name": "Enable Level Select",
+          "code": "RFLA-A6W4"
+        },
+        {
+          "name": "Enables level select. See notes.",
+          "code": "AVFA-AA7J"
+        },
+        {
+          "name": "Enter Debug Mode By Pressing Down",
+          "code": "ZAPT-CRH0"
+        },
+        {
+          "name": "Extremely Fast Game",
+          "code": "WAPT-D2B0"
+        },
+        {
+          "name": "Get One Emerald To Get Them All",
+          "code": "CLRA-BA0Y"
+        },
+        {
+          "name": "Get Rings From Anywhere",
+          "code": "F5ZA-AA60"
+        },
+        {
+          "name": "Green Trap Thing On Mushroom Hill Has No Effect/Pull",
+          "code": "R10A-G6YL"
+        },
+        {
+          "name": "High jump for Knuckles",
+          "code": "PV5T-CRCR"
+        },
+        {
+          "name": "High jump for Sonic",
+          "code": "4ANA-CRA0"
+        },
+        {
+          "name": "Hit an enemy for a 1-up",
+          "code": "RHRA-A61J"
+        },
+        {
+          "name": "Hit Music Modifier (Sonic only)",
+          "code": "AGXT-CA34"
+        },
+        {
+          "name": "Inf Invincibility Time",
+          "code": "HVXA-CA5L"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJWA-CA4J"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "K2WA-CA4J"
+        },
+        {
+          "name": "Infinite time",
+          "code": "HXRT-AA6A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "NTBT-CB50"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYBA-C6YY\nR1NT-T6XL\nR1NT-T6TG"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYBA-C6YY\nRYBA-C61A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ZTBA-CR6T\nAVBA-EA7N\nKJBT-CR5L"
+        },
+        {
+          "name": "Invincible against dynamic objects (bullets, enemies, for example), except Knuckles.",
+          "code": "REBA-C6V6"
+        },
+        {
+          "name": "Invincible against Knuckles",
+          "code": "ABTA-NA7Y"
+        },
+        {
+          "name": "Invincible against static objects (spikes, for example)",
+          "code": "RZBA-E6YA"
+        },
+        {
+          "name": "Invisible Treadmill(Run/Walk in place)",
+          "code": "R0ZT-C6Y2"
+        },
+        {
+          "name": "Jump In Midair - Knuckles",
+          "code": "CV5T-CA9R\nHV6A-DEJE\nAB6A-DZ2G\nAP6A-DP2L\nAV6A-CR2T\nC36A-CA20\nRZ6A-C6XN"
+        },
+        {
+          "name": "Jump In Midair - Sonic",
+          "code": "CTNA-CA8A\nHTNA-DER0\nAANA-DZ82\nANNA-DP86\nATNA-CR9C\nC2NA-CA9J"
+        },
+        {
+          "name": "Jump In Midair - Tails",
+          "code": "BVJA-CA88\nABJA-DZ9R\nRFJA-C61Y\nPPJA-DP92\nAVJA-CR98\nC3JT-CA2E\nRZJT-C6W6"
+        },
+        {
+          "name": "Keep Rings Between Levels",
+          "code": "AKVT-AA76"
+        },
+        {
+          "name": "Keep rings between levels",
+          "code": "AKVT-AA76\nAMNA-EA24"
+        },
+        {
+          "name": "Keep shields [fire, water, lightning] when hit",
+          "code": "96BA-CAG6\n98MA-CAF0"
+        },
+        {
+          "name": "Knuckles accelerates much faster.",
+          "code": "KKWA-CAHW"
+        },
+        {
+          "name": "Knuckles Can Be Easily Control When Jumping",
+          "code": "AK5A-DA6C"
+        },
+        {
+          "name": "Knuckles can fight Knuckles",
+          "code": "BCTT-LA3Y\nBA8T-NA24"
+        },
+        {
+          "name": "Knuckles Can Fly",
+          "code": "AB2A-CJEJ"
+        },
+        {
+          "name": "Knuckles Can Fly (Alternate 2).",
+          "code": "AB2A-CTEJ"
+        },
+        {
+          "name": "Knuckles can fly.",
+          "code": "JB2A-CCEJ"
+        },
+        {
+          "name": "Knuckles Can't Break Walls",
+          "code": "AJNA-FAML"
+        },
+        {
+          "name": "Knuckles Can't Glide When Flying",
+          "code": "AP6A-DAXT"
+        },
+        {
+          "name": "Knuckles Don't Go Anywhere When Spin Dashing",
+          "code": "AP2A-DAR2"
+        },
+        {
+          "name": "Knuckles Fly Upwards",
+          "code": "AP2A-DAEE"
+        },
+        {
+          "name": "Knuckles Is Invincible",
+          "code": "AEBA-DAGE"
+        },
+        {
+          "name": "Knuckles is invincible at the Hidden Palace Zone",
+          "code": "ABTT-NAL0"
+        },
+        {
+          "name": "Knuckles Is Untouchable To Enemies",
+          "code": "AEBA-DAJW"
+        },
+        {
+          "name": "Knuckles jumps as high as Sonic [slightly higher than usual]",
+          "code": "TB5T-CNCR"
+        },
+        {
+          "name": "Knuckles Runs Differently #1",
+          "code": "AB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #10",
+          "code": "KB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #11",
+          "code": "LB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #12",
+          "code": "MB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #13",
+          "code": "NB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #14",
+          "code": "PB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #15",
+          "code": "RB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #16",
+          "code": "SB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #17",
+          "code": "TB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #2",
+          "code": "BB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #3",
+          "code": "CB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #4",
+          "code": "DB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #5",
+          "code": "EB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #6",
+          "code": "FB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #7",
+          "code": "GB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #8",
+          "code": "HB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Differently #9",
+          "code": "JB9A-DA3J"
+        },
+        {
+          "name": "Knuckles Runs Hyper",
+          "code": "AZ9A-DADT"
+        },
+        {
+          "name": "Knuckles Spin Fast When Jumping",
+          "code": "AZ9A-DARG"
+        },
+        {
+          "name": "Knuckles Travels With Tails!",
+          "code": "ABZT-AA5Y\nPKZT-B950"
+        },
+        {
+          "name": "Lava Reef Act 2 with Act 1 palette",
+          "code": "SWEA-ZPA0"
+        },
+        {
+          "name": "Less gravity. Makes Sonic or Knuckles do high moon jumps with slow descent",
+          "code": "C4ZT-CACE"
+        },
+        {
+          "name": "Level Select",
+          "code": "AJNA-AA32"
+        },
+        {
+          "name": "Make Rings And All Red Spheres Turn Into Rings",
+          "code": "RCST-ACAJ"
+        },
+        {
+          "name": "Marble Garden Act 1 with Flying Battery Palette",
+          "code": "XWDT-ZBE8"
+        },
+        {
+          "name": "Marble Garden Act 2 with Flying Battery Palette",
+          "code": "XWDT-ZBFG"
+        },
+        {
+          "name": "Mega jump for Knuckles",
+          "code": "AB5T-C2CR"
+        },
+        {
+          "name": "Mega jump for Sonic",
+          "code": "AANA-C4A0"
+        },
+        {
+          "name": "Much less gravity. Makes Sonic or Knuckles do super high moon jumps with slow descent",
+          "code": "BLZT-CACE"
+        },
+        {
+          "name": "Mushroom Platforms Don't Give Way",
+          "code": "R0ZT-C6XC"
+        },
+        {
+          "name": "Music 1",
+          "code": "ATRA-CAAA"
+        },
+        {
+          "name": "Music 10",
+          "code": "EARA-CAAA"
+        },
+        {
+          "name": "Music 11",
+          "code": "FARA-CAAA"
+        },
+        {
+          "name": "Music 12",
+          "code": "GARA-CAAA"
+        },
+        {
+          "name": "Music 13",
+          "code": "AERA-CAAA"
+        },
+        {
+          "name": "Music 14",
+          "code": "BERA-CAAA"
+        },
+        {
+          "name": "Music 15",
+          "code": "CERA-CAAA"
+        },
+        {
+          "name": "Music 16",
+          "code": "DERA-CAAA"
+        },
+        {
+          "name": "Music 17",
+          "code": "EERA-CAAA"
+        },
+        {
+          "name": "Music 18",
+          "code": "FERA-CAAA"
+        },
+        {
+          "name": "Music 19",
+          "code": "GERA-CAAA"
+        },
+        {
+          "name": "Music 2",
+          "code": "BTRA-CAAA"
+        },
+        {
+          "name": "Music 20",
+          "code": "AJRA-CAAA"
+        },
+        {
+          "name": "Music 21",
+          "code": "BJRA-CAAA"
+        },
+        {
+          "name": "Music 22",
+          "code": "CJRA-CAAA"
+        },
+        {
+          "name": "Music 23",
+          "code": "DJRA-CAAA"
+        },
+        {
+          "name": "Music 24",
+          "code": "EJRA-CAAA"
+        },
+        {
+          "name": "Music 25",
+          "code": "GJRA-CAAA"
+        },
+        {
+          "name": "Music 26",
+          "code": "ANRA-CAAA"
+        },
+        {
+          "name": "Music 27",
+          "code": "BNRA-CAAA"
+        },
+        {
+          "name": "Music 28",
+          "code": "CNRA-CAAA"
+        },
+        {
+          "name": "Music 29",
+          "code": "DNRA-CAAA"
+        },
+        {
+          "name": "Music 3",
+          "code": "CTRA-CAAA"
+        },
+        {
+          "name": "Music 30",
+          "code": "ENRA-CAAA"
+        },
+        {
+          "name": "Music 31",
+          "code": "AYRA-CAAA"
+        },
+        {
+          "name": "Music 32",
+          "code": "BYRA-CAAA"
+        },
+        {
+          "name": "Music 33",
+          "code": "CYRA-CAAA"
+        },
+        {
+          "name": "Music 34",
+          "code": "DYRA-CAAA"
+        },
+        {
+          "name": "Music 35",
+          "code": "EYRA-CAAA"
+        },
+        {
+          "name": "Music 36",
+          "code": "FYRA-CAAA"
+        },
+        {
+          "name": "Music 37",
+          "code": "A2RA-CAAA"
+        },
+        {
+          "name": "Music 38",
+          "code": "B2RA-CAAA"
+        },
+        {
+          "name": "Music 39",
+          "code": "C2RA-CAAA"
+        },
+        {
+          "name": "Music 4",
+          "code": "DTRA-CAAA"
+        },
+        {
+          "name": "Music 40",
+          "code": "D2RA-CAAA"
+        },
+        {
+          "name": "Music 41",
+          "code": "E2RA-CAAA"
+        },
+        {
+          "name": "Music 42",
+          "code": "F2RA-CAAA"
+        },
+        {
+          "name": "Music 43",
+          "code": "A6RA-CAAA"
+        },
+        {
+          "name": "Music 44",
+          "code": "B6RA-CAAA"
+        },
+        {
+          "name": "Music 45",
+          "code": "C6RA-CAAA"
+        },
+        {
+          "name": "Music 46",
+          "code": "D6RA-CAAA"
+        },
+        {
+          "name": "Music 47",
+          "code": "E6RA-CAAA"
+        },
+        {
+          "name": "Music 48",
+          "code": "F6RA-CAAA"
+        },
+        {
+          "name": "Music 5",
+          "code": "ETRA-CAAA"
+        },
+        {
+          "name": "Music 6",
+          "code": "FTRA-CAAA"
+        },
+        {
+          "name": "Music 7",
+          "code": "BARA-CAAA"
+        },
+        {
+          "name": "Music 8",
+          "code": "CARA-CAAA"
+        },
+        {
+          "name": "Music 9",
+          "code": "DARA-CAAA"
+        },
+        {
+          "name": "Music Still Plays When You Pause The Game",
+          "code": "AALA-AAA8"
+        },
+        {
+          "name": "Never Drown",
+          "code": "ACCT-CA6W"
+        },
+        {
+          "name": "No Game Over After Lives Counter Hit Zero",
+          "code": "RYWA-C6WN"
+        },
+        {
+          "name": "No rings are subtracted when you are Super/Hyper Sonic or Knuckles.",
+          "code": "RYPT-C6X0"
+        },
+        {
+          "name": "no rings come out when hit",
+          "code": "AEBA-CA0L"
+        },
+        {
+          "name": "No Spin When JumpIng",
+          "code": "AANA-DYYY"
+        },
+        {
+          "name": "Only 1 blue sphere needed to get a chaos emerald",
+          "code": "RGSA-A6YY"
+        },
+        {
+          "name": "Only 1 chaos emerald needed to become Super Knuckles",
+          "code": "AF6A-CACW"
+        },
+        {
+          "name": "Only 1 chaos emerald needed to become Super Sonic",
+          "code": "AENT-CAG6"
+        },
+        {
+          "name": "Only 2 chaos emeralds needed to become Super Knuckles",
+          "code": "AK6A-CACW"
+        },
+        {
+          "name": "Only 2 chaos emeralds needed to become Super Sonic",
+          "code": "AJNT-CAG6"
+        },
+        {
+          "name": "Only 3 chaos emeralds needed to become Super Knuckles",
+          "code": "AP6A-CACW"
+        },
+        {
+          "name": "Only 3 chaos emeralds needed to become Super Sonic",
+          "code": "ANNT-CAG6"
+        },
+        {
+          "name": "Only 4 chaos emeralds needed to become Super Knuckles",
+          "code": "AV6A-CACW"
+        },
+        {
+          "name": "Only 4 chaos emeralds needed to become Super Sonic",
+          "code": "ATNT-CAG6"
+        },
+        {
+          "name": "Only 5 chaos emeralds needed to become Super Knuckles",
+          "code": "AZ6A-CACW"
+        },
+        {
+          "name": "Only 5 chaos emeralds needed to become Super Sonic",
+          "code": "AYNT-CAG6"
+        },
+        {
+          "name": "Only 6 chaos emeralds needed to become Super Knuckles",
+          "code": "A36A-CACW"
+        },
+        {
+          "name": "Only 6 chaos emeralds needed to become Super Sonic",
+          "code": "A2NT-CAG6"
+        },
+        {
+          "name": "Only One Blue Sphere Needed To Win Emerald",
+          "code": "9WSA-BCET"
+        },
+        {
+          "name": "Orbital jump for Knuckles",
+          "code": "AB5T-DTCR"
+        },
+        {
+          "name": "Orbital jump for Sonic",
+          "code": "AANA-DYA0"
+        },
+        {
+          "name": "Pause the game and press A for Level Select menu. See notes.",
+          "code": "RELA-A6V8\nFALA-AACL"
+        },
+        {
+          "name": "Pause the game and press A to play Special Stages. See notes.",
+          "code": "RELA-A6V8\nGTLA-AACL"
+        },
+        {
+          "name": "Pause the game and press B or C to give Sonic or Knuckles much faster acceleration. See notes.",
+          "code": "RELA-A6V8\nKJLA-AAF8\nNJLA-BS8A"
+        },
+        {
+          "name": "Pause the game to enable debugger (alternate version). See notes.",
+          "code": "BALA-B72N"
+        },
+        {
+          "name": "Play as Ashura",
+          "code": "WT6A-A3AG"
+        },
+        {
+          "name": "Play as emerald",
+          "code": "0T6A-ACAG"
+        },
+        {
+          "name": "Play as Nova",
+          "code": "Y26A-ACAG"
+        },
+        {
+          "name": "Play As Prism",
+          "code": "A26A-AAA4"
+        },
+        {
+          "name": "Play as Riku",
+          "code": "0T6A-AKAG"
+        },
+        {
+          "name": "Play as Rose",
+          "code": "DT6A-A3AG"
+        },
+        {
+          "name": "Play As Shadow",
+          "code": "Y26A-AAAG"
+        },
+        {
+          "name": "Play as Tamora",
+          "code": "BT6A-A2AG"
+        },
+        {
+          "name": "Play As Wild",
+          "code": "A26A-AA8C"
+        },
+        {
+          "name": "Press Start In-game to exit gameplay.",
+          "code": "AJLA-AA38"
+        },
+        {
+          "name": "Press the jump button twice to become invincible. See notes.",
+          "code": "AX9A-AA9A"
+        },
+        {
+          "name": "Puffer Thing (Lava Reef) or Mecha Fish ((HydroCity) Can't Steal Rings",
+          "code": "RGBA-T6T4"
+        },
+        {
+          "name": "Push Any Jump Button To Make Knuckles Float",
+          "code": "AB6A-DAJC"
+        },
+        {
+          "name": "Random Spring Jumping",
+          "code": "BA4A-EA7L"
+        },
+        {
+          "name": "Red Sonic (Palette Only)",
+          "code": "9WDT-YZCG"
+        },
+        {
+          "name": "Red spheres give you rings",
+          "code": "ACMT-AA5L"
+        },
+        {
+          "name": "Red Spheres Have No Effect",
+          "code": "A4MT-AA5J"
+        },
+        {
+          "name": "Remove Breakable Walls",
+          "code": "R18T-C6T8"
+        },
+        {
+          "name": "Restart Level (Turn Off To Disable)",
+          "code": "RZWT-A6WR"
+        },
+        {
+          "name": "Rings aren't used up as Super [or Super-Duper] Sonic/Knuckles",
+          "code": "NTPT-CA50"
+        },
+        {
+          "name": "Rings Leave Sparkles In The Special Stages",
+          "code": "RGSA-A6AN"
+        },
+        {
+          "name": "Rings Stay In Special Stage",
+          "code": "RCSA-ACA6"
+        },
+        {
+          "name": "Rings worth 10 in special stage",
+          "code": "BLNA-AACR"
+        },
+        {
+          "name": "Rings Worth 109",
+          "code": "SCWT-D9ZR"
+        },
+        {
+          "name": "Rings Worth 12",
+          "code": "SCWT-D5ZR"
+        },
+        {
+          "name": "Rings Worth 16",
+          "code": "SCWT-DXZR"
+        },
+        {
+          "name": "Rings worth 2 in special stage",
+          "code": "ALNA-AACR"
+        },
+        {
+          "name": "Rings Worth 22",
+          "code": "SCWT-D1ZR"
+        },
+        {
+          "name": "Rings worth 3 in special stage",
+          "code": "ARNA-AACR"
+        },
+        {
+          "name": "Rings worth 4 in special stage",
+          "code": "AWNA-AACR"
+        },
+        {
+          "name": "Rings worth 5 in special stage",
+          "code": "A0NA-AACR"
+        },
+        {
+          "name": "Rings Worth 51",
+          "code": "SCWT-DDZR"
+        },
+        {
+          "name": "Sandopolis Act 1 with Ice Cap Zone Palette",
+          "code": "MWDT-ZDH8"
+        },
+        {
+          "name": "Sandopolis Act 2 with Ice Cap Zone Palette",
+          "code": "MWEA-ZDAG"
+        },
+        {
+          "name": "Slide/Roll Over Certain Objects",
+          "code": "BDTT-CA6G"
+        },
+        {
+          "name": "Some Rings Fall Through The Ground When Hit",
+          "code": "R00A-C6V0"
+        },
+        {
+          "name": "Sonic Accelerates Much Faster.",
+          "code": "KJFT-CACC"
+        },
+        {
+          "name": "Sonic can always double jump [can't use water shield or become Super Sonic]",
+          "code": "RENT-C6YA"
+        },
+        {
+          "name": "Sonic Can Always Double Jump. See notes.",
+          "code": "N2NT-CA24"
+        },
+        {
+          "name": "Sonic can always use Fireball Spin Dash [can't double jump, bounce, or become Super Sonic]",
+          "code": "RENT-C6V6"
+        },
+        {
+          "name": "Sonic can do his electric bounce",
+          "code": "AENT-CAM4"
+        },
+        {
+          "name": "Sonic Can Glide a Longer Distance (Press jump button twice)",
+          "code": "9ENT-C6TY\nAENT-CAA0\nJJNT-DT22\nBLZT-CACE"
+        },
+        {
+          "name": "Sonic Can Glide a Short Distance (Press jump button twice)",
+          "code": "9ENT-C6TY\nAENT-CAA0\nJJNT-DT22"
+        },
+        {
+          "name": "sonic crazy animation",
+          "code": "AJXA-CAAC"
+        },
+        {
+          "name": "sonic doesn't flip or roll",
+          "code": "AJXA-CAAY"
+        },
+        {
+          "name": "Sonic flashing and your rings decrease",
+          "code": "AAPT-CAVY"
+        },
+        {
+          "name": "Sonic Has Less Gravity When Hit",
+          "code": "KJVA-DXSE"
+        },
+        {
+          "name": "Sonic jumps as high as Knuckles [slightly lower than usual]",
+          "code": "AANA-CNA0"
+        },
+        {
+          "name": "Sonic Jumps Higher On His Second Jump When Using the Double Jump",
+          "code": "AANT-DS6T"
+        },
+        {
+          "name": "Sonic Jumps Much Higher On His Second Jump When Using the Double Jump",
+          "code": "TANT-DK6T"
+        },
+        {
+          "name": "Sonic Never Gets Dashing",
+          "code": "AAXT-CBA4"
+        },
+        {
+          "name": "sonic run backwards on the left side",
+          "code": "AJXA-CARL"
+        },
+        {
+          "name": "sonic run upside down backwards",
+          "code": "AJXA-CARY"
+        },
+        {
+          "name": "Sonic Spins When Standing",
+          "code": "92ZT-C9KA"
+        },
+        {
+          "name": "sonic standing and ducking animation is different",
+          "code": "AJXA-CAAG"
+        },
+        {
+          "name": "Sonic Uses Hyper Sonic's Flash Attack By Pressing A, B Or C Twice",
+          "code": "RENT-CNA6"
+        },
+        {
+          "name": "Sonic, Knuckles And Tails Are Completely Black",
+          "code": "XA7T-AAY8"
+        },
+        {
+          "name": "Speed Posts Can't Be Grabbed",
+          "code": "R13A-G6Z8"
+        },
+        {
+          "name": "Spindash Music Modifier (Sonic only)",
+          "code": "ATRA-CAAA\nBTRA-CAAA\nCTRA-CAAA\nDTRA-CAAA\nETRA-CAAA\nFTRA-CAAA\nBARA-CAAA\nCARA-CAAA\nDARA-CAAA\nEARA-CAAA\nFARA-CAAA\nGARA-CAAA\nAERA-CAAA\nBERA-CAAA\nCERA-CAAA\nDERA-CAAA\nEERA-CAAA\nFERA-CAAA\nGERA-CAAA\nAJRA-CAAA\nBJRA-CAAA\nCJRA-CAAA\nDJRA-CAAA\nEJRA-CAAA\nGJRA-CAAA\nANRA-CAAA\nBNRA-CAAA\nCNRA-CAAA\nDNRA-CAAA\nENRA-CAAA\nAYRA-CAAA\nBYRA-CAAA\nCYRA-CAAA\nDYRA-CAAA\nEYRA-CAAA\nFYRA-CAAA\nA2RA-CAAA\nB2RA-CAAA\nC2RA-CAAA\nD2RA-CAAA\nE2RA-CAAA\nF2RA-CAAA\nA6RA-CAAA\nB6RA-CAAA\nC6RA-CAAA\nD6RA-CAAA\nE6RA-CAAA\nF6RA-CAAA"
+        },
+        {
+          "name": "Start with 1 life instead of 3",
+          "code": "AFKT-AAG0"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "AKKT-AAG0"
+        },
+        {
+          "name": "Start with 25 lives",
+          "code": "DFKT-AAG0"
+        },
+        {
+          "name": "Start with 4 lives",
+          "code": "AVKT-AAG0"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "AZKT-AAG0"
+        },
+        {
+          "name": "Start with 50 lives",
+          "code": "GKKT-AAG0"
+        },
+        {
+          "name": "Start with 7 lives",
+          "code": "A7KT-AAG0"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BFKT-AAG0"
+        },
+        {
+          "name": "Start with 99 lives",
+          "code": "NPKT-AAG0"
+        },
+        {
+          "name": "Super jump for Knuckles",
+          "code": "AB5T-CWCR"
+        },
+        {
+          "name": "Super jump for Sonic",
+          "code": "2ANA-CWA0"
+        },
+        {
+          "name": "Tails accelerates much faster.",
+          "code": "KJ5T-CAAW"
+        },
+        {
+          "name": "Tails Through Level Select",
+          "code": "AK8A-AAE6"
+        },
+        {
+          "name": "The Clock Runs Fast But When It Reaches 10 Minutes It Returns To 9 Minutes",
+          "code": "HXRT-AC6A"
+        },
+        {
+          "name": "Timer Runs At Double Speed (2x Faster Than Normal)",
+          "code": "D5RT-AAD8"
+        },
+        {
+          "name": "Timer Runs At Half Speed (2x Slower Than Normal)",
+          "code": "SDRT-AAD8"
+        },
+        {
+          "name": "Timer Runs At One Quarter Speed (4x Slower Than Normal)",
+          "code": "8DRT-AAD8"
+        },
+        {
+          "name": "Touch an enemy, and you will destroy it (except Knuckles)",
+          "code": "PJAA-CA8C"
+        },
+        {
+          "name": "Touch Knuckles, and you will damage him.",
+          "code": "ABTT-NA3G"
+        },
+        {
+          "name": "Walk Through Solid Objects",
+          "code": "R1TA-C6VJ"
+        },
+        {
+          "name": "Walk Through Walls Horizontal (Straight Floor/Grounds Only)",
+          "code": "RYKT-C6WL"
+        },
+        {
+          "name": "When Hit Your Rings Fall From The Sky!",
+          "code": "AWXT-CADA"
+        },
+        {
+          "name": "Whenever You're Hit, Your Ring Count Goes To 99",
+          "code": "NRXT-CACE"
+        },
+        {
+          "name": "Yellow Flying Things On Mushroom Hill Are Frozen",
+          "code": "R1TA-T61T"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Zone Select - Death Egg Act 1",
+          "code": "FFFE10:0B00\nFFEE4E:0B00"
+        },
+        {
+          "name": "Zone Select - Death Egg Act 2",
+          "code": "FFFE10:0B01\nFFEE4E:0B01"
+        },
+        {
+          "name": "Zone Select - Flying Battery Act 1",
+          "code": "FFFE10:0400\nFFEE4E:0400"
+        },
+        {
+          "name": "Zone Select - Flying Battery Act 2",
+          "code": "FFFE10:0401\nFFEE4E:0401"
+        },
+        {
+          "name": "Zone Select - Hidden Palace",
+          "code": "FFFE10:1601\nFFEE4E:1601"
+        },
+        {
+          "name": "Zone Select - Lava Reef Act 1",
+          "code": "FFFE10:0900\nFFEE4E:0900"
+        },
+        {
+          "name": "Zone Select - Lava Reef Act 2",
+          "code": "FFFE10:0901\nFFEE4E:0901"
+        },
+        {
+          "name": "Zone Select - Mushroom Hill Act 1",
+          "code": "FFFE10:0700\nFFEE4E:0700"
+        },
+        {
+          "name": "Zone Select - Mushroom Hill Act 2",
+          "code": "FFFE10:0701\nFFEE4E:0701"
+        },
+        {
+          "name": "Zone Select - Sandopolis Act 1",
+          "code": "FFFE10:0800\nFFEE4E:0800"
+        },
+        {
+          "name": "Zone Select - Sandopolis Act 2",
+          "code": "FFFE10:0801\nFFEE4E:0801"
+        },
+        {
+          "name": "Zone Select - Sky Sanctuary",
+          "code": "FFFE10:0A00\nFFEE4E:0A00"
+        },
+        {
+          "name": "Zone Select - The Doomsday",
+          "code": "FFFE10:0C00\nFFEE4E:0C00"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "c7249cdf",
+        "198de33e"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Become Super Knuckles With 0 Emeralds",
+          "code": "ABWX-CAC8"
+        },
+        {
+          "name": "Become Super Knuckles With 0 Rings",
+          "code": "ABWX-CADG"
+        },
+        {
+          "name": "Don't Use Up Rings To Maintain Transformation of Super Knuckles",
+          "code": "ABXD-CACA"
+        },
+        {
+          "name": "Enable Debugger",
+          "code": "RE7D-A60W"
+        },
+        {
+          "name": "High jump for Knuckles",
+          "code": "PVWD-CRDC"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "JV1D-CA6W"
+        },
+        {
+          "name": "Infinite time",
+          "code": "HWLX-GA2Y"
+        },
+        {
+          "name": "Knuckles doesn't lose rings when hit",
+          "code": "AX6D-AA3W"
+        },
+        {
+          "name": "Knuckles starts with 1 life instead of 3",
+          "code": "AE5X-AAFY"
+        },
+        {
+          "name": "Knuckles starts with 25 lives",
+          "code": "DE5X-AAFY"
+        },
+        {
+          "name": "Knuckles starts with 5 lives",
+          "code": "AY5X-AAFY"
+        },
+        {
+          "name": "Knuckles starts with 50 lives",
+          "code": "GJ5X-AAFY"
+        },
+        {
+          "name": "Knuckles starts with 7 lives",
+          "code": "A65X-AAFY"
+        },
+        {
+          "name": "Knuckles starts with 75 lives",
+          "code": "KN5X-AAFY"
+        },
+        {
+          "name": "Knuckles starts with 9 lives",
+          "code": "BE5X-AAFY"
+        },
+        {
+          "name": "Knuckles starts with 99 lives",
+          "code": "NN5X-AAFY"
+        },
+        {
+          "name": "Level Select",
+          "code": "RE6D-A6TN"
+        },
+        {
+          "name": "Mega jump for Knuckles",
+          "code": "ABWD-C2DC"
+        },
+        {
+          "name": "Orbital jump for Knuckles",
+          "code": "ABWD-DTDC"
+        },
+        {
+          "name": "Rings worth 2",
+          "code": "SD5X-BJT2"
+        },
+        {
+          "name": "Rings worth 3",
+          "code": "SD5X-BNT2"
+        },
+        {
+          "name": "Rings worth 4",
+          "code": "SD5X-BTT2"
+        },
+        {
+          "name": "Rings worth 5",
+          "code": "SD5X-BYT2"
+        },
+        {
+          "name": "Rings worth 6",
+          "code": "SD5X-B2T2"
+        },
+        {
+          "name": "Rings worth 7",
+          "code": "SD5X-B6T2"
+        },
+        {
+          "name": "Rings worth 8",
+          "code": "SD5X-BAT2"
+        },
+        {
+          "name": "Super jump for Knuckles",
+          "code": "ABWD-CWDC"
+        },
+        {
+          "name": "The Regular Level Music Plays When Super Knuckles, Instead of The Super Theme",
+          "code": "ADFW-8AF6"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "0658f691",
+        "87f40b6a",
+        "198de33e"
+      ],
+      "action_replay": [
+        {
+          "name": "Disable Water",
+          "code": "FFF730:0000"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFFE12:0009"
+        },
+        {
+          "name": "Infinite Rings",
+          "code": "FFFE20:00C8"
+        },
+        {
+          "name": "Infinite Shield Slice/Hyper Sonic Dash",
+          "code": "FFB02F:0000"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFFE24:0005"
+        },
+        {
+          "name": "Invincible (Only Tested On Sonic & Knuckles With Sonic 2)",
+          "code": "FFB02A:0002"
+        },
+        {
+          "name": "Knuckles Level Layout",
+          "code": "FFB038:0002"
+        },
+        {
+          "name": "Play As Knuckles",
+          "code": "FFFF0B:0003"
+        },
+        {
+          "name": "Play As Sonic",
+          "code": "FFFF0B:0001"
+        },
+        {
+          "name": "Play As Tails",
+          "code": "FFFF0B:0002"
+        },
+        {
+          "name": "Sonic Level Layout",
+          "code": "FFB038:0000"
+        },
+        {
+          "name": "Switch F/X On For Levitate Jump For Sonic Or Knuckles",
+          "code": "FFB01A:00FE"
+        },
+        {
+          "name": "Tails Level Layout",
+          "code": "FFB038:0001"
+        },
+        {
+          "name": "Ultimate Invincibility! (On An Actual System)",
+          "code": "FFB02B:0066"
+        },
+        {
+          "name": "Walk/Run Thru Walls",
+          "code": "FFB047:00FF"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Have All Emeralds",
+          "code": "FFFFB1:0007"
+        },
+        {
+          "name": "P2 Tails Can't Spin",
+          "code": "FFB087:0000"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "0658f691"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continues",
+          "code": "FFFE18:0009"
+        },
+        {
+          "name": "Only Need 1 Blue Sphere For Chaos Emerald",
+          "code": "FFE438:0001"
+        },
+        {
+          "name": "Only Need 1 Blue Sphere For Chaos Emerald (On An Actual System)",
+          "code": "FFE439:0001"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "0658f691",
+        "87f40b6a"
+      ],
+      "action_replay": [
+        {
+          "name": "Stage Select (Press A + Start)",
+          "code": "FFFFE0:0001"
+        }
+      ]
+    }
+  ]
+}

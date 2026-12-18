@@ -1,0 +1,269 @@
+{
+  "title": "Jordan vs Bird",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 40
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 33
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.8666
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50346-0",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "705101"
+        },
+        {
+          "region": "eu",
+          "number": "E051SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-04"
+        },
+        {
+          "region": "eu",
+          "date": "1992-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "22d77e6d",
+          "md5": "ccd6d37edf46f4cbcd13f5677fa8e7a0",
+          "sha1": "977430962510867b16c113cff1436cb75c0485ac",
+          "sha256": "cd17416e033e027540e31448a061d181505f0630af221518d895041e4e993be1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jordan vs Bird (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Can Jordan Shoot Down Bird?\n\n- 3 all-star events\n- 10 different Jordan slam dunks\n- \"Bird's-Eye\" view for 3-Point Shootout\n- Real Jordan and Bird signature moves\n- Realistic rebounding and ball flight\n- Real life playing stats\n- Instant replay, dynamic crowd, digitized sound\n- Co-designed by Jordan and Bird\n- Multiple players\n\nSuper One-on-One\nIntense action. Larry's dead-eye outside game against Michael's explosiveness.\n\nJordan's Slam Dunk Contest\nFly high, score higher. Five judges rule the court when Michael takes off.\n\nBird's 3-Point Shootout\nGobble up those 3-pointers like Bird and you'll be the ultimate money ball player."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev 1",
+      "id": "T-50346-1",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "705101"
+        },
+        {
+          "region": "eu",
+          "number": "E051SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4d3ddd7c",
+          "md5": "0b37c95079a0c8e64230df35eb3888c2",
+          "sha1": "4c3c6696157a3629f10aa60626f504cd64c36a58",
+          "sha256": "5b78225f82bd372dc44b76e7e143048eb50d9d4000accc8d189a4847766265c8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jordan vs Bird (USA, Europe) (Rev 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106223-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ジョーダンVSバード ONE ON ONE"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Jordan vs Bird: One on One"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20022"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-09-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "8837e896",
+          "md5": "bb9bcdfb8f8665b69b60200108261d37",
+          "sha1": "769d7ed746ccbec0bcbe271f81767ffcccd36cea",
+          "sha256": "6aaac89bfdbe689fe01d5bd3efafcb45e20f3a8e6ca03daf5de372886c05f288",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jordan vs Bird - One on One (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "バスケ界伝説のスーパースター、マイケル・ジョーダンとラリー・バードをフューチャーしたONE on ONEゲームの決定版\n\nコートの魔術師、エアー・ジョーダンと天才シューター、バードがキミに代わって、あるいはキミのライバルとしてプレーを繰りひろげます。\n\n実際のデータに基づいて作成されているから、よりエキサイティングに。\n\nONE on ONE、スラムダンク・コンテスト、3ポイント・シュートコンテストと3種類の異なる競技が楽しめます。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The definitive one on one game, featuring the legendary superstars of the basketball world, Michael Jordan and Larry Bird\n\nThe magician of the court, Air Jordan, and the genius shooter, Bird, play in your place, or as your rivals.\n\nBecause it is built on real data, it's all the more exciting.\n\nYou can enjoy 3 different events: One on One, the Slam Dunk Contest and the 3-Point Shootout."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enables \"TESTING123\" Password",
+          "code": "CYLT-B4FN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Anchor & Coin Salvage",
+          "code": "FF0744:0403"
+        },
+        {
+          "name": "Boot & Bottle Salvage",
+          "code": "FF074A:0A09"
+        },
+        {
+          "name": "Fire Extinguisher & Chalice Salvage",
+          "code": "FF0746:0605"
+        },
+        {
+          "name": "Rock & Rope Salvage",
+          "code": "FF0742:0201"
+        },
+        {
+          "name": "Wrench & Hook Salvage",
+          "code": "FF0748:0807"
+        }
+      ]
+    }
+  ]
+}

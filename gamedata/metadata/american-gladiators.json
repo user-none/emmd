@@ -1,0 +1,64 @@
+{
+  "title": "American Gladiators",
+  "category": "Games",
+  "developer": "Imagitec Design",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 8,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-83056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-83056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "GameTek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "9952fa85",
+          "md5": "8603fdc3636eed216760d7a68b3f4a02",
+          "sha1": "996581f1b1f7887f3f103ed170ddd9e03ce8c74c",
+          "sha256": "0c5e5d3c4c75f38c314f19b62193a1e66a3c5adf1c2ffafb38ef83ac668ac01a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "American Gladiators (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Television's most innovative sporting event, American Gladiators is now bigger than life in this all-new Sega Genesis version. All the action, drama, and competitiveness are here from the hit television show that plays \"like a video game come to life.\" Six events including: The Wall, The Joust, The Assault, Atlasphere, Powerball and The Eliminator, all captured with incredible detail. Nitro, Ice, Laser, Thunder, Gold, Turbo, Zap, Lace, Blaze and Gemini are here and ready to psyche you out of your game."
+        }
+      ]
+    }
+  ]
+}

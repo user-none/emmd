@@ -1,0 +1,454 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "00004085-00",
+        "MK-1136"
+      ],
+      "action_replay": [
+        {
+          "name": "Disable Infinite Shuriken Cheat",
+          "code": "FF0001:0000"
+        },
+        {
+          "name": "Disable Invincibility Cheat",
+          "code": "FF000B:0000"
+        },
+        {
+          "name": "Enable Infinite Shuriken Cheat",
+          "code": "FF0001:00B0"
+        },
+        {
+          "name": "Enable Invincibility Cheat",
+          "code": "FF000B:0052"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "00004085-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable 6-Button Mode",
+          "code": "AAHA-EA4N\nE20A-EA2W"
+        },
+        {
+          "name": "Enable Alternate Sega Logo Intro",
+          "code": "JBYT-AAAA"
+        },
+        {
+          "name": "Enable Infinite Shuriken Cheat",
+          "code": "ACVA-AA34\nB20A-EA3R\nBJZT-EA3R"
+        },
+        {
+          "name": "Enable Invincibility Cheat",
+          "code": "42MT-EA60"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ATNA-EA7C"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "B2NA-EA6G"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AWZT-AA96"
+        },
+        {
+          "name": "Infinite Ninjutsu",
+          "code": "ATYA-EA8E"
+        },
+        {
+          "name": "Infinite Shurikens",
+          "code": "AT0A-EA32\nATZT-EA5A"
+        },
+        {
+          "name": "Infinite Shurikens (7 for Shurikens Burst)",
+          "code": "AT0A-EA32"
+        },
+        {
+          "name": "Invincibility",
+          "code": "A55T-CA7J\nHTHT-EA5A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "B55T-CA7E\nCAHT-EA40"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYMA-E6T4\nRYMT-E6XE"
+        },
+        {
+          "name": "Jitsu of Mijin doesn't cost a life",
+          "code": "ATAT-EA6J"
+        },
+        {
+          "name": "Keep Flaming Shurikens after being Hit",
+          "code": "C2VA-EA46"
+        },
+        {
+          "name": "Keep Flaming Shurikens after Dying",
+          "code": "A59T-CA62"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FF37E9:0016"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF37E0:0009"
+        },
+        {
+          "name": "Infinite Ninjitsu",
+          "code": "FF37E6:0003"
+        },
+        {
+          "name": "Infinite Shurikins",
+          "code": "FF37E3:0046"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF4165:000F"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1136"
+      ],
+      "game_genie": [
+        {
+          "name": "All in one Invincibility (No Flashing)",
+          "code": "RYSA-E6T4"
+        },
+        {
+          "name": "Always Flashing",
+          "code": "RELT-E6WT"
+        },
+        {
+          "name": "Always Only Use Long Sword",
+          "code": "RY3A-E6Y4"
+        },
+        {
+          "name": "Bump Into Enemies To Become Invincible Temporarily",
+          "code": "MASA-EPNN"
+        },
+        {
+          "name": "Can activate the infinite Shuriken cheat without changing the sound effects. see notes.",
+          "code": "RGFT-A6ZL"
+        },
+        {
+          "name": "Change Shuriken Limit From 799 To 999",
+          "code": "67ST-GGFN"
+        },
+        {
+          "name": "Character Flashes",
+          "code": "AJLT-EALR"
+        },
+        {
+          "name": "Color 1",
+          "code": "AEET-BA24"
+        },
+        {
+          "name": "Color 10",
+          "code": "GAET-BA24"
+        },
+        {
+          "name": "Color 11",
+          "code": "FAET-BA24"
+        },
+        {
+          "name": "Color 12",
+          "code": "BTET-BA26"
+        },
+        {
+          "name": "Color 13",
+          "code": "CTET-BA26"
+        },
+        {
+          "name": "Color 14",
+          "code": "ETET-BA24"
+        },
+        {
+          "name": "Color 15",
+          "code": "HTET-BA26"
+        },
+        {
+          "name": "Color 2",
+          "code": "D6ET-BA24"
+        },
+        {
+          "name": "Color 3",
+          "code": "E6ET-BA24"
+        },
+        {
+          "name": "Color 4",
+          "code": "G6ET-BA24"
+        },
+        {
+          "name": "Color 5",
+          "code": "KJET-BA24"
+        },
+        {
+          "name": "Color 6",
+          "code": "KNET-BA24"
+        },
+        {
+          "name": "Color 7",
+          "code": "KTET-BA24"
+        },
+        {
+          "name": "Color 8",
+          "code": "DTET-BA26"
+        },
+        {
+          "name": "Color 9",
+          "code": "GTET-BA26"
+        },
+        {
+          "name": "Die With One Hit",
+          "code": "C97T-DWS4"
+        },
+        {
+          "name": "Each throw costs 2 shurikens (7 for Shuriken Burst)",
+          "code": "SE3A-FLZ2"
+        },
+        {
+          "name": "Enable 6-Button Mode",
+          "code": "AALA-EA36\nE23A-EA64"
+        },
+        {
+          "name": "Enable Alternate Sega Logo Intro",
+          "code": "JBZA-AAC0"
+        },
+        {
+          "name": "Enable Infinite Shuriken Cheat",
+          "code": "ACXA-AA7G\nB23A-EA7R\nBJ2T-EA7R"
+        },
+        {
+          "name": "Enable Invincibility Cheat",
+          "code": "42RT-EA72"
+        },
+        {
+          "name": "Fast music",
+          "code": "APET-BAH4"
+        },
+        {
+          "name": "Get 8 shurikens on pick up",
+          "code": "JBST-HAZC"
+        },
+        {
+          "name": "Get Hit Or Bump Into The Enemy And Fall Differently",
+          "code": "EESA-E524"
+        },
+        {
+          "name": "Get Max Shurikens When You Pickup Some",
+          "code": "RFST-G6ZJ"
+        },
+        {
+          "name": "Get no shurikens on pick up",
+          "code": "RFST-G6ZC"
+        },
+        {
+          "name": "Hard Mode",
+          "code": "R18T-C6Y8"
+        },
+        {
+          "name": "Hold B For Auto Throw",
+          "code": "AA3T-EAEE\nA23T-EA2L"
+        },
+        {
+          "name": "Infinite credits",
+          "code": "AX6T-AA2E"
+        },
+        {
+          "name": "Infinite energy",
+          "code": "CJSA-EA7G"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "B2SA-EA7J"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AW2A-AA60"
+        },
+        {
+          "name": "Infinite ninjitsu items",
+          "code": "AT1T-EA4E"
+        },
+        {
+          "name": "Infinite Shurikens",
+          "code": "AT3A-EA72\nAT2T-EA9A"
+        },
+        {
+          "name": "Infinite shurikens (7 for Shuriken Burst)",
+          "code": "AT3A-EA72"
+        },
+        {
+          "name": "Invincibility",
+          "code": "A58T-CA62\nHTLT-EA4T"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AART-EAFW"
+        },
+        {
+          "name": "Invincibility",
+          "code": "G58T-CA5W\nAJHT-EA4J"
+        },
+        {
+          "name": "Invincibility (Lightning)",
+          "code": "ATRT-EXYL"
+        },
+        {
+          "name": "Jitsu of Mijin doesn't cost a life",
+          "code": "ATDT-EA5N"
+        },
+        {
+          "name": "Jump higher",
+          "code": "AD8A-CEL2"
+        },
+        {
+          "name": "Jump On Any Height",
+          "code": "AJJA-EA3J"
+        },
+        {
+          "name": "Keep Flaming Shurikens after being Hit",
+          "code": "C2YA-EA8R"
+        },
+        {
+          "name": "Keep Flaming Shurikens after Dying",
+          "code": "A2CT-EA6N"
+        },
+        {
+          "name": "Multi-Jump",
+          "code": "AA4A-EA2N\n6T4A-F1TR\nREJA-E6YR\n3TJA-EA8L"
+        },
+        {
+          "name": "Regular shurikens are 30x stronger",
+          "code": "D3GT-EACY"
+        },
+        {
+          "name": "Regular shurikens are 5x stronger",
+          "code": "AZGT-EACY"
+        },
+        {
+          "name": "Shuriken Burst Doesn't Cost Any Shurikens",
+          "code": "AT2T-EA9A"
+        },
+        {
+          "name": "Slow Mode",
+          "code": "F2YA-ETEL"
+        },
+        {
+          "name": "Start on round 2",
+          "code": "Y2NA-DRJ2\nAPTT-ACD6"
+        },
+        {
+          "name": "Start on round 3",
+          "code": "Y2NA-DRJ2\nAPTT-AED6"
+        },
+        {
+          "name": "Start on round 4",
+          "code": "Y2NA-DRJ2\nAPTT-AGD6"
+        },
+        {
+          "name": "Start on round 5",
+          "code": "Y2NA-DRJ2\nAPTT-AJD6"
+        },
+        {
+          "name": "Start on round 6",
+          "code": "Y2NA-DRJ2\nAPTT-ALD6"
+        },
+        {
+          "name": "Start on round 7",
+          "code": "Y2NA-DRJ2\nAPTT-AND6"
+        },
+        {
+          "name": "Start with 1 credit instead of 3 - Normal Difficulty",
+          "code": "APTT-AAD6"
+        },
+        {
+          "name": "Start with 1 life - Normal Difficulty",
+          "code": "CBTT-AAC8"
+        },
+        {
+          "name": "Start with 11 lives - Normal Difficulty",
+          "code": "CBTT-AYC8"
+        },
+        {
+          "name": "Start with 5 credits - Normal Difficulty",
+          "code": "APTT-ALD6"
+        },
+        {
+          "name": "Start with 5 ninjitsu items",
+          "code": "AZTT-BAEE"
+        },
+        {
+          "name": "Start with 50 lives - Normal Difficulty",
+          "code": "CBTT-BCL8"
+        },
+        {
+          "name": "Start with 9 credits - Normal Difficulty",
+          "code": "APTT-AWD6"
+        },
+        {
+          "name": "Start with 9 ninjitsu items",
+          "code": "BFTT-BAEE"
+        },
+        {
+          "name": "Start with 99 lives - Normal Difficulty",
+          "code": "CBTT-AG48"
+        },
+        {
+          "name": "Start with 99 shurikens",
+          "code": "HVTT-AG5Y"
+        },
+        {
+          "name": "Start With Max Shurikens",
+          "code": "GANA-DENL\n67TT-AGDY"
+        },
+        {
+          "name": "Start with no ninjitsu items",
+          "code": "ABTT-BAEE"
+        },
+        {
+          "name": "Start With Power Up Shurikin",
+          "code": "A20T-EAJN"
+        },
+        {
+          "name": "Tap B to Double Jump",
+          "code": "AAKA-EAS6"
+        },
+        {
+          "name": "Tap B To Jump Repeatly",
+          "code": "82HT-EH0E"
+        },
+        {
+          "name": "Tap B two Times for Super Jump",
+          "code": "AAKA-EBS2"
+        },
+        {
+          "name": "Turbo mode",
+          "code": "PJCT-AA2R"
+        },
+        {
+          "name": "Walk Through Walls",
+          "code": "RYTT-E6ZA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Jumps",
+          "code": "FF377C:0000"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK-1060-00"
+      ],
+      "code": "ATBT-AA22"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "G-4087-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enabled Cheat Code Stage Select",
+          "code": "REFT-A6VJ"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "AAHT-AAG4"
+        },
+        {
+          "name": "Infinite Ships",
+          "code": "ADRT-AAFE"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYHA-C6V4"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1060-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Enabled Cheat Code Stage Select",
+          "code": "REFT-A6YN"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ADSA-AAEY"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AXRA-AA38"
+        },
+        {
+          "name": "Invincibility",
+          "code": "EXPT-AAEY\nA5PT-AA7N"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R1RT-A61L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYHT-C6VJ"
+        },
+        {
+          "name": "Start With 255 Lives",
+          "code": "96GA-BE2T"
+        },
+        {
+          "name": "Start With 99 Lives",
+          "code": "NNGA-BE2T"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enabled Cheat Code Play The Same Two Ships",
+          "code": "FFF247:0001"
+        }
+      ]
+    }
+  ]
+}

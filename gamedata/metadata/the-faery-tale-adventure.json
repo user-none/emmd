@@ -1,0 +1,137 @@
+{
+  "title": "The Faery Tale Adventure",
+  "category": "Games",
+  "developer": "New World Computing",
+  "genres": [
+    "Action",
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 49
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50156-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "705601"
+        },
+        {
+          "region": "eu",
+          "number": "E184SMX"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-07"
+        },
+        {
+          "region": "eu",
+          "date": "1991-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "963f4969",
+          "md5": "135e1eb555ef5cf661b8c9ae953985c3",
+          "sha1": "5d9a448d741743c7e75e5fe462e0da0ea3d18a13",
+          "sha256": "3041ea2a9e62ed8896f925b7d52c829ff86ac08df2f6ab78f70cfc749c34db94",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Faery Tale Adventure, The (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "\"The Greatest Quest is Waged with the Sword but Won with Wisdom\" - Malbaroth the Prophet\n\nThe talisman is lost and an ancient evil threatens to shatter the land of Holm. You must fulfill the prophecy. Complete the eight fateful quests and defeat the Evil Necromancer. Only your sword and daring can bring you victory.\n\n- All quests include several mini-adventures. You must discover how they all fit together.\n- Simple interface for exploring, conversation, and combat.\n- Manual includes a detailed map of Holm and strategic playing tips.\n- Password save feature that lets you save your adventure at any time."
+        }
+      ]
+    }
+  ]
+}

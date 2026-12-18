@@ -1,0 +1,397 @@
+{
+  "title": "Shining Force",
+  "category": "Games",
+  "developer": "Climax Entertainment",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 82
+        },
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.7653
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1312-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1312"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b7278199",
+          "md5": "7e0258c690ae3f196bd71babc54bd0e9",
+          "sha1": "fee06e4ea724596ce844140186a765c251f2d626",
+          "sha256": "f77f8be6a2087f7705b2999db9fee7e4cf1611af3cbfed7090b1015cd2877ec2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1312-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1312"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e82acdfc",
+          "md5": "5111aa25931e6789ce4972bc6bafaa04",
+          "sha1": "c23e81c89e4bf65a5be0152d5a1f35507255d119",
+          "sha256": "39805cd106bbb16968ae6674c1974b6a0e66cd2b851049dd3eaded534cc253f0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Role-Playing Action, Up Close and Deadly!\n\nThe Continent of Rune has slumbered in peace for 50 generations. A horde of invaders swarm across the border, while a dragon that has slept for centuries stirs in its tomb. Only the King's youngest swordsman and his war party can defy the Dark Dragon's evil power and crush the mighty army!\n\n- Control up to 10 different characters at once. Increase their skills and attributes through strategy, combat and exploration!\n- Search through 8 brilliant scenarios. Sub-quests and imaginative sequences make every game a new adventure!\n- 12 megs + battery backup = Sega's largest role-playing game!"
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "MK-1312-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "4391175e",
+          "md5": "d5a3f42342db34f29d180d264da5cb66",
+          "sha1": "1a267c5b2acc6fab0496b880c5c1a62a01420a1d",
+          "sha256": "fa8e0d33833a2a851e8a57ac1a63cd372bfe49eb5405472bd1f8991035bc5ee0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force (USA) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1312",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1572864,
+          "crc32": "ce67143a",
+          "md5": "f010071423a7b174251df9db823677fa",
+          "sha1": "f026c9243431c9c2d4b0660e340158816a22b869",
+          "sha256": "66135e76c60b64dfc6ed93f45735118913a04f67dd856928a7f5a5b60577f8a7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-551200",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "シャイニング・フォース ～神々の遺産～"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shining Force: Kamigami no Isan"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5512"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-03-20"
+        }
+      ],
+      "barcodes": [
+        "4 974365 555122"
+      ],
+      "media": [
+        {
+          "size": 1572864,
+          "crc32": "9378fbcd",
+          "md5": "72ab457fd395da1879ed4f6d29b09af1",
+          "sha1": "ef8afbdc9af931d9da34d72efc8a76f0d5f4379d",
+          "sha256": "a72c871d78c08165f0bbd3f5c79d2335dfd589d6fef897a42e350bf46248344b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force - Kamigami no Isan (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "白熱の超リアルなバトルシーン、表情豊かな登場人物、これがRPGの進化した形だ!?\n\n新システムT・RPGがキミに挑戦!!\n\n神々の遺産とは……? 伝説に秘められた謎を求めて光に導かれた仲間たちが、いま暗黒の闇に立ち向かう。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Intense, ultra-realistic battle scenes and expressive characters - is this the evolved form of the RPG!?\n\nThe new T-RPG system challenges you!!\n\nWhat is the legacy of the gods...? Seeking the mystery hidden in legend, companions guided by the light now stand against the darkness."
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini, Genesis Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "G-551200",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Shining Force: Kamigami no Isan"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "45416aa9",
+          "md5": "1c8b419c9b1b7fa60780ff1873a8a2e2",
+          "sha1": "bb9498f75b4025a432c1794a88af9d20331771e1",
+          "sha256": "f0dafe5778279eb59a805cf0aa50ed18b38f2f8e4ebc90d61060db9d91f20405",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shining Force - Kamigami no Isan (Japan) (Mega Drive Mini, Genesis Mini)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

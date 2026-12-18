@@ -1,0 +1,121 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1055-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Bomb timer stopped",
+          "code": "RFZT-E60T"
+        },
+        {
+          "name": "Descend slowly after a jump in the bonus levels",
+          "code": "ACMT-DAEY"
+        },
+        {
+          "name": "Enable Level Select And Sound Test",
+          "code": "RERT-A6YJ"
+        },
+        {
+          "name": "Fight with the boss when the level starts, Ma Tow Truck",
+          "code": "AJ3T-GA2Y"
+        },
+        {
+          "name": "Find a clue to complete the level, Mr. Big",
+          "code": "XWDA-C1B4"
+        },
+        {
+          "name": "Hit an enemy to complete the level, Harry the handbag",
+          "code": "REYA-E6YJ"
+        },
+        {
+          "name": "Hit the boss once to complete the level, Ma Tow Truck",
+          "code": "AGGT-CAAL"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AJSA-AA3Y"
+        },
+        {
+          "name": "Infinite oil spills, Ma Tow Truck",
+          "code": "RGVA-C6V8"
+        },
+        {
+          "name": "Infinite pink balls, Ma Tow Truck",
+          "code": "RGVT-C6VE"
+        },
+        {
+          "name": "Invulnerable, Harry the handbag, The Rat, Mr. big",
+          "code": "RHWA-C6Z2"
+        },
+        {
+          "name": "Invulnerable, Ma Tow Truck",
+          "code": "REDA-G6VL"
+        },
+        {
+          "name": "Moonjump",
+          "code": "ADFT-CATG\nADFA-CA0T"
+        },
+        {
+          "name": "Put a brick to complete the level, The Rat",
+          "code": "RHVA-E6X4"
+        },
+        {
+          "name": "Repellent effect, The Rat",
+          "code": "EDSA-EACE\nR0CA-C61R"
+        },
+        {
+          "name": "Timer bonus levels stopped",
+          "code": "RH6T-E61L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Bomb Time",
+          "code": "FF892B:0080"
+        },
+        {
+          "name": "Infinite Hearts",
+          "code": "FF8B35:0087"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF8B95:0009"
+        },
+        {
+          "name": "Infinite Oil Spills (In Ma Tow Truck Stage)",
+          "code": "FF8732:0063"
+        },
+        {
+          "name": "Level Select - Level 1",
+          "code": "FF8D95:00"
+        },
+        {
+          "name": "Level Select - Level 2",
+          "code": "FF8D95:01"
+        },
+        {
+          "name": "Level Select - Level 4",
+          "code": "FF8D95:03"
+        },
+        {
+          "name": "No Rats Remaining In Museum & No Cars In Ma Tow Truck Stage",
+          "code": "FF898B:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1055-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "action_replay": [
+        {
+          "name": "Infinite Pink Balls (In Ma Tow Truck Stage)",
+          "code": "FF8736:0063"
+        }
+      ]
+    }
+  ]
+}

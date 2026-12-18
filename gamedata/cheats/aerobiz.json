@@ -1,0 +1,15 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-76046-10"
+      ],
+      "action_replay": [
+        {
+          "name": "Have Tons of Money",
+          "code": "FFC7B1:00FF\nFFC7B2:00FF"
+        }
+      ]
+    }
+  ]
+}

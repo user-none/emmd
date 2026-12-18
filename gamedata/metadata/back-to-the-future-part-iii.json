@@ -1,0 +1,170 @@
+{
+  "title": "Back to the Future Part III",
+  "category": "Games",
+  "developer": "Probe Software",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 35
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 28
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-69046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-69046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Arena Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "66a388c3",
+          "md5": "165288c22589ef8c1a41e31215b52c34",
+          "sha1": "a704a1538fb4392e4631e96dce11eeff99d9b04a",
+          "sha256": "cfb9d6977f0457ea74db99b8305ddf530381fe31e7e2c45d59c46f0e69f9435e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Back to the Future Part III (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Make Tracks Back...\n\nFrom the wild, wild West: Good guys, bad guys, street-clearing showdowns, a pretty lady in distress... and a time machine that does 88 MPH. Too bad the nearest gas-station is decades down the road. Your only way home is to catch Doc Brown's train to the future.\n\nBut you've got some wild west action standing between you and the Doc's 20th-century express: Clara Clayton's runaway buggy, Buford Tannen's gang, and old Mad Dog Buford himself.\n\nSo hurry up and don't miss your train - because the next stop is more than a century away.\n\nHot Arcade Action For 1 Player"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-69046-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-69046-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Image Works"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-10-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "2737f92e",
+          "md5": "412167642219d26ffc5994d07e31c561",
+          "sha1": "c808ee7f6f61c096ab73b68dd181e25fdcfde243",
+          "sha256": "0b8ba22efa9a0e5a0e92a000c748ab9abbf3385decd426c3c027706a96ac97b7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Back to the Future Part III (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "1885 was never like this! The time-travelling adventures of Marty McFly and Doc Brown step up pace for this, the final and most exciting in the Back To The Future trilogy! Stranded in Hill Valley back in the Wild West, you play both Marty and Doc in a frantic race against time - not easy with Buford \"Mad Dog\" Tannen and his gang of gunslingers standing in your way!"
+        }
+      ]
+    }
+  ]
+}

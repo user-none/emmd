@@ -1,0 +1,162 @@
+{
+  "title": "Task Force Harrier EX",
+  "category": "Games",
+  "developer": "Jorudan",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.5609
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-24036",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-24036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Treco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c8bb0257",
+          "md5": "d5b0add1252ac8fd1ecec8b02cf51718",
+          "sha1": "1d36bd69e356f276c582fee247af2f71af1f3bf4",
+          "sha256": "736fb02b96d95e0f5bb9e99d6575db160bc00d5728969a0d9454ffecf2765833",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Task Force Harrier EX (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Top Gunnin'\n\nWhat do ya do when friendly skies turn mean?\n\nRip through unfriendly territory! Duck and roll in a deadly round of air tag with a squadron of hungry enemy choppers! Make the right choice and live to finish the mission; screw it up and get blasted into next week!\n\nTask Force Harrier EX - an intense, non-stop, heavy-barreled, turbo-bladed assault! Demolish enemy bunkers, set ablaze hostile battleships, and decimate squads of marauding enemy gunships! Obliterate these guys, and come face-to-face with the big guns! Strap in, power-up, and blast-off on an incredible 8 meg. mission to gun down the bad guys!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-24053",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "タスクフォース・ハリアーEX"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-24053"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Treco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-12-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e9a54eed",
+          "md5": "c8d5dda49171c0514b8260122f6f688c",
+          "sha1": "d365d22d9076e98966eb12fdb1d93c3c101f519e",
+          "sha256": "df6ed69f13a916d46da8b64cb6784770c4449f6b74cd6164270548c50825539d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Task Force Harrier EX (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "スーパーシューティングが\n過激に蘇る。\n\nゲーマー達を熱狂させたあの「TASK FORCE HARRIER」が、装いも新たにメガドライブに登場。迫力ある12ステージに最終オリジナル面を加えて、さらにパワーアップ。アーケード版とは、一味違う展開と感動が楽しめるシューティング・ゲームの永久保存版だ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Super shooting is fiercely revived.\n\nThe \"Task Force Harrier\" that drove gamers wild now appears on the Mega Drive in a brand-new guise. Powered up even further by adding an original final stage to 12 powerful stages. This is the definitive keepsake edition of the shooting game, offering developments and thrills with a different flavor from the arcade version!!"
+        }
+      ]
+    }
+  ]
+}

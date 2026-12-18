@@ -1,0 +1,65 @@
+{
+  "title": "Mega Games 2",
+  "category": "Games",
+  "developer": "Sega Europe",
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1707-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1707-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "30d59f2f",
+          "md5": "d9e4ef8f23f3573557701e0e67cf1b34",
+          "sha1": "1cf425556de9352c1efe60b07e592b610e78cfbd",
+          "sha256": "9212d5dc8ae661fef37bd73f94ff2a2310d7f5ba337a63803851f8a9b91f498b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega Games 2 (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Congratulations on your purchase of a Mega Drive. This exclusive compilation of hit games will give you many hours of nonstop action, and get your Mega Drive software collection off to a powerful start."
+        }
+      ]
+    }
+  ]
+}

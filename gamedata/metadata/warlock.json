@@ -1,0 +1,178 @@
+{
+  "title": "Warlock",
+  "category": "Games",
+  "developer": "Realtime Associates",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        },
+        {
+          "score": 65
+        },
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81446-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81446"
+        },
+        {
+          "region": "eu",
+          "number": "T-81446-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-09"
+        },
+        {
+          "region": "eu",
+          "date": "1995-03-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "0a46539b",
+          "md5": "dadf4e342963216f602b85e6271789db",
+          "sha1": "b64f3d0fa74ec93782b4c0441653d72b675e23a7",
+          "sha256": "f2c0ad065c7833876bfbece74f1bce03ffb93907b8d60a2ed6e0a8e1e07c4893",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Warlock (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Beware the Ultimate Evil of Warlock\n\nThe once in a millennium confrontation is upon you! Using the powerful spells and potions entrusted to you by your Druid ancestors, battle gargoyles, the Undead, fire-breathing dragons... and if you survive, the all-powerful Warlock! Combining strategy, intuition, and sorcery, you must be the first to locate six ancient runestones - and save all creation from unraveling! Afraid? He already knows that."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-81446-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-12",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c9b6edb3",
+          "md5": "30ad308fbb8d73deeda5197a1a2e6f0c",
+          "sha1": "870ce90ae5a58838c1e0531abdc0442389189234",
+          "sha256": "5b7da7912d31b36497a3e0f44a422157f639c4c7fb6796fefc6def22d49fecb0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Warlock (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50626-00"
+      ],
+      "code": "RH8T-86VA",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-50626-00"
+      ],
+      "game_genie": [
+        {
+          "name": "2 Man Blue Team Has Infinite Health In Battle",
+          "code": "SDFA-3WC8\nSDFA-3WDE"
+        },
+        {
+          "name": "Blue Team Has Infinite Health In Battle (Does Not Work On 2 Man Team)",
+          "code": "NW5T-3WBR"
+        },
+        {
+          "name": "Infinite Medics For Blue Team",
+          "code": "AT4T-4A32"
+        },
+        {
+          "name": "It Only Takes 1 Hit To Defeat The Red Team In Close Combat",
+          "code": "AEET-CAEA"
+        },
+        {
+          "name": "Red Team Starts With Almost No Health In Battles",
+          "code": "AL5T-2AFC"
+        },
+        {
+          "name": "The Blue Team Has Almost Infinite Health In Close Combat",
+          "code": "9TET-CAEG"
+        },
+        {
+          "name": "The Red Team Starts With No Medics",
+          "code": "AAPA-AAA8"
+        },
+        {
+          "name": "When The Red Team Uses A Medic On One Of It's Team Members, That Member Will Die",
+          "code": "ACVT-2AG6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Auto Complete Special Mission",
+          "code": "FFE4E3:0001"
+        },
+        {
+          "name": "Blue Team Health",
+          "code": "FFD253:0064\nFFD3F5:0064\nFFD597:0064\nFFD739:0064\nFFD8DB:0064"
+        },
+        {
+          "name": "Infinite Health Blue Team In Close-Combat",
+          "code": "FFD3E5:0009"
+        },
+        {
+          "name": "No Health Red Team In Close-Combat",
+          "code": "FFDDB1:0000"
+        },
+        {
+          "name": "Red Team Health",
+          "code": "FFDA7D:0000\nFFDC1F:0000\nFFDDC1:0000\nFFDF63:0000\nFFE105:0000"
+        },
+        {
+          "name": "Turn Off SFX",
+          "code": "FFD3C9:0000"
+        }
+      ]
+    }
+  ]
+}

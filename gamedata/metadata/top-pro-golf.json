@@ -1,0 +1,109 @@
+{
+  "title": "Top Pro Golf",
+  "category": "Games",
+  "developer": "Soft Machine",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.4571
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-73023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "トッププロゴルフ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-73023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Soft Vision"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-06-19"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "62bad606",
+          "md5": "e49d25135eff2c4d3603e8e8125998d0",
+          "sha1": "1663289933b37526e4e07a6ee7fcd5e6cc2b489a",
+          "sha256": "ec959d304ce956963ba774e256e2f5a087af9a9412a0767a134746d7266f13a3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Top Pro Golf (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "超本格派ゴルフシミュレーション\n\n南国の島々をモチーフに、練りに練った18ホール。海をわたってくる風にのせてフルショットすればボールは青い海と空を越えて、鮮やかな軌跡を描く――爽快感たっぷりのコースレイアウトと、アンジュレーションに富んだグリーン、そして多彩なプレイモードがゴルフの醍醐味をゾンブンに味あわせてくれるはずだ。ライバルは、世界一流のトッププロ。そこから生まれるステイタスは、オーガスタをも遥かに凌駕した。これはソフトビジョンがあなたにおくる挑戦状なのだ。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "An Ultra-Authentic Golf Simulation\n\n18 meticulously crafted holes with the islands of the southern seas as their motif. Hit a full shot on the wind blowing in across the sea, and the ball sails over the blue sea and sky, tracing a brilliant arc... Exhilarating course layouts, greens full of undulation and a wide variety of play modes are sure to let you savor the true pleasures of golf to the fullest. Your rivals are world-class top pros. The status that comes from this far surpasses even Augusta. This is Soft Vision's challenge to you."
+        }
+      ]
+    }
+  ]
+}

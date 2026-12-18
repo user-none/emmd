@@ -1,0 +1,118 @@
+{
+  "title": "Paperboy 2",
+  "category": "Games",
+  "developer": "Tengen",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        },
+        {
+          "score": 74
+        },
+        {
+          "score": 70
+        },
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 40
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48176-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "301037-0150"
+        },
+        {
+          "region": "eu",
+          "number": "T-88036-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        },
+        {
+          "region": "eu",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-02"
+        },
+        {
+          "region": "eu",
+          "date": "1993-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "1de28bb1",
+          "md5": "93a22de4e043056ead9f3bd4a7f659e0",
+          "sha1": "6421c26000bec21d0c808252c5d9ce75b75cb8a4",
+          "sha256": "bae3b8bdb63377368cae4802a45ff4facb085b5e4cc0cb92f5fb728bf6a76d78",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Paperboy 2 (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Paperboy 2. Twice the fun! Double the excitement!\n\nRise and shine, bud! A great day's ahead, just waiting for you to become the neighborhood's terror of a paperboy. But it's a whole new job with double the fun and twice the excitement! That's right, you've now got houses on both sides of the street - which means even more customers' homes to deliver papers to and nonsubscribers' homes to damage. It also means you've got to watch out for lots more obstacles and meanies that are out to knock you off your bike! Wreak mischief across the town or do good deeds like saving the baby and stopping the burglar. At the end of your day, hone your skills on the all-new BMX-style test course. Add the new awesome graphics, and you're in for a rip-roaring time on your bike!"
+        }
+      ]
+    }
+  ]
+}

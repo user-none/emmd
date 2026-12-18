@@ -1,0 +1,36 @@
+{
+  "master_codes": [
+    {
+      "code": "RZ3B-Y60R",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Season 1st place bug",
+          "code": "ADLT-WE7L\nADLT-WL7R\nAANA-WE4E\nAANA-WL4J"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time (Minutes)",
+          "code": "FFC022:0009"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FFC023:0063"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFC5FB:00"
+        },
+        {
+          "name": "Team 2 Score Always 0",
+          "code": "FFC295:00"
+        }
+      ]
+    }
+  ]
+}

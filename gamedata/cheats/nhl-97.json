@@ -1,0 +1,24 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Time (Minutes)",
+          "code": "FFC4CA:0009"
+        },
+        {
+          "name": "Infinite Time (Seconds)",
+          "code": "FFC4CB:0028"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFCADD:00"
+        },
+        {
+          "name": "Team 2 Score Always 0",
+          "code": "FFC73F:00"
+        }
+      ]
+    }
+  ]
+}

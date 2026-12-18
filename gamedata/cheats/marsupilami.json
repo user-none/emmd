@@ -1,0 +1,99 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "e09bbd70"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AXTA-AA5E"
+        },
+        {
+          "name": "Skip Levels In Pause Hold A+B+C Start",
+          "code": "ALST-AA52"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "c76558df"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AXRT-AA9W"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AXRT-AA40"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AWTT-AA7G"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AWVA-AA20"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AXTT-AA2A"
+        },
+        {
+          "name": "Invincibility/Untouchable You can go through the enemies and pick up objects",
+          "code": "R1LA-A6ZN\nR08A-A6WG"
+        },
+        {
+          "name": "Keep Fruits After The Death",
+          "code": "AXST-AA8L"
+        },
+        {
+          "name": "Keep Fruits After The Death",
+          "code": "AXTA-AA5G"
+        },
+        {
+          "name": "Skip Levels In Pause Hold A+B+C Start",
+          "code": "ALST-AA9G"
+        }
+      ]
+    },
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FFFA09:0006"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFF9D1:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFF9BC:03E7"
+        },
+        {
+          "name": "Skip Levels In Pause Hold A+B+C Start",
+          "code": "FF044D:0001"
+        }
+      ]
+    },
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Infinite Fruits",
+          "code": "AWDT-CA38"
+        },
+        {
+          "name": "Infinite Fruits",
+          "code": "AWET-CA4C"
+        },
+        {
+          "name": "Invincibility/Untouchable You can go through the enemies and pick up objects",
+          "code": "R1LA-A6TT\nR07T-A6Z4"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Hit Anywhere Both Players",
+          "code": "AJ8A-AA40\nAA8A-AA6N\nAJ9A-AA6A\nAJ9A-AA68\nBT9A-AA9A"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time",
+          "code": "FF56FA:001D"
+        },
+        {
+          "name": "Stage Select - Bad Mr. Frosty",
+          "code": "FF08B0:00"
+        },
+        {
+          "name": "Stage Select - Blue Suede Goo",
+          "code": "FF08B0:04"
+        },
+        {
+          "name": "Stage Select - Bonker",
+          "code": "FF08B0:07"
+        },
+        {
+          "name": "Stage Select - Helga",
+          "code": "FF08B0:06"
+        },
+        {
+          "name": "Stage Select - Ickybod Clay",
+          "code": "FF08B0:05"
+        },
+        {
+          "name": "Stage Select - Taffy",
+          "code": "FF08B0:01"
+        },
+        {
+          "name": "Stage Select - The Blob",
+          "code": "FF08B0:03"
+        },
+        {
+          "name": "Stage Select - Tiny",
+          "code": "FF08B0:02"
+        }
+      ]
+    }
+  ]
+}

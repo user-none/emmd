@@ -1,0 +1,660 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-15016-00"
+      ],
+      "code": "E2ET-AA4C"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK-1044-50"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kills Enemies And Bosses",
+          "code": "REET-C608"
+        },
+        {
+          "name": "Hit Enemies Or Bosses From Anywhere",
+          "code": "A2GA-CA68"
+        },
+        {
+          "name": "Invincibility",
+          "code": "B2AT-CA46"
+        },
+        {
+          "name": "Level Select",
+          "code": "5NYT-CY0C\nATET-AA52"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1044-50",
+        "T-15016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Jump higher",
+          "code": "ABKA-BP94"
+        },
+        {
+          "name": "Level Select [Disengage At Correct Level]",
+          "code": "REFT-A6Z0"
+        },
+        {
+          "name": "Walk thru walls",
+          "code": "RFJA-A6YL\nC3JA-AA70"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-15016-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 fat clown is a boss",
+          "code": "AD6A-AAK2"
+        },
+        {
+          "name": "1 Hit Kill For Enemies And Bosses",
+          "code": "AAET-CA04"
+        },
+        {
+          "name": "1 hit kills enemies and bosses",
+          "code": "REET-C608"
+        },
+        {
+          "name": "acrobatic clowns backflips in the air",
+          "code": "ADJA-AAAN"
+        },
+        {
+          "name": "acrobatic clowns keep doing backflips",
+          "code": "ADJA-AAT4"
+        },
+        {
+          "name": "acrobatic clowns that fly kick don't move",
+          "code": "ADJA-AACJ"
+        },
+        {
+          "name": "acrobatic flipping clowns don't move",
+          "code": "ADHA-AAC2"
+        },
+        {
+          "name": "All Coated Gunmen Can't Shoot You",
+          "code": "ADET-AACR"
+        },
+        {
+          "name": "All Coated Gunmen Throw Dynamics",
+          "code": "ADET-AAA0"
+        },
+        {
+          "name": "Axe Battler can't jump",
+          "code": "AD8T-AABC"
+        },
+        {
+          "name": "Axe Battlers always walk to you",
+          "code": "AD8T-AAA2"
+        },
+        {
+          "name": "Axe Battlers can't throw there ax at you",
+          "code": "AD9A-AAC0"
+        },
+        {
+          "name": "Axe Battlers don't attack you close",
+          "code": "AD8T-AACC"
+        },
+        {
+          "name": "Axe Battlers don't fight back",
+          "code": "AD8A-AALY"
+        },
+        {
+          "name": "Axe Battlers don't get stun when hit or bumped",
+          "code": "AD8A-AAJ6"
+        },
+        {
+          "name": "Axe Battlers fight fast",
+          "code": "AD8A-AALT"
+        },
+        {
+          "name": "Axe Battlers throw there axe in the air",
+          "code": "AD9A-AAAA"
+        },
+        {
+          "name": "Axe Battlers turn in to Jack Napier when hit",
+          "code": "AD8A-AAHR"
+        },
+        {
+          "name": "Axe Battlers walk fast",
+          "code": "AD9T-AASG"
+        },
+        {
+          "name": "Batarang Increases Very Fast",
+          "code": "BA4A-AR3C"
+        },
+        {
+          "name": "Batarangs move very slow when throwing them",
+          "code": "ABZT-AAMW"
+        },
+        {
+          "name": "Batman Automatically Jumps",
+          "code": "ABKA-AACL"
+        },
+        {
+          "name": "batman bounce back when hit",
+          "code": "AVFA-BADY"
+        },
+        {
+          "name": "batman can't be killed",
+          "code": "AAFT-CAJE"
+        },
+        {
+          "name": "Batman Comes Down Slow",
+          "code": "ABEA-AAFA"
+        },
+        {
+          "name": "Batman floats when he dies!",
+          "code": "RFFA-A60N"
+        },
+        {
+          "name": "batman jump different",
+          "code": "ABHA-AAJN"
+        },
+        {
+          "name": "Batman keeps blinking",
+          "code": "AVEA-BALE"
+        },
+        {
+          "name": "Batman keeps falling from the sky",
+          "code": "BBNT-AAX8"
+        },
+        {
+          "name": "batman keeps jumping in mid air",
+          "code": "ABKT-AAT6"
+        },
+        {
+          "name": "batman land fast",
+          "code": "ABET-AAKN"
+        },
+        {
+          "name": "batman lands in the air and falls down",
+          "code": "ABEA-AARN"
+        },
+        {
+          "name": "batman punches with his arm straight",
+          "code": "ABHA-AA56"
+        },
+        {
+          "name": "Batman Walks Faster",
+          "code": "AFJA-AABA\nABJT-AAXG"
+        },
+        {
+          "name": "Batman Walks On Air",
+          "code": "ACBT-AARR"
+        },
+        {
+          "name": "Black enemies",
+          "code": "AAFA-AAY8"
+        },
+        {
+          "name": "Bosses and some enemies don't fight back",
+          "code": "GC1A-AAAA"
+        },
+        {
+          "name": "boxing boss don't fight back",
+          "code": "ADKA-AAHJ"
+        },
+        {
+          "name": "boxing man boss don't uppercut you when rushing",
+          "code": "ADKT-AAJY"
+        },
+        {
+          "name": "chandeliers don't move on Flugelheim Museum Level",
+          "code": "AEPA-CAJ4"
+        },
+        {
+          "name": "chemicals keep moving in the barrels on Axis Chemical Plant Level where jack is",
+          "code": "AALT-CAH6"
+        },
+        {
+          "name": "Dark Batman",
+          "code": "AA5A-AAAT"
+        },
+        {
+          "name": "die when bumped",
+          "code": "0AEA-CA3C"
+        },
+        {
+          "name": "don't flash when bumped",
+          "code": "AAEA-CA3A"
+        },
+        {
+          "name": "Enemies Get Hurt When Bumped",
+          "code": "AAEA-CA2J"
+        },
+        {
+          "name": "fast motion",
+          "code": "AAHA-AARY"
+        },
+        {
+          "name": "fast walk animation",
+          "code": "ABGA-AAYL"
+        },
+        {
+          "name": "faster walk animation",
+          "code": "ABGA-AAXN"
+        },
+        {
+          "name": "fat clowns always blow out flames",
+          "code": "AD6A-AAJ0"
+        },
+        {
+          "name": "fat clowns can't blow out flames",
+          "code": "AD6A-AAJ2"
+        },
+        {
+          "name": "fat clowns don't attack",
+          "code": "AD6A-AAJE"
+        },
+        {
+          "name": "Fight six Bosses",
+          "code": "A0TT-AMNC"
+        },
+        {
+          "name": "go to the next level when bumped",
+          "code": "ZAEA-CA3C"
+        },
+        {
+          "name": "grappling hook hooks on anything",
+          "code": "AKLA-AA24"
+        },
+        {
+          "name": "Gunmen Can't Shoot Out Bullets",
+          "code": "AB2A-AAWR"
+        },
+        {
+          "name": "Guns Don't Hurt",
+          "code": "RYFA-C6VR"
+        },
+        {
+          "name": "Hit Any Enemies From a Distance",
+          "code": "AAGA-CAPC\nAAGA-CAPN"
+        },
+        {
+          "name": "Hit enemies or bosses from anywhere",
+          "code": "A2GA-CA68"
+        },
+        {
+          "name": "hit start to play intro",
+          "code": "AESA-CAFR"
+        },
+        {
+          "name": "Hold down for a kick pose",
+          "code": "VZGA-AGSE"
+        },
+        {
+          "name": "hyper walk animation",
+          "code": "ABGA-AAXR"
+        },
+        {
+          "name": "Infinite Batarangs",
+          "code": "AKYA-AA9G"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJFA-CA3G\nAAEA-CA3W"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AKFT-AA4Y"
+        },
+        {
+          "name": "Infinite Rockets For The Batmobile",
+          "code": "AKYT-AA7R"
+        },
+        {
+          "name": "Infinite rockets for the Batwing",
+          "code": "AKYT-AA5L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AABA-CR64\nAAAT-CR60"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYAT-C6XA\nRYCA-C61N"
+        },
+        {
+          "name": "Invincibility Alt",
+          "code": "BAAT-CA5C"
+        },
+        {
+          "name": "Invincible",
+          "code": "C24A-B4EE"
+        },
+        {
+          "name": "Invincible And Invisible!",
+          "code": "AKEA-AA4J"
+        },
+        {
+          "name": "Jack Napier don't move",
+          "code": "ADLA-AART\nADLA-AAPT"
+        },
+        {
+          "name": "Keep Additional Energy After the Death",
+          "code": "A2NA-AA9L"
+        },
+        {
+          "name": "Keep Dying",
+          "code": "VTFT-BMFL"
+        },
+        {
+          "name": "laser guns don't shoot lasers",
+          "code": "AD2A-AASJ"
+        },
+        {
+          "name": "Level select",
+          "code": "5NYT-CY0C\nATET-AA52"
+        },
+        {
+          "name": "Life Bar and Batarang increases",
+          "code": "C24A-B4EE\nBA4A-AR3C"
+        },
+        {
+          "name": "long pipes don't blow up in Axis Chemical Plant Level",
+          "code": "BELA-DAAL"
+        },
+        {
+          "name": "Meet The Joker",
+          "code": "9TET-BGD2\nBTET-AAD4\n96ET-AAD6\n5NET-AYX8\nAJET-AA6A"
+        },
+        {
+          "name": "more gravity",
+          "code": "ABMT-AAW8"
+        },
+        {
+          "name": "Music 1",
+          "code": "D2MT-B740"
+        },
+        {
+          "name": "Music 10",
+          "code": "YJMT-B740"
+        },
+        {
+          "name": "Music 2",
+          "code": "Y2MT-B740"
+        },
+        {
+          "name": "Music 3",
+          "code": "CNMT-B740"
+        },
+        {
+          "name": "Music 4",
+          "code": "YTMT-B740"
+        },
+        {
+          "name": "Music 5",
+          "code": "AYMT-B740"
+        },
+        {
+          "name": "Music 6",
+          "code": "Y6MT-B740"
+        },
+        {
+          "name": "Music 7",
+          "code": "YYMT-B740"
+        },
+        {
+          "name": "Music 8",
+          "code": "BEMT-B740"
+        },
+        {
+          "name": "Music 9",
+          "code": "YNMT-B740"
+        },
+        {
+          "name": "no animation",
+          "code": "ABGA-AAYY"
+        },
+        {
+          "name": "plays as batman on the car and plane stage",
+          "code": "AANA-AATJ"
+        },
+        {
+          "name": "Punches, Knives And Guns Don't Hurt",
+          "code": "B2AT-CA46"
+        },
+        {
+          "name": "Push UP To Jump",
+          "code": "ABKA-AACC"
+        },
+        {
+          "name": "rocket men always facing left",
+          "code": "AD5A-AALC"
+        },
+        {
+          "name": "rocket men always facing right",
+          "code": "AD5A-AALE"
+        },
+        {
+          "name": "rocket men can't shoot out rockets",
+          "code": "HD5A-AAEW"
+        },
+        {
+          "name": "rocket men don't shoot at you",
+          "code": "AD5A-AAGY"
+        },
+        {
+          "name": "skip the first level",
+          "code": "AAFA-AACN"
+        },
+        {
+          "name": "Skip Through Levels",
+          "code": "HEGA-BJVG"
+        },
+        {
+          "name": "Skip through levels faster",
+          "code": "HEGA-BTVG"
+        },
+        {
+          "name": "Slow Motion",
+          "code": "AJHA-AAR2"
+        },
+        {
+          "name": "Start Battle With Bob The Goon",
+          "code": "HEET-BTX2"
+        },
+        {
+          "name": "Start Battle With Gotham City Streets Boss",
+          "code": "HEET-BAX2"
+        },
+        {
+          "name": "Start Battle With Mimes",
+          "code": "HEET-B6X2"
+        },
+        {
+          "name": "Start On Axis Chemical Plant Level",
+          "code": "HEET-BJX2"
+        },
+        {
+          "name": "Start On Flugelheim Museum Level",
+          "code": "HEET-BNX2"
+        },
+        {
+          "name": "Start On Gotham Cathedral Level",
+          "code": "9TET-BGD2\nBJET-AAD4\n96ET-AAD6\n5NET-AYX8\nAJET-AA6A"
+        },
+        {
+          "name": "Start On Gotham Cathedral Level spikes",
+          "code": "9TET-BGD2\nBNET-AAD4\n96ET-AAD6\n5NET-AYX8\nAJET-AA6A"
+        },
+        {
+          "name": "Start On Gotham City Streets Level",
+          "code": "HEET-B2X2"
+        },
+        {
+          "name": "Start On Sky Over Gotham Level",
+          "code": "9TET-BGD2\nBEET-AAD4\n96ET-AAD6\n5NET-AYX8\nAJET-AA6A"
+        },
+        {
+          "name": "Start With 1 Life Bar",
+          "code": "AANA-AACR\nAENA-AAK2"
+        },
+        {
+          "name": "Start With 2 Life Bars",
+          "code": "AANA-AACR\nCENA-AAK2"
+        },
+        {
+          "name": "start With 3 Life Bars",
+          "code": "AANA-AACR\nEENA-AAK2"
+        },
+        {
+          "name": "Start With 4 Life Bars",
+          "code": "AANA-AACR\nGENA-AAK2"
+        },
+        {
+          "name": "Start With 4 Lives",
+          "code": "AANA-AAVJ"
+        },
+        {
+          "name": "Start With 5 Life Bars",
+          "code": "AANA-AACR\nJENA-AAK2"
+        },
+        {
+          "name": "Start With 6 Life Bars",
+          "code": "AANA-AACR\nLENA-AAK2"
+        },
+        {
+          "name": "Start With 7 Life Bars",
+          "code": "AANA-AACR\nNENA-AAK2"
+        },
+        {
+          "name": "Start With 8 Life Bars",
+          "code": "AANA-AACR\nRENA-AAK2"
+        },
+        {
+          "name": "Start With 8 Life Bars When Killed",
+          "code": "RENA-AASN"
+        },
+        {
+          "name": "Start With 99 Batarangs When Killed",
+          "code": "XENA-AA1Y"
+        },
+        {
+          "name": "Start With 99 Baterangs",
+          "code": "AENA-AA4E\nXENA-AAML"
+        },
+        {
+          "name": "Start With Graphic Before Gotham City Streets",
+          "code": "HEET-BYX2"
+        },
+        {
+          "name": "swordman 1 attacks fast",
+          "code": "AD6A-AAEY"
+        },
+        {
+          "name": "swordmen 2 boss attacks fast",
+          "code": "ADNA-AA40\nRDMA-A6NR"
+        },
+        {
+          "name": "swordmen 2 boss don't fight back",
+          "code": "ADMT-AA72"
+        },
+        {
+          "name": "swordmen 2 boss don't get pushed back when hit",
+          "code": "ADMT-AA22"
+        },
+        {
+          "name": "swordmen 2 boss play music when attacking",
+          "code": "AHNA-AA26"
+        },
+        {
+          "name": "the barrels in the Axis Chemical Plant Level his no chemicals in it where jack is",
+          "code": "AAMA-CAFT"
+        },
+        {
+          "name": "the joker always holds the blue energy in his hand",
+          "code": "ADVT-AAXG"
+        },
+        {
+          "name": "the joker can't throw blue waves",
+          "code": "ADWT-AA5N"
+        },
+        {
+          "name": "The Joker Don't Attack At All",
+          "code": "ADWA-AAAJ\nADVT-AAC8"
+        },
+        {
+          "name": "the joker throw blue waves faster",
+          "code": "ADWT-AA30"
+        },
+        {
+          "name": "the joker throw blue waves only on the left side",
+          "code": "ADWT-AACJ"
+        },
+        {
+          "name": "the joker throw blue waves only on the right side",
+          "code": "ADWT-AALJ"
+        },
+        {
+          "name": "the joker turns in to a clown when throwing blue waves",
+          "code": "ADWT-AAYC"
+        },
+        {
+          "name": "Untouchable",
+          "code": "B2AT-CA48\nEACA-C7HN"
+        },
+        {
+          "name": "Untouchable To Knifes",
+          "code": "AB2A-AAJA"
+        },
+        {
+          "name": "untouchable to rocket men bumps",
+          "code": "AD5A-AAJ4"
+        },
+        {
+          "name": "untouchable to swordman 1 sword",
+          "code": "AD6T-AAR4"
+        },
+        {
+          "name": "walkthrough crates in Axis Chemical Plant Level",
+          "code": "VEHA-CLX8"
+        },
+        {
+          "name": "Yellow Game",
+          "code": "AA4T-AASA"
+        },
+        {
+          "name": "You Cannot Be Hurt By Knives, Punches, Sword, Ax, Etc...",
+          "code": "S31A-AZSC"
+        },
+        {
+          "name": "you fight a black boxer instead of a white boxer",
+          "code": "AC2T-B5EJ"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FF430C:3F00"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF431C:0200"
+        },
+        {
+          "name": "Infinite Weapon",
+          "code": "FF432A:0500"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF4326:29FF"
+        }
+      ]
+    }
+  ]
+}

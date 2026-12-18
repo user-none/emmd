@@ -1,0 +1,246 @@
+{
+  "title": "Midnight Resistance",
+  "category": "Games",
+  "developer": "ISCO",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        },
+        {
+          "score": 82
+        },
+        {
+          "score": 80
+        },
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.25
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.3739
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-13016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-13016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "187c6af6",
+          "md5": "809534b635e726f57bf1d95f3e6d7468",
+          "sha1": "6cdd9083e2ff72cfb0099fd57a7f9eade9a74dda",
+          "sha256": "a62343e7971062fac0c408c826499e0bd8f328d1ff703c4cf937c1329ce45edb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Midnight Resistance (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "You're the toughest soldier in the Resistance. That's why the Evil Head snatched your family. You're outnumbered, but not outsmarted. You and a three-barrel machine gun are gonna even the score!\n\nBash into Evil Head's compound, battling tanks, missiles and flying robots in skull-to-skull combat. Crawl through bullet-filled corridors, stomp through flak-laden forests, swing down ladders and dive off ledges to ambush the evil army.\n\nThe enemy hammers you with heavy artillery, rapid-fire lasers and slashing sawblades. You pound them with flamethrowers, nitro bombs and machine guns - your explosive-tipped bullets tear into their armor.\n\nThe Head's forces are vicious and armed to the eye sockets. So what! Climb, leap and snarl through 7 levels of explosive action. Nothing can stop your rage!"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-13016-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "7600e829",
+          "md5": "f4e3a8bde41d0da5134a4104f2d794c2",
+          "sha1": "2063068249ee183c47b1c1b9b0c8bb337dbeca51",
+          "sha256": "040e2d1b0bb0a17ae639b475bea8e53a0b2cf923106bade202a9446e7f96f415",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Midnight Resistance (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-13043-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ミッドナイトレジスタンス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-13043"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Data East"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-03-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "8f3f6e4d",
+          "md5": "f02a5c603dd2f07864d5c85d21268d74",
+          "sha1": "b11db9fde0955c8aa0ae2d1a234d3295eda75d12",
+          "sha256": "d5c8cb049a75729a92364b2c4df005d18dff5a633967841b60de22fa26f87d06",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Midnight Resistance (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "かつての繁栄があとかたもなく消え、荒れ果てた街には人の気配すらない…。だが、しかし、その瓦礫の中から、雄々しく立ち上がろうとする男がいた!彼は、肉親をさらわれたことへの怒りを胸に、武器を持つ…。\"父よ、母よ、妹たちよ!生きていてくれ!!\"闇夜を切り裂く雄叫びとともに、男は、最後の戦いの幕を、自らの手で切り落とした!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The prosperity of the past has vanished without a trace, and in the ruined city there is not even a sign of people.... But still, from out of the rubble, there was a man trying to rise up valiantly! With rage in his heart over the kidnapping of his family, he takes up arms.... \"Father, Mother, sisters! Please be alive!!\" With a war cry that tears through the dark night, the man raised the curtain on the final battle with his own hands!!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,275 @@
+{
+  "title": "Sword of Vermilion",
+  "category": "Games",
+  "developer": "Sega R&D 8",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.75
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.0601
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00005502-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Vermilion"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ヴァーミリオン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5502"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-12-16"
+        }
+      ],
+      "media": [
+        {
+          "size": 655360,
+          "crc32": "e400dfc3",
+          "md5": "5def9f18e261692490fd53c1adafcc91",
+          "sha1": "697fb165051179a2bbca77c8cfd0c929e334f8c1",
+          "sha256": "a76f3437700cff110bdd13c6a7d3192933ae8eea65488f71da9128c6917e1baf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Vermilion (Japan)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00005502-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1302"
+        },
+        {
+          "region": "eu",
+          "number": "1302"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-11"
+        },
+        {
+          "region": "eu",
+          "date": "1991-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 655360,
+          "crc32": "ea1bc9ab",
+          "md5": "a742836dc29ee51cf6d985191820ae4e",
+          "sha1": "c18fc75e0c5fa0e98c8664903e978ec4f73ef5d2",
+          "sha256": "bcf1698a01a7e481240a4b01b3e68e31b133d289d9aaea7181e72a4057845eb4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sword of Vermilion (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Evil threatens the world of Vermilion. Armies of the evil Tsarkon march in conquest. All hearts look to you.\n\nFrom your beginnings in the humble village of Wyclif, you must search the world for the eight rings of good. On the long road ahead you'll face treacherous governors and beasts ten times your size. You'll travel to 14 towns, and battle through 14 first-person dungeons where every corner can mean death.\n\nChoose from dozens of swords and shields. Prepare to face the archmonsters, forked tails and hideous eyes of Tsarkon's minions. Talk with townspeople to learn the secrets of the caves.\n\nBe ready for hundreds of hours of adventure gameplay. Save up to three different games with battery backup. Over 30 spells and 20 special items - use them with care. At last, armed with the sword of Vermilion, you're ready to meet Tsarkon in the final struggle."
+        }
+      ]
+    },
+    {
+      "label": "Mega Drive Mini",
+      "content": "final",
+      "distribution": "compilation",
+      "id": "00005502-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Vermilion"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 655360,
+          "crc32": "5af97a22",
+          "md5": "873e78eccbc92ea9844f7ea0388cd3e4",
+          "sha1": "26c52544272ed6fef8811da0cdff5f2fb4cdee52",
+          "sha256": "b0340294fddf98319c71b5c68997b61ceb324f03df1d56c19c1c4d819274aff2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Vermilion (Japan) (Mega Drive Mini)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "00005502-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-06-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 786432,
+          "crc32": "f38c50bf",
+          "md5": "a8cf66d11fe76da86181d7e8f7f9c759",
+          "sha1": "532d8cb6c969380daef77c6e2ba389716dbbd246",
+          "sha256": "abb3ebd51c370d3543f2cad027e0cd074c61eb93d9897d394e840f6c1523649c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sword of Vermilion (USA, Europe) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

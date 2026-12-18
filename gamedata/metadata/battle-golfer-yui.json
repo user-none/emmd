@@ -1,0 +1,90 @@
+{
+  "title": "Battle Golfer Yui",
+  "category": "Games",
+  "developer": "Sega CS",
+  "genres": [
+    "Adventure",
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.7737
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4040-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バトルゴルファー唯"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4040"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-02-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4aa03e4e",
+          "md5": "8cfd0e5a169193cf9c66e6d237a45d77",
+          "sha1": "84db25ff7a0d2db6afddcfe4cdc7c26e20d0dd72",
+          "sha256": "6f0eafce52aa8883f961d7828618c225174fa8454b02ee43c2b4ccdd3e3a2d38",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Battle Golfer Yui (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "黒い炎で焦がしてあげる!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "I'll scorch you with black flames!!"
+        }
+      ]
+    }
+  ]
+}

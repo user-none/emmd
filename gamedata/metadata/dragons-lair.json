@@ -1,0 +1,38 @@
+{
+  "title": "Dragon's Lair",
+  "category": "Prototypes",
+  "developer": "ReadySoft",
+  "genres": [
+    "Action"
+  ],
+  "releases": [
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "T-11136-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-06",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a33eb522",
+          "md5": "8edba746c8a5881714ce3c6dad6c3bc9",
+          "sha1": "d29ec9588dcbc27a4ef3f838191b767235a6ff17",
+          "sha256": "41eaebc035d90628949a27a4ecf79f968f84654a7798b67169540820bc9e2faf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dragon's Lair (USA) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

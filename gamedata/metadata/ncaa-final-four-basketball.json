@@ -1,0 +1,75 @@
+{
+  "title": "NCAA Final Four Basketball",
+  "category": "Games",
+  "developer": "Bitmasters",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 5,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-158016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-158016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Mindscape"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "48fb7e7c",
+          "md5": "6a76caa1fbe9c191ba614a3ebf807054",
+          "sha1": "6ea532a050ebd601ea3ce530f0395975214550ed",
+          "sha256": "c7437affd67b8c5478c8950c42e1d4b9ba093c9714c605721227c3d5e21ef2d3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NCAA Final Four Basketball (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Here's Your Ticket To The Big Dance!\n\nLace up your hi-tops and get ready for some serious b-ball action! Practice all your hot court moves with your favorite NCAA team, then use your expertise to lead them through all the games of the NCAA Tournament to the Final Four. Life-like players with unprecedented animation put you in the power seat.\n\nGet In The Game!\n- Never before seen realism will blow you away.\n- Customize a team from a 14-man roster, and put you and your friends in the game!\n- Hone your skills in Final Four's two practice modes.\n- Play five players on one team.\n- Advanced game pad controls let you call the shots."
+        }
+      ]
+    }
+  ]
+}

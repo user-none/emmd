@@ -1,0 +1,138 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Battering mallet always available",
+          "code": "RGRA-W61N"
+        },
+        {
+          "name": "Battle axe always available",
+          "code": "RGRT-W6T6"
+        },
+        {
+          "name": "Don't fall when you walk off ledges (walk on air)",
+          "code": "RFCT-N6T2\nRFCA-N6Z4"
+        },
+        {
+          "name": "Enable Cheat Mode",
+          "code": "AL6T-0A68\nAMAT-0A3A"
+        },
+        {
+          "name": "Grappling Hook Always Available",
+          "code": "RGRA-W604"
+        },
+        {
+          "name": "Infinite Jump",
+          "code": "ACSA-WAA0"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "ACGT-VE7W"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RLGA-TR4C"
+        },
+        {
+          "name": "Invincibility (Falling still kills you)",
+          "code": "RLGA-TA4C"
+        },
+        {
+          "name": "Invincibility Does Not Last As Long",
+          "code": "DB3A-TAF2"
+        },
+        {
+          "name": "Invincibility Lasts Longer After Getting Hit",
+          "code": "AB3A-TCF2"
+        },
+        {
+          "name": "Invincible Towards Falling Off The Screen",
+          "code": "FBJT-NA36"
+        },
+        {
+          "name": "Invincible Towards Falling Off The Screen #2",
+          "code": "RFJT-N6T6"
+        },
+        {
+          "name": "Protection from most hits",
+          "code": "AKZA-TA7L"
+        },
+        {
+          "name": "Scythe Always Available",
+          "code": "RGRT-W6TG"
+        },
+        {
+          "name": "Start With 4 Blue Potions",
+          "code": "P0AT-XTVR"
+        },
+        {
+          "name": "Start With 4 Clear Potions",
+          "code": "P0AT-XTV4"
+        },
+        {
+          "name": "Start With 4 Green Potions",
+          "code": "P0AT-XTVW"
+        },
+        {
+          "name": "Start With 4 Red Potions",
+          "code": "P0AT-XTV0"
+        },
+        {
+          "name": "Super jump",
+          "code": "RGJA-W600"
+        },
+        {
+          "name": "Using An Alchemy Does Not Use Up Potions",
+          "code": "ALJA-WA74\nALJA-WA8J"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Float Jump",
+          "code": "FFC0EA:00FF"
+        },
+        {
+          "name": "Have All Red Inventory Items",
+          "code": "FFC05C:0001"
+        },
+        {
+          "name": "Have Red Eye",
+          "code": "FFC056:0001"
+        },
+        {
+          "name": "Have Red Eye, Red Arrow, And Red ?",
+          "code": "FFC058:0001"
+        },
+        {
+          "name": "Have Red Eye, Red Arrow, Red ?, 4-Way Red Arrows, Red Fire, Red Mound (?)",
+          "code": "FFC05A:0001"
+        },
+        {
+          "name": "Have Scrythe/Sickle Weapon In Inventory",
+          "code": "FFC050:0001"
+        },
+        {
+          "name": "Have Spiked-Hammer Weapon In Inventory",
+          "code": "FFC04E:0001"
+        },
+        {
+          "name": "Have Spronged Weapon In Inventory",
+          "code": "FFC054:0001"
+        },
+        {
+          "name": "Have Two-Handed Axe Weapon In Inventory",
+          "code": "FFC052:0001"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFC0D0:0012"
+        },
+        {
+          "name": "Invincible",
+          "code": "FFC0DF:0026"
+        }
+      ]
+    }
+  ]
+}

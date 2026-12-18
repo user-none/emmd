@@ -1,0 +1,50 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite energy",
+          "code": "ATMA-AA3A\nATMA-AA3T"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "E2MA-AR28"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AJEA-AA8A"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AJ5T-AA6W"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AJ5T-AA7N"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYLT-A616"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time",
+          "code": "FF7F81:0037"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "FF7F95:0007"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FF011F:00BF"
+        },
+        {
+          "name": "Jump Midair",
+          "code": "FF0109:00D0"
+        }
+      ]
+    }
+  ]
+}

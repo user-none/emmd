@@ -1,0 +1,44 @@
+{
+  "master_codes": [
+    {
+      "code": "RH9T-860T",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Fuel",
+          "code": "AJHT-CA9T"
+        },
+        {
+          "name": "Infinite Lives In Hidden \"POD\" Game",
+          "code": "AMRT-CA22"
+        },
+        {
+          "name": "Start With 9 Lives iIn Hidden \"POD\" Game",
+          "code": "BHSA-CADY"
+        },
+        {
+          "name": "Your Car Will Automatically Drive At Top Speed",
+          "code": "AJDT-CAGL"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Decent Acceleration",
+          "code": "FF2BB4:0010"
+        },
+        {
+          "name": "Maximum Acceleration",
+          "code": "FF2BB4:0025"
+        },
+        {
+          "name": "Score Keeps Climbing",
+          "code": "FF2BB4:00FF"
+        }
+      ]
+    }
+  ]
+}

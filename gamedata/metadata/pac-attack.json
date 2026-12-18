@@ -1,0 +1,176 @@
+{
+  "title": "Pac-Attack",
+  "category": "Games",
+  "developer": "Namco",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 50
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14116-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-14116"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Namco Hometek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "79587507",
+          "md5": "c3e152bcacad48d4cae994f27639a8a8",
+          "sha1": "c541dadc944882bcd3defe7fde9d5cebafe969ba",
+          "sha256": "3f787ef889826a09254e5ca24161db8339f0a423c878d21b15235294eade6d26",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pac-Attack (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Totally New, Radically Twisted\n\nMuch more than the return of the ghost-chompin' legend, Pac-Attack is a think-fast challenge and a puzzle game, too. As the blocks fall, you gotta think quick and move quicker, to line 'em up and make 'em vanish. And all the while, you better herd those ghosts for the gobbler. So limber up those thumbs and prod your brain awake... It's you and Pac-Man, on the attack. In Pac-Attack!\n\nThree Play Modes:\n- One-player\n- Two-player head-to-head\n- 100-level puzzle game, with password save and resume\n\nAwesome Audio\n\nCaution: Pac-Attack may distort your view of reality!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14116-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Pac-Panic"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-14116-50"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ebd6d5ba",
+          "md5": "fcc0d8fe72a708545d7947dc532b7da5",
+          "sha1": "d12be8da7d72f62a9e1d0e744c75f247f9f0c177",
+          "sha256": "60c9394343c8a4c1346772c55665fe9e01c91d468b6c057c72f921234291d431",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pac-Panic (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

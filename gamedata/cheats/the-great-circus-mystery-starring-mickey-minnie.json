@@ -1,0 +1,106 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-12063-00"
+      ],
+      "code": "RGAT-A6V4",
+      "required": true
+    },
+    {
+      "ids": [
+        "T-12076-00"
+      ],
+      "code": "RGAT-A6V4",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-12063-00"
+      ],
+      "game_genie": [
+        {
+          "name": "High Jump",
+          "code": "ATZT-CA58"
+        },
+        {
+          "name": "Infinite Hearts",
+          "code": "R02T-A6V2\nAVMA-CA46"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FALA-CYX8"
+        },
+        {
+          "name": "Infinite Special Power Weapon",
+          "code": "AJRA-CA4J\nAJRT-CA7W"
+        },
+        {
+          "name": "Invincibility",
+          "code": "E3MA-CA4W\nRYXT-C6YW"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Coins",
+          "code": "FF8271:0099"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-12076-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Enemies/Bosses",
+          "code": "ABMA-CAF8"
+        },
+        {
+          "name": "Infinite Coins",
+          "code": "AKJA-CA4J"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ABMA-CACW"
+        },
+        {
+          "name": "Infinite Hearts",
+          "code": "R02T-A6V2\nAVMA-CA4T"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AALA-CAD4"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FALA-CYX2"
+        },
+        {
+          "name": "Infinite Special Power",
+          "code": "AJRA-CA4C\nAJRT-CA7W"
+        },
+        {
+          "name": "Invincibility",
+          "code": "E3MA-CA4G\nRYXT-C6YN"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZMA-C6WN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF8273:000A"
+        },
+        {
+          "name": "Infinite Lives P2",
+          "code": "FF83F3:000A"
+        }
+      ]
+    }
+  ]
+}

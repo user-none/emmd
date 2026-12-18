@@ -1,0 +1,196 @@
+{
+  "title": "Aerobiz Supersonic",
+  "category": "Games",
+  "developer": "Koei",
+  "genres": [
+    "Construction and Management Simulation"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.923
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76136-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-76136"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "9377f1b5",
+          "md5": "1269f44e846a88a2de945de082428b39",
+          "sha1": "f29b148c052f50a89e3b877ce027a0d5aaa387d1",
+          "sha256": "d1d12c8696baf50b62d6a6e82f167915305ee39296c0124a148fcd4b28581561",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Aerobiz Supersonic (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Lead Your Airline into the Future!\n\nIt's the beginning of the 21st century and competition in the airline industry is heating up. As a young, ambitious CEO, it's up to you to make sure your airline is a survivor and not just another casualty. To succeed, you will have to make some tough decisions including where to fly, which planes to purchase and how to attract visitors to the cities you service. Your goal: to differentiate your airline from the rest while still turning a profit.\n\nIn Aerobiz Supersonic, fashion a powerful fleet of aircraft from more than 50 possible choices, organize routes to 89 global destinations and invest your profits in a variety of new services including amusement parks, ski resorts and airport shuttle services. And don't forget, as CEO you're still responsible for things like plane maintenance, advertising and handling those periodic emergencies such as a plane crash or employee strike.\n\nGet ready to make some tough decisions! If you make the right ones, your planes will dominate the skies of the 21st century.\n\n- Offer air service to over 80 major and minor cities around the globe\n- Select from four eras in aviation history including two futuristic scenarios\n- Purchase from an extensive list of historical, supersonic and fictitious airplanes\n- Invest in business ventures such as concert halls, golf courses and amusement parks\n- One to four player fun"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76143-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エアーマネジメントII 航空王をめざせ"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Air Management II: Koukuuou o Mezase"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-76143"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-02-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4582817b",
+          "md5": "461d82d8c84d61738c8de2dbbb543ccd",
+          "sha1": "6ed89fc3302023bc95c2bba0d45fe1d30e1c5d86",
+          "sha256": "06b99adb1fcf9f3ece8dea5e15c7be0197632c7cf0c755fcd5a9b37f86f15d4e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Air Management II - Koukuuou o Mezase (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "大空への夢、ふたたび――\n世界中の都市が今、あなたの手で結ばれる!\n\nあなたは航空会社の社長です。任期である20年の内に、世界7エリアすべてで旅客数トップを達成することが目的です。各国の人々が新たな航路の開設を待ち望んでいます。世界の航空王をめざしてください。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The dream of the skies, once again - cities all over the world are now linked by your hand!\n\nYou are the president of an airline. Your goal is to become number one in passenger numbers in all seven areas of the world within your 20-year term. People in every country are eagerly awaiting the opening of new routes. Aim to become the airline king of the world."
+        }
+      ]
+    }
+  ]
+}

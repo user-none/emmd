@@ -1,0 +1,221 @@
+{
+  "title": "Super Volleyball",
+  "category": "Games",
+  "developer": "Khaos",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.31
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-30016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-30016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Video System"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "85102799",
+          "md5": "b2007f23346c87e12f54e04aebd55f52",
+          "sha1": "3f00e7f8de50e73346cba06dd44b6dd9461d5c9c",
+          "sha256": "f5f29110397f62c9f0d7dc5a23714a112865e5603fc5e3969fb3006655a548b7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Volleyball (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Heat up the court with driving serves, tricky fakes, and in-their-face spikes! Super Volleyball puts you sweating at the service line. Enjoy player action so real you'll feel your fists smack that smokin' ball!\n\nLet the mesmerizing rhythm of the game take over as you serve overhand or underhand, run and drive, and knock back the opposition's attack with hair-raising spikes. Defend your high score with decisive blocks, set-ups, and knuckle-scraping saves.\n\nHandpick your center, setter, and ace attacker to develop your own awesome squad. Or coach world-class teams from China, Brazil, Italy, the Soviet Union and four other countries. Make player substitutions and adjust ball speed as your skills improve.\n\nCheer when your ace dives for the ball. Groan when he reels from hard returns. And look out! Those head-banging spikes can go both ways!"
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "T-30016-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "f706de79",
+          "md5": "38278437da3902525bdae75c7687ecca",
+          "sha1": "b5974d8e0a4f02fedc28cfd85977a4b37da30230",
+          "sha256": "9aa8073efab6895cae12ffe2033ce8d23856c7226f3470303362c54605fbef96",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Volleyball (USA) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-30013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーパーバレーボール"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Super Volley Ball"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-30013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Video System"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-02-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "9b5c28ea",
+          "md5": "52a44b85c2eda20d150e2e4d742ddc66",
+          "sha1": "d0a57b14dc08fad001e96de72a4111f6c9b22825",
+          "sha256": "bbfb73e61cf35ab6fb68c443a7b53b6277cc7daf0c34112eb460fdc02e4e8246",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Volley Ball (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "本格派スポーツシミュレーション"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A Full-Fledged Sports Simulation"
+        }
+      ]
+    }
+  ]
+}

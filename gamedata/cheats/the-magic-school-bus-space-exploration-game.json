@@ -1,0 +1,54 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Bus/Lives Astronaut",
+          "code": "ABHT-NABG\nADXA-NAET\nABHT-NAEJ"
+        },
+        {
+          "name": "Infinite Fuel",
+          "code": "BART-TN62"
+        },
+        {
+          "name": "Infinite Fuel Astronaut",
+          "code": "AJDT-RA7G"
+        },
+        {
+          "name": "Infinite Fuel Bus",
+          "code": "AJRT-TA7J\nAJ4T-RA52"
+        },
+        {
+          "name": "Infinite Oxygen Astronaut",
+          "code": "AMBA-RA5R"
+        },
+        {
+          "name": "Invincibility Bus/Astronaut",
+          "code": "RY1A-R602\nR12A-N6X2"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Bus/Lives Astronaut",
+          "code": "FFA5FF:0009"
+        },
+        {
+          "name": "Infinite Oxygen Astronaut",
+          "code": "FFB901:0064"
+        },
+        {
+          "name": "Infinite Ships",
+          "code": "FFB73C:0009"
+        },
+        {
+          "name": "Infinite Ships",
+          "code": "FFE646:0009"
+        },
+        {
+          "name": "Max Speed",
+          "code": "FFDC75:00FF\nFFDCB5:000A"
+        }
+      ]
+    }
+  ]
+}

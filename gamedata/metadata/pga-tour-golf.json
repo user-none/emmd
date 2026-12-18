@@ -1,0 +1,215 @@
+{
+  "title": "PGA Tour Golf",
+  "category": "Games",
+  "developer": "Sterling Silver Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50086-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "7002"
+        },
+        {
+          "region": "eu",
+          "number": "E142SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-04"
+        },
+        {
+          "region": "eu",
+          "date": "1991-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "0489ff8e",
+          "md5": "b40a7bff341839b9d8d31cc9d37d944b",
+          "sha1": "73935bfbdf63d3400284a16e464286b7630964aa",
+          "sha256": "ecb177942e71080cadf7008a5c4a3991dfce4e3e08f601f2ae4f8faef4ededdf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "PGA Tour Golf (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Only Game to Make the PGA TOUR Cut\n\nYou're about to enter the world of big-time golf. A huge crowd surrounds the 18th hole of THE PLAYERS Championship. After 27,032 yards, 71 holes, and 4 rounds, a 23-foot birdie putt stands between you and your first tournament victory. In PGA TOUR Golf you get it all. The excitement, the fun, the challenge and the rewards of the real PGA TOUR.\n\nCompete against 60 PGA TOUR pros. All with their real life stats.\n\n- Battery Backup saves tournaments, players, and stats.\n- Track real stats like total earnings, longest drive, par breakers, and more.\n- Special shots: chips, punches, and fringe putts.\n- Digitized sounds: cheers, groans, birds, splashing water, and more.\n- Over 10 ball lies including divots, heavy rough, and menacing sand."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev 1",
+      "id": "T-50086-02",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "7002"
+        },
+        {
+          "region": "eu",
+          "number": "E142SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "c1f0b4e1",
+          "md5": "50b00d9ac86fb44aeb9c71882c92da4a",
+          "sha1": "1b173a1b674a6d5bdcd539c4fe8fe984586c3a8a",
+          "sha256": "33c3035f7114267bed4bb0b843a413b1128e49ddac15036e0eaedb596d960a7e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "PGA Tour Golf (USA, Europe) (Rev 1)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

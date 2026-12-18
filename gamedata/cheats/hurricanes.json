@@ -1,0 +1,30 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AMDT-AA90\nAM1A-AA9C"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AMLT-AA3G"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ELNT-AN98\nDCPA-AN2L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FF2C1D:003F"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF038D:0099"
+        }
+      ]
+    }
+  ]
+}

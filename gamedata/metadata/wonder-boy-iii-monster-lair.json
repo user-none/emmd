@@ -1,0 +1,128 @@
+{
+  "title": "Wonder Boy III: Monster Lair",
+  "category": "Games",
+  "developer": "Aicom",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.3431
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 47
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 41
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 76
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4025-00",
+      "regions": [
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ワンダーボーイIII モンスターレア"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4025"
+        },
+        {
+          "region": "eu",
+          "number": "1108"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-12-22"
+        },
+        {
+          "region": "eu",
+          "date": "1991-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "c24bc5e4",
+          "md5": "17f53791945ce7ccd83a4e812e3705e4",
+          "sha1": "1fd3f77a2223ebeda547b81e49f3dfc9d0197439",
+          "sha256": "cdf3cf49fdc1d2af7c4afee566ee0178cac8c6225782419290878e4f359f8579",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wonder Boy III - Monster Lair (Japan, Europe) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "They're ferocious, beastly, wicked - you name it. That's right. The monsters from the far ends of the universe have invaded! They've pillaged Xenobia and now they're heading for your town! Join Leo and Priscilla and destroy them before it's too late to save the world!"
+        }
+      ]
+    }
+  ]
+}

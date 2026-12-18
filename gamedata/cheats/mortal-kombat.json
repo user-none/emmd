@@ -1,0 +1,2043 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-8118600"
+      ],
+      "game_genie": [
+        {
+          "name": "'Counter of might' fills automatically",
+          "code": "DBSA-CA9A"
+        },
+        {
+          "name": "(wood) doesn't break in (test your might)",
+          "code": "A7WT-CASY"
+        },
+        {
+          "name": "After 1st round, most fights are at the Palace Gates",
+          "code": "AEJT-DA9W"
+        },
+        {
+          "name": "After 1st round, most fights are in Goro's Lair",
+          "code": "AYJT-DA9W"
+        },
+        {
+          "name": "After 1st round, most fights are in the Throne Room",
+          "code": "ATJT-DA9W"
+        },
+        {
+          "name": "After 1st round, most fights are in the Warrior Shrine",
+          "code": "AJJT-DA9W"
+        },
+        {
+          "name": "After First Match Always Fight On Pit Stage",
+          "code": "ANJT-DA9W"
+        },
+        {
+          "name": "all characters have sonya voice in (test your might)",
+          "code": "A3RT-CARE"
+        },
+        {
+          "name": "all fighters can do a round house auto sweep attack",
+          "code": "AR8A-AADE"
+        },
+        {
+          "name": "all objects doesn't break when you go pass the red line in (test your might)",
+          "code": "A3RT-CAPN"
+        },
+        {
+          "name": "All throws do maximum damage",
+          "code": "8C7T-AAA2"
+        },
+        {
+          "name": "All throws do more damage",
+          "code": "SC7T-AAA2"
+        },
+        {
+          "name": "All throws do no damage",
+          "code": "AC7T-AAA2"
+        },
+        {
+          "name": "Alot Of Damage For Both Players",
+          "code": "ABET-AACJ"
+        },
+        {
+          "name": "always fight at goro's lair",
+          "code": "AYLA-ABTR"
+        },
+        {
+          "name": "Always fight Goro",
+          "code": "A82T-B67C\nA6JT-DA4E\nRG2T-A6ZA"
+        },
+        {
+          "name": "Always fight in the Courtyard",
+          "code": "A2JT-DA9W"
+        },
+        {
+          "name": "Always fight Johnny Cage",
+          "code": "AC2T-B67C\nAAJT-DA4E\nRG2T-A6ZA"
+        },
+        {
+          "name": "Always fight Kano",
+          "code": "AG2T-B67C\nAEJT-DA4E\nRG2T-A6ZA"
+        },
+        {
+          "name": "Always fight Liu Kang",
+          "code": "AR2T-B67C\nANJT-DA4E\nRG2T-A6ZA"
+        },
+        {
+          "name": "Always Fight on Pit Stage",
+          "code": "ANJT-DA9W\n9T8T-DCBN\nAN8T-CVBR\n1Y8T-CZKT"
+        },
+        {
+          "name": "Always fight Rayden",
+          "code": "AL2T-B67C\nAJJT-DA4E\nRG2T-A6ZA"
+        },
+        {
+          "name": "Always fight Scorpion",
+          "code": "AW2T-B67C\nATJT-DA4E\nRG2T-A6ZA"
+        },
+        {
+          "name": "Always Fight Shang Tsung",
+          "code": "BC2T-B67C\nBAJT-DA4E\nRG2T-A6ZA"
+        },
+        {
+          "name": "Always Fight Shang Tsung",
+          "code": "BC2T-B67C\nRG2T-A6ZA"
+        },
+        {
+          "name": "Always fight Sonya Blade",
+          "code": "A42T-B67C\nA2JT-DA4E\nRG2T-A6ZA"
+        },
+        {
+          "name": "Always fight Sub-Zero",
+          "code": "A02T-B67C\nAYJT-DA4E\nRG2T-A6ZA"
+        },
+        {
+          "name": "Always get Flawless Victory bonus",
+          "code": "AKXA-AA22"
+        },
+        {
+          "name": "always stone in (test your might)",
+          "code": "BP4A-CAPA"
+        },
+        {
+          "name": "Always Win",
+          "code": "ABRT-AA7L"
+        },
+        {
+          "name": "always wood in (test your might)",
+          "code": "AP4A-CAPA"
+        },
+        {
+          "name": "Auto blocking for both players",
+          "code": "AB8T-AA20"
+        },
+        {
+          "name": "automatic morphin nut punch for CPU",
+          "code": "ADFA-AA00"
+        },
+        {
+          "name": "Blood Stay On The Ground",
+          "code": "JJXT-AXF0"
+        },
+        {
+          "name": "both opponents always get pushed back from hits",
+          "code": "AV8T-AA30"
+        },
+        {
+          "name": "both opponents are green like reptile",
+          "code": "A31T-AC4A"
+        },
+        {
+          "name": "both opponents are invincible",
+          "code": "AB8T-AA2W"
+        },
+        {
+          "name": "both opponents are invincible",
+          "code": "BV8T-AA80"
+        },
+        {
+          "name": "both opponents are invisible and invincible",
+          "code": "ABBT-AAT4"
+        },
+        {
+          "name": "both opponents attack quicker",
+          "code": "AXDA-AA5L"
+        },
+        {
+          "name": "both opponents can still be attacked when blocking",
+          "code": "AB8T-AAA0"
+        },
+        {
+          "name": "both opponents can't grab",
+          "code": "A86T-AAR4\nAGMA-AABW"
+        },
+        {
+          "name": "both opponents health decrease to danger",
+          "code": "A3ET-AA7T"
+        },
+        {
+          "name": "both opponents take less damage",
+          "code": "A3ET-BA7C"
+        },
+        {
+          "name": "both opponents take less damage and get 99999999 hi-score with one hit",
+          "code": "A3ET-BA7E"
+        },
+        {
+          "name": "Both Players Can Hit Anywhere",
+          "code": "AB8A-AAH2\nAB8A-AASN"
+        },
+        {
+          "name": "Both Players Cant Lose",
+          "code": "ABET-AAC6"
+        },
+        {
+          "name": "Both Players Never Back Up When Being Punched",
+          "code": "J8AT-AA1G"
+        },
+        {
+          "name": "Brown border surrounding screen on Courtyard Stage",
+          "code": "PEGA-ADLC"
+        },
+        {
+          "name": "Can choose up to 99 credits in the Options screen",
+          "code": "NGJA-CEAE\nNNJT-CADC"
+        },
+        {
+          "name": "Cannonball does maximum damage",
+          "code": "A6MA-D99N"
+        },
+        {
+          "name": "Cannonball does more damage",
+          "code": "A6MA-DY1N"
+        },
+        {
+          "name": "Cannonball does no damage",
+          "code": "A6MA-CAHN"
+        },
+        {
+          "name": "character doesn't move in (test your might)",
+          "code": "A3RT-CAA4"
+        },
+        {
+          "name": "characters invisible in (test your might)",
+          "code": "AKYA-CADA"
+        },
+        {
+          "name": "Cheat menu is always enabled.",
+          "code": "RFDT-C6WG"
+        },
+        {
+          "name": "choose your fighter at (test your might)",
+          "code": "A3RA-CH78"
+        },
+        {
+          "name": "CPU always do fly kicks",
+          "code": "DXFA-AM00"
+        },
+        {
+          "name": "CPU always do fly punch",
+          "code": "DDFA-AZ00"
+        },
+        {
+          "name": "CPU always do winning pose",
+          "code": "HXFA-AB00"
+        },
+        {
+          "name": "CPU always do winning pose and automatic fatality bouns",
+          "code": "HDFA-AB00"
+        },
+        {
+          "name": "Cpu Always Doing Power Moves",
+          "code": "ADDT-AA4R"
+        },
+        {
+          "name": "CPU always get there head knocked off (better then the other one i made)",
+          "code": "MDFA-AB00"
+        },
+        {
+          "name": "CPU always get there head knocked off (Mid air)",
+          "code": "5DFA-AB00"
+        },
+        {
+          "name": "CPU always hit in the nuts",
+          "code": "BXFA-AA00"
+        },
+        {
+          "name": "CPU always jump away (standing animation)",
+          "code": "MXFA-AS00"
+        },
+        {
+          "name": "CPU always pushed hard",
+          "code": "YXFA-AP00"
+        },
+        {
+          "name": "CPU always teleports",
+          "code": "GXFA-AS00"
+        },
+        {
+          "name": "CPU can't block your attacks",
+          "code": "ACAA-AB7T"
+        },
+        {
+          "name": "CPU can't follow you",
+          "code": "AXFA-AA34"
+        },
+        {
+          "name": "CPU can't jump away from you (standing animation)",
+          "code": "NXFA-AS00"
+        },
+        {
+          "name": "CPU doesn't fight back sometimes",
+          "code": "EXFA-AB00"
+        },
+        {
+          "name": "CPU follows you slow",
+          "code": "AXFA-AA32"
+        },
+        {
+          "name": "CPU head always explode",
+          "code": "PDFA-AB00"
+        },
+        {
+          "name": "CPU head always explode with no blood",
+          "code": "TDFA-AB00"
+        },
+        {
+          "name": "CPU is green like reptile",
+          "code": "A31T-AA4A"
+        },
+        {
+          "name": "CPU jump backwards flipping automatically",
+          "code": "CDFA-AA00"
+        },
+        {
+          "name": "CPU jump in the air (standing animation)",
+          "code": "1DFA-AA00"
+        },
+        {
+          "name": "CPU or player 2 always win",
+          "code": "A3RT-AAPN"
+        },
+        {
+          "name": "CPU side punch you",
+          "code": "XXFA-AS00"
+        },
+        {
+          "name": "Create blood",
+          "code": "ABNT-CABN"
+        },
+        {
+          "name": "Crouched Kick does maximum damage",
+          "code": "AJMA-D934"
+        },
+        {
+          "name": "Crouched Kick does maximum damage",
+          "code": "AJNT-D95A"
+        },
+        {
+          "name": "Crouched Kick does maximum damage",
+          "code": "AJRT-D92C"
+        },
+        {
+          "name": "Crouched Kick does maximum damage",
+          "code": "AYLA-D94W"
+        },
+        {
+          "name": "Crouched Kick does maximum damage",
+          "code": "AYMT-D98E"
+        },
+        {
+          "name": "Crouched Kick does maximum damage",
+          "code": "AYPT-D92A"
+        },
+        {
+          "name": "Crouched Kick does more damage",
+          "code": "AJMA-DTB4"
+        },
+        {
+          "name": "Crouched Kick does more damage",
+          "code": "AJNT-DTDA"
+        },
+        {
+          "name": "Crouched Kick does more damage",
+          "code": "AJRT-DTAC"
+        },
+        {
+          "name": "Crouched Kick does more damage",
+          "code": "AYLA-D2LW"
+        },
+        {
+          "name": "Crouched Kick does more damage",
+          "code": "AYMT-D2RE"
+        },
+        {
+          "name": "Crouched Kick does more damage",
+          "code": "AYPT-D2JA"
+        },
+        {
+          "name": "Crouched Kick does no damage",
+          "code": "AJMA-CAB4"
+        },
+        {
+          "name": "Crouched Kick does no damage",
+          "code": "AJNT-CADA"
+        },
+        {
+          "name": "Crouched Kick does no damage",
+          "code": "AJRT-CAAC"
+        },
+        {
+          "name": "Crouched Kick does no damage",
+          "code": "AYLA-CACW"
+        },
+        {
+          "name": "Crouched Kick does no damage",
+          "code": "AYMT-CAGE"
+        },
+        {
+          "name": "Crouched Kick does no damage",
+          "code": "AYPT-CAAA"
+        },
+        {
+          "name": "Dark battle",
+          "code": "AYWA-ABAC"
+        },
+        {
+          "name": "Dark characters at the choose your fighter screen",
+          "code": "AYLT-ABT0"
+        },
+        {
+          "name": "Darkness",
+          "code": "A2PA-AA8W"
+        },
+        {
+          "name": "Do A Finish Move On Your Opponent And You Have Defeated Reptile 10000000",
+          "code": "ABXA-AAPC"
+        },
+        {
+          "name": "Doing Sub-Zero Fatality 2 The Opponent Head Disappear",
+          "code": "ARRA-AACC"
+        },
+        {
+          "name": "Each round is 10 seconds",
+          "code": "CBRA-AAEA"
+        },
+        {
+          "name": "Each round is 30 seconds",
+          "code": "GBRA-AAEA"
+        },
+        {
+          "name": "Each round is 60 seconds",
+          "code": "NBRA-AAEA"
+        },
+        {
+          "name": "Each round is 90 seconds",
+          "code": "WBRA-AAEA"
+        },
+        {
+          "name": "fatality 100000",
+          "code": "AKXA-AARJ"
+        },
+        {
+          "name": "Fight Never Ends",
+          "code": "ABRT-AA76"
+        },
+        {
+          "name": "fight or finish him or her does show up on screen",
+          "code": "AVJA-AAPW"
+        },
+        {
+          "name": "Fight or finish him or her stay on screen",
+          "code": "APHT-ABYL"
+        },
+        {
+          "name": "finish sonya only",
+          "code": "AFSA-ABAR"
+        },
+        {
+          "name": "Fireball does maximum",
+          "code": "A2PA-D95T"
+        },
+        {
+          "name": "Fireball does maximum damage",
+          "code": "A2LT-D762"
+        },
+        {
+          "name": "Fireball does more damage",
+          "code": "A2LT-C0Y2"
+        },
+        {
+          "name": "Fireball does more damage",
+          "code": "A2PA-C0XT"
+        },
+        {
+          "name": "Fireball does no damage",
+          "code": "A2LT-CAE2"
+        },
+        {
+          "name": "Fireball does no damage",
+          "code": "A2PA-CADT"
+        },
+        {
+          "name": "Flying Punch does maximum damage",
+          "code": "A2LA-D97N"
+        },
+        {
+          "name": "Flying Punch does maximum damage",
+          "code": "A2LT-D976"
+        },
+        {
+          "name": "Flying Punch does maximum damage",
+          "code": "A2NA-D92N"
+        },
+        {
+          "name": "Flying Punch does maximum damage",
+          "code": "A2NA-D98T"
+        },
+        {
+          "name": "Flying Punch does maximum damage",
+          "code": "A2PT-D94J"
+        },
+        {
+          "name": "Flying Punch does maximum damage",
+          "code": "A2RA-D960"
+        },
+        {
+          "name": "Flying Punch does more damage",
+          "code": "A2LA-C0ZN"
+        },
+        {
+          "name": "Flying Punch does more damage",
+          "code": "A2LT-C0Z6"
+        },
+        {
+          "name": "Flying Punch does more damage",
+          "code": "A2NA-C00T"
+        },
+        {
+          "name": "Flying Punch does more damage",
+          "code": "A2NA-C0TN"
+        },
+        {
+          "name": "Flying Punch does more damage",
+          "code": "A2PT-C0WJ"
+        },
+        {
+          "name": "Flying Punch does more damage",
+          "code": "A2RA-C0Y0"
+        },
+        {
+          "name": "Flying Punch does no damage",
+          "code": "A2LA-CAFN"
+        },
+        {
+          "name": "Flying Punch does no damage",
+          "code": "A2LT-CAF6"
+        },
+        {
+          "name": "Flying Punch does no damage",
+          "code": "A2NA-CAAN"
+        },
+        {
+          "name": "Flying Punch does no damage",
+          "code": "A2NA-CAGT"
+        },
+        {
+          "name": "Flying Punch does no damage",
+          "code": "A2PT-CACJ"
+        },
+        {
+          "name": "Flying Punch does no damage",
+          "code": "A2RA-CAE0"
+        },
+        {
+          "name": "Flying Thunderbolt does maximum damage",
+          "code": "A6NA-D950"
+        },
+        {
+          "name": "Flying Thunderbolt does more damage",
+          "code": "A6NA-DYX0"
+        },
+        {
+          "name": "Flying Thunderbolt does no damage",
+          "code": "A6NA-CAD0"
+        },
+        {
+          "name": "Foot Sweep does maximum damage",
+          "code": "AYKT-D98Y"
+        },
+        {
+          "name": "Foot Sweep does maximum damage",
+          "code": "AYMA-D93J"
+        },
+        {
+          "name": "Foot Sweep does maximum damage",
+          "code": "AYMT-D97A"
+        },
+        {
+          "name": "Foot Sweep does maximum damage",
+          "code": "AYNT-D94R"
+        },
+        {
+          "name": "Foot Sweep does maximum damage",
+          "code": "AYPA-D986"
+        },
+        {
+          "name": "Foot Sweep does maximum damage",
+          "code": "AYRA-D988"
+        },
+        {
+          "name": "Foot Sweep does more damage",
+          "code": "AYKT-D2RY"
+        },
+        {
+          "name": "Foot Sweep does more damage",
+          "code": "AYMA-D2KJ"
+        },
+        {
+          "name": "Foot Sweep does more damage",
+          "code": "AYMT-D2PA"
+        },
+        {
+          "name": "Foot Sweep does more damage",
+          "code": "AYNT-D2LR"
+        },
+        {
+          "name": "Foot Sweep does more damage",
+          "code": "AYPA-D2R6"
+        },
+        {
+          "name": "Foot Sweep does more damage",
+          "code": "AYRA-D2R8"
+        },
+        {
+          "name": "Foot Sweep does no damage",
+          "code": "AYKT-CAGY"
+        },
+        {
+          "name": "Foot Sweep does no damage",
+          "code": "AYMA-CABJ"
+        },
+        {
+          "name": "Foot Sweep does no damage",
+          "code": "AYMT-CAFA"
+        },
+        {
+          "name": "Foot Sweep does no damage",
+          "code": "AYNT-CACR"
+        },
+        {
+          "name": "Foot Sweep does no damage",
+          "code": "AYPA-CAG6"
+        },
+        {
+          "name": "Foot Sweep does no damage",
+          "code": "AYRA-CAG8"
+        },
+        {
+          "name": "fuzzy TV",
+          "code": "A3DT-AA56"
+        },
+        {
+          "name": "game doesn't shake in battle",
+          "code": "YWZA-AVCT"
+        },
+        {
+          "name": "game gets bigger at choose your fighter screen and in battle",
+          "code": "ATPA-A3RR"
+        },
+        {
+          "name": "game over",
+          "code": "A3RT-AAAN"
+        },
+        {
+          "name": "Head Blow does maximum damage",
+          "code": "A2MT-D956"
+        },
+        {
+          "name": "Head Blow does maximum damage",
+          "code": "AYLA-D926"
+        },
+        {
+          "name": "Head Blow does maximum damage",
+          "code": "AYMA-D94N"
+        },
+        {
+          "name": "Head Blow does maximum damage",
+          "code": "AYNT-D95W"
+        },
+        {
+          "name": "Head Blow does maximum damage",
+          "code": "AYPA-D94N"
+        },
+        {
+          "name": "Head Blow does maximum damage",
+          "code": "AYRA-D95W"
+        },
+        {
+          "name": "Head Blow does more damage",
+          "code": "A2MT-CTX6"
+        },
+        {
+          "name": "Head Blow does more damage",
+          "code": "AYLA-D2J6"
+        },
+        {
+          "name": "Head Blow does more damage",
+          "code": "AYMA-D2LN"
+        },
+        {
+          "name": "Head Blow does more damage",
+          "code": "AYNT-D2MW"
+        },
+        {
+          "name": "Head Blow does more damage",
+          "code": "AYPA-D2LN"
+        },
+        {
+          "name": "Head Blow does more damage",
+          "code": "AYRA-D2MW"
+        },
+        {
+          "name": "Head Blow does no damage",
+          "code": "A2MT-CAD6"
+        },
+        {
+          "name": "Head Blow does no damage",
+          "code": "AYLA-CAA6"
+        },
+        {
+          "name": "Head Blow does no damage",
+          "code": "AYMA-CACN"
+        },
+        {
+          "name": "Head Blow does no damage",
+          "code": "AYNT-CADW"
+        },
+        {
+          "name": "Head Blow does no damage",
+          "code": "AYPA-CACN"
+        },
+        {
+          "name": "Head Blow does no damage",
+          "code": "AYRA-CADW"
+        },
+        {
+          "name": "health decrease to danger when hit for both opponents",
+          "code": "A3ET-AA74"
+        },
+        {
+          "name": "health goes straight to danger when hit for both opponents",
+          "code": "A3ET-AA76"
+        },
+        {
+          "name": "High Kick does maximum damage",
+          "code": "AYKT-D992"
+        },
+        {
+          "name": "High Kick does maximum damage",
+          "code": "AYLT-D99A"
+        },
+        {
+          "name": "High Kick does maximum damage",
+          "code": "AYMT-D980"
+        },
+        {
+          "name": "High Kick does maximum damage",
+          "code": "AYNA-D99Y"
+        },
+        {
+          "name": "High Kick does maximum damage",
+          "code": "AYPT-D92W"
+        },
+        {
+          "name": "High Kick does maximum damage",
+          "code": "AYRA-D974"
+        },
+        {
+          "name": "High Kick does more damage",
+          "code": "AYKT-DJ12"
+        },
+        {
+          "name": "High Kick does more damage",
+          "code": "AYLT-CT1A"
+        },
+        {
+          "name": "High Kick does more damage",
+          "code": "AYMT-CT00"
+        },
+        {
+          "name": "High Kick does more damage",
+          "code": "AYNA-CL1Y"
+        },
+        {
+          "name": "High Kick does more damage",
+          "code": "AYPT-CTTW"
+        },
+        {
+          "name": "High Kick does more damage",
+          "code": "AYRA-CTZ4"
+        },
+        {
+          "name": "High Kick does no damage",
+          "code": "AYKT-CAH2"
+        },
+        {
+          "name": "High Kick does no damage",
+          "code": "AYLT-CAHA"
+        },
+        {
+          "name": "High Kick does no damage",
+          "code": "AYMT-CAG0"
+        },
+        {
+          "name": "High Kick does no damage",
+          "code": "AYNA-CAHY"
+        },
+        {
+          "name": "High Kick does no damage",
+          "code": "AYPT-CAAW"
+        },
+        {
+          "name": "High Kick does no damage",
+          "code": "AYRA-CAF4"
+        },
+        {
+          "name": "High Punch does maximum damage",
+          "code": "AELA-D95E"
+        },
+        {
+          "name": "High Punch does maximum damage",
+          "code": "AEMA-D92E"
+        },
+        {
+          "name": "High Punch does maximum damage",
+          "code": "AEMT-D94G"
+        },
+        {
+          "name": "High Punch does maximum damage",
+          "code": "AENT-D722"
+        },
+        {
+          "name": "High Punch does maximum damage",
+          "code": "AERA-D936"
+        },
+        {
+          "name": "High Punch does more damage",
+          "code": "AELA-D6DE"
+        },
+        {
+          "name": "High Punch does more damage",
+          "code": "AEMA-D6AE"
+        },
+        {
+          "name": "High Punch does more damage",
+          "code": "AEMT-D6CG"
+        },
+        {
+          "name": "High Punch does more damage",
+          "code": "AENT-D6A2"
+        },
+        {
+          "name": "High Punch does more damage",
+          "code": "AERA-D6B6"
+        },
+        {
+          "name": "High Punch does no damage",
+          "code": "AELA-CADE"
+        },
+        {
+          "name": "High Punch does no damage",
+          "code": "AEMA-CAAE"
+        },
+        {
+          "name": "High Punch does no damage",
+          "code": "AEMT-CACG"
+        },
+        {
+          "name": "High Punch does no damage",
+          "code": "AENT-CAA2"
+        },
+        {
+          "name": "High Punch does no damage",
+          "code": "AERA-CAB6"
+        },
+        {
+          "name": "Hit Anywhere Both Players",
+          "code": "CV8A-AA9R"
+        },
+        {
+          "name": "hold down to morphin",
+          "code": "AMAT-AATC"
+        },
+        {
+          "name": "Infinite Bonus Time",
+          "code": "9VTT-DCSL\nBFTT-CAHN\n93TT-CZSR\nJBTT-C4H0\nRFTT-C612"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9VRA-BGSA\nSBRA-AAHC"
+        },
+        {
+          "name": "infinite health for both opponents",
+          "code": "A3ET-AA78"
+        },
+        {
+          "name": "Infinite Health For Both Players",
+          "code": "ABET-AAC0"
+        },
+        {
+          "name": "infinite health for CPU",
+          "code": "AXFA-AA38"
+        },
+        {
+          "name": "Infinite HP for player 1",
+          "code": "P2JT-AETA\nE2JT-AAAC"
+        },
+        {
+          "name": "Infinite HP for player 2",
+          "code": "P2JT-AETJ\nE2JT-AAAL"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "A3RT-AAYR"
+        },
+        {
+          "name": "Infinite time",
+          "code": "AKRA-AA7N"
+        },
+        {
+          "name": "Infinite time for 'Test Your Might'",
+          "code": "AVTT-CA5T"
+        },
+        {
+          "name": "infinite time for (test your might)",
+          "code": "A7RT-CAAC"
+        },
+        {
+          "name": "Intro Credits Go Faster",
+          "code": "ABNT-CAAL\nAC3T-CAAR\nACVA-CAET\nABNT-CAG8\nREYT-C6XW"
+        },
+        {
+          "name": "Invincibility",
+          "code": "9F8T-A6T0\nD78T-AAA2\nJB8T-B124\nRF8T-A6T6\nFH7V-9ALA\nBM7V-8ACC\n9X7V-9DLE\n997V-994G\nGX7V-81WJ\nAX7V-8R4L\n9D7V-86WN\nD57V-944R\n9D7V-86WT\nLX7V-944W"
+        },
+        {
+          "name": "Invisible Characters With Shadows",
+          "code": "ABCA-BBAA"
+        },
+        {
+          "name": "Invisible Characters With Shadows",
+          "code": "ABCA-BBJA"
+        },
+        {
+          "name": "It Doesn't Get Dark When Doing Kano Fatality And He Can Still Grab The Opponents Heart When You Run Out Of Time",
+          "code": "AREA-AAAC"
+        },
+        {
+          "name": "Johnny Cage - Press HP or LP",
+          "code": "CWFA-AA62"
+        },
+        {
+          "name": "johnny cage [BLACK]",
+          "code": "A31T-AA8E"
+        },
+        {
+          "name": "johnny cage always wins for player 2 or CPU only",
+          "code": "B3WT-AAWL"
+        },
+        {
+          "name": "Johnny Cage Shadow Kick Doesn't Stay Up Long",
+          "code": "ARHA-AAAA"
+        },
+        {
+          "name": "Jump Kick does maximum damage",
+          "code": "AYLA-D94A"
+        },
+        {
+          "name": "Jump Kick does maximum damage",
+          "code": "AYMA-D76C"
+        },
+        {
+          "name": "Jump Kick does maximum damage",
+          "code": "AYMT-D96R"
+        },
+        {
+          "name": "Jump Kick does maximum damage",
+          "code": "AYNT-D97J"
+        },
+        {
+          "name": "Jump Kick does maximum damage",
+          "code": "AYPA-D98L"
+        },
+        {
+          "name": "Jump Kick does maximum damage",
+          "code": "AYRA-D97J"
+        },
+        {
+          "name": "Jump Kick does more damage",
+          "code": "AYLA-D2LA"
+        },
+        {
+          "name": "Jump Kick does more damage",
+          "code": "AYMA-D2NC"
+        },
+        {
+          "name": "Jump Kick does more damage",
+          "code": "AYMT-D2NR"
+        },
+        {
+          "name": "Jump Kick does more damage",
+          "code": "AYNT-D2PJ"
+        },
+        {
+          "name": "Jump Kick does more damage",
+          "code": "AYPA-D2RL"
+        },
+        {
+          "name": "Jump Kick does more damage",
+          "code": "AYRA-D2PJ"
+        },
+        {
+          "name": "Jump Kick does no damage",
+          "code": "AYLA-CACA"
+        },
+        {
+          "name": "Jump Kick does no damage",
+          "code": "AYMA-CAEC"
+        },
+        {
+          "name": "Jump Kick does no damage",
+          "code": "AYMT-CAER"
+        },
+        {
+          "name": "Jump Kick does no damage",
+          "code": "AYNT-CAFJ"
+        },
+        {
+          "name": "Jump Kick does no damage",
+          "code": "AYPA-CAGL"
+        },
+        {
+          "name": "Jump Kick does no damage",
+          "code": "AYRA-CAFJ"
+        },
+        {
+          "name": "kano [BLACK]",
+          "code": "A31T-AA8J"
+        },
+        {
+          "name": "Kano Cannon Ball Does A High Punch Attack",
+          "code": "ARFA-AATJ"
+        },
+        {
+          "name": "Kano Cannon Ball Doesn't Bounce Up When Hitting The Opponent",
+          "code": "ARFA-AAWJ"
+        },
+        {
+          "name": "Kano Cannon Ball Doesn't Go Anywhere",
+          "code": "ARFA-AAVA"
+        },
+        {
+          "name": "Kano Cannon Ball Doesn't Hit The Opponent",
+          "code": "ARFA-AATL"
+        },
+        {
+          "name": "Kano Cannon Ball Doesn't Rotate When Hitting The Opponent",
+          "code": "ARFA-AAWN"
+        },
+        {
+          "name": "Kano Cannon Ball Goes Down When Hitting The Opponent",
+          "code": "ARFA-AAV6"
+        },
+        {
+          "name": "Kano Doesn't Move When Landing From His Cannon Ball Attack",
+          "code": "ARFA-AAW2"
+        },
+        {
+          "name": "Kano Gets Hit In The Face When Landing From His Cannon Ball Attack",
+          "code": "ARFA-AAW8"
+        },
+        {
+          "name": "Kano Grab The Opponent Heart And Fall Down While The Heart is In The Air When Doing His Fatality",
+          "code": "AREA-AACE"
+        },
+        {
+          "name": "Kano Grab The Opponent Heart Fast",
+          "code": "AREA-AABG"
+        },
+        {
+          "name": "Kano Grab The Opponent Heart Making Him or Her Ducking When Doing Kano Fatality",
+          "code": "AREA-AACT"
+        },
+        {
+          "name": "Kano Grab The Opponent Heart Pushing Him or Her Backwards When Doing Kano Fatality",
+          "code": "AREA-AACN"
+        },
+        {
+          "name": "Kano Grab The Opponent Heart Sending Him or Her To The Other Side Of The Screen In Mid Air When Doing Kano Fatality",
+          "code": "AREA-AACJ"
+        },
+        {
+          "name": "Kano Grab The Opponent Heart When Walking",
+          "code": "AREA-AAAT"
+        },
+        {
+          "name": "Kano Grab The Opponent Heart With His Hand In There Chest Still When Doing His Fatality",
+          "code": "AREA-AABW"
+        },
+        {
+          "name": "Kano Grab The Opponents Heart Fast",
+          "code": "AREA-AAAG"
+        },
+        {
+          "name": "Kano Just Walks When Doing His Fatality",
+          "code": "AREA-AAAN"
+        },
+        {
+          "name": "Kano Only Grab The Opponent Chest When You Do His Fatality",
+          "code": "AREA-AABE"
+        },
+        {
+          "name": "Kano Press - Press HP or LP",
+          "code": "B4DT-AA9A"
+        },
+        {
+          "name": "Kano Stands When Doing His Cannon Ball Attack",
+          "code": "ARFA-AATY"
+        },
+        {
+          "name": "Kano Stays In The Cannon Ball Roll When Landing From His Cannon Ball Attack",
+          "code": "ARFA-AAWY"
+        },
+        {
+          "name": "Kano Stop Rolling When Doing His Cannon Ball Attack",
+          "code": "ARFA-AATC"
+        },
+        {
+          "name": "Knee does maximum damage",
+          "code": "ATLA-D93R"
+        },
+        {
+          "name": "Knee does maximum damage",
+          "code": "ATMA-D948"
+        },
+        {
+          "name": "Knee does maximum damage",
+          "code": "ATMT-D95L"
+        },
+        {
+          "name": "Knee does maximum damage",
+          "code": "ATNT-DS6E"
+        },
+        {
+          "name": "Knee does maximum damage",
+          "code": "ATPA-D972"
+        },
+        {
+          "name": "Knee does maximum damage",
+          "code": "ATRA-D95A"
+        },
+        {
+          "name": "Knee does more damage",
+          "code": "ATLA-CTVR"
+        },
+        {
+          "name": "Knee does more damage",
+          "code": "ATMA-CTW8"
+        },
+        {
+          "name": "Knee does more damage",
+          "code": "ATMT-CTXL"
+        },
+        {
+          "name": "Knee does more damage",
+          "code": "ATNT-CTYE"
+        },
+        {
+          "name": "Knee does more damage",
+          "code": "ATPA-CTZ2"
+        },
+        {
+          "name": "Knee does more damage",
+          "code": "ATRA-CTXA"
+        },
+        {
+          "name": "Knee does no damage",
+          "code": "ATLA-CABR"
+        },
+        {
+          "name": "Knee does no damage",
+          "code": "ATMA-CAC8"
+        },
+        {
+          "name": "Knee does no damage",
+          "code": "ATMT-CADL"
+        },
+        {
+          "name": "Knee does no damage",
+          "code": "ATNT-CAEE"
+        },
+        {
+          "name": "Knee does no damage",
+          "code": "ATPA-CAF2"
+        },
+        {
+          "name": "Knee does no damage",
+          "code": "ATRA-CADA"
+        },
+        {
+          "name": "Knife does maximum damage",
+          "code": "A2MT-D93C"
+        },
+        {
+          "name": "Knife does more damage",
+          "code": "A2MT-C0VC"
+        },
+        {
+          "name": "Knife does no damage",
+          "code": "A2MT-CABC"
+        },
+        {
+          "name": "Leg Grab does maximum damage",
+          "code": "AAKT-D98C"
+        },
+        {
+          "name": "Leg Grab does more damage",
+          "code": "AAKT-CTRC"
+        },
+        {
+          "name": "Lightning does maximum damage",
+          "code": "A2NA-D97N"
+        },
+        {
+          "name": "Lightning does more damage",
+          "code": "A2NA-C0ZN"
+        },
+        {
+          "name": "Lightning does no damage",
+          "code": "A2NA-CAFN"
+        },
+        {
+          "name": "Liu Kang - Press Down",
+          "code": "ALHT-AA2L"
+        },
+        {
+          "name": "liu kang [BLACK]",
+          "code": "A31T-AA8T"
+        },
+        {
+          "name": "Losing character doesn't stand up for fatality",
+          "code": "NBSA-ADBR"
+        },
+        {
+          "name": "Low Kick does maximum damage",
+          "code": "A2LA-D92L"
+        },
+        {
+          "name": "Low Kick does maximum damage",
+          "code": "ATLT-D99W"
+        },
+        {
+          "name": "Low Kick does maximum damage",
+          "code": "AYMT-D99J"
+        },
+        {
+          "name": "Low Kick does maximum damage",
+          "code": "AYNT-D92G"
+        },
+        {
+          "name": "Low Kick does maximum damage",
+          "code": "AYPT-D93E"
+        },
+        {
+          "name": "Low Kick does maximum damage",
+          "code": "AYRA-D98N"
+        },
+        {
+          "name": "Low Kick does more damage",
+          "code": "A2LA-DCTL"
+        },
+        {
+          "name": "Low Kick does more damage",
+          "code": "ATLT-CE1W"
+        },
+        {
+          "name": "Low Kick does more damage",
+          "code": "AYMT-CT1J"
+        },
+        {
+          "name": "Low Kick does more damage",
+          "code": "AYNT-CETG"
+        },
+        {
+          "name": "Low Kick does more damage",
+          "code": "AYPT-CTVE"
+        },
+        {
+          "name": "Low Kick does more damage",
+          "code": "AYRA-CT0N"
+        },
+        {
+          "name": "Low Kick does no damage",
+          "code": "A2LA-CAAL"
+        },
+        {
+          "name": "Low Kick does no damage",
+          "code": "ATLT-CAHW"
+        },
+        {
+          "name": "Low Kick does no damage",
+          "code": "AYMT-CAHJ"
+        },
+        {
+          "name": "Low Kick does no damage",
+          "code": "AYNT-CAAG"
+        },
+        {
+          "name": "Low Kick does no damage",
+          "code": "AYPT-CABE"
+        },
+        {
+          "name": "Low Kick does no damage",
+          "code": "AYRA-CAGN"
+        },
+        {
+          "name": "Low Punch does maximum damage",
+          "code": "AELA-D950"
+        },
+        {
+          "name": "Low Punch does maximum damage",
+          "code": "AEMA-D920"
+        },
+        {
+          "name": "Low Punch does maximum damage",
+          "code": "AEMT-D942"
+        },
+        {
+          "name": "Low Punch does maximum damage",
+          "code": "AENT-D936"
+        },
+        {
+          "name": "Low Punch does maximum damage",
+          "code": "AEPA-D97G"
+        },
+        {
+          "name": "Low Punch does maximum damage",
+          "code": "AERA-D94R"
+        },
+        {
+          "name": "Low Punch does more damage",
+          "code": "AELA-D6D0"
+        },
+        {
+          "name": "Low Punch does more damage",
+          "code": "AEMA-D6A0"
+        },
+        {
+          "name": "Low Punch does more damage",
+          "code": "AEMT-D6C2"
+        },
+        {
+          "name": "Low Punch does more damage",
+          "code": "AENT-D6B6"
+        },
+        {
+          "name": "Low Punch does more damage",
+          "code": "AEPA-D6FG"
+        },
+        {
+          "name": "Low Punch does more damage",
+          "code": "AERA-D6CR"
+        },
+        {
+          "name": "Low Punch does no damage",
+          "code": "AELA-CAD0"
+        },
+        {
+          "name": "Low Punch does no damage",
+          "code": "AEMA-CAA0"
+        },
+        {
+          "name": "Low Punch does no damage",
+          "code": "AEMT-CAC2"
+        },
+        {
+          "name": "Low Punch does no damage",
+          "code": "AENT-CAB6"
+        },
+        {
+          "name": "Low Punch does no damage",
+          "code": "AEPA-CAFG"
+        },
+        {
+          "name": "Low Punch does no damage",
+          "code": "AERA-CACR"
+        },
+        {
+          "name": "Makes Hard the default difficulty",
+          "code": "AAZA-CGFN"
+        },
+        {
+          "name": "Makes Medium the default difficulty (instead of Easy)",
+          "code": "AAZA-CEFN"
+        },
+        {
+          "name": "Makes Very Hard the default difficulty",
+          "code": "AAZA-CJFN"
+        },
+        {
+          "name": "Midget Characters",
+          "code": "BBCA-AA26"
+        },
+        {
+          "name": "music still play at the end of the rounds",
+          "code": "AACT-AA5N"
+        },
+        {
+          "name": "No Background",
+          "code": "AENT-BAXN"
+        },
+        {
+          "name": "No Blood",
+          "code": "BJXA-AAYT"
+        },
+        {
+          "name": "no bouns",
+          "code": "A3WT-AA7A"
+        },
+        {
+          "name": "One Hit For Both Players",
+          "code": "ABET-AABC"
+        },
+        {
+          "name": "Opponents don't turn blue when frozen by Sub-Zero's Ice Ball",
+          "code": "SALA-AKCN"
+        },
+        {
+          "name": "opponents have no shadow",
+          "code": "ABEA-AB9W"
+        },
+        {
+          "name": "pieces doesn't fly everywhere in (test your might)",
+          "code": "A3RT-CAAW"
+        },
+        {
+          "name": "Play as Reptile",
+          "code": "9W6B-9CBG\nAG6B-8ABJ\nAL6B-81VL"
+        },
+        {
+          "name": "play as reptile on round 2",
+          "code": "9W6A-BCBG\nAG6A-AABJ\nAL6A-A1VL"
+        },
+        {
+          "name": "player 1 always enter the match",
+          "code": "AMBT-AAH8"
+        },
+        {
+          "name": "Player 1 Automatically Wins",
+          "code": "AVEA-AAH4"
+        },
+        {
+          "name": "player 1 can't go anywhere",
+          "code": "AK9T-AA02"
+        },
+        {
+          "name": "Player 1 fights on the upper half of the screen",
+          "code": "9W6B-9CBG\nAC6B-8ABJ\nAG6B-81VL"
+        },
+        {
+          "name": "player 1 is a shadow",
+          "code": "A3DT-AA74"
+        },
+        {
+          "name": "player 1 is green like reptile",
+          "code": "A31T-AD4A"
+        },
+        {
+          "name": "player 1 is green like reptile when you choose your fighter",
+          "code": "A31T-AE4A"
+        },
+        {
+          "name": "player 1 is invisible and invincible",
+          "code": "ABBT-AAT2"
+        },
+        {
+          "name": "player 1 is the mirror match color",
+          "code": "A31T-AD5A"
+        },
+        {
+          "name": "player 2 always enter the match",
+          "code": "AMBT-AAS4"
+        },
+        {
+          "name": "Player 2 Freezes After Getting Hit",
+          "code": "9VRA-BCEN\nAFRA-AVER\nAPRA-A3YT\nABRA-BE7C"
+        },
+        {
+          "name": "Player 2 gets killed with 1-hit",
+          "code": "MEHT-AKZN"
+        },
+        {
+          "name": "player 2 or CPU never wins",
+          "code": "ABRT-AA8A"
+        },
+        {
+          "name": "Player is Dazed And Dead When Doing Sub-Zero Fatality 2",
+          "code": "ACRA-AA42"
+        },
+        {
+          "name": "player or cpu still standing when doing sub-zero fatality",
+          "code": "ACPT-AAEJ"
+        },
+        {
+          "name": "Players \"Enter the Tournament\"",
+          "code": "9W6B-9CBG\nAL6B-8ABJ\nAR6B-81VL"
+        },
+        {
+          "name": "Players fall through the screen constantly",
+          "code": "FHCA-ACDR"
+        },
+        {
+          "name": "Raiden - Press HP or LP",
+          "code": "DLXT-AA26"
+        },
+        {
+          "name": "raiden [BLACK]",
+          "code": "831T-AA8N"
+        },
+        {
+          "name": "raiden can morphs in to sub-zero when doing his flying torpedo",
+          "code": "AC0A-AA34"
+        },
+        {
+          "name": "raiden doesn't flip back far when doing his flying torpedo",
+          "code": "AC0A-AARA"
+        },
+        {
+          "name": "raiden doesn't flip back when doing his flying torpedo",
+          "code": "AC0A-AAR4"
+        },
+        {
+          "name": "raiden doesn't rotate when doing his flying torpedo",
+          "code": "AC0A-AARL"
+        },
+        {
+          "name": "raiden flip forward when doing his flying torpedo",
+          "code": "AC0A-AARG"
+        },
+        {
+          "name": "raiden has less gravity when doing his doing his flying torpedo",
+          "code": "AC0A-AAR6"
+        },
+        {
+          "name": "raiden has no gravity when doing his flying torpedo",
+          "code": "AC0A-AAR2"
+        },
+        {
+          "name": "raiden's flying torpedo doesn't push the opponents",
+          "code": "AC0A-AA3Y"
+        },
+        {
+          "name": "reptile always wins",
+          "code": "A3WT-AAWA"
+        },
+        {
+          "name": "reptile always wins for player 1 only",
+          "code": "B3WT-AAWW"
+        },
+        {
+          "name": "reptile always wins for player 2 or CPU only",
+          "code": "A3WT-AA4A"
+        },
+        {
+          "name": "Roundhouse Kick does maximum damage",
+          "code": "BJKT-D99G"
+        },
+        {
+          "name": "Roundhouse Kick does maximum damage",
+          "code": "BJLT-D98R"
+        },
+        {
+          "name": "Roundhouse Kick does maximum damage",
+          "code": "BJMT-D93Y"
+        },
+        {
+          "name": "Roundhouse Kick does maximum damage",
+          "code": "BJNA-D99C"
+        },
+        {
+          "name": "Roundhouse Kick does maximum damage",
+          "code": "BJPA-D96C"
+        },
+        {
+          "name": "Roundhouse Kick does maximum damage",
+          "code": "BJRA-D99T"
+        },
+        {
+          "name": "Roundhouse Kick does more damage",
+          "code": "BJKT-CN9G"
+        },
+        {
+          "name": "Roundhouse Kick does more damage",
+          "code": "BJLT-CA8R"
+        },
+        {
+          "name": "Roundhouse Kick does more damage",
+          "code": "BJMT-CA3Y"
+        },
+        {
+          "name": "Roundhouse Kick does more damage",
+          "code": "BJNA-DY1C"
+        },
+        {
+          "name": "Roundhouse Kick does more damage",
+          "code": "BJPA-CA6C"
+        },
+        {
+          "name": "Roundhouse Kick does more damage",
+          "code": "BJRA-CA9T"
+        },
+        {
+          "name": "Roundhouse Kick does no damage",
+          "code": "BJKT-CAHG"
+        },
+        {
+          "name": "Roundhouse Kick does no damage",
+          "code": "BJLT-CAGR"
+        },
+        {
+          "name": "Roundhouse Kick does no damage",
+          "code": "BJMT-CABY"
+        },
+        {
+          "name": "Roundhouse Kick does no damage",
+          "code": "BJNA-CAHC"
+        },
+        {
+          "name": "Roundhouse Kick does no damage",
+          "code": "BJPA-CAEC"
+        },
+        {
+          "name": "Roundhouse Kick does no damage",
+          "code": "BJRA-CAHT"
+        },
+        {
+          "name": "Scorpion - Press Up",
+          "code": "DCNT-AA2Y"
+        },
+        {
+          "name": "scorpion [BLACK]",
+          "code": "831T-BARY"
+        },
+        {
+          "name": "Scorpion Body Appears On The Floor When You Hit The Opponent With The Spear",
+          "code": "ARDA-AAAE"
+        },
+        {
+          "name": "Scorpion Spear Always Keep The Opponent Stun",
+          "code": "ARCA-AAGC"
+        },
+        {
+          "name": "Scorpion's Harpoon does maximum damage",
+          "code": "AJPT-D99C"
+        },
+        {
+          "name": "Scorpion's Harpoon does more damage",
+          "code": "AJPT-DTHC"
+        },
+        {
+          "name": "Scorpion's Harpoon does no damage",
+          "code": "AJPT-CAHC"
+        },
+        {
+          "name": "Scorpion's Scorpion Split does maximum damage",
+          "code": "A2PT-D98T"
+        },
+        {
+          "name": "Scorpion's Scorpion Split does more damage",
+          "code": "A2PT-C00T"
+        },
+        {
+          "name": "Scorpion's Scorpion Split does no damage",
+          "code": "A2PT-CAGT"
+        },
+        {
+          "name": "Scorpion's Spear Attack recovers much faster",
+          "code": "FCPA-AAB8"
+        },
+        {
+          "name": "Scorpion's Spear Attack recovers slighty faster",
+          "code": "GCPA-AAB8"
+        },
+        {
+          "name": "Scorpion's spear go threw opponents",
+          "code": "ARPA-AANA"
+        },
+        {
+          "name": "scorpion's spear goes across the screen when missing the opponent",
+          "code": "ARPA-AANW"
+        },
+        {
+          "name": "Shadow Kick does maximum damage",
+          "code": "A6LT-D938"
+        },
+        {
+          "name": "Shadow Kick does more damage",
+          "code": "A6LT-DYV8"
+        },
+        {
+          "name": "Shadow Kick does no damage",
+          "code": "A6LT-CAB8"
+        },
+        {
+          "name": "Shang Tsung always wins",
+          "code": "A3WT-AAWW"
+        },
+        {
+          "name": "Shang-Zero",
+          "code": "7WXA-AC32"
+        },
+        {
+          "name": "skip (test your might)",
+          "code": "AT3T-CAVE"
+        },
+        {
+          "name": "Skip Intro Screens",
+          "code": "ATXT-CA3R\nB28A-CA90\nAJ8T-CA4T"
+        },
+        {
+          "name": "Skip VS Screen",
+          "code": "RZKA-C6XN"
+        },
+        {
+          "name": "Slow animation",
+          "code": "ABCT-AB96"
+        },
+        {
+          "name": "Small Players",
+          "code": "APCA-AAT6"
+        },
+        {
+          "name": "Sonic Rings does maximum damage",
+          "code": "A2KT-D97T"
+        },
+        {
+          "name": "Sonic Rings does more damage",
+          "code": "A2KT-C0ZT"
+        },
+        {
+          "name": "Sonic Rings does no damage",
+          "code": "A2KT-CAFT"
+        },
+        {
+          "name": "Sonya - Press Block",
+          "code": "ALKT-AA6C"
+        },
+        {
+          "name": "sonya [BLACK]",
+          "code": "A31T-AA86"
+        },
+        {
+          "name": "sonya has male a voice in (test your might)",
+          "code": "A3RT-CARW"
+        },
+        {
+          "name": "Special Flying Punch does maximum damage",
+          "code": "BALA-D978"
+        },
+        {
+          "name": "Special Flying Punch does more damage",
+          "code": "BALA-DCZ8"
+        },
+        {
+          "name": "Special Jump Kick does maximum damage",
+          "code": "A6PA-D934"
+        },
+        {
+          "name": "Special Jump Kick does more damage",
+          "code": "A6PA-DYV4"
+        },
+        {
+          "name": "Special Jump Kick does no damage",
+          "code": "A6PA-CAB4"
+        },
+        {
+          "name": "Special Jump Kick does no damage",
+          "code": "BALA-CAF8"
+        },
+        {
+          "name": "Spine Doesnt Stop Moving When You Do Sub-Zero Fatality 2",
+          "code": "ACRA-AAZ8"
+        },
+        {
+          "name": "Split Punch does maximum damage",
+          "code": "ATLT-C95C"
+        },
+        {
+          "name": "Split Punch does more damage",
+          "code": "ATLT-CN5C"
+        },
+        {
+          "name": "Split Punch does no damage",
+          "code": "ATLT-CADC"
+        },
+        {
+          "name": "Start on endurance 1 match",
+          "code": "BA9A-CAG2"
+        },
+        {
+          "name": "Start on endurance 2 match",
+          "code": "BE9A-CAG2"
+        },
+        {
+          "name": "Start on endurance 3 match",
+          "code": "BJ9A-CAG2"
+        },
+        {
+          "name": "Start on match 2",
+          "code": "AJ9A-CAG2"
+        },
+        {
+          "name": "Start on match 3",
+          "code": "AN9A-CAG2"
+        },
+        {
+          "name": "Start on match 4",
+          "code": "AT9A-CAG2"
+        },
+        {
+          "name": "Start on match 5",
+          "code": "AY9A-CAG2"
+        },
+        {
+          "name": "Start on match 6",
+          "code": "A29A-CAG2"
+        },
+        {
+          "name": "Start on match with Goro",
+          "code": "BN9A-CAG2"
+        },
+        {
+          "name": "Start on match with Shang Tsung",
+          "code": "BT9A-CAG2"
+        },
+        {
+          "name": "Start on mirror match",
+          "code": "A69A-CAG2"
+        },
+        {
+          "name": "Sub Zero - Press HP or LP",
+          "code": "B4PT-AA32"
+        },
+        {
+          "name": "sub-zero [BLACK]",
+          "code": "831T-AA82"
+        },
+        {
+          "name": "Sub-Zero can morph when sliding",
+          "code": "4WXA-AC32"
+        },
+        {
+          "name": "sub-zero can't get frozen from double ice back fire",
+          "code": "ALLA-AA78"
+        },
+        {
+          "name": "Sub-Zero Does Fatality 1 Uppercut",
+          "code": "ACPT-AAME"
+        },
+        {
+          "name": "Sub-Zero Ice Ball Doesn't Hit The Opponents",
+          "code": "AARA-CAJR"
+        },
+        {
+          "name": "sub-zero ice ball is a clone",
+          "code": "AWSA-AALN"
+        },
+        {
+          "name": "Sub-Zero Ice Doesn't Move",
+          "code": "ACTA-AAW0"
+        },
+        {
+          "name": "Sub-Zero's Deep Freeze does damage--ONLY FROM A DISTANCE",
+          "code": "AARA-CTJ2"
+        },
+        {
+          "name": "Sub-Zero's Deep Freeze does maximum damage--ONLY FROM A DISTANCE",
+          "code": "AARA-D922"
+        },
+        {
+          "name": "Sub-Zero's Slide does maximum damage",
+          "code": "ANPT-D978"
+        },
+        {
+          "name": "Sub-Zero's Slide does more damage",
+          "code": "ANPT-CRP8"
+        },
+        {
+          "name": "Sub-Zero's Slide does no damage",
+          "code": "ANPT-CAF8"
+        },
+        {
+          "name": "the announcer say finish her on male opponents",
+          "code": "AFSA-ABAG"
+        },
+        {
+          "name": "the announcer say finish him on female opponent",
+          "code": "AFSA-ABAC"
+        },
+        {
+          "name": "the bar meter doesn't stop moving in (test your might)",
+          "code": "A3RA-CAPN"
+        },
+        {
+          "name": "The Cpu Almost Can Controls You When Finishing The Opponent",
+          "code": "AGBA-AAFY"
+        },
+        {
+          "name": "The Heart Doesn't Show In Kano Hand When Doing His Fatality",
+          "code": "AREA-AAB6"
+        },
+        {
+          "name": "The Opponent Can Move When You Trying To Finish Him/Her",
+          "code": "AGBA-AAFC"
+        },
+        {
+          "name": "The Opponent Still Standing When You Do Kano Fatality",
+          "code": "AREA-AABA"
+        },
+        {
+          "name": "the right side make you face the wrong way",
+          "code": "ABDT-ABM0"
+        },
+        {
+          "name": "The Screen Doesn't Turn Dark When Doing A Fatality",
+          "code": "AJWT-AALG"
+        },
+        {
+          "name": "the winning names always black",
+          "code": "A3WT-AA6A"
+        },
+        {
+          "name": "time never up even when it hit 0 in (test your might)",
+          "code": "A3RT-CAB8"
+        },
+        {
+          "name": "times up in (test your might)",
+          "code": "A3RT-CABR"
+        },
+        {
+          "name": "Uppercut does maximum damage",
+          "code": "BJLA-D96J"
+        },
+        {
+          "name": "Uppercut does maximum damage",
+          "code": "BJMA-D95T"
+        },
+        {
+          "name": "Uppercut does maximum damage",
+          "code": "BJMT-D97W"
+        },
+        {
+          "name": "Uppercut does maximum damage",
+          "code": "BJNT-D960"
+        },
+        {
+          "name": "Uppercut does maximum damage",
+          "code": "BJPA-D99R"
+        },
+        {
+          "name": "Uppercut does maximum damage",
+          "code": "BJRA-D93L"
+        },
+        {
+          "name": "Uppercut does more damage",
+          "code": "BJLA-DT6J"
+        },
+        {
+          "name": "Uppercut does more damage",
+          "code": "BJMA-DT5T"
+        },
+        {
+          "name": "Uppercut does more damage",
+          "code": "BJMT-DT7W"
+        },
+        {
+          "name": "Uppercut does more damage",
+          "code": "BJNT-DT60"
+        },
+        {
+          "name": "Uppercut does more damage",
+          "code": "BJPA-DT9R"
+        },
+        {
+          "name": "Uppercut does more damage",
+          "code": "BJRA-DT3L"
+        },
+        {
+          "name": "Uppercut does no damage",
+          "code": "BJLA-CAEJ"
+        },
+        {
+          "name": "Uppercut does no damage",
+          "code": "BJMA-CADT"
+        },
+        {
+          "name": "Uppercut does no damage",
+          "code": "BJMT-CAFW"
+        },
+        {
+          "name": "Uppercut does no damage",
+          "code": "BJNT-CAE0"
+        },
+        {
+          "name": "Uppercut does no damage",
+          "code": "BJPA-CAHR"
+        },
+        {
+          "name": "Uppercut does no damage",
+          "code": "BJRA-CABL"
+        },
+        {
+          "name": "weird music playing at the credit screen",
+          "code": "AJGT-ABAA"
+        },
+        {
+          "name": "You Beat The Game On The 1st Opponent",
+          "code": "AKSA-AA86"
+        },
+        {
+          "name": "You Can Throw Scorpion Spear Many Times",
+          "code": "ACPA-AAT4"
+        },
+        {
+          "name": "You Fall Down When The Round Ends",
+          "code": "AGBA-AAF8"
+        },
+        {
+          "name": "you fight right after midway presents",
+          "code": "ABDT-CAMJ"
+        },
+        {
+          "name": "you or the CPU can move when finishing off your opponents",
+          "code": "ACBA-AAPA"
+        },
+        {
+          "name": "you or the CPU or player 2 can't go anywhere",
+          "code": "AEJA-AMGE"
+        },
+        {
+          "name": "You or The Opponent Turn In To Shang Tsung After 2 Rounds",
+          "code": "AGBA-AAHY"
+        },
+        {
+          "name": "You or The Opponent Turns In To Shang Tsung After The Fight",
+          "code": "AGBA-AAHW"
+        }
+      ]
+    }
+  ]
+}

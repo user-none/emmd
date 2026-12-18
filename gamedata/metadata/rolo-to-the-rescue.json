@@ -1,0 +1,211 @@
+{
+  "title": "Rolo to the Rescue",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50526-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "713201"
+        },
+        {
+          "region": "eu",
+          "number": "E138SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-03"
+        },
+        {
+          "region": "eu",
+          "date": "1993-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "306861a2",
+          "md5": "46f0c65ea34800bd53c14712ad57eeff",
+          "sha1": "8f27907df777124311b7415cd52775641276cf0d",
+          "sha256": "9478d47cc1883df42f3714ea485aedd71b541274eb45a3aa7c49f4a3518305e9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Rolo to the Rescue (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "A Jumbo Sized Hero...\n...Saves His Forest Friends from the Hands of the Dastardly McSmiley.\n\n- Explore 4 varied landscapes and over 60 levels\n- Playful cartoon style characters, each with special abilities\n- Acquire vacuum power ups by collecting vacuum cleaners\n- Suck up small objects with Rolo's trunk and blast them at enemies\n- Stack your friends or have them follow one another\n- Battle circus style end of level bosses\n- Discover secret caverns and underground passages"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T0106083-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ゾウ！ゾウ！ゾウ！レスキュー大作戦"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Zou! Zou! Zou! Rescue Daisakusen"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20008"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-04-29"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "1a761e67",
+          "md5": "685facf5f572d2113187ecc40b0341bf",
+          "sha1": "0cf2e2a7f00fb3d7a1a6424152693138ece586f1",
+          "sha256": "1bb12428a23e8fb4ed9bd1d806c0754cb11f5f24d3dda6fad0590c90b28ce352",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Zou! Zou! Zou! Rescue Daisakusen (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "助けて“Rolo”!!!\n\n可愛い小象。名前は“Rolo”。サーカス団に捕った森の仲間を救うため、いろんな罠をくぐり抜け、謎にあふれる森をすすむ。くじけそうになっても、助けて“Rolo”!仲間の声が“Rolo”を呼ぶ。サーカス団なんかに負けるんじゃない。がんばれ、“Rolo”。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Help Us, \"Rolo\"!!!\n\nA cute little elephant. His name is \"Rolo\". To save his forest friends captured by the circus, he slips through all kinds of traps and makes his way through a forest full of mysteries. Even when he feels like giving up - help us, \"Rolo\"! His friends' voices call to \"Rolo\". Don't lose to some circus. Hang in there, \"Rolo\"."
+        }
+      ]
+    }
+  ]
+}

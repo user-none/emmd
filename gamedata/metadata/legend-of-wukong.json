@@ -1,0 +1,66 @@
+{
+  "title": "Legend of Wukong",
+  "category": "Games",
+  "developer": "Gamtec",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Super Fighter Team",
+      "content": "final",
+      "distribution": "retail",
+      "id": "SF-002",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Super Fighter Team"
+        },
+        {
+          "region": "eu",
+          "name": "Super Fighter Team"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "2008-12-03"
+        },
+        {
+          "region": "eu",
+          "date": "2008-12-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 2228224,
+          "crc32": "72f11771",
+          "md5": "b9ef0bf2c788fd80ac8affcedc13cb35",
+          "sha1": "4ef41e4caccab118014abb8e079c7e5668a4f468",
+          "sha256": "173a45adaaecccd442b7a7afc5e58e8e2b3011f3acc94451e59c170b9fc07b44",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Legend of Wukong (USA, Europe) (Super Fighter Team) (Unl)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The history of China is about to be rewritten by a thirteen year old boy.\n\nAfter putting the finishing touches on his new time machine, the prestigious Dr Tang steps back to admire his life's work only to see it vanish before his very eyes. Waking up hundreds of years in the past, the doctor's young and careless neighbor soon realizes the shocking mistake he made while playing around in the laboratory. Pursued by hordes of fierce demons, will he survive long enough to retrieve the time machine and return home?\n\n- Six adventure filled chapters\n- Quirky characters and situations\n- Exciting battle sequences\n- Animated cut scenes\n- Battery backup save function"
+        }
+      ]
+    }
+  ]
+}

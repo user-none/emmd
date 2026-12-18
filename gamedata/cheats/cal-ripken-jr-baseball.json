@@ -1,0 +1,20 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "No Strikes 4",
+          "code": "FFD3E9:0000\nFFE83B:0000"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFD341:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (Computer/P2)",
+          "code": "FFD343:00"
+        }
+      ]
+    }
+  ]
+}

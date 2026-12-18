@@ -1,0 +1,41 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-68013-001"
+      ],
+      "code": "B4YT-EA3E"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-68013-001"
+      ],
+      "game_genie": [
+        {
+          "name": "Address Error",
+          "code": "RP2A-E4ST"
+        },
+        {
+          "name": "Enemies/Bullets Can't Touch You",
+          "code": "ABNT-EA52"
+        },
+        {
+          "name": "Energy Doesn't Decay",
+          "code": "SAKT-AYWG"
+        },
+        {
+          "name": "Take No Damage",
+          "code": "RZPA-E6TA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy/Fuel",
+          "code": "FFF834:270F"
+        }
+      ]
+    }
+  ]
+}

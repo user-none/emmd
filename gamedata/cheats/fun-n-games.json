@@ -1,0 +1,76 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-93126-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Mouse - Mouse Maze",
+          "code": "AJTA-CA4T"
+        },
+        {
+          "name": "Infinite NRG - Space Lazer",
+          "code": "AXBA-AA7W"
+        },
+        {
+          "name": "Invincibility - Mouse Maze",
+          "code": "RYVA-C6TJ"
+        },
+        {
+          "name": "Invincibility - Space Lazer (Disable Hit Detection)",
+          "code": "R1EA-A60R\nR1AA-A6T4"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-97056-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time - Whack A Clown",
+          "code": "AXRA-AA4W"
+        },
+        {
+          "name": "Infinite Hammer - Whack A Clown",
+          "code": "AXST-AA2E"
+        },
+        {
+          "name": "Infinite Mouse - Mouse Maze",
+          "code": "AJVA-CA9L"
+        },
+        {
+          "name": "Infinite NRG - Space Lazer",
+          "code": "AW6T-AA20"
+        },
+        {
+          "name": "Invincibility - Mouse Maze",
+          "code": "RYWA-C6ZE"
+        },
+        {
+          "name": "Invincibility - Space Lazer (Disable Hit Detection)",
+          "code": "R09T-A6VW\nR05A-A6X8"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Freeze Time - Whack A Clown",
+          "code": "FF1481:0000"
+        },
+        {
+          "name": "Infinite Hammer - Whack A Clown",
+          "code": "FF1479:0003"
+        },
+        {
+          "name": "Mouse Maze: Infinite Lives",
+          "code": "FF1AF9:0009"
+        },
+        {
+          "name": "Space Lazer: Max NRG (Health)",
+          "code": "FF184F:0063"
+        }
+      ]
+    }
+  ]
+}

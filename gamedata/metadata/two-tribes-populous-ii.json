@@ -1,0 +1,103 @@
+{
+  "title": "Two Tribes: Populous II",
+  "category": "Games",
+  "developer": "Bullfrog Productions",
+  "genres": [
+    "Construction and Management Simulation"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Sega Mouse"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70316-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70136-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ee988bd9",
+          "md5": "a73f2484d4e91c81ca768379aac11168",
+          "sha1": "556a79febff1fe4beb41e4e8a2629ff02b20c38f",
+          "sha256": "f06923767cc4e5e473e9b4260dd006fdbc76d090360ce3a3c21aa486555ecf44",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Two Tribes - Populous II (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "overview": "Two Tribes: Populous II is a single-player simulation game and the sequel to Populous. It supports the Sega Mouse."
+}

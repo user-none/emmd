@@ -1,0 +1,90 @@
+{
+  "title": "Star Cruiser",
+  "category": "Games",
+  "developer": "Arsys Software",
+  "genres": [
+    "Action",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.2533
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-25063-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スタークルーザー"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-25063"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Masaya"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-12-21"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "2b75b52f",
+          "md5": "c377f9f5aab0c99e1a1ae0c1d5c1b8ed",
+          "sha1": "cb099ecde141beffdfed6bb7f1d3dc6340da81d1",
+          "sha256": "662a3f4c1ae358a208dea139eb2ff4c9608d93cf94381ea22e3f4b38d21401e3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Star Cruiser (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "- ここまできた！3D画面処理\n- ポリゴン3D画面処理にメガドラ史上初めて成功！\n\nスピード感溢れる移動シーン。臨場感たっぷりの3D画面。ポリゴン処理だからできた、あの名作「スタークルーザー」の、メガドライブでの再現！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "- 3D screen processing taken this far!\n- The first success in Mega Drive history at polygon 3D screen processing!\n\nTravel scenes overflowing with a sense of speed. 3D screens full of realism. Made possible by polygon processing, the classic \"Star Cruiser\" recreated on the Mega Drive!"
+        }
+      ]
+    }
+  ]
+}

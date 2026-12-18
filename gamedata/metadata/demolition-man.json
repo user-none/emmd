@@ -1,0 +1,181 @@
+{
+  "title": "Demolition Man",
+  "category": "Games",
+  "developer": "Alexandria",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "11+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81486-000",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81486"
+        },
+        {
+          "region": "eu",
+          "number": "T-81486-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-01"
+        },
+        {
+          "region": "eu",
+          "date": "1995-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "5ff71877",
+          "md5": "a7d8154ebc55d4d680d35c359ec1e0bc",
+          "sha1": "40d71f6bd6cd44f8003bfaff8c953b0693ec1b01",
+          "sha256": "2e43332ee12168ab2970bf498f0322079285aabd079aecabc4b61093a5233114",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Demolition Man (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Two men enter the future, bringing with them the values of a brutal past. One cop. One criminal. One mission: destroy the other man first!\n\nYou're John Spartan, freshly dethawed from the San Angeles Cryo-Prison. Armed with shotguns, magnum handguns and grenades, hunt Simon Phoenix through 10 explosive levels - from the ravaged Wasteland to the Hall of Violence! Be well, Demolition Man... you're the future's only hope!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-81486-000",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "57ffad7a",
+          "md5": "95bb9db45817400b60b010ad77b49ea0",
+          "sha1": "33a33bff7277c2aab45d0d843d13728ce2c62ab2",
+          "sha256": "759ff8570483a21c1e89ee232b855d66dbc2dd5aae22d57f8feca480b2a0647e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Demolition Man (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

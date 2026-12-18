@@ -1,0 +1,100 @@
+{
+  "title": "Pac-Man 2: The New Adventures",
+  "category": "Games",
+  "developer": "Namco",
+  "genres": [
+    "Action",
+    "Adventure",
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-14126-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-14126"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Namco Hometek"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-11"
+        }
+      ],
+      "barcodes": [
+        "7 22674 02036 7"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "fe7a7ed1",
+          "md5": "b5ba9f464d3efced0354b9fe2f221125",
+          "sha1": "9ed27068b00345d04d9dd1052ba0606c172e0090",
+          "sha256": "353857024ade24405e532a370c9081d42c29368ed456c4e92a5c15ef4540b664",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pac-Man 2 - The New Adventures (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "An Interactive Cartoon!\n\nEnter an original animated adventure - with the world's first video game hero! But the star of your cartoon has a mind of his own, and it's going to take all your skills and patience to carefully guide Pac-Man through this hilarious, action-packed cartoon adventure.\n\nWith a revolutionary new Character Guidance Interface (CGI), Pac-Man 2 is a game unlike anything you've ever experienced before! So step into Pac-Man's new and exciting interactive cartoon world... It's a whole new way to play!"
+        }
+      ]
+    }
+  ]
+}

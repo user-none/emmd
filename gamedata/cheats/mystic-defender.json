@@ -1,0 +1,174 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "00001011-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Almost Complete Invincibility",
+          "code": "AMHA-AA8Y"
+        },
+        {
+          "name": "Die to get Invincibility (Flash)",
+          "code": "AMHA-ACPR"
+        },
+        {
+          "name": "Enable all Difficulties",
+          "code": "A6ZA-AACN"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AMDA-AA7N"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AMDT-AA90"
+        },
+        {
+          "name": "Makes Your Regular Weapon (Uncharged) Much Stronger Against Most Bosses",
+          "code": "PB1T-BHEJ"
+        },
+        {
+          "name": "Protection From Most Enemies",
+          "code": "AK1A-AA9T"
+        },
+        {
+          "name": "Shoot to keep jumping",
+          "code": "CDBA-ABBC"
+        },
+        {
+          "name": "Weapon Meter Charges Instantly",
+          "code": "RHAA-A608"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "00001011-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Flashing gameplay",
+          "code": "AACA-ADYT"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "00001011-00"
+      ],
+      "crc32": [
+        "f9ce1ab8"
+      ],
+      "game_genie": [
+        {
+          "name": "High Jump",
+          "code": "CL9T-AAAN"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZ1T-A618"
+        },
+        {
+          "name": "Invincibility (Flash)",
+          "code": "AMHA-ACPG"
+        },
+        {
+          "name": "Start with 0 Lives",
+          "code": "ABLT-AAG2"
+        },
+        {
+          "name": "Start with 1 Lives",
+          "code": "AVLT-AAG2"
+        },
+        {
+          "name": "Start with 2 Lives",
+          "code": "BBLT-AAG2"
+        },
+        {
+          "name": "Start with 3 Lives",
+          "code": "BVLT-AAG2"
+        },
+        {
+          "name": "Start with 4 Lives",
+          "code": "CBLT-AAG2"
+        },
+        {
+          "name": "Start with 5 Lives",
+          "code": "CVLT-AAG2"
+        },
+        {
+          "name": "Start with 6 Lives",
+          "code": "DBLT-AAG2"
+        },
+        {
+          "name": "Start with 7 Lives",
+          "code": "DVLT-AAG2"
+        },
+        {
+          "name": "Super Jump",
+          "code": "CL9T-AAAJ"
+        },
+        {
+          "name": "Untouchable",
+          "code": "AMHA-AA8T"
+        },
+        {
+          "name": "Untouchable (Alternate)",
+          "code": "AZ1A-AAPC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Energy",
+          "code": "F00BC0:3200\nFFF620:0200"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "00004017-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Get Hit Once, Stay Invincible",
+          "code": "A5DA-AA28"
+        },
+        {
+          "name": "Have Flame & Sonic Magic",
+          "code": "AKFA-AA78"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AKXT-AA8E"
+        },
+        {
+          "name": "Infinite HP",
+          "code": "BBXT-AA8E"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AL9A-AA9R"
+        },
+        {
+          "name": "Infinite Lives (Part 1)",
+          "code": "AW9A-AA9R"
+        },
+        {
+          "name": "Infinite Lives (Part 2)",
+          "code": "AW8T-AA7Y"
+        },
+        {
+          "name": "Infinite Power",
+          "code": "AKGT-AA4W"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ADCT-AN9W\nBDCT-AN94"
+        }
+      ]
+    }
+  ]
+}

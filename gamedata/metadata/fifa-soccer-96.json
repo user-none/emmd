@@ -1,0 +1,162 @@
+{
+  "title": "FIFA Soccer 96",
+  "category": "Games",
+  "developer": "Extended Play Productions",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play",
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172086-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "757901"
+        },
+        {
+          "region": "eu",
+          "number": "E338SMYI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "it",
+        "sv"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11"
+        },
+        {
+          "region": "eu",
+          "date": "1995-11-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "bad30ffa",
+          "md5": "545b07c1c599f49ea93a4b7b2c7c3782",
+          "sha1": "a7fcfe478b368d7d33bcbca65245f5faed9a1e07",
+          "sha256": "6a4d606c6f1fa8930e00d317dc8d3edee8f54ac2df2ac835bcb6be6777c35b01",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "FIFA Soccer 96 (USA, Europe) (En,Fr,De,Es,It,Sv)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The World's #1 soccer game just got better with faster gameplay, new high-end graphics, and more features.\n\nAll-New Offensive Weapons\n- Warm up before the game in Practice Mode: Scrimmage, Shootouts, Free Kicks, Throw Ins\n- Better Breakaways: Sprint Dribble, Passing Arrows\n- Enhanced Ball Control: Improved Give & Gos, \"On-the-fly\" Management, Set Plays\n- Improved Intelligence: Smarter and Faster Players, More Aggressive Goalies"
+        }
+      ]
+    }
+  ]
+}

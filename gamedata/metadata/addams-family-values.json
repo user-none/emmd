@@ -1,0 +1,132 @@
+{
+  "title": "Addams Family Values",
+  "category": "Games",
+  "developer": "Ocean Software",
+  "genres": [
+    "Action",
+    "Adventure"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 52
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-164046-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-164046-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Ocean Software"
+        }
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b906b992",
+          "md5": "e33d811ef2ad7c6c826b2668415ab678",
+          "sha1": "b7f138e7658a0151ad154ddaed18aea10e114c46",
+          "sha256": "4d56acdb7a419c464b0e612dce0ef3f3ced7665d40de8478264b0492d39f0da3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Addams Family Values (Europe) (En,Fr,De)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Become Uncle Fester in this adventure of gargantuan proportions.\n\n- Interact with all your Addams Family favourites in your quest to rescue Baby Pubert from evil ex-nanny Debbie Jellinsky.\n- Use all the skills and weapons at Fester's disposal to solve the myriad of puzzles."
+        }
+      ]
+    },
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "T-XXXXXX-XX",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b360704b",
+          "md5": "b7976919f5c2b58002b8e248e522618e",
+          "sha1": "256c02bb1aea967c44b44edc8ee7f59c7ccd3809",
+          "sha256": "f2e73d8a57a1c412c2dd9082f341b5b82cfda8737698960a1b12aa77c450a001",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Addams Family Values (USA) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

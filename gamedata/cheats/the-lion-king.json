@@ -1,0 +1,329 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1UP worth 0 extra lives",
+          "code": "AD7V-TAF0"
+        },
+        {
+          "name": "1UP worth 2 extra lives",
+          "code": "AM7V-TAF0"
+        },
+        {
+          "name": "1UP worth 3 extra lives",
+          "code": "AS7V-TAF0"
+        },
+        {
+          "name": "African Red Bug adds 1/2x normal amount",
+          "code": "AH6B-TAA6"
+        },
+        {
+          "name": "African Red Bug adds 2x normal amount",
+          "code": "AX6B-TAA6"
+        },
+        {
+          "name": "African Red Bug adds 3x normal amount",
+          "code": "A56B-TAA6"
+        },
+        {
+          "name": "African Red Bug doesn't add anything to health",
+          "code": "AD6B-TAA6"
+        },
+        {
+          "name": "Almost invincible",
+          "code": "ABZB-WAG6"
+        },
+        {
+          "name": "Blue beetle adds 0x normal amount",
+          "code": "AD6V-TAH2"
+        },
+        {
+          "name": "Blue beetle adds 1/2x normal amount",
+          "code": "AX6V-TAH2"
+        },
+        {
+          "name": "Blue beetle adds 2x normal amount",
+          "code": "CD6V-TAH2"
+        },
+        {
+          "name": "Blue beetle adds 3x normal amount",
+          "code": "DD6V-TAH2"
+        },
+        {
+          "name": "Can Jump Thru Rocks/Obstacles Above You",
+          "code": "REYT-A6V4\nBTYT-AA5E"
+        },
+        {
+          "name": "Circle of Life adds 0 continues",
+          "code": "AD8V-TAEL"
+        },
+        {
+          "name": "Circle of Life adds 2 continues",
+          "code": "AM8V-TAEL"
+        },
+        {
+          "name": "Circle of Life adds 3 continues",
+          "code": "AS8V-TAEL"
+        },
+        {
+          "name": "Getting hit does not reduce roar meter",
+          "code": "A3ZB-WA3E"
+        },
+        {
+          "name": "Infinite continues",
+          "code": "PVYV-4A4G"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "A3ZB-WA84"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AV6B-4A5G"
+        },
+        {
+          "name": "Infinite Roars",
+          "code": "A3XV-WA7J\nA3ZB-WA3E"
+        },
+        {
+          "name": "Infinite Roars",
+          "code": "A5RT-RR82"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FDRT-RN6Y"
+        },
+        {
+          "name": "Jump Higher (Adult Simba)",
+          "code": "ACKB-WTJ4"
+        },
+        {
+          "name": "Jump Higher (Young Simba)",
+          "code": "ACKB-WTKC"
+        },
+        {
+          "name": "Jump Much Higher (Adult Simba)",
+          "code": "ACKB-XNA4"
+        },
+        {
+          "name": "Jump Much Higher (Young Simba)",
+          "code": "ACKB-XNBC"
+        },
+        {
+          "name": "Patterned beetle restores no health",
+          "code": "BD4V-TA2T"
+        },
+        {
+          "name": "Plain beetle restores 1/2x normal amount",
+          "code": "AM4B-TAF2"
+        },
+        {
+          "name": "Plain beetle restores no health",
+          "code": "AD4B-TAF2"
+        },
+        {
+          "name": "Press A In The Option Menu To Get To The Invincibility & Level Select Screen",
+          "code": "97KC-WNDJ"
+        },
+        {
+          "name": "Roar meter increases faster",
+          "code": "SHRT-ST04"
+        },
+        {
+          "name": "Roaring does not reduce roar meter",
+          "code": "A3XV-WA7J"
+        },
+        {
+          "name": "Start on Bonus Level (Bug Hunt 1)",
+          "code": "BV4V-5A8W"
+        },
+        {
+          "name": "Start on Bonus Level (Bug Hunt 2)",
+          "code": "BZ4V-5A8W"
+        },
+        {
+          "name": "Start on Bonus Level (Bug Hunt 3)",
+          "code": "B34V-5A8W"
+        },
+        {
+          "name": "Start on Bonus Level (Bug Toss)",
+          "code": "BP4V-5A8W"
+        },
+        {
+          "name": "Start on Level 10 (Pride Rock)",
+          "code": "BK4V-5A8W"
+        },
+        {
+          "name": "Start on Level 2 (Can't Wait To Be King)",
+          "code": "AK4V-5A8W"
+        },
+        {
+          "name": "Start on Level 3 (The Elephant Graveyard)",
+          "code": "AP4V-5A8W"
+        },
+        {
+          "name": "Start on Level 4 (The Stampede)",
+          "code": "AV4V-5A8W"
+        },
+        {
+          "name": "Start on Level 5 (Simba's Exile)",
+          "code": "AZ4V-5A8W"
+        },
+        {
+          "name": "Start on Level 6 (Hakuna Matata)",
+          "code": "A34V-5A8W"
+        },
+        {
+          "name": "Start on Level 7 (Simba's Destiny)",
+          "code": "A74V-5A8W"
+        },
+        {
+          "name": "Start on Level 8 (Be Prepared)",
+          "code": "BB4V-5A8W"
+        },
+        {
+          "name": "Start on Level 9 (Simba's Return)",
+          "code": "BF4V-5A8W"
+        },
+        {
+          "name": "Start with 0 continues",
+          "code": "AB4B-4ACE"
+        },
+        {
+          "name": "Start With 1 Life",
+          "code": "AF5B-4AB2\nAFZV-4AA0"
+        },
+        {
+          "name": "Start with 3 continues",
+          "code": "AP4B-4ACE"
+        },
+        {
+          "name": "Start with 5 continues",
+          "code": "AZ4B-4ACE"
+        },
+        {
+          "name": "Start With 5 Lives",
+          "code": "AZ5B-4AB2\nAZZV-4AA0"
+        },
+        {
+          "name": "Start With 7 Lives",
+          "code": "A75B-4AB2\nA7ZV-4AA0"
+        },
+        {
+          "name": "Start With 9 Lives",
+          "code": "BF5B-4AB2\nBFZV-4AA0"
+        },
+        {
+          "name": "Start with health at 2x normal",
+          "code": "BB5B-4ABT"
+        },
+        {
+          "name": "Start with health at 3x normal",
+          "code": "BV5B-4ABT"
+        },
+        {
+          "name": "Start with roar meter at 2x normal",
+          "code": "EB5B-4ABA"
+        },
+        {
+          "name": "Start with roar meter at 3x normal",
+          "code": "GB5B-4ABA"
+        },
+        {
+          "name": "Super Slow Moon Descent When Jumping Or Falling (Young Simba)",
+          "code": "TCKB-WAHL"
+        },
+        {
+          "name": "Take No Damage",
+          "code": "RF6B-46X0"
+        },
+        {
+          "name": "Walk On Air (Left Direction)",
+          "code": "ABDB-WA2E"
+        },
+        {
+          "name": "Walk On Air (Right Direction)",
+          "code": "ABAV-WA5J"
+        },
+        {
+          "name": "Walk Through Rocks, Walls, etc",
+          "code": "RYXA-A60E"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health",
+          "code": "FFCCF7:0005"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFCCEF:0003"
+        },
+        {
+          "name": "Infinite Roars",
+          "code": "FFCCF3:0030"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF9415:00FF"
+        },
+        {
+          "name": "Level Select - Be Prepared",
+          "code": "FFF289:07"
+        },
+        {
+          "name": "Level Select - Can't Wait to Be King",
+          "code": "FFF289:01"
+        },
+        {
+          "name": "Level Select - Hakuna Matata",
+          "code": "FFF289:05"
+        },
+        {
+          "name": "Level Select - Pride Rock",
+          "code": "FFF289:09"
+        },
+        {
+          "name": "Level Select - Simba's Destiny",
+          "code": "FFF289:06"
+        },
+        {
+          "name": "Level Select - Simba's Exile",
+          "code": "FFF289:04"
+        },
+        {
+          "name": "Level Select - Simba's Return",
+          "code": "FFF289:08"
+        },
+        {
+          "name": "Level Select - The Elephant Graveyard",
+          "code": "FFF289:02"
+        },
+        {
+          "name": "Level Select - The Pridelands",
+          "code": "FFF289:00"
+        },
+        {
+          "name": "Level Select - The Stampede",
+          "code": "FFF289:03"
+        },
+        {
+          "name": "Switch F/X On For Levitate Jump",
+          "code": "FF940B:00FE"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "5d4287e6"
+      ],
+      "action_replay": [
+        {
+          "name": "Press Start in the Options Menu for Cheat Menu",
+          "code": "FFFEB1:0004"
+        }
+      ]
+    }
+  ]
+}

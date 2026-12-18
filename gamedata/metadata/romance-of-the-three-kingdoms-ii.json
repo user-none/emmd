@@ -1,0 +1,161 @@
+{
+  "title": "Romance of the Three Kingdoms II",
+  "category": "Games",
+  "developer": "Koei",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 12,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.9204
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76016-10",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-76016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3d842478",
+          "md5": "e2bc92714f45c1e2b168a41ca09cc7f4",
+          "sha1": "89fc2203b0369565124184690a5a5037ac9c54d7",
+          "sha256": "8dfc8ed93cd8906195005b6aef2a15c7183125ce467b2790b32b6cb9c7597329",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Romance of the Three Kingdoms II (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "China's Fate Is in Your Hands!\n\nReturn to an age of chivalry and courage, a time when the destiny of entire kingdoms could be decided by combat between two heroes. As the virtuous Liu Bei, ruthless Cao Cao, or another powerful leader from China's past, take part in the struggle to unify a country torn apart by rebellion!\n\nDestroy your opposition through brute force or wear them down with patience and cunning. Gain allies as you expand your domain, and carry out joint invasions on mutual enemies. If you are victorious in war, you may discover mystic relics to increase your power. Rule wisely or poverty, rebellion and disaster will be your reward. Only you can determine the fate of China!\n\n- Superior tactics\n- Espionage and bribes to outwit the enemy\n- Varied combat maneuvers\n- Up to 12 players\n- Battery back up to save games"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-76023-10",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "三國志II"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Sangokushi II"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Koei"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-12-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "437ba326",
+          "md5": "aa5fbde7b9bc958fb3fe4837e741d612",
+          "sha1": "d9a912caacaa476a890564f62b6ce9cc8f60496e",
+          "sha256": "c58ebd344df5c2df7d73a9c3e6b5abcf8b2b849a597b82c9f998701ffe2d8b37",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sangokushi II (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "今蘇る壮大な男達のドラマ。息を呑む軍師の策が、壮絶な外交戦が、そして勇猛果敢な一騎打ちが戦場に閃く。劉備の仁、孔明の智、関羽の義。権謀術数渦巻く三國志の世界が、メガドライブ版となってあなたの前に現れる。\n\nこのゲームは、プレイヤーが大陸を割拠する君主のひとりとなり、人材を集め智略を尽くして中国大陸統一を目指す本格派歴史シミュレーションゲームです。\n\nゲームの特色\n- メガドライブの特色を活かした美しいグラフィック。アニメーションを駆使した戦闘場面などが臨場感を倍増。\n- 埋伏の毒・駆虎呑狼等のユニークな計略要素を導入。\n- 援軍・共同作戦等の実現でさらに深みを増した外交要素。\n- 一騎打ち・伏兵など、実際の戦闘を彷彿させるHEX戦。\n- 操作性抜群のプルダウンメニューを採用。順番変更も可能に。\n- 最大12人まで同時プレイが可能なマルチプレイ方式。\n- 6編のシナリオから成るマルチシナリオ方式。\n- 自分でデータと名前を登録し、新君主としてプレイが可能。\n- 登場人物350余名。\n- オリジナルBGM全19曲。\n- バッテリーバックアップ付。（256キロビットS-RAM内蔵）"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A grand drama of men, revived now. Breathtaking stratagems of tacticians, fierce diplomatic battles, and brave, daring duels flash across the battlefield. Liu Bei's benevolence, Kongming's wisdom, Guan Yu's righteousness. The world of the Three Kingdoms, swirling with intrigue and scheming, appears before you as a Mega Drive version.\n\nIn this authentic historical simulation game, the player becomes one of the rulers dividing the continent, gathers talent and uses every stratagem to aim for the unification of China.\n\nGame features\n- Beautiful graphics that make the most of the Mega Drive's features. Battle scenes and more that make full use of animation double the sense of presence.\n- Unique stratagem elements introduced, such as \"Hidden Poison\" and \"Drive the Tiger to Devour the Wolf.\"\n- Diplomatic elements given even more depth through reinforcements, joint operations and more.\n- HEX battles that recall real combat, with duels, ambushes and more.\n- Pull-down menus with outstanding ease of use. Their order can also be changed.\n- Multiplayer system allowing up to 12 players to play at once.\n- Multi-scenario system consisting of 6 scenarios.\n- Register your own data and name and play as a new ruler.\n- More than 350 characters appear.\n- 19 original BGM tracks.\n- Battery backup included. (256 kilobit S-RAM built in)"
+        }
+      ]
+    }
+  ]
+}

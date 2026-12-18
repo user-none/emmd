@@ -1,0 +1,161 @@
+{
+  "title": "PGA European Tour",
+  "category": "Games",
+  "developer": "Polygames",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "peripherals": [
+    "4 Way Play"
+  ],
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50796-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "735301"
+        },
+        {
+          "region": "eu",
+          "number": "E284SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-03"
+        },
+        {
+          "region": "eu",
+          "date": "1994-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "8ca45acd",
+          "md5": "d8575831aa3a753221a43aa574dd473b",
+          "sha1": "640615be6891a8457d94bb81b0e8e1fa7c5119a8",
+          "sha256": "90b2535f869df2fa106a1c817c99edc7d055609ea16afaa554fca81ef1eec4a7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "PGA European Tour (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Take the European Tour Challenge!\n\n5 different gameplay formats! Play a practice round, a 4 round tournament, or a skins challenge on any course. Plus 2 all new games: The Canon Shoot-Out Series for a \"quick fix\" sudden death experience, and Matchplay for an 8-player elimination tournament over four 18 hole rounds.\n\nTV style coverage! Multiple camera angles and real PGA European Tour pros preview each hole with helpful hints and spectacular fly-by views. The exclusive EA Sports Hole Browser lets you be the cameraman.\n\nReal golf action! Including the Draw and Fade Meter, specialty shots, 10 different ball lies, instant replay, random pin placement, accurate ball physics, and a battery back-up, plus a unique 3D putting grid that rotates and really reads the green.\n\nAll New Features!\n- 5 new European courses and tournaments\n- 10 new featured European players\n- 50 new European roster players\n- Shoot-Out - 4 player sudden death experience\n- Match Play - 8-player elimination tournament\n- Changing weather conditions\n- New sounds and graphics"
+        }
+      ]
+    }
+  ]
+}

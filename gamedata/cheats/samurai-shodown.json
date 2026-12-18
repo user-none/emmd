@@ -1,0 +1,29 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-103066-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Galford Becomes Amakusa On Single Player Character Selection Screen",
+          "code": "BT6T-AAXC"
+        },
+        {
+          "name": "Hit Anywhere Both Players",
+          "code": "RGRT-G61A"
+        },
+        {
+          "name": "Places Amakusa on Single Player Character Select Screen",
+          "code": "BA6T-AANC\nBT6T-ATEA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Level Modifier (VS Mode)",
+          "code": "FF685A:0002"
+        }
+      ]
+    }
+  ]
+}

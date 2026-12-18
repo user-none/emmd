@@ -1,0 +1,290 @@
+{
+  "title": "Ghouls'n Ghosts",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.6286
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004013-01",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "大魔界村"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4013"
+        },
+        {
+          "region": "us",
+          "number": "1002"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-08-03"
+        },
+        {
+          "region": "us",
+          "date": "1989-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 655360,
+          "crc32": "d31bd910",
+          "md5": "815aab1193bf534063e8f032ec76852a",
+          "sha1": "3a3e9eb5caaf6cfb75e99ed2843d58b3dda7284f",
+          "sha256": "907ced1554c9a57eb20691706e53d7d022e47648f25936d236134623b00b90d6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ghouls'n Ghosts (Japan, USA) (En,Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The time is yesteryear, when knights scoured the countryside in search of the Holy Grail, defended the honor of fair maidens and fought a never ending battle against rampant evil forces.\n\nThrown into this mayhem, is the courageous Sir Arthur. A victorious knight with the awesome task of penetrating the Demon's Castle to pulverize the Prince of Darkness. Can he do it? It's up to you.\n\nYou'll dangerously travel through the Place of Execution, the Village of Decay, the Town of Fire and the Crystal Forest with an arsenal of weapons at your side. And when you're really down on your luck, magic fights might with powerful results.\n\nThe only problem? You'll have to learn how to use it. And avoid it. Because their magic has the power to change you into a helpless duck among other things. But there's not much time. Lives depend on you. So brandish your sword and make mincemeat of your foes."
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "revision": "Rev A",
+      "id": "00004013-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994"
+        },
+        {
+          "region": "eu",
+          "date": "1996"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4552a3de",
+          "md5": "1b877b9ce4e46722e4a3a59719f579ba",
+          "sha1": "622b1cafcd3919e8228b4431763adbe760d055a1",
+          "sha256": "a286a7102829601055cdf3ec2ddfb9e39f50f62972e5ea942a232623c39e649e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ghouls'n Ghosts (World) (En,Ja) (Rev A) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00004013-02",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1002"
+        },
+        {
+          "region": "jp",
+          "number": "G-4013"
+        },
+        {
+          "region": "eu",
+          "number": "1002"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1990-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 655360,
+          "crc32": "4f2561d5",
+          "md5": "c61ff4bcdf10813c74f36ab57e29f646",
+          "sha1": "aab6d20f01db51576b1d7cafab46e613dddf7f8a",
+          "sha256": "7f35f9f306a0b10281196cba711a7f9273b5ef21c5b7a4a69f567c9c8531122b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ghouls'n Ghosts (World) (En,Ja) (Rev A)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "大魔界村"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Daimakaimura"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-08-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 655360,
+          "crc32": "5659f379",
+          "md5": "203213c107fc17731dc7953343b5ffab",
+          "sha1": "a08a5764dc8651d31ef72466028cfb87fb6dd166",
+          "sha256": "6c7e6f396438639ba9b21fe33ce5f72156209ce635ccb55b772126cbbf843a61",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Daimakaimura (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "あれから３年。\n悪夢は再びよみがえった！\n今、アーサーの怒りが炎と燃える。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Three years have passed since then.\nThe nightmare has returned!\nNow, Arthur's rage burns like flame."
+        }
+      ]
+    }
+  ]
+}

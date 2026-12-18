@@ -1,0 +1,204 @@
+{
+  "title": "Langrisser II",
+  "category": "Games",
+  "developer": "Team Career",
+  "genres": [
+    "Role-Playing",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9.0187
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-025143-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ラングリッサー２"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-25143"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Masaya"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-08-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7f891dfc",
+          "md5": "9be7bdb4892eb716ea80bb1de4d660e4",
+          "sha1": "4bbc2502784a61eedf45eca5303dc68062964ff4",
+          "sha256": "a6e10e82b1e8fd32d8e4ae2ce76ab689cd789d93f854aa1788abc1e9795ddb3b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Langrisser II (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "前作の4メガから16メガになり、演出やシステムなど大幅にパワーアップ！主人公である君は多くの仲間たちを指揮して、帝国の野望を打ち砕かなくてはならないのだ。\n\n人の血を吸いて、その狂気を増した大いなる帝国の野望、大陸を侵食しつつあり…"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Going from the previous game's 4 megs to 16 megs, the presentation, system and more have been powered up significantly! You, the hero, must command many companions and crush the ambitions of the Empire.\n\nThe ambition of the great Empire, its madness swollen by drinking human blood, is eating away at the continent..."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "T-025143-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ラングリッサー２"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-25143"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Masaya"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "0caa0593",
+          "md5": "3de30d43a6433e91429535c3496f07da",
+          "sha1": "4ba6591dfd85aa75ffe8dc21137a9291aa7f5603",
+          "sha256": "eac817845e1a0589290244edefe2237b2d91a3e4b8273d830b24b44b4f8ab6d8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Langrisser II (Japan) (Rev A)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev B",
+      "id": "T-025143-02",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ラングリッサー２"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-25143"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Masaya"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "4967c9f9",
+          "md5": "a5de915f62156feb8680f9cf34017dbd",
+          "sha1": "167944091348c89ce43dfa4854f8a51ed7276dde",
+          "sha256": "eef529759345974d7a347213e9d56b70319626623b2e65ecc9c7e7b8abc9fbc4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Langrisser II (Japan) (Rev B)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

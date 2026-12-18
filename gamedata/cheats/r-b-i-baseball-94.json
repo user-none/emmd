@@ -1,0 +1,150 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 strike and you're out",
+          "code": "ADCV-WAF4"
+        },
+        {
+          "name": "2 strikes and you're out",
+          "code": "AHCV-WAF4"
+        },
+        {
+          "name": "4 strikes and you're out",
+          "code": "ASCV-WAF4"
+        },
+        {
+          "name": "5 strikes and you're out",
+          "code": "AXCV-WAF4"
+        },
+        {
+          "name": "6 strikes and you're out",
+          "code": "A1CV-WAF4"
+        },
+        {
+          "name": "7 strikes and you're out",
+          "code": "A5CV-WAF4"
+        },
+        {
+          "name": "8 strikes and you're out",
+          "code": "A9CV-WAF4"
+        },
+        {
+          "name": "Almost infinite strikes (ALMOST)",
+          "code": "AXCV-WA92"
+        },
+        {
+          "name": "Enable BADACODEAAAA Password",
+          "code": "JF9A-AJX6\nJF9A-ACYC\nJF9A-ACYE"
+        },
+        {
+          "name": "Infinite balls",
+          "code": "AXDB-WA5L"
+        },
+        {
+          "name": "Infinite outs",
+          "code": "AXDV-WA7A"
+        },
+        {
+          "name": "Player 1 starts with 1 run",
+          "code": "AFTV-TAGE"
+        },
+        {
+          "name": "Player 1 starts with 10 runs",
+          "code": "BKTV-TAGE"
+        },
+        {
+          "name": "Player 1 starts with 2 runs",
+          "code": "AKTV-TAGE"
+        },
+        {
+          "name": "Player 1 starts with 3 runs",
+          "code": "APTV-TAGE"
+        },
+        {
+          "name": "Player 1 starts with 4 runs",
+          "code": "AVTV-TAGE"
+        },
+        {
+          "name": "Player 1 starts with 5 runs",
+          "code": "AZTV-TAGE"
+        },
+        {
+          "name": "Player 1 starts with 6 runs",
+          "code": "A3TV-TAGE"
+        },
+        {
+          "name": "Player 1 starts with 7 runs",
+          "code": "A7TV-TAGE"
+        },
+        {
+          "name": "Player 1 starts with 8 runs",
+          "code": "BBTV-TAGE"
+        },
+        {
+          "name": "Player 1 starts with 9 runs",
+          "code": "BFTV-TAGE"
+        },
+        {
+          "name": "Player 2 starts with 1 run",
+          "code": "AFTV-TAGN"
+        },
+        {
+          "name": "Player 2 starts with 10 runs",
+          "code": "BKTV-TAGN"
+        },
+        {
+          "name": "Player 2 starts with 2 runs",
+          "code": "AKTV-TAGN"
+        },
+        {
+          "name": "Player 2 starts with 3 runs",
+          "code": "APTV-TAGN"
+        },
+        {
+          "name": "Player 2 starts with 4 runs",
+          "code": "AVTV-TAGN"
+        },
+        {
+          "name": "Player 2 starts with 5 runs",
+          "code": "AZTV-TAGN"
+        },
+        {
+          "name": "Player 2 starts with 6 runs",
+          "code": "A3TV-TAGN"
+        },
+        {
+          "name": "Player 2 starts with 7 runs",
+          "code": "A7TV-TAGN"
+        },
+        {
+          "name": "Player 2 starts with 8 runs",
+          "code": "BBTV-TAGN"
+        },
+        {
+          "name": "Player 2 starts with 9 runs",
+          "code": "BFTV-TAGN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Catcher Behind Batter Stats",
+          "code": "FFD3E4:00FF"
+        },
+        {
+          "name": "Infinite Stamina",
+          "code": "FFCDEC:00FF"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFCC42:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FFCC43:00"
+        }
+      ]
+    }
+  ]
+}

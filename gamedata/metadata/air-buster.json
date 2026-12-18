@@ -1,0 +1,148 @@
+{
+  "title": "Air Buster",
+  "category": "Games",
+  "developer": "Inter State",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.931
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-33026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "33026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Kaneko USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "f3d65baa",
+          "md5": "972f4f683356e33b1a4a832f41a34b87",
+          "sha1": "239636cc38a865359b2deeb5f8dc3fd68da41209",
+          "sha256": "5ccc81dfc2d4ca9a8fb6a9a029933be18b43fe89972750aab4a62b7bacf26189",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Air Buster (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "This isn't a little skirmish in the air. This is a full-fledged, take-no-prisoners, hyper-drive war to the finish with three-dimensional screens and incredible sound effects. Simultaneous two-player action with horizontal and vertical scrolling means you need cunning, instinct and flight skills to destroy the enemy... and survive!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-33013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "エアロブラスターズ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Aero Blasters"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-33013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Kaneko"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-01-31"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a00da987",
+          "md5": "401a31b3db4f14820e639c7a3efbb3e6",
+          "sha1": "64d1964c3b6293f521427d3d83e4defe363cc129",
+          "sha256": "97d6241f014ff726e25c0a54d25b655faab6ca5b5e93ff328f5b40ef54576e39",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Aero Blasters (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ひとりの科学者が、自らの娘、息子に地球の運命を託した…!!\n\nKANEKOが送る、本格横スクロールシューティングゲーム!\n\n平和な地球に突如現れた破壊集団「MEGA LOAD MASTERS」を倒すべく、あなたはブラスターベースより発進します。多彩なアイテム、武器を駆使して全6ステージを戦いぬいてください。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A Lone Scientist Entrusted the Fate of the Earth to His Own Daughter and Son...!!\n\nA full-fledged side-scrolling shooting game from Kaneko!\n\nTo defeat \"Mega Load Masters,\" the destructive group that suddenly appeared on the peaceful Earth, you launch from Blaster Base. Make full use of a wide variety of items and weapons and fight your way through all 6 stages."
+        }
+      ]
+    }
+  ]
+}

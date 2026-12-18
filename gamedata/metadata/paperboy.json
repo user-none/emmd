@@ -1,0 +1,249 @@
+{
+  "title": "Paperboy",
+  "category": "Games",
+  "developer": "Motivetime",
+  "genres": [
+    "Action"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.912
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 58
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48086-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "301029-0150"
+        },
+        {
+          "region": "eu",
+          "number": "301029-0170"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        },
+        {
+          "region": "eu",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-02"
+        },
+        {
+          "region": "eu",
+          "date": "1992-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "0a44819b",
+          "md5": "f185e7700fe58f34d1c2968074760cdc",
+          "sha1": "10faaf47e585423eec45285be4f5ce1015ae3386",
+          "sha256": "3daa95e12df48963604ab4573e2e2fad7767e5bc90a251fde0846b1267bf2d0b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Paperboy (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Paperboy. The arcade hit that really delivers!\n\nRide your trusty bike - loaded with tightly rolled newspapers - through a comical, ever-changing neighborhood. Score big points by tossing papers into subscribers' mailboxes and porches. Don't miss, 'cause you'll lose a customer for every bad throw. Now, for the real fun: score even bigger points by bombarding nonsubscribers' homes, taking out their windows, lamps and statues! But watch out for bad drivers, skateboarders, remote control cars and lots of other obstacles. They can ruin your day real fast. After work, take on the Training Course, a BMX-style bonus round that'll test your aim and riding skills to the max!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48086-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ペーパーボーイ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-48043"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en",
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-06-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "e14250ae",
+          "md5": "6e3424093e687ccfca125ef5d34242d0",
+          "sha1": "3384e238edaf8b2f6950cd1660864599e476d29f",
+          "sha256": "cc1449d94691f0a6e41a4575cab61645f1ce1647ce777b97105a4ac326dd62b3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Paperboy (Japan) (En,Ja)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-48086-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-10-28",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "9856d9ea",
+          "md5": "c44efbfd7acbffdc75e377df607ffd29",
+          "sha1": "2e239046e07f511540db351659a6f9408754be28",
+          "sha256": "ee8b4ce6020fb0ebe5a07ef9a1f62ee9a9dec04d221d7078e171f79723ddc7a3",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Paperboy (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

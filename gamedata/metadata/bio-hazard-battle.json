@@ -1,0 +1,306 @@
+{
+  "title": "Bio Hazard Battle",
+  "category": "Games",
+  "developer": "Sega CS1",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5319
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1060-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1060"
+        },
+        {
+          "region": "eu",
+          "number": "1060"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12"
+        },
+        {
+          "region": "eu",
+          "date": "1992-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "95b0ea2b",
+          "md5": "2d6764f7a96bb8b640a0d18102756ed2",
+          "sha1": "dca9d505302ce9ff1f98c4da95505139c7d3cafc",
+          "sha256": "fb4fc3ae7b131bf831fa410125def0662864f1ee0890bfc6371e4b01a4837a88",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bio Hazard Battle (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Twisted, Toxic Mutoids on the Rampage!\n\nGrotesque biological horrors terrorize the planet Avaron. Command Plasma Rings, Implosion Pods, and Seeker Lasers to blast mutoids into oblivion. Aim white-hot fireballs at mega amoebas and nuclear crabs. Cut down poisonous electro-worms and gut-grabbing insects.\n\nScream down cavernous mineshafts. Dive to the ocean floor. Pierce the defenses of the Biowar Lab complex, piloting your ship to the lab's core. There the unspeakable awaits.\n\n- Battle awesome bio-beasts through 8 levels of stunning graphics and non-stop bone-rattling action!\n- Choose between 4 Bioship fightercraft - each with 4 completely different weapons systems.\n- Ingest Energy Seeds to power your ship and fight the horrors of a biogenetic nightmare."
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4f19a73d",
+          "md5": "9ce8a021d2e258e7631eddfff3538694",
+          "sha1": "66439a7a4b8cb3f195a5830b62ceb03c68392ac2",
+          "sha256": "b305eec67e4ea9dfe4c93f1bae5c4b7e8405722927510b4c189bfc21fbc6d190",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bio Hazard Battle (USA, Europe) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4087-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "クライング 亜生命戦争"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Crying: Aseimei Sensou"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4087"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-10-30"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4aba1d6a",
+          "md5": "c54dc959882622dc6e6cc92b03dd03b9",
+          "sha1": "c45b6da77021d57df6a9cb511cc93a5bf83ecf1c",
+          "sha256": "28c5dc33f7766143918337b660bbbccd6d2d31dcbf983f3695fb2b83ee44b2c9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Crying - Aseimei Sensou (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "夢の大地アヴァロンで起きた危機…自らの過ちを粛正すべく、謎の兵器が、今、発進する！理想郷を救うために…"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A crisis has struck Avalon, the land of dreams... To set right their own mistakes, a mysterious weapon now launches! To save paradise..."
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "G-4087-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Crying: Aseimei Sensou"
+        },
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Crying: Aseimei Sensou"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-08",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "dd10dd1a",
+          "md5": "e5d861fb4ce7560978b0d1aa5fbfb967",
+          "sha1": "1445b0babb52d252bf822d8d2eec0eda05b63229",
+          "sha256": "6b20a54792b749bea5072fb908b53c78b6cfd3305453be452d0a4a4c1bade035",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bio Hazard Battle (USA, Europe) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

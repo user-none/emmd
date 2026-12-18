@@ -1,0 +1,30 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "AKNT-CA3L"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALZA-AA86"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P1",
+          "code": "FF9824:0008"
+        },
+        {
+          "name": "Infinite Ships P1",
+          "code": "FFF2E8:0009"
+        },
+        {
+          "name": "Ship \"Expands\" When Hit",
+          "code": "FFF2EA:0004"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,214 @@
+{
+  "title": "Aero the Acro-Bat 2",
+  "category": "Games",
+  "developer": "Iguana Entertainment",
+  "genres": [
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        },
+        {
+          "score": 89
+        },
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15166-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-15166"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "39eb74eb",
+          "md5": "7b8cdc053e9e12168ee8fb1da316a77c",
+          "sha1": "6284a8a6c39137493b1ccc01fcd115cdfb775750",
+          "sha256": "1665e5d6dd19e6b72fcd8b3e2d483322967e144a19b0d8f36216f6c7cc6caaa7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Aero the Acro-Bat 2 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Action You Can Sink Your Teeth Into!\n\nThe aerialist extreme, Aero the Acro-Bat bounds back into the spotlight once again to stop the wicked industrialist, Edgar Ektor! Aero has entered a new realm of enchantment and must now use all his acrobatic prowess to foil a criminal plot known only as \"Plan B!\" Join Aero as he discovers new friends (and enemies) in a world custom built for his high-flying adventures!\n\n- 45 levels of wild acrobatic fun including: Bonus Rounds, Chance Stages and Hidden Chambers!\n- New villains and original digitized character voices!\n- Password feature allows you to return to any level!\n- Chillin' Snow Boarding Stage adds a new twist to Aero's style!\n- New moves and fighting techniques for Aero's attacks!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15166-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-15166-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "a451f9a1",
+          "md5": "a5197857252c9c58fea12b36337d5673",
+          "sha1": "529200d5cea7a5560debd42b547631e7cef38b8b",
+          "sha256": "370917992e745b38a3e9f0f16b33bf2c1b3070701721ec00329aca1573e84536",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Aero the Acro-Bat 2 (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Action You Can Sink Your Teeth Into!\n\nThe aerialist extreme, Aero the Acro-Bat bounds back into the spotlight once again to stop the wicked industrialist, Edgar Ektor! Aero has entered a new realm of enchantment and must now use all his acrobatic prowess to foil a criminal plot known only as \"Plan B!\" Join Aero as he discovers new friends (and enemies) in a world custom built for his high-flying adventures!\n\n- 45 Levels of wild acrobatic fun including: Bonus Rounds, Chance Stages and Hidden Chambers!\n- New villains and original digitized character voices!\n- Password Feature allows you to return to any level!\n- Chillin' Snow Boarding Stage adds a new twist to Aero's style!\n- New moves and fighting techniques for Aero's attacks!"
+        }
+      ]
+    }
+  ]
+}

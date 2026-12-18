@@ -1,0 +1,324 @@
+{
+  "title": "Golden Axe",
+  "category": "Games",
+  "developer": "Team Shinobi",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.6532
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00054018-00",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ゴールデンアックス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1106"
+        },
+        {
+          "region": "jp",
+          "number": "G-4018"
+        },
+        {
+          "region": "eu",
+          "number": "1106"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-01"
+        },
+        {
+          "region": "jp",
+          "date": "1989-12-23"
+        },
+        {
+          "region": "eu",
+          "date": "1990-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "e8182b90",
+          "md5": "04d2c7da9aac3fbeadf6bb8ccd27b560",
+          "sha1": "564e51f6b7fe5281f281d5fcb66767ab83ecf7b9",
+          "sha256": "f141e79401280c89eb2ce49f9130d15250c68ae590ff6d5546fc19b493d07905",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Golden Axe (World)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Includes two more levels than the arcade game\n\nIn Turtle Village the children are fleeing for their lives! The invaders are brutal, ugly, and 12 feet tall, with huge arms and bellowing laughs. They love pounding you into the dirt!\n\nIt's a spellbinding age of magic, fire-spewing dragons, and skeletons in armor! Fight on the back of a giant turtle! Battle on the wings of an enchanted eagle! Vanquish and ride flame-breathing monsters to victory!\n\nAs the Warrior, swing a mighty sword and shatter your enemies with clouds of mushroom magic. As the Amazon, kick, smash, and blast your enemies with curtains of fire. As the Dwarf, strike with the Golden Axe, somersault, and scorch the invaders with lightning!\n\nFind the prison of the King and Princess, save them, and return peace to the world. So far, the score is Death Adder - thousands, You - zero. It's time to change the score!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00054018-01",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ゴールデンアックス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1106"
+        },
+        {
+          "region": "jp",
+          "number": "G-4018"
+        },
+        {
+          "region": "eu",
+          "number": "1106"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "665d7df9",
+          "md5": "e4263c39487f0b55e8f33cbd5acd9b93",
+          "sha1": "2ce17105ca916fbbe3ac9ae3a2086e66b07996dd",
+          "sha256": "e9f5340ecf8151253eb6fcda136c4d4d8940e373340ce2eeb2bf24f9f6c1004d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Golden Axe (World) (Rev A)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sega Smash Pack",
+      "content": "final",
+      "distribution": "compilation",
+      "revision": "Rev B",
+      "id": "00054018-02",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "31227079",
+          "md5": "6d002051ef939bd73cd122539db0ab1f",
+          "sha1": "bfa82ff850ed356c049ac2a73d1c211bf328e6e3",
+          "sha256": "940b8b5c8be9cb8856ef120e869bc35917e79257addcc36f1fc72158dfd7f155",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Golden Axe (USA) (Rev B) (Sega Smash Pack)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00054018-00",
+      "id_use": "retail",
+      "languages": [
+        "en"
+      ],
+      "build_date": "1989-10-14",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "b01b26ff",
+          "md5": "25e93047f0ee89d8df2ead8f2e710a50",
+          "sha1": "c3018ac76d55bebdf178a7938dca8cddce60f05e",
+          "sha256": "73a1b6bb7d454deb8475e427547c852c7720385f83f7be88e335f1fa46ac9fe5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Golden Axe (World) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "revision": "Rev A",
+      "id": "00054018-00",
+      "id_use": "retail",
+      "languages": [
+        "en"
+      ],
+      "build_date": "1989-11-22",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "3e640c09",
+          "md5": "0dd362213fc29a54ab08527a98686cdd",
+          "sha1": "89a548e326b1afbd597ddcc59139487a2f9dfd51",
+          "sha256": "2a24263a16a9a610061ba544ac219fbcc6eabad284ba6d71094041855dd80d87",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Golden Axe (World) (Rev A) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,282 @@
+{
+  "title": "The Immortal",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Action",
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 94
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.3061
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50186-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "708001"
+        },
+        {
+          "region": "eu",
+          "number": "E158SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-11"
+        },
+        {
+          "region": "eu",
+          "date": "1991-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f653c508",
+          "md5": "469c2c852005972bbcd2b51fdf9d1220",
+          "sha1": "71fc189fe2ba5687e9d45b68830baed27194f627",
+          "sha256": "b60aa52e46a199f755a1eb99daea543c468acf07d83624c85a84cdd14b786375",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Immortal, The (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Meet the Maker.\n\nA gut-wrenching nightmare come to life.\n\nTerror reigns in his dungeon lair. Hurling toward your doom, you grasp one chance to live. Survive and win immortal fame.\n\n- Eight lethal levels - 50 chambers filled with danger and deception\n- Full screen, real-time combat against creation's most evil creatures\n- Over 30 wickedly cunning, fully-animated deaths await the unwary\n- Digitized soundtrack of fearsome screams and unearthly effects"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-50186-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "28a0611b",
+          "md5": "351092ca25980929bc1bb6182bad46d7",
+          "sha1": "46ac4e5bf448c355df89892473c48b2be8744b3e",
+          "sha256": "ffbe94ae6cd9cad7318f0228424c3fa8a13f8fab2f18b4a8d7601012448666fc",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Immortal, The (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "QUByte Classics",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-50186-00",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "ef19494b",
+          "md5": "453eaea93e02380bd28da2ac57cdf737",
+          "sha1": "39d32bb5eeddabc96c14a60c259d6708c830e3be",
+          "sha256": "0f786bbb4ef45f8ffd2088934f46fdb41a2258978e48694d4d9b7c9fe587a1b1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Immortal, The (World) (QUByte Classics)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-106233-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ウィザード オブ イモータル"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Wizard of the Immortal"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-08-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c99fad92",
+          "md5": "91135a34a56bff6a502dba1e529c0280",
+          "sha1": "f36d088c37bbdcf473615b23e1cb21c0b70d8f05",
+          "sha256": "ab64e5fcdc26e5b27dc81c35e80a497593a4217de2ed02e3dd16442e582f39c5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wizard of the Immortal (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "目を覆いたくなるような惨劇が繰り返されるダンジョン。邪気に満ちた世界で、あなたを待つものは、凄惨な死なのか。運命の糸に操られるようにして、あなたは危険な罠の隠された部屋を進む。生存のチャンスは、わずかしか残されていないかもしれない。しかし、ここまできたら、後もどりはできない。生死をかけた戦いが、今、始まる。長い戦いの末にあるもの……その正体を見極めるために。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A dungeon where tragedies terrible enough to make you cover your eyes are repeated. In this world filled with malice, is what awaits you a gruesome death? As if manipulated by the threads of fate, you advance through rooms hiding dangerous traps. Perhaps only the slightest chance of survival remains. But having come this far, there is no turning back. The battle of life and death begins now. What lies at the end of the long battle...... In order to discover its true nature."
+        }
+      ]
+    }
+  ]
+}

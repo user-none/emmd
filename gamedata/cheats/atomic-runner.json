@@ -1,0 +1,129 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "MK1140-00"
+      ],
+      "code": "REBT-A6V8"
+    },
+    {
+      "ids": [
+        "T-13073-00"
+      ],
+      "code": "J2BT-AR40"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "MK1140-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Continue",
+          "code": "AJPT-AA5T"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJPT-AA3T"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RYYA-A60Y\nRYYA-A602\nRYYA-A60W\nRZPT-A6Y4"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13073-00"
+      ],
+      "crc32": [
+        "b2fe74d8"
+      ],
+      "game_genie": [
+        {
+          "name": "Almost Invincible",
+          "code": "RYYT-A6ZW"
+        },
+        {
+          "name": "Don't Change Y Coordinate",
+          "code": "REZT-A60J"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection) - Chelnov (Japan)",
+          "code": "RYYT-A6X0\nRYYT-A6X4\nRYYT-A6XY\nRZPT-A616"
+        },
+        {
+          "name": "Invincible Against Burning Attacks",
+          "code": "RYYT-A6TN"
+        },
+        {
+          "name": "Your Character Doesn't Stumble Over [It's Harmless]",
+          "code": "RYYT-A6TG"
+        },
+        {
+          "name": "Your Character Is Invincible And Never Stumbles Over",
+          "code": "A2YA-AA8N"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13073-00"
+      ],
+      "crc32": [
+        "0677c210"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Continue",
+          "code": "AJPT-AA7A"
+        },
+        {
+          "name": "Infinite Lives - Chelnov (Japan)",
+          "code": "AJPT-AA8R"
+        },
+        {
+          "name": "Invincible against walls",
+          "code": "D21T-AA50"
+        },
+        {
+          "name": "You Can't Fall Down Into Pits!",
+          "code": "6JXT-ACAC"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continue",
+          "code": "FFC321:0003"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13073-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Continue - Chelnov (Japan)",
+          "code": "AJRA-AA2R"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-13073-00"
+      ],
+      "crc32": [
+        "0677c210"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Invincible Against Non-Burning Attacks",
+          "code": "RYYT-A6TJ"
+        }
+      ]
+    }
+  ]
+}

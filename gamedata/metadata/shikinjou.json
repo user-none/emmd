@@ -1,0 +1,92 @@
+{
+  "title": "Shikinjou",
+  "category": "Games",
+  "developer": "Sunsoft",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Mega Modem"
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5555
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-15053-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "紫禁城"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-15053"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sunsoft"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-04-27"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "5ea0c97d",
+          "md5": "9aafd1b8a5eafa81a9d573cb80fb7500",
+          "sha1": "34add3f084636d671b48e77a771329f23f8083cd",
+          "sha256": "b978ed18896c7171c398b72a54798307d62cc5ad71f181a14298f4453120193c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shikinjou (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "本格派思考パズルゲーム\n\nこのゲームはニュータイプの思考型のパズルゲームです。画面一杯に配置された牌の迷路。この迷路を牌を消しながらゴールまでたどり着けばいいのですがこれがなかなか大変。ありったけの知恵を絞らないと無事ゴールまでたどり着けません。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "A full-fledged thinking puzzle game\n\nThis game is a new type of thinking puzzle game. A maze of tiles laid out across the whole screen. All you have to do is make your way to the goal while clearing tiles from this maze, but that is quite a challenge. You won't reach the goal safely unless you use every bit of wisdom you have."
+        }
+      ]
+    }
+  ]
+}

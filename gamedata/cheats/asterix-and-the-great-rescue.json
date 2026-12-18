@@ -1,0 +1,172 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "1532-50"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Enemies",
+          "code": "ABGT-AABT"
+        },
+        {
+          "name": "Always Keep Weapons",
+          "code": "B2DA-AA2G"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "AKTA-AA3T"
+        },
+        {
+          "name": "Freeze Time Before The End Credits",
+          "code": "VKTA-DRSL"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "VVTT-DRML"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ATPT-AA5E\nAXJA-AA40"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "SAPT-AYXE"
+        },
+        {
+          "name": "Infinite Flights And Flowers",
+          "code": "AEVA-BRLR"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJDA-AA52"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "SADA-AYX2"
+        },
+        {
+          "name": "Infinite Weapons",
+          "code": "RAMT-AYTT"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYPT-A6W6"
+        },
+        {
+          "name": "Keep Bombs From Round To Round And After The Death",
+          "code": "VJDA-ARJN"
+        },
+        {
+          "name": "Keep Clouds From Round To Round And After The Death",
+          "code": "VJDA-ARJR"
+        },
+        {
+          "name": "Keep Flights From Round To Round And After The Death",
+          "code": "VJDA-ARJJ"
+        },
+        {
+          "name": "Keep Flowers From Round To Round And After The Death",
+          "code": "VJDA-ARJY"
+        },
+        {
+          "name": "Starting Amound Of Energy Modifier",
+          "code": "AACT-AAF0"
+        },
+        {
+          "name": "Starting Number Of Lives Modifier",
+          "code": "AACT-AAF6"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1532-00"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Enemies",
+          "code": "ABGT-AAER"
+        },
+        {
+          "name": "Auto Walk",
+          "code": "CTJT-AA6C"
+        },
+        {
+          "name": "Can Always Use The Bombs And Clouds",
+          "code": "BAMT-AA22"
+        },
+        {
+          "name": "Can Always Use The Flight Ability",
+          "code": "DTMA-AN9T"
+        },
+        {
+          "name": "Can Always Use The Flower Ability",
+          "code": "AAMA-AN74"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "AKVA-CA42"
+        },
+        {
+          "name": "Infinite Bombs/Clouds",
+          "code": "AJMT-AA28"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "AKVA-CA84"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ATPT-AA5W"
+        },
+        {
+          "name": "Infinite Energy Extra",
+          "code": "AXJT-AA3A"
+        },
+        {
+          "name": "Infinite Flights/Flowers",
+          "code": "AJVA-AA46"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJDA-AA54"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AKTA-AA8A"
+        },
+        {
+          "name": "Invincibility",
+          "code": "G2HT-AN8J"
+        },
+        {
+          "name": "Invincibility Extra",
+          "code": "R1JT-A6T0"
+        },
+        {
+          "name": "Keep Bombs From Round To Round And After The Death",
+          "code": "AJDA-AA2N"
+        },
+        {
+          "name": "Keep Clouds From Round To Round And After The Death",
+          "code": "AJDA-AA2T"
+        },
+        {
+          "name": "Keep Flights From Round To Round And After The Death",
+          "code": "AJDA-AA2J"
+        },
+        {
+          "name": "Keep Flowers From Round To Round And After The Death",
+          "code": "AJDA-AA2Y"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Time",
+          "code": "FFABAC:0259"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+{
+  "title": "Ballz 3D: The Battle of the Ballz",
+  "category": "Games",
+  "developer": "PF Magic",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        },
+        {
+          "score": 82
+        },
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-119126-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-119126"
+        },
+        {
+          "region": "eu",
+          "number": "T-119126-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Accolade"
+        },
+        {
+          "region": "eu",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-10"
+        },
+        {
+          "region": "eu",
+          "date": "1994-09-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b362b705",
+          "md5": "339a8c9a96fcdedb2922b04bcc34f0d2",
+          "sha1": "4825cb9245a701cc59900c57a7a5fa70edc160f0",
+          "sha256": "7a303995125b6c301bce4f9b8ffbce3afb2548537e65559e8f667b93483770a6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ballz 3D - The Battle of the Ballz (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "What is Ballz?\n\nBallz is a killer 3-D fighting game. It's an in-your-face, all out fight to the finish with 8 unique characters and 8 bosses that punch, kick, club, slam, humiliate and fart on their opponents. Ballz even has an instant replay that shows you the damage from almost any angle. And with three times more special moves than those flat 2-D games, you're going to be doing lots of damage. Our characters will even morph into other characters whenever you want. Ballz also has a bunch of weird sound effects and a wisecracking scoreboard. It's the coolest *!#!@*#! fighting game on the shelf."
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "MK-0000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Ballz 3D: Fighting at its Ballziest"
+        },
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Ballz 3D: Fighting at its Ballziest"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Accolade"
+        },
+        {
+          "region": "eu",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "c89ad87e",
+          "md5": "87b7a93daa4c29cd066c09810bd85532",
+          "sha1": "6cd87eb8b1b585778158c6ecf5faf16365924d33",
+          "sha256": "b97c8e1eeae7bc7be40d8c2870e45246ba3468656975d4ccfa13a8e53eddc956",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ballz 3D - Fighting at its Ballziest (USA, Europe) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "T-156016-00",
+      "id_use": "retail",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Ballz 3D: Fighting at its Ballziest"
+        },
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Ballz 3D: Fighting at its Ballziest"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Accolade"
+        },
+        {
+          "region": "eu",
+          "name": "Accolade"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "d349ab90",
+          "md5": "ea772f29e24cfa31fd9a1d9fcacc5432",
+          "sha1": "b87044362a6fde38eedb3675b09b6c005c39c739",
+          "sha256": "4ecc24956980aef54e7a9e4ab31d8cf4bff06c2fbf780fe6c6e9b57af0725080",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ballz 3D - Fighting at its Ballziest (USA, Europe) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "master_codes": [
+    {
+      "code": "RZSB-860J",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Cpu Never Scores",
+          "code": "9VWT-PCE8\nABWT-NAFA\nXVWT-PV7C"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFF89B:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FFF89C:00"
+        }
+      ]
+    }
+  ]
+}

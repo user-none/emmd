@@ -1,0 +1,93 @@
+{
+  "title": "J. League Pro Striker 2",
+  "category": "Games",
+  "developer": "Sega CS3",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Team Player"
+  ],
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.1438
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-554000",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "Ｊリーグプロストライカー２"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-5540"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-07-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9fe71002",
+          "md5": "ada241db25d7832866b1e58af2038bc6",
+          "sha1": "924f1ae3d90bec7326a5531cd1d598cdeba30d36",
+          "sha256": "3899787385b77e4d578e1176ca241ddf8ee5c79cba0600c7745bff8e18371eb0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "J. League Pro Striker 2 (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "HEAT! 相手チームに切り込む華麗なるドリブル!\n\nSPARK!! 芸術的にフィールドを切り裂くフリーキック!!\n\nEXCITING!!! 唸りをあげてゴールネットを揺さぶるシュート!!!\n\n1994年版Jリーグ選手個人データを網羅! 全12チームのプロストライカー192人が登場!\n\n12TEAMs\nThe Complete Guide of 12 TEAMs."
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Heat! Gorgeous dribbling that cuts into the opposing team!\n\nSpark!! Free kicks that artistically slice through the field!!\n\nExciting!!! Roaring shots that shake the goal net!!!\n\nCovers the individual data of 1994 J.League players! 192 pro strikers from all 12 teams appear!\n\n12 Teams\nThe Complete Guide of 12 Teams."
+        }
+      ]
+    }
+  ]
+}

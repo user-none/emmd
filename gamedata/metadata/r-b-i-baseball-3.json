@@ -1,0 +1,121 @@
+{
+  "title": "R.B.I. Baseball 3",
+  "category": "Games",
+  "developer": "Tengen",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 3
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48096-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "301025-0150"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4840348c",
+          "md5": "b013041aba1a4ccbae7fd1e7f6c4739b",
+          "sha1": "fe6d17d8670e046a90d126ee6a11149735a1aeb8",
+          "sha256": "fb443f7c2f50ced52c527f0469a044b7c9ac62aeae6ebbd27c38211256582c72",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "R.B.I. Baseball 3 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Awesome game play! Great graphics! 1990 stats of real pros - and more!\n\nIn the grand tradition of RBI Baseball and RBI Baseball 2 comes the most spectacular ball game ever - RBI Baseball 3! Just look at some of its fantastic features:\n\n- All 26 Pro teams, each with a roster of 24 real players!\n- Actual 1990 stats for each player!\n- Actual stats for Division Champions from '83 to '89!\n- Instant Replay so you can relive the exciting plays during a game!\n- Approved by the Major League Baseball Players Association!\n\nPlus awesome animation, graphics, music, sound effects. And super realistic game play and rules. You're really playing in the big leagues now!\n\nRBI 3. It's the best baseball game you'll ever play!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-48096-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-07-18",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "d0430946",
+          "md5": "23f6d1b0dbdcc72df44781f19fc619b1",
+          "sha1": "e6d142f6d483f423c2d2271f3895ebf50063a6d5",
+          "sha256": "4de57324212ce640edd49aec0de5ee3b9ad59b86521c60ff788adb64348e7d17",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "R.B.I. Baseball 3 (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

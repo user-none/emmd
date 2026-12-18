@@ -1,0 +1,109 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-49106-00"
+      ],
+      "code": "AJBT-AA5G"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-49106-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Allow only one hit per ship",
+          "code": "FWNA-BETJ"
+        },
+        {
+          "name": "Enabled Cheat Code Level Select",
+          "code": "RF9T-C6ZJ"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "ATVA-AA3E"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "ALFT-AA9C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ALFA-AA28"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "F0FA-BGXG"
+        },
+        {
+          "name": "Infinite ships",
+          "code": "C4FA-AA5G"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACAT-AN7R"
+        },
+        {
+          "name": "Invincibility",
+          "code": "P4FA-AA28"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RYMA-C6Y0\nRYCA-C6Z8"
+        },
+        {
+          "name": "Start at mission 2",
+          "code": "SG6T-BEXA\nSG6T-BEXG"
+        },
+        {
+          "name": "Start at mission 3",
+          "code": "SG6T-BJXA\nSG6T-BJXG"
+        },
+        {
+          "name": "Start at mission 4",
+          "code": "SG6T-BNXA\nSG6T-BNXG"
+        },
+        {
+          "name": "Start at mission 5",
+          "code": "SG6T-BTXA\nSG6T-BTXG"
+        },
+        {
+          "name": "Start at mission 6",
+          "code": "SG6T-BYXA\nSG6T-BYXG"
+        },
+        {
+          "name": "Start with 1 ship",
+          "code": "RG8T-A604\nFW8T-BE06"
+        },
+        {
+          "name": "Start with 8 ships",
+          "code": "RG8T-A604\nFW8T-BA06"
+        },
+        {
+          "name": "Start with weapons at full power",
+          "code": "RGYA-A6WY\nACYA-BAW0"
+        },
+        {
+          "name": "Very fast roll power recharge",
+          "code": "ACTA-AAFW"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P2",
+          "code": "FF00CB:0004"
+        },
+        {
+          "name": "Infinite Ships P1",
+          "code": "FF000A:0004"
+        },
+        {
+          "name": "Infinite Ships P2",
+          "code": "FF000B:0004"
+        }
+      ]
+    }
+  ]
+}

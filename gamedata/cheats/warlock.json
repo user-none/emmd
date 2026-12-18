@@ -1,0 +1,54 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Shot Kill Monster Warlock",
+          "code": "AKFT-AA5C"
+        },
+        {
+          "name": "Don't flash when you get hit",
+          "code": "EDHA-AAB2"
+        },
+        {
+          "name": "Infinite energy",
+          "code": "A3LT-AADG"
+        },
+        {
+          "name": "Infinite Health Monster Character vs Monster Warlock",
+          "code": "AVFA-AA38"
+        },
+        {
+          "name": "Infinite Item",
+          "code": "AL3A-AA7C\nAW8A-AA8T\nA2CA-AA62"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZLT-A6TR"
+        },
+        {
+          "name": "Invincibility Monster Character vs Monster Warlock",
+          "code": "R1WA-A6WC"
+        },
+        {
+          "name": "Keep Item After The Death",
+          "code": "BBBT-CA50"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Fly (Hold B And Press A, Move With Directional Buttons)",
+          "code": "FFCF95:0001"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFA18F:0009"
+        },
+        {
+          "name": "Infinite Health Monster Character vs Monster Warlock",
+          "code": "FFB29D:0009"
+        }
+      ]
+    }
+  ]
+}

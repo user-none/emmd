@@ -1,0 +1,33 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1120-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Credits",
+          "code": "AD0T-AAD8"
+        },
+        {
+          "name": "Infinite Missiles",
+          "code": "ALRT-AA9J\nAWZA-AA2N\nAWPT-AA7E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYDA-C6YW\nRZFT-A616"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Credits",
+          "code": "FF2503:0002"
+        },
+        {
+          "name": "Infinite Credits - G-LOC Air Battle (World) (Beta)",
+          "code": "FF2423:0002"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "title": "NHLPA Hockey",
+  "category": "Prototypes",
+  "developer": "HeartBeat Corporation",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "HeartBeat Catalyst"
+  ],
+  "releases": [
+    {
+      "label": "HeartBeat Catalyst",
+      "content": "proto",
+      "id": "T-122016-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "HeartBeat Corporation"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "c845860d",
+          "md5": "62c2a2029715172a2f01c115f558799f",
+          "sha1": "12815d3c16634c81f1e94667de2b50370cbeb0a1",
+          "sha256": "9e81a38a74eab0c7e6e83ab74ac880388a5b3c4ccacee5eb9b10d54da86520b7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NHLPA Hockey (USA) (Proto) (HeartBeat Catalyst)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

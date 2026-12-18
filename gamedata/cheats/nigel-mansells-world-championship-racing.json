@@ -1,0 +1,29 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-83066-00"
+      ],
+      "code": "RECA-A6W4"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-83066-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Accelerate much faster",
+          "code": "KKMA-AK4N"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Low Timer (Seconds)",
+          "code": "FF73F2:0000"
+        }
+      ]
+    }
+  ]
+}

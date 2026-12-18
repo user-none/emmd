@@ -1,0 +1,211 @@
+{
+  "title": "ESWAT: City under Siege",
+  "category": "Games",
+  "developer": "Sega R&D 6",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.2335
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "00001110-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1110"
+        },
+        {
+          "region": "eu",
+          "number": "1110"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-11"
+        },
+        {
+          "region": "eu",
+          "date": "1990-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "e72f8a36",
+          "md5": "264d8c7c7b1f476fe6ea98411e3cde35",
+          "sha1": "5cb96061bd2b00c82f8d6b46ab9802e2b1820c86",
+          "sha256": "b74887c761e58ae7a1a6d2fd73152a73cf43f0db9aaace8b7e2f9052db8f341e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "ESWAT - City under Siege (USA, Europe) (Rev A)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "ESWAT is: the toughest fighting force alive!\nESWAT means: Enhanced Special Weapons and Tactics!\n\nYou're staring straight into the evil E.Y.E., a power-mad horde of vicious terrorists. But you are the ultimate crimebuster. Decimate their front lines with your lead-belching Gatling gun! Incinerate their mobs with your spinning flame-thrower! Start as an ESWAT rookie and blast your way up to become an awesome supercop - more machine than man!\n\nMetal attack! Annihilate helicopters, machines, and maniac robots. Feel the heat while bulldozing crazed \"experiments.\" Hear, see, and smell the danger when sewer ooze turns into man-hungry goo. Grapple with bionic monsters to face the final showdown!\n\nStay glued to your weapons through 8 missions of grueling combat! You have the ultra-tech gear and the guts to survive! The ESWAT force is waiting. Hit the streets!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G00004029-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サイバーポリス イースワット"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Cyber Police: ESWAT"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4029"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-07-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "87b636a2",
+          "md5": "79d155b41da306f95d3dc39f0e8e189c",
+          "sha1": "353f7d136a2c464ee976402b4620b0a42b8b7267",
+          "sha256": "444e727acef472d7f74db846f9edc921a4fee9eeb600a7f28ed153ae8bea6f9e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Cyber Police - ESWAT (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "うなれファイヤー 燃え上がれ正義の炎!\n\n疾風怒濤 必殺のサイバーアクション!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Roar, fire! Blaze up, flames of justice!\n\nA raging storm of deadly cyber action!"
+        }
+      ]
+    }
+  ]
+}

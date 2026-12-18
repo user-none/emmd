@@ -1,0 +1,213 @@
+{
+  "title": "Puggsy",
+  "category": "Games",
+  "developer": "Traveller's Tales",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-113016",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-113016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Psygnosis"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-01-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "70132168",
+          "md5": "2a7290076430f4c735feaf8a46d9bfe6",
+          "sha1": "5f4d1acd1b8580e83952e1083cfa881b0ec5b9fd",
+          "sha256": "89a6d750e95fdeed09210f7e7d97c3dcdb843cfdc741e295f638704c93f7e6b7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Puggsy (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's time to add brains to your game playing arsenal!\n\nTons of Game Play!\nPuggsy takes you through 50+ levels of play, full of secret rooms, hidden levels and other cool surprises, solving puzzles and zapping 100+ different alien creatures as he waddles his way through 17 bizarre lands.\n\nIntroducing Total Object Interaction (TOI).\nPuggsy actually uses his arms to control 40 interactive objects, in this incomparable adventure, full of great sound effects and original tunes.\n\nSpecial Introductory Training Levels for Novices."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "XXXXXXXX-01",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 185078,
+          "crc32": "e13ed54e",
+          "md5": "2cdb70531bce1d00e8b305ba59259e48",
+          "sha1": "10108f33438782b315557314c31d89170dbd28bc",
+          "sha256": "b6f67011097235b3ae0ee8a8d82a058ba0466ec4c75ff228b937545e3cd916e5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Puggsy (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-113016-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-113016-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Psygnosis"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "5d5c9ade",
+          "md5": "01db4442a585c0cdb7737f53723167c4",
+          "sha1": "89a347f35c4d0d364c284f2f32f708d0378b8735",
+          "sha256": "29bfb5dced0d4b3f68fe940699456f7d3bc02297d1fd5a68548bcaaab0670d9d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Puggsy (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Puggsy is no ordinary game. Using the unique system of Total Object Interaction (TOI), you have to guide Puggsy through some of the best puzzles and most frantic arcade action ever seen in his quest to retrieve his stolen spaceship. Incorporating graphic techniques never seen before, fantastic gameplay plus a complete Junior section for the younger player, Puggsy is destined to become the next world-wide smash hit!"
+        }
+      ]
+    }
+  ]
+}

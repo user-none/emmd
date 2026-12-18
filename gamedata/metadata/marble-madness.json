@@ -1,0 +1,229 @@
+{
+  "title": "Marble Madness",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Platform",
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Sega Mouse"
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 66
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.1578
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50306-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "708901"
+        },
+        {
+          "region": "eu",
+          "number": "E004SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-11"
+        },
+        {
+          "region": "eu",
+          "date": "1991-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "79eba28a",
+          "md5": "ab99c73cffd808ddd93c43e2f52cc92d",
+          "sha1": "059e99fde8726a45a584007186913eb9a01f738e",
+          "sha256": "370ebb651905220f42fbc7f4f8f15cbe913c1b8f46fa831ae3fb6edfa9c8fce6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Marble Madness (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Incredible Arcade Hit Comes to the Genesis!\n\nThe objective is simple - roll your marbles to the goal line. But add spectacular 3D raceways, breathtaking cliffs, deadly enemies, and nonstop craziness - and Marble Madness becomes one of the most exciting, challenging, and addicting games you've ever played."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-48113-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "マーブルマッドネス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-48113"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Tengen"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-08-13"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "775bc464",
+          "md5": "23d2c1d23612890ffd137f56e0d37f30",
+          "sha1": "ca343f3e4f945b6f58b08e276dff505ea1ace179",
+          "sha256": "d038a17e7737cf97ef6307a371e07250fda18abc3ffa61a4231cf6de2decebe2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Marble Madness (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ビー玉たちの大レース。ゴールを目指して突っ走れ！\n\n擬似3Dの美しいレーストラックを舞台に繰り広げられる、ビー玉たちの大レース。コース内には行く手を阻むさまざまな障害物や敵が待ち構えている。制限時間内にゴールできれば、さらに過酷なレースが君を待っているぞ！これはまさに、ビー玉たちのオリンピックだ！\n\n家庭用ゲーム機での完璧な移植は不可能とまでいわれたこの不朽の名作をテンゲンの高度な技術力が可能にした完璧移植・決定版！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The great marble race. Race for the goal!\n\nThe great marble race unfolds on beautiful pseudo-3D race tracks. All kinds of obstacles and enemies lie in wait on the course to block your way. Reach the goal within the time limit, and even more grueling races await you! This truly is the marble Olympics!\n\nThis immortal classic, once said to be impossible to port perfectly to a home console, has been made possible by Tengen's advanced technical skill. The definitive, perfect port!"
+        }
+      ]
+    }
+  ]
+}

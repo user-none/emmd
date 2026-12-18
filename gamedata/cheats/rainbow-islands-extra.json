@@ -1,0 +1,278 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "A3AA-AA92"
+        },
+        {
+          "name": "Have All Diamonds",
+          "code": "9TXA-DCC2"
+        },
+        {
+          "name": "High Jump",
+          "code": "HVJA-AAGR"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "AJZT-CA24"
+        },
+        {
+          "name": "Infinite Credits Activated",
+          "code": "ABAA-AR6C"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJZA-CA94"
+        },
+        {
+          "name": "Infinite time in levels (the water level never starts to rise)",
+          "code": "AWBA-AA2G"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZET-C6X6\nR06T-A6WA\nR07T-A6XJ\nRZMA-C6Y0"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZPT-A6VR"
+        },
+        {
+          "name": "Invincibility (includes Invincibility against Bosses)",
+          "code": "4BET-DRDW\n4C6T-BRD8\n4C7T-BRD0\n4BMA-DRF8"
+        },
+        {
+          "name": "Keep Extra Rainbow And Faster Rainbow Power-Up After The Death",
+          "code": "EAPA-CA6E"
+        },
+        {
+          "name": "Keep Faster Rainbow Power-Up After The Death",
+          "code": "AJPA-CA60"
+        },
+        {
+          "name": "One Hit Kills Bosses",
+          "code": "AC9A-AR9E"
+        },
+        {
+          "name": "Original Mode is default (instead of Extra Mode) in Configuration menu",
+          "code": "AEBT-AABR"
+        },
+        {
+          "name": "Select up to 50 lives at the configuration screen (instead of only 7)",
+          "code": "GKCA-AAE2"
+        },
+        {
+          "name": "Select up to 9 lives at the configuration screen (instead of only 7)",
+          "code": "BFCA-AAE2"
+        },
+        {
+          "name": "Start with Fairy Protection",
+          "code": "AJPT-CA5R"
+        },
+        {
+          "name": "Start with Protection",
+          "code": "AJPT-CA58"
+        },
+        {
+          "name": "Start with Red Bottle",
+          "code": "AJPT-CA3Y"
+        },
+        {
+          "name": "Start with Speed Shoes",
+          "code": "AJPT-CA3E"
+        },
+        {
+          "name": "Start with Wings",
+          "code": "AJPT-CA48"
+        },
+        {
+          "name": "Start with Yellow Bottle",
+          "code": "AJPT-CA4R"
+        },
+        {
+          "name": "Super high jump",
+          "code": "PKJA-AAGR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continue Time",
+          "code": "FFF699:0009"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFF67B:0099"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FFE039:0011"
+        },
+        {
+          "name": "Kill All Bosses In 1 Hit",
+          "code": "FFE89B:0001"
+        },
+        {
+          "name": "Round Select - Round 1",
+          "code": "FFF607:01\nFFF60D:01"
+        },
+        {
+          "name": "Round Select - Round 10",
+          "code": "FFF607:0A\nFFF60D:0A"
+        },
+        {
+          "name": "Round Select - Round 11",
+          "code": "FFF607:0B\nFFF60D:0B"
+        },
+        {
+          "name": "Round Select - Round 12",
+          "code": "FFF607:0C\nFFF60D:0C"
+        },
+        {
+          "name": "Round Select - Round 13",
+          "code": "FFF607:0D\nFFF60D:0D"
+        },
+        {
+          "name": "Round Select - Round 14",
+          "code": "FFF607:0E\nFFF60D:0E"
+        },
+        {
+          "name": "Round Select - Round 15",
+          "code": "FFF607:0F\nFFF60D:0F"
+        },
+        {
+          "name": "Round Select - Round 16",
+          "code": "FFF607:10\nFFF60D:10"
+        },
+        {
+          "name": "Round Select - Round 17",
+          "code": "FFF607:11\nFFF60D:11"
+        },
+        {
+          "name": "Round Select - Round 18",
+          "code": "FFF607:12\nFFF60D:12"
+        },
+        {
+          "name": "Round Select - Round 19",
+          "code": "FFF607:13\nFFF60D:13"
+        },
+        {
+          "name": "Round Select - Round 2",
+          "code": "FFF607:02\nFFF60D:02"
+        },
+        {
+          "name": "Round Select - Round 20",
+          "code": "FFF607:14\nFFF60D:14"
+        },
+        {
+          "name": "Round Select - Round 21",
+          "code": "FFF607:15\nFFF60D:15"
+        },
+        {
+          "name": "Round Select - Round 22",
+          "code": "FFF607:16\nFFF60D:16"
+        },
+        {
+          "name": "Round Select - Round 23",
+          "code": "FFF607:17\nFFF60D:17"
+        },
+        {
+          "name": "Round Select - Round 24",
+          "code": "FFF607:18\nFFF60D:18"
+        },
+        {
+          "name": "Round Select - Round 25",
+          "code": "FFF607:19\nFFF60D:19"
+        },
+        {
+          "name": "Round Select - Round 26",
+          "code": "FFF607:1A\nFFF60D:1A"
+        },
+        {
+          "name": "Round Select - Round 27",
+          "code": "FFF607:1B\nFFF60D:1B"
+        },
+        {
+          "name": "Round Select - Round 28",
+          "code": "FFF607:1C\nFFF60D:1C"
+        },
+        {
+          "name": "Round Select - Round 29",
+          "code": "FFF607:1D\nFFF60D:1D"
+        },
+        {
+          "name": "Round Select - Round 3",
+          "code": "FFF607:03\nFFF60D:03"
+        },
+        {
+          "name": "Round Select - Round 30",
+          "code": "FFF607:1E\nFFF60D:1E"
+        },
+        {
+          "name": "Round Select - Round 31",
+          "code": "FFF607:1F\nFFF60D:1F"
+        },
+        {
+          "name": "Round Select - Round 32",
+          "code": "FFF607:20\nFFF60D:20"
+        },
+        {
+          "name": "Round Select - Round 33",
+          "code": "FFF607:21\nFFF60D:21"
+        },
+        {
+          "name": "Round Select - Round 34",
+          "code": "FFF607:22\nFFF60D:22"
+        },
+        {
+          "name": "Round Select - Round 35",
+          "code": "FFF607:23\nFFF60D:23"
+        },
+        {
+          "name": "Round Select - Round 36",
+          "code": "FFF607:24\nFFF60D:24"
+        },
+        {
+          "name": "Round Select - Round 37",
+          "code": "FFF607:25\nFFF60D:25"
+        },
+        {
+          "name": "Round Select - Round 38",
+          "code": "FFF607:26\nFFF60D:26"
+        },
+        {
+          "name": "Round Select - Round 39",
+          "code": "FFF607:27\nFFF60D:27"
+        },
+        {
+          "name": "Round Select - Round 4",
+          "code": "FFF607:04\nFFF60D:04"
+        },
+        {
+          "name": "Round Select - Round 40",
+          "code": "FFF607:28\nFFF60D:28"
+        },
+        {
+          "name": "Round Select - Round 5",
+          "code": "FFF607:05\nFFF60D:05"
+        },
+        {
+          "name": "Round Select - Round 6",
+          "code": "FFF607:06\nFFF60D:06"
+        },
+        {
+          "name": "Round Select - Round 7",
+          "code": "FFF607:07\nFFF60D:07"
+        },
+        {
+          "name": "Round Select - Round 8",
+          "code": "FFF607:08\nFFF60D:08"
+        },
+        {
+          "name": "Round Select - Round 9",
+          "code": "FFF607:09\nFFF60D:09"
+        }
+      ]
+    }
+  ]
+}

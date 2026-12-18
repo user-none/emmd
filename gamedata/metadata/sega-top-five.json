@@ -1,0 +1,70 @@
+{
+  "title": "Sega Top Five",
+  "category": "Games",
+  "developer": "Sega",
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 2,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1721-45",
+      "regions": [
+        "br"
+      ],
+      "product_numbers": [
+        {
+          "region": "br",
+          "number": "048320"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "br",
+          "name": "Tec Toy"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "br",
+          "date": "1997-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "61069069",
+          "md5": "4e939c29d924b05a14ef46e90f5cd1c3",
+          "sha1": "b13ba8e49fb9e8b41835e3d4af86ad25f27c804c",
+          "sha256": "f3eeb468b9d069a306f70b171dc4ca488d98f07bb1ee343e1e004853d49feca6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sega Top Five (Brazil) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "br",
+          "language": "pt",
+          "text": "Um Simulador de vôo. Uma corrida de fórmula 1. A Copa do Mundo de futebol. Uma aventura com guerreiros ninja. Um jogo de estratégia com pássaros, gatos e lagartos. 5 jogos das mais variadas categorias em um só cartucho. O difícil será escolher qual deles jogar primeiro!"
+        },
+        {
+          "region": "br",
+          "language": "en",
+          "translated_from": "pt",
+          "text": "A flight simulator. A Formula 1 race. The soccer World Cup. An adventure with ninja warriors. A strategy game with birds, cats and lizards. 5 games from the most varied categories in a single cartridge. The hard part will be choosing which one to play first!"
+        }
+      ]
+    }
+  ]
+}

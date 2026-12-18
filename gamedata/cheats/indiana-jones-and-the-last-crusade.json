@@ -1,0 +1,126 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-79046-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Always Gain Score",
+          "code": "AKHA-AA22"
+        },
+        {
+          "name": "Don't fall when you walk off ledges (walk on air). See notes.",
+          "code": "RYWA-A60E"
+        },
+        {
+          "name": "Enemies Frozen In Place",
+          "code": "ABHA-AA30"
+        },
+        {
+          "name": "Everything Invisible Except Background",
+          "code": "AB8A-AA5T"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "D62A-AAGY"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "D6KT-AAG8"
+        },
+        {
+          "name": "Infinite Whip",
+          "code": "AT2T-AA2C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "98JT-B97G"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AB5A-AN3Y\n9V7T-BGBL\nAV7T-AABN\n977T-AABR\nYF7T-BKBT"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZ0A-A6T4\nRYNA-A6Y8"
+        },
+        {
+          "name": "Invincibility from water hazards, skull hazards, lava, traps, etc.",
+          "code": "RYYA-A6Y2"
+        },
+        {
+          "name": "Jump higher",
+          "code": "6J3A-AF8J"
+        },
+        {
+          "name": "Jump much higher",
+          "code": "5A3A-BV0J"
+        },
+        {
+          "name": "Jump To Fall Thru Floor",
+          "code": "AATA-AA44"
+        },
+        {
+          "name": "Pick Up Torch From Anywhere",
+          "code": "AKGT-AA44"
+        },
+        {
+          "name": "Press any button (A, B, or C) at the Lucasfilm screen for the level select menu",
+          "code": "DMBA-AA8A"
+        },
+        {
+          "name": "Press Jump to hover. See notes.",
+          "code": "A2RT-AA3T"
+        },
+        {
+          "name": "Screen Dims To Blueish Tint",
+          "code": "AB4A-AA2C"
+        },
+        {
+          "name": "Screen Dims To Greenish Tint",
+          "code": "AB4A-AA3A"
+        },
+        {
+          "name": "Screen Dims To Redish Tint",
+          "code": "AB4A-AA38"
+        },
+        {
+          "name": "Screen Never Darkens",
+          "code": "AB4A-AA54"
+        },
+        {
+          "name": "Screen Never Dims (Alt)",
+          "code": "AB4A-AA7T"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-79046-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Freeze Time Continue",
+          "code": "AXJT-AA3J"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "AXJT-AA4J"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "AT2A-AA6T"
+        },
+        {
+          "name": "Infinite Special Whips",
+          "code": "AT2A-AA9G"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZZT-A618\nRYNA-A6YC"
+        }
+      ]
+    }
+  ]
+}

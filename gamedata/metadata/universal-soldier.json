@@ -1,0 +1,133 @@
+{
+  "title": "Universal Soldier",
+  "category": "Games",
+  "developer": "The Code Monkeys",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 2.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 47
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "ACLD011-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "ACLD011"
+        },
+        {
+          "region": "eu",
+          "number": "ACLD011"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Ballistic"
+        },
+        {
+          "region": "eu",
+          "name": "Ballistic"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992"
+        },
+        {
+          "region": "eu",
+          "date": "1992-11-18"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "352ebd49",
+          "md5": "1546f822e7fe5b5d7fa54067968628dd",
+          "sha1": "9ac1416641ba0e6632369ffe69599b08fc3c225f",
+          "sha256": "099eefbd653deeb499af64d52d11a9be3f0256bb0c39f9ca48dbce8e7f31eaaa",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Universal Soldier (USA, Europe) (Unl)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Based on the Blockbuster Movie Starring Jean-Claude Van Damme and Dolph Lundgren\n\nYou are a perfectly engineered Universal Soldier with extraordinary skills and powers - locked in mortal combat against your old Vietnam foe, the villainous Sergeant Scott. You are both \"Ultimate Fighting Machines\", but only one of you can survive!\n\n- Are you tough enough to endure 11 incredible locations - from steaming jungle to laser-lashed buildings?\n- Can you survive the heat of lightning-fast action - adventure hot enough to sear your senses?\n- Have you got nerves of steel that can withstand sudden surprises - most of them the nasty kind?\n- Can you handle an awesome arsenal - including Triple Beam Lasers, Land Mines and a special Chaos Weapon?"
+        }
+      ]
+    }
+  ]
+}

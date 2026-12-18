@@ -1,0 +1,150 @@
+{
+  "sets": [
+    {
+      "crc32": [
+        "b2f2a69b"
+      ],
+      "game_genie": [
+        {
+          "name": "1 Hit Kill Enemies/Bosses P1/P2",
+          "code": "ATZA-AA26\nAMVT-AA9E"
+        },
+        {
+          "name": "1 Hit Kill Enemies/Bosses P1/P2",
+          "code": "ATZA-AA66\nAMWT-AA4T"
+        },
+        {
+          "name": "Enabled Cheat Code Stage Select",
+          "code": "AA7A-CA3E"
+        },
+        {
+          "name": "Enables Expert mode in the Option menu",
+          "code": "ABBA-CA5A"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AMXT-AA98"
+        },
+        {
+          "name": "Infinite Energy P1/P2",
+          "code": "AMYT-AA34\nAJPA-AA4Y\nAL9A-AA90"
+        },
+        {
+          "name": "Infinite Health Extra",
+          "code": "AJPA-AA2C\nAL8T-AA90"
+        },
+        {
+          "name": "Infinite Health When untwist enemies",
+          "code": "AJPA-AA2C"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJRT-AA7W"
+        },
+        {
+          "name": "Infinite Lives P1/P2",
+          "code": "AJSA-AA2R"
+        },
+        {
+          "name": "Infinite Magic P1",
+          "code": "AKVT-CA2C"
+        },
+        {
+          "name": "Infinite Magic P2",
+          "code": "AK3T-CA2Y"
+        },
+        {
+          "name": "Infinite Magic P2",
+          "code": "AKVA-CA9T"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AANT-AN5A"
+        },
+        {
+          "name": "Invincibility (No Flashing)",
+          "code": "R1XT-A600"
+        },
+        {
+          "name": "Invincibility P1/P2",
+          "code": "R1XT-A6ZJ\nRY2T-A6TC"
+        },
+        {
+          "name": "Invincibility P1/P2",
+          "code": "R1YA-A60L\nRY2T-A60G"
+        },
+        {
+          "name": "Player 1 & 2 Start With 99 Lives (Normal And Hard Difficulty Modes)",
+          "code": "NNFA-CAE4"
+        },
+        {
+          "name": "Player 1 Has Almost Infinite Energy (Only In Hard Difficulty Mode)",
+          "code": "AA0T-CNHJ\nAA0T-CNHR"
+        },
+        {
+          "name": "Player 1 Has Almost Infinite Energy (Only In Normal Difficulty Mode)",
+          "code": "AA0T-CNG4\nAA0T-CNHA"
+        },
+        {
+          "name": "Player 2 Has Almost Infinite Energy (Normal and Hard Difficulty Modes)",
+          "code": "AA0T-CNH0\nAA0T-CNH6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "1-Hit Enemies",
+          "code": "FFC0E9:0000\nFFC1E9:0000\nFFC2E9:0000\nFFC3E9:0000"
+        },
+        {
+          "name": "Infinite Health P2",
+          "code": "FFE639:0064"
+        },
+        {
+          "name": "Infinite Lives P2",
+          "code": "FFE593:0009"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AJCA-AA40"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P1",
+          "code": "FFE539:0064"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FFE493:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFE700:0060"
+        },
+        {
+          "name": "Invincibility P1",
+          "code": "FFE50F:0010"
+        },
+        {
+          "name": "Invincibility P2",
+          "code": "FFE60F:0010"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "24a7f28c"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Magic P1",
+          "code": "AK3T-CA3G"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,215 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-95096-00"
+      ],
+      "code": "CTBT-AA6E"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-95096-00"
+      ],
+      "crc32": [
+        "51d9a84a"
+      ],
+      "game_genie": [
+        {
+          "name": "Assault Rifle reloads with 24 shots instead of 12",
+          "code": "DBCT-ANGL"
+        },
+        {
+          "name": "Automatic reloads with 24 shots instead of 12",
+          "code": "DBCT-B2GN"
+        },
+        {
+          "name": "Continue with Assault Rifle",
+          "code": "AN9A-BA80"
+        },
+        {
+          "name": "Continue with Automatic",
+          "code": "AY9A-BA80"
+        },
+        {
+          "name": "Continue with Grenade gun",
+          "code": "A29A-BA80"
+        },
+        {
+          "name": "Continue with Machine gun",
+          "code": "AT9A-BA80"
+        },
+        {
+          "name": "Continue with Magnum",
+          "code": "AE9A-BA80"
+        },
+        {
+          "name": "Continue with Shotgun",
+          "code": "AJ9A-BA80"
+        },
+        {
+          "name": "Don't go down in rank for shooting innocent bystanders",
+          "code": "RGST-A6VG"
+        },
+        {
+          "name": "Enable hidden level select",
+          "code": "A61T-BE36"
+        },
+        {
+          "name": "Enable hidden level select arrow",
+          "code": "A61T-BA6J"
+        },
+        {
+          "name": "Hit anywhere (never miss)",
+          "code": "RGRT-A6VE\nBWRT-AA50\nB4RT-AA3R\nBWRT-AA6N\nECRA-AA7J"
+        },
+        {
+          "name": "Infinite Ammo",
+          "code": "A3CT-AA5E"
+        },
+        {
+          "name": "Infinite ammo",
+          "code": "GBCT-AA5J"
+        },
+        {
+          "name": "Infinite credits",
+          "code": "ABAT-BE46"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AKBT-AA9A"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "ABBT-BA8T"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZBT-A6WE"
+        },
+        {
+          "name": "Machine gun reloads with 56 shots and Automatic reloads with 24 shots",
+          "code": "DBCT-BTRN"
+        },
+        {
+          "name": "Machine gun reloads with 56 shots instead of 28",
+          "code": "BVCT-BTRN"
+        },
+        {
+          "name": "Magnum reloads with 12 shots instead of 6",
+          "code": "BVCT-ANGJ"
+        },
+        {
+          "name": "Revolver and Magnum reload with 12 shots instead of 6",
+          "code": "BVCT-A2GJ"
+        },
+        {
+          "name": "Revolver reloads with 12 shots instead of 6",
+          "code": "A3CT-A2GJ"
+        },
+        {
+          "name": "Score 100% accuracy every time [always get a double promotion]",
+          "code": "W3GT-ADJY"
+        },
+        {
+          "name": "Shotgun reloads with 12 shots and Assault Rifle reloads with 24 shots",
+          "code": "DBCT-A2GL"
+        },
+        {
+          "name": "Shotgun reloads with 12 shots instead of 6",
+          "code": "BVCT-A2GL"
+        },
+        {
+          "name": "Start each level with Assault Rifle",
+          "code": "APTA-BA5L"
+        },
+        {
+          "name": "Start each level with Automatic",
+          "code": "AZTA-BA5L"
+        },
+        {
+          "name": "Start each level with Grenade gun",
+          "code": "A3TA-BA5L"
+        },
+        {
+          "name": "Start each level with Machine gun",
+          "code": "AVTA-BA5L"
+        },
+        {
+          "name": "Start each level with Magnum",
+          "code": "AFTA-BA5L"
+        },
+        {
+          "name": "Start each level with Shotgun",
+          "code": "AKTA-BA5L"
+        },
+        {
+          "name": "Start on stage 2 (Chinatown Assault)",
+          "code": "AJ0A-AABJ"
+        },
+        {
+          "name": "Start on stage 3 (The Hijack)",
+          "code": "AN0A-AABJ"
+        },
+        {
+          "name": "Start on stage 4 (The Drug Dealer)",
+          "code": "AT0A-AABJ"
+        },
+        {
+          "name": "Start on stage 5 (The Chemical Plant)",
+          "code": "AY0A-AABJ"
+        },
+        {
+          "name": "View game ending/credits",
+          "code": "BA0A-AABW"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95096-00"
+      ],
+      "crc32": [
+        "ca2bf99d"
+      ],
+      "game_genie": [
+        {
+          "name": "Grenade gun reloads with 14 shots instead of 7",
+          "code": "ABCT-A6GR"
+        },
+        {
+          "name": "Keep gun after getting shot (1st life only)",
+          "code": "AKBT-AA54"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95096-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Bullets P1",
+          "code": "FFA0AF:0006"
+        },
+        {
+          "name": "Infinite Bullets P2",
+          "code": "FFA0B1:0006"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "FFA095:0099"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FFA09F:0005"
+        },
+        {
+          "name": "Infinite Health P2",
+          "code": "FFA0A1:0005"
+        }
+      ]
+    }
+  ]
+}

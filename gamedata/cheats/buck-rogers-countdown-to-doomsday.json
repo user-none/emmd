@@ -1,0 +1,152 @@
+{
+  "master_codes": [
+    {
+      "code": "R19T-86ZY",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "All Attributes In Character Creation Are 10",
+          "code": "REDA-A6XY\nAB0A-BA6T"
+        },
+        {
+          "name": "All Attributes In Character Creation Are 12",
+          "code": "REDA-A6XY\nAK0A-BA6T"
+        },
+        {
+          "name": "All Attributes In Character Creation Are 14",
+          "code": "REDA-A6XY\nAV0A-BA6T"
+        },
+        {
+          "name": "All Attributes In Character Creation Are 16",
+          "code": "REDA-A6XY\nA30A-BA6T"
+        },
+        {
+          "name": "All Attributes In Character Creation Are 18",
+          "code": "REDA-A6XY\nBB0A-BA6T"
+        },
+        {
+          "name": "All Attributes In Character Creation Are 20",
+          "code": "REDA-A6XY\nBK0A-BA6T"
+        },
+        {
+          "name": "Can move Infinite Spaces in Battle",
+          "code": "AM6T-AA4W"
+        },
+        {
+          "name": "Each Training Unit Worth 200% Normal",
+          "code": "GAJA-BJYY"
+        },
+        {
+          "name": "Each Training Unit Worth 300% Normal",
+          "code": "GAJA-BNYY"
+        },
+        {
+          "name": "Each Training Unit Worth 600% Normal",
+          "code": "GAJA-B2YY"
+        },
+        {
+          "name": "Everything is free",
+          "code": "AKXT-CA5A\nBKYA-CA8T"
+        },
+        {
+          "name": "Hit Points Initialized To 1 In Character Creation",
+          "code": "STFT-BLDA\nAEFT-AADC"
+        },
+        {
+          "name": "Hit Points Initialized To 10 In Character Creation",
+          "code": "STFT-BLDA\nBJFT-AADC"
+        },
+        {
+          "name": "Hit Points Initialized To 104 In Character Creation",
+          "code": "STFT-BLDA\nPAFT-AADC"
+        },
+        {
+          "name": "Hit Points Initialized To 20 In Character Creation",
+          "code": "STFT-BLDA\nCTFT-AADC"
+        },
+        {
+          "name": "Hit Points Initialized To 3 In Character Creation",
+          "code": "STFT-BLDA\nANFT-AADC"
+        },
+        {
+          "name": "Hit Points Initialized To 40 In Character Creation",
+          "code": "STFT-BLDA\nFAFT-AADC"
+        },
+        {
+          "name": "Hit Points Initialized To 5 In Character Creation",
+          "code": "STFT-BLDA\nAYFT-AADC"
+        },
+        {
+          "name": "Hit Points Initialized To 60 In Character Creation",
+          "code": "STFT-BLDA\nHTFT-AADC"
+        },
+        {
+          "name": "Hit Points Initialized To 80 In Character Creation",
+          "code": "STFT-BLDA\nLAFT-AADC"
+        },
+        {
+          "name": "Press Start At Training Screen For Additional Training Unit",
+          "code": "AJJA-AA4G"
+        },
+        {
+          "name": "Start With 1,000 Credits",
+          "code": "7AJT-AGEN"
+        },
+        {
+          "name": "Start With 1,000,000 Credits",
+          "code": "B6JT-AAEL\nJAJT-AEYN"
+        },
+        {
+          "name": "Start With 10,000 Credits",
+          "code": "CAJT-ARNN"
+        },
+        {
+          "name": "Start With 100 Credits",
+          "code": "NTJT-AAEN"
+        },
+        {
+          "name": "Start With 100,000 Credits",
+          "code": "AEJT-AAEL\nYAJT-APEN"
+        },
+        {
+          "name": "Start With 20,000 Credits",
+          "code": "EAJT-A6YN"
+        },
+        {
+          "name": "Start With 200,000 Credits",
+          "code": "ANJT-AAEL\nJAJT-A4EN"
+        },
+        {
+          "name": "Start With 3,000 Credits",
+          "code": "1AJT-A0EN"
+        },
+        {
+          "name": "Start With 50,000 Credits",
+          "code": "LAJT-AHYN"
+        },
+        {
+          "name": "Start With 500 Credits",
+          "code": "8TJT-ACEN"
+        },
+        {
+          "name": "Start With 500,000 Credits",
+          "code": "A6JT-AAEL\nEAJT-ADNN"
+        },
+        {
+          "name": "Start With No Credits",
+          "code": "AAJT-AAEN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "First Generated Character Keeps A Constant Health of 99",
+          "code": "FFC47E:0063"
+        }
+      ]
+    }
+  ]
+}

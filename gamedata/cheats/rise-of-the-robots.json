@@ -1,0 +1,50 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AX9A-AA6C"
+        },
+        {
+          "name": "Infinite NRG P1",
+          "code": "ATYA-CA7A"
+        },
+        {
+          "name": "Infinite NRG P2/CPU",
+          "code": "ATWT-CA2Y"
+        },
+        {
+          "name": "Play As Supervisor In 2 Player VS Mode",
+          "code": "AL7T-AA86\nAACA-CA92"
+        },
+        {
+          "name": "Play VS Supervisor In 1 Player Training Mode",
+          "code": "AABT-CA94"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy P1",
+          "code": "FF0E49:0060"
+        },
+        {
+          "name": "Infinite Energy P2",
+          "code": "FF0F61:0060"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF118D:0063"
+        },
+        {
+          "name": "No Energy P1",
+          "code": "FF0E49:0000"
+        },
+        {
+          "name": "Play As Supervisor In 2 Player VS Mode And Play VS Supervisor In 1 Player Training Mode",
+          "code": "FF036B:00FF"
+        }
+      ]
+    }
+  ]
+}

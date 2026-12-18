@@ -1,0 +1,30 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite HP",
+          "code": "AJ6A-EA7C\nAJ7A-EA5E"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "All Characters always have 65536 HP",
+          "code": "FF4AC0:FFFF"
+        },
+        {
+          "name": "All Characters always have 65536 RP",
+          "code": "FF4AC2:FFFF"
+        },
+        {
+          "name": "Infinite Double Jump P1",
+          "code": "FF8487:0000"
+        },
+        {
+          "name": "Infinite Special Time (Toguro Ani)",
+          "code": "FF8449:0001"
+        }
+      ]
+    }
+  ]
+}

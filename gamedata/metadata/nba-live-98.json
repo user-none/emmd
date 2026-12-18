@@ -1,0 +1,75 @@
+{
+  "title": "NBA Live 98",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "4 Way Play",
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-172186-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "781801"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-12-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "23473a8a",
+          "md5": "3817138d9054d91675f7378684744a4d",
+          "sha1": "89b98867c7393371a364de58ba6955e0798fa10f",
+          "sha256": "9de38bd95d7ae8910fe5440651feafaef540ed743ea61925503dce6605192b0e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NBA Live 98 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Soul of Hoops Brings the Power\n\nWith tight moves and competition-tested gameplay, NBA Live 98 delivers the raw power of today's NBA. Power Slams, Power Moves, Power Competition. Want some?\n\nFeatures\n- Reverse layups, baseball passes, scoop shots, alley-oops, intentional fouls, and double teaming\n- 2 on 2 and 3 on 3 half court games\n- 3-Point and Shoot Out contests\n- New: Team and player practice modes\n- New: Realistic trading mode incorporating player ratings\n- Exhibition, Season, and Playoff modes\n- All 29 NBA teams, both All-Star teams, and 4 custom teams\n- Real NBA players updated with complete 1996-1997 stats\n- Create, edit, and trade your own players\n- New: CPU-generated mid-season All-Star game"
+        }
+      ]
+    }
+  ]
+}

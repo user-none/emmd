@@ -1,0 +1,106 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Cpu Cars",
+          "code": "ALHA-AA5G"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "ALDA-AA7T"
+        },
+        {
+          "name": "Infinite Oil",
+          "code": "AK5A-AA4N"
+        },
+        {
+          "name": "Level Select",
+          "code": "RE6A-A618"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Activate \"Unlock All Tracks\" Built-In Cheat",
+          "code": "FF0048:00FF"
+        },
+        {
+          "name": "Have Billions of Dollars P1",
+          "code": "FF0020:00FF"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF3CD5:0099"
+        },
+        {
+          "name": "Max Acceleration For Car In Demo",
+          "code": "FF0311:00FF"
+        },
+        {
+          "name": "Max Acceleration For P1",
+          "code": "FF1059:00FF"
+        },
+        {
+          "name": "Music Instrument Remover",
+          "code": "FF02FD:0068"
+        },
+        {
+          "name": "P1 Infinite Money",
+          "code": "FF0020:270F"
+        },
+        {
+          "name": "P1 Infinite Time",
+          "code": "FF10D4:06D6"
+        },
+        {
+          "name": "P1 Infinite Weapon",
+          "code": "FF10D1:0009"
+        },
+        {
+          "name": "P1 Max Engine",
+          "code": "FF003B:0007"
+        },
+        {
+          "name": "P1 Max Special Powerup",
+          "code": "FF003F:0007"
+        },
+        {
+          "name": "P1 Max Tires",
+          "code": "FF0039:0007"
+        },
+        {
+          "name": "P1 Max Turbo Charge",
+          "code": "FF003D:0007"
+        },
+        {
+          "name": "P2 Infinite Money",
+          "code": "FF0022:270F"
+        },
+        {
+          "name": "P2 Infinite Time",
+          "code": "FF1172:06D6"
+        },
+        {
+          "name": "P2 Infinite Weapon",
+          "code": "FF116F:0009"
+        },
+        {
+          "name": "P2 Max Engine",
+          "code": "FF0043:0007"
+        },
+        {
+          "name": "P2 Max Special Powerup",
+          "code": "FF0047:0007"
+        },
+        {
+          "name": "P2 Max Tires",
+          "code": "FF0041:0007"
+        },
+        {
+          "name": "P2 Max Turbo Charge",
+          "code": "FF0045:0007"
+        }
+      ]
+    }
+  ]
+}

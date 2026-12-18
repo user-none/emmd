@@ -1,0 +1,328 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Energy PL1",
+          "code": "9TLA-BGG4\nTALA-AAG6\n96LA-AAG8\nGELA-AAHA"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95066-00"
+      ],
+      "game_genie": [
+        {
+          "name": "April Is Karai",
+          "code": "A6MA-AYGN"
+        },
+        {
+          "name": "April Is Karai, Sisyphus Is Triceraton",
+          "code": "BAMA-AYGN"
+        },
+        {
+          "name": "Each round lasts 19 seconds",
+          "code": "AFNA-AAER"
+        },
+        {
+          "name": "Each round lasts 39 seconds",
+          "code": "APNA-AAER"
+        },
+        {
+          "name": "Each round lasts 59 seconds",
+          "code": "AZNA-AAER"
+        },
+        {
+          "name": "Each round lasts 79 seconds",
+          "code": "A7NA-AAER"
+        },
+        {
+          "name": "Each round lasts 9 seconds",
+          "code": "ABNA-AAER"
+        },
+        {
+          "name": "Set any difficulty level in Options screen",
+          "code": "AJYA-AA5G"
+        },
+        {
+          "name": "Set any number of continues in Options screen",
+          "code": "AJXT-AA96"
+        },
+        {
+          "name": "Set any number of rounds in Options screen",
+          "code": "AJYA-AA3Y"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "High Score always 999900 points",
+          "code": "FFFE0A:0909\nFFFE0C:0909"
+        },
+        {
+          "name": "Inf Time",
+          "code": "FF8941:0009\nFF8943:0009"
+        },
+        {
+          "name": "No Charge For Special Moves P1",
+          "code": "FF0029:0019\nFF002A:0019"
+        },
+        {
+          "name": "P1 Energy At 00",
+          "code": "FF0031:0000"
+        },
+        {
+          "name": "P1 Infinite Energy",
+          "code": "FF0031:0080"
+        },
+        {
+          "name": "P2 Energy At 00",
+          "code": "FF0071:0000"
+        },
+        {
+          "name": "P2 Infinite Energy",
+          "code": "FF0071:0080"
+        },
+        {
+          "name": "P2 Rare Turbo Mode Attacks",
+          "code": "FFA053:0001"
+        },
+        {
+          "name": "Player 1 Maximum Score",
+          "code": "FF892A:0909\nFF892C:0909"
+        },
+        {
+          "name": "Player 2 Maximum Score",
+          "code": "FF8930:0909\nFF8932:0909"
+        },
+        {
+          "name": "Time At 00",
+          "code": "FF8941:0000\nFF8943:0000"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95066-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Bogus jump [April O'Neal]",
+          "code": "TD0T-FX7R"
+        },
+        {
+          "name": "Bogus jump [Casey Jones]",
+          "code": "TD0T-FX78"
+        },
+        {
+          "name": "Bogus jump [Donatello]",
+          "code": "TD0T-FX58"
+        },
+        {
+          "name": "Bogus jump [Karai]",
+          "code": "TD1A-FX2R"
+        },
+        {
+          "name": "Bogus jump [Krang's Android]",
+          "code": "TD0T-FX98"
+        },
+        {
+          "name": "Bogus jump [Michaelangelo]",
+          "code": "TD0T-FX6R"
+        },
+        {
+          "name": "Bogus jump [Raphael]",
+          "code": "TD0T-FX68"
+        },
+        {
+          "name": "Bogus jump [Ray Fillet]",
+          "code": "TD0T-FX8R"
+        },
+        {
+          "name": "Bogus jump [Sisyphus]",
+          "code": "TD0T-FX88"
+        },
+        {
+          "name": "Bogus jump [Triceraton]",
+          "code": "TD0T-FX9R"
+        },
+        {
+          "name": "Mega-jump [April O'Neal]",
+          "code": "AD0T-FM7R"
+        },
+        {
+          "name": "Mega-jump [Casey Jones]",
+          "code": "AD0T-FM78"
+        },
+        {
+          "name": "Mega-jump [Donatello]",
+          "code": "AD0T-FM58"
+        },
+        {
+          "name": "Mega-jump [Karai]",
+          "code": "AD1A-FM2R"
+        },
+        {
+          "name": "Mega-jump [Krang's Android]",
+          "code": "AD0T-FM98"
+        },
+        {
+          "name": "Mega-jump [Michaelangelo]",
+          "code": "AD0T-FM6R"
+        },
+        {
+          "name": "Mega-jump [Raphael]",
+          "code": "AD0T-FM68"
+        },
+        {
+          "name": "Mega-jump [Ray Fillet]",
+          "code": "AD0T-FM8R"
+        },
+        {
+          "name": "Mega-jump [Sisyphus]",
+          "code": "AD0T-FM88"
+        },
+        {
+          "name": "Mega-jump [Triceraton]",
+          "code": "AD0T-FM9R"
+        },
+        {
+          "name": "No jump [April O'Neal]",
+          "code": "AD0T-EAFR"
+        },
+        {
+          "name": "No jump [Casey Jones]",
+          "code": "AD0T-EAF8"
+        },
+        {
+          "name": "No jump [Donatello]",
+          "code": "AD0T-EAD8"
+        },
+        {
+          "name": "No jump [Karai]",
+          "code": "AD1A-EAAR"
+        },
+        {
+          "name": "No jump [Krang's Android]",
+          "code": "AD0T-EAH8"
+        },
+        {
+          "name": "No jump [Michaelangelo]",
+          "code": "AD0T-EAER"
+        },
+        {
+          "name": "No jump [Raphael]",
+          "code": "AD0T-EAE8"
+        },
+        {
+          "name": "No jump [Ray Fillet]",
+          "code": "AD0T-EAGR"
+        },
+        {
+          "name": "No jump [Sisyphus]",
+          "code": "AD0T-EAG8"
+        },
+        {
+          "name": "No jump [Triceraton]",
+          "code": "AD0T-EAHR"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95066-00"
+      ],
+      "crc32": [
+        "95b5484d",
+        "61c5a73a"
+      ],
+      "game_genie": [
+        {
+          "name": "Bogus jump [Leonardo]",
+          "code": "TD0T-FX5R"
+        },
+        {
+          "name": "Hit Anywhere Both Players",
+          "code": "AJ3T-EA28\nAJ3T-EA4C\nAJ3T-EA46\nAJ3T-EA52"
+        },
+        {
+          "name": "Jumps are disabled for all players",
+          "code": "AVWT-EA76"
+        },
+        {
+          "name": "Mega-jump [Leonardo]",
+          "code": "AD0T-FM5R"
+        },
+        {
+          "name": "No jump [Leonardo]",
+          "code": "AD0T-EADR"
+        },
+        {
+          "name": "Player 1 starts with 25% health",
+          "code": "EACT-EAHY"
+        },
+        {
+          "name": "Player 1 starts with 50% health",
+          "code": "JACT-EAHY"
+        },
+        {
+          "name": "Player 1 starts with 75% health",
+          "code": "NACT-EAHY"
+        },
+        {
+          "name": "Player 1 starts with almost no health",
+          "code": "AECT-EAHY"
+        },
+        {
+          "name": "Player 2 starts with 25% health",
+          "code": "EACT-EAH4"
+        },
+        {
+          "name": "Player 2 starts with 50% health",
+          "code": "JACT-EAH4"
+        },
+        {
+          "name": "Player 2 starts with 75% health",
+          "code": "NACT-EAH4"
+        },
+        {
+          "name": "Player 2 starts with almost no health",
+          "code": "AECT-EAH4"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95066-00"
+      ],
+      "crc32": [
+        "3cd2b7e6"
+      ],
+      "game_genie": [
+        {
+          "name": "C.1 Infinite Life",
+          "code": "9T6T-FGN0\nTA6T-EAE2\n966T-EAE4\nGA6T-EAE6"
+        },
+        {
+          "name": "Jump codes work on all speed settings",
+          "code": "JATT-EET0"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-95066-00"
+      ],
+      "crc32": [
+        "95b5484d"
+      ],
+      "action_replay": [
+        {
+          "name": "Inf Continues",
+          "code": "FF8971:0009"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "title": "Ultraman",
+  "category": "Games",
+  "developer": "Human Entertainment",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.4528
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "GMT-16023-0000",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ウルトラマン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-16023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Ma-Ba"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-04-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "83b4d5fb",
+          "md5": "8952cf5509449e3c2ce61424d4807161",
+          "sha1": "7af1b66555c636664a73ca2091ef92ac800dc5d8",
+          "sha256": "255c48cdbaaa41c8d172287a21f3ae7caf51e39e26d73b5af0becf367965269e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ultraman (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "昭和41年、颯爽と登場したウルトラマンは、時を超え、なおも国民的ヒーローとして君臨しつづけている。胸に焼きつくその勇姿、息をのむアクションも、登場怪獣も、背景も、サウンドエフェクトも、特撮実写番組そのままにメガドライブで超リアルに再現! あの感動の場面がいま、鮮やかに甦える。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Ultraman, who made his dashing debut in 1966, has transcended time and continues to reign as a national hero. His heroic figure that burns into your heart, the breathtaking action, the monsters, the backgrounds and the sound effects are all recreated ultra-realistically on the Mega Drive, just like the live-action special effects series! Those moving scenes now come vividly back to life."
+        }
+      ]
+    }
+  ]
+}

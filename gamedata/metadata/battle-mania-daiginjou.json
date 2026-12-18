@@ -1,0 +1,122 @@
+{
+  "title": "Battle Mania Daiginjou",
+  "category": "Games",
+  "developer": "VIC Tokai",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.7142
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-23043-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "バトルマニア大吟醸"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-23043"
+        },
+        {
+          "region": "kr",
+          "number": "GM93047JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "VIC Tokai"
+        },
+        {
+          "region": "kr",
+          "name": "VIC Tokai"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-12-24"
+        },
+        {
+          "region": "kr",
+          "date": "1993"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "312fa0f2",
+          "md5": "1ffe5b490cddeb691e3add6947024f83",
+          "sha1": "fbcf7e899ff964f52ade160793d6cb22bf68375c",
+          "sha256": "72ec3c4c4c7dae8e0f4328ab67b8caa6e23147e44308fb165829399e7269cb84",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Battle Mania Daiginjou (Japan, Korea) (Ja)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "女２匹喧嘩上等！\n\n奇跡のトラブルシューター\n我らが仔猫ちゃんたちの\n血湧き 肉踊り こむらがえる\n疾風怒濤の新着大活劇!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Two dames, ready for a fight!\n\nThe miracle troubleshooters - our little kittens' brand-new, blood-boiling, flesh-dancing, cramp-inducing, storm-and-fury great action drama!!"
+        }
+      ]
+    }
+  ]
+}

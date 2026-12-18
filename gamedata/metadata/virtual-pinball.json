@@ -1,0 +1,148 @@
+{
+  "title": "Virtual Pinball",
+  "category": "Games",
+  "developer": "BudgeCo",
+  "genres": [
+    "Pinball"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 57
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50696-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "720601"
+        },
+        {
+          "region": "eu",
+          "number": "E261SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-11"
+        },
+        {
+          "region": "eu",
+          "date": "1994-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d63473aa",
+          "md5": "5a100639ee92435eab75105a7568f15d",
+          "sha1": "cd066bb54e0a4c21821639728893462b0218597e",
+          "sha256": "75a27e18816f350fe665eaa3debd0d6485d89e72827222bf66103bc2303a8d11",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Virtual Pinball (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Only Game You Can Make the Way You Want\n\nYou design the pinball game, you build it, you play it! You choose the backgrounds, place the parts, pick the music and adjust the ball speed! Or, you can test your skill on 29 awesome games already included!\n\nSuper Flippin' Features:\n- Create your own games - from the layout to the ball speed\n- 6 cool game themes and ten super backgrounds\n- 38 different game parts to choose from\n- Save up to 10 personal games\n- 29 awesome pre-made games including 6 games by a top arcade pinball designer\n- Super multi-level play and special bonus rounds"
+        }
+      ]
+    }
+  ]
+}

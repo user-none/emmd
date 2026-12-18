@@ -1,0 +1,152 @@
+{
+  "title": "Dungeons & Dragons: Warriors of the Eternal Sun",
+  "category": "Games",
+  "developer": "Westwood Associates",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1304-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1304"
+        },
+        {
+          "region": "eu",
+          "number": "1304"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-08"
+        },
+        {
+          "region": "eu",
+          "date": "1992-08"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "af4a9cd7",
+          "md5": "4f5f970a5fe5936c897bae017d88921e",
+          "sha1": "9135f7fda03ef7da92dfade9c0df75808214f693",
+          "sha256": "aad68d599860855607cc21f8074e443f21a4e83990fab56b5d0be3624b32fc85",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dungeons & Dragons - Warriors of the Eternal Sun (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Dungeons & Dragons Lives on Sega Genesis\n\nThe chill of danger... the sweat of combat... the rush of discovery. It's dynamite D&D on Sega Genesis - alive with sizzling color, graphics and sound. Create your own unique characters from seven classes, including Fighter, Magic User and Elf. Gear up for combat, intrigue, magic - enough for a lifetime! It's the richness of the D&D game, with the power of Sega Genesis. All at once.\n\nYour characters have been transported to an inescapable valley. There are mysteries to unravel... risks to face... an evil to be destroyed! Outside, plan the battle tactics from 3-D overhead view. Underground, thrash through hand-to-hand combat in blazing 3-D first-person perspective. Are your characters chased? Lost? Trapped? Find the way out with an auto-mapper that updates their progress.\n\nMaster the D&D universe. Because now you have the power of Genesis."
+        }
+      ]
+    }
+  ]
+}

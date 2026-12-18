@@ -1,0 +1,176 @@
+{
+  "title": "Generations Lost",
+  "category": "Games",
+  "developer": "Pacific SoftScape",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    },
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-4832600",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-48326"
+        },
+        {
+          "region": "eu",
+          "number": "T-48326-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Time Warner Interactive"
+        },
+        {
+          "region": "eu",
+          "name": "Time Warner Interactive"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-12"
+        },
+        {
+          "region": "eu",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "131f36a6",
+          "md5": "e91d85e82c9ab9770d86e00dbc78f7c5",
+          "sha1": "86af34198a8c67bd92fb03241d14861b2a9e270a",
+          "sha256": "1c39a10a3a9825a0c9eeed86881954c9604e4921cf1f6e95b0c48055843533c9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Generations Lost (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "How can you arrive where you started, and yet know the place for the first time?\n\nThat is the enigma of Monobe, of the blood of Keptan, bold lone adventurer of Generations Lost.\n\nYour exploring will take you through many intricate levels, strung across the six sectors of a troubled world. What you possess are odd clues and strange powers that you must grow to understand. What you seek is the truth.\n\nGenerations Lost. It's a quest for the identity not just of one, but of all. A strategy adventure enfolded in a riddle. And a gaming experience that will intrigue you... thrill you... and reward you like no other."
+        }
+      ]
+    }
+  ]
+}

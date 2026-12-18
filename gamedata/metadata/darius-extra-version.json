@@ -1,0 +1,124 @@
+{
+  "title": "Darius: Extra Version",
+  "category": "Games",
+  "developer": "Taito",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "releases": [
+    {
+      "label": "Strictly Limited Games",
+      "content": "final",
+      "distribution": "retail",
+      "id": "HC-000501",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Strictly Limited Games"
+        },
+        {
+          "region": "eu",
+          "name": "Strictly Limited Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "2021-12"
+        },
+        {
+          "region": "eu",
+          "date": "2021-12"
+        }
+      ],
+      "barcodes": [
+        "8 500107 582376"
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "7fdc6236",
+          "md5": "768d0e58f14d96be7e6dd6ad0ad1c40a",
+          "sha1": "29bf7476610e97ba5ffd7364248373ac48fa84ef",
+          "sha256": "1133c6f8eb5568211fcfe14a97f136d20bcee383dc24ba16c21be0f9849cecf7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Darius - Extra Version (USA, Europe) (Strictly Limited Games)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Darius Year 201. Invasion!\n\nThe vicious Belsar have attacked the peaceful Darius system, which now faces absolute devastation at their abominable hands!\n\nDarius' defense fighters proved no match for the overwhelming firepower of the alien forces, which wiped out their entire fleet in one fell swoop!\n\nWith nothing left to protect them, the people could only sit and wait for the icy embrace of death as the orbital bombardments continued unopposed.\n\nThe scent of despair hung thickly in the air, all hope of survival lost.\n\nBut then, as if to vanquish the shadow of fear from the people's hearts, a beam of light shone forth from somewhere on Darius, and from it the shape of a soaring, white bird of prey emerged.\n\nThe people called them \"Silver Hawks\".\n\nAnd long did they gaze as those beacons took flight."
+        }
+      ]
+    },
+    {
+      "label": "Columbus Circle",
+      "content": "final",
+      "distribution": "retail",
+      "id": "T-11193-00",
+      "regions": [
+        "jp"
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Columbus Circle"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "2021-02-25"
+        }
+      ],
+      "media": [
+        {
+          "size": 4194304,
+          "crc32": "0a885405",
+          "md5": "eb22d1e66e67507a959648bcd27a6611",
+          "sha1": "3f97fdcd60e1890a462f6d030a8e10fe7d8dc231",
+          "sha256": "ca347ec4b6ad7262f4a4f6a07d9f6d4d090fcd0cb0240cf22c670eb3ce0b5ea8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Darius - Extra Version (Japan) (En) (Columbus Circle)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "STG史上に燦然たる光彩を放つ銀の翼その煌きをより増して銀河に羽ばたく―!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The silver wings that shine with brilliant radiance in shooting game history take flight across the galaxy, gleaming brighter than ever-!!"
+        }
+      ]
+    }
+  ]
+}

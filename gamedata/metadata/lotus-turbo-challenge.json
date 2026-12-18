@@ -1,0 +1,161 @@
+{
+  "title": "Lotus Turbo Challenge",
+  "category": "Games",
+  "developer": "Magnetic Fields",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4.5
+        }
+      ]
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        },
+        {
+          "score": 74
+        },
+        {
+          "score": 72
+        },
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50476-03",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "716301"
+        },
+        {
+          "region": "eu",
+          "number": "E134SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12"
+        },
+        {
+          "region": "eu",
+          "date": "1992-12-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "a3cf6e9c",
+          "md5": "c1ce374e4581e542e004aa52a4548165",
+          "sha1": "b6944c40b7d7e7548942efb4a732ad20d4500c0c",
+          "sha256": "feeec3eefa70d26e5f663305c9a0537da04cca774339c92f9d6d590d0016f0a0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Lotus Turbo Challenge (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Warning: This Game Is Fast!\n\nTwo mean machines meet head to head in a deadly fast duel of speed - the Lotus Elan and the Esprit Turbo. Test your driving skills in the rain, fog, snow, and at night. The challenge is to finish 8 grueling race stages in an epic cross country rally."
+        }
+      ]
+    }
+  ]
+}

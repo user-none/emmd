@@ -1,0 +1,89 @@
+{
+  "title": "Verytex",
+  "category": "Games",
+  "developer": "Asmik",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.6849
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-20043-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ヴェリテックス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-20043"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Asmik"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-04-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "bafc375f",
+          "md5": "8ba242496a1d006af6cf4af6c93f5a1c",
+          "sha1": "420780933e34da0f9b2a22b6bbb0739e363aab3a",
+          "sha256": "c59bedfbe520c991dbbc1f77dc54b6e80718cc9c50501532385c14fbaf11b95c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Verytex (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "人類震撼！宇宙生命体との戦慄の遭遇。\n\n順調に宇宙開発・地球型惑星の植民化を進めていた人類に突然襲いかかった邪悪な宇宙生命体の恐怖。調査に向かった宇宙戦闘艦の謎の失踪…。ついに、政府軍の誇る最新鋭型探査戦闘機部隊に命令が下った。\n\n「ヴェリテックス隊、緊急発進！」"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Humanity shaken! A terrifying encounter with space life-forms.\n\nHumanity had been steadily advancing space development and the colonization of Earth-like planets when it was suddenly struck by the terror of evil space life-forms. A space battleship sent to investigate mysteriously vanished... At last, orders came down to the government army's pride, its newest elite reconnaissance fighter squadron.\n\n\"Verytex squadron, scramble!\""
+        }
+      ]
+    }
+  ]
+}

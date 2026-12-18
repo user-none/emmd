@@ -1,0 +1,112 @@
+{
+  "title": "Party Quiz Mega Q",
+  "category": "Games",
+  "developer": "Sega CS1",
+  "genres": [
+    "Quiz"
+  ],
+  "max_players": 5,
+  "peripherals": [
+    "Team Player"
+  ],
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.6504
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00004107-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "パーティクイズ ＭＥＧＡ Ｑ"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4107"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-11-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "9d4b447a",
+          "md5": "b21b69f718115b502d10481e1f6ecc0b",
+          "sha1": "3f82b2f028345b6fc84801fa38d70475645d6aa2",
+          "sha256": "2a4ed3d61b04c927a046a0e086c749d20aac4a9a17b8c0a7456d4e80e4d5f50a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Party Quiz Mega Q (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "アドレナリン出まくり！！\n\nハ～イ、みんな頭使ってるかい？13chセガTVが視聴者に贈るクイズ番組「MEGA Q」。最大5人まで出演できるから、大いに盛り上がれるはずだ。ジャンル選択、BETクイズ、タイムアタッククイズなどなど、出題バリエーションも豊富だぞ！次々に、テンポ良く出題される難問、奇問に、君はどこまで素早く正確に答えることができる？"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Adrenaline Overload!!\n\nHi there, is everyone using their head? \"MEGA Q\" is the quiz show that Channel 13 Sega TV brings to its viewers. Up to 5 people can take part, so things are sure to get lively. Genre select, BET quizzes, time attack quizzes and more - there's a rich variety of question types! How quickly and accurately can you answer the tough and tricky questions fired at you one after another at a brisk tempo?"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Always Player 1's Turn",
+          "code": "FFD2F7:0000"
+        },
+        {
+          "name": "Always Player 2's Turn",
+          "code": "FFD2F7:0001"
+        }
+      ]
+    }
+  ]
+}

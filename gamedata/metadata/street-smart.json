@@ -1,0 +1,171 @@
+{
+  "title": "Street Smart",
+  "category": "Games",
+  "developer": "SNK",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-24083-00",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ストリートスマート"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-24083"
+        },
+        {
+          "region": "us",
+          "number": "T-24026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Treco"
+        },
+        {
+          "region": "jp",
+          "name": "Treco"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-07-19"
+        },
+        {
+          "region": "us",
+          "date": "1991-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "b1dedfad",
+          "md5": "7a926aaea9e526066a75c253738b633c",
+          "sha1": "a9cb2295b9cd42475904cba19b983e075a1b6014",
+          "sha256": "99235ec69d6c53d8a8cc07c588a5294cdf80762f65f46c2e78c25f336f3c795b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Street Smart (Japan, USA) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Yo! This ain't no plastic trophy contest! You gotta watch out 'cause these street fighters don't mess! They're some of the toughest, meanest, quickest dudes ever to chew on nails - know what I'm sayin'?\n\nLay down some serious pain! Karate Man or Crusher, take your pick! Your bud's coppin' a 'tude? Then let him have a piece! But ya' better get Street Smart first, or you'll have a hard time finding all your teeth with one eye!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id_use": "none",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-06-29",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "d1de6a2e",
+          "md5": "1e439309c5cced355fb7e94454c82f41",
+          "sha1": "d8f0b2695adf4653b463c6a52ac6b6d41cdb771d",
+          "sha256": "4f43ed7fca37054a4749e0b9c17ee43d7124bfb4e8a01c4c441495ede0e49c7c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Street Smart (Japan, USA) (En) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

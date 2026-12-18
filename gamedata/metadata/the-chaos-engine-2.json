@@ -1,0 +1,39 @@
+{
+  "title": "The Chaos Engine 2",
+  "category": "Prototypes",
+  "developer": "The Bitmap Brothers",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "releases": [
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "Txxxxx-00",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "3fb045c2",
+          "md5": "a018893d4c91ee0c10338ff9870cf805",
+          "sha1": "9e2e12e90b60e6ca28af6a5afb213cafe1868a95",
+          "sha256": "6bfee0346c6659b5e81f536591db3444eaafe87390cbd6aab98f34cc796c00ca",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Chaos Engine 2, The (Europe) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

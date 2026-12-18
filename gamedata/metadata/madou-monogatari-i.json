@@ -1,0 +1,99 @@
+{
+  "title": "Madou Monogatari I",
+  "category": "Games",
+  "developer": "Compile",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-66023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "魔導物語 I"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-66023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Compile"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1996-03-22"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "dd82c401",
+          "md5": "41b8ba3569e3f4f98155dea64318d223",
+          "sha1": "143456600e44f543796cf6ade77830115a8f2f99",
+          "sha256": "61d1dec319afb1380dfbee0cdb42e6e64ab180941b0d533d8deed9efa502f83c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Madou Monogatari I (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "迫力の大魔法！\n\nまどうは、おわらない！\n\nモンスター同士の夢の競演がかなうＡカプセル！"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Powerful grand magic!\n\nThe magic never ends!\n\nThe A Capsule makes a dream co-starring of monsters come true!"
+        }
+      ]
+    }
+  ]
+}

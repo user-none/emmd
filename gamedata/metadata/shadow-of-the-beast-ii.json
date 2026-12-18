@@ -1,0 +1,133 @@
+{
+  "title": "Shadow of the Beast II",
+  "category": "Games",
+  "developer": "Reflections Interactive",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 58
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 51
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50456-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "716401"
+        },
+        {
+          "region": "eu",
+          "number": "E107SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-11"
+        },
+        {
+          "region": "eu",
+          "date": "1992-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2dede3db",
+          "md5": "596c1dda590f4b6611132206c9184970",
+          "sha1": "260a497348313c22f2d1a626150b0915990720c2",
+          "sha256": "0083135b54e8455463074b4dfa29ebbba3ee884c4401457703b82c5d96c83762",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Shadow of the Beast II (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Out of the Shadow... and into the Fire.\n\nThe Beast Lord's minions are out to avenge their fallen master's destruction at your hands. This time, revenge is on their side.\n\n- 8 megs of ultra compression memory\n- Adrenaline-pumping arcade challenge\n- Multi-screen action with parallax scrolling\n- Countless mind-numbing puzzles\n- Graphics you'd expect from Psygnosis"
+        }
+      ]
+    }
+  ]
+}

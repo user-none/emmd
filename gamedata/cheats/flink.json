@@ -1,0 +1,90 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Don't Lose Any Magic When You Die (Ie. Fall Off The Screen)",
+          "code": "AK0T-AA56"
+        },
+        {
+          "name": "Don't Lose Any Magic When You're Hit",
+          "code": "AKLT-AA9C"
+        },
+        {
+          "name": "Enable Leave Level And Cheat Menu In Pause",
+          "code": "AK0A-AA2E\nAJLA-AA7Y\nAA1T-AA56"
+        },
+        {
+          "name": "Flink starts to run immediately when starting to move",
+          "code": "AK9A-AAF0\n939A-B97R\n939A-B978"
+        },
+        {
+          "name": "Flink starts to run immediately when starting to move, and he runs faster",
+          "code": "AP9A-AAF0\n9Z9A-B97R\n9Z9A-B978"
+        },
+        {
+          "name": "Get 8X As Much Magic From Killing Some Enemies",
+          "code": "SA9T-FA00"
+        },
+        {
+          "name": "Have 9 of all Ingredients (Enter Create Spell Menu Twice to Activate)",
+          "code": "AAYT-AC2C\n1TYT-BNTE\n9V9T-ACRA\nBF9T-AWGC\nBF9T-AWGE\n5V9T-AFRG\n9V9T-ACRJ\nBF9T-AWGL\nBF9T-AWGN\n6B9T-AFRR\n9V9T-ACRT\nBF9T-AWGW\nBF9T-AWGY\n6V9T-AFR0\n9V9T-BCG2\nBF9T-AAG4\n7F9T-AFR6\nBF9T-BJ88\nRZ9T-A61A"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AJWA-EA6T"
+        },
+        {
+          "name": "Infinite Items To Create Speel",
+          "code": "REYA-A6VC\nREYA-A6TA"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKMA-AA5E"
+        },
+        {
+          "name": "Infinite Magic Keys",
+          "code": "AA3T-EAG6"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACCA-EN5L"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RZLT-A6VW"
+        },
+        {
+          "name": "Jump higher",
+          "code": "AB3A-AEY2"
+        },
+        {
+          "name": "Jump in mid-air (multi-jumps)",
+          "code": "AB3A-AAAC"
+        },
+        {
+          "name": "Jump much higher",
+          "code": "AB3A-BAN2"
+        },
+        {
+          "name": "Keep Magic When Using It",
+          "code": "AKRT-EA3C\nAKSA-EA6T\nAKZT-EA2L\nAJ5A-EA6J\nAK1T-EA98\nAK0T-EA6C\nAKVT-EA4G\nAKWT-EA8R\nAKXT-EA94\nAKYA-EA60"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Have All Ingredients with Infinite Use",
+          "code": "FFA2DC:0909\nFFA2DE:0909\nFFA2E0:0909\nFFA2E2:0909\nFFA2E4:0909\nFFA2E6:0909"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFA2CB:0009"
+        },
+        {
+          "name": "Infinite/Max Magic",
+          "code": "FFC8D1:001F"
+        }
+      ]
+    }
+  ]
+}

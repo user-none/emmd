@@ -1,0 +1,117 @@
+{
+  "title": "Sorcerian",
+  "category": "Games",
+  "developer": "Sega R&D 2",
+  "genres": [
+    "Role-Playing"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.7236
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00054504-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ソーサリアン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4504"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-02-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "a143a8c5",
+          "md5": "7bfc9a076f70ab4e3ca46f7af14376da",
+          "sha1": "cbd7f0693a0d127138977da7cdf5a7f9440dfd43",
+          "sha256": "a8a309a6b03a8c1d4a17b5d809d7ecf56c5a1b2188e2388038797ad632d985c6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sorcerian (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "今、始まる新たなソーサリアンの世界!\n果てしなき憧れが、キミを冒険に誘う。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Now begins a new world of Sorcerian!\nEndless longing invites you to adventure."
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "revision": "Rev 1",
+      "id": "00054504-01",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "b60137e0",
+          "md5": "363b4eb3952fdfad444419f7d4b4a1f5",
+          "sha1": "eec01a8fa4de41f7ccd23df4ba94a36570d920d7",
+          "sha256": "25bcd5f235f4d074d1b48110482895089a4363dcea693cde3f23a84fd6112cfb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sorcerian (Japan) (Rev 1) (Virtual Console)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

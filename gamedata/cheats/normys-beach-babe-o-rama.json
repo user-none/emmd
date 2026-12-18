@@ -1,0 +1,72 @@
+{
+  "master_codes": [
+    {
+      "code": "R1YT-86ZC",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Enable Level Select in Options Menu",
+          "code": "5JVT-AY2E"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "AJDA-CA6G"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJ4T-AA5G"
+        },
+        {
+          "name": "Infinite Energy Extra",
+          "code": "AJMA-AA4L"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AJ4T-AA5R"
+        },
+        {
+          "name": "Infinite Lives Extra",
+          "code": "AJFT-AA22\nAJ7T-AA5A"
+        },
+        {
+          "name": "Infinite Run Metter",
+          "code": "AWEA-AA2C"
+        },
+        {
+          "name": "Invincibility",
+          "code": "BT9T-AN54"
+        },
+        {
+          "name": "Invincibility (Disable Hit Detection)",
+          "code": "RY4A-A6WN\nR0YA-A6W4\nRYFT-A6TG\nRYLT-A60J"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Continue",
+          "code": "FFA191:0003"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFAF81:000E"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFA18F:0009"
+        },
+        {
+          "name": "Infinite Run Meter",
+          "code": "FFD787:00FA"
+        },
+        {
+          "name": "Level Select (Options Menu)",
+          "code": "FFD63C:6ADA"
+        }
+      ]
+    }
+  ]
+}

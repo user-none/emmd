@@ -1,0 +1,50 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Freeze Time",
+          "code": "AMTT-EA20"
+        },
+        {
+          "name": "Infinite Ammo",
+          "code": "AKTA-EA6C"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AL9T-EA9E"
+        },
+        {
+          "name": "Infinite Energy against falls from a height",
+          "code": "A3JA-EA2E\nAVJA-EA5J\nAVHT-EA7Y"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKDA-EA2J"
+        },
+        {
+          "name": "Invincibility",
+          "code": "R09T-E6ZT"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Ammo",
+          "code": "FFF090:0063"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FFF08A:0000"
+        },
+        {
+          "name": "Infinite Grenade",
+          "code": "FFF08E:0063"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFF08D:0009"
+        }
+      ]
+    }
+  ]
+}

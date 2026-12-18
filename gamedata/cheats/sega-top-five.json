@@ -1,0 +1,52 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "All Chicks Rescues",
+          "code": "FFD883:0000"
+        },
+        {
+          "name": "Fake Rescued All Chicks In Bonus Round",
+          "code": "FFD28E:0063"
+        },
+        {
+          "name": "Infinite Helicopters",
+          "code": "FFF82A:0008"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FF13DE:0009"
+        },
+        {
+          "name": "Infinite Lives P1",
+          "code": "FFD882:0009"
+        },
+        {
+          "name": "Infinite Magic",
+          "code": "FF13E4:0007"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF0F03:0089"
+        },
+        {
+          "name": "Low Timer (Minutes)",
+          "code": "FF92F9:0000"
+        },
+        {
+          "name": "Low Timer (Seconds)",
+          "code": "FF92FA:0000"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FFF01C:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FFF01D:00"
+        }
+      ]
+    }
+  ]
+}

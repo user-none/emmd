@@ -1,0 +1,30 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Credit",
+          "code": "ALCA-AA4T"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "ABZA-AAD0"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALCA-AA3T"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FF0835:0027"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF0839:0009"
+        }
+      ]
+    }
+  ]
+}

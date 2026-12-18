@@ -1,0 +1,143 @@
+{
+  "title": "Cannon Fodder",
+  "category": "Games",
+  "developer": "Sensible Software",
+  "genres": [
+    "Action",
+    "Strategy"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Sega Mouse"
+  ],
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "15+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 73
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-070366-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70366-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-01-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "3f440d3f",
+          "md5": "80c93623c29ab70da823860a5f46e70c",
+          "sha1": "4092643d84f6fea976902efff42855cc8a731846",
+          "sha256": "6fb2775a5d9ab86a208a3d3e154beaaae9340a1c1f0dbd6403c13f2425e465b8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Cannon Fodder (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Don't wait 'til you see the whites of their eyes. Don't kid yourself it will all be over by Christmas. Don't try to shut out the screams. And don't forget to wash your hands afterwards.\n\nCannon Fodder, War has never been so much fun."
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-070366-50",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1572864,
+          "crc32": "39191ba3",
+          "md5": "f4ce487f368054bb08945702d3d6380c",
+          "sha1": "ff3d27343bf89b8e01bbeaac902d70be6b7cf341",
+          "sha256": "f2749f3405049bcab14c9f40a69fe0f8cd4d210224099c75784ef9c5e133a3b4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Cannon Fodder (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

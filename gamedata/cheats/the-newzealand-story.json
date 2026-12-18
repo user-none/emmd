@@ -1,0 +1,111 @@
+{
+  "master_codes": [
+    {
+      "code": "AJBA-AA46"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Shot Kill Bosses",
+          "code": "PC8T-AEXL"
+        },
+        {
+          "name": "Can Shoot Through Walls",
+          "code": "R04T-A61R"
+        },
+        {
+          "name": "Can Walk through Walls",
+          "code": "ELCT-AA6A"
+        },
+        {
+          "name": "Don't Fall When You Walk Off Any Ledge (Walk On Air)",
+          "code": "C4BT-AA92"
+        },
+        {
+          "name": "High Moon Jump With Slow Descent",
+          "code": "JCDA-BJVT"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "AKLT-AA46"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "AKLA-AA6L\nABLA-AA6R"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AKLT-AA5R"
+        },
+        {
+          "name": "Infinite Time Underwater",
+          "code": "AWYT-AA9E"
+        },
+        {
+          "name": "Invincibility",
+          "code": "BLEA-AA4G"
+        },
+        {
+          "name": "Invincibility",
+          "code": "CLBA-AR68\nCVKA-AN60"
+        },
+        {
+          "name": "Invincibility (Flashing)",
+          "code": "AKKA-AA62"
+        },
+        {
+          "name": "Jump Higher",
+          "code": "NCCA-B96T"
+        },
+        {
+          "name": "Jump Much Higher",
+          "code": "DWCA-B96T"
+        },
+        {
+          "name": "Much Higher Moon Jump With Slow Descent",
+          "code": "JCDA-BEVT"
+        },
+        {
+          "name": "Start A New Game With 20 Lives",
+          "code": "CVJA-AAET"
+        },
+        {
+          "name": "Start A New Game With 9 Lives",
+          "code": "BFJA-AAET"
+        },
+        {
+          "name": "Start A New Game With 99 Lives",
+          "code": "NPJA-AAET"
+        },
+        {
+          "name": "Stop Enemies",
+          "code": "AVKA-AN6N"
+        },
+        {
+          "name": "Your Hover Platform Is Nnvincible (Except Against Spikes)",
+          "code": "RGEA-A6XA"
+        },
+        {
+          "name": "Your Hover Platform Is Protected When Landing On Horizontal Spikes",
+          "code": "AL1T-AA3L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Lives",
+          "code": "FF8003:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF8006:38FF"
+        },
+        {
+          "name": "Invincible (Flashing)",
+          "code": "FF8009:0026"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "sets": [
+    {
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Enabled Cheat Code Debug Main Menu In Game Press A+Start",
+          "code": "RGPT-R60N"
+        },
+        {
+          "name": "Infinite Energy (Hearts)",
+          "code": "ATNA-TA66\nATNT-TA8Y\nATTA-TA7N"
+        },
+        {
+          "name": "Infinite energy (hearts) in Descent/Luge level",
+          "code": "C2NA-TA66\nC2NT-TA8Y"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYTA-T6Y4\nR0VA-T614\nRYNA-T6Y6\nR0PT-T61E"
+        },
+        {
+          "name": "The bubble will not burst in the Mur / Gargamel's Manor House level",
+          "code": "RZJA-T6TN"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Lives",
+          "code": "AE2A-TAAA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Fake Infinite Time",
+          "code": "FF44ED:0069"
+        },
+        {
+          "name": "Infinite Leaves",
+          "code": "FFF36F:0009"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFF371:0009"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FFF373:0009"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "88b30eff"
+      ],
+      "game_genie": [
+        {
+          "name": "Freezes the log on Falaise / Cliff level, and gets rid of the lava in Volcano levels",
+          "code": "AW8T-TA8G"
+        },
+        {
+          "name": "Infinite Controllable Jump In High Lifting Jump",
+          "code": "ADYT-RABC"
+        },
+        {
+          "name": "Infinite Controllable Jump In Slow Lifting Jump",
+          "code": "ADYT-RAB2"
+        },
+        {
+          "name": "Infinite Energy (Hearts)",
+          "code": "ATTA-TA7N"
+        },
+        {
+          "name": "Infinite time",
+          "code": "AMHA-TA96"
+        },
+        {
+          "name": "Invincibility",
+          "code": "AT2A-TA7N"
+        },
+        {
+          "name": "Start each level with much more time",
+          "code": "9T4A-VGST\nBE4A-TWHW"
+        },
+        {
+          "name": "Start with 7 Lives",
+          "code": "BA4T-TAGC"
+        },
+        {
+          "name": "Start with 9 Lives",
+          "code": "BJ4T-TAGC"
+        }
+      ]
+    }
+  ]
+}

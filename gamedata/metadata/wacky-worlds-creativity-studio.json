@@ -1,0 +1,157 @@
+{
+  "title": "Wacky Worlds Creativity Studio",
+  "category": "Games",
+  "developer": "HeadGames",
+  "genres": [
+    "Education"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Sega Mouse"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1713-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1713"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "8af4552d",
+          "md5": "def151887d5fd58b778df4ee077192c6",
+          "sha1": "e331c57ce6a176ab9ff1461e9423514756c5558d",
+          "sha256": "c229c892ea722834b63d868c3aa4107b21d7dd2f9ce235c138372c470a7b307a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wacky Worlds Creativity Studio (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Easy to use Mouse Controller included!"
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "MK-1032-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-08-08",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "48d33ea0",
+          "md5": "6cd70dedfe8e9578e5922ba37e360dd8",
+          "sha1": "6526dbef07792ae5d854c20452c4dfee656c299c",
+          "sha256": "c8d65a5502493b42dbe87ca02842a4c5be31bb565cf1af5c2be319335b4355cd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wacky Worlds Creativity Studio (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-1032-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-08-17",
+      "media": [
+        {
+          "size": 1035184,
+          "crc32": "4615970b",
+          "md5": "fd74f485ef1569ec4822e919167de03f",
+          "sha1": "e6409dd65c522af90f65209e8c00a9e1f248c52a",
+          "sha256": "cd759b1be3693476d4b78b4a029bd45ef5159d3e6c5b2e784a27a872843620a6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wacky Worlds Creativity Studio (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "MK-1032-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-08-19",
+      "media": [
+        {
+          "size": 1035158,
+          "crc32": "7f286925",
+          "md5": "b6b59479110fd8774529685dc4c7f784",
+          "sha1": "42a8927f0738ed9baa88f8115a23941431fa1ae7",
+          "sha256": "42c41c3e661a6449354b8a93ed78bcafd228c6ec8a5a8ad8290d47ecf0cb4961",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Wacky Worlds Creativity Studio (USA) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

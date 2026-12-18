@@ -1,0 +1,211 @@
+{
+  "title": "Captain America and the Avengers",
+  "category": "Games",
+  "developer": "Data East",
+  "genres": [
+    "Beat 'em Up",
+    "Shooter"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 67
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 61
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 41
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-13056-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-13056"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Data East USA"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e0639ca2",
+          "md5": "1dc96693afd74e7b0623a6e06fbdcf87",
+          "sha1": "ae71b5744de7ca6aa00d72ccd7713146d87ca002",
+          "sha256": "8bb44d7e014719c8048326bd7a416863ec5deb7c00b6abbddd5e1a52a12dd908",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Captain America and the Avengers (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Out Of The Arcades And Into Your Genesis!\n\nThe Red Skull is using a mind-control device to unite the world's most dreaded super-villains under his command.\n\nThe call goes out to the world's mightiest team of superheroes: Avengers Assemble!\n\nAs Captain America, Iron Man, Hawkeye or Vision, it's up to you and a friend to foil the Red Skull's fiendish plan for world domination.\n\nBattle enemies like Whirlwind, Living Laser, Klaw, Grim Reaper and more!\n\nLive the Marvel legend in this picture-perfect translation of the blockbuster arcade smash!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-13056-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "baac59c0",
+          "md5": "39b52537d5e9ee1420b299930168af52",
+          "sha1": "af8271c0c99637413006bdd8c66a7b5412e0ebd7",
+          "sha256": "5692b29396c1ffaa91aee9c6ebd091b2988c59787911eef224245f8280ae04b8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Captain America and the Avengers (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1031-50",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1087-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "43225612",
+          "md5": "60f06161f62e0c11d2de317ceed3c24e",
+          "sha1": "66ec647175251d8c109c6c21440d415e13e14001",
+          "sha256": "04c038395428e3db375134d3e53a81cf5e8471fd8bc815835948f83a668bc915",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Captain America and the Avengers (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Listen up, Avengers, this is Captain America speaking! Red Skull is using the world's most powerful villains to terrorize the earth! And what's more, this is just a diversion to stall us while he finishes building a giant laser cannon on the moon! Iron Man, Hawk, Vision... it's up to us to stop him!"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,262 @@
+{
+  "master_codes": [
+    {
+      "code": "CTBT-AA4J"
+    }
+  ],
+  "sets": [
+    {
+      "crc32": [
+        "a26d3ae0",
+        "d10fba51"
+      ],
+      "action_replay": [
+        {
+          "name": "1-Hit To Be Invincible",
+          "code": "FFA039:0028"
+        },
+        {
+          "name": "Hyper Buster Bunny",
+          "code": "FFA031:0000"
+        },
+        {
+          "name": "Infinite Carrots",
+          "code": "FFFB0F:0063"
+        },
+        {
+          "name": "Infinite Hearts",
+          "code": "FFFB0B:0003"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FFFB09:0009"
+        },
+        {
+          "name": "Infinite Purple Birds (Bonus Qualifiers)",
+          "code": "FFFB11:0063"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FFF78D:00FF"
+        },
+        {
+          "name": "Jump to any Height (Hold Jump to go higher, release to descend)",
+          "code": "FFF755:0000"
+        }
+      ]
+    },
+    {
+      "game_genie": [
+        {
+          "name": "Black And White Game",
+          "code": "SAMA-BSSN"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "All Levels Unlocked (Elmyra)",
+          "code": "FFFBE0:F7B9\nFFFBE2:FB3B\nFFFBE8:F7B9\nFFFBEA:FB1B\nFFFBF0:F7B9\nFFFBF2:FB3B\nFFFBF4:F7B9\nFFFBF6:FB1B"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "a26d3ae0",
+        "4ca3a8fb"
+      ],
+      "game_genie": [
+        {
+          "name": "Almost infinite health",
+          "code": "ACZT-BA8E"
+        },
+        {
+          "name": "Can't get carrots",
+          "code": "AJLA-DAVG"
+        },
+        {
+          "name": "Carrots Are Worth 10",
+          "code": "BJLA-DA6E"
+        },
+        {
+          "name": "Carrots are worth 10 (Fixed)",
+          "code": "BJLA-DA50"
+        },
+        {
+          "name": "Carrots are worth 5 (Fixed)",
+          "code": "AYLA-DA50"
+        },
+        {
+          "name": "Collect Carrots For Special",
+          "code": "MCZT-BT52"
+        },
+        {
+          "name": "Crystal prize provides much more invincibility",
+          "code": "ABWT-BJAE\nABWT-BJAT"
+        },
+        {
+          "name": "Each carrot worth 10",
+          "code": "BJLA-DA52"
+        },
+        {
+          "name": "Each carrot worth 2",
+          "code": "AJLA-DA50"
+        },
+        {
+          "name": "Get 3 special helpers with each 50 carrots",
+          "code": "JC0A-BNTW"
+        },
+        {
+          "name": "Get 8 special helpers with each 50 carrots",
+          "code": "JC0A-BATW"
+        },
+        {
+          "name": "Get a Special Helper every ?? carrots, instead of every 50",
+          "code": "A0ZT-AAD0"
+        },
+        {
+          "name": "Get no special helpers with each 50 carrots",
+          "code": "RG0A-A6TW"
+        },
+        {
+          "name": "High jump",
+          "code": "ABHA-BENJ"
+        },
+        {
+          "name": "Immortal To Anything",
+          "code": "ABLT-AA9G\nDVLT-AJHJ"
+        },
+        {
+          "name": "Immortal To Anything (Alternate)",
+          "code": "ALZT-AA72"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AJYT-AA5Y"
+        },
+        {
+          "name": "Infinite special helpers if you have at least one",
+          "code": "AJWA-AA8T"
+        },
+        {
+          "name": "Infinite Special Helpers Once You Have One",
+          "code": "AJWA-AA86"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ADTA-AAXY"
+        },
+        {
+          "name": "Invincibility [1/2]",
+          "code": "RZLT-A6Z2"
+        },
+        {
+          "name": "Invincibility [2/2]",
+          "code": "ABLT-AR7R"
+        },
+        {
+          "name": "Invincibility does not last as long after getting hit",
+          "code": "CBMA-AAGN"
+        },
+        {
+          "name": "Invincibility lasts longer after getting hit",
+          "code": "97MA-AAGN"
+        },
+        {
+          "name": "Invincibility lasts until end of round after getting hit",
+          "code": "AJZT-AA2T"
+        },
+        {
+          "name": "Jump to any Height (Hold Jump to go higher, release to descend)",
+          "code": "AKAA-AA7T"
+        },
+        {
+          "name": "Keep Carrots after Dying",
+          "code": "AJYA-AA7N"
+        },
+        {
+          "name": "Keep Special Helpers after Dying",
+          "code": "AJYA-AA7T"
+        },
+        {
+          "name": "Maximum Speed Modifier",
+          "code": "A7ZA-AAG4"
+        },
+        {
+          "name": "Moon Jump",
+          "code": "ABHA-ALD4"
+        },
+        {
+          "name": "No invincibility after getting hit",
+          "code": "BVMA-AA8J"
+        },
+        {
+          "name": "Protection from most hits",
+          "code": "ACZT-BA70"
+        },
+        {
+          "name": "Start with 1 heart (After 1st Life)",
+          "code": "AAYT-AADY"
+        },
+        {
+          "name": "Start with 1 heart instead of 3 (1st Life only)",
+          "code": "AAST-AAER"
+        },
+        {
+          "name": "Start with 1 life",
+          "code": "AAST-AAEJ"
+        },
+        {
+          "name": "Start with 10 lives",
+          "code": "BEST-AAEJ"
+        },
+        {
+          "name": "Start with 100 lives",
+          "code": "NNST-AAEJ"
+        },
+        {
+          "name": "Start with 5 hearts (1st Life only)",
+          "code": "ATST-AAER"
+        },
+        {
+          "name": "Start with 5 hearts (After 1st Life)",
+          "code": "ATYT-AADY"
+        },
+        {
+          "name": "Start with 50 lives",
+          "code": "GEST-AAEJ"
+        },
+        {
+          "name": "Super High Jump",
+          "code": "ABHA-AAM4"
+        },
+        {
+          "name": "Super Jump",
+          "code": "A7HA-BAD4"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "d10fba51"
+      ],
+      "game_genie": [
+        {
+          "name": "High Jump",
+          "code": "ABHA-BEM4"
+        },
+        {
+          "name": "Infinite lives",
+          "code": "AJYT-AA5G"
+        },
+        {
+          "name": "Moon jump",
+          "code": "ABHA-ALEJ"
+        },
+        {
+          "name": "Super high jump",
+          "code": "ABHA-AANJ"
+        }
+      ]
+    }
+  ]
+}

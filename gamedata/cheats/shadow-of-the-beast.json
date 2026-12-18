@@ -1,0 +1,61 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50266-00"
+      ],
+      "code": "R19T-86Z8",
+      "required": true
+    },
+    {
+      "ids": [
+        "T-60023-00"
+      ],
+      "code": "RZET-86YC"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-50266-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "ABHA-CAFA"
+        },
+        {
+          "name": "Invincibility",
+          "code": "GJLA-AN8W\nATLT-AN2Y"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Unlimited Energy",
+          "code": "FF1A17:000C"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-60023-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "ABCA-CABY"
+        },
+        {
+          "name": "Invincibility",
+          "code": "GJDA-AN78\nATDT-AN2A"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Energy",
+          "code": "FF1A4B:0012"
+        }
+      ]
+    }
+  ]
+}

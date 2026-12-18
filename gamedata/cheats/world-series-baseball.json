@@ -1,0 +1,105 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1222-00"
+      ],
+      "game_genie": [
+        {
+          "name": "8 Balls For A Walk",
+          "code": "BBCV-CAFC"
+        },
+        {
+          "name": "One Ball For A Walk",
+          "code": "AFCV-CAFC"
+        },
+        {
+          "name": "One Strike For An Out",
+          "code": "AFDB-CABA"
+        },
+        {
+          "name": "Player 1 starts with 1 run",
+          "code": "HENA-DEYN"
+        },
+        {
+          "name": "Player 1 starts with 2 runs",
+          "code": "HENA-DJYN"
+        },
+        {
+          "name": "Player 1 starts with 3 runs",
+          "code": "HENA-DNYN"
+        },
+        {
+          "name": "Player 1 starts with 4 runs",
+          "code": "HENA-DTYN"
+        },
+        {
+          "name": "Player 1 starts with 5 runs",
+          "code": "HENA-DYYN"
+        },
+        {
+          "name": "Player 1 starts with 6 runs",
+          "code": "HENA-D2YN"
+        },
+        {
+          "name": "Player 1 starts with 7 runs",
+          "code": "HENA-D6YN"
+        },
+        {
+          "name": "Player 1 starts with 8 runs",
+          "code": "HENA-DAYN"
+        },
+        {
+          "name": "Player 2 starts with 1 run",
+          "code": "HENA-DEZE"
+        },
+        {
+          "name": "Player 2 starts with 2 runs",
+          "code": "HENA-DJZE"
+        },
+        {
+          "name": "Player 2 starts with 3 runs",
+          "code": "HENA-DNZE"
+        },
+        {
+          "name": "Player 2 starts with 4 runs",
+          "code": "HENA-DTZE"
+        },
+        {
+          "name": "Player 2 starts with 5 runs",
+          "code": "HENA-DYZE"
+        },
+        {
+          "name": "Player 2 starts with 6 runs",
+          "code": "HENA-D2ZE"
+        },
+        {
+          "name": "Player 2 starts with 7 runs",
+          "code": "HENA-D6ZE"
+        },
+        {
+          "name": "Player 2 starts with 8 runs",
+          "code": "HENA-DAZE"
+        },
+        {
+          "name": "Unlimited Outs",
+          "code": "AKDB-CA7A"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Team 1 Score Always 0 (1st Inning)",
+          "code": "FFA306:00"
+        },
+        {
+          "name": "Team 1 Score Always 0 (2nd Inning)",
+          "code": "FFA307:00"
+        },
+        {
+          "name": "Team 1 Score Always 0 (3rd Inning)",
+          "code": "FFA308:00"
+        }
+      ]
+    }
+  ]
+}

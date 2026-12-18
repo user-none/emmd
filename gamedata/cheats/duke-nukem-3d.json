@@ -1,0 +1,90 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Ammo Weapon 2",
+          "code": "D7AT-AAG6"
+        },
+        {
+          "name": "Infinite Ammo Weapon 3",
+          "code": "D7BA-AAET"
+        },
+        {
+          "name": "Infinite Ammo Weapon 5",
+          "code": "D7CT-AACJ"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "D7HA-AAEC"
+        },
+        {
+          "name": "Infinite RPG Ammo",
+          "code": "AVCT-AA4G"
+        },
+        {
+          "name": "Infinite Shotgun Ammo",
+          "code": "AVBA-AA6R"
+        },
+        {
+          "name": "Large Medkits Restore 100 Health Points (Instead of 30)",
+          "code": "NT2T-AAGY"
+        },
+        {
+          "name": "Protection From All Enemy Attacks",
+          "code": "AVHA-AA6A"
+        },
+        {
+          "name": "Start A New Game With 200 Pistol Ammo (Instead of 48)",
+          "code": "3A1A-AAHG"
+        },
+        {
+          "name": "Start A New Game With 48 Chaingun Ammo (Instead of 48 Bullets)",
+          "code": "PJ1A-BL1L"
+        },
+        {
+          "name": "Start A New Game With 48 Devastator Ammo (Instead of Bullets)",
+          "code": "RA1A-BL1L"
+        },
+        {
+          "name": "Start A New Game With 48 RPG Ammo (Instead of Bullets)",
+          "code": "PT1A-BL1L"
+        },
+        {
+          "name": "Start A New Game With 48 Shotgun Shells (Instead of 48 Bullets)",
+          "code": "PA1A-BL1L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Ammo: Pipe Bombs",
+          "code": "FF556E:0064"
+        },
+        {
+          "name": "Infinite Ammo: Pistol",
+          "code": "FF5567:0064"
+        },
+        {
+          "name": "Infinite Ammo: Rocket Launcher",
+          "code": "FF556C:0064"
+        },
+        {
+          "name": "Infinite Ammo: Rocket Launcher 2x?",
+          "code": "FF5570:0064"
+        },
+        {
+          "name": "Infinite Ammo: Shotgun",
+          "code": "FF5568:0064"
+        },
+        {
+          "name": "Infinite Ammo: Triple Shotgun",
+          "code": "FF556A:0064"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FF5573:0064"
+        }
+      ]
+    }
+  ]
+}

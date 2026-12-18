@@ -1,0 +1,275 @@
+{
+  "title": "Columns",
+  "category": "Games",
+  "developer": "Sega R&D 1",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.6002
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00054035-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1701"
+        },
+        {
+          "region": "eu",
+          "number": "1701"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-09"
+        },
+        {
+          "region": "eu",
+          "date": "1990-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 131072,
+          "crc32": "d783c244",
+          "md5": "b92d1477992ca143e02bf90ab2e2a118",
+          "sha1": "17ae2595e4d3fb705c9f8f66d5938deca3f95c4e",
+          "sha256": "85c1cbf2eb0a40d1c33dbe05576676381995c4fdab70726e7ea0aa50016eafa7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Columns (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Drift back to ancient Phoenicia and challenge yourself with Columns, a game favored by middle eastern merchants. In this mesmerizing pastime, tinker with your riches to align glittering jewels across, down, or diagonally.\n\nAs you line up colors, the gems vanish and more sparklers drop from above. The challenge increases as the jewels fall more rapidly. You must quickly align them before the columns reach the top.\n\nYou don't have to be a joystick whiz to excel, even at the hardest levels. Try Flash Columns and make a flashing jewel disappear before time runs out. Enjoy solitary games, or play with a friend.\n\nImagine yourself on the warm Mediterranean coast, or drifting over a languid sea. Forget the passage of time, and tickle your mind with Columns, the brilliant game of strategy and skill."
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "00054035-01",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994"
+        }
+      ],
+      "media": [
+        {
+          "size": 262144,
+          "crc32": "7eec1a45",
+          "md5": "94b2079afe2a55e20135618bc5a947a9",
+          "sha1": "0e25dad4d16d766f2469b9184d09fd65efc50c58",
+          "sha256": "f5a8cffa9d588a8456956b1985e6395ad41c20be3b880f3b8f656d926bcdae3b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Columns (USA, Europe) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Sega Ages",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "00054035-01",
+      "regions": [
+        "jp",
+        "us",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "コラムス"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 131072,
+          "crc32": "0a0d1d51",
+          "md5": "7911c61746879d191497064ed7cda400",
+          "sha1": "c674744b134574493ddf4a23872df35b437aa4fa",
+          "sha256": "02e8282fd6fa6c5312e041d48373b18c43db2123d0530fecfb2afb7376e96b6c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Columns (World) (Sega Ages)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00054035-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "コラムス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4035"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-06-30"
+        }
+      ],
+      "media": [
+        {
+          "size": 131072,
+          "crc32": "03163d7a",
+          "md5": "2ac307fcd67ab5fc1cbd29bb245196a3",
+          "sha1": "b262a4c2738a499f070777dbe05e2629d211a107",
+          "sha256": "5b496240b6e759ba1234e3dd422066dabcd9a74aea142520f6c7c04389151fc6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Columns (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "いくつもの時間と空間を越えて神秘の宝石並べゲームが、再び蘇る!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Across countless ages and spaces, the mystical jewel-arranging game is reborn once again!"
+        }
+      ]
+    }
+  ]
+}

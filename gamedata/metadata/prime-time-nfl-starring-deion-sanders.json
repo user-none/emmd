@@ -1,0 +1,100 @@
+{
+  "title": "Prime Time NFL Starring Deion Sanders",
+  "category": "Games",
+  "developer": "Spectacular Games",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1240-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1240"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995-11-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "5aa53cbc",
+          "md5": "15a8114b96afcabcb2bd08acbc7a11c0",
+          "sha1": "7d7a5a920ac30831556b58caac66f4a8dde1632a",
+          "sha256": "9e01017293609523f285fcc67e21f8aa56dc89542f8ab38d315745a1bfafcea9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Prime Time NFL Starring Deion Sanders (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Step Up to the Fastest Game Play Ever... Courtesy of Deion Sanders.\n\n- Prime Time NFL Football stars Deion Sanders as the ultimate free agent and you're in control. You choose which team plays with every quarterback's worst nightmare.\n- More details than ever: individual team play books, increased difficulty levels, stat-tracking in more than 40 categories, and a new record book that stores team and individual bests.\n- Only Prime Time NFL Football offers incredible control at the line of scrimmage, allowing you to send players in motion and audible to different formations.\n- NFL and NFL Players endorsements mean all 30 teams, all the players, and accurate stats based on the '94 season. Includes the two new expansion teams: the Jacksonville Jaguars and the Carolina Panthers.\n- Prime Time NFL Football lets you choose to be the QB or the receiver, making you as versatile as Deion Sanders."
+        }
+      ]
+    }
+  ]
+}

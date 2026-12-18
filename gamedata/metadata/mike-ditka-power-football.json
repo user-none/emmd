@@ -1,0 +1,204 @@
+{
+  "title": "Mike Ditka Power Football",
+  "category": "Games",
+  "developer": "Accolade",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 72
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "ACLD005-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "ACLD005"
+        },
+        {
+          "region": "eu",
+          "number": "ACLD005"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Ballistic"
+        },
+        {
+          "region": "eu",
+          "name": "Ballistic"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-10"
+        },
+        {
+          "region": "eu",
+          "date": "1991-10-23"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "6078b310",
+          "md5": "0df01daf6765a1c38377210e7957955d",
+          "sha1": "e49b9eb91b2e951efe4509ae8a9a5a083afeb920",
+          "sha256": "2647f66998bf8694f9f9b7e985310bb457816d786328f161384dfdb47048a9ee",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mike Ditka Power Football (USA, Europe) (Unl)"
+            }
+          ]
+        },
+        {
+          "size": 1048576,
+          "crc32": "de50ca8e",
+          "md5": "60d51185c2a016223139e8e6ed8551ef",
+          "sha1": "e0832fcd63fb164cac66c3df4b5dfb23eecbb0f6",
+          "sha256": "75da4d4d63b26577a2c37b0effc40aece62bf86cb786715f31a5fca9a402ee02",
+          "variant": "Alt",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mike Ditka Power Football (USA, Europe) (Unl) (Alt)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "\"8 Megs of Power. That's How I Beat Up the Competition.\"\n\n\"Superior graphics. Super-realistic gameplay. Total control. That's how Mike Ditka Power Football kicks butt and takes names. It's the ultimate balance of action and strategy. But hey, don't take my word for it. Compare the stats for yourself.\"\n\n- The Power of a real NFL referee: 31 year veteran Jim Tunney makes all the calls\n- The Power of 4 passing modes: real time or stop action, with user or computer assisted receivers\n- The Power of total control: The only football game that lets you make substitutions\n- The Power of choice: 28 pro teams from all the NFL cities\n- The Power of Single Games, Final Drive & Championship Playoffs\n- The Power of fully-digitized sound effects & music"
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "ACLD005-00",
+      "regions": [
+        "world"
+      ],
+      "titles": [
+        {
+          "region": "world",
+          "language": "en",
+          "title": "Power Football"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "8280d1b3",
+          "md5": "25364f3dffb0f3c769d3a678de5c5379",
+          "sha1": "b7f5a6c748b8a0259b26e942ccd059a058e5f3d2",
+          "sha256": "da6c037756ba2713033e340964648f6cdbe173cd2bf1b6ef01412fd4a0eda067",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Power Football (World) (Evercade) (Unl)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

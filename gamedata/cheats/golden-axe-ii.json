@@ -1,0 +1,286 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Almost Invincible",
+          "code": "ATMT-AS5T"
+        },
+        {
+          "name": "Both players continue with 1 life",
+          "code": "AGXA-AADR"
+        },
+        {
+          "name": "Both players continue with 2 lives",
+          "code": "ALXA-AADR"
+        },
+        {
+          "name": "Both players continue with 5 lives",
+          "code": "A0XA-AADR"
+        },
+        {
+          "name": "Both players continue with 7 lives",
+          "code": "A8XA-AADR"
+        },
+        {
+          "name": "Both players continue with 9 lives",
+          "code": "BGXA-AADR"
+        },
+        {
+          "name": "Can't run anywhere",
+          "code": "AAKA-AAA4"
+        },
+        {
+          "name": "Each magic book is worth 2",
+          "code": "FEPA-BJYA"
+        },
+        {
+          "name": "Each magic book is worth 3",
+          "code": "FEPA-BNYA"
+        },
+        {
+          "name": "Enabled Level Select",
+          "code": "AMCT-AA70"
+        },
+        {
+          "name": "Enemies And Bosses Don't Fight Back",
+          "code": "AACA-AMDA"
+        },
+        {
+          "name": "Enemies Die When Knocked Down",
+          "code": "2ESA-AARE"
+        },
+        {
+          "name": "enemies don't fight back",
+          "code": "AAKA-AAB6"
+        },
+        {
+          "name": "enemies dont fight back",
+          "code": "AAKA-AA38"
+        },
+        {
+          "name": "enemies dont fight back",
+          "code": "NAKA-AA36"
+        },
+        {
+          "name": "enemies have on a different color",
+          "code": "RC2A-A04R"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "ALXA-AA9L"
+        },
+        {
+          "name": "hit enemies anywhere",
+          "code": "CAMA-AA46"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "9X1A-BGA0\nAS1A-AAA2\n991A-AAA4\nH51A-ATA6\nR11A-A6T8"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ZAJA-BGW8"
+        },
+        {
+          "name": "Infinite lives (both players)",
+          "code": "BTJA-AA48"
+        },
+        {
+          "name": "Infinite Magic",
+          "code": "AJFT-AA30"
+        },
+        {
+          "name": "Invincibility",
+          "code": "RYNA-A6TA\nRYNT-A61R\nR11A-A6T0"
+        },
+        {
+          "name": "Invincibility against all physical attacks (can walk thru enemies)",
+          "code": "RYMT-A6XY"
+        },
+        {
+          "name": "jump auto attack",
+          "code": "AAGA-AACC"
+        },
+        {
+          "name": "kill enemies with one hit",
+          "code": "S2SA-AAEE"
+        },
+        {
+          "name": "Lets You Use Any Level Magic In The Game",
+          "code": "FD0T-BJ0J"
+        },
+        {
+          "name": "Lizards Never run when hit",
+          "code": "AJNA-AA5L"
+        },
+        {
+          "name": "Lizards Never run when sleeping",
+          "code": "ABXA-AAHL"
+        },
+        {
+          "name": "magic books come out of enemies",
+          "code": "HFTA-BAAC"
+        },
+        {
+          "name": "Max And Infinite Amazon Magic",
+          "code": "BCWA-BE5L\nAJFT-AA30"
+        },
+        {
+          "name": "Max And Infinite Dwarf Magic",
+          "code": "AWWA-BE5L\nAJFT-AA30"
+        },
+        {
+          "name": "Max And Infinite Fighter Magic",
+          "code": "A0WA-BE5L\nAJFT-AA30"
+        },
+        {
+          "name": "no grabbing",
+          "code": "AAPA-AAG8"
+        },
+        {
+          "name": "One hit kills for all enemise",
+          "code": "AAMA-AAEW"
+        },
+        {
+          "name": "Player 1 starts with 1 life",
+          "code": "AEBT-AADN"
+        },
+        {
+          "name": "Player 1 starts with 2 lives",
+          "code": "AJBT-AADN"
+        },
+        {
+          "name": "Player 1 starts with 5 lives",
+          "code": "AYBT-AADN"
+        },
+        {
+          "name": "Player 1 starts with 7 lives",
+          "code": "A6BT-AADN"
+        },
+        {
+          "name": "Player 1 starts with 9 lives",
+          "code": "BEBT-AADN"
+        },
+        {
+          "name": "Player 2 starts with 1 life",
+          "code": "AEBT-AAE2"
+        },
+        {
+          "name": "Player 2 starts with 2 lives",
+          "code": "AJBT-AAE2"
+        },
+        {
+          "name": "Player 2 starts with 5 lives",
+          "code": "AYBT-AAE2"
+        },
+        {
+          "name": "Player 2 starts with 7 lives",
+          "code": "A6BT-AAE2"
+        },
+        {
+          "name": "Player 2 starts with 9 lives",
+          "code": "BEBT-AAE2"
+        },
+        {
+          "name": "rush attack doesn't make you bounce back",
+          "code": "5JGA-AARC"
+        },
+        {
+          "name": "some enemies die when knock down",
+          "code": "AJSA-AAGC"
+        },
+        {
+          "name": "some enemies,dragons,spells are in a different color",
+          "code": "AAPA-AA96"
+        },
+        {
+          "name": "Start each life with more energy",
+          "code": "AAJA-BYV8"
+        },
+        {
+          "name": "Start each life with much more energy",
+          "code": "AAJA-BAV8"
+        },
+        {
+          "name": "Start with 9 credits",
+          "code": "BHCT-AABG"
+        },
+        {
+          "name": "Untouchable",
+          "code": "AADA-AAAY"
+        },
+        {
+          "name": "untouchable",
+          "code": "ATMT-AS5T\nAANA-AAFA"
+        },
+        {
+          "name": "you and enemies can walk off screen",
+          "code": "AAPA-AA9T"
+        },
+        {
+          "name": "you die when you get knock down",
+          "code": "AAHA-AAAA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enemies Don't Attack Player 2",
+          "code": "FF092D:0002"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "FF1FC5:0009"
+        },
+        {
+          "name": "Infinite Energy P1",
+          "code": "FF0883:0003"
+        },
+        {
+          "name": "Invincibility (Player 1)",
+          "code": "FF0841:0064"
+        },
+        {
+          "name": "Invincibility (Player 2)",
+          "code": "FF08E5:0064"
+        },
+        {
+          "name": "Invincible/Enemies Won't Attack (Player 1)",
+          "code": "FF0889:0063"
+        },
+        {
+          "name": "Lizards Never run when sleeping",
+          "code": "FF0CFA:090F"
+        },
+        {
+          "name": "Stage Select - Stage 1",
+          "code": "FF07E7:00"
+        },
+        {
+          "name": "Stage Select - Stage 2",
+          "code": "FF07E7:01"
+        },
+        {
+          "name": "Stage Select - Stage 3",
+          "code": "FF07E7:02"
+        },
+        {
+          "name": "Stage Select - Stage 4",
+          "code": "FF07E7:03"
+        },
+        {
+          "name": "Stage Select - Stage 5",
+          "code": "FF07E7:04"
+        },
+        {
+          "name": "Stage Select - Stage 6",
+          "code": "FF07E7:05"
+        },
+        {
+          "name": "Stage Select - Stage 7",
+          "code": "FF07E7:06"
+        }
+      ]
+    }
+  ]
+}

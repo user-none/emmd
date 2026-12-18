@@ -1,0 +1,247 @@
+{
+  "title": "Out of This World",
+  "category": "Games",
+  "developer": "Interplay",
+  "genres": [
+    "Action",
+    "Platform",
+    "Puzzle"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        },
+        {
+          "score": 84
+        },
+        {
+          "score": 82
+        },
+        {
+          "score": 84
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 83
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 92
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-7010600",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-70106"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2da36e01",
+          "md5": "74ca1efe444d9c0739fffb68334fff46",
+          "sha1": "f00f96fb1b346d5b13c6bc8bc586477fed743800",
+          "sha256": "680c5b7de695a7b525fecb76ed93ec76d3520c88f81111bacbc82a71687b36f9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Out of This World (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "How do you get back to where you came from when you have no idea where you are?\n\nThere it is - the particle accelerator you've invented. You are so intent on testing it, you don't even notice the crackling outside of a not-so-distant electrical storm.\n\nBefore you can say snap, crackle, pop, a lightning bolt slams through you and the accelerator with deadly accuracy.\n\nWhen you finally come to, you have no idea where you are. Are you being watched? Is this place home? In order to survive, you'll need to dodge, outwit and overcome deadly alien monsters and blood-sucking leeches who think you're a delicacy.\n\nNow that shouldn't be too hard for a Whiz Kid like you, right?\n\nOut of this World bridges the gap between cinema and action/adventure games with a completely new style of fluid, cinematic storytelling with these features:\n- Cinematically styled, rotoscoped animation.\n- State of the art, real-time, polygonal graphics.\n- Continual audio mix of digitized sound effects and musical score."
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4ffdf6b6",
+          "md5": "965cc4cf2f9a0fa0c061249e3b852aeb",
+          "sha1": "3e87d8e8f0c94ee6c3b3504d9083d4ba305bb5bd",
+          "sha256": "a037cca9ebff75f676a0feb544e4026a6354aa5f83411245bb8734ee02aa7c65",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Out of This World (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70106-000",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Another World"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70106-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Games"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1993-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "e9742041",
+          "md5": "8cc928edf09159401618e273028216ea",
+          "sha1": "9d98d6817b3e3651837bb2692f7a2a60a608c055",
+          "sha256": "0c5911c38de0cd24f155d7eeaba7aea3c21f3df88ca602881cb6dd6af69d0d5a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Another World (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "Following a freak accident, scientist Lester Chaykin materialises, dazed and confused in unfamiliar surroundings. This is not Earth. This is Another World. The fight for survival has begun."
+        }
+      ]
+    }
+  ]
+}

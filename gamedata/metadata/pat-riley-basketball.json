@@ -1,0 +1,268 @@
+{
+  "title": "Pat Riley Basketball",
+  "category": "Games",
+  "developer": "Sega Enterprises",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 65
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.7897
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1201-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1201"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1990-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "3d9318a7",
+          "md5": "4450ae3c9d7fc290daa6dcaab8d68644",
+          "sha1": "0655ac1043c27c68d40ae089f1af2826613e5f80",
+          "sha256": "31452b7adccac45574e94bc1d2f2cfbbddf3a6ef8575f22d2983eb5595fe7c74",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pat Riley Basketball (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Fast break for big-time hoop play with Pat Riley Basketball! This is backboard-slamming action at its hottest! You coach the team or be any player the situation demands. Gunshot passes, sneaky steals, dazzling tactics - this game's got it all!\n\nShop for your favorite club from a league of 8 teams, each with its own strengths. Scout your challengers in exhibition play. Then hit the court to the screams of a packed house!\n\nEyeball your team's performance and switch player positions as needed. Closeups capture the on-court intensity - jump balls, free throws, 3-point jumpers, and airborne slams!\n\nFace off at center court with the computer or duke it out with a friend. Throw some bombs in tournament play, then slam dunk your way to the championship!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1201-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Super Real Basketball"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1201"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1991-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "f04765ba",
+          "md5": "877df60e0d09958b2e3e28df9773e8af",
+          "sha1": "0197df59951085dc7078c4ec66c75be84566530a",
+          "sha256": "ba40114618bafb1d8fb3f9608e4776d44c4fb31e2a2f2d03fcd368fd7832f355",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Real Basketball (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1201-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-06-14",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "00f4c7cc",
+          "md5": "b4e1b92d38eb5ccf6951d6c4b559f27f",
+          "sha1": "b939dd0e18800f93f8674114c6838e364d74021a",
+          "sha256": "b65553549797839986ebdebcae30a16ab1e2e8f62ea3e2567843455df9cdc261",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Pat Riley Basketball (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G-4021-00",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "スーパーリアルバスケットボール"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Super Real Basketball"
+        },
+        {
+          "region": "kr",
+          "language": "en",
+          "title": "Super Real Basketball"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4021"
+        },
+        {
+          "region": "kr",
+          "number": "GM4042JG"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-03-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4346e11a",
+          "md5": "50576153aa8102d02b122210ffaff07f",
+          "sha1": "c86725780027ef9783cb7884c8770cc030b0cd0d",
+          "sha256": "d3d0df2b48eca89a7c5309e1c0436c973d1a95e1ea7bbb2f40f2899aa3e6a3cf",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Real Basketball (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "ダッシュ！ジャンプ！シュートを決めろ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Dash! Jump! Make the shot!!"
+        }
+      ]
+    }
+  ]
+}

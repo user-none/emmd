@@ -1,0 +1,196 @@
+{
+  "title": "Time Killers",
+  "category": "Games",
+  "developer": "Black Pearl Software",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 1,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "M"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2
+        },
+        {
+          "category": "Sound",
+          "score": 2
+        },
+        {
+          "category": "Control",
+          "score": 2
+        },
+        {
+          "category": "FunFactor",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 63
+        },
+        {
+          "score": 66
+        },
+        {
+          "score": 69
+        },
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 1
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-100046-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-100046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Black Pearl Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "4b5f52ac",
+          "md5": "54c4482886c06d78c4a1356168d47c71",
+          "sha1": "91b2dd5463261ca240c4977f58d9c8fd7e770624",
+          "sha256": "858adb2c3d287f4ccb1442758bb05dbec07bf6c8932c4ec44c59d3aa8c6e40a2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Time Killers (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Only the Strongest Warrior will Defeat Death.\n\nThroughout time, Death has tried to overcome his enemy, Life, by sending dark agents to do his bidding. Many have dared and infuriated Death by defeating his agents time and time again. After centuries of plotting his ultimate revenge, Death has taken these heroic warriors from the entire span of humanity's past, present and future, and pitted them in a ferocious battle in which there can only be one winner.\n\nNow these great champions stand frozen in time, ready to do battle in the ultimate contest of fighting skill - against Death himself - for lasting immortality.\n\n- All of the action of the original arcade hit from Strata!\n- Eight gruesome gladiators with dozens of special moves - throws, punches, and weapons.\n- No knockouts here! With weapons from stone axes to chain saws to laser blades, only one warrior will leave this arena!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-100046-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-100046-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Black Pearl Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1996-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "a4f48a1a",
+          "md5": "62339a81ea163378d488c6c18d9d609f",
+          "sha1": "5bc883edd092602aac162b42462442e462d3c881",
+          "sha256": "61efe94b8cb4b424e15e7cc4541f1b45485cbd470eca60f83c8a372f5925a04f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Time Killers (Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

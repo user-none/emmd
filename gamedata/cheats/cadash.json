@@ -1,0 +1,124 @@
+{
+  "master_codes": [
+    {
+      "code": "AJBT-AA42",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Character Starts with 255 HP",
+          "code": "AMDA-AA2L"
+        },
+        {
+          "name": "Each Gold Bag worth a lot of money",
+          "code": "SGVA-AAC6"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "BDAA-EA3Y"
+        },
+        {
+          "name": "Infinite Antidote",
+          "code": "ALWA-AA24"
+        },
+        {
+          "name": "Infinite Credit",
+          "code": "AWSA-AA56"
+        },
+        {
+          "name": "Infinite Elixirs",
+          "code": "ALTT-AA6G"
+        },
+        {
+          "name": "Infinite Gold 1P 2P",
+          "code": "HAVT-HNC8\nHAZT-HNW4"
+        },
+        {
+          "name": "Infinite HP 1P 2P",
+          "code": "Z4TA-BNF8\nZ4TT-BNCW\nZ4WT-BNV2"
+        },
+        {
+          "name": "Infinite Medical Herbs",
+          "code": "ALTT-AA5G"
+        },
+        {
+          "name": "Infinite MP",
+          "code": "ALZA-AA94"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACXA-AN5J\nACXA-AR50"
+        },
+        {
+          "name": "Invincible after hit",
+          "code": "ALXA-AA5N\nALYA-AACW"
+        },
+        {
+          "name": "Invincible against touch foes",
+          "code": "ACTT-AACW"
+        },
+        {
+          "name": "Invincible against water",
+          "code": "ACWT-AAB2"
+        },
+        {
+          "name": "Invincible against weapon hits",
+          "code": "ACTA-AAF8"
+        },
+        {
+          "name": "Items in shops are free",
+          "code": "AJZT-GA44"
+        },
+        {
+          "name": "Open treasure chests as many times as you want. See notes.",
+          "code": "AK8T-CA52"
+        },
+        {
+          "name": "Quick Level up",
+          "code": "SFCA-CAE4"
+        },
+        {
+          "name": "Stay in the Inn is free",
+          "code": "AJVT-GA48"
+        },
+        {
+          "name": "Walk thru locked barriers. See notes.",
+          "code": "ACTA-AA5T"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Credit",
+          "code": "FF0A7B:0002"
+        },
+        {
+          "name": "Max And Infinite Gold",
+          "code": "FF100E:00FF\nFF100E:00FF"
+        },
+        {
+          "name": "Maxed Out A.C.",
+          "code": "FF0FD8:00FF\nFF0FD8:00FF"
+        },
+        {
+          "name": "Maxed Out Agl",
+          "code": "FF0FDA:00FF\nFF0FDA:00FF"
+        },
+        {
+          "name": "Maxed Out Experience",
+          "code": "FF0FCA:00FF\nFF0FCA:00FF"
+        },
+        {
+          "name": "Maxed Out Str",
+          "code": "FF0FD8:00FF"
+        },
+        {
+          "name": "No Health Black Pudding (Boss)",
+          "code": "FF1135:0000"
+        }
+      ]
+    }
+  ]
+}

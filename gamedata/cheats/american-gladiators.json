@@ -1,0 +1,42 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "1 Hit No Energy CPU (Joust)",
+          "code": "A4YT-GA8W"
+        },
+        {
+          "name": "Infinite Energy (Joust)",
+          "code": "ALYT-GA34"
+        },
+        {
+          "name": "Invincibility (Climbing Wall)",
+          "code": "RZWT-T6VR"
+        },
+        {
+          "name": "Invincibility (From Attack Shooting Balls)",
+          "code": "R0YA-C6Z6\nR0TT-C6WG"
+        },
+        {
+          "name": "Invincibility (Joust)",
+          "code": "R0YT-G6V4"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Health P1&P2 (Joust)",
+          "code": "FF10D0:0032"
+        },
+        {
+          "name": "Infinite Shots of Any Weapon (From Attack Shooting Balls)",
+          "code": "FF1095:0000"
+        },
+        {
+          "name": "Infinite Time P1 & P2 (Seconds - Ones Digit) (Assault)",
+          "code": "FF01FF:0009"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "title": "Thunder Force II",
+  "category": "Games",
+  "developer": "Technosoft",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 5,
+      "scores": [
+        {
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.9885
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "M--8010-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1000"
+        },
+        {
+          "region": "eu",
+          "number": "1000"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1989-08-14"
+        },
+        {
+          "region": "eu",
+          "date": "1990-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "9b1561b3",
+          "md5": "2cd56a01eef20b74ab7ea532f9b25a94",
+          "sha1": "b81e7ebc4ceb6c1ae2975d27e0a78ba1e8546b5f",
+          "sha256": "18f3de9df459b0b1e398f373c00d3004b4b247a2e683ff5577bf4cc30a732a39",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Thunder Force II (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Eighteen years ago the planet Nebula was attacked by the Lone Star System, arch enemy of the Interplanetary Federation. Its population decimated, the few survivors swore to protect its future with their lives. That time has come.\n\nDocked in the space portal of the planet Nebula, sits the combat weapon fortress Plealos, mother ship of the Lone System's fleet. What she can't take, she'll destroy. Now's your opportunity to use your sophisticated combat skills and save your planet.\n\nYou're Ryder Jupiter. Known as Ace to the Federation, you've got vengeance on your mind. And the only person you trust in battle is the faithful Diana Rean, a bold determined comrade. What brings you together is the tyrant Reficul, Emperor of Lone.\n\nHis plans to dominate Nebula can only be thwarted with the power of Thunder Force II which must be jettisoned deep below the planet's surface to Plealos for the final confrontation. Here you'll rely on the molecular Excelizer, a blast so strong it leaves nothing behind but memories. Go forth brave one, and free the entire Federation of Reficul forever."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-18013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サンダーフォースII ＭＤ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "title": "Thunder Force II MD"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-18013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Technosoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1989-06-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "e75ec3e0",
+          "md5": "5b134b597779c5d6c2783fe3ee401766",
+          "sha1": "44b173b74225e5b562cdf3982926a051f05ed98e",
+          "sha256": "4b3a8becebfddafb70781dd10c28d007fec7655d7200d0502e77deeccfed73c1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Thunder Force II MD (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "飛び立てエクセリーザよ\nオーンの野望を打ち砕け!!\n\n- ８方向・横方向・高速・変速の変化あるスクロール。\n- 豊富なパワーアップ・アイテム。\n- 全９ステージの美しいグラフィック。\n- 臨場感あふれるサウンド＆ボイス。\n- 大迫力ステレオ・サウンドＢＧＭ。\n- レベル選択、ミュージックモード等、ユーザーサービス機能付。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Take flight, Exceliza! Shatter the ambitions of Orn!!\n\n- Varied scrolling: 8-directional, horizontal, high-speed and variable-speed.\n- Plenty of power-up items.\n- Beautiful graphics across all 9 stages.\n- Immersive sound & voice.\n- Powerful stereo sound BGM.\n- User-service features such as level select and music mode."
+        }
+      ]
+    }
+  ]
+}

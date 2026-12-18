@@ -1,0 +1,181 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "MK-1353-00"
+      ],
+      "game_genie": [
+        {
+          "name": "Slow Decent from Jumps",
+          "code": "AJ3A-AA7R"
+        },
+        {
+          "name": "Start A New Game With 6 Hearts (Instead of 4)",
+          "code": "96XT-ALF6\n96XT-ALFY"
+        },
+        {
+          "name": "Start A New Game With 9 Hearts",
+          "code": "96XT-ATF6\n96XT-ATFY"
+        },
+        {
+          "name": "Walk on Air",
+          "code": "FT3A-AEEA\nCA3A-AVEC\nA23A-AAEE\nA23A-AR6G\n8A3A-AAEL\nAT3A-AA6N\nHT3A-BAER\nAT3A-AAET"
+        },
+        {
+          "name": "Walk Through Walls",
+          "code": "JARA-AA6Y\nAAST-AA7N\nAAPA-AA52\nFTSA-AA3L"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "All Swords",
+          "code": "FF1040:AAAA\nFF1042:AAAA"
+        },
+        {
+          "name": "Anti Paralyze X 9",
+          "code": "FF104E:0A00"
+        },
+        {
+          "name": "Bell",
+          "code": "FF105A:2000"
+        },
+        {
+          "name": "Blue Ribbon",
+          "code": "FF104C:0200"
+        },
+        {
+          "name": "Buyer Card",
+          "code": "FF104C:2000"
+        },
+        {
+          "name": "Dahl X 9",
+          "code": "FF1056:2000"
+        },
+        {
+          "name": "Death Status",
+          "code": "FF1056:0200"
+        },
+        {
+          "name": "Einstein Whistle",
+          "code": "FF1050:0200"
+        },
+        {
+          "name": "EkeEke X 9",
+          "code": "FF1040:0A00"
+        },
+        {
+          "name": "Gola's Fang",
+          "code": "FF105C:2000"
+        },
+        {
+          "name": "Gola's Horn",
+          "code": "FF105C:0200"
+        },
+        {
+          "name": "Golden Status X 9",
+          "code": "FF104A:0A00"
+        },
+        {
+          "name": "Idol Stone",
+          "code": "FF1058:2000"
+        },
+        {
+          "name": "Invincible",
+          "code": "FF1142:0D00"
+        },
+        {
+          "name": "Mind Repair X 9",
+          "code": "FF104A:A000"
+        },
+        {
+          "name": "Oracle Stone",
+          "code": "FF1058:0200"
+        },
+        {
+          "name": "Pawn Ticket",
+          "code": "FF1054:2000"
+        },
+        {
+          "name": "Red Jewel",
+          "code": "FF1054:0A00"
+        },
+        {
+          "name": "Spell Book",
+          "code": "FF1052:0200"
+        },
+        {
+          "name": "Unlimited Gold (9999 Golds)",
+          "code": "FF120E:270F"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1353-00"
+      ],
+      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "game_genie": [
+        {
+          "name": "Full Weapon Bar",
+          "code": "9V6A-DGNN"
+        },
+        {
+          "name": "Get MUCH More Gold Than Normal From Treasure Chests",
+          "code": "HF5T-DD06"
+        },
+        {
+          "name": "Infinite Hp",
+          "code": "AK6A-CA3T"
+        },
+        {
+          "name": "Items In Shops Are Free (As Long As You Have Enough Gold)",
+          "code": "AV5T-CA80"
+        },
+        {
+          "name": "Items In Shops Are Free (As Long As You Have Enough Gold) (Also Works At Inns)",
+          "code": "AV5T-CA94"
+        },
+        {
+          "name": "Items In Shops Are Free, Even If You Don't Have Enough Gold (Also Works At Inns)",
+          "code": "BV5T-CA9W"
+        },
+        {
+          "name": "Makes your sword 16 times stronger",
+          "code": "ABWT-DAE2\nRFWT-C6YY"
+        },
+        {
+          "name": "Makes your sword 4 times stronger",
+          "code": "ABWT-CJE2\nRFWT-C6YY"
+        },
+        {
+          "name": "Makes your sword 8 times stronger",
+          "code": "ABWT-CTE2\nRFWT-C6YY"
+        },
+        {
+          "name": "Makes your sword twice as strong",
+          "code": "ABWT-CEE2\nRFWT-C6YY"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "MK-1353-00"
+      ],
+      "crc32": [
+        "e3c65277",
+        "fbbb5b97",
+        "b816446e"
+      ],
+      "game_genie": [
+        {
+          "name": "Invincibility",
+          "code": "ABWA-CR3T"
+        },
+        {
+          "name": "Unlock All Items and Gear",
+          "code": "JGJT-FEY2"
+        }
+      ]
+    }
+  ]
+}

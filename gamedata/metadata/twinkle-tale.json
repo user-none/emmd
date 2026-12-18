@@ -1,0 +1,89 @@
+{
+  "title": "Twinkle Tale",
+  "category": "Games",
+  "developer": "Studio Ducks",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.8244
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-61013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ツインクルテール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-61013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Wonder Amusement Studio"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-07-24"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d757f924",
+          "md5": "809887a9535753ee7a13c8a2d365f0eb",
+          "sha1": "5377e96b4cb14038675c41d165f1d92ae067cd9b",
+          "sha256": "404f9d462e90188c0a2229922f5c41700ed2c8d5989144e36c1b12420b3f595c",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Twinkle Tale (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "残された道は闘うこと、それが小さな魔女の運命だった…。\n\n魅了する華麗なグラフィック！！臨場感あふれるファンタジーの世界！！\n\n- 簡潔操作、これがシューティングの基本形！３種類の武器の切替えはボタンひとつのワンアクション。\n- 一撃逆転の攻撃魔法は迫力！画面全体を焼き尽くす「火竜炎撃」と強力な光の魔法「貫通光弾」がある。\n- ファンタジー世界のモンスターが続々登場！ゲーマーに馴染み深いモンスターがリアルに動き襲いかかる。\n- ８メガをフルに使った超美麗グラフィック！炎がゆらめく溶岩の洞窟。趣向を凝らしたステージの数々。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The only path left was to fight; that was the little witch's destiny...\n\nCaptivating, gorgeous graphics!! A fantasy world brimming with realism!!\n\n- Simple controls - this is the basic form of shooting! Switching among 3 kinds of weapons is a single action with one button.\n- Turn-the-tables attack magic packs a punch! There's \"Fire Dragon Blast,\" which burns the entire screen, and the powerful light magic \"Piercing Light Bullet.\"\n- Fantasy-world monsters appear one after another! Monsters familiar to gamers move realistically and attack.\n- Ultra-beautiful graphics making full use of 8 megs! A lava cave with flickering flames. Numerous elaborately designed stages."
+        }
+      ]
+    }
+  ]
+}

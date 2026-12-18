@@ -1,0 +1,123 @@
+{
+  "title": "Home Alone 2: Lost in New York",
+  "category": "Games",
+  "developer": "Sega Interactive Development Division",
+  "genres": [
+    "Action",
+    "Platform"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3.5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1536-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1536"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "cbf87c14",
+          "md5": "9ccafedaed5426819fefc3ae17a04fd2",
+          "sha1": "24232a572b7eabc3e0ed5f483042a7085bd77c48",
+          "sha256": "f911a67c3c952fb42bd5599129a33583358c3b6230a0e25ccb240f785036d3d8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Home Alone 2 - Lost in New York (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Big Apple antics! Feisty Kevin McCallister runs afoul of the Wet Bandits on the sidewalks of New York, and gives them a run for their money from LaGuardia to Duncan's Toy Chest and on to the big bad Brownstone!\n\n- Find the parts to make crossbows, slingshots and cannons that launch all kinds of cool ammo from rubber bands to snowballs.\n- Stall, stun and stupefy the Wet Bandits. They get stung by BB's, stuck to floors, frozen, slimed with ooze and flattened by cement bags!"
+        }
+      ]
+    },
+    {
+      "label": "Sega Channel",
+      "content": "final",
+      "distribution": "channel",
+      "id": "MK-1536-00",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 522726,
+          "crc32": "c2f37ae2",
+          "md5": "256274df9b7068a48863b2980e981ec5",
+          "sha1": "6a9f892b2425f4dd53bac7d43a05e2d91ebdf396",
+          "sha256": "3f4fbc328bd616e0c7e09fd8ff0dd891a5bc70d73691055e56dff5e949d8e78f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Home Alone 2 - Lost in New York (USA) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,267 @@
+{
+  "title": "Risky Woods",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Platform",
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 3
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "GameFan",
+      "region": "us",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 81
+        },
+        {
+          "score": 90
+        },
+        {
+          "score": 89
+        },
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 74
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 65
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.6666
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50466-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "715601"
+        },
+        {
+          "region": "eu",
+          "number": "E211SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Electronic Arts"
+        },
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-12"
+        },
+        {
+          "region": "eu",
+          "date": "1992-12-14"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d975e93c",
+          "md5": "7034bdcc1a0cb38e4d8fc3e44ace6c20",
+          "sha1": "5664febf187d26274996c888778b0ff5268474f2",
+          "sha256": "ae10d0e6ff59c926d104dc98e99f484f55f3f5a027242dd7106d596e3b9c4d64",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Risky Woods (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Prepare to Risk It All!\n\nThe ancient monks who preserve the wisdom of the Lost Lands have been frozen in stone.\n\nYoung Rohan must plunge into the Risky Woods to release them.\n\nOnly then can wisdom triumph once again.\n\n- 12 levels of furious arcade action\n- 8 varied landscapes\n- Battle huge end of level guardians\n- Deadly weapons including: chains, axes and fireballs\n- Encounter over 20 devious running, flying and jumping enemies\n- Parallax scrolling and rich graphics\n- Collect 14 different power-ups\n- Discover hidden treasure chests...some good, some bad"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50466-01",
+      "regions": [
+        "jp",
+        "kr"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "邪神ドラクソス"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Jashin Draxos"
+        },
+        {
+          "region": "kr",
+          "language": "ja-Latn",
+          "title": "Jashin Draxos"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "EM20006"
+        },
+        {
+          "region": "kr",
+          "number": "GM8086JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Electronic Arts Victor"
+        },
+        {
+          "region": "kr",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1993-02-19"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "1ea07af2",
+          "md5": "32c09d5fe55a2f484d8b75d8b7833e8e",
+          "sha1": "9652b8ed0e36ee17ef6c0b007ca3ad237c13a7a0",
+          "sha256": "08eb0af6157d19ed8e6fe72e6c63b3d133ba5a8731f6bf908da0973607425702",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jashin Draxos (Japan, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "その森には、邪悪なものが、住むという。\n\n神々が争った古えの時代　聖なる神々は　邪なる心を秘めし神を闇の彼方へと葬った　世界は神々の聖なる力によって繁栄の一途をたどっていた　永き繁栄の時が過ぎ　邪なる心が蘇りし兆しを見せはじめている　海は涸れ　山は砕け　雲は天を覆い　聖なる神々は　その力を　石のなかへと封印されてしまった　そして今　光の意志を継ぐ若者が　邪なる心を再び葬るべく旅立つ　しかし　邪悪の森に住む「邪神ドラクソス」の脅威なる力を　若者は知る由もなかった……"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "They say something evil dwells in that forest.\n\nIn an ancient age when the gods warred, the holy gods banished the god who harbored an evil heart to the far side of darkness. Through the holy power of the gods, the world followed a path of ever-growing prosperity. A long age of prosperity has passed, and now the evil heart has begun to show signs of reviving. The seas have dried up, the mountains have crumbled, clouds cover the heavens, and the holy gods and their power have been sealed away within stone. And now a young man who inherits the will of light sets out on a journey to bury the evil heart once more. But the young man had no way of knowing of the menacing power of \"Jashin Draxos,\" who dwells in the forest of evil..."
+        }
+      ]
+    }
+  ]
+}

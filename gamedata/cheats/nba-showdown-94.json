@@ -1,0 +1,32 @@
+{
+  "master_codes": [
+    {
+      "code": "R0MV-86VR",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Sound Test Unlocked Under Coaching Options",
+          "code": "A65A-CAD0"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Ball Possession",
+          "code": "FF90CD:0063"
+        },
+        {
+          "name": "Team 1 Score Always 0",
+          "code": "FF90D7:00"
+        },
+        {
+          "name": "Team 2 Score Always 0 (P2/CPU)",
+          "code": "FF90D3:00"
+        }
+      ]
+    }
+  ]
+}

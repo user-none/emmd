@@ -1,0 +1,357 @@
+{
+  "title": "Sub-Terrania",
+  "category": "Games",
+  "developer": "Zyrinx",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4.5
+        },
+        {
+          "category": "Control",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.75
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 79
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 88
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 77
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1551-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1551"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "dc3c6c45",
+          "md5": "d3bd3dc31b1903148c0ce92a98a6869a",
+          "sha1": "70a5d4da311dd8a92492d01676bf9170fa4bd095",
+          "sha256": "2cd1ae8c3fa18654a3f6f8274a6abd1ffcac1242cf6e47cdc08c58105a8e99ab",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sub-Terrania (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Can You Handle the Pressure?\n\nAliens have invaded a vital subterranean mining colony. Fly a prototype fighter through impossible caverns to rescue miners and blast the aliens into the darkest pits of space!\n\n- Wanted: light-speed reflexes, total concentration and nerves of steel. Fight to stay airborne as gravity sucks your ship towards the surface.\n- Awesome futuristic graphics! Wreak mass carnage against incredible alien monsters and dodge the metal-melting blasts of enemy lasers!\n- Nab strategically-placed gear to transform your fighter into a submersible for terrifying subaquatic combat!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1551-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "1551"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-05"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "e8ced28d",
+          "md5": "19d202d3dc41b74372cf6810989589ac",
+          "sha1": "23c6a0616f170f6616bc8214f3d45f1f293bba9f",
+          "sha256": "be28e603c9e3fbe85680f710001d13e90d9404fc6d5a4a7508e16c77a4539ece",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sub-Terrania (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1551-00",
+      "regions": [
+        "asia"
+      ],
+      "product_numbers": [
+        {
+          "region": "asia",
+          "number": "1551"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7638ea91",
+          "md5": "160a5c43041904415aef38ba90838cc7",
+          "sha1": "e4e25a7a9a583be0dd8e7aa0f1ab3e96b2180bc6",
+          "sha256": "4bf0f5886e1935249be35613976eac351341abfb61c684a273939669e5d3bcf2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sub-Terrania (Asia) (En)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 1",
+      "content": "beta",
+      "id": "00001022-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-07",
+      "media": [
+        {
+          "size": 1310720,
+          "crc32": "9c13d25c",
+          "md5": "58396741c6c704e8b74cf63606384c0c",
+          "sha1": "3766bfaf355cc239187255a142daddcd42d1fc58",
+          "sha256": "0198a49fbafa3907df4865e6627c251fc84f2ca0c74f0f5e70b611700b30c132",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sub-Terrania (USA) (Beta 1)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 2",
+      "content": "beta",
+      "id": "MK-XXXX-XX",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-10",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "3a1022d1",
+          "md5": "70a1ab4156874bab69573b05b914dbff",
+          "sha1": "57279fa2bc9baf07d701be44e51e42d7f1e0e2a2",
+          "sha256": "1e596f5596fc27bc9b7298765ebf6eb6d4e5c92bcf05e8f7f0362f0aca6634f9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sub-Terrania (USA) (Beta 2)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta 3",
+      "content": "beta",
+      "id": "MK-1551-01",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1993-10",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "707fa63c",
+          "md5": "35aca51fa35e9a6131a4891bed718a8d",
+          "sha1": "44d3072e25eff5be8de9021f76fe3bb00ecaf56f",
+          "sha256": "f023f139aaf678d6433a20b54e831a0fb74801f971fc092fd13d26e740a3f6c5",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sub-Terrania (USA) (Beta 3)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1551-00",
+      "id_use": "retail",
+      "regions": [
+        "asia"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-02-02",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "b368e394",
+          "md5": "6e241867ffd0f5ccf1451cff3a97ac58",
+          "sha1": "91609b5083fac0d8c00a25d3831eff5fb02eac5b",
+          "sha256": "68e2918beeb82d79eac1ae7515f1957b5e48c15c19fa336b17f236a36a7c9931",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Sub-Terrania (Asia) (En) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

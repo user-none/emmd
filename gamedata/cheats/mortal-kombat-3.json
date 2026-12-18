@@ -1,0 +1,226 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-09711600"
+      ],
+      "game_genie": [
+        {
+          "name": "All 3 secret cheat menus are automatically enabled at the main menu. See notes.",
+          "code": "AJET-B99C\nAAET-ACHE"
+        },
+        {
+          "name": "All fights after 1st are against Cyrax",
+          "code": "HW1T-KAA4\nBC1T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Jax",
+          "code": "HW1T-KAA4\nAL1T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Kabal",
+          "code": "HW1T-KAA4\nBL1T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Kano",
+          "code": "HW1T-KAA4\nAC1T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Kung Lao",
+          "code": "HW1T-KAA4\nBG1T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Liu Kang",
+          "code": "HW1T-KAA4\nB01T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Motaro",
+          "code": "HW1T-KAA4\nB81T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Nightwolf",
+          "code": "HW1T-KAA4\nAR1T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Noob-Saibot",
+          "code": "HW1T-KAA4\nCG1T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Sektor",
+          "code": "HW1T-KAA4\nA81T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Shang Tsung",
+          "code": "HW1T-KAA4\nBW1T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Sheeva",
+          "code": "HW1T-KAA4\nBR1T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Sindel",
+          "code": "HW1T-KAA4\nA41T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Smoke",
+          "code": "HW1T-KAA4\nB41T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Sonya",
+          "code": "HW1T-KAA4\nAG1T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Stryker",
+          "code": "HW1T-KAA4\nA01T-JAA6"
+        },
+        {
+          "name": "All fights after 1st are against Sub-Zero",
+          "code": "HW1T-KAA4\nAW1T-JAA6"
+        },
+        {
+          "name": "Both players take no damage",
+          "code": "AMZT-GA5E"
+        },
+        {
+          "name": "Enabled Motaro And Shao Kahn In Table",
+          "code": "AL8T-JA4J\nAMPA-JA6Y"
+        },
+        {
+          "name": "Enabled Smoke In Table",
+          "code": "AC9T-JA6R\nAMPT-JA4G\nAMNT-JA88\nAMPA-JA3Y\nAMPA-JA90"
+        },
+        {
+          "name": "From the main menu, press A or B or C twice to bring up each of the three secret menus.",
+          "code": "DM2A-JA3Y"
+        },
+        {
+          "name": "Hit Anywhere Both Players",
+          "code": "AMYT-GA8N\nRHYT-G61L\nAMYT-GA64\nAMYT-GA7W"
+        },
+        {
+          "name": "Infinite Energy P1",
+          "code": "9XHA-BCEA\nY5HA-AAEC\nN1HA-BV6E"
+        },
+        {
+          "name": "Infinite Energy P1",
+          "code": "AMZT-GA2L"
+        },
+        {
+          "name": "Infinite Energy P2",
+          "code": "AMZT-GA3C"
+        },
+        {
+          "name": "Play Galaga mini-game. See notes.",
+          "code": "BEZT-LAAY"
+        },
+        {
+          "name": "Play Pong MK4 mini-game. See notes.",
+          "code": "CTZT-LAAY"
+        },
+        {
+          "name": "Player 1 takes all damage",
+          "code": "C5ZT-GA28"
+        },
+        {
+          "name": "Player 2 takes all damage",
+          "code": "RHZT-G6T8"
+        },
+        {
+          "name": "Skip Intro Screen",
+          "code": "BJDT-AA7N"
+        },
+        {
+          "name": "Skip VS Screen",
+          "code": "ATEA-AA7L"
+        },
+        {
+          "name": "The first fight for player 1 is against Cyrax",
+          "code": "BCXT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Jax",
+          "code": "ALXT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Kabal",
+          "code": "BLXT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Kano",
+          "code": "ACXT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Kung Lao",
+          "code": "BGXT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Liu Kang",
+          "code": "B0XT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Motaro",
+          "code": "B8XT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Nightwolf",
+          "code": "ARXT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Noob-Saibot",
+          "code": "CGXT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Sektor",
+          "code": "A8XT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Shang Tsung",
+          "code": "BWXT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Sheeva",
+          "code": "BRXT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Sindel",
+          "code": "A4XT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Smoke",
+          "code": "B4XT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Sonya",
+          "code": "AGXT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Stryker",
+          "code": "A0XT-KA62"
+        },
+        {
+          "name": "The first fight for player 1 is against Sub-Zero",
+          "code": "AWXT-KA62"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "T-81536-50"
+      ],
+      "game_genie": [
+        {
+          "name": "Enable Smoke In Table",
+          "code": "AC9T-JA8E\nAMPT-JA56\nAMPA-JA2Y\nAMPA-JA5L\nAMPT-JA3N"
+        },
+        {
+          "name": "Infinite Energy P1",
+          "code": "AMZT-GA38"
+        },
+        {
+          "name": "Infinite Energy P2",
+          "code": "AMZT-GA42"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "title": "HardBall!",
+  "category": "Games",
+  "developer": "Accolade",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 38
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 75
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 61
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "ACLD003-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "ACLD003"
+        },
+        {
+          "region": "eu",
+          "number": "ACLD003"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Ballistic"
+        },
+        {
+          "region": "eu",
+          "name": "Ballistic"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-06"
+        },
+        {
+          "region": "eu",
+          "date": "1991-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "bd1b9a04",
+          "md5": "93a1aa8830c0a5bc53716a3a61da1bed",
+          "sha1": "42d42af36b4a69f0adb38aaa7fec32eb8c44c349",
+          "sha256": "c68102af9f76eb7a9850161d221536af35130a8803adca82e11c3e11bc7d9446",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "HardBall! (USA, Europe) (Unl)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The Best Selling Baseball Game of All Time Comes to Genesis!\n\nOver one million fans can't be wrong. HardBall! is the most fun, the most action-packed and the most realistic baseball simulation ever to step up to the plate. And now with 8-megabits of power, it's in a league by itself.\n\n- Uncompromising arcade action. Home runs and line drives. Double plays and double steals. Baseball so real, you can almost smell the hotdogs.\n- World Series Championship. Play the best of seven fall classic. Save your won-loss record after each contest.\n- Hear the voice of a real National League umpire. 17 year veteran Eddie Montague calls 'em as he sees 'em.\n- Fully-digitized diamond sounds. From the crack of the bat to the roar of the crowd, hear dozens of in-your-ear sounds."
+        }
+      ]
+    }
+  ]
+}

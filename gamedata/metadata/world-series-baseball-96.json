@@ -1,0 +1,136 @@
+{
+  "title": "World Series Baseball '96",
+  "category": "Games",
+  "developer": "BlueSky Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.5
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1242-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1242"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-07-17"
+        }
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "04ee8272",
+          "md5": "c72fa1e851cc03077a31cb10f6480b5d",
+          "sha1": "f91eeedbadd277904f821dfaae9e46f6078ff207",
+          "sha256": "679d411180f14eafa9900ecb90a7c3a319a3c967c85c1fe7db547229f22382ac",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World Series Baseball '96 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Step Up to the Plate!\n\nNew Features:\n- New Rosters & Stats: updated from 1995 MLB season\n- League Mode: 5 different season lengths - 13, 26, 52, 104, 162\n- Schedule: features the current 1996 MLB season\n- Post-Season Awards/League Leaders: 5 offensive & 4 pitching categories\n\nOriginal Features:\n- All 700 Players\n- All 28 Teams & Stadiums\n- Draft and Trade Players\n- All-Star Game\n- \"In the Batters Box\" View\n- Homerun Derby"
+        }
+      ]
+    },
+    {
+      "label": "Demo",
+      "content": "demo",
+      "distribution": "channel",
+      "id": "MK-1242-00",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 3145728,
+          "crc32": "4e619375",
+          "md5": "45604d1732a27d40e8b936a589a896e5",
+          "sha1": "cbf8801ef527aa509fbb70301479a8ff96c650bf",
+          "sha256": "9824a1cc045e62e127aa43aa67fdca95ad2bc0bbec34fd49eb0b9d38b63d7969",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "World Series Baseball '96 (USA) (Demo) (Sega Channel)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

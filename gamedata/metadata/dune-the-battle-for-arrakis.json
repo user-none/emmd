@@ -1,0 +1,334 @@
+{
+  "title": "Dune: The Battle for Arrakis",
+  "category": "Games",
+  "developer": "Westwood Studios",
+  "genres": [
+    "Strategy"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "MA-13"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3.5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Control",
+          "score": 4.5
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Game Informer",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 93
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 90
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 80
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70246-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-70246"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1994-05-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "4dea40ba",
+          "md5": "d4df66f77d52718798ec07d350d3a3cd",
+          "sha1": "0f7c1c130cb39abc97f57545933e1ef6c481783d",
+          "sha256": "b1bbe73186e0902fa8b2db0f227bf306e3d6a80fe592f927d1aa9d60c0f335ba",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dune - The Battle for Arrakis (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Explosions rip the sky, metal rains down, troops clash and bodies fall as three houses lock in a bloody struggle to overtake the war-torn planet of Dune. As a commander of your House, you must conquer forces both human and inhuman in savage battles to secure the future of your dynasty. With lethal weaponry, a ruthless army, and nothing but your conscience to stop you, how far will you go to control the universe?\n\n- Intense, real-time combat! Battle your way through nine levels of the most extreme warfare yet devised.\n- Digitized voices and sounds: Hear everything from the blast of rockets to a soldier's dying screams.\n- Three Houses to choose from: Command the Atreides, Harkonnens or Ordos dynasties.\n- Build and defend vast bases: Deploy tanks, troops and otherworldly weaponry. Convert valuable spice into money and control all aspects of life on the planet Dune.\n- Specially enhanced translation of award-winning PC version."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70246-00",
+      "regions": [
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "eu",
+          "language": "en",
+          "title": "Dune II: The Battle for Arrakis"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-70246-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        },
+        {
+          "region": "de",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1994-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "b58ae71d",
+          "md5": "a0797d35cfb48d68ebb8b977d057ba3e",
+          "sha1": "133cc86b43afe133fc9c9142b448340c17fa668e",
+          "sha256": "31979d1d9a5d6fe5c9ae95f3cfc1dd6f9f51e9e075268bb8a9f9ca57da847547",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dune II - The Battle for Arrakis (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-70246-00",
+      "regions": [
+        "de"
+      ],
+      "titles": [
+        {
+          "region": "de",
+          "language": "de",
+          "title": "Dune II: Kampf um den Wuestenplaneten"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "de",
+          "number": "T-70246-18"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Virgin Interactive Entertainment"
+        },
+        {
+          "region": "de",
+          "name": "Virgin Interactive Entertainment"
+        }
+      ],
+      "languages": [
+        "de"
+      ],
+      "release_dates": [
+        {
+          "region": "de",
+          "date": "1994"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "39790728",
+          "md5": "ddce15e5d196d785fc6430c7ac056f53",
+          "sha1": "55996cd262df518e92271bceee4d2a657cd7e02c",
+          "sha256": "7f11e502ba2f4b4cdeee82c4e22b5ba64f04433ef1e5de1346db7231c1bd2e30",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dune II - Kampf um den Wuestenplaneten (Germany)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-70246-50",
+      "id_use": "own",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1994-01-11",
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "781cb285",
+          "md5": "82fdf686fa9509a782cc5649ac0c86c2",
+          "sha1": "d02cf6e07071cf3d47e867182bf42d67b9e30a3e",
+          "sha256": "9d80396c85f84c96404c4d3b10c42aae33f3ee7274be044558e8b772ef40f7ff",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dune II - The Battle for Arrakis (Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-01304-00",
+      "id_use": "own",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "692cd794",
+          "md5": "ef5a717e4d09a629fed72898faafbab2",
+          "sha1": "2eea4201195994d84f57f7b9003d825a2f96d0b3",
+          "sha256": "d6317330b2c92ad1c19e553a9556d1d9e96a53291d9fefce29fcbb730051e045",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Dune - The Battle for Arrakis (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

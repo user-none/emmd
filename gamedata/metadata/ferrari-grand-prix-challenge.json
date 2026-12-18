@@ -1,0 +1,277 @@
+{
+  "title": "Ferrari Grand Prix Challenge",
+  "category": "Games",
+  "developer": "Aisystem Tokyo",
+  "genres": [
+    "Racing",
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 3
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 2.5
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 4
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3.0308
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 44
+        },
+        {
+          "score": 45
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 68
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-081016-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-06"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f73f6bec",
+          "md5": "60b0ef8eb30d5f455f2131f27cd18f46",
+          "sha1": "bd08e2e0857c7b385c15d96e555f25d12457c917",
+          "sha256": "8aba0e46e3b0495f7ba2273145f8f8c43b0c7c0207f488cc82fedd645d612591",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ferrari Grand Prix Challenge (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "It's the ultimate driving competition...the Ferrari Grand Prix Challenge.\n\nHead-to-head, 2-player \"real time\" split screen action separates Ferrari from the rest of the pack. Choose your team and drivers. Select the weather and road conditions. Customize your car with engine, tire, brakes and manual or automatic transmission. Tune your suspension for the fastest handling.\n\nNow you're ready to compete on over 16 tracks across 6 continents at record-breaking speeds.\n\nFerrari Grand Prix Challenge...closer to F1 racing than anything you've ever played!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-72023-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "中島悟監修 F1 HERO MD"
+        },
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "Nakajima Satoru Kanshuu: F-1 Hero MD"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-72023"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Varie"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-05-15"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "24f87987",
+          "md5": "5c6f03e7b8fdca34705b16f587d61811",
+          "sha1": "1a61809b4637ba48d193d29a5c25d72ab2c6d72d",
+          "sha256": "9918ce00ffeacabdb9884659c5b96007cb605c27f5231ac3e1538f71db6932fb",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Nakajima Satoru Kanshuu - F-1 Hero MD (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "真っ向勝負！！次代を担うルーキーは君たちだ！\n\n- コックピットタイプの迫力ある３Ｄ画面\n- ’９２年度のＦ－１ＧＰ全１６戦を忠実に再現。さらに、富士スピードウェイ、オートポリス、オリジナルの２コースをプラス。\n- 路面状態・温度、ライバルのグリットを自由に設定できる。\n- 各３段階の本格的な、マシンセッティングが可能。"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "Head-on showdown!! You are the rookies who will carry the next generation!\n\n- A powerful cockpit-style 3D screen\n- All 16 races of the '92 F-1 GP faithfully recreated. Plus Fuji Speedway, Autopolis, and 2 original courses.\n- Freely set track conditions, temperature, and rival grid positions.\n- Authentic machine setup in 3 levels for each setting."
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81016-00",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-81016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Flying Edge"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1992-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "250111df",
+          "md5": "f5cf4a91e074640f45c6396948085ccc",
+          "sha1": "0e33965994a6f53aca93c3cb164726b913789fc1",
+          "sha256": "d773cabb5b034ec999d9dd0e09df704fbbc51b8f2b0f38970e7b1d4409cdd9e1",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Ferrari Grand Prix Challenge (Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "eu",
+          "language": "en",
+          "text": "It's the ultimate driving competition... the Ferrari Grand Prix Challenge. Features: Head-to-Head, 2 player \"real time\" split screen action; customize your car and driver; tune your suspension; you can even choose the weather! Compete on over 16 tracks across 6 continents at record breaking speeds. Ferrari Grand Prix Challenge... closer to Grand Prix racing than anything you've ever played!"
+        }
+      ]
+    }
+  ]
+}

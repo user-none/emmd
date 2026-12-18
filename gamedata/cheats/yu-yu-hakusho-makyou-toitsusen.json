@@ -1,0 +1,98 @@
+{
+  "master_codes": [
+    {
+      "code": "BVBT-AA3A\nAA7T-AAHY\n127T-B8S0"
+    }
+  ],
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Infinite Energy",
+          "code": "9TWT-BCCN\n96WT-AACR\nSEWT-AKCT"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Double Jump P1",
+          "code": "FF8487:0000"
+        },
+        {
+          "name": "Infinite Double Jump P2",
+          "code": "FF8887:0000"
+        },
+        {
+          "name": "Infinite Energy P1",
+          "code": "FF8479:00FF"
+        },
+        {
+          "name": "Infinite Energy P2",
+          "code": "FF9079:00FF"
+        },
+        {
+          "name": "Infinite Health P1",
+          "code": "FF8479:00DF"
+        },
+        {
+          "name": "Infinite Health P4",
+          "code": "FF9079:00DF"
+        },
+        {
+          "name": "Infinite Ki P1",
+          "code": "FF84B9:00DF"
+        },
+        {
+          "name": "Infinite Ki P2",
+          "code": "FF90B9:00DF"
+        },
+        {
+          "name": "No Special P1",
+          "code": "FF84B9:0000"
+        },
+        {
+          "name": "No Special P4",
+          "code": "FF90B9:0000"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "71ceac6f"
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Double Jump P3",
+          "code": "FF8C87:0000"
+        },
+        {
+          "name": "Infinite Double Jump P4",
+          "code": "FF9087:0000"
+        },
+        {
+          "name": "Infinite Health P2",
+          "code": "FF8879:00DF"
+        },
+        {
+          "name": "Infinite Health P3",
+          "code": "FF8C79:00DF"
+        },
+        {
+          "name": "Infinite Special P2",
+          "code": "FF88B9:00DF"
+        },
+        {
+          "name": "Infinite Special P3",
+          "code": "FF8CB9:00DF"
+        },
+        {
+          "name": "No Special P2",
+          "code": "FF88B9:0000"
+        },
+        {
+          "name": "No Special P3",
+          "code": "FF8CB9:0000"
+        }
+      ]
+    }
+  ]
+}

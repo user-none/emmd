@@ -1,0 +1,93 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-492360.0"
+      ],
+      "code": "RYBT-A6X0"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-492360.0"
+      ],
+      "game_genie": [
+        {
+          "name": "Almost instant elemental weapon charge",
+          "code": "SAKA-BA0Y"
+        },
+        {
+          "name": "Hit Anywhere",
+          "code": "D2TA-AA90\nD2TA-AA8L\nD2TA-AA5T\nD2TA-AA68\n5T5A-BTRY"
+        },
+        {
+          "name": "Infinite Credits",
+          "code": "AJGT-AA8A"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AASA-AAGL"
+        },
+        {
+          "name": "Infinite Life",
+          "code": "AJSA-AA8J"
+        },
+        {
+          "name": "Invincibility",
+          "code": "J2SA-AA68"
+        },
+        {
+          "name": "Invincible 2x longer after being hit",
+          "code": "HTMA-AAAE"
+        },
+        {
+          "name": "Invincible 3x longer after being hit",
+          "code": "MJMA-AAAE"
+        },
+        {
+          "name": "Invincible 4x longer after being hit",
+          "code": "SAMA-AAAE"
+        },
+        {
+          "name": "Invincible much longer after being hit",
+          "code": "96MA-AAAE"
+        },
+        {
+          "name": "Start with 5 health bars, instead of 4",
+          "code": "AYCA-AAGJ\nAYCA-AAGR"
+        },
+        {
+          "name": "Start with 6 health bars",
+          "code": "A2CA-AAGJ\nA2CA-AAGR"
+        },
+        {
+          "name": "Start with 7 credits, instead of 5",
+          "code": "A6CA-AAFA"
+        },
+        {
+          "name": "Start with 7 health bars",
+          "code": "A6CA-AAGJ\nA6CA-AAGR"
+        },
+        {
+          "name": "Start with 9 credits",
+          "code": "BECA-AAFA"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Infinite Credits",
+          "code": "FFF2F7:0009"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FFF2F9:0004"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FFA009:001E"
+        }
+      ]
+    }
+  ]
+}

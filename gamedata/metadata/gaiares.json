@@ -1,0 +1,197 @@
+{
+  "title": "Gaiares",
+  "category": "Games",
+  "developer": "Telenet Japan",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        },
+        {
+          "score": 9
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.8974
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-49013-03",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ガイアレス"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-49013"
+        },
+        {
+          "region": "us",
+          "number": "49066"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Renovation Products"
+        },
+        {
+          "region": "jp",
+          "name": "Renovation Game"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-12-26"
+        },
+        {
+          "region": "us",
+          "date": "1991-03"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "5d8bf68b",
+          "md5": "47e140ae1e70984e6cd638e6e8f8485f",
+          "sha1": "f62e8be872dc116c4cc331c50ae63a63f013eb58",
+          "sha256": "d8c5113f35e8af579f3525972a74042dd45ac5e2bef0dd054e16680377bfa543",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gaiares (Japan, USA) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Mother Earth has been turned into an environmental wasteland by careless humans. Now, the human race has one last chance to save the Earth... With your help.\n\nThe United Star Cluster of Leezaluth, the governing empire of the Galaxy, has sent a warning to the Earth: \"To any surviving Humans - An inter-galactic terrorist group known as Gulfer is planning to invade your planet and use your polluted waste to build weapons. You Humans must stop Gulfer, or we will be forced to super-nova your sun and destroy the Earth to stop them. But if you can stop Gulfer, we will give you a new planet like Earth to live on.\"\n\nUnfortunately, Earth can no longer afford to maintain a standing army or military. But there is still one brave hero willing to fight for the survival of Earth. He is Dan Dare, a young ace-pilot. Alexis, the messenger from Leezaluth, was awed by Dan's fighting spirit and decided to stay with him. She modified Dan's spacecraft and is now the navigator of the TOZ weapon system on Dan's ship.\n\nThe last epic struggle for the survival of the Human Race and Mother Earth has just begun... All our fates rest in your hands."
+        }
+      ]
+    },
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-49013-03",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "d5274dac",
+          "md5": "dfbeb6247b156be132ee01fb5b3f8763",
+          "sha1": "902e92131ab0a5d889e585f0b664a4e32d9da3fc",
+          "sha256": "36018ab0fc44d7809c85597b091ad5cb9add3555f51c1599f05280daa168b32f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gaiares (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retro-Bit",
+      "content": "final",
+      "distribution": "rerelease",
+      "id": "T-49013-03",
+      "regions": [
+        "world"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "2c612fbd",
+          "md5": "f8b42c7e540aa8a6c1594a4b88320bc3",
+          "sha1": "08754497117c07cae1b933649ad8d06f8bfc25fb",
+          "sha256": "4e4adb497e1133e89925b0263641e0dcb78ef2ce31148296f2d5f85df36abb7b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Gaiares (World) (Retro-Bit)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

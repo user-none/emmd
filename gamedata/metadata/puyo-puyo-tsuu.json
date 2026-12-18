@@ -1,0 +1,184 @@
+{
+  "title": "Puyo Puyo Tsuu",
+  "category": "Games",
+  "developer": "Compile",
+  "genres": [
+    "Puzzle"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8.5853
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-66013-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ぷよぷよ通"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-66013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Compile"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-12-02"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "51ad7797",
+          "md5": "2aff4f06a67067aa2fa2bd5b2425594a",
+          "sha1": "b9fd6e14f446a16927b54de0234bcd981a86488f",
+          "sha256": "497bdb3357e6d6d560eee0bcd095cd9985b5f0bc553b136ee09f634f5ee2de4e",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Puyo Puyo Tsuu (Japan)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "世界を揺るがした「ぷよ旋風」再上陸！\n\nおじゃまぷよ相殺モードで対戦プレイがさらに白熱\n\n敵キャラ総勢３２体に大幅パワーアップ"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The \"Puyo Whirlwind\" that shook the world lands again!\n\nThe new Ojama Puyo offsetting mode makes versus play even more heated\n\nThe enemy characters, 32 in all, are greatly powered up"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Rev A",
+      "id": "T-66013-01",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ぷよぷよ通"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-66013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Compile"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "25b7b2aa",
+          "md5": "92c7414e216a3c63c50125349f67ddee",
+          "sha1": "d9c0edaadf66f215565a9dd4178313581fec811c",
+          "sha256": "00800108cea1052e5cb53f630d787191582073774141f7ca0f3a1b3a1058fdd0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Puyo Puyo Tsuu (Japan) (Rev A)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Virtual Console",
+      "content": "final",
+      "distribution": "channel",
+      "revision": "Rev A",
+      "id": "T-66013-01",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "ja"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "eb6e1894",
+          "md5": "c277f181cb129d1c0f1ce741170b9bc4",
+          "sha1": "8bec632c90bf4ccee1d43f1cdd3bba963187ca5d",
+          "sha256": "78169afb25ab25867da32f1d740d7a8662da939553d5cc7e7601ac1b4b7edb20",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Puyo Puyo Tsuu (Japan) (Rev A) (Virtual Console)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

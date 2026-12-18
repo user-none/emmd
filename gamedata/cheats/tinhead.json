@@ -1,0 +1,23 @@
+{
+  "sets": [
+    {
+      "ids": [
+        "T-124036-00"
+      ],
+      "action_replay": [
+        {
+          "name": "Have Multishot Power-Up",
+          "code": "FF4647:0004"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "FF4645:0009"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF4643:0009"
+        }
+      ]
+    }
+  ]
+}

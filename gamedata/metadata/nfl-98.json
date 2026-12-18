@@ -1,0 +1,127 @@
+{
+  "title": "NFL 98",
+  "category": "Games",
+  "developer": "Spectacular Games",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 4,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad",
+    "Team Player"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 2
+        },
+        {
+          "category": "Sound",
+          "score": 2
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 2
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1243-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1243"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1997-10-21"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "f73ec54c",
+          "md5": "80652330e1b3e2892785e27413691e4e",
+          "sha1": "27ea0133251e96c091b5a96024eb099cdca21e40",
+          "sha256": "a843226c48b75b0ef6235dff6e587ebe20eeb4545a7572b8af8f24b9ea2513ac",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NFL 98 (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Feel the Power\n\nNew Features\n- Fully-Customizable Game Options: Choose from 15 categories\n- New Rosters, Schedules, Logos: From the current 1997 NFL Season\n- Updated Statistics: From the 1996 NFL Season\n- Stat Tracking in Over 40 Categories\n- Modes of Play: 5 Gameplay, Cart Roster Management & Game Tips\n\nOriginal Features\n- All 30 NFL Teams\n- Trade & Create Players\n- Team Playbooks\n- Record Book Feature Stores Team & Individual Bests\n- MVP Awards (Game & Season)"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1240-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9f605018",
+          "md5": "d08cdb1ae06076944811cbc1164b76e4",
+          "sha1": "7f17c12e2926b852d096d232d3d296170ec09d4f",
+          "sha256": "e23241a3c5c401e73889aa2465ce81cfedcc7799f156210f1ad7b437dd49bac7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "NFL 98 (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

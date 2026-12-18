@@ -1,0 +1,143 @@
+{
+  "title": "Raiden Trad",
+  "category": "Games",
+  "developer": "Seibu Kaihatsu",
+  "genres": [
+    "Shooter"
+  ],
+  "max_players": 1,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3
+        },
+        {
+          "category": "Gameplay",
+          "score": 4
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 4
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.9946
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-22043-03",
+      "regions": [
+        "jp",
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "雷電伝説"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-22043"
+        },
+        {
+          "region": "us",
+          "number": "22036"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Micronet"
+        },
+        {
+          "region": "jp",
+          "name": "Micronet"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1991-07-06"
+        },
+        {
+          "region": "us",
+          "date": "1991-09"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "f839a811",
+          "md5": "af6b6c2e4870a46e61b90bd6d662e7fa",
+          "sha1": "9d4011d650179c62acdba0ed58143aa77b97d0e9",
+          "sha256": "35c0b22f41d6c9d2b1096f5274164adfff4fe1c4a5a0b983e91bc8d2cad48b53",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Raiden Trad (Japan, USA) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "A.D. 2090\n\nThe world is attacked by aliens from outer space. The world has united forces which fight back fiercely. Top world scientists have analyzed wreckage of enemy planes shot down, and created a supersonic fighter bomb called \"Raiden\".\n\nHowever, since these aircraft are so technically sophisticated, there is only one pilot in the entire world who is able to handle it.\n\nThe Raiden is just about to take off, and the entire world is now depending on this Raiden!\n\n- Number of Stages: 8 plus exciting additional special stage."
+        }
+      ]
+    }
+  ]
+}

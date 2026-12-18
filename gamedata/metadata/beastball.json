@@ -1,0 +1,96 @@
+{
+  "title": "Beastball",
+  "category": "Games",
+  "developer": "Teque London",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 1,
+  "releases": [
+    {
+      "label": "Evercade",
+      "content": "final",
+      "distribution": "retail",
+      "id": "T-124026-01",
+      "regions": [
+        "us",
+        "jp",
+        "eu"
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Blaze Entertainment"
+        },
+        {
+          "region": "jp",
+          "name": "Blaze Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Blaze Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "2021"
+        },
+        {
+          "region": "jp",
+          "date": "2021"
+        },
+        {
+          "region": "eu",
+          "date": "2021"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "650545a1",
+          "md5": "833199046b98d258416de970e3b54c98",
+          "sha1": "e285638aaf39047a9739513fc15d4af75186dd5f",
+          "sha256": "c11fd272b8cac226e5dc602a5a21c94a369354fb813c1bf27d6902843c79417d",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Beastball (World) (Evercade)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id": "T-124026-01",
+      "id_use": "retail",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 1030368,
+          "crc32": "6a176576",
+          "md5": "15af490814261081b6885f5bc1d9e187",
+          "sha1": "6af4e13dede08ed75b3e307538276134b3a297b2",
+          "sha256": "e7737d05b144aa82d963307060e74d4886e252c077d338d2e0c4f75303fea040",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Beastball (Europe) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "overview": "Beastball is a one-player sports game, a console version of the Amiga game Brutal Football."
+}

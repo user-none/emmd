@@ -1,0 +1,191 @@
+{
+  "title": "Tecmo Super NBA Basketball",
+  "category": "Games",
+  "developer": "Sculptured Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 8
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 7
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.6818
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-36026-00",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-36026"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Tecmo"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "53913991",
+          "md5": "d6de12d1e1a2c21a93367a041a3b3f4b",
+          "sha1": "ac7aa724d6464fbd8e3144a49f3821ff6e42f67a",
+          "sha256": "e9e378c692769226f19e95b56282203eaba0b5c09fec9110e430b475b3082b69",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tecmo Super NBA Basketball (USA)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Are You Ready to Take Your Favorite NBA Team to the NBA Finals?\n\nIn Tecmo Super NBA Basketball you're in total control. It's the most complete basketball game ever created for the Sega Genesis system. From the tip-off to the final buzzer you control the plays, the players, the offense, the defense, and the bench. Whether you want to play a single game or an entire season, only Tecmo Super NBA Basketball delivers real NBA action.\n\n- 1 or 2 Player Action\n- All 27 NBA Teams\n- Full Court 5 on 5 Action\n- Team & Player Statistics\n- Call Offensive Plays\n- Time-Outs and Overtime\n- Substitutions and Injuries\n- Steals, Blocks & Penalties\n- Up to 27 Player Competition\n- Backup Battery (Season Saver)\n- Programmable Win/Loss Record\n- Regular, Reduced or Short Season\n- Roster of Over 320 Real Players\n- Digitized Speech & Cinema Screens"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-36033-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "テクモ スーパーＮＢＡ バスケットボール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-36033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Tecmo"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1994-03-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "79f33eb6",
+          "md5": "6c4dc1b2efcbeb1216f3a002a5a15b46",
+          "sha1": "07f160e6eb7e358f54e4fdabfc95bb5525c57fc9",
+          "sha256": "530a2c36a82e6da8a5eee013df02031ea3e35eb9d8bf4267f5ce4330a36ee1c8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Tecmo Super NBA Basketball (Japan) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "text": "NBAついに上陸!\n\nあのNBAバスケットボールがメガドライブ版でついに登場。熱い興奮が今!! あの名選手の華麗なアクションが君の手で!!\n\n君の好きな選手も登場!\n\nNBA全27チーム、320名以上の選手が実名で登場。それぞれの個性あふれるプレイをリアルに再現。君の好きな選手は誰?\n\n迫力のディスプレイ!\n\nバスケットボールの面白さをフルに再現した操作性。ダンク、3ポイントシュート、パスのスルーなど迫力のあるディスプレイ!! ハーフタイムも必見だ!!"
+        },
+        {
+          "region": "jp",
+          "language": "en",
+          "translated_from": "ja",
+          "text": "The NBA Finally Lands!\n\nThat NBA basketball has finally arrived on the Mega Drive. The hot excitement is here now!! The brilliant action of those famous players is in your hands!!\n\nYour Favorite Players Are Here Too!\n\nAll 27 NBA teams and over 320 players appear under their real names. Each one's distinctive play is realistically recreated. Who is your favorite player?\n\nPowerful Displays!\n\nControls that fully recreate the fun of basketball. Dunks, 3-point shots, pass-throughs and other powerful displays!! The halftime is a must-see too!!"
+        }
+      ]
+    }
+  ]
+}

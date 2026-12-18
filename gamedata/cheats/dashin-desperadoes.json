@@ -1,0 +1,97 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-13066-00"
+      ],
+      "code": "CTDA-AA7J"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-13066-00"
+      ],
+      "game_genie": [
+        {
+          "name": "As soon as you pick-up the speed shoes start running, and when you reach full speed (in 1 or 2 seconds), you will warp to the end of the level and win the race",
+          "code": "93ST-CACR"
+        },
+        {
+          "name": "Boss Cars Don't Move",
+          "code": "AL6T-CA22"
+        },
+        {
+          "name": "Characters Blink",
+          "code": "ACTA-AA3E"
+        },
+        {
+          "name": "Don't Fall When You Walk Off Ledges (Walk on Air)",
+          "code": "R0NT-A60Y"
+        },
+        {
+          "name": "Freeze Cpu",
+          "code": "9V2A-DCLJ\nKF2A-CACL\nAV2A-CZCN"
+        },
+        {
+          "name": "Freeze Time",
+          "code": "AKHA-AA3G"
+        },
+        {
+          "name": "Infinite Dash",
+          "code": "ALKT-AA7A"
+        },
+        {
+          "name": "Invincibility P1 And P2 From Obstacles",
+          "code": "R1GA-C60J\nRZ7T-C6W4\nR1GT-C6WW\nR1HA-C618\nR0DT-C6Z8\nR0WA-A6Z8\nRZ5T-C6VL"
+        },
+        {
+          "name": "Jump In Midair (Multi-Jump) Along With Moon Jump",
+          "code": "ALEA-AA8R"
+        },
+        {
+          "name": "Only Takes 7 Hits To Blow Up Boss Cars (Instead Of 30 Hits)",
+          "code": "SX8A-DCGG\nAH8A-CAGJ"
+        },
+        {
+          "name": "Rumble Kids title screen",
+          "code": "AADA-AAH6"
+        },
+        {
+          "name": "Speed Shoes Last Twice As Long",
+          "code": "ABST-CLCJ"
+        },
+        {
+          "name": "Start A New Game With 100 Seconds",
+          "code": "LZGA-BLYT"
+        },
+        {
+          "name": "Start A New Game With 5 Continues (Instead of 3)",
+          "code": "AYKA-AAFJ"
+        },
+        {
+          "name": "Start A New Game With 9 Continues (Instead of 3)",
+          "code": "BEKA-AAFJ"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "CPU Player Gets Stuck At Start of Level",
+          "code": "FF8A20:FFFF"
+        },
+        {
+          "name": "Infinite Dash P1",
+          "code": "FF89CA:0002"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "FF8947:0064"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF89C3:0010"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "title": "CutThroat Island",
+  "category": "Games",
+  "developer": "Software Creations",
+  "genres": [
+    "Beat 'em Up"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "peripherals": [
+    "Six Button Control Pad"
+  ],
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    },
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 1.5
+        },
+        {
+          "category": "Sound",
+          "score": 1.5
+        },
+        {
+          "category": "Control",
+          "score": 2
+        },
+        {
+          "category": "FunFactor",
+          "score": 1.5
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 14
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 60
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-81516-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-81516"
+        },
+        {
+          "region": "eu",
+          "number": "T-81516-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Acclaim Entertainment"
+        },
+        {
+          "region": "eu",
+          "name": "Acclaim Entertainment"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1995"
+        },
+        {
+          "region": "eu",
+          "date": "1995"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "ebabbc70",
+          "md5": "f1e6ec5e3bf9c04670d10fbc89fb549c",
+          "sha1": "1b1648e02bb2e915286c35f01476358a8401608f",
+          "sha256": "b0b81d37eaec60283f797f8c0b945e7d5cde5697df55de8340c81e88f5d3536b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "CutThroat Island (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Sharpen your long swords for the ultimate high seas battle! In plundering two-player action, team up as Morgan and Shaw to uncover a treasure trove of priceless gems and gold bullion! Battle bloodthirsty pirates with knives, pistols and flaming torches! Chart your course through the treacherous locales, but think twice before you leave - a new world may await upon your return! And remember... dead men tell no tales on Cutthroat Island!"
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-8151600",
+      "id_use": "own",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "7f4939f2",
+          "md5": "8661001147d09a5570796127b4143a78",
+          "sha1": "63bac68f944214cbab90a61dc8fe78314ba4716e",
+          "sha256": "f4f03486a1ea8ef40bd66b8e8a75d884f52fd23644fdb16fcd5128334d4ca517",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "CutThroat Island (USA, Europe) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

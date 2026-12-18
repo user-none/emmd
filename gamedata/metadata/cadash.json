@@ -1,0 +1,76 @@
+{
+  "title": "Cadash",
+  "category": "Games",
+  "developer": "Cyclone System",
+  "genres": [
+    "Action",
+    "Platform",
+    "Role-Playing"
+  ],
+  "max_players": 2,
+  "cooperative": true,
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-11086-00",
+      "regions": [
+        "us",
+        "kr"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "11086"
+        },
+        {
+          "region": "kr",
+          "number": "GM4034JT"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Taito America"
+        },
+        {
+          "region": "kr",
+          "name": "Samsung"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-04"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "13bdf374",
+          "md5": "c9b85d5f6880e7734112887675115220",
+          "sha1": "5791cc9a1b118c58fc5209bf2e64156ffdb80134",
+          "sha256": "85e0782411cf50ea92a9982dac1942679f738d46a58fdda5d7d82b943512afd8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Cadash (USA, Korea) (En)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "The human world was happy, but the demons never forgot that they once shared the light. Then one rose among them - the Balrog. He promised his followers a human kingdom if he could mingle his blood with that of a human king, and kidnapped the Princess Salassa taking her to the dreaded Castle Cadash.\n\nThe wise king of Dirzar loved his Salassa. He vowed to give his entire kingdom to the one who would save his princess. Many brave heroes have disappeared into the depths on this quest. You have volunteered to bring the Princess Salassa back to the light. But time is growing short!"
+        }
+      ]
+    }
+  ]
+}

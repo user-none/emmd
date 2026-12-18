@@ -1,0 +1,16 @@
+{
+  "sets": [
+    {
+      "action_replay": [
+        {
+          "name": "Infinite Time to Buzz In",
+          "code": "FF384F:0009"
+        },
+        {
+          "name": "No Time To Enter Answer",
+          "code": "FF386C:0000"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "sets": [
+    {
+      "game_genie": [
+        {
+          "name": "Autofire On Stage 4!",
+          "code": "RGMA-C612"
+        },
+        {
+          "name": "Enemies Don't Attack",
+          "code": "4J0A-ER2G"
+        },
+        {
+          "name": "Freeze Time Continue",
+          "code": "ALTA-EA9N"
+        },
+        {
+          "name": "If You Hit An Enemy, You Will Get An Extra Life!",
+          "code": "BAWT-EA2C"
+        },
+        {
+          "name": "Infinite Continue",
+          "code": "ALTT-EA3A"
+        },
+        {
+          "name": "Infinite Energy",
+          "code": "AJ9A-EA2C"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "ALWT-CA9R"
+        },
+        {
+          "name": "Infinite Lives (Stage 4-1 -4-2)",
+          "code": "ALMA-CA28"
+        },
+        {
+          "name": "Invincibility",
+          "code": "ACWT-CN40\n4J0A-ER2G\nAMJT-EA32"
+        },
+        {
+          "name": "Invincible To Bullets",
+          "code": "ADKA-CA7Y"
+        },
+        {
+          "name": "Invincible To Bullets, Darts, Giant Hands",
+          "code": "NM8T-CA4Y"
+        },
+        {
+          "name": "Invincible To Dynamite While You Have At Least 1 Life",
+          "code": "MTET-EAAT"
+        },
+        {
+          "name": "Invincible To Electricity",
+          "code": "EJXA-EA56"
+        },
+        {
+          "name": "Invincible To Stones",
+          "code": "ADST-CA6R"
+        },
+        {
+          "name": "Once Invincible, Stay Invincible For The Rest Of Stage",
+          "code": "AWSA-CA3Y"
+        },
+        {
+          "name": "The 'Mega Warp Zone' Menu!",
+          "code": "RGRA-E6Y0"
+        },
+        {
+          "name": "You And Enemy Are Untouchable",
+          "code": "KA1A-EA86"
+        },
+        {
+          "name": "You're Untouchable While You Have At Least 1 Life",
+          "code": "MT1A-EAG4"
+        },
+        {
+          "name": "You're Untouchable While You Have At Least 1 Life",
+          "code": "MT1A-EAG4\nNM8T-CA4Y"
+        },
+        {
+          "name": "Your Character Is Invincible",
+          "code": "CCRA-CA9W\nCGRT-CAAG"
+        },
+        {
+          "name": "Your Character Is Invincible And Always Blinks",
+          "code": "RGRA-C610"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Enemies Won't Attack You",
+          "code": "FF0DF4:5A00"
+        },
+        {
+          "name": "Infinite Energy P2",
+          "code": "FF0E51:002F"
+        },
+        {
+          "name": "Infinite Health P1 (Emu)",
+          "code": "FF0DEF:0029"
+        },
+        {
+          "name": "Infinite Lives",
+          "code": "FF0E1E:0303"
+        },
+        {
+          "name": "Invincibility",
+          "code": "FF0DF4:0200\n022C06:67D2"
+        },
+        {
+          "name": "Level Select - Level 1",
+          "code": "FF09FF:00"
+        },
+        {
+          "name": "Level Select - Level 2",
+          "code": "FF09FF:01"
+        },
+        {
+          "name": "Level Select - Level 3",
+          "code": "FF09FF:02"
+        },
+        {
+          "name": "Level Select - Level 4",
+          "code": "FF09FF:03"
+        },
+        {
+          "name": "Level Select - Level 5",
+          "code": "FF09FF:04"
+        },
+        {
+          "name": "Level Select - Level 6",
+          "code": "FF09FF:05"
+        },
+        {
+          "name": "Level Select - Level 7",
+          "code": "FF09FF:06"
+        },
+        {
+          "name": "Super Jump P1",
+          "code": "FF0DDF:004E"
+        },
+        {
+          "name": "Super Jump P2",
+          "code": "FF0E41:004E"
+        }
+      ]
+    }
+  ]
+}

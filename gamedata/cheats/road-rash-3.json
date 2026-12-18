@@ -1,0 +1,438 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "T-50966-00"
+      ],
+      "code": "R0TB-86YE",
+      "required": true
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "T-50966-00"
+      ],
+      "game_genie": [
+        {
+          "name": "All traffic is gone (no cars). Also, almost all of the cops are gone.",
+          "code": "A2KT-EA92"
+        },
+        {
+          "name": "Always finish in 1st place",
+          "code": "ABGA-DJ4A\nAC1A-AA8T"
+        },
+        {
+          "name": "Always have the Cattleprod with Infinite Usage",
+          "code": "A68T-DA6N\nAJ8T-CA6R\nAWAT-EA2E\nACAT-EA2L"
+        },
+        {
+          "name": "Always have the Chain",
+          "code": "AJ8T-DA6N\nAJ8T-CA6R"
+        },
+        {
+          "name": "Always have the Club",
+          "code": "AE8T-DA6N\nAJ8T-CA6R"
+        },
+        {
+          "name": "Always have the Crowbar",
+          "code": "AN8T-DA6N\nAJ8T-CA6R"
+        },
+        {
+          "name": "Always have the Mace with Infinite Usage",
+          "code": "AT8T-DA6N\nAJ8T-CA6R\nAWAA-EA7G\nACAA-EA7N"
+        },
+        {
+          "name": "Always have the Nunchucks",
+          "code": "AY8T-DA6N\nAJ8T-CA6R"
+        },
+        {
+          "name": "Always have the Oil Cans with Infinite Usage",
+          "code": "A28T-DA6N\nAJ8T-CA6R\nAWAT-EA5C\nACAT-EA5J"
+        },
+        {
+          "name": "Always level-up after a race",
+          "code": "AMDT-AA6A"
+        },
+        {
+          "name": "Always win 1st place. Also gets rid of the motorcycle cops.",
+          "code": "WKRA-CEVJ\nBJCA-EAC6"
+        },
+        {
+          "name": "Banzai 450 Has 20 Nitros",
+          "code": "CVLA-GAH2"
+        },
+        {
+          "name": "Banzai 750 N Has 20 Nitros",
+          "code": "CVLT-GAEJ"
+        },
+        {
+          "name": "Bike doesn't take damage from hitting cars",
+          "code": "ATXT-EA6N"
+        },
+        {
+          "name": "Bike takes less damage",
+          "code": "KAXA-EV9E"
+        },
+        {
+          "name": "Bike takes no damage",
+          "code": "AAXA-FA9E"
+        },
+        {
+          "name": "Bikes are free",
+          "code": "A5TT-AA40"
+        },
+        {
+          "name": "Cops can't bust you",
+          "code": "AD1T-CA84"
+        },
+        {
+          "name": "Corsair 400 Has 20 Nitros",
+          "code": "CVLA-GAG2"
+        },
+        {
+          "name": "Corsair 600 N Has 20 Nitros",
+          "code": "CVLT-GADJ"
+        },
+        {
+          "name": "Diablo 1000 N Has 20 Nitros",
+          "code": "CVLT-GAFJ"
+        },
+        {
+          "name": "Diablo 750 Has 20 Nitros",
+          "code": "CVLT-GACJ"
+        },
+        {
+          "name": "Don't get charged for bike repairs",
+          "code": "RFJA-C6W6"
+        },
+        {
+          "name": "Enables ABRACADABRA controller cheat. See notes.",
+          "code": "CJ3A-AA20"
+        },
+        {
+          "name": "Freeze Cpu Racers",
+          "code": "1HRT-C6TL\nD9RT-CAAN\nADRT-CDJR\n9WTV-9HJA\n98TV-8AAC\n0LTV-8WAE\nAWTV-8R2G\nJCTV-8ETJ\nALTV-8A2L\nJGTV-9BTN\nJCTV-9GJR\nCLTV-8AAT\nR0TV-86TW"
+        },
+        {
+          "name": "Go Through Everything",
+          "code": "R13A-C6ZY"
+        },
+        {
+          "name": "Go through everything, except enemies",
+          "code": "AM4A-CA9A\nAM4T-CA40\nAM4T-CA62\nAM4T-CA7G\nAM5A-CA2J"
+        },
+        {
+          "name": "Infinite Cattleprod",
+          "code": "AWAT-EA2E\nACAT-EA2L"
+        },
+        {
+          "name": "Infinite Mace",
+          "code": "AWAA-EA7G\nACAA-EA7N"
+        },
+        {
+          "name": "Infinite nitro bursts",
+          "code": "BA4A-CA6C"
+        },
+        {
+          "name": "Infinite Oil Cans",
+          "code": "AWAT-EA5C\nACAT-EA5J"
+        },
+        {
+          "name": "Infinite Time",
+          "code": "AA0A-CA90"
+        },
+        {
+          "name": "Kamakazi 250 Has 20 Nitros",
+          "code": "CVLA-GAHJ"
+        },
+        {
+          "name": "Kamakazi 750 Has 20 Nitros",
+          "code": "CVLT-GAB2"
+        },
+        {
+          "name": "Kamakazi 750 N Has 20 Nitros",
+          "code": "CVLT-GAD2"
+        },
+        {
+          "name": "Knockdown Other Bikers With One Hit",
+          "code": "AKAA-EA8C"
+        },
+        {
+          "name": "Never get charged for police fines",
+          "code": "RFHT-C612"
+        },
+        {
+          "name": "Nitro bursts disabled",
+          "code": "AA4A-CA6C"
+        },
+        {
+          "name": "Pause the game to get the Crowbar",
+          "code": "AR8A-CAE0\nYL8A-CGE4"
+        },
+        {
+          "name": "Pause the game to get the Nunchucks",
+          "code": "A08A-CAE0\nYL8A-CGE4"
+        },
+        {
+          "name": "Perro 250 Has 20 Nitros",
+          "code": "CVLT-GABJ"
+        },
+        {
+          "name": "Player is invincible",
+          "code": "PVAA-EA2R"
+        },
+        {
+          "name": "Ratzo 500 Has 20 Nitros",
+          "code": "CVLT-GAAJ"
+        },
+        {
+          "name": "Slows down all the other riders so it's much easier to win 1st place.",
+          "code": "WKRA-CEVJ"
+        },
+        {
+          "name": "Slows The Game Down A Little Bit",
+          "code": "AJ0T-CA6L\nAN0T-CAET"
+        },
+        {
+          "name": "Slows The Game Way Down",
+          "code": "AJ0T-CA6L"
+        },
+        {
+          "name": "Start a new game on level 2",
+          "code": "AJ2A-AADL"
+        },
+        {
+          "name": "Start a new game on level 3",
+          "code": "AN2A-AADL"
+        },
+        {
+          "name": "Start a new game on level 4",
+          "code": "AT2A-AADL"
+        },
+        {
+          "name": "Start a new game on level 5",
+          "code": "AY2A-AADL"
+        },
+        {
+          "name": "Start a new game with the cattle prod",
+          "code": "A62A-AAC4"
+        },
+        {
+          "name": "Start a new game with the chain",
+          "code": "AJ2A-AAC4"
+        },
+        {
+          "name": "Start a new game with the club",
+          "code": "AE2A-AAC4"
+        },
+        {
+          "name": "Start a new game with the crowbar",
+          "code": "AN2A-AAC4"
+        },
+        {
+          "name": "Start a new game with the mace",
+          "code": "AT2A-AAC4"
+        },
+        {
+          "name": "Start a new game with the nunchucks",
+          "code": "AY2A-AAC4"
+        },
+        {
+          "name": "Start a new game with the oil cans",
+          "code": "A22A-AAC4"
+        },
+        {
+          "name": "Start a new game with the secret bike (Wild Thing 2000)",
+          "code": "B62A-AAAL"
+        },
+        {
+          "name": "Start with $10,000",
+          "code": "7A2A-AGAC"
+        },
+        {
+          "name": "Start with $2000",
+          "code": "3A2A-AAAC"
+        },
+        {
+          "name": "Start with $50,000",
+          "code": "VA2A-BGAC"
+        },
+        {
+          "name": "Start with $500",
+          "code": "GJ2A-AAAC"
+        },
+        {
+          "name": "Start with $5000",
+          "code": "8T2A-ACAC"
+        },
+        {
+          "name": "Start with no money",
+          "code": "AA2A-AAAC"
+        },
+        {
+          "name": "Stiletto 600 Has 20 Nitros",
+          "code": "CVLT-GAA2"
+        },
+        {
+          "name": "Stiletto 900 N Has 20 Nitros",
+          "code": "CVLT-GAE2"
+        },
+        {
+          "name": "The starting bike (Perro 125) will accelerate much faster from a standing start",
+          "code": "N3MA-GABJ"
+        },
+        {
+          "name": "The starting bike will accelerate much faster on top end (6th gear)",
+          "code": "LKMA-GABW"
+        },
+        {
+          "name": "The starting bike will have 8 nitro bursts (instead of none)",
+          "code": "BBLA-GAGJ"
+        },
+        {
+          "name": "The starting bike will have a top speed of 150 MPH (instead of only 121 MPH)",
+          "code": "XBMA-HYK8"
+        },
+        {
+          "name": "The starting bike will have a top speed of 200 MPH",
+          "code": "EBMA-G6V8"
+        },
+        {
+          "name": "The starting bike will steer much faster (can do tighter turns)",
+          "code": "LBLA-GAGA"
+        },
+        {
+          "name": "Tracks Are Perfectly Straight",
+          "code": "AD8T-AR2T"
+        },
+        {
+          "name": "Upgrades are free",
+          "code": "AXVA-AA6J"
+        },
+        {
+          "name": "Walk (run) MUCH faster",
+          "code": "4DTT-DTKW"
+        },
+        {
+          "name": "Walk faster",
+          "code": "4DTT-D8BW"
+        },
+        {
+          "name": "When you buy a performance upgrade for your bike, your performance will increase more than normal",
+          "code": "32XT-CT1N"
+        },
+        {
+          "name": "When you buy a performance upgrade for your bike, your performance will increase much more than normal",
+          "code": "ZTXT-DFHN"
+        },
+        {
+          "name": "When you buy a performance upgrade for your bike, your performance will increase much MUCH more than normal",
+          "code": "8JXT-CV9N"
+        },
+        {
+          "name": "Wild Thing 2000 Has 20 Nitros",
+          "code": "CVLT-GAF2"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Bike Doesn't Take Damage",
+          "code": "FF05D6:0000"
+        },
+        {
+          "name": "Freeze Timer",
+          "code": "FF09A1:0000"
+        },
+        {
+          "name": "Have Tons Upon Tons of Cash (For Upgrades Only)",
+          "code": "FF746E:00FF\nFF746E:00FF"
+        },
+        {
+          "name": "Have Tons Upon Tons of Cash (For Upgrades Only)",
+          "code": "FF746E:00FF\nFF746F:00FF"
+        },
+        {
+          "name": "Infinite Health",
+          "code": "FF005C:0064"
+        },
+        {
+          "name": "Infinite Nitros",
+          "code": "FF0502:0003"
+        },
+        {
+          "name": "Never Fall Off your Bike",
+          "code": "FF0A23:00FF"
+        },
+        {
+          "name": "No One Can Pass You",
+          "code": "FF0991:0001"
+        },
+        {
+          "name": "P1 Bike can reach Max Possible Speed",
+          "code": "FF09CB:0001"
+        },
+        {
+          "name": "P1 Infinite Bike Health",
+          "code": "FF05D7:0000"
+        },
+        {
+          "name": "P1 Infinite Mace",
+          "code": "FF03A7:000A"
+        },
+        {
+          "name": "P1 Infinite Money",
+          "code": "FF746E:270F"
+        },
+        {
+          "name": "P1 Infinite Nitros",
+          "code": "FF0503:0008"
+        },
+        {
+          "name": "P1 Infinite Oil Cans",
+          "code": "FF03A9:000A"
+        },
+        {
+          "name": "P1 Level Modifier",
+          "code": "FF7463:0001"
+        },
+        {
+          "name": "P2 Bike can reach Max Possible Speed",
+          "code": "FF0E4B:0001"
+        },
+        {
+          "name": "P2 Can't Wreck Bike",
+          "code": "FF0EA3:00FF"
+        },
+        {
+          "name": "P2 Have all Uprgrades",
+          "code": "FF0207:000F"
+        },
+        {
+          "name": "P2 Infinite Bike Health",
+          "code": "FF05DB:0000"
+        },
+        {
+          "name": "P2 Infinite Cattleprod",
+          "code": "FF03AD:000A"
+        },
+        {
+          "name": "P2 Infinite Mace",
+          "code": "FF03AB:000A"
+        },
+        {
+          "name": "P2 Infinite Money",
+          "code": "FF7470:270F"
+        },
+        {
+          "name": "P2 Infinite Nitros",
+          "code": "FF0513:0008"
+        },
+        {
+          "name": "P2 Level Modifier",
+          "code": "FF7465:0001"
+        }
+      ]
+    }
+  ]
+}

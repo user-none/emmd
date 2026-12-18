@@ -1,0 +1,248 @@
+{
+  "title": "David Robinson's Supreme Court",
+  "category": "Games",
+  "developer": "Acme Interactive",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 4
+        },
+        {
+          "category": "Sound",
+          "score": 3.5
+        },
+        {
+          "category": "Control",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 3
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 5
+        },
+        {
+          "score": 7
+        },
+        {
+          "score": 6
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 7.4102
+        }
+      ]
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 78
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 86
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 87
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1214-00",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1214"
+        },
+        {
+          "region": "eu",
+          "number": "1214"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1992-06"
+        },
+        {
+          "region": "eu",
+          "date": "1992-07"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "512b7599",
+          "md5": "c847158a1bf66bd5698b980651518247",
+          "sha1": "adcee1a54caa0db0aab0927b877d2be828964275",
+          "sha256": "dd2fda112717fd06ca74ee914d9cf792613575bf14555b072f25ded6d153c72a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "David Robinson's Supreme Court (USA, Europe)"
+            }
+          ]
+        }
+      ],
+      "box_text": [
+        {
+          "region": "us",
+          "language": "en",
+          "text": "Play big-time basketball with David Robinson, one of the top centers in the game today. Slam dunks, fast breaks, tenacious defense - all the thrills of real big-league basketball action!"
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "MK-1214-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja-Latn",
+          "title": "David Robinson Basketball"
+        },
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "デビッド・ロビンソン バスケットボール"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4071"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-07-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "56164b00",
+          "md5": "554ed898ebb4a6ecafbc22a3bd9c1160",
+          "sha1": "eeac902df31240c246afe2b97a5b25104dd9f0e5",
+          "sha256": "20c13ec1408c52f2dd7635c6a97802e63ac120d99183a448521a41e612759ca2",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "David Robinson Basketball (Japan) (En)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "MK-1214-00",
+      "id_use": "retail",
+      "regions": [
+        "jp"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-04-15",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "875bb1a0",
+          "md5": "33071ce7e02494c50cdfc5ab9b7548f9",
+          "sha1": "9ce90b134a75196c41995111036492f60733ba47",
+          "sha256": "99052cd5704f26c531a8cf85c0a7a7c79708705f28bf0ed2224d3df8cdfdb5d7",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "David Robinson Basketball (Japan) (En) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

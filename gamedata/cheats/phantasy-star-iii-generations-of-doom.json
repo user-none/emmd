@@ -1,0 +1,479 @@
+{
+  "master_codes": [
+    {
+      "ids": [
+        "1303-01"
+      ],
+      "code": "ETBA-AA88"
+    }
+  ],
+  "sets": [
+    {
+      "ids": [
+        "1303-01"
+      ],
+      "game_genie": [
+        {
+          "name": "1",
+          "code": "AMTA-CAG8"
+        },
+        {
+          "name": "1ST treasure chest contains specified amount plus 32,768 meseta",
+          "code": "AWAA-CA7A"
+        },
+        {
+          "name": "2",
+          "code": "AXTA-CAG8"
+        },
+        {
+          "name": "4",
+          "code": "BDTA-CAG8"
+        },
+        {
+          "name": "Adds Orakio's Sword to the items for sale in the Weapon Shop in Landen.",
+          "code": "CH1A-G0RG"
+        },
+        {
+          "name": "Adds the Nei Claw to the items for sale in the Weapon Shop in Landen.",
+          "code": "G11A-G0RG"
+        },
+        {
+          "name": "Adds the Nei Shot to the items for sale in the Weapon Shop in Landen.",
+          "code": "J91A-G0RG"
+        },
+        {
+          "name": "Adds the Planar Armor to the items for sale in the Armor Shop in Landen.",
+          "code": "CS1A-G28C"
+        },
+        {
+          "name": "Adds the Pulse Cannon to the items for sale in the Weapon Shop in Landen.",
+          "code": "JS1A-G0RG"
+        },
+        {
+          "name": "Adds the Royal Helmet to the items for sale in the Armor Shop in Landen.",
+          "code": "CS1A-G40C"
+        },
+        {
+          "name": "Adds the Royal Knife to the items for sale in the Weapon Shop in Landen.",
+          "code": "DM1A-G0RG"
+        },
+        {
+          "name": "Adds the Royal Shield to the items for sale in the Armor Shop in Landen.",
+          "code": "CS1A-HFGC"
+        },
+        {
+          "name": "But anything at armor, weapon, and equipment shops no matter how much meseta you have",
+          "code": "A4ZT-AA22"
+        },
+        {
+          "name": "Character In 1st Position Loses His Picture In The Status Screen",
+          "code": "GTFT-CA3T"
+        },
+        {
+          "name": "Character In 4th Position Disappears From The World Map (He Or She Is Still There!)",
+          "code": "9MTA-CCAN"
+        },
+        {
+          "name": "Character In 5th Position Loses His/Her Picture In The Status Screen",
+          "code": "GTFT-CALT"
+        },
+        {
+          "name": "Characters cannot be poisoned",
+          "code": "ATJT-CA50"
+        },
+        {
+          "name": "Cool",
+          "code": "CDTA-CAG8"
+        },
+        {
+          "name": "Foi technique works on all enemies (instead of just one).",
+          "code": "CCNA-GAZ2"
+        },
+        {
+          "name": "Fortunetelling is free",
+          "code": "BXDA-AA5L"
+        },
+        {
+          "name": "Get the Ceramic Knife (instead of the regular Knife) in the left chest in the Landen dungeon.",
+          "code": "NCAA-CCF4"
+        },
+        {
+          "name": "Get the Nei Sword (instead of the Knife) in the left chest in the Landen dungeon.",
+          "code": "ECAA-CCF4"
+        },
+        {
+          "name": "Get the Steel Sword (instead of the Knife) in the left chest in the Landen dungeon.",
+          "code": "YCAA-CAF4"
+        },
+        {
+          "name": "Gra And Maybe Zan Kill You Instantly",
+          "code": "GTJT-CA3T"
+        },
+        {
+          "name": "Items that you can afford are free",
+          "code": "ALZT-AA7W"
+        },
+        {
+          "name": "Laconian Sword",
+          "code": "6DTA-CAHC"
+        },
+        {
+          "name": "Makes any weapon attack all enemies on the screen",
+          "code": "EJDT-CA8A"
+        },
+        {
+          "name": "Makes Monomate much stronger (restores all HP to one character).",
+          "code": "98DT-GG58"
+        },
+        {
+          "name": "Makes the Nei Bow a one handed weapon",
+          "code": "ACFT-GTCT"
+        },
+        {
+          "name": "Makes the Nei Shot a one handed weapon",
+          "code": "CCFT-GTHT"
+        },
+        {
+          "name": "Makes the Nei Sword a one handed weapon",
+          "code": "ACEA-GTFA"
+        },
+        {
+          "name": "Max out all your stats after one battle.",
+          "code": "RH0T-A60J"
+        },
+        {
+          "name": "Monomate works on everyone in your party (instead of just one character).",
+          "code": "BLDT-GAD6"
+        },
+        {
+          "name": "Needlers #1",
+          "code": "ADTA-CYHJ"
+        },
+        {
+          "name": "Needlers #2",
+          "code": "ADTA-CYHL"
+        },
+        {
+          "name": "Nei",
+          "code": "EDTA-CCHC"
+        },
+        {
+          "name": "No enemies ever attack [Code must be turned off to complete game]",
+          "code": "A2NT-AA8R"
+        },
+        {
+          "name": "No HP lost in battle from ememy strikes",
+          "code": "GTBT-CA3T"
+        },
+        {
+          "name": "No HP lost in battle from enemy techniques",
+          "code": "GTCT-CA5C"
+        },
+        {
+          "name": "No TP [Technique points] lost for using Res technique",
+          "code": "BTHA-CA9J"
+        },
+        {
+          "name": "No TP lost for using Anti tech.",
+          "code": "GCJT-B62W"
+        },
+        {
+          "name": "No TP lost for using Gires tech.",
+          "code": "BTHA-CA6W"
+        },
+        {
+          "name": "No TP lost for using Rever tech.",
+          "code": "BTHA-CA38"
+        },
+        {
+          "name": "No TP lost when using Foi Technique",
+          "code": "BTGT-CA6E"
+        },
+        {
+          "name": "One strike kills all large back row enemies",
+          "code": "B3FA-AA80"
+        },
+        {
+          "name": "One strike kills small front row enemies",
+          "code": "CKBA-AA3G"
+        },
+        {
+          "name": "Open treasure chests as many times as you want (you can keep getting an item or money over and over).",
+          "code": "A4AA-CA2Y"
+        },
+        {
+          "name": "Orakio's",
+          "code": "CDTA-CCHC"
+        },
+        {
+          "name": "Plan Sword",
+          "code": "ADTA-CCHC"
+        },
+        {
+          "name": "Poison recovery at healer's is free",
+          "code": "BXAT-AA64"
+        },
+        {
+          "name": "Res technique works on everyone in your party (instead of just one character).",
+          "code": "AWNA-GB12"
+        },
+        {
+          "name": "Resurrection at the healer's is free",
+          "code": "BW9T-AA5E"
+        },
+        {
+          "name": "Rhys Gets 8 Tech Points With 250 Hit Points At The Beginning Of The Game",
+          "code": "9MTA-CBGN"
+        },
+        {
+          "name": "Royal Boots",
+          "code": "2DTA-CTHE"
+        },
+        {
+          "name": "Royal Shield",
+          "code": "EDTA-CWHG"
+        },
+        {
+          "name": "Royal Sword",
+          "code": "8DTA-CAHC"
+        },
+        {
+          "name": "Some HP Gone",
+          "code": "GTFT-CANT"
+        },
+        {
+          "name": "Some Tech Points Disappear",
+          "code": "GTFT-CAGT"
+        },
+        {
+          "name": "Start with 250 HP",
+          "code": "9MTA-CCGN"
+        },
+        {
+          "name": "Start With 255 HP And 8 TP",
+          "code": "99TA-C8GN"
+        },
+        {
+          "name": "Technique distribution is free",
+          "code": "A49A-AA28"
+        },
+        {
+          "name": "Using monomate, dimate, or trimate restores all lost HP",
+          "code": "REHT-C6VL"
+        },
+        {
+          "name": "Walk thru walls.",
+          "code": "RFZA-A6YY"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Damage",
+          "code": "FFC0B6:03E7"
+        },
+        {
+          "name": "Damage",
+          "code": "FFC136:03E7"
+        },
+        {
+          "name": "Damage",
+          "code": "FFC1B6:03E7"
+        },
+        {
+          "name": "Damage",
+          "code": "FFC2B6:03E7"
+        },
+        {
+          "name": "Defense",
+          "code": "FFC0B8:03E7"
+        },
+        {
+          "name": "Defense",
+          "code": "FFC138:03E7"
+        },
+        {
+          "name": "Defense",
+          "code": "FFC1B8:03E7"
+        },
+        {
+          "name": "Defense",
+          "code": "FFC2B8:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FFC0AE:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FFC0B2:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FFC12E:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FFC132:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FFC1AE:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FFC1B2:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FFC22E:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FFC232:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FFC2AE:03E7"
+        },
+        {
+          "name": "HP",
+          "code": "FFC2B2:03E7"
+        },
+        {
+          "name": "TP",
+          "code": "FFC0B0:03E7"
+        },
+        {
+          "name": "TP",
+          "code": "FFC0B4:03E7"
+        },
+        {
+          "name": "TP",
+          "code": "FFC130:03E7"
+        },
+        {
+          "name": "TP",
+          "code": "FFC134:03E7"
+        },
+        {
+          "name": "TP",
+          "code": "FFC134:03E7\nFFC130:03E7"
+        },
+        {
+          "name": "TP",
+          "code": "FFC1B0:03E7"
+        },
+        {
+          "name": "TP",
+          "code": "FFC1B4:03E7"
+        },
+        {
+          "name": "TP",
+          "code": "FFC230:03E7"
+        },
+        {
+          "name": "TP",
+          "code": "FFC234:03E7"
+        },
+        {
+          "name": "TP",
+          "code": "FFC2B0:03E7"
+        },
+        {
+          "name": "TP",
+          "code": "FFC2B4:03E7"
+        }
+      ]
+    },
+    {
+      "ids": [
+        "1303-01"
+      ],
+      "crc32": [
+        "c6b42b0f"
+      ],
+      "action_replay": [
+        {
+          "name": "HP",
+          "code": "FFDEE2:0000"
+        },
+        {
+          "name": "Level 50",
+          "code": "FFC0AD:0032"
+        },
+        {
+          "name": "Level 50",
+          "code": "FFC12D:0032"
+        },
+        {
+          "name": "Level 50",
+          "code": "FFC1AD:0032"
+        },
+        {
+          "name": "Level 50",
+          "code": "FFC2AD:0032"
+        },
+        {
+          "name": "Luck",
+          "code": "FFC0D2:00FF"
+        },
+        {
+          "name": "Luck",
+          "code": "FFC152:00FF"
+        },
+        {
+          "name": "Luck",
+          "code": "FFC1D2:00FF"
+        },
+        {
+          "name": "Luck",
+          "code": "FFC2D2:00FF"
+        },
+        {
+          "name": "Mucho & Infinite Meseta",
+          "code": "FFC041:00FF"
+        },
+        {
+          "name": "No Random Attacks",
+          "code": "FFC03F:0020"
+        },
+        {
+          "name": "Skill",
+          "code": "FFC0D3:00FF"
+        },
+        {
+          "name": "Skill",
+          "code": "FFC153:00FF"
+        },
+        {
+          "name": "Skill",
+          "code": "FFC1D3:00FF"
+        },
+        {
+          "name": "Skill",
+          "code": "FFC2D3:00FF"
+        },
+        {
+          "name": "Speed",
+          "code": "FFC0A4:00FF"
+        },
+        {
+          "name": "Speed",
+          "code": "FFC124:00FF"
+        },
+        {
+          "name": "Speed",
+          "code": "FFC1A4:00FF"
+        },
+        {
+          "name": "Speed",
+          "code": "FFC224:00FF"
+        },
+        {
+          "name": "Speed",
+          "code": "FFC2A4:00FF"
+        }
+      ]
+    }
+  ]
+}
