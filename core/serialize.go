@@ -40,13 +40,15 @@ const (
 	// rejects a file whose version is greater (written by a newer emmd).
 	// Raised when fields are added; older files lack the new fields,
 	// which read as zero values on load.
-	stateVersion = uint32(4)
+	stateVersion = uint32(5)
 
 	// stateMinVersion is the oldest version Deserialize accepts. Raised
 	// only when a format change drops compatibility with older files.
 	// Version 4 removed the VDP assertedIntLevel field and changed the
-	// YM2612 busy end from native samples to 68K cycles.
-	stateMinVersion = uint32(4)
+	// YM2612 busy end from native samples to 68K cycles. Version 5 holds
+	// the go-chip-m68k tagged state (its version 2), which rejects the
+	// fixed-layout M68K blob of earlier files.
+	stateMinVersion = uint32(5)
 
 	// stateLegacyMagic starts the fixed-offset format used before
 	// version 3, which is no longer supported.
@@ -124,8 +126,8 @@ func (w *fieldWriter) raw(name string, data []byte) {
 	w.b = append(w.b, data...)
 }
 
-// blob writes an external module's state. fill receives a slice of
-// exactly size bytes to write into.
+// blob writes an external module's fixed-size state. fill receives a
+// slice of exactly size bytes to write into.
 func (w *fieldWriter) blob(name string, size int, fill func([]byte) error) error {
 	w.hdr(name, size)
 	start := len(w.b)
@@ -236,6 +238,12 @@ func (r *fieldReader) fail(format string, args ...any) {
 	if r.err == nil {
 		r.err = fmt.Errorf("savestate: chunk %s: "+format, append([]any{r.chunk}, args...)...)
 	}
+}
+
+// blob returns an external module's state field without a size check:
+// the module checks its own blob. A missing field returns nil.
+func (r *fieldReader) blob(name string) []byte {
+	return r.take(name, -1)
 }
 
 // take returns a field's data, requiring exactly want bytes (want < 0
@@ -500,7 +508,8 @@ func parseStateFields(tag string, p []byte) ([]stateField, error) {
 func (e *Emulator) buildStateBody() ([]byte, error) {
 	a := chunkAssembler{b: e.stateBuf[:0]}
 	a.chunk(tagM68K, func(w *fieldWriter) error {
-		return w.blob("blob", m68k.SerializeSize, e.m68k.Serialize)
+		w.raw("blob", e.m68k.Serialize())
+		return nil
 	})
 	a.chunk(tagZ80, func(w *fieldWriter) error {
 		return w.blob("blob", z80.SerializeSize, e.z80.Serialize)
@@ -602,9 +611,9 @@ func (e *Emulator) Deserialize(data []byte) error {
 		tag string
 		dec func(*fieldReader) func()
 	}{
-		{tagM68K, func(r *fieldReader) func() { m68kBlob = r.take("blob", -1); return nil }},
-		{tagZ80, func(r *fieldReader) func() { z80Blob = r.take("blob", -1); return nil }},
-		{tagPSG, func(r *fieldReader) func() { psgBlob = r.take("blob", -1); return nil }},
+		{tagM68K, func(r *fieldReader) func() { m68kBlob = decodeM68K(r); return nil }},
+		{tagZ80, func(r *fieldReader) func() { z80Blob = r.blob("blob"); return nil }},
+		{tagPSG, func(r *fieldReader) func() { psgBlob = r.blob("blob"); return nil }},
 		{tagWRAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.ram[:]) }},
 		{tagZ80RAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.z80RAM[:]) }},
 		{tagSRAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.sram) }},
@@ -644,16 +653,25 @@ func (e *Emulator) Deserialize(data []byte) error {
 	return nil
 }
 
+// decodeM68K reads the M68K blob and has the chip check it, so a bad
+// blob is rejected before anything is applied.
+func decodeM68K(r *fieldReader) []byte {
+	blob := r.blob("blob")
+	if r.err == nil {
+		if err := m68k.ValidateState(blob); err != nil {
+			r.fail("%v", err)
+		}
+	}
+	return blob
+}
+
 // applyModuleBlobs restores the external modules. A module checks its
 // blob before changing its state, so a rejected blob leaves that module
 // unchanged; the modules restored before it are put back from a copy
 // taken first.
 func (e *Emulator) applyModuleBlobs(m68kBlob, z80Blob, psgBlob []byte) error {
-	var m68kPrev [m68k.SerializeSize]byte
+	m68kPrev := e.m68k.Serialize()
 	var z80Prev [z80.SerializeSize]byte
-	if err := e.m68k.Serialize(m68kPrev[:]); err != nil {
-		return err
-	}
 	if err := e.z80.Serialize(z80Prev[:]); err != nil {
 		return err
 	}
@@ -661,11 +679,11 @@ func (e *Emulator) applyModuleBlobs(m68kBlob, z80Blob, psgBlob []byte) error {
 		return fmt.Errorf("savestate: chunk %s: %w", tagM68K, err)
 	}
 	if err := e.z80.Deserialize(z80Blob); err != nil {
-		_ = e.m68k.Deserialize(m68kPrev[:])
+		_ = e.m68k.Deserialize(m68kPrev)
 		return fmt.Errorf("savestate: chunk %s: %w", tagZ80, err)
 	}
 	if err := e.psg.Deserialize(psgBlob); err != nil {
-		_ = e.m68k.Deserialize(m68kPrev[:])
+		_ = e.m68k.Deserialize(m68kPrev)
 		_ = e.z80.Deserialize(z80Prev[:])
 		return fmt.Errorf("savestate: chunk %s: %w", tagPSG, err)
 	}
