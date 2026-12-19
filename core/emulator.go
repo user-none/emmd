@@ -64,6 +64,10 @@ type Emulator struct {
 	z80LineCycles  int
 	z80Active      bool
 
+	// z80Deficit is the T-states of a Z80 instruction that ran past the
+	// end of its scanline's budget, charged against the next budget.
+	z80Deficit int
+
 	// vIntDelayCycles is the 68K cycles from the line 224 H-int point to
 	// the V-int (14.7 us, vdp_reference.md section 16).
 	vIntDelayCycles int
@@ -179,6 +183,7 @@ func (e *Emulator) RunFrame() {
 		// Handle Z80 reset transition (reset deasserted = Z80 can start)
 		if e.bus.z80PendingReset {
 			e.z80.Reset()
+			e.z80Deficit = 0
 			e.bus.z80PendingReset = false
 		}
 
@@ -198,7 +203,7 @@ func (e *Emulator) RunFrame() {
 					prevIFF1 = e.z80.Registers().IFF1
 				}
 
-				consumed := e.z80.StepCycles(budget)
+				consumed := e.stepZ80(budget)
 				if consumed == 0 {
 					break // Z80 halted
 				}
@@ -354,3 +359,21 @@ func (e *Emulator) SetOption(key string, value string) {
 
 // SetBIOS is a no-op; the Mega Drive does not use an external BIOS.
 func (e *Emulator) SetBIOS(key string, data []byte) error { return nil }
+
+// stepZ80 runs the Z80 for up to budget T-states and returns the T-states
+// used. An instruction that runs past budget uses the rest of it; the
+// excess is kept in z80Deficit and paid from the next budget before
+// another instruction runs.
+func (e *Emulator) stepZ80(budget int) int {
+	if e.z80Deficit > 0 {
+		n := min(e.z80Deficit, budget)
+		e.z80Deficit -= n
+		return n
+	}
+	cost := e.z80.Step()
+	if cost > budget {
+		e.z80Deficit = cost - budget
+		return budget
+	}
+	return cost
+}

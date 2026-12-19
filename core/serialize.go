@@ -40,15 +40,18 @@ const (
 	// rejects a file whose version is greater (written by a newer emmd).
 	// Raised when fields are added; older files lack the new fields,
 	// which read as zero values on load.
-	stateVersion = uint32(5)
+	stateVersion = uint32(6)
 
 	// stateMinVersion is the oldest version Deserialize accepts. Raised
 	// only when a format change drops compatibility with older files.
 	// Version 4 removed the VDP assertedIntLevel field and changed the
 	// YM2612 busy end from native samples to 68K cycles. Version 5 holds
 	// the go-chip-m68k tagged state (its version 2), which rejects the
-	// fixed-layout M68K blob of earlier files.
-	stateMinVersion = uint32(5)
+	// fixed-layout M68K blob of earlier files. Version 6 holds the
+	// go-chip-z80 tagged state (its version 2), which rejects the
+	// fixed-layout Z80 blob of earlier files, and the Z80 cycle deficit,
+	// now kept by emmd, in the EMU chunk.
+	stateMinVersion = uint32(6)
 
 	// stateLegacyMagic starts the fixed-offset format used before
 	// version 3, which is no longer supported.
@@ -512,7 +515,8 @@ func (e *Emulator) buildStateBody() ([]byte, error) {
 		return nil
 	})
 	a.chunk(tagZ80, func(w *fieldWriter) error {
-		return w.blob("blob", z80.SerializeSize, e.z80.Serialize)
+		w.raw("blob", e.z80.Serialize())
+		return nil
 	})
 	a.chunk(tagPSG, func(w *fieldWriter) error {
 		return w.blob("blob", sn76489.SerializeSize, e.psg.Serialize)
@@ -612,7 +616,7 @@ func (e *Emulator) Deserialize(data []byte) error {
 		dec func(*fieldReader) func()
 	}{
 		{tagM68K, func(r *fieldReader) func() { m68kBlob = decodeM68K(r); return nil }},
-		{tagZ80, func(r *fieldReader) func() { z80Blob = r.blob("blob"); return nil }},
+		{tagZ80, func(r *fieldReader) func() { z80Blob = decodeZ80(r); return nil }},
 		{tagPSG, func(r *fieldReader) func() { psgBlob = r.blob("blob"); return nil }},
 		{tagWRAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.ram[:]) }},
 		{tagZ80RAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.z80RAM[:]) }},
@@ -665,16 +669,25 @@ func decodeM68K(r *fieldReader) []byte {
 	return blob
 }
 
+// decodeZ80 reads the Z80 blob and has the chip check it, so a bad blob
+// is rejected before anything is applied.
+func decodeZ80(r *fieldReader) []byte {
+	blob := r.blob("blob")
+	if r.err == nil {
+		if err := z80.ValidateState(blob); err != nil {
+			r.fail("%v", err)
+		}
+	}
+	return blob
+}
+
 // applyModuleBlobs restores the external modules. A module checks its
 // blob before changing its state, so a rejected blob leaves that module
 // unchanged; the modules restored before it are put back from a copy
 // taken first.
 func (e *Emulator) applyModuleBlobs(m68kBlob, z80Blob, psgBlob []byte) error {
 	m68kPrev := e.m68k.Serialize()
-	var z80Prev [z80.SerializeSize]byte
-	if err := e.z80.Serialize(z80Prev[:]); err != nil {
-		return err
-	}
+	z80Prev := e.z80.Serialize()
 	if err := e.m68k.Deserialize(m68kBlob); err != nil {
 		return fmt.Errorf("savestate: chunk %s: %w", tagM68K, err)
 	}
@@ -684,7 +697,7 @@ func (e *Emulator) applyModuleBlobs(m68kBlob, z80Blob, psgBlob []byte) error {
 	}
 	if err := e.psg.Deserialize(psgBlob); err != nil {
 		_ = e.m68k.Deserialize(m68kPrev)
-		_ = e.z80.Deserialize(z80Prev[:])
+		_ = e.z80.Deserialize(z80Prev)
 		return fmt.Errorf("savestate: chunk %s: %w", tagPSG, err)
 	}
 	return nil
@@ -730,6 +743,7 @@ func (e *Emulator) buildEmuState(w *fieldWriter) {
 	w.f64("filterPrevR", e.filterPrevR)
 	w.i64("m68kAccum", int64(e.m68kDisp.accum))
 	w.i64("z80Accum", int64(e.z80Disp.accum))
+	w.i64("z80Deficit", int64(e.z80Deficit))
 }
 
 func (e *Emulator) decodeEmuState(r *fieldReader) func() {
@@ -738,11 +752,13 @@ func (e *Emulator) decodeEmuState(r *fieldReader) func() {
 	prevR := r.f64("filterPrevR")
 	m68kAccum := r.i64range("m68kAccum", 0, int64(e.m68kDisp.divisor)-1)
 	z80Accum := r.i64range("z80Accum", 0, int64(e.z80Disp.divisor)-1)
+	z80Deficit := r.i64range("z80Deficit", 0, math.MaxInt32)
 	return func() {
 		e.z80IntPending = intPending
 		e.filterPrevL = prevL
 		e.filterPrevR = prevR
 		e.m68kDisp.accum = m68kAccum
 		e.z80Disp.accum = z80Accum
+		e.z80Deficit = int(z80Deficit)
 	}
 }
