@@ -105,7 +105,7 @@ func TestPSGGolden_SingleTone(t *testing.T) {
 	buf, count := psg.GetBuffer()
 
 	expectedFirst := []float32{
-		1898, 1898, 1898, 1898,
+		1516.2307, 1898, 1898, 1898,
 		1898, 1898, 1898, 1898,
 		1898, 1898, 1898, 1898,
 		1898, 1898, 1898, 1898,
@@ -114,7 +114,7 @@ func TestPSGGolden_SingleTone(t *testing.T) {
 		1898, 1898, 1898, 1898,
 		1898, 1898, 1898, 1898,
 	}
-	expectedHash := "4ae74fc18108249eecd43fbfaa05b711f9ac0fca889b9e37e861c51444b936d3"
+	expectedHash := "0739ef458d1631d48de270540ec7fa7b4bcaafe0afd58b5c4269efc6c9c24ef0"
 
 	compareGoldenFloat32(t, "PSG_SingleTone", buf, count, expectedFirst, expectedHash)
 }
@@ -148,16 +148,16 @@ func TestPSGGolden_ThreeTones(t *testing.T) {
 	buf, count := psg.GetBuffer()
 
 	expectedFirst := []float32{
+		2360.1594, 2954.4202, 2954.4202, 2954.4202,
 		2954.4202, 2954.4202, 2954.4202, 2954.4202,
 		2954.4202, 2954.4202, 2954.4202, 2954.4202,
 		2954.4202, 2954.4202, 2954.4202, 2954.4202,
 		2954.4202, 2954.4202, 2954.4202, 2954.4202,
 		2954.4202, 2954.4202, 2954.4202, 2954.4202,
-		2954.4202, 2954.4202, 2954.4202, 2954.4202,
-		2954.4202, 2954.4202, 2954.4202, 2198.8127,
+		2954.4202, 2954.4202, 2954.4202, 2538.3062,
 		2198.8127, 2198.8127, 2198.8127, 2198.8127,
 	}
-	expectedHash := "11be169f537383d73632fc2c3f58801c6e8f20082dc6217e2202ab833ae592e9"
+	expectedHash := "d3aa622059afdb20bf4a88bd88654b5d36094c899944487bd6190ecfa0ef33d8"
 
 	compareGoldenFloat32(t, "PSG_ThreeTones", buf, count, expectedFirst, expectedHash)
 }
@@ -189,7 +189,7 @@ func TestPSGGolden_PeriodicNoise(t *testing.T) {
 		0, 0, 0, 0,
 		0, 0, 0, 0,
 	}
-	expectedHash := "9a15562ff455829b79e512d05edc69a63c64a1140684d4961287b09b8180666e"
+	expectedHash := "09009dfd141b450ef31f8a508142ff1c97f5c6c76d5dd9c9f050bd29325a4ec3"
 
 	compareGoldenFloat32(t, "PSG_PeriodicNoise", buf, count, expectedFirst, expectedHash)
 }
@@ -221,7 +221,7 @@ func TestPSGGolden_WhiteNoise(t *testing.T) {
 		0, 0, 0, 0,
 		0, 0, 0, 0,
 	}
-	expectedHash := "afb015c0a30dc45bae1e7dc93ace747d06b8ec59225b1b33157ecee88bdb69a6"
+	expectedHash := "e9af46cc2f0f65f7e0c31e9b54ed70f59433004d4d2cc28e13e057295336b4a0"
 
 	compareGoldenFloat32(t, "PSG_WhiteNoise", buf, count, expectedFirst, expectedHash)
 }

@@ -522,8 +522,8 @@ func TestDeserialize_FailureLeavesStateUnchanged(t *testing.T) {
 		t.Error("a rejected field changed the emulator state")
 	}
 
-	// A module blob rejected after the M68K and Z80 blobs were applied:
-	// those are rolled back.
+	// A bad PSG blob is rejected while decoding, before anything is
+	// applied.
 	badPSG := modifyState(t, state, func(c []stateChunk) []stateChunk {
 		for i := range c {
 			if c[i].tag == tagPSG {

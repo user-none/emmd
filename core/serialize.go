@@ -129,15 +129,6 @@ func (w *fieldWriter) raw(name string, data []byte) {
 	w.b = append(w.b, data...)
 }
 
-// blob writes an external module's fixed-size state. fill receives a
-// slice of exactly size bytes to write into.
-func (w *fieldWriter) blob(name string, size int, fill func([]byte) error) error {
-	w.hdr(name, size)
-	start := len(w.b)
-	w.b = append(w.b, make([]byte, size)...)
-	return fill(w.b[start:])
-}
-
 func (w *fieldWriter) u8(name string, v uint8) {
 	w.hdr(name, 1)
 	w.b = append(w.b, v)
@@ -519,7 +510,8 @@ func (e *Emulator) buildStateBody() ([]byte, error) {
 		return nil
 	})
 	a.chunk(tagPSG, func(w *fieldWriter) error {
-		return w.blob("blob", sn76489.SerializeSize, e.psg.Serialize)
+		w.raw("blob", e.psg.Serialize())
+		return nil
 	})
 	a.chunk(tagWRAM, func(w *fieldWriter) error { w.raw("data", e.bus.ram[:]); return nil })
 	a.chunk(tagZ80RAM, func(w *fieldWriter) error { w.raw("data", e.bus.z80RAM[:]); return nil })
@@ -617,7 +609,7 @@ func (e *Emulator) Deserialize(data []byte) error {
 	}{
 		{tagM68K, func(r *fieldReader) func() { m68kBlob = decodeM68K(r); return nil }},
 		{tagZ80, func(r *fieldReader) func() { z80Blob = decodeZ80(r); return nil }},
-		{tagPSG, func(r *fieldReader) func() { psgBlob = r.blob("blob"); return nil }},
+		{tagPSG, func(r *fieldReader) func() { psgBlob = e.decodePSG(r); return nil }},
 		{tagWRAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.ram[:]) }},
 		{tagZ80RAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.z80RAM[:]) }},
 		{tagSRAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.sram) }},
@@ -675,6 +667,19 @@ func decodeZ80(r *fieldReader) []byte {
 	blob := r.blob("blob")
 	if r.err == nil {
 		if err := z80.ValidateState(blob); err != nil {
+			r.fail("%v", err)
+		}
+	}
+	return blob
+}
+
+// decodePSG reads the PSG blob and has the chip check it, so a bad blob
+// is rejected before anything is applied. The check is a method because
+// the PSG state is tied to the chip's config, clock and sample rate.
+func (e *Emulator) decodePSG(r *fieldReader) []byte {
+	blob := r.blob("blob")
+	if r.err == nil {
+		if err := e.psg.ValidateState(blob); err != nil {
 			r.fail("%v", err)
 		}
 	}
