@@ -7,6 +7,9 @@
 # build dirs
 build
 
+# Game data archives, built by make for release builds
+gamedata/*.zip
+
 # Binaries for programs and plugins
 *.exe
 *.exe~

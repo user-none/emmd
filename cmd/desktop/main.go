@@ -45,6 +45,15 @@ func splitKeys(list string) []string {
 func main() {
 	factory := &adapter.Factory{}
 
+	metadata, err := gamedata.Metadata()
+	if err != nil {
+		log.Fatalf("game metadata: %v", err)
+	}
+	cheats, err := gamedata.Cheats()
+	if err != nil {
+		log.Fatalf("game cheats: %v", err)
+	}
+
 	emu := desktop.Emulator{
 		Name:                       emmd.Name,
 		Version:                    emmd.Version,
@@ -64,8 +73,8 @@ func main() {
 			URL:  "https://artwork.emmd.dev/",
 			Keys: artworkKeys,
 		},
-		Metadata: gamedata.MetadataSource{},
-		Cheats:   gamedata.CheatsSource{},
+		Metadata: metadata,
+		Cheats:   cheats,
 	}
 
 	if err := desktop.Run(factory, emu); err != nil {

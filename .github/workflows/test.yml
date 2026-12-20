@@ -37,3 +37,6 @@ jobs:
 
       - name: Test
         run: go test -timeout 60m ./...
+
+      - name: Test compressed embeds
+        run: make test-compressed-embeds
