@@ -851,6 +851,9 @@ bits 4-0 are 0.
 Common type byte values: $F8 = non-volatile, odd byte access (most common for
 battery-backed SRAM).
 
+Serial EEPROM cartridges, their protocol and wiring are covered in
+`eeprom_reference.md`.
+
 #### 7.3.9 Region Codes ($1F0-$1FF)
 
 16 bytes; first 3 bytes contain active codes, remainder space-padded.

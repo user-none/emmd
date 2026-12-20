@@ -44,13 +44,6 @@ const (
 
 	// stateMinVersion is the oldest version Deserialize accepts. Raised
 	// only when a format change drops compatibility with older files.
-	// Version 4 removed the VDP assertedIntLevel field and changed the
-	// YM2612 busy end from native samples to 68K cycles. Version 5 holds
-	// the go-chip-m68k tagged state (its version 2), which rejects the
-	// fixed-layout M68K blob of earlier files. Version 6 holds the
-	// go-chip-z80 tagged state (its version 2), which rejects the
-	// fixed-layout Z80 blob of earlier files, and the Z80 cycle deficit,
-	// now kept by emmd, in the EMU chunk.
 	stateMinVersion = uint32(3)
 
 	// stateLegacyMagic starts the fixed-offset format used before
