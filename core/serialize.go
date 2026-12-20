@@ -57,9 +57,9 @@ const (
 	// for a crafted file.
 	stateMaxFields = 256
 
-	// stateSRAMAllowance is the SRAM size included in SerializeSize.
-	// Most carts have 8-32 KB; larger SRAM makes the state larger than
-	// the estimate.
+	// stateSRAMAllowance is the save memory size included in
+	// SerializeSize. Most SRAM carts have 8-32 KB and serial EEPROMs at
+	// most 8 KB; larger SRAM makes the state larger than the estimate.
 	stateSRAMAllowance = 64 * 1024
 )
 
@@ -72,6 +72,7 @@ const (
 	tagWRAM   = "WRAM"
 	tagZ80RAM = "Z80_RAM"
 	tagSRAM   = "SRAM"
+	tagEEPROM = "EEPROM"
 	tagBus    = "BUS"
 	tagVDP    = "VDP"
 	tagYM2612 = "YM2612"
@@ -509,6 +510,7 @@ func (e *Emulator) buildStateBody() ([]byte, error) {
 	a.chunk(tagWRAM, func(w *fieldWriter) error { w.raw("data", e.bus.ram[:]); return nil })
 	a.chunk(tagZ80RAM, func(w *fieldWriter) error { w.raw("data", e.bus.z80RAM[:]); return nil })
 	a.chunk(tagSRAM, func(w *fieldWriter) error { w.raw("data", e.bus.sram); return nil })
+	a.chunk(tagEEPROM, func(w *fieldWriter) error { e.buildEEPROMState(w); return nil })
 	a.chunk(tagBus, func(w *fieldWriter) error { e.buildBusState(w); return nil })
 	a.chunk(tagVDP, func(w *fieldWriter) error { e.vdp.buildState(w); return nil })
 	a.chunk(tagYM2612, func(w *fieldWriter) error { e.ym2612.buildState(w); return nil })
@@ -606,6 +608,7 @@ func (e *Emulator) Deserialize(data []byte) error {
 		{tagWRAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.ram[:]) }},
 		{tagZ80RAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.z80RAM[:]) }},
 		{tagSRAM, func(r *fieldReader) func() { return decodeMem(r, e.bus.sram) }},
+		{tagEEPROM, e.decodeEEPROMState},
 		{tagBus, e.decodeBusState},
 		{tagVDP, e.vdp.decodeState},
 		{tagYM2612, e.ym2612.decodeState},
@@ -706,6 +709,24 @@ func (e *Emulator) applyModuleBlobs(m68kBlob, z80Blob, psgBlob []byte) error {
 func decodeMem(r *fieldReader, dst []byte) func() {
 	src := r.take("data", len(dst))
 	return func() { copyOrZero(dst, src) }
+}
+
+// buildEEPROMState writes the serial EEPROM state. The chunk is always
+// present and empty when the cartridge has no EEPROM, as the SRAM chunk
+// is when it has no SRAM.
+func (e *Emulator) buildEEPROMState(w *fieldWriter) {
+	if e.bus.eeprom != nil {
+		e.bus.eeprom.buildState(w)
+	}
+}
+
+// decodeEEPROMState reads the serial EEPROM state. Without an EEPROM the
+// chunk must be empty: any field is reported as unknown.
+func (e *Emulator) decodeEEPROMState(r *fieldReader) func() {
+	if e.bus.eeprom == nil {
+		return nil
+	}
+	return e.bus.eeprom.decodeState(r)
 }
 
 // buildBusState writes the bus and Z80 bank state. The SRAM control

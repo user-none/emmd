@@ -436,17 +436,19 @@ func (e *Emulator) GetTiming() coreif.Timing {
 	}
 }
 
-// HasSRAM returns true if the loaded ROM declares battery-backed SRAM.
+// HasSRAM returns true if the cartridge has save memory: battery-backed
+// SRAM declared in its header, or a serial EEPROM.
 func (e *Emulator) HasSRAM() bool {
 	return e.bus.HasSRAM()
 }
 
-// GetSRAM returns a copy of the current SRAM contents.
+// GetSRAM returns a copy of the current save memory contents (SRAM or
+// EEPROM).
 func (e *Emulator) GetSRAM() []byte {
 	return e.bus.GetSRAM()
 }
 
-// SetSRAM loads SRAM contents from a save file.
+// SetSRAM loads save memory contents (SRAM or EEPROM) from a save file.
 func (e *Emulator) SetSRAM(data []byte) {
 	e.bus.SetSRAM(data)
 }

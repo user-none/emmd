@@ -4,6 +4,8 @@
 package core
 
 import (
+	"hash/crc32"
+
 	"github.com/user-none/go-chip-m68k"
 	"github.com/user-none/go-chip-sn76489"
 )
@@ -47,6 +49,10 @@ type GenesisBus struct {
 	sramEnabled  bool   // SRAM mapped into address space (vs ROM)
 	sramWritable bool   // SRAM is mapped and not write-protected
 
+	// eeprom is the cartridge's serial EEPROM, nil when the game has none.
+	// A game with an EEPROM has no SRAM.
+	eeprom *eeprom
+
 	z80BusRequested bool
 	z80Reset        bool   // true when the Z80 is out of reset (running)
 	grantTime       uint64 // time in system cycles from which a bus request is granted
@@ -84,9 +90,21 @@ func NewGenesisBus(rom []byte, vdp *VDP, io *IO, psg *sn76489.SN76489, ym2612 *Y
 		psg:    psg,
 		ym2612: ym2612,
 	}
-	bus.parseSRAMHeader()
+	cfg, ok := eepromGames[crc32.ChecksumIEEE(rom)]
+	bus.initSaveMemory(cfg, ok)
 	bus.updateSRAMMapping()
 	return bus
+}
+
+// initSaveMemory sets up the cartridge's save memory: the serial EEPROM
+// when the game is in the EEPROM table (hasEEPROM), whatever its header
+// declares, otherwise the SRAM its header declares.
+func (b *GenesisBus) initSaveMemory(cfg eepromConfig, hasEEPROM bool) {
+	if hasEEPROM {
+		b.eeprom = newEEPROM(cfg)
+		return
+	}
+	b.parseSRAMHeader()
 }
 
 // SetCPU sets the CPU reference for instruction-aware bus behavior.
@@ -185,6 +203,11 @@ func (b *GenesisBus) Read8(addr uint32) uint8 {
 	addr &= 0xFFFFFF
 	switch {
 	case addr < 0x400000:
+		if b.eeprom != nil {
+			if v, ok := b.eeprom.readByte(addr); ok {
+				return v
+			}
+		}
 		if b.sramEnabled && b.sram != nil && addr >= b.sramStart && addr <= b.sramEnd {
 			return b.sramReadByte(addr)
 		}
@@ -246,6 +269,9 @@ func (b *GenesisBus) Read16(addr uint32) uint16 {
 	addr &= 0xFFFFFF
 	switch {
 	case addr < 0x400000:
+		if b.eeprom != nil && b.eeprom.claims(addr, 2) {
+			return uint16(b.Read8(addr))<<8 | uint16(b.Read8(addr+1))
+		}
 		if b.sramEnabled && b.sram != nil && addr >= b.sramStart && addr <= b.sramEnd {
 			return uint16(b.sramReadByte(addr))<<8 | uint16(b.sramReadByte(addr+1))
 		}
@@ -293,6 +319,9 @@ func (b *GenesisBus) Read32(addr uint32) uint32 {
 	addr &= 0xFFFFFF
 	switch {
 	case addr < 0x400000:
+		if b.eeprom != nil && b.eeprom.claims(addr, 4) {
+			return uint32(b.Read16(addr))<<16 | uint32(b.Read16(addr+2))
+		}
 		if b.sramEnabled && b.sram != nil && addr >= b.sramStart && addr <= b.sramEnd {
 			return uint32(b.sramReadByte(addr))<<24 | uint32(b.sramReadByte(addr+1))<<16 |
 				uint32(b.sramReadByte(addr+2))<<8 | uint32(b.sramReadByte(addr+3))
@@ -360,6 +389,9 @@ func (b *GenesisBus) write8(addr uint32, val uint8) {
 	addr &= 0xFFFFFF
 	switch {
 	case addr < 0x400000:
+		if b.eeprom != nil && b.eeprom.writeLanes(addr, uint32(val), 1) {
+			return
+		}
 		if b.sramWritable && b.sram != nil && addr >= b.sramStart && addr <= b.sramEnd {
 			offset := addr - b.sramStart
 			if offset < uint32(len(b.sram)) {
@@ -403,6 +435,9 @@ func (b *GenesisBus) Write16(addr uint32, val uint16) {
 	addr &= 0xFFFFFF
 	switch {
 	case addr < 0x400000:
+		if b.eeprom != nil && b.eeprom.writeLanes(addr, uint32(val), 2) {
+			return
+		}
 		if b.sramWritable && b.sram != nil && addr >= b.sramStart && addr <= b.sramEnd {
 			offset := addr - b.sramStart
 			sramLen := uint32(len(b.sram))
@@ -450,6 +485,9 @@ func (b *GenesisBus) Write32(addr uint32, val uint32) {
 	addr &= 0xFFFFFF
 	switch {
 	case addr < 0x400000:
+		if b.eeprom != nil && b.eeprom.writeLanes(addr, val, 4) {
+			return
+		}
 		if b.sramWritable && b.sram != nil && addr >= b.sramStart && addr <= b.sramEnd {
 			offset := addr - b.sramStart
 			sramLen := uint32(len(b.sram))
@@ -582,27 +620,36 @@ func (b *GenesisBus) readROM32(addr uint32) uint32 {
 	return 0
 }
 
-// HasSRAM returns true if the ROM declares battery-backed SRAM.
-func (b *GenesisBus) HasSRAM() bool {
-	return b.sram != nil
+// saveMemory returns the cartridge's save memory: the EEPROM contents for
+// an EEPROM game, otherwise the SRAM (nil when there is none).
+func (b *GenesisBus) saveMemory() []byte {
+	if b.eeprom != nil {
+		return b.eeprom.mem
+	}
+	return b.sram
 }
 
-// GetSRAM returns a copy of the SRAM contents.
+// HasSRAM returns true if the cartridge has save memory: SRAM declared in
+// the header, or a serial EEPROM.
+func (b *GenesisBus) HasSRAM() bool {
+	return b.saveMemory() != nil
+}
+
+// GetSRAM returns a copy of the save memory contents.
 func (b *GenesisBus) GetSRAM() []byte {
-	if b.sram == nil {
+	mem := b.saveMemory()
+	if mem == nil {
 		return nil
 	}
-	out := make([]byte, len(b.sram))
-	copy(out, b.sram)
+	out := make([]byte, len(mem))
+	copy(out, mem)
 	return out
 }
 
-// SetSRAM loads SRAM contents (e.g. from a save file).
+// SetSRAM loads save memory contents (e.g. from a save file). Data longer
+// than the save memory is cut off; shorter data fills its start.
 func (b *GenesisBus) SetSRAM(data []byte) {
-	if b.sram == nil {
-		return
-	}
-	copy(b.sram, data)
+	copy(b.saveMemory(), data)
 }
 
 // readZ808 reads a byte from Z80 address space.
