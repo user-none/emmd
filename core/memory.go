@@ -54,10 +54,13 @@ func (e *Emulator) flatByte(off uint32) *byte {
 }
 
 // romByte returns the byte backing a cartridge ROM bus address, or nil
-// when the address is past the end of the loaded ROM. Without a mapper a
-// ROM bus address is the offset in the ROM image.
+// when the address is past the end of the loaded ROM or outside the
+// cartridge area. The reset mapping is used: ROM writes happen before
+// Start, when every area shows its own bank, so a bus address is the
+// offset in the ROM image, and ROM past the cartridge area cannot be
+// reached.
 func (e *Emulator) romByte(addr uint32) *byte {
-	if addr < uint32(len(e.bus.rom)) {
+	if addr < cartROMAreaSize && addr < uint32(len(e.bus.rom)) {
 		return &e.bus.rom[addr]
 	}
 	return nil

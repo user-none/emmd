@@ -67,7 +67,7 @@ The 68000 has a 24-bit address bus, providing a 16 MB address space. The upper
 
 | Address Range | Size | Description |
 |---------------|------|-------------|
-| $000000-$3FFFFF | 4 MB | Cartridge ROM (directly mapped, read-only) |
+| $000000-$3FFFFF | 4 MB | Cartridge ROM (read-only; directly mapped, or through the bank registers, section 2.2) |
 | $400000-$7FFFFF | 4 MB | Unused (reads return open-bus values; writes ignored) |
 | $800000-$9FFFFF | 2 MB | Reserved (32X maps here; accessing without 32X may lock system) |
 | $A00000-$A0FFFF | 64 KB | Z80 address space window (only accessible when 68K holds Z80 bus) |
@@ -112,23 +112,40 @@ lists $C0000A-$C0000E and the upper byte of $C00010 as prohibited.
 
 ### 2.2 Bank-Switching / SRAM Registers ($A130F0-$A130FF)
 
-Used by cartridges larger than 4 MB (e.g., Super Street Fighter II uses the
-SSF2 mapper) and cartridges with battery-backed SRAM.
+Used by cartridges larger than 4 MB (e.g., Super Street Fighter II) and
+cartridges with battery-backed SRAM (Genesis Technical Bulletin #20,
+"Regarding MEGA DRIVE Bank Switching").
 
-| Address | Function |
-|---------|----------|
-| $A130F1 | SRAM control (bit 0: SRAM enable; bit 1: write enable) |
-| $A130F3 | Bank 1: selects 512 KB ROM page for $080000-$0FFFFF |
-| $A130F5 | Bank 2: selects 512 KB ROM page for $100000-$17FFFF |
-| $A130F7 | Bank 3: selects 512 KB ROM page for $180000-$1FFFFF |
-| $A130F9 | Bank 4: selects 512 KB ROM page for $200000-$27FFFF |
-| $A130FB | Bank 5: selects 512 KB ROM page for $280000-$2FFFFF |
-| $A130FD | Bank 6: selects 512 KB ROM page for $300000-$37FFFF |
-| $A130FF | Bank 7: selects 512 KB ROM page for $380000-$3FFFFF |
+ROM is divided into 4 Mbit (512 KB) banks, bank 0 to bank 63 (256 Mbit
+maximum). The cartridge area $000000-$3FFFFF is divided into eight 512 KB
+areas. Area 0 holds the vectors and is fixed to bank 0; any bank can be
+assigned to areas 1-7. The registers are at the odd addresses:
 
-Bank 0 ($000000-$07FFFF) is fixed and cannot be remapped. Each bank register
-uses 6 bits, allowing selection of up to 64 pages (64 x 512 KB = 32 MB maximum
-ROM). Default state: bank N maps to page N (identity mapping).
+| Register | Address | Function |
+|----------|---------|----------|
+| REG 0 | $A130F1 | D1: write protect (0 write, 1 protect); D0: ROM (0) or RAM (1) at $200000-$3FFFFF; D7-D2: 0 |
+| REG 1 | $A130F3 | Bank for area 1, $080000-$0FFFFF |
+| REG 2 | $A130F5 | Bank for area 2, $100000-$17FFFF |
+| REG 3 | $A130F7 | Bank for area 3, $180000-$1FFFFF |
+| REG 4 | $A130F9 | Bank for area 4, $200000-$27FFFF |
+| REG 5 | $A130FB | Bank for area 5, $280000-$2FFFFF |
+| REG 6 | $A130FD | Bank for area 6, $300000-$37FFFF |
+| REG 7 | $A130FF | Bank for area 7, $380000-$3FFFFF |
+
+REG 1-7 hold the bank number in D5-D0 (BN5-BN0); D7-D6 are 0. Areas 4-7
+are ROM or RAM as selected by REG 0 D0 (section 8.1). At reset the write
+protect is off and "the cartridge area becomes 32 Mbit ROM space": areas 0-7
+show banks 0-7.
+
+The bank registers are on the cartridge, not in the console, and the header
+does not show whether a cartridge has them. Super Street Fighter II gives
+$3FFFFF as its ROM end in the header although the ROM is 5 MB. The game
+writes the registers with byte writes only and keeps its own copy of them in
+work RAM.
+
+Not documented: what a read of a bank register returns, what a word write
+to the range does (a word write to $A130F2 also drives $A130F3), and what a
+bank number past the end of the ROM reads.
 
 ---
 

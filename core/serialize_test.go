@@ -522,6 +522,7 @@ func TestDeserialize_InvalidValues(t *testing.T) {
 		{tagIO, "p1.thState", []byte{8}},
 		{tagBus, "z80Bank", []byte{0x02, 0x00}},
 		{tagBus, "sramCtrl", []byte{4}},
+		{tagBus, "bank7", []byte{0x40}},
 		{tagEmu, "lineAccum", i64(-5)},
 		{tagEmu, "bankWaitAccum", i64(10)},
 		{tagEmu, "systemCycles", i64(1<<62 + 1)},

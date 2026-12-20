@@ -13,20 +13,22 @@ import (
 const (
 	mainRAMSize = 0x10000  // 64KB main 68K RAM
 	z80RAMSize  = 0x2000   // 8KB Z80 RAM
-	maxROMSize  = 0x400000 // 4MB max ROM
+	maxROMSize  = 0x800000 // 8MB max ROM, the most the desktop ROM loader accepts
 )
 
 // GenesisBus implements m68k.Bus with the full Genesis memory map.
 //
 // Address map (M68K view, 24-bit):
 //
-//	0x000000-0x3FFFFF  ROM (up to 4MB, read-only)
+//	0x000000-0x3FFFFF  ROM (read-only; up to 8MB through the bank
+//	                   registers on a cartridge that has them)
 //	0x200000-0x3FFFFF  SRAM (when enabled via $A130F1, overlays ROM)
 //	0xA00000-0xA0FFFF  Z80 address space (0xA00000-0xA01FFF = 8KB Z80 RAM)
 //	0xA10000-0xA1001F  I/O registers
 //	0xA11100-0xA11101  Z80 bus request
 //	0xA11200-0xA11201  Z80 reset
 //	0xA130F1           SRAM control register
+//	0xA130F3-0xA130FF  Bank registers for areas 1-7 (odd addresses)
 //	0xC00000-0xC00003  VDP data port
 //	0xC00004-0xC00007  VDP control port
 //	0xC00008-0xC0000F  VDP HV counter, PSG, debug
@@ -52,6 +54,13 @@ type GenesisBus struct {
 	// eeprom is the cartridge's serial EEPROM, nil when the game has none.
 	// A game with an EEPROM has no SRAM.
 	eeprom *eeprom
+
+	// Bank switching (mapper.go). hasMapper is set for a cartridge with
+	// the bank registers; bankReg holds each area's register as written
+	// (area 0 always 0) and bankBase the image offset of its bank.
+	hasMapper bool
+	bankReg   [bankAreas]uint8
+	bankBase  [bankAreas]uint32
 
 	z80BusRequested bool
 	z80Reset        bool   // true when the Z80 is out of reset (running)
@@ -90,8 +99,10 @@ func NewGenesisBus(rom []byte, vdp *VDP, io *IO, psg *sn76489.SN76489, ym2612 *Y
 		psg:    psg,
 		ym2612: ym2612,
 	}
-	cfg, ok := eepromGames[crc32.ChecksumIEEE(rom)]
+	crc := crc32.ChecksumIEEE(rom)
+	cfg, ok := eepromGames[crc]
 	bus.initSaveMemory(cfg, ok)
+	bus.initMapper(mapperGames[crc])
 	bus.updateSRAMMapping()
 	return bus
 }
@@ -424,6 +435,8 @@ func (b *GenesisBus) write8(addr uint32, val uint8) {
 	case addr >= 0xA130F0 && addr <= 0xA130FF:
 		if addr == 0xA130F1 {
 			b.setSRAMControl(val)
+		} else if addr >= bankRegFirst {
+			b.writeBankRegister(addr, val)
 		}
 	case addr >= 0xE00000:
 		b.ram[addr&0xFFFF] = val
@@ -593,31 +606,28 @@ func (b *GenesisBus) updateSRAMMapping() {
 	b.sramWritable = b.sramEnabled && b.sramReg&0x02 == 0
 }
 
-// readROM8 reads a byte from ROM.
+// readROM8 reads a byte from the cartridge ROM, or 0 outside it.
 func (b *GenesisBus) readROM8(addr uint32) uint8 {
-	if addr < uint32(len(b.rom)) {
-		return b.rom[addr]
+	if off, ok := b.romOffset(addr, 1); ok {
+		return b.rom[off]
 	}
 	return 0
 }
 
-// readROM16 reads a big-endian word from ROM.
+// readROM16 reads a big-endian word from the cartridge ROM, or 0 outside
+// it.
 func (b *GenesisBus) readROM16(addr uint32) uint16 {
-	romLen := uint32(len(b.rom))
-	if addr+1 < romLen {
-		return uint16(b.rom[addr])<<8 | uint16(b.rom[addr+1])
+	if off, ok := b.romOffset(addr, 2); ok {
+		return uint16(b.rom[off])<<8 | uint16(b.rom[off+1])
 	}
 	return 0
 }
 
-// readROM32 reads a big-endian long from ROM.
+// readROM32 reads a big-endian long from the cartridge ROM as two word
+// reads, as the 68000 does, so a long read at the last word of an area
+// takes its second word from the next area's bank.
 func (b *GenesisBus) readROM32(addr uint32) uint32 {
-	romLen := uint32(len(b.rom))
-	if addr+3 < romLen {
-		return uint32(b.rom[addr])<<24 | uint32(b.rom[addr+1])<<16 |
-			uint32(b.rom[addr+2])<<8 | uint32(b.rom[addr+3])
-	}
-	return 0
+	return uint32(b.readROM16(addr))<<16 | uint32(b.readROM16(addr+2))
 }
 
 // saveMemory returns the cartridge's save memory: the EEPROM contents for

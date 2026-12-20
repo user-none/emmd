@@ -36,6 +36,7 @@ characteristics most associated with the Genesis sound.
 - Stereo audio output at 48 kHz, 16-bit PCM with Model 1 VA3 low-pass filter
 - 3-button and 6-button controller support for 2 players
 - Battery-backed SRAM save/load
+- Cartridge bank switching for Super Street Fighter II
 - Save state serialization and deserialization
 - NTSC and PAL region support with automatic detection from ROM header
 - Desktop application with library, settings, and shader effects
@@ -213,8 +214,9 @@ on the motherboard:
 
 | Address Range     | Size  | Description                      |
 |----------|----|-----------------|
-| $000000-$3FFFFF   | 4 MB  | Cartridge ROM                    |
+| $000000-$3FFFFF   | 4 MB  | Cartridge ROM (up to 8 MB through the bank registers on Super Street Fighter II) |
 | $200001-$20FFFF   | 32 KB | Battery-backed SRAM (if present) |
+| $A130F1-$A130FF   |       | SRAM control and bank registers  |
 | $A00000-$A01FFF   | 8 KB  | Z80 address space                |
 | $A04000-$A04003   |       | YM2612 ports                     |
 | $A10000-$A1001F   |       | I/O ports and version register   |
@@ -279,6 +281,8 @@ core/                  Core emulator (platform-independent)
   vdp_window.go          Window layer rendering
   vdp_dma.go             DMA transfer implementation
   mem.go                 68000 bus: ROM, RAM, SRAM, I/O, VDP port mapping
+  mapper.go              Cartridge bank switching ($A130F3-$A130FF)
+  mapper_games.go        ROM CRC-32s of the cartridges with bank switching
   z80mem.go              Z80 memory: RAM, YM2612 ports, bank switching
   io.go                  Controller ports, version register, I/O control
   region.go              NTSC/PAL timing constants and ROM region detection

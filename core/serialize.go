@@ -729,16 +729,24 @@ func (e *Emulator) decodeEEPROMState(r *fieldReader) func() {
 	return e.bus.eeprom.decodeState(r)
 }
 
-// buildBusState writes the bus and Z80 bank state. The SRAM control
-// register is stored as the value the game wrote, not the flags derived
-// from it.
+// buildBusState writes the bus and Z80 bank state and the cartridge bank
+// registers. The SRAM control register is stored as the value the game
+// wrote, not the flags derived from it. The bank registers are stored for
+// every game; reads use them only on a cartridge with the bank registers.
 func (e *Emulator) buildBusState(w *fieldWriter) {
 	w.u8("sramCtrl", e.bus.sramControl())
 	w.flag("z80BusRequested", e.bus.z80BusRequested)
 	w.flag("z80Reset", e.bus.z80Reset)
 	w.u64("grantTime", e.bus.grantTime)
 	w.u16("z80Bank", e.z80Mem.bankRegister)
+	for area := 1; area < bankAreas; area++ {
+		w.u8(bankFieldNames[area], e.bus.bankReg[area])
+	}
 }
+
+// bankFieldNames are the save state field names of the bank registers of
+// areas 1-7 (area 0 is fixed and not stored).
+var bankFieldNames = [bankAreas]string{"", "bank1", "bank2", "bank3", "bank4", "bank5", "bank6", "bank7"}
 
 func (e *Emulator) decodeBusState(r *fieldReader) func() {
 	sramCtrl := r.u8max("sramCtrl", 0x03)
@@ -746,12 +754,19 @@ func (e *Emulator) decodeBusState(r *fieldReader) func() {
 	reset := r.flag("z80Reset")
 	grantTime := r.u64("grantTime")
 	bank := r.u16max("z80Bank", 0x1FF)
+	var banks [bankAreas]uint8
+	for area := 1; area < bankAreas; area++ {
+		banks[area] = r.u8max(bankFieldNames[area], bankNumberMask)
+	}
 	return func() {
 		e.bus.setSRAMControl(sramCtrl)
 		e.bus.z80BusRequested = busReq
 		e.bus.z80Reset = reset
 		e.bus.grantTime = grantTime
 		e.z80Mem.bankRegister = bank
+		for area := 1; area < bankAreas; area++ {
+			e.bus.setBank(area, banks[area])
+		}
 	}
 }
 
