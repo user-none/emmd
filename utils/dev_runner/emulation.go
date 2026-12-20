@@ -196,6 +196,7 @@ func (g *game) emulationLoop() {
 // emulationLoop.
 func (g *game) serviceRequests() {
 	g.serviceTraceRequest()
+	g.serviceDumpRequest()
 }
 
 type emuControl struct {

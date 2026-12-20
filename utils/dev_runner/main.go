@@ -52,6 +52,7 @@ func main() {
 	memProfile := flag.String("memprofile", "", "Write an allocation profile to file on exit (go tool pprof -sample_index=alloc_space).")
 	savePath := flag.String("save", "", "Path to SRAM save file. If a directory, uses <product number>.srm inside it (the ROM header serial). Loaded on start (if it exists) and written on close. Ignored for ROMs without SRAM.")
 	loadState := flag.String("load-state", "", "Path to a save state file to load at startup. Requires the same cartridge (by serial) the state was captured with.")
+	dumpDir := flag.String("dump-dir", ".", "Directory to write key 8 state dumps into (created if missing).")
 	sixButton := flag.Bool("six-button", false, "Enable 6-button controllers.")
 	p1Pad := flag.String("p1-pad", "0", "Gamepad index for player 1, or \"none\". Keyboard is always player 1.")
 	p2Pad := flag.String("p2-pad", "1", "Gamepad index for player 2, or \"none\".")
@@ -181,6 +182,7 @@ func main() {
 		keyMap:      buildKeyMap(),
 		padMap:      buildPadMap(),
 		padAssign:   padAssign,
+		dumpDir:     *dumpDir,
 	}
 
 	g.startWatchdog()

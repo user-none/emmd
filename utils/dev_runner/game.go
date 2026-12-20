@@ -59,6 +59,13 @@ type game struct {
 	traceReq    atomic.Bool
 	traceActive bool
 	traceFile   *os.File
+
+	// dumpReq is set from Update (ebiten goroutine) on key 8 and
+	// consumed in emulationLoop between frames, writing the save state
+	// and its exploded fields to a timestamped subdirectory of dumpDir
+	// (see dump.go).
+	dumpReq atomic.Bool
+	dumpDir string
 }
 
 func (g *game) Update() error {
@@ -84,6 +91,10 @@ func (g *game) Update() error {
 
 	if inpututil.IsKeyJustPressed(ebiten.KeyDigit6) {
 		g.traceReq.Store(true)
+	}
+
+	if inpututil.IsKeyJustPressed(ebiten.KeyDigit8) {
+		g.dumpReq.Store(true)
 	}
 
 	return nil
