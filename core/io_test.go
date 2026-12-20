@@ -13,7 +13,7 @@ import (
 func TestIO_ReadRegister_VersionUSA(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 
 	val := io.ReadRegister(0, 0xA10001)
@@ -25,7 +25,7 @@ func TestIO_ReadRegister_VersionUSA(t *testing.T) {
 func TestIO_ReadRegister_VersionEurope(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3546893, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7600489, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleEurope)
 
 	val := io.ReadRegister(0, 0xA10001)
@@ -37,7 +37,7 @@ func TestIO_ReadRegister_VersionEurope(t *testing.T) {
 func TestIO_ReadRegister_VersionJapan(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleJapan)
 
 	val := io.ReadRegister(0, 0xA10001)
@@ -49,7 +49,7 @@ func TestIO_ReadRegister_VersionJapan(t *testing.T) {
 func TestIO_ReadRegister_ControllerData(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 
 	val := io.ReadRegister(0, 0xA10003)
@@ -66,7 +66,7 @@ func TestIO_ReadRegister_ControllerData(t *testing.T) {
 func TestIO_ReadRegister_Unknown(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 
 	val := io.ReadRegister(0, 0xA10007)
@@ -78,7 +78,7 @@ func TestIO_ReadRegister_Unknown(t *testing.T) {
 func TestIO_WriteRegister_DataStored(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 
 	// Writing to data register should store the value
@@ -94,7 +94,7 @@ func TestIO_WriteRegister_DataStored(t *testing.T) {
 func TestIO_Port1_TH1_NoButtons(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 
 	io.WriteRegister(0, 0xA10009, 0x40) // ctrl: TH is output
@@ -109,7 +109,7 @@ func TestIO_Port1_TH1_NoButtons(t *testing.T) {
 func TestIO_Port1_TH0_NoButtons(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 
 	io.WriteRegister(0, 0xA10009, 0x40) // ctrl: TH is output
@@ -127,7 +127,7 @@ func TestIO_Port1_TH0_NoButtons(t *testing.T) {
 func TestIO_Port1_TH1_UpPressed(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 
 	io.WriteRegister(0, 0xA10009, 0x40) // ctrl: TH is output
@@ -143,7 +143,7 @@ func TestIO_Port1_TH1_UpPressed(t *testing.T) {
 func TestIO_Port1_TH0_StartAPressed(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 
 	io.WriteRegister(0, 0xA10009, 0x40) // ctrl: TH is output
@@ -161,7 +161,7 @@ func TestIO_Port1_TH0_StartAPressed(t *testing.T) {
 func TestIO_Port1_AllButtons(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 
 	io.WriteRegister(0, 0xA10009, 0x40) // ctrl: TH is output
@@ -187,7 +187,7 @@ func TestIO_Port1_AllButtons(t *testing.T) {
 func TestIO_CtrlRegister_ReadWrite(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 
 	// Port 1 ctrl
@@ -208,7 +208,7 @@ func TestIO_CtrlRegister_ReadWrite(t *testing.T) {
 func TestIO_Port2_NoController(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 	io.InputP2.Connected = false
 
@@ -239,7 +239,7 @@ func TestIO_Port2_NoController(t *testing.T) {
 func TestIO_Port1_DefaultState(t *testing.T) {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 
 	// Default state: ctrl=0 (all input), data=0
@@ -257,7 +257,7 @@ func TestIO_Port1_DefaultState(t *testing.T) {
 func newTestIO() *IO {
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	return NewIO(vdp, psg, ym, ConsoleUSA)
 }
 

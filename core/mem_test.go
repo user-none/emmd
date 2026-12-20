@@ -30,7 +30,7 @@ func makeTestBus() *GenesisBus {
 
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 	bus := NewGenesisBus(rom, vdp, io, psg, ym)
 	cpu := m68k.New(bus)
@@ -354,7 +354,7 @@ func makeTestBusWithSRAMSize(romSize int) *GenesisBus {
 
 	vdp := NewVDP(false)
 	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612(7670454, 48000)
+	ym := NewYM2612()
 	io := NewIO(vdp, psg, ym, ConsoleUSA)
 	bus := NewGenesisBus(rom, vdp, io, psg, ym)
 	cpu := m68k.New(bus)

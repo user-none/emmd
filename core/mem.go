@@ -48,11 +48,27 @@ type GenesisBus struct {
 	sramWritable bool   // SRAM is mapped and not write-protected
 
 	z80BusRequested bool
-	z80Reset        bool
-	z80PendingReset bool // Set when Z80 reset transitions from asserted to deasserted
+	z80Reset        bool   // true when the Z80 is out of reset (running)
+	grantTime       uint64 // time in system cycles from which a bus request is granted
 
 	// CPU reference for instruction-aware bus behavior (e.g., TAS write suppression)
 	cpu *m68k.CPU
+
+	// clock returns the time in system cycles of the current access. When nil the
+	// 68K's cycle count is used.
+	clock func() uint64
+
+	// z80Ctl applies writes to the bus request and reset registers in
+	// time order with the Z80. When nil the registers are set directly.
+	z80Ctl z80Controller
+}
+
+// z80Controller is implemented by the emulator loop. It brings the Z80 up
+// to the time of a 68K write to $A11100 or $A11200 before the write takes
+// effect.
+type z80Controller interface {
+	setBusRequest(req bool)
+	setZ80Run(run bool)
 }
 
 // NewGenesisBus creates a new GenesisBus with the given ROM, VDP, IO, PSG, and YM2612.
@@ -79,6 +95,43 @@ func (b *GenesisBus) SetCPU(cpu *m68k.CPU) {
 	b.cpu = cpu
 }
 
+// now returns the time in system cycles of the current access.
+func (b *GenesisBus) now() uint64 {
+	if b.clock != nil {
+		return b.clock()
+	}
+	if b.cpu != nil {
+		return b.cpu.Cycles() * systemCyclesPerM68KCycle
+	}
+	return 0
+}
+
+// busGranted reports whether a bus request has been granted at the time
+// of the current access: the request is set and the Z80 has given up the
+// bus.
+func (b *GenesisBus) busGranted() bool {
+	return b.z80BusRequested && b.now() >= b.grantTime
+}
+
+// writeBusRequest applies a write to the bus request register ($A11100).
+func (b *GenesisBus) writeBusRequest(req bool) {
+	if b.z80Ctl != nil {
+		b.z80Ctl.setBusRequest(req)
+		return
+	}
+	b.z80BusRequested = req
+}
+
+// writeZ80Reset applies a write to the reset register ($A11200); run is
+// true when the Z80 is released from reset.
+func (b *GenesisBus) writeZ80Reset(run bool) {
+	if b.z80Ctl != nil {
+		b.z80Ctl.setZ80Run(run)
+		return
+	}
+	b.z80Reset = run
+}
+
 // isTASWriteBack returns true if the current 68K instruction is TAS with a
 // memory operand. On Genesis hardware, the TAS read-modify-write bus cycle
 // does not complete the write-back phase because the VDP bus arbiter does
@@ -87,7 +140,7 @@ func (b *GenesisBus) isTASWriteBack() bool {
 	if b.cpu == nil {
 		return false
 	}
-	ir := b.cpu.Registers().IR
+	ir := b.cpu.IR()
 	// TAS opcode: 0100 1010 11MM MRRR (0x4AC0-0x4AFF)
 	// Mode 000 = data register (write goes to register, not bus)
 	return ir&0xFFC0 == 0x4AC0 && ir&0x0038 != 0
@@ -139,13 +192,14 @@ func (b *GenesisBus) Read8(addr uint32) uint8 {
 	case addr >= 0xA00000 && addr <= 0xA0FFFF:
 		return b.readZ808(addr)
 	case addr >= 0xA10000 && addr <= 0xA1001F:
-		return b.io.ReadRegister(b.cpu.Cycles(), addr)
+		return b.io.ReadRegister(b.now(), addr)
 	case addr >= 0xA11100 && addr <= 0xA11101:
-		open := uint8(b.openBus() >> 8)
+		word := b.openBus()
+		open := uint8(word >> 8)
 		if addr&1 != 0 {
-			open = uint8(b.openBus())
+			open = uint8(word)
 		}
-		if b.z80BusRequested {
+		if b.busGranted() {
 			return open &^ 0x01
 		}
 		return open | 0x01
@@ -161,13 +215,13 @@ func (b *GenesisBus) Read8(addr uint32) uint8 {
 			}
 			return uint8(val)
 		case port <= 0x07:
-			val := b.vdp.ReadControl(b.cpu.Cycles())
+			val := b.vdp.ReadControl(b.now())
 			if addr&1 == 0 {
 				return uint8(val >> 8)
 			}
 			return uint8(val)
 		case port <= 0x0F:
-			val := b.vdp.ReadHVCounterAtCycle(b.cpu.Cycles())
+			val := b.vdp.ReadHVCounterAtCycle(b.now())
 			if addr&1 == 0 {
 				return uint8(val >> 8)
 			}
@@ -199,11 +253,11 @@ func (b *GenesisBus) Read16(addr uint32) uint16 {
 	case addr >= 0xA00000 && addr <= 0xA0FFFF:
 		return b.readZ8016(addr)
 	case addr >= 0xA10000 && addr <= 0xA1001F:
-		cycle := b.cpu.Cycles()
+		cycle := b.now()
 		return uint16(b.io.ReadRegister(cycle, addr))<<8 | uint16(b.io.ReadRegister(cycle, addr+1))
 	case addr >= 0xA11100 && addr <= 0xA11101:
 		open := b.openBus()
-		if b.z80BusRequested {
+		if b.busGranted() {
 			return open &^ 0x0100
 		}
 		return open | 0x0100
@@ -215,9 +269,9 @@ func (b *GenesisBus) Read16(addr uint32) uint16 {
 		case port <= 0x03:
 			return b.vdp.ReadData()
 		case port <= 0x07:
-			return b.vdp.ReadControl(b.cpu.Cycles())
+			return b.vdp.ReadControl(b.now())
 		case port <= 0x0F:
-			return b.vdp.ReadHVCounterAtCycle(b.cpu.Cycles())
+			return b.vdp.ReadHVCounterAtCycle(b.now())
 		default:
 			return 0
 		}
@@ -247,11 +301,11 @@ func (b *GenesisBus) Read32(addr uint32) uint32 {
 	case addr >= 0xA00000 && addr <= 0xA0FFFF:
 		return b.readZ8032(addr)
 	case addr >= 0xA10000 && addr <= 0xA1001F:
-		cycle := b.cpu.Cycles()
+		cycle := b.now()
 		return uint32(b.io.ReadRegister(cycle, addr))<<24 | uint32(b.io.ReadRegister(cycle, addr+1))<<16 |
 			uint32(b.io.ReadRegister(cycle, addr+2))<<8 | uint32(b.io.ReadRegister(cycle, addr+3))
 	case addr >= 0xA11100 && addr <= 0xA11101:
-		if b.z80BusRequested {
+		if b.busGranted() {
 			return 0x00000000
 		}
 		return 0x01000000
@@ -265,12 +319,12 @@ func (b *GenesisBus) Read32(addr uint32) uint32 {
 			lo := uint32(b.vdp.ReadData())
 			return hi<<16 | lo
 		case port <= 0x07:
-			cycle := b.cpu.Cycles()
+			cycle := b.now()
 			hi := uint32(b.vdp.ReadControl(cycle))
 			lo := uint32(b.vdp.ReadControl(cycle))
 			return hi<<16 | lo
 		case port <= 0x0F:
-			hv := uint32(b.vdp.ReadHVCounterAtCycle(b.cpu.Cycles()))
+			hv := uint32(b.vdp.ReadHVCounterAtCycle(b.now()))
 			return hv<<16 | hv
 		default:
 			return 0
@@ -296,7 +350,13 @@ func (b *GenesisBus) Write8(addr uint32, val uint8) {
 	if b.isTASWriteBack() {
 		return
 	}
+	b.write8(addr, val)
+}
 
+// write8 writes a byte to the 68K address space. The Z80 bank window uses
+// it directly: the TAS write-back check applies only to the 68K's own
+// writes.
+func (b *GenesisBus) write8(addr uint32, val uint8) {
 	addr &= 0xFFFFFF
 	switch {
 	case addr < 0x400000:
@@ -309,25 +369,18 @@ func (b *GenesisBus) Write8(addr uint32, val uint8) {
 	case addr >= 0xA00000 && addr <= 0xA0FFFF:
 		b.writeZ808(addr, val)
 	case addr >= 0xA10000 && addr <= 0xA1001F:
-		b.io.WriteRegister(b.cpu.Cycles(), addr, val)
+		b.io.WriteRegister(b.now(), addr, val)
 	case addr >= 0xA11100 && addr <= 0xA11101:
 		if addr == 0xA11100 {
-			b.z80BusRequested = val&0x01 != 0
+			b.writeBusRequest(val&0x01 != 0)
 		}
 	case addr >= 0xA11200 && addr <= 0xA11201:
-		var newReset bool
 		if addr == 0xA11200 {
-			newReset = val&0x01 != 0
-		} else {
-			newReset = b.z80Reset
+			b.writeZ80Reset(val&0x01 != 0)
 		}
-		if !b.z80Reset && newReset {
-			b.z80PendingReset = true
-		}
-		b.z80Reset = newReset
 	case addr >= 0xC00000 && addr <= 0xDFFFFF:
 		port := addr & 0x1F
-		cycle := b.cpu.Cycles()
+		cycle := b.now()
 		switch {
 		case port <= 0x03:
 			b.vdp.WriteData(cycle, uint16(val)<<8|uint16(val))
@@ -363,20 +416,16 @@ func (b *GenesisBus) Write16(addr uint32, val uint16) {
 	case addr >= 0xA00000 && addr <= 0xA0FFFF:
 		b.writeZ8016(addr, val)
 	case addr >= 0xA10000 && addr <= 0xA1001F:
-		cycle := b.cpu.Cycles()
+		cycle := b.now()
 		b.io.WriteRegister(cycle, addr, byte(val>>8))
 		b.io.WriteRegister(cycle, addr+1, byte(val))
 	case addr >= 0xA11100 && addr <= 0xA11101:
-		b.z80BusRequested = val&0x0100 != 0
+		b.writeBusRequest(val&0x0100 != 0)
 	case addr >= 0xA11200 && addr <= 0xA11201:
-		newReset := val&0x0100 != 0
-		if !b.z80Reset && newReset {
-			b.z80PendingReset = true
-		}
-		b.z80Reset = newReset
+		b.writeZ80Reset(val&0x0100 != 0)
 	case addr >= 0xC00000 && addr <= 0xDFFFFF:
 		port := addr & 0x1F
-		cycle := b.cpu.Cycles()
+		cycle := b.now()
 		switch {
 		case port <= 0x03:
 			b.vdp.WriteData(cycle, val)
@@ -413,22 +462,18 @@ func (b *GenesisBus) Write32(addr uint32, val uint32) {
 	case addr >= 0xA00000 && addr <= 0xA0FFFF:
 		b.writeZ8032(addr, val)
 	case addr >= 0xA10000 && addr <= 0xA1001F:
-		cycle := b.cpu.Cycles()
+		cycle := b.now()
 		b.io.WriteRegister(cycle, addr, byte(val>>24))
 		b.io.WriteRegister(cycle, addr+1, byte(val>>16))
 		b.io.WriteRegister(cycle, addr+2, byte(val>>8))
 		b.io.WriteRegister(cycle, addr+3, byte(val))
 	case addr >= 0xA11100 && addr <= 0xA11101:
-		b.z80BusRequested = val&0x0100 != 0
+		b.writeBusRequest(val&0x0100 != 0)
 	case addr >= 0xA11200 && addr <= 0xA11201:
-		newReset := val&0x0100 != 0
-		if !b.z80Reset && newReset {
-			b.z80PendingReset = true
-		}
-		b.z80Reset = newReset
+		b.writeZ80Reset(val&0x0100 != 0)
 	case addr >= 0xC00000 && addr <= 0xDFFFFF:
 		port := addr & 0x1F
-		cycle := b.cpu.Cycles()
+		cycle := b.now()
 		switch {
 		case port <= 0x03:
 			b.vdp.WriteData(cycle, uint16(val>>16))
@@ -466,7 +511,7 @@ func (b *GenesisBus) openBus() uint16 {
 	if b.cpu == nil {
 		return 0
 	}
-	pc := b.cpu.Registers().PC & 0xFFFFFE
+	pc := b.cpu.PC() & 0xFFFFFE
 	if pc >= 0xE00000 {
 		idx := pc & 0xFFFF
 		return uint16(b.ram[idx])<<8 | uint16(b.ram[(idx+1)&0xFFFF])

@@ -10,17 +10,14 @@ const (
 	MaxScreenHeight = 480
 )
 
-// Scanline timing in master clocks (vdp_reference.md sections 1 and 16).
+// Scanline timing in system cycles (vdp_reference.md sections 1 and 16).
 // A scanline is taken to start at H counter $00, the first displayed
 // pixel; Sega's sources do not give the line start, so this and the pixel
-// clocks behind displayEndMCLK need hardware validation.
+// clocks behind displayEndSystemCycles need hardware validation.
 const (
-	// displayEndMCLK is the end of the display area, where H-int occurs:
-	// 256 pixels of 10 master clocks in H32, 320 pixels of 8 in H40.
-	displayEndMCLK = 2560
-
-	// mclkPerM68KCycle is the master clocks per 68K cycle.
-	mclkPerM68KCycle = 7
+	// displayEndSystemCycles is the end of the display area, where H-int occurs:
+	// 256 pixels of 10 system cycles in H32, 320 pixels of 8 in H40.
+	displayEndSystemCycles = 2560
 )
 
 // BusReader provides word-level read access to the 68K bus for DMA transfers.
@@ -59,19 +56,18 @@ type VDP struct {
 	readBuffer   uint16 // Pre-fetch buffer for data reads
 
 	// Status
-	vIntPending     bool   // V-int request latch, cleared when the 68K acknowledges it
-	hIntPending     bool   // H-int request latch, cleared when the 68K acknowledges it
-	vipStatus       bool   // Status bit 7: set at VBlank start, cleared by a status read
-	spriteOverflow  bool   // Bit 6: too many sprites on a scanline
-	spriteCollision bool   // Bit 5: two sprite pixels overlap
-	vBlank          bool   // Bit 3: in VBlank
-	hBlank          bool   // Bit 2: in HBlank
-	dmaEndCycle     uint64 // Cycle at which current DMA completes (0 = idle)
-	dmaStallCycles  int    // 68K cycles the CPU is stalled by 68K->VDP DMA (0 = none)
+	vIntPending          bool   // V-int request latch, cleared when the 68K acknowledges it
+	hIntPending          bool   // H-int request latch, cleared when the 68K acknowledges it
+	vipStatus            bool   // Status bit 7: set at VBlank start, cleared by a status read
+	spriteOverflow       bool   // Bit 6: too many sprites on a scanline
+	spriteCollision      bool   // Bit 5: two sprite pixels overlap
+	vBlank               bool   // Bit 3: in VBlank
+	dmaEndCycle          uint64 // time in system cycles at which the current DMA completes (0 = idle)
+	dma68KEnd            uint64 // time in system cycles at which the last 68K memory to VDP DMA completes
+	dmaStallSystemCycles int    // System cycles the 68K is stalled by a 68K->VDP DMA (0 = none)
 
 	// Counters
 	vCounter     uint16
-	hCounter     uint8
 	currentLine  int    // Linear scanline index within the frame (set by StartScanline)
 	hvLatched    bool   // HV counter latch active
 	hvLatchValue uint16 // Latched HV counter value
@@ -98,8 +94,8 @@ type VDP struct {
 	// Mid-scanline CRAM change tracking
 	cramSnapshot        [128]uint8   // CRAM state at start of scanline (before M68K)
 	cramChanges         []cramChange // CRAM writes during this scanline
-	scanlineStartCycle  uint64       // CPU cycle at start of current scanline
-	scanlineTotalCycles int          // M68K cycles budgeted for this scanline
+	scanlineStartCycle  uint64       // time in system cycles of the start of the current scanline
+	scanlineTotalCycles int          // System cycles in the current scanline
 
 	// Mid-scanline VSRAM change tracking
 	vsramSnapshot [80]uint8     // VSRAM state at start of scanline (before M68K)
@@ -120,12 +116,18 @@ func (v *VDP) SetBus(bus BusReader) {
 	v.bus = bus
 }
 
-// DMAStallCycles returns and clears the 68K stall cycles from a
-// 68K->VDP DMA. Called by the emulator loop after each StepCycles.
-func (v *VDP) DMAStallCycles() int {
-	n := v.dmaStallCycles
-	v.dmaStallCycles = 0
+// DMAStallSystemCycles returns and clears the system cycles the 68K is stalled by
+// a 68K->VDP DMA. Called by the emulator loop after each 68K step.
+func (v *VDP) DMAStallSystemCycles() int {
+	n := v.dmaStallSystemCycles
+	v.dmaStallSystemCycles = 0
 	return n
+}
+
+// DMA68KEnd returns the time in system cycles at which the last 68K memory to VDP DMA
+// completes. While it runs the 68K memory bus is not available to the Z80.
+func (v *VDP) DMA68KEnd() uint64 {
+	return v.dma68KEnd
 }
 
 // RaiseVInt latches the V-int request when IE0 is set at the V-int point.
@@ -217,8 +219,9 @@ func (v *VDP) activeWidth() int {
 	return 256
 }
 
-// BeginScanline snapshots CRAM/VSRAM and resets change tracking for mid-scanline writes.
-// Called at the start of each scanline before M68K runs.
+// BeginScanline snapshots CRAM/VSRAM and resets change tracking for
+// mid-scanline writes. Called at the start of each scanline with the line's
+// start time and width in system cycles.
 func (v *VDP) BeginScanline(startCycle uint64, totalCycles int) {
 	v.cramSnapshot = v.cram
 	v.cramChanges = v.cramChanges[:0]
@@ -228,7 +231,8 @@ func (v *VDP) BeginScanline(startCycle uint64, totalCycles int) {
 	v.scanlineTotalCycles = totalCycles
 }
 
-// cycleToPixel maps a CPU cycle to a pixel position within the current scanline.
+// cycleToPixel maps a time in system cycles to a pixel position within the current
+// scanline.
 func (v *VDP) cycleToPixel(cycle uint64) int {
 	if cycle <= v.scanlineStartCycle {
 		return 0
@@ -243,16 +247,13 @@ func (v *VDP) cycleToPixel(cycle uint64) int {
 	return (relative * width) / activeEnd
 }
 
-// isHBlankAtCycle returns true if the given CPU cycle falls in the HBlank
-// portion of the current scanline (the last ~27% of scanline cycles).
+// isHBlankAtCycle returns true if the given time in system cycles falls in the HBlank
+// portion of the current scanline (the last ~27% of the scanline).
 func (v *VDP) isHBlankAtCycle(cycle uint64) bool {
-	if v.scanlineTotalCycles == 0 {
-		return v.hBlank
-	}
-	relative := int(cycle - v.scanlineStartCycle)
-	if relative < 0 {
+	if v.scanlineTotalCycles == 0 || cycle < v.scanlineStartCycle {
 		return false
 	}
+	relative := int(cycle - v.scanlineStartCycle)
 	activeBoundary := (v.scanlineTotalCycles * 73) / 100
 	return relative >= activeBoundary
 }
@@ -345,7 +346,8 @@ func (v *VDP) WriteControl(cycle uint64, val uint16) {
 	}
 }
 
-// ReadControl returns the VDP status register.
+// ReadControl returns the VDP status register at time cycle, in system
+// cycles.
 // Reading the status register clears writePending and vIntPending.
 func (v *VDP) ReadControl(cycle uint64) uint16 {
 	// Bits 15:10 read as fixed value 011101
@@ -379,13 +381,13 @@ func (v *VDP) ReadControl(cycle uint64) uint16 {
 		status |= 1 << 3
 	}
 
-	// Bit 2: HBlank - cycle-aware for 68K, stored flag for Z80
-	if v.hBlank || v.isHBlankAtCycle(cycle) {
+	// Bit 2: HBlank
+	if v.isHBlankAtCycle(cycle) {
 		status |= 1 << 2
 	}
 
 	// Bit 1: DMA busy (active until dmaEndCycle)
-	if cycle > 0 && cycle < v.dmaEndCycle {
+	if cycle < v.dmaEndCycle {
 		status |= 1 << 1
 	}
 
@@ -548,15 +550,8 @@ func (v *VDP) formatHVCounter(h uint8) uint16 {
 	return vByte<<8 | uint16(h)
 }
 
-// ReadHVCounter returns the HV counter value.
-func (v *VDP) ReadHVCounter() uint16 {
-	if v.hvLatched {
-		return v.hvLatchValue
-	}
-	return v.formatHVCounter(v.hCounter)
-}
-
-// ReadHVCounterAtCycle returns the HV counter with H computed from the given CPU cycle.
+// ReadHVCounterAtCycle returns the HV counter with H computed from the
+// given time in system cycles.
 func (v *VDP) ReadHVCounterAtCycle(cycle uint64) uint16 {
 	if v.hvLatched {
 		return v.hvLatchValue
@@ -577,18 +572,15 @@ func (v *VDP) hCounterRanges() (activeEnd, hblankStart int) {
 	return 0x93, 0xE9
 }
 
-// hCounterFromCycle computes the H counter value from the CPU cycle position
-// within the current scanline.
+// hCounterFromCycle computes the H counter value from the time in system cycles within
+// the current scanline.
 func (v *VDP) hCounterFromCycle(cycle uint64) uint8 {
-	if v.scanlineTotalCycles == 0 {
-		return v.hCounter
+	if v.scanlineTotalCycles == 0 || cycle < v.scanlineStartCycle {
+		return 0
 	}
 	relative := int(cycle - v.scanlineStartCycle)
 	activeBoundary := (v.scanlineTotalCycles * 73) / 100
 	activeEnd, hblankStart := v.hCounterRanges()
-	if relative < 0 {
-		return 0
-	}
 	if relative < activeBoundary {
 		return uint8((relative * activeEnd) / activeBoundary)
 	}
@@ -600,32 +592,11 @@ func (v *VDP) hCounterFromCycle(cycle uint64) uint8 {
 	return uint8(hblankStart)
 }
 
-// UpdateHCounter approximates the H counter value based on cycle position within a scanline.
-// cycleInScanline is how many M68K cycles have elapsed in the current scanline,
-// totalCycles is the total M68K cycles per scanline.
-func (v *VDP) UpdateHCounter(cycleInScanline, totalCycles int) {
-	if totalCycles <= 0 {
-		return
-	}
-	activeEnd, hblankStart := v.hCounterRanges()
-	activeBoundary := (totalCycles * 73) / 100
-	if cycleInScanline < activeBoundary {
-		v.hCounter = uint8((cycleInScanline * activeEnd) / activeBoundary)
-	} else {
-		hblankCycles := cycleInScanline - activeBoundary
-		hblankTotal := totalCycles - activeBoundary
-		if hblankTotal > 0 {
-			v.hCounter = uint8(hblankStart) + uint8((hblankCycles*(0xFF-hblankStart))/hblankTotal)
-		} else {
-			v.hCounter = uint8(hblankStart)
-		}
-	}
-}
-
-// LatchHVCounter captures the current HV counter value if latch mode is enabled.
-func (v *VDP) LatchHVCounter() {
+// LatchHVCounter captures the HV counter at time cycle (system cycles) if latch
+// mode is enabled.
+func (v *VDP) LatchHVCounter(cycle uint64) {
 	if v.hvCounterLatchEnabled() {
-		v.hvLatchValue = v.formatHVCounter(v.hCounter)
+		v.hvLatchValue = v.formatHVCounter(v.hCounterFromCycle(cycle))
 		v.hvLatched = true
 	}
 }
@@ -705,11 +676,6 @@ func (v *VDP) StartScanline(line int) (vInt, hInt bool) {
 	}
 
 	return vInt, hInt
-}
-
-// SetHBlank sets the HBlank flag.
-func (v *VDP) SetHBlank(active bool) {
-	v.hBlank = active
 }
 
 // GetFramebuffer returns the raw RGBA pixel data.

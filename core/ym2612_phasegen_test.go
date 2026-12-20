@@ -291,7 +291,7 @@ func TestPhaseGen_PMMaxModulation(t *testing.T) {
 	block := uint8(7)
 	kc := computeKeyCode(fNum, block)
 
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 4 << 2 // Non-zero PM step
 
@@ -308,7 +308,7 @@ func TestPhaseGen_PMMaxModulation(t *testing.T) {
 // --- Ch3 special mode tests ---
 
 func TestPhaseGen_Ch3PerOpKeyCode(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable ch3 special mode
 	y.WritePort(0, 0x27)
@@ -349,7 +349,7 @@ func TestPhaseGen_Ch3PerOpKeyCode(t *testing.T) {
 }
 
 func TestPhaseGen_Ch3PhaseIncUpdateOnSlotWrite(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable ch3 special mode
 	y.WritePort(0, 0x27)
@@ -374,7 +374,7 @@ func TestPhaseGen_Ch3PhaseIncUpdateOnSlotWrite(t *testing.T) {
 }
 
 func TestPhaseGen_Ch3EnableDisableTransitions(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set MUL=1 DT=0 for all ch2 ops
 	for _, reg := range []uint8{0x32, 0x36, 0x3A, 0x3E} {
@@ -508,7 +508,7 @@ func TestPhaseGen_KeyCodeBitBoundaries(t *testing.T) {
 // --- Ch3 special S4 path tests ---
 
 func TestPhaseGen_Ch3S4UsesChannelFreq(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable ch3 special mode
 	y.WritePort(0, 0x27)
@@ -554,7 +554,7 @@ func TestPhaseGen_Ch3S4UsesChannelFreq(t *testing.T) {
 }
 
 func TestPhaseGen_Ch3S4KeyCodeFromChannel(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable ch3 special mode
 	y.WritePort(0, 0x27)
@@ -581,7 +581,7 @@ func TestPhaseGen_Ch3S4KeyCodeFromChannel(t *testing.T) {
 }
 
 func TestPhaseGen_Ch3S4DiffersFromOtherOps(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable ch3 special mode
 	y.WritePort(0, 0x27)
@@ -655,7 +655,7 @@ func TestPhaseGen_Ch3SlotMapReturns(t *testing.T) {
 // --- Ch3 MSB register latching tests ---
 
 func TestPhaseGen_Ch3MSBWriteNoPhaseUpdate(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable ch3 special mode
 	y.WritePort(0, 0x27)
@@ -678,7 +678,7 @@ func TestPhaseGen_Ch3MSBWriteNoPhaseUpdate(t *testing.T) {
 }
 
 func TestPhaseGen_Ch3MSBThenLSBUpdates(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable ch3 special mode
 	y.WritePort(0, 0x27)
@@ -703,7 +703,7 @@ func TestPhaseGen_Ch3MSBThenLSBUpdates(t *testing.T) {
 }
 
 func TestPhaseGen_Ch3FreqStoredWhenDisabled(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// ch3Mode is ch3ModeNormal initially. Write slot 0 freq.
 	y.WritePort(0, 0xAC)
@@ -741,7 +741,7 @@ func TestPhaseGen_Ch3FreqStoredWhenDisabled(t *testing.T) {
 }
 
 func TestPhaseGen_Ch3EnableUsesStoredFreq(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Write ch3 slot 2 freq while disabled (maps to op1/OP2)
 	y.WritePort(0, 0xAE)
@@ -769,7 +769,7 @@ func TestPhaseGen_Ch3EnableUsesStoredFreq(t *testing.T) {
 // --- Ch3 + PM integration tests ---
 
 func TestPhaseGen_Ch3PMPerOpFreq(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable ch3 special mode + LFO
 	y.WritePort(0, 0x27)
@@ -830,7 +830,7 @@ func TestPhaseGen_Ch3PMPerOpFreq(t *testing.T) {
 }
 
 func TestPhaseGen_Ch3PMS4UsesChannelFreqForPM(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable ch3 special + LFO
 	y.WritePort(0, 0x27)
@@ -884,7 +884,7 @@ func TestPhaseGen_Ch3PMS4UsesChannelFreqForPM(t *testing.T) {
 }
 
 func TestPhaseGen_Ch3PMDifferentDeltas(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 4 << 2 // Non-zero PM step
 
@@ -905,7 +905,7 @@ func TestPhaseGen_Ch3PMDifferentDeltas(t *testing.T) {
 }
 
 func TestPhaseGen_PMDisabledWhenLFOOff(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set FMS=7 but LFO disabled
 	y.ch[0].fms = 7
@@ -944,8 +944,8 @@ func TestPhaseGen_PMDisabledWhenLFOOff(t *testing.T) {
 
 func TestPhaseGen_PMWithNonZeroDetune(t *testing.T) {
 	// PM with DT=1 should differ from PM with DT=0
-	y1 := NewYM2612(7670454, 48000)
-	y2 := NewYM2612(7670454, 48000)
+	y1 := NewYM2612()
+	y2 := NewYM2612()
 
 	for _, y := range []*YM2612{y1, y2} {
 		y.lfoEnable = true
@@ -976,7 +976,7 @@ func TestPhaseGen_PMWithNonZeroDetune(t *testing.T) {
 }
 
 func TestPhaseGen_Ch3DisableRevertsToChannelFreq(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set MUL=1 for all ch2 ops
 	for _, reg := range []uint8{0x32, 0x36, 0x3A, 0x3E} {

@@ -20,14 +20,12 @@ const (
 
 // Status port timing constants
 const (
-	// Busy time after a write, in master clock (68K) cycles
-	// (ym2612_reference.md, Write Wait Times).
-	busyAddressCycles = 17 // address write
-	busyDataCycles    = 83 // data write to $21-$9E
-	busyChannelCycles = 47 // data write to $A0-$B6
+	// Busy time after a write, in system cycles: the YM2612 clock cycles
+	// (ym2612_reference.md, Write Wait Times) times 7.
+	busyAddressCycles = 17 * systemCyclesPerM68KCycle // address write
+	busyDataCycles    = 83 * systemCyclesPerM68KCycle // data write to $21-$9E
+	busyChannelCycles = 47 * systemCyclesPerM68KCycle // data write to $A0-$B6
 
-	// m68kCyclesPerSample is the master clock cycles per native sample.
-	m68kCyclesPerSample = 144
 	statusDecayDuration = 13300 // ~250ms at ~53kHz native rate
 )
 
@@ -80,12 +78,10 @@ type ymChannel struct {
 	fms       uint8 // 3-bit FM sensitivity
 }
 
-// YM2612 implements the Yamaha YM2612 (OPN2) FM synthesizer.
+// YM2612 implements the Yamaha YM2612 (OPN2) FM synthesizer. The emulator
+// steps it one native sample (every systemCyclesPerYMSample) at a time
+// with Step and reads the result with Output.
 type YM2612 struct {
-	sampleRate int
-	clockHz    int // M68K clock (NTSC ~7.67MHz)
-	buffer     []int16
-
 	ch [6]ymChannel
 
 	// Address latches for Part I (ports 0/1) and Part II (ports 2/3)
@@ -127,16 +123,14 @@ type YM2612 struct {
 	// Timer B sub-counter (ticks every 16 sample clocks)
 	timerBSubCount uint8
 
-	// Timing for sample generation
-	cycleAccum        int    // Accumulated M68K cycles
-	resampAccum       int    // Bresenham accumulator for resampling to sampleRate
-	nativeClock       int    // Internal sample rate (clockHz / 144)
-	nativeSampleCount uint64 // Cumulative native sample counter (for busy/status timing)
+	// Native sample output
+	nativeSampleCount uint64   // Cumulative native sample counter (for status timing)
+	lastOut           [2]int16 // Left and right of the last native sample
 
 	// Busy flag
-	busyUntil uint64 // 68K cycle at which the busy flag clears
+	busyUntil uint64 // time in system cycles at which the busy flag clears
 
-	// clock returns the current time in 68K cycles. When nil, time is
+	// clock returns the current time in system cycles. When nil, time is
 	// taken from the native sample count.
 	clock func() uint64
 
@@ -146,13 +140,9 @@ type YM2612 struct {
 }
 
 // NewYM2612 creates a new YM2612 FM synthesizer.
-func NewYM2612(clockHz, sampleRate int) *YM2612 {
+func NewYM2612() *YM2612 {
 	y := &YM2612{
-		sampleRate:  sampleRate,
-		clockHz:     clockHz,
-		nativeClock: clockHz / 144,
-		buffer:      make([]int16, 0, 2048),
-		dacSample:   0x80, // Center value: (0x80-128)<<6 = 0, no DC offset
+		dacSample: 0x80, // Center value: (0x80-128)<<6 = 0, no DC offset
 	}
 	// Initialize all channels with panning enabled (L+R)
 	for ch := range y.ch {
@@ -215,18 +205,18 @@ func (y *YM2612) WritePort(port uint8, val uint8) {
 	}
 }
 
-// SetClock sets the function that returns the current time in 68K
+// SetClock sets the function that returns the current time in system
 // cycles, used for the busy flag.
 func (y *YM2612) SetClock(clock func() uint64) {
 	y.clock = clock
 }
 
-// now returns the current time in 68K cycles.
+// now returns the current time in system cycles.
 func (y *YM2612) now() uint64 {
 	if y.clock != nil {
 		return y.clock()
 	}
-	return y.nativeSampleCount * m68kCyclesPerSample
+	return y.nativeSampleCount * systemCyclesPerYMSample
 }
 
 // dataBusyCycles returns the busy time after a data write to reg.
@@ -517,61 +507,48 @@ func computeKeyCode(fNum uint16, block uint8) uint8 {
 	return (block << 2) | uint8(bit1<<1) | uint8(bit0)
 }
 
-// GenerateSamples produces audio samples for the given number of M68K cycles.
-func (y *YM2612) GenerateSamples(cycles int) {
-	y.cycleAccum += cycles
+// Step advances the chip by one native sample (144 YM2612 clocks) and
+// produces its output, read with Output.
+func (y *YM2612) Step() {
+	y.nativeSampleCount++
 
-	for y.cycleAccum >= 144 {
-		y.cycleAccum -= 144
-		y.nativeSampleCount++
+	// Step timers
+	y.stepTimers()
 
-		// Step timers
-		y.stepTimers()
+	// Step LFO
+	y.stepLFOFull()
 
-		// Step LFO
-		y.stepLFOFull()
-
-		// Step envelope generator every 3rd sample clock. On real hardware,
-		// the EG operates on a 3-clock sub-cycle: the global counter
-		// increments once per sub-cycle and each operator is evaluated once.
-		y.egClock++
-		if y.egClock >= 3 {
-			y.egClock = 0
-			y.egCounter++
-			if y.egCounter >= 4096 {
-				y.egCounter = 1 // 12-bit counter wraps to 1 (skips 0)
-			}
-			y.stepEnvelopesFull()
+	// Step envelope generator every 3rd sample clock. On real hardware,
+	// the EG operates on a 3-clock sub-cycle: the global counter
+	// increments once per sub-cycle and each operator is evaluated once.
+	y.egClock++
+	if y.egClock >= 3 {
+		y.egClock = 0
+		y.egCounter++
+		if y.egCounter >= 4096 {
+			y.egCounter = 1 // 12-bit counter wraps to 1 (skips 0)
 		}
-
-		// Evaluate all channels and produce one native sample
-		var left, right int32
-		for ch := 0; ch < 6; ch++ {
-			_, l, r := y.evaluateChannelFull(ch)
-			left += int32(l)
-			right += int32(r)
-		}
-
-		// Scale and clamp. With ladder offsets the 6-channel sum can
-		// reach +/-49,728. Halving keeps the result within int16 range
-		// (max +/-24,864) and allows headroom for PSG mixing.
-		left >>= 1
-		right >>= 1
-		left = clampInt32(left, -32768, 32767)
-		right = clampInt32(right, -32768, 32767)
-
-		// Bresenham resample from native rate (~53kHz) to output sampleRate (48kHz)
-		y.resampAccum += y.sampleRate
-		if y.resampAccum >= y.nativeClock {
-			y.resampAccum -= y.nativeClock
-			y.buffer = append(y.buffer, int16(left), int16(right))
-		}
+		y.stepEnvelopesFull()
 	}
+
+	// Evaluate all channels and produce one native sample
+	var left, right int32
+	for ch := 0; ch < 6; ch++ {
+		_, l, r := y.evaluateChannelFull(ch)
+		left += int32(l)
+		right += int32(r)
+	}
+
+	// Scale and clamp. With ladder offsets the 6-channel sum can
+	// reach +/-49,728. Halving keeps the result within int16 range
+	// (max +/-24,864) and allows headroom for PSG mixing.
+	left >>= 1
+	right >>= 1
+	y.lastOut[0] = int16(clampInt32(left, -32768, 32767))
+	y.lastOut[1] = int16(clampInt32(right, -32768, 32767))
 }
 
-// GetBuffer returns accumulated samples and resets the buffer.
-func (y *YM2612) GetBuffer() []int16 {
-	out := y.buffer
-	y.buffer = y.buffer[:0]
-	return out
+// Output returns the left and right values of the last native sample.
+func (y *YM2612) Output() (left, right int16) {
+	return y.lastOut[0], y.lastOut[1]
 }

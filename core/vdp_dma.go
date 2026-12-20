@@ -53,63 +53,58 @@ func (v *VDP) totalScanlines() int {
 	return 262
 }
 
-// dmaCalcEndCycle computes the cycle at which a DMA of totalBytes finishes.
-// When a DMA spans the boundary between active display and VBlank (or vice
-// versa), the two regions are calculated at their respective throughput rates.
+// dmaCalcEndCycle computes the time in system cycles at which a DMA of totalBytes
+// started at triggerCycle finishes. The transfer runs at the active display
+// rate during active lines and at the blanking rate during VBlank (or the
+// whole time when the display is disabled); a DMA longer than the rest of
+// the current region continues through the following regions, each at its
+// own rate.
 func (v *VDP) dmaCalcEndCycle(triggerCycle uint64, totalBytes int, mode int) uint64 {
-	blank := v.vBlank || !v.displayEnabled()
-	currentRate := v.dmaBytesPerLine(mode, blank)
-	if currentRate <= 0 || v.scanlineTotalCycles <= 0 {
+	if v.scanlineTotalCycles <= 0 {
 		return triggerCycle
 	}
 
 	scanlineCycles := v.scanlineTotalCycles
 	activeHeight := v.ActiveHeight()
 	total := v.totalScanlines()
+	displayOn := v.displayEnabled()
 
-	// Lines remaining at the current rate before the rate boundary.
-	// When display is disabled, use blanking rate for both regions
-	// since there is no active/blank transition.
-	var linesAtCurrentRate int
-	var otherBlank bool
-	if v.vBlank {
-		// In VBlank -> boundary is end of frame (line wraps to 0 = active)
-		linesAtCurrentRate = total - v.currentLine
-		otherBlank = !v.displayEnabled() // blank if display disabled, active otherwise
-	} else {
-		// In active -> boundary is VBlank start
-		linesAtCurrentRate = activeHeight - v.currentLine
-		otherBlank = true
-	}
-
-	bytesAtCurrentRate := linesAtCurrentRate * currentRate
-	if totalBytes <= bytesAtCurrentRate {
-		// Fits entirely within current region - single rate
-		fullLines := totalBytes / currentRate
-		remainder := totalBytes % currentRate
-		duration := fullLines * scanlineCycles
-		if remainder > 0 {
-			duration += (remainder * scanlineCycles) / currentRate
+	inVBlank := v.vBlank
+	line := v.currentLine
+	remaining := totalBytes
+	duration := 0
+	for remaining > 0 {
+		rate := v.dmaBytesPerLine(mode, inVBlank || !displayOn)
+		if rate <= 0 {
+			break
 		}
-		return triggerCycle + uint64(duration)
+
+		// Lines left in this region: VBlank runs to the end of the
+		// frame, active display to VBlank start.
+		regionEnd := activeHeight
+		if inVBlank {
+			regionEnd = total
+		}
+		lines := max(regionEnd-line, 1)
+
+		if remaining <= lines*rate {
+			duration += (remaining / rate) * scanlineCycles
+			if r := remaining % rate; r > 0 {
+				duration += (r * scanlineCycles) / rate
+			}
+			break
+		}
+		duration += lines * scanlineCycles
+		remaining -= lines * rate
+		if inVBlank {
+			line = 0
+		} else {
+			line = activeHeight
+		}
+		inVBlank = !inVBlank
 	}
 
-	// Spans the boundary - split into two segments
-	firstDuration := linesAtCurrentRate * scanlineCycles
-	remainingBytes := totalBytes - bytesAtCurrentRate
-
-	otherRate := v.dmaBytesPerLine(mode, otherBlank)
-	if otherRate <= 0 {
-		otherRate = currentRate // fallback
-	}
-	fullLines := remainingBytes / otherRate
-	remainder := remainingBytes % otherRate
-	secondDuration := fullLines * scanlineCycles
-	if remainder > 0 {
-		secondDuration += (remainder * scanlineCycles) / otherRate
-	}
-
-	return triggerCycle + uint64(firstDuration+secondDuration)
+	return triggerCycle + uint64(duration)
 }
 
 // executeDMA dispatches DMA based on reg 23 bits 7:6.
@@ -145,8 +140,9 @@ func (v *VDP) executeDMA68K(cycle uint64) {
 	}
 
 	v.dmaEndCycle = v.dmaCalcEndCycle(cycle, int(length)*2, 0)
+	v.dma68KEnd = v.dmaEndCycle
 	if v.dmaEndCycle > cycle {
-		v.dmaStallCycles = int(v.dmaEndCycle - cycle)
+		v.dmaStallSystemCycles = int(v.dmaEndCycle - cycle)
 	}
 
 	// Source address from regs 21-23 (22-bit, shifted left 1)
@@ -155,7 +151,7 @@ func (v *VDP) executeDMA68K(cycle uint64) {
 	target := v.code & 0x0F
 	inc := v.autoIncrement()
 
-	// Per-word cycle offset for mid-scanline CRAM/VSRAM change tracking
+	// Per-word offset in system cycles for mid-scanline CRAM/VSRAM change tracking
 	var cyclesPerWord uint64
 	if v.scanlineTotalCycles > 0 {
 		bytesPerLine := v.dmaBytesPerLine(0, v.vBlank || !v.displayEnabled())

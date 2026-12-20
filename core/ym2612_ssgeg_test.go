@@ -8,7 +8,7 @@ import "testing"
 // --- A. 4x decay rate verification ---
 
 func TestSSGEG_4xDecayRate(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Normal operator: decay from 0 with fast rate
 	normalOp := &ymOperator{
@@ -49,7 +49,7 @@ func TestSSGEG_4xDecayRate(t *testing.T) {
 // --- B. Boundary stop ---
 
 func TestSSGEG_BoundaryStopAtCenter(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	op := &ymOperator{
 		egState: egDecay,
@@ -111,7 +111,7 @@ func stepToCenter(y *YM2612, op *ymOperator, maxSteps int) int {
 func TestSSGEG_Mode08_RepeatingSawDown(t *testing.T) {
 	// Mode 0x08: Enable only. Repeating sawtooth (down).
 	// Envelope: 0 -> 0x200, reset, repeat. No inversion.
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := newSSGTestOp(0x08)
 
 	// Step to boundary
@@ -135,7 +135,7 @@ func TestSSGEG_Mode08_RepeatingSawDown(t *testing.T) {
 
 func TestSSGEG_Mode09_SingleSawHoldQuiet(t *testing.T) {
 	// Mode 0x09: Enable + Hold. Single saw, then hold quiet.
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := newSSGTestOp(0x09)
 
 	// Step to boundary
@@ -159,7 +159,7 @@ func TestSSGEG_Mode09_SingleSawHoldQuiet(t *testing.T) {
 
 func TestSSGEG_Mode0A_Triangle(t *testing.T) {
 	// Mode 0x0A: Enable + Alternate. Repeating triangle.
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := newSSGTestOp(0x0A)
 
 	// Step to boundary
@@ -184,7 +184,7 @@ func TestSSGEG_Mode0A_Triangle(t *testing.T) {
 
 func TestSSGEG_Mode0B_TriangleHoldLoud(t *testing.T) {
 	// Mode 0x0B: Enable + Alternate + Hold. Triangle, hold loud.
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := newSSGTestOp(0x0B)
 
 	// Step to boundary
@@ -210,7 +210,7 @@ func TestSSGEG_Mode0B_TriangleHoldLoud(t *testing.T) {
 
 func TestSSGEG_Mode0C_InvertedSaw(t *testing.T) {
 	// Mode 0x0C: Enable + Attack. Inverted saw (up).
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := newSSGTestOp(0x0C)
 
 	// Attack bit set -> starts inverted
@@ -237,7 +237,7 @@ func TestSSGEG_Mode0C_InvertedSaw(t *testing.T) {
 
 func TestSSGEG_Mode0D_InvertedSawHoldLoud(t *testing.T) {
 	// Mode 0x0D: Enable + Attack + Hold.
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := newSSGTestOp(0x0D)
 
 	if !op.ssgInverted {
@@ -260,7 +260,7 @@ func TestSSGEG_Mode0D_InvertedSawHoldLoud(t *testing.T) {
 
 func TestSSGEG_Mode0E_InvertedTriangle(t *testing.T) {
 	// Mode 0x0E: Enable + Attack + Alternate. Inverted triangle.
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := newSSGTestOp(0x0E)
 
 	if !op.ssgInverted {
@@ -288,7 +288,7 @@ func TestSSGEG_Mode0E_InvertedTriangle(t *testing.T) {
 
 func TestSSGEG_Mode0F_InvertedTriangleHoldQuiet(t *testing.T) {
 	// Mode 0x0F: Enable + Attack + Alternate + Hold.
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := newSSGTestOp(0x0F)
 
 	if !op.ssgInverted {
@@ -317,7 +317,7 @@ func TestSSGEG_Mode0F_InvertedTriangleHoldQuiet(t *testing.T) {
 // --- D. Key-off interaction ---
 
 func TestSSGEG_KeyOffUnInversion(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Setup channel 0, operator 0 with SSG-EG mode 0x0C (attack/inverted)
 	// Write SSG-EG register (reg $90, ch0 op0 = slot 0)
@@ -364,7 +364,7 @@ func TestSSGEG_KeyOffUnInversion(t *testing.T) {
 }
 
 func TestSSGEG_ReleaseClampsAtCenter(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Operator in release with SSG-EG enabled, starting below center
 	op := &ymOperator{
@@ -390,7 +390,7 @@ func TestSSGEG_ReleaseClampsAtCenter(t *testing.T) {
 // --- E. Register write ---
 
 func TestSSGEG_RegisterEnableBitClears(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set SSG-EG to 0x0C
 	y.WritePort(0, 0x90)
@@ -411,7 +411,7 @@ func TestSSGEG_RegisterEnableBitClears(t *testing.T) {
 }
 
 func TestSSGEG_AttackBitToggleInverts(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set SSG-EG to 0x08 (enable, no attack bit)
 	y.WritePort(0, 0x90)
@@ -516,7 +516,7 @@ func TestSSGEG_OpOutUsesProcessedLevel(t *testing.T) {
 // --- H. Key-on initializes ssgInverted from attack bit ---
 
 func TestSSGEG_KeyOnSetsInvertedFromAttackBit(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set SSG-EG to 0x0C (enable + attack)
 	y.WritePort(0, 0x90)

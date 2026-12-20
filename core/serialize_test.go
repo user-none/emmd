@@ -425,6 +425,42 @@ func TestDeserialize_UnknownField(t *testing.T) {
 	}
 }
 
+// TestDeserialize_PreLoopStateRejected checks that a version 6 state
+// written before the system clock loop, which still has the per-line loop
+// fields, is rejected rather than loaded with those fields ignored.
+func TestDeserialize_PreLoopStateRejected(t *testing.T) {
+	i64 := func(v int64) []byte { return binary.BigEndian.AppendUint64(nil, uint64(v)) }
+	removed := []struct {
+		tag, name string
+		data      []byte
+	}{
+		{tagEmu, "m68kAccum", i64(0)},
+		{tagEmu, "z80Accum", i64(0)},
+		{tagEmu, "z80Deficit", i64(0)},
+		{tagEmu, "z80IntPending", []byte{0}},
+		{tagBus, "z80PendingReset", []byte{0}},
+		{tagYM2612, "cycleAccum", i64(0)},
+		{tagYM2612, "resampAccum", i64(0)},
+		{tagVDP, "hBlank", []byte{0}},
+	}
+	for _, f := range removed {
+		t.Run(f.tag+"/"+f.name, func(t *testing.T) {
+			e := createTestEmulator()
+			state := modifyState(t, mustSerialize(t, e), func(c []stateChunk) []stateChunk {
+				for i := range c {
+					if c[i].tag == f.tag {
+						c[i].fields = append(c[i].fields, stateField{name: f.name, data: f.data})
+					}
+				}
+				return c
+			})
+			if err := e.Deserialize(state); err == nil || !strings.Contains(err.Error(), "unknown field") {
+				t.Errorf("Deserialize error = %v, want unknown field", err)
+			}
+		})
+	}
+}
+
 func TestDeserialize_TooManyFields(t *testing.T) {
 	e := createTestEmulator()
 	state := modifyState(t, mustSerialize(t, e), func(c []stateChunk) []stateChunk {
@@ -477,15 +513,20 @@ func TestDeserialize_InvalidValues(t *testing.T) {
 		{tagYM2612, "lfoFreq", []byte{8}},
 		{tagYM2612, "op.dt", bytes.Repeat([]byte{8}, ymOperators)},
 		{tagYM2612, "ch.ams", []byte{0, 0, 0, 0, 0, 4}},
-		{tagYM2612, "cycleAccum", i64(144)},
+		{tagYM2612, "lastOut", []byte{1, 2, 3}},
 		{tagYM2612, "dacEnable", []byte{2}},
 		{tagVDP, "code", []byte{0x40}},
 		{tagVDP, "currentLine", i64(-1)},
 		{tagVDP, "vram", []byte{1, 2, 3}},
+		{tagVDP, "dmaStallSystemCycles", i64(-1)},
 		{tagIO, "p1.thState", []byte{8}},
 		{tagBus, "z80Bank", []byte{0x02, 0x00}},
 		{tagBus, "sramCtrl", []byte{4}},
-		{tagEmu, "m68kAccum", i64(-5)},
+		{tagEmu, "lineAccum", i64(-5)},
+		{tagEmu, "bankWaitAccum", i64(10)},
+		{tagEmu, "systemCycles", i64(1<<62 + 1)},
+		{tagEmu, "m68kPos", i64(1 << 40)},
+		{tagEmu, "z80Pos", i64(1 << 40)},
 		{tagEmu, "filterPrevL", binary.BigEndian.AppendUint64(nil, 0x7FF8000000000001)},
 		{tagSRAM, "data", []byte{1}},
 	}

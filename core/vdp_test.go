@@ -380,7 +380,7 @@ func TestVDP_VIntClearedOnStatusRead(t *testing.T) {
 func TestVDP_HVCounter_BasicVCounter(t *testing.T) {
 	vdp := makeTestVDP()
 	vdp.StartScanline(10)
-	hv := vdp.ReadHVCounter()
+	hv := vdp.ReadHVCounterAtCycle(0)
 	vCount := hv >> 8
 	if vCount != 10 {
 		t.Errorf("expected V counter = 10, got %d", vCount)
@@ -391,21 +391,21 @@ func TestVDP_HVCounter_NTSCJump(t *testing.T) {
 	vdp := makeTestVDP()
 	// Line 234 should be V counter 234
 	vdp.StartScanline(234)
-	hv := vdp.ReadHVCounter()
+	hv := vdp.ReadHVCounterAtCycle(0)
 	if hv>>8 != 234 {
 		t.Errorf("expected V counter 234 at line 234, got %d", hv>>8)
 	}
 
 	// Line 235 should jump to 0xE5
 	vdp.StartScanline(235)
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	if hv>>8 != 0xE5 {
 		t.Errorf("expected V counter 0xE5 at line 235, got 0x%02X", hv>>8)
 	}
 
 	// Line 261 should be 0xFF
 	vdp.StartScanline(261)
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	if hv>>8 != 0xFF {
 		t.Errorf("expected V counter 0xFF at line 261, got 0x%02X", hv>>8)
 	}
@@ -1152,66 +1152,59 @@ func TestVDP_RenderScanlineNoOp(t *testing.T) {
 
 // --- H counter and HV counter latch tests ---
 
-func TestVDP_HCounter_Update_H32(t *testing.T) {
+// testLineSystemCycles is a scanline width in system cycles (488 68K cycles).
+const testLineSystemCycles = 488 * systemCyclesPerM68KCycle
+
+// hCounterAt returns the H counter at offset system cycles into a line that starts
+// at 0.
+func hCounterAt(vdp *VDP, offset uint64) uint8 {
+	vdp.BeginScanline(0, testLineSystemCycles)
+	return uint8(vdp.ReadHVCounterAtCycle(offset))
+}
+
+func TestVDP_HCounter_H32(t *testing.T) {
 	vdp := makeTestVDP()
 	vdp.regs[12] = 0x00 // H32 mode: active $00-$93, HBlank $E9-$FF
 
-	// At cycle 0, H counter should be 0
-	vdp.UpdateHCounter(0, 488)
-	if vdp.hCounter != 0 {
-		t.Errorf("expected hCounter=0 at cycle 0, got 0x%02X", vdp.hCounter)
+	if h := hCounterAt(vdp, 0); h != 0 {
+		t.Errorf("expected H counter 0 at line start, got 0x%02X", h)
 	}
-
-	// At midpoint of active region, should be roughly in the middle of 0x00-0x93
-	vdp.UpdateHCounter(178, 488) // ~50% of active region (73% of 488 ~= 356)
-	if vdp.hCounter < 0x40 || vdp.hCounter > 0x55 {
-		t.Errorf("expected hCounter in mid-range (0x40-0x55) at midpoint, got 0x%02X", vdp.hCounter)
+	// About half of the active region (73% of the line)
+	if h := hCounterAt(vdp, 178*systemCyclesPerM68KCycle); h < 0x40 || h > 0x55 {
+		t.Errorf("expected H counter in mid-range (0x40-0x55) at midpoint, got 0x%02X", h)
 	}
-
-	// In HBlank region (past ~73% of scanline), should be >= 0xE9
-	vdp.UpdateHCounter(450, 488)
-	if vdp.hCounter < 0xE9 {
-		t.Errorf("expected hCounter >= 0xE9 in HBlank (H32), got 0x%02X", vdp.hCounter)
+	if h := hCounterAt(vdp, 450*systemCyclesPerM68KCycle); h < 0xE9 {
+		t.Errorf("expected H counter >= 0xE9 in HBlank (H32), got 0x%02X", h)
 	}
 }
 
-func TestVDP_HCounter_Update_H40(t *testing.T) {
+func TestVDP_HCounter_H40(t *testing.T) {
 	vdp := makeTestVDP()
 	vdp.regs[12] = 0x81 // H40 mode: active $00-$B6, HBlank $E4-$FF
 
-	// At cycle 0, H counter should be 0
-	vdp.UpdateHCounter(0, 488)
-	if vdp.hCounter != 0 {
-		t.Errorf("expected hCounter=0 at cycle 0, got 0x%02X", vdp.hCounter)
+	if h := hCounterAt(vdp, 0); h != 0 {
+		t.Errorf("expected H counter 0 at line start, got 0x%02X", h)
 	}
-
-	// At midpoint of active region, should be roughly in the middle of 0x00-0xB6
-	vdp.UpdateHCounter(178, 488)
-	if vdp.hCounter < 0x50 || vdp.hCounter > 0x65 {
-		t.Errorf("expected hCounter in mid-range (0x50-0x65) at midpoint, got 0x%02X", vdp.hCounter)
+	if h := hCounterAt(vdp, 178*systemCyclesPerM68KCycle); h < 0x50 || h > 0x65 {
+		t.Errorf("expected H counter in mid-range (0x50-0x65) at midpoint, got 0x%02X", h)
 	}
-
-	// In HBlank region (past ~73% of scanline), should be >= 0xE4
-	vdp.UpdateHCounter(450, 488)
-	if vdp.hCounter < 0xE4 {
-		t.Errorf("expected hCounter >= 0xE4 in HBlank (H40), got 0x%02X", vdp.hCounter)
+	if h := hCounterAt(vdp, 450*systemCyclesPerM68KCycle); h < 0xE4 {
+		t.Errorf("expected H counter >= 0xE4 in HBlank (H40), got 0x%02X", h)
 	}
 }
 
 func TestVDP_HVCounter_BothComponents(t *testing.T) {
 	vdp := makeTestVDP()
 	vdp.StartScanline(42)
-	vdp.UpdateHCounter(100, 488)
+	vdp.BeginScanline(0, testLineSystemCycles)
+	at := uint64(100 * systemCyclesPerM68KCycle)
 
-	hv := vdp.ReadHVCounter()
-	vCount := hv >> 8
-	hCount := hv & 0xFF
-
-	if vCount != 42 {
+	hv := vdp.ReadHVCounterAtCycle(at)
+	if vCount := hv >> 8; vCount != 42 {
 		t.Errorf("expected V counter=42, got %d", vCount)
 	}
-	if hCount != uint16(vdp.hCounter) {
-		t.Errorf("expected H counter=0x%02X, got 0x%02X", vdp.hCounter, hCount)
+	if hCount, want := hv&0xFF, uint16(vdp.hCounterFromCycle(at)); hCount != want {
+		t.Errorf("expected H counter=0x%02X, got 0x%02X", want, hCount)
 	}
 }
 
@@ -1223,18 +1216,16 @@ func TestVDP_HVCounterLatch_Enabled(t *testing.T) {
 
 	// Set up state and latch it
 	vdp.StartScanline(10)
-	vdp.UpdateHCounter(100, 488)
-	vdp.LatchHVCounter()
+	vdp.BeginScanline(0, testLineSystemCycles)
+	vdp.LatchHVCounter(100 * systemCyclesPerM68KCycle)
 
-	latchedHV := vdp.ReadHVCounter()
+	latchedHV := vdp.ReadHVCounterAtCycle(100 * systemCyclesPerM68KCycle)
 
 	// Change counters
 	vdp.StartScanline(50)
-	vdp.UpdateHCounter(400, 488)
 
 	// Should still return latched value
-	readHV := vdp.ReadHVCounter()
-	if readHV != latchedHV {
+	if readHV := vdp.ReadHVCounterAtCycle(400 * systemCyclesPerM68KCycle); readHV != latchedHV {
 		t.Errorf("expected latched value 0x%04X, got 0x%04X", latchedHV, readHV)
 	}
 }
@@ -1246,19 +1237,17 @@ func TestVDP_HVCounterLatch_Disabled(t *testing.T) {
 	vdp.WriteControl(0, 0x8000)
 
 	vdp.StartScanline(10)
-	vdp.UpdateHCounter(100, 488)
-	vdp.LatchHVCounter() // should not latch
+	vdp.BeginScanline(0, testLineSystemCycles)
+	vdp.LatchHVCounter(100 * systemCyclesPerM68KCycle) // should not latch
 
-	firstHV := vdp.ReadHVCounter()
+	firstHV := vdp.ReadHVCounterAtCycle(100 * systemCyclesPerM68KCycle)
 
 	// Change counters
 	vdp.StartScanline(50)
-	vdp.UpdateHCounter(400, 488)
 
 	// Should return live value, not latched
-	readHV := vdp.ReadHVCounter()
-	if readHV == firstHV {
-		t.Error("without latch, ReadHVCounter should return live value")
+	if readHV := vdp.ReadHVCounterAtCycle(400 * systemCyclesPerM68KCycle); readHV == firstHV {
+		t.Error("without latch, the HV counter read should return the live value")
 	}
 }
 
@@ -1268,21 +1257,19 @@ func TestVDP_HVCounterLatch_ReleaseOnRegWrite(t *testing.T) {
 	// Enable latch
 	vdp.WriteControl(0, 0x8002)
 	vdp.StartScanline(10)
-	vdp.UpdateHCounter(100, 488)
-	vdp.LatchHVCounter()
+	vdp.BeginScanline(0, testLineSystemCycles)
+	vdp.LatchHVCounter(100 * systemCyclesPerM68KCycle)
 
-	latchedHV := vdp.ReadHVCounter()
+	latchedHV := vdp.ReadHVCounterAtCycle(100 * systemCyclesPerM68KCycle)
 
 	// Change counters
 	vdp.StartScanline(50)
-	vdp.UpdateHCounter(400, 488)
 
 	// Release latch: write reg 0 with bit 1 clear
 	vdp.WriteControl(0, 0x8000)
 
 	// Should now return live value
-	readHV := vdp.ReadHVCounter()
-	if readHV == latchedHV {
+	if readHV := vdp.ReadHVCounterAtCycle(400 * systemCyclesPerM68KCycle); readHV == latchedHV {
 		t.Error("after latch release, should return live HV value")
 	}
 }
@@ -1290,22 +1277,19 @@ func TestVDP_HVCounterLatch_ReleaseOnRegWrite(t *testing.T) {
 func TestVDP_HBlankFlag(t *testing.T) {
 	vdp := makeTestVDP()
 
-	// Initially HBlank should be false
-	status := vdp.ReadControl(0)
-	if status&(1<<2) != 0 {
+	// Before any scanline HBlank is clear
+	if status := vdp.ReadControl(0); status&(1<<2) != 0 {
 		t.Error("HBlank should be clear initially")
 	}
 
-	vdp.SetHBlank(true)
-	status = vdp.ReadControl(0)
-	if status&(1<<2) == 0 {
-		t.Error("HBlank should be set after SetHBlank(true)")
+	// HBlank follows the access time: clear in the active part of the
+	// line, set in its last ~27%.
+	vdp.BeginScanline(1000, testLineSystemCycles)
+	if status := vdp.ReadControl(1000 + 100); status&(1<<2) != 0 {
+		t.Error("HBlank should be clear early in the line")
 	}
-
-	vdp.SetHBlank(false)
-	status = vdp.ReadControl(0)
-	if status&(1<<2) != 0 {
-		t.Error("HBlank should be clear after SetHBlank(false)")
+	if status := vdp.ReadControl(1000 + testLineSystemCycles - 10); status&(1<<2) == 0 {
+		t.Error("HBlank should be set late in the line")
 	}
 }
 
@@ -1506,7 +1490,7 @@ func TestVDP_HVCounter_InterlaceMode1(t *testing.T) {
 	// Output V byte = (10 & 0xFE) | 0 = 0x0A
 	vdp.StartScanline(10)
 	vdp.oddField = false
-	hv := vdp.ReadHVCounter()
+	hv := vdp.ReadHVCounterAtCycle(0)
 	vByte := hv >> 8
 	if vByte != 0x0A {
 		t.Errorf("mode 1, line 10, even: expected V=0x0A, got 0x%02X", vByte)
@@ -1515,7 +1499,7 @@ func TestVDP_HVCounter_InterlaceMode1(t *testing.T) {
 	// Line 10, odd field: V=10, V8=1
 	// Output V byte = (10 & 0xFE) | 1 = 0x0B
 	vdp.oddField = true
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	vByte = hv >> 8
 	if vByte != 0x0B {
 		t.Errorf("mode 1, line 10, odd: expected V=0x0B, got 0x%02X", vByte)
@@ -1525,7 +1509,7 @@ func TestVDP_HVCounter_InterlaceMode1(t *testing.T) {
 	// Output V byte = (11 & 0xFE) | 0 = 0x0A (bit 0 of V dropped, replaced by V8=0)
 	vdp.StartScanline(11)
 	vdp.oddField = false
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	vByte = hv >> 8
 	if vByte != 0x0A {
 		t.Errorf("mode 1, line 11, even: expected V=0x0A, got 0x%02X", vByte)
@@ -1534,7 +1518,7 @@ func TestVDP_HVCounter_InterlaceMode1(t *testing.T) {
 	// Line 11, odd field: V=11, V8=1
 	// Output V byte = (11 & 0xFE) | 1 = 0x0B
 	vdp.oddField = true
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	vByte = hv >> 8
 	if vByte != 0x0B {
 		t.Errorf("mode 1, line 11, odd: expected V=0x0B, got 0x%02X", vByte)
@@ -1549,7 +1533,7 @@ func TestVDP_HVCounter_InterlaceMode3(t *testing.T) {
 	// Output = (0 & 0xFE) | (0>>8) = 0x00
 	vdp.StartScanline(0)
 	vdp.oddField = false
-	hv := vdp.ReadHVCounter()
+	hv := vdp.ReadHVCounterAtCycle(0)
 	vByte := hv >> 8
 	if vByte != 0x00 {
 		t.Errorf("mode 3, line 0, even: expected V=0x00, got 0x%02X", vByte)
@@ -1559,7 +1543,7 @@ func TestVDP_HVCounter_InterlaceMode3(t *testing.T) {
 	// Output = (2 & 0xFE) | (2>>8) = 0x02
 	vdp.StartScanline(1)
 	vdp.oddField = false
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	vByte = hv >> 8
 	if vByte != 0x02 {
 		t.Errorf("mode 3, line 1, even: expected V=0x02, got 0x%02X", vByte)
@@ -1569,7 +1553,7 @@ func TestVDP_HVCounter_InterlaceMode3(t *testing.T) {
 	// Output = (0x100 & 0xFE) | (0x100>>8) = 0x00 | 0x01 = 0x01
 	vdp.StartScanline(128)
 	vdp.oddField = false
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	vByte = hv >> 8
 	if vByte != 0x01 {
 		t.Errorf("mode 3, line 128, even: expected V=0x01, got 0x%02X", vByte)
@@ -1578,7 +1562,7 @@ func TestVDP_HVCounter_InterlaceMode3(t *testing.T) {
 	// Line 128, odd field: doubled V = 128*2+1 = 257 = 0x101
 	// Output = (0x101 & 0xFE) | (0x101>>8) = 0x00 | 0x01 = 0x01
 	vdp.oddField = true
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	vByte = hv >> 8
 	if vByte != 0x01 {
 		t.Errorf("mode 3, line 128, odd: expected V=0x01, got 0x%02X", vByte)
@@ -1590,7 +1574,7 @@ func TestVDP_HVCounter_NonInterlaceUnchanged(t *testing.T) {
 	// No interlace (default)
 
 	vdp.StartScanline(42)
-	hv := vdp.ReadHVCounter()
+	hv := vdp.ReadHVCounterAtCycle(0)
 	vByte := hv >> 8
 	if vByte != 42 {
 		t.Errorf("non-interlace, line 42: expected V=42, got %d", vByte)
@@ -1598,7 +1582,7 @@ func TestVDP_HVCounter_NonInterlaceUnchanged(t *testing.T) {
 
 	// oddField should have no effect on readout
 	vdp.oddField = true
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	vByte = hv >> 8
 	if vByte != 42 {
 		t.Errorf("non-interlace, line 42, oddField=true: expected V=42, got %d", vByte)
@@ -1612,11 +1596,11 @@ func TestVDP_HVCounter_InterlaceLatch(t *testing.T) {
 
 	vdp.StartScanline(10)
 	vdp.oddField = true
-	vdp.LatchHVCounter()
+	vdp.LatchHVCounter(0)
 
 	// Latched value should use interlace formatting
 	// V=10, V8=1: output = (10 & 0xFE) | 1 = 0x0B
-	hv := vdp.ReadHVCounter()
+	hv := vdp.ReadHVCounterAtCycle(0)
 	vByte := hv >> 8
 	if vByte != 0x0B {
 		t.Errorf("latched interlace mode 1: expected V=0x0B, got 0x%02X", vByte)
@@ -1625,7 +1609,7 @@ func TestVDP_HVCounter_InterlaceLatch(t *testing.T) {
 	// Changing state shouldn't affect the latched value
 	vdp.StartScanline(50)
 	vdp.oddField = false
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	if hv>>8 != 0x0B {
 		t.Errorf("latched value should persist, expected V=0x0B, got 0x%02X", hv>>8)
 	}
@@ -1701,7 +1685,7 @@ func TestVDP_PAL_V30_VCounter_ActiveLines(t *testing.T) {
 	// Lines 0-239 should map directly
 	for _, line := range []int{0, 100, 239} {
 		vdp.StartScanline(line)
-		hv := vdp.ReadHVCounter()
+		hv := vdp.ReadHVCounterAtCycle(0)
 		v := hv >> 8
 		if v != uint16(line) {
 			t.Errorf("PAL V30 line %d: expected V=%d, got %d", line, line, v)
@@ -1715,7 +1699,7 @@ func TestVDP_PAL_V30_VCounter_Jump(t *testing.T) {
 
 	// Line 266 should be 0x0A (266 & 0xFF = 10 = 0x0A)
 	vdp.StartScanline(266)
-	hv := vdp.ReadHVCounter()
+	hv := vdp.ReadHVCounterAtCycle(0)
 	v := hv >> 8
 	if v != 0x0A {
 		t.Errorf("PAL V30 line 266: expected V=0x0A, got 0x%02X", v)
@@ -1723,7 +1707,7 @@ func TestVDP_PAL_V30_VCounter_Jump(t *testing.T) {
 
 	// Line 267 should jump to 0xD2
 	vdp.StartScanline(267)
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	v = hv >> 8
 	if v != 0xD2 {
 		t.Errorf("PAL V30 line 267: expected V=0xD2, got 0x%02X", v)
@@ -1731,7 +1715,7 @@ func TestVDP_PAL_V30_VCounter_Jump(t *testing.T) {
 
 	// Line 312 should be 0xFF (0xD2 + (312-267) = 0xD2 + 45 = 0xFF)
 	vdp.StartScanline(312)
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	v = hv >> 8
 	if v != 0xFF {
 		t.Errorf("PAL V30 line 312: expected V=0xFF, got 0x%02X", v)
@@ -1744,7 +1728,7 @@ func TestVDP_PAL_V28_VCounter_Unchanged(t *testing.T) {
 
 	// Line 258: should be 0x02 (258 & 0xFF)
 	vdp.StartScanline(258)
-	hv := vdp.ReadHVCounter()
+	hv := vdp.ReadHVCounterAtCycle(0)
 	v := hv >> 8
 	if v != 0x02 {
 		t.Errorf("PAL V28 line 258: expected V=0x02, got 0x%02X", v)
@@ -1752,7 +1736,7 @@ func TestVDP_PAL_V28_VCounter_Unchanged(t *testing.T) {
 
 	// Line 259: should jump to 0xCA
 	vdp.StartScanline(259)
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	v = hv >> 8
 	if v != 0xCA {
 		t.Errorf("PAL V28 line 259: expected V=0xCA, got 0x%02X", v)
@@ -1764,7 +1748,7 @@ func TestVDP_NTSC_VCounter_Unchanged(t *testing.T) {
 
 	// Line 234: should be 234
 	vdp.StartScanline(234)
-	hv := vdp.ReadHVCounter()
+	hv := vdp.ReadHVCounterAtCycle(0)
 	v := hv >> 8
 	if v != 234 {
 		t.Errorf("NTSC line 234: expected V=234, got %d", v)
@@ -1772,7 +1756,7 @@ func TestVDP_NTSC_VCounter_Unchanged(t *testing.T) {
 
 	// Line 235: should jump to 0xE5
 	vdp.StartScanline(235)
-	hv = vdp.ReadHVCounter()
+	hv = vdp.ReadHVCounterAtCycle(0)
 	v = hv >> 8
 	if v != 0xE5 {
 		t.Errorf("NTSC line 235: expected V=0xE5, got 0x%02X", v)
@@ -1860,8 +1844,7 @@ func TestVDP_ReadHVCounterAtCycle_Latched(t *testing.T) {
 
 	vdp.StartScanline(10)
 	vdp.BeginScanline(1000, 488)
-	vdp.UpdateHCounter(100, 488)
-	vdp.LatchHVCounter()
+	vdp.LatchHVCounter(1100)
 
 	latchedHV := vdp.ReadHVCounterAtCycle(1000)
 
@@ -1880,13 +1863,24 @@ func TestVDP_ReadHVCounterAtCycle_NoTracking(t *testing.T) {
 	vdp := makeTestVDP()
 	vdp.StartScanline(10)
 	// Don't call BeginScanline - scanlineTotalCycles remains 0
-	vdp.UpdateHCounter(200, 488)
 
-	// Should fall back to stored hCounter
-	hv := vdp.ReadHVCounterAtCycle(500)
-	h := hv & 0xFF
-	if h != uint16(vdp.hCounter) {
-		t.Errorf("with no tracking, expected stored hCounter=0x%02X, got 0x%02X", vdp.hCounter, h)
+	// No line timing yet: H reads 0
+	if h := vdp.ReadHVCounterAtCycle(500) & 0xFF; h != 0 {
+		t.Errorf("with no line timing, expected H=0, got 0x%02X", h)
+	}
+}
+
+func TestVDP_ReadHVCounterAtCycle_BeforeLineStart(t *testing.T) {
+	vdp := makeTestVDP()
+	vdp.StartScanline(10)
+	vdp.BeginScanline(1000, testLineSystemCycles)
+
+	// A time before the line start reads H=0 and no HBlank
+	if h := vdp.ReadHVCounterAtCycle(900) & 0xFF; h != 0 {
+		t.Errorf("before line start, expected H=0, got 0x%02X", h)
+	}
+	if vdp.isHBlankAtCycle(900) {
+		t.Error("before line start, HBlank should be clear")
 	}
 }
 
@@ -2209,12 +2203,12 @@ func TestVDP_DMA_NotBusyWithoutScanlineCycles(t *testing.T) {
 	vdp.WriteControl(0, 0x9600)
 	vdp.WriteControl(0, 0x9700)
 
-	// Trigger DMA with cycle=0 (like Z80 or pre-BeginScanline)
+	// Trigger DMA with cycle=0 (before BeginScanline)
 	vdp.WriteControl(0, 0x4000)
 	vdp.WriteControl(0, 0x0080)
 
-	// With scanlineTotalCycles=0, dmaEndCycle=triggerCycle=0
-	// ReadControl with cycle=0: guard (cycle > 0) prevents busy
+	// With scanlineTotalCycles=0, dmaEndCycle=triggerCycle=0, so the DMA
+	// is never busy
 	status := vdp.ReadControl(0)
 	if status&(1<<1) != 0 {
 		t.Error("DMA should not appear busy without scanline timing")
@@ -2257,15 +2251,15 @@ func TestVDP_DMA68K_StallCycles(t *testing.T) {
 	vdp.WriteControl(triggerCycle, 0x0080)
 
 	// First call should return 488 stall cycles
-	stall := vdp.DMAStallCycles()
+	stall := vdp.DMAStallSystemCycles()
 	if stall != 488 {
-		t.Errorf("DMAStallCycles() = %d, want 488", stall)
+		t.Errorf("DMAStallSystemCycles() = %d, want 488", stall)
 	}
 
 	// Second call should return 0 (read-and-clear)
-	stall = vdp.DMAStallCycles()
+	stall = vdp.DMAStallSystemCycles()
 	if stall != 0 {
-		t.Errorf("DMAStallCycles() second call = %d, want 0", stall)
+		t.Errorf("DMAStallSystemCycles() second call = %d, want 0", stall)
 	}
 }
 
@@ -2295,9 +2289,9 @@ func TestVDP_DMAFill_NoStall(t *testing.T) {
 	// Trigger fill
 	vdp.WriteData(triggerCycle, 0xFF00)
 
-	stall := vdp.DMAStallCycles()
+	stall := vdp.DMAStallSystemCycles()
 	if stall != 0 {
-		t.Errorf("DMAStallCycles() after fill = %d, want 0", stall)
+		t.Errorf("DMAStallSystemCycles() after fill = %d, want 0", stall)
 	}
 }
 
@@ -2332,9 +2326,9 @@ func TestVDP_DMACopy_NoStall(t *testing.T) {
 	vdp.WriteControl(triggerCycle, 0x4200)
 	vdp.WriteControl(triggerCycle, 0x00C0)
 
-	stall := vdp.DMAStallCycles()
+	stall := vdp.DMAStallSystemCycles()
 	if stall != 0 {
-		t.Errorf("DMAStallCycles() after copy = %d, want 0", stall)
+		t.Errorf("DMAStallSystemCycles() after copy = %d, want 0", stall)
 	}
 }
 
@@ -2362,9 +2356,9 @@ func TestVDP_DMA68K_NoStallWithoutScanlineCycles(t *testing.T) {
 	vdp.WriteControl(0, 0x0080)
 
 	// Without BeginScanline, dmaEndCycle == triggerCycle, so no stall
-	stall := vdp.DMAStallCycles()
+	stall := vdp.DMAStallSystemCycles()
 	if stall != 0 {
-		t.Errorf("DMAStallCycles() without scanline timing = %d, want 0", stall)
+		t.Errorf("DMAStallSystemCycles() without scanline timing = %d, want 0", stall)
 	}
 }
 
@@ -2424,10 +2418,10 @@ func TestVDP_DMA_BoundarySpanning_ActiveToVBlank(t *testing.T) {
 	vdp.WriteControl(triggerCycle, 0x4000)
 	vdp.WriteControl(triggerCycle, 0x0080)
 
-	stall := vdp.DMAStallCycles()
+	stall := vdp.DMAStallSystemCycles()
 	expectedStall := int(expectedEnd - triggerCycle)
 	if stall != expectedStall {
-		t.Errorf("DMAStallCycles() active->VBlank = %d, want %d", stall, expectedStall)
+		t.Errorf("DMAStallSystemCycles() active->VBlank = %d, want %d", stall, expectedStall)
 	}
 }
 
@@ -2468,6 +2462,30 @@ func TestVDP_DMA_BoundarySpanning_VBlankToActive(t *testing.T) {
 	if endCycle != expectedEnd {
 		t.Errorf("dmaCalcEndCycle VBlank->active = %d, want %d (first=%d, second=%d)",
 			endCycle, expectedEnd, firstDuration, secondDuration)
+	}
+}
+
+func TestVDP_DMA_BoundarySpanning_ThreeRegions(t *testing.T) {
+	// A long DMA started near the end of VBlank runs through the whole
+	// active display and into the next VBlank, each region at its own
+	// rate. H40 68K->VDP: VBlank 205 bytes/line, active 18 bytes/line.
+	vdp := makeTestVDP()
+	vdp.regs[12] = 0x81
+	vdp.regs[1] = 0x54     // DMA + display enabled
+	vdp.StartScanline(260) // 262 total, 2 lines left in VBlank
+	vdp.vBlank = true
+
+	triggerCycle := uint64(5000)
+	vdp.BeginScanline(triggerCycle, 488)
+
+	// 2 VBlank lines (410 bytes) + 224 active lines (4032 bytes) + 100
+	// bytes in the next VBlank.
+	totalBytes := 410 + 4032 + 100
+	endCycle := vdp.dmaCalcEndCycle(triggerCycle, totalBytes, 0)
+
+	expectedEnd := triggerCycle + uint64(2*488+224*488+(100*488)/205)
+	if endCycle != expectedEnd {
+		t.Errorf("dmaCalcEndCycle VBlank->active->VBlank = %d, want %d", endCycle, expectedEnd)
 	}
 }
 
@@ -2559,9 +2577,9 @@ func TestVDP_DMA_BoundarySpanning_Fill(t *testing.T) {
 	vdp.WriteControl(triggerCycle, 0x0080)
 	vdp.WriteData(triggerCycle, 0xFF00)
 
-	stall := vdp.DMAStallCycles()
+	stall := vdp.DMAStallSystemCycles()
 	if stall != 0 {
-		t.Errorf("DMAStallCycles() after fill = %d, want 0 (fill doesn't stall 68K)", stall)
+		t.Errorf("DMAStallSystemCycles() after fill = %d, want 0 (fill doesn't stall 68K)", stall)
 	}
 }
 

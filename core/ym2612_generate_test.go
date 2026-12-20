@@ -5,123 +5,91 @@ package core
 
 import "testing"
 
-// --- Cycle accumulation tests ---
+// ymTestGen drives a YM2612 for tests in 68K cycles: 144 cycles per native
+// sample, with the native samples held down to 48 kHz. This is the output
+// the per-scanline loop produced, so golden values taken from it stay
+// valid for the chip's synthesis now that the emulator steps the chip one
+// native sample at a time.
+type ymTestGen struct {
+	cycleAccum  int
+	resampAccum int
+	buf         []int16
+}
 
-func TestGenerate_ZeroCyclesNoOutput(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-	y.GenerateSamples(0)
-	buf := y.GetBuffer()
-	if len(buf) != 0 {
-		t.Errorf("0 cycles should produce empty buffer, got len=%d", len(buf))
+// ymTestGenNativeRate is the native sample rate of the NTSC test chips
+// (7670454 / 144).
+const ymTestGenNativeRate = 7670454 / 144
+
+var ymTestGens = map[*YM2612]*ymTestGen{}
+
+func ymGen(y *YM2612) *ymTestGen {
+	g, ok := ymTestGens[y]
+	if !ok {
+		g = &ymTestGen{}
+		ymTestGens[y] = g
+	}
+	return g
+}
+
+// ymGenerate runs y for the given number of 68K cycles, keeping the
+// 48 kHz output for ymTakeBuffer.
+func ymGenerate(y *YM2612, cycles int) {
+	g := ymGen(y)
+	g.cycleAccum += cycles
+	for g.cycleAccum >= 144 {
+		g.cycleAccum -= 144
+		y.Step()
+		g.resampAccum += sampleRate
+		if g.resampAccum >= ymTestGenNativeRate {
+			g.resampAccum -= ymTestGenNativeRate
+			l, r := y.Output()
+			g.buf = append(g.buf, l, r)
+		}
 	}
 }
 
-func TestGenerate_LessThan144CyclesNoOutput(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-	y.GenerateSamples(143)
-	buf := y.GetBuffer()
-	if len(buf) != 0 {
-		t.Errorf("143 cycles should produce empty buffer, got len=%d", len(buf))
+// ymTakeBuffer returns the output kept by ymGenerate and clears it.
+func ymTakeBuffer(y *YM2612) []int16 {
+	g := ymGen(y)
+	out := g.buf
+	g.buf = nil
+	return out
+}
+
+// --- Native sample step tests ---
+
+func TestYM2612_StepProducesOneSample(t *testing.T) {
+	y := setupTestChannel(7)
+	before := y.nativeSampleCount
+	y.Step()
+	if y.nativeSampleCount != before+1 {
+		t.Errorf("nativeSampleCount = %d, want %d", y.nativeSampleCount, before+1)
+	}
+	l, r := y.Output()
+	if l != y.lastOut[0] || r != y.lastOut[1] {
+		t.Errorf("Output = (%d, %d), want lastOut (%d, %d)", l, r, y.lastOut[0], y.lastOut[1])
 	}
 }
 
-func TestGenerate_Exactly144CyclesProcesses(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-	y.GenerateSamples(144)
-	// cycleAccum should be 0 (all consumed)
-	if y.cycleAccum != 0 {
-		t.Errorf("144 cycles: cycleAccum should be 0, got %d", y.cycleAccum)
+func TestYM2612_OutputHeldUntilStep(t *testing.T) {
+	y := setupTestChannel(7)
+	for i := 0; i < 20; i++ {
+		y.Step()
+	}
+	l1, r1 := y.Output()
+	// Register writes do not produce output until the next step.
+	y.WritePort(0, 0x28)
+	y.WritePort(1, 0x00)
+	l2, r2 := y.Output()
+	if l1 != l2 || r1 != r2 {
+		t.Errorf("Output changed without a step: (%d, %d) -> (%d, %d)", l1, r1, l2, r2)
 	}
 }
 
-func TestGenerate_FractionalCycleCarryOver(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-	y.GenerateSamples(143) // Not enough for one native sample
-	if y.cycleAccum != 143 {
-		t.Errorf("after 143 cycles: cycleAccum should be 143, got %d", y.cycleAccum)
-	}
-	y.GenerateSamples(1) // 143 + 1 = 144, now processes
-	if y.cycleAccum != 0 {
-		t.Errorf("after 143+1 cycles: cycleAccum should be 0, got %d", y.cycleAccum)
-	}
-}
-
-func TestGenerate_CycleAccumPersists(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-	y.GenerateSamples(100)
-	y.GenerateSamples(100) // 200 total >= 144
-	// Should have processed at least one native sample
-	// cycleAccum should be 200 - 144 = 56
-	if y.cycleAccum != 56 {
-		t.Errorf("after 100+100 cycles: cycleAccum should be 56, got %d", y.cycleAccum)
-	}
-}
-
-// --- Bresenham resampling tests ---
-
-func TestGenerate_SampleCountOneFrame(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-	y.GenerateSamples(7670454 / 60) // ~1 frame
-	buf := y.GetBuffer()
-	stereoSamples := len(buf) / 2
-	// Expected: 48000/60 = 800 samples per frame, allow +/-1
-	if stereoSamples < 799 || stereoSamples > 801 {
-		t.Errorf("one frame: got %d stereo samples, want ~800", stereoSamples)
-	}
-}
-
-func TestGenerate_SampleCountMultipleFrames(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-	cyclesPerFrame := 7670454 / 60
-	totalSamples := 0
-	for i := 0; i < 10; i++ {
-		y.GenerateSamples(cyclesPerFrame)
-		buf := y.GetBuffer()
-		totalSamples += len(buf) / 2
-	}
-	// 10 frames * 800 = 8000, allow +/-5
-	if totalSamples < 7995 || totalSamples > 8005 {
-		t.Errorf("10 frames: got %d total stereo samples, want ~8000", totalSamples)
-	}
-}
-
-func TestGenerate_StereoFormat(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
-	if len(buf)%2 != 0 {
-		t.Errorf("buffer length should be even (stereo), got %d", len(buf))
-	}
-}
-
-func TestGenerate_ResampAccumPersists(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-	totalLen := 0
-	// Generate many small cycle counts
-	for i := 0; i < 200; i++ {
-		y.GenerateSamples(144) // One native sample each
-	}
-	buf := y.GetBuffer()
-	totalLen = len(buf) / 2
-	// 200 native samples at ~53kHz -> ~181 output samples at 48kHz
-	if totalLen == 0 {
-		t.Error("200 native samples should produce some output")
-	}
-	if totalLen > 200 {
-		t.Errorf("output samples (%d) should not exceed native samples (200)", totalLen)
-	}
-}
-
-func TestGenerate_BufferResetOnGet(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-	y.GenerateSamples(7670454 / 60)
-	buf1 := y.GetBuffer()
-	if len(buf1) == 0 {
-		t.Fatal("expected non-empty first buffer")
-	}
-	buf2 := y.GetBuffer()
-	if len(buf2) != 0 {
-		t.Errorf("second GetBuffer should be empty, got len=%d", len(buf2))
+func TestYM2612_InitialOutputSilent(t *testing.T) {
+	y := NewYM2612()
+	if l, r := y.Output(); l != 0 || r != 0 {
+		t.Errorf("Output before any step = (%d, %d), want (0, 0)", l, r)
 	}
 }
 
@@ -130,9 +98,9 @@ func TestGenerate_BufferResetOnGet(t *testing.T) {
 func TestGenerate_SilenceNoKeys(t *testing.T) {
 	// With ladder effect: each of 6 channels (panL=true, panR=true)
 	// outputs applyLadder(0, true) = 128 per L/R. Sum = 768. After >>1 = 384.
-	y := NewYM2612(7670454, 48000)
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	y := NewYM2612()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 	for i, s := range buf {
 		if s != 384 {
 			t.Errorf("no keys: sample[%d]=%d, want 384", i, s)
@@ -143,8 +111,8 @@ func TestGenerate_SilenceNoKeys(t *testing.T) {
 
 func TestGenerate_SingleChannelOutput(t *testing.T) {
 	y := setupTestChannel(7) // Algo 7: all carriers
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 	nonZero := false
 	for _, s := range buf {
 		if s != 0 {
@@ -160,8 +128,8 @@ func TestGenerate_SingleChannelOutput(t *testing.T) {
 func TestGenerate_TwoChannelSum(t *testing.T) {
 	// Single channel
 	y1 := setupTestChannel(7)
-	y1.GenerateSamples(7670454 / 60)
-	buf1 := y1.GetBuffer()
+	ymGenerate(y1, 7670454/60)
+	buf1 := ymTakeBuffer(y1)
 
 	// Two channels at different frequencies
 	y2 := setupTestChannel(7)
@@ -208,15 +176,12 @@ func TestGenerate_TwoChannelSum(t *testing.T) {
 	y2.WritePort(0, 0x28)
 	y2.WritePort(1, 0xF1)
 
-	y2.GenerateSamples(7670454 / 60)
-	buf2 := y2.GetBuffer()
+	ymGenerate(y2, 7670454/60)
+	buf2 := ymTakeBuffer(y2)
 
 	// Two-channel output should differ from single-channel
 	differs := false
-	minLen := len(buf1)
-	if len(buf2) < minLen {
-		minLen = len(buf2)
-	}
+	minLen := min(len(buf1), len(buf2))
 	for i := 0; i < minLen; i++ {
 		if buf1[i] != buf2[i] {
 			differs = true
@@ -229,7 +194,7 @@ func TestGenerate_TwoChannelSum(t *testing.T) {
 }
 
 func TestGenerate_DACThroughGenerate(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable DAC and write non-center sample
 	y.WritePort(0, 0x2B)
@@ -237,8 +202,8 @@ func TestGenerate_DACThroughGenerate(t *testing.T) {
 	y.WritePort(0, 0x2A)
 	y.WritePort(1, 0xFF) // Max DAC sample
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	nonZero := false
 	for _, s := range buf {
@@ -261,8 +226,8 @@ func TestGenerate_DACMixedWithFM(t *testing.T) {
 	y.WritePort(0, 0x2A)
 	y.WritePort(1, 0xFF)
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	nonZero := false
 	for _, s := range buf {
@@ -278,90 +243,28 @@ func TestGenerate_DACMixedWithFM(t *testing.T) {
 
 // --- Scaling and clamping tests ---
 
-func TestGenerate_ScalingFactor(t *testing.T) {
-	y := setupMaxOutputYM2612()
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
-	for i, s := range buf {
-		if s < -32768 || s > 32767 {
-			t.Errorf("sample[%d]=%d outside int16 range", i, s)
-			break
-		}
-	}
-}
-
 func TestGenerate_ScalingReducesAmplitude(t *testing.T) {
 	// Without >>1 scaling, 6 channels at max (~8288 each with ladder) would
 	// sum to ~49728 which exceeds int16 range. With >>1: max ~24864.
-	// Verify: 6-channel output stays in int16 range (scaling is working),
-	// and the max output is below what unscaled would produce.
 	y := setupMaxOutputYM2612()
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
-
-	var maxAbs int16
-	for _, s := range buf {
-		if s > maxAbs {
-			maxAbs = s
-		}
-		if -s > maxAbs {
-			maxAbs = -s
-		}
+	var maxAbs int32
+	for i := 0; i < 1000; i++ {
+		y.Step()
+		l, r := y.Output()
+		maxAbs = max(maxAbs, int32(l), -int32(l), int32(r), -int32(r))
 	}
-
-	// Max should be well below unscaled max (6 * 8160 = 48960)
-	// and within int16 range (32767)
-	if maxAbs > 32767 {
-		t.Errorf("scaled max (%d) exceeds int16 range", maxAbs)
-	}
-	// With >>1 scaling, max should be around 24864 - verify it's not 0
 	if maxAbs == 0 {
 		t.Error("6 channels at max should produce non-zero output")
 	}
-}
-
-func TestGenerate_OutputNeverExceedsInt16(t *testing.T) {
-	y := setupMaxOutputYM2612()
-	// Generate multiple frames
-	for frame := 0; frame < 5; frame++ {
-		y.GenerateSamples(7670454 / 60)
-		buf := y.GetBuffer()
-		for i, s := range buf {
-			if s < -32768 || s > 32767 {
-				t.Fatalf("frame %d sample[%d]=%d outside int16 range", frame, i, s)
-			}
-		}
-	}
-}
-
-func TestGenerate_OutputClampsAtExtremes(t *testing.T) {
-	y := setupMaxOutputYM2612()
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
-
-	// Just verify no overflow wrapping occurred (no sign changes from
-	// what should be large positive sums becoming negative)
-	if len(buf) == 0 {
-		t.Fatal("expected non-empty buffer")
-	}
-	// Buffer values should be within int16 range - tested above,
-	// but also verify we get some non-zero output
-	nonZero := false
-	for _, s := range buf {
-		if s != 0 {
-			nonZero = true
-			break
-		}
-	}
-	if !nonZero {
-		t.Error("max output config should produce non-zero samples")
+	if maxAbs > 24864 {
+		t.Errorf("scaled max (%d) exceeds the halved 6-channel maximum 24864", maxAbs)
 	}
 }
 
 // --- EG/LFO/Timer integration tests ---
 
 func TestGenerate_EGProgressesDuringGenerate(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up ch0 with slow AR so we can see EG progress
 	y.WritePort(0, 0xB0)
@@ -389,7 +292,7 @@ func TestGenerate_EGProgressesDuringGenerate(t *testing.T) {
 	}
 
 	// Generate 1 frame
-	y.GenerateSamples(7670454 / 60)
+	ymGenerate(y, 7670454/60)
 
 	// EG level should have decreased from 0x3FF
 	if y.ch[0].op[0].egLevel >= 0x3FF {
@@ -399,7 +302,7 @@ func TestGenerate_EGProgressesDuringGenerate(t *testing.T) {
 }
 
 func TestGenerate_LFOProgressesDuringGenerate(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable LFO with fast frequency
 	y.WritePort(0, 0x22)
@@ -410,7 +313,7 @@ func TestGenerate_LFOProgressesDuringGenerate(t *testing.T) {
 	}
 
 	// Generate 1 frame
-	y.GenerateSamples(7670454 / 60)
+	ymGenerate(y, 7670454/60)
 
 	if y.lfoStep == 0 {
 		t.Error("after 1 frame with fastest LFO, lfoStep should have advanced")
@@ -418,7 +321,7 @@ func TestGenerate_LFOProgressesDuringGenerate(t *testing.T) {
 }
 
 func TestGenerate_TimerOverflowDuringGenerate(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Timer A: period=1023 (overflows after 1 tick)
 	y.WritePort(0, 0x24)
@@ -430,8 +333,8 @@ func TestGenerate_TimerOverflowDuringGenerate(t *testing.T) {
 	y.WritePort(0, 0x27)
 	y.WritePort(1, 0x05) // load + enable
 
-	// Generate enough for at least one timer tick
-	y.GenerateSamples(144) // One native sample = one timer step
+	// One native sample = one timer step
+	y.Step()
 
 	if !y.timerAOver {
 		t.Error("Timer A should have overflowed after 1 native sample with period=1023")
@@ -441,7 +344,7 @@ func TestGenerate_TimerOverflowDuringGenerate(t *testing.T) {
 // setupMaxOutputYM2612 creates a YM2612 with all 6 channels configured at
 // maximum output (algo 7, all ops TL=0, instant attack, all keyed on).
 func setupMaxOutputYM2612() *YM2612 {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	for ch := 0; ch < 6; ch++ {
 		part := uint8(0)

@@ -382,7 +382,7 @@ func TestOutput_FeedbackZeroDisabled(t *testing.T) {
 // --- opOut tests ---
 
 func TestOutput_OpOutModulationShiftsPhase(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	_ = y
 
 	// Create two operators at same phase

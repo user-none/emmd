@@ -8,7 +8,7 @@ import "testing"
 // --- EG State Transitions ---
 
 func TestEG_AttackToDecay(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := &ymOperator{
 		egState: egAttack,
 		egLevel: 0x3FF,
@@ -45,7 +45,7 @@ func TestEG_DecayToSustainMultipleD1L(t *testing.T) {
 	}
 
 	for _, tt := range tests {
-		y := NewYM2612(7670454, 48000)
+		y := NewYM2612()
 		op := &ymOperator{
 			egState: egDecay,
 			egLevel: 0,
@@ -72,7 +72,7 @@ func TestEG_DecayToSustainMultipleD1L(t *testing.T) {
 }
 
 func TestEG_SustainContinues(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := &ymOperator{
 		egState: egSustain,
 		egLevel: 0x100,
@@ -99,7 +99,7 @@ func TestEG_SustainContinues(t *testing.T) {
 }
 
 func TestEG_SustainToMax(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := &ymOperator{
 		egState: egSustain,
 		egLevel: 0x300,
@@ -120,7 +120,7 @@ func TestEG_SustainToMax(t *testing.T) {
 }
 
 func TestEG_ReleaseFromAttack(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := &ymOperator{
 		egState: egAttack,
 		egLevel: 0x200,
@@ -144,7 +144,7 @@ func TestEG_ReleaseFromAttack(t *testing.T) {
 }
 
 func TestEG_ReleaseFromDecay(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := &ymOperator{
 		egState: egDecay,
 		egLevel: 0x80,
@@ -171,7 +171,7 @@ func TestEG_ReleaseFromDecay(t *testing.T) {
 }
 
 func TestEG_ReleaseFromSustain(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := &ymOperator{
 		egState: egSustain,
 		egLevel: 0x100,
@@ -195,7 +195,7 @@ func TestEG_ReleaseFromSustain(t *testing.T) {
 }
 
 func TestEG_ReKeyFromDecay(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Setup op in decay
 	y.WritePort(0, 0x50)
@@ -231,7 +231,7 @@ func TestEG_ReKeyFromDecay(t *testing.T) {
 }
 
 func TestEG_ReKeyFromRelease(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.WritePort(0, 0x50)
 	y.WritePort(1, 0x0F) // RS=0, AR=15
@@ -262,7 +262,7 @@ func TestEG_ReKeyFromRelease(t *testing.T) {
 // --- Rate Scaling ---
 
 func TestEG_RateScalingTableDriven(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	tests := []struct {
 		rate    uint8
@@ -315,7 +315,7 @@ func TestEG_RateScalingTableDriven(t *testing.T) {
 }
 
 func TestEG_RateClampTo63(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Various combinations that exceed 63
 	tests := []struct {
@@ -340,7 +340,7 @@ func TestEG_RateClampTo63(t *testing.T) {
 }
 
 func TestEG_Rate0AlwaysFrozen(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Rate 0 should always return 0 regardless of RS/keyCode
 	for rs := uint8(0); rs <= 3; rs++ {
@@ -472,7 +472,7 @@ func TestEG_FullTableVerification(t *testing.T) {
 // --- Timing ---
 
 func TestEG_ClockDividerBy3(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// EG should step every 3rd sample clock
 	y.egClock = 0
@@ -500,7 +500,7 @@ func TestEG_ClockDividerBy3(t *testing.T) {
 func TestEG_CounterIncrementsPerFrame(t *testing.T) {
 	// One frame at 60fps has ~53267Hz / 60 ~= 888 native samples
 	// EG steps every 3 samples -> ~296 EG steps per frame
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	egSteps := 0
 	for i := 0; i < 888; i++ {
@@ -521,7 +521,7 @@ func TestEG_CounterIncrementsPerFrame(t *testing.T) {
 }
 
 func TestEG_CounterWrapsAt4096(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.egCounter = 4095
 
 	y.egClock = 2
@@ -542,7 +542,7 @@ func TestEG_CounterWrapsAt4096(t *testing.T) {
 // --- Attack curve ---
 
 func TestEG_AttackExponentialCurve(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := &ymOperator{
 		egState: egAttack,
 		egLevel: 0x3FF,
@@ -574,7 +574,7 @@ func TestEG_AttackExponentialCurve(t *testing.T) {
 }
 
 func TestEG_DecayLinear(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := &ymOperator{
 		egState: egDecay,
 		egLevel: 0,
@@ -718,7 +718,7 @@ func TestEG_HighRateTableMonotonicity(t *testing.T) {
 // --- Additional edge cases ---
 
 func TestEG_AttackRates62and63InstantDecay(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := &ymOperator{
 		egState: egAttack,
 		egLevel: 0x3FF,
@@ -744,7 +744,7 @@ func TestEG_AttackRates62and63InstantDecay(t *testing.T) {
 }
 
 func TestEG_DecayClampAt0x3FF(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := &ymOperator{
 		egState: egDecay,
 		egLevel: 0x3FE,
@@ -765,7 +765,7 @@ func TestEG_DecayClampAt0x3FF(t *testing.T) {
 }
 
 func TestEG_ReleaseClampAt0x3FF(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := &ymOperator{
 		egState: egRelease,
 		egLevel: 0x3FE,
@@ -785,7 +785,7 @@ func TestEG_ReleaseClampAt0x3FF(t *testing.T) {
 }
 
 func TestEG_SustainClampAt0x3FF(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	op := &ymOperator{
 		egState: egSustain,
 		egLevel: 0x3FE,

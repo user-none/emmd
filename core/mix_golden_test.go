@@ -4,57 +4,112 @@
 package core
 
 import (
-	"math"
 	"testing"
 
 	"github.com/user-none/go-chip-sn76489"
 )
 
-// mixBuffers replicates the mixing logic from emulator.go lines 191-209.
-// YM2612 produces stereo L/R pairs, PSG produces mono samples.
-func mixBuffers(ym2612Samples []int16, psgBuf []float32, psgCount int) []int16 {
-	ymPairs := len(ym2612Samples) / 2
-	mixCount := ymPairs
-	if psgCount < mixCount {
-		mixCount = psgCount
-	}
+// ntscFrameSystemCycles is one NTSC frame of system cycles at the first
+// frame's line width (53693175 / 15720 = 3415 system cycles per line).
+const ntscFrameSystemCycles = (53693175 / (60 * 262)) * 262
 
-	var out []int16
-
-	for i := 0; i < mixCount; i++ {
-		fmL := int32(ym2612Samples[i*2])
-		fmR := int32(ym2612Samples[i*2+1])
-		psgVal := int32(psgBuf[i])
-		mixL := clampInt32(fmL+psgVal, -32768, 32767)
-		mixR := clampInt32(fmR+psgVal, -32768, 32767)
-		out = append(out, int16(mixL), int16(mixR))
-	}
-
-	// Append remaining YM2612 stereo samples
-	if ymPairs > mixCount {
-		out = append(out, ym2612Samples[mixCount*2:]...)
-	}
-
-	// Append remaining PSG samples as stereo (mono duplicated)
-	for i := mixCount; i < psgCount; i++ {
-		s := int16(psgBuf[i])
-		out = append(out, s, s)
-	}
-
-	return out
+// newMixTestPSG returns a PSG configured as the emulator configures it for
+// NTSC.
+func newMixTestPSG() *sn76489.SN76489 {
+	psg := sn76489.New(NTSCTiming.PSGClockHz(), sampleRate, psgBufferSize, sn76489.Sega)
+	psg.SetGain(psgGain)
+	return psg
 }
 
-func lowPassStereo(buf []int16) []int16 {
-	var prevL, prevR float64
-	for i := 0; i < len(buf); i += 2 {
-		inL := float64(buf[i])
-		inR := float64(buf[i+1])
-		prevL = lpfAlpha*inL + (1-lpfAlpha)*prevL
-		prevR = lpfAlpha*inR + (1-lpfAlpha)*prevR
-		buf[i] = int16(math.Round(prevL))
-		buf[i+1] = int16(math.Round(prevR))
+// newAudioTestEmulator returns an emulator with only the audio chips, for
+// running its audio path.
+func newAudioTestEmulator(ym *YM2612, psg *sn76489.SN76489) *Emulator {
+	return &Emulator{
+		ym2612:      ym,
+		psg:         psg,
+		audioBuffer: make([]int16, 0, 2048),
+		ymBuf:       make([]int16, 0, 2*psgBufferSize),
 	}
-	return buf
+}
+
+// runAudioFrame runs the emulator's audio path, advanceAudio and mixAudio,
+// for one frame of frameSystemCycles as RunFrame does and returns the output.
+func runAudioFrame(e *Emulator, frameSystemCycles uint64) []int16 {
+	e.audioBuffer = e.audioBuffer[:0]
+	e.psg.ResetBuffer()
+	e.ymBuf = e.ymBuf[:0]
+	e.psgPaired = 0
+	end := e.systemCycles + frameSystemCycles
+	e.advanceAudio(end)
+	e.systemCycles = end
+	e.mixAudio()
+	return e.audioBuffer
+}
+
+// mixFrame returns the mixed output of one NTSC frame.
+func mixFrame(ym *YM2612, psg *sn76489.SN76489) []int16 {
+	return runAudioFrame(newAudioTestEmulator(ym, psg), ntscFrameSystemCycles)
+}
+
+// silencePSG mutes all four PSG channels.
+func silencePSG(psg *sn76489.SN76489) {
+	psg.Write(0x9F)
+	psg.Write(0xBF)
+	psg.Write(0xDF)
+	psg.Write(0xFF)
+}
+
+// psgSingleTone sets PSG channel 0 to ~440 Hz at full volume, others silent.
+func psgSingleTone(psg *sn76489.SN76489) {
+	psg.Write(0x80 | 0x0E)
+	psg.Write(0x0F)
+	psg.Write(0x90 | 0x00)
+	psg.Write(0xBF)
+	psg.Write(0xDF)
+	psg.Write(0xFF)
+}
+
+// --- Mix structure tests ---
+
+func TestMix_PSGAndYMPairedPerSample(t *testing.T) {
+	ym := setupTestChannel(7)
+	psg := newMixTestPSG()
+	psgSingleTone(psg)
+
+	e := newAudioTestEmulator(ym, psg)
+	psg.ResetBuffer()
+	e.advanceAudio(ntscFrameSystemCycles)
+	_, count := psg.GetChannelBuffers()
+	if count == 0 {
+		t.Fatal("no PSG samples in a frame")
+	}
+	if len(e.ymBuf) != 2*count {
+		t.Errorf("YM2612 entries %d, want 2 * PSG samples %d", len(e.ymBuf), count)
+	}
+}
+
+func TestMix_SamplesPerSecond(t *testing.T) {
+	// NTSC frames at the emulator's line widths give 799 to 801 output
+	// samples per frame and 48000 per second: the system clock run is at
+	// most one scanline count short (cycleDispenser), which is under one
+	// output sample, so after any whole number of seconds the count is
+	// 48000 per second or one less.
+	e := newAudioTestEmulator(NewYM2612(), newMixTestPSG())
+	lines := newCycleDispenser(NTSCTiming.SystemClockHz, NTSCTiming.FPS, NTSCTiming.Scanlines)
+	total := 0
+	for s := 1; s <= 10; s++ {
+		for f := 0; f < NTSCTiming.FPS; f++ {
+			frameSystemCycles := uint64(lines.Next()) * uint64(NTSCTiming.Scanlines)
+			n := len(runAudioFrame(e, frameSystemCycles)) / 2
+			if n < 799 || n > 801 {
+				t.Errorf("second %d frame %d: %d samples, want 799 to 801", s, f, n)
+			}
+			total += n
+		}
+		if want := s * sampleRate; total != want && total != want-1 {
+			t.Errorf("after %d seconds: %d samples, want %d or %d", s, total, want-1, want)
+		}
+	}
 }
 
 // --- Mix Golden Tests ---
@@ -62,69 +117,33 @@ func lowPassStereo(buf []int16) []int16 {
 func TestMixGolden_YM2612Only(t *testing.T) {
 	// YM2612 ch0 algo 7 + PSG silent
 	ym := setupTestChannel(7)
-	psg := sn76489.New(3579545, 48000, 1024, sn76489.Sega)
-	psg.SetGain(1898.0)
+	psg := newMixTestPSG()
+	silencePSG(psg)
 
-	// Silence all PSG channels
-	psg.Write(0x9F)
-	psg.Write(0xBF)
-	psg.Write(0xDF)
-	psg.Write(0xFF)
-
-	// Generate one frame
-	cyclesPerScanline := (7670454 / 60) / 262
-	z80CyclesPerScanline := (3579545 / 60) / 262
-	psg.ResetBuffer()
-	for i := 0; i < 262; i++ {
-		ym.GenerateSamples(cyclesPerScanline)
-		psg.Run(z80CyclesPerScanline)
-	}
-
-	ymBuf := ym.GetBuffer()
-	psgBuf, psgCount := psg.GetBuffer()
-	mixed := lowPassStereo(mixBuffers(ymBuf, psgBuf, psgCount))
+	mixed := mixFrame(ym, psg)
 
 	expectedFirst := []int16{
-		382, 382, 799, 799, 1241, 1241, 1720, 1720,
-		2208, 2208, 2685, 2685, 3167, 3167, 3518, 3518,
-		3775, 3775, 3962, 3962, 4098, 4098, 4197, 4197,
-		4269, 4269, 4322, 4322, 4361, 4361, 4389, 4389,
-		4409, 4409, 4424, 4424, 4435, 4435, 4443, 4443,
-		4448, 4448, 4453, 4453, 4456, 4456, 4458, 4458,
-		4460, 4460, 4461, 4461, 4462, 4462, 4462, 4462,
-		4463, 4463, 4463, 4463, 4463, 4463, 4464, 4464,
+		243, 243, 559, 559, 928, 928, 1335, 1335,
+		1789, 1789, 2258, 2258, 2721, 2721, 3194, 3194,
+		3538, 3538, 3789, 3789, 3972, 3972, 4105, 4105,
+		4202, 4202, 4273, 4273, 4325, 4325, 4363, 4363,
+		4390, 4390, 4410, 4410, 4425, 4425, 4435, 4435,
+		4443, 4443, 4449, 4449, 4453, 4453, 4456, 4456,
+		4458, 4458, 4460, 4460, 4461, 4461, 4462, 4462,
+		4462, 4462, 4463, 4463, 4463, 4463, 4463, 4463,
 	}
-	expectedHash := "3a3040f0271a898609c6f505b6836b4d563e8ddbc8d8a1e3590f7aca8d32fcc1"
+	expectedHash := "2c231e524f18b94a9746a6c6c197878c6d1cf5b6a3af947392e5cb4d45a5b050"
 
 	compareGoldenInt16(t, "Mix_YM2612Only", mixed, expectedFirst, expectedHash)
 }
 
 func TestMixGolden_PSGOnly(t *testing.T) {
 	// YM2612 no keys + PSG single tone
-	ym := NewYM2612(7670454, 48000)
-	psg := sn76489.New(3579545, 48000, 1024, sn76489.Sega)
-	psg.SetGain(1898.0)
+	ym := NewYM2612()
+	psg := newMixTestPSG()
+	psgSingleTone(psg)
 
-	// PSG: ch0 ~440Hz, vol=0 (max), others silent
-	psg.Write(0x80 | 0x0E)
-	psg.Write(0x0F)
-	psg.Write(0x90 | 0x00)
-	psg.Write(0xBF)
-	psg.Write(0xDF)
-	psg.Write(0xFF)
-
-	// Generate one frame
-	cyclesPerScanline := (7670454 / 60) / 262
-	z80CyclesPerScanline := (3579545 / 60) / 262
-	psg.ResetBuffer()
-	for i := 0; i < 262; i++ {
-		ym.GenerateSamples(cyclesPerScanline)
-		psg.Run(z80CyclesPerScanline)
-	}
-
-	ymBuf := ym.GetBuffer()
-	psgBuf, psgCount := psg.GetBuffer()
-	mixed := lowPassStereo(mixBuffers(ymBuf, psgBuf, psgCount))
+	mixed := mixFrame(ym, psg)
 
 	expectedFirst := []int16{
 		515, 515, 994, 994, 1343, 1343, 1597, 1597,
@@ -136,7 +155,7 @@ func TestMixGolden_PSGOnly(t *testing.T) {
 		2281, 2281, 2281, 2281, 2282, 2282, 2282, 2282,
 		2282, 2282, 2282, 2282, 2282, 2282, 2282, 2282,
 	}
-	expectedHash := "1390a53875ecffa9d3d519aaf8cb6748782f920ae5fe4ed80995caac01e7cb29"
+	expectedHash := "44b52f53a2482b423432825849ca8d2f291569ae9e166d500d1fc2ee1bb32492"
 
 	compareGoldenInt16(t, "Mix_PSGOnly", mixed, expectedFirst, expectedHash)
 }
@@ -144,41 +163,22 @@ func TestMixGolden_PSGOnly(t *testing.T) {
 func TestMixGolden_BothActive(t *testing.T) {
 	// YM2612 ch0 algo 7 + PSG tone
 	ym := setupTestChannel(7)
-	psg := sn76489.New(3579545, 48000, 1024, sn76489.Sega)
-	psg.SetGain(1898.0)
+	psg := newMixTestPSG()
+	psgSingleTone(psg)
 
-	// PSG: ch0 ~440Hz, vol=0 (max), others silent
-	psg.Write(0x80 | 0x0E)
-	psg.Write(0x0F)
-	psg.Write(0x90 | 0x00)
-	psg.Write(0xBF)
-	psg.Write(0xDF)
-	psg.Write(0xFF)
-
-	// Generate one frame
-	cyclesPerScanline := (7670454 / 60) / 262
-	z80CyclesPerScanline := (3579545 / 60) / 262
-	psg.ResetBuffer()
-	for i := 0; i < 262; i++ {
-		ym.GenerateSamples(cyclesPerScanline)
-		psg.Run(z80CyclesPerScanline)
-	}
-
-	ymBuf := ym.GetBuffer()
-	psgBuf, psgCount := psg.GetBuffer()
-	mixed := lowPassStereo(mixBuffers(ymBuf, psgBuf, psgCount))
+	mixed := mixFrame(ym, psg)
 
 	expectedFirst := []int16{
-		792, 792, 1612, 1612, 2349, 2349, 3042, 3042,
-		3686, 3686, 4277, 4277, 4842, 4842, 5254, 5254,
-		5554, 5554, 5773, 5773, 5933, 5933, 6049, 6049,
-		6134, 6134, 6196, 6196, 6241, 6241, 6274, 6274,
-		6298, 6298, 6315, 6315, 6328, 6328, 6337, 6337,
-		6344, 6344, 6349, 6349, 6352, 6352, 6355, 6355,
-		6357, 6357, 6358, 6358, 6359, 6359, 6360, 6360,
-		6361, 6361, 6361, 6361, 6361, 6361, 6361, 6361,
+		654, 654, 1372, 1372, 2035, 2035, 2657, 2657,
+		3267, 3267, 3850, 3850, 4396, 4396, 4929, 4929,
+		5317, 5317, 5600, 5600, 5807, 5807, 5957, 5957,
+		6067, 6067, 6147, 6147, 6205, 6205, 6248, 6248,
+		6279, 6279, 6301, 6301, 6318, 6318, 6330, 6330,
+		6338, 6338, 6345, 6345, 6349, 6349, 6353, 6353,
+		6355, 6355, 6357, 6357, 6358, 6358, 6359, 6359,
+		6360, 6360, 6361, 6361, 6361, 6361, 6361, 6361,
 	}
-	expectedHash := "b9dab231c58ec5da34b83cb490e810c2ca597e7c2f069a96673ef37da0e08f5c"
+	expectedHash := "5d517df1d75c5cc3364ee9144b38c095424dde91446a8d732ad9d2a5c4885d5e"
 
 	compareGoldenInt16(t, "Mix_BothActive", mixed, expectedFirst, expectedHash)
 }
@@ -186,8 +186,7 @@ func TestMixGolden_BothActive(t *testing.T) {
 func TestMixGolden_Clipping(t *testing.T) {
 	// YM2612 all 6 channels at max + PSG at max volume to force clipping
 	ym := setupMaxOutputYM2612()
-	psg := sn76489.New(3579545, 48000, 1024, sn76489.Sega)
-	psg.SetGain(1898.0)
+	psg := newMixTestPSG()
 
 	// PSG: all 3 tone channels at max volume, low frequency for sustained output
 	psg.Write(0x80 | 0x0E) // Ch0 tone low
@@ -197,126 +196,25 @@ func TestMixGolden_Clipping(t *testing.T) {
 	psg.Write(0x0F)        // Ch1 tone high -> 254
 	psg.Write(0xB0 | 0x00) // Ch1 vol=0 (max)
 	psg.Write(0xC0 | 0x0E) // Ch2 tone low
-	psg.Write(0x1F)        // Ch2 tone high -> 254+256=510? No: 0x0FE
+	psg.Write(0x1F)        // Ch2 tone high -> 0x1FE
 	psg.Write(0xD0 | 0x00) // Ch2 vol=0 (max)
 	psg.Write(0xFF)        // Noise vol=15 (off)
 
-	// Generate one frame
-	cyclesPerScanline := (7670454 / 60) / 262
-	z80CyclesPerScanline := (3579545 / 60) / 262
-	psg.ResetBuffer()
-	for i := 0; i < 262; i++ {
-		ym.GenerateSamples(cyclesPerScanline)
-		psg.Run(z80CyclesPerScanline)
-	}
-
-	ymBuf := ym.GetBuffer()
-	psgBuf, psgCount := psg.GetBuffer()
-	mixed := lowPassStereo(mixBuffers(ymBuf, psgBuf, psgCount))
+	mixed := mixFrame(ym, psg)
 
 	expectedFirst := []int16{
-		3002, 3002, 6333, 6333, 9594, 9594, 12908, 12908,
-		16156, 16156, 19253, 19253, 22316, 22316, 24550, 24550,
-		26178, 26178, 27365, 27365, 28230, 28230, 28861, 28861,
-		29321, 29321, 29656, 29656, 29901, 29901, 30079, 30079,
-		30209, 30209, 30303, 30303, 30372, 30372, 30423, 30423,
-		30459, 30459, 30486, 30486, 30506, 30506, 30520, 30520,
-		30530, 30530, 30538, 30538, 30543, 30543, 30547, 30547,
-		30550, 30550, 30552, 30552, 30554, 30554, 30555, 30555,
+		2169, 2169, 4894, 4894, 7712, 7712, 10599, 10599,
+		13641, 13641, 16690, 16690, 19642, 19642, 22600, 22600,
+		24757, 24757, 26329, 26329, 27475, 27475, 28311, 28311,
+		28920, 28920, 29364, 29364, 29687, 29687, 29923, 29923,
+		30095, 30095, 30221, 30221, 30312, 30312, 30379, 30379,
+		30427, 30427, 30463, 30463, 30489, 30489, 30507, 30507,
+		30521, 30521, 30531, 30531, 30538, 30538, 30544, 30544,
+		30548, 30548, 30550, 30550, 30552, 30552, 30554, 30554,
 	}
-	expectedHash := "777824c8f24feacdea40a547fc5b78d9e908205d5a696677dae1a1a27fa97a9d"
+	expectedHash := "ac94e75d5b4422ca9b8420462c5d91cb9b96bccc9edf4ae0a27bbf56326720ce"
 
 	compareGoldenInt16(t, "Mix_Clipping", mixed, expectedFirst, expectedHash)
-}
-
-func TestMixGolden_ExtraYM2612Samples(t *testing.T) {
-	// Generate YM2612 for more scanlines than PSG to produce extra FM samples
-	ym := setupTestChannel(7)
-	psg := sn76489.New(3579545, 48000, 1024, sn76489.Sega)
-	psg.SetGain(1898.0)
-
-	// PSG: single tone
-	psg.Write(0x80 | 0x0E)
-	psg.Write(0x0F)
-	psg.Write(0x90 | 0x00)
-	psg.Write(0xBF)
-	psg.Write(0xDF)
-	psg.Write(0xFF)
-
-	cyclesPerScanline := (7670454 / 60) / 262
-	z80CyclesPerScanline := (3579545 / 60) / 262
-
-	psg.ResetBuffer()
-	// Run YM2612 for 262 scanlines but PSG for only 200
-	for i := 0; i < 262; i++ {
-		ym.GenerateSamples(cyclesPerScanline)
-		if i < 200 {
-			psg.Run(z80CyclesPerScanline)
-		}
-	}
-
-	ymBuf := ym.GetBuffer()
-	psgBuf, psgCount := psg.GetBuffer()
-	mixed := lowPassStereo(mixBuffers(ymBuf, psgBuf, psgCount))
-
-	expectedFirst := []int16{
-		792, 792, 1612, 1612, 2349, 2349, 3042, 3042,
-		3686, 3686, 4277, 4277, 4842, 4842, 5254, 5254,
-		5554, 5554, 5773, 5773, 5933, 5933, 6049, 6049,
-		6134, 6134, 6196, 6196, 6241, 6241, 6274, 6274,
-		6298, 6298, 6315, 6315, 6328, 6328, 6337, 6337,
-		6344, 6344, 6349, 6349, 6352, 6352, 6355, 6355,
-		6357, 6357, 6358, 6358, 6359, 6359, 6360, 6360,
-		6361, 6361, 6361, 6361, 6361, 6361, 6361, 6361,
-	}
-	expectedHash := "9b16dffe2feaf7e87937c9dae52c841d4271acf8ef13864fa1156939a228a88d"
-
-	compareGoldenInt16(t, "Mix_ExtraYM2612Samples", mixed, expectedFirst, expectedHash)
-}
-
-func TestMixGolden_ExtraPSGSamples(t *testing.T) {
-	// Generate PSG for more scanlines than YM2612 to produce extra PSG samples
-	ym := setupTestChannel(7)
-	psg := sn76489.New(3579545, 48000, 1024, sn76489.Sega)
-	psg.SetGain(1898.0)
-
-	// PSG: single tone
-	psg.Write(0x80 | 0x0E)
-	psg.Write(0x0F)
-	psg.Write(0x90 | 0x00)
-	psg.Write(0xBF)
-	psg.Write(0xDF)
-	psg.Write(0xFF)
-
-	cyclesPerScanline := (7670454 / 60) / 262
-	z80CyclesPerScanline := (3579545 / 60) / 262
-
-	psg.ResetBuffer()
-	// Run YM2612 for 200 scanlines but PSG for 262
-	for i := 0; i < 262; i++ {
-		if i < 200 {
-			ym.GenerateSamples(cyclesPerScanline)
-		}
-		psg.Run(z80CyclesPerScanline)
-	}
-
-	ymBuf := ym.GetBuffer()
-	psgBuf, psgCount := psg.GetBuffer()
-	mixed := lowPassStereo(mixBuffers(ymBuf, psgBuf, psgCount))
-
-	expectedFirst := []int16{
-		792, 792, 1612, 1612, 2349, 2349, 3042, 3042,
-		3686, 3686, 4277, 4277, 4842, 4842, 5254, 5254,
-		5554, 5554, 5773, 5773, 5933, 5933, 6049, 6049,
-		6134, 6134, 6196, 6196, 6241, 6241, 6274, 6274,
-		6298, 6298, 6315, 6315, 6328, 6328, 6337, 6337,
-		6344, 6344, 6349, 6349, 6352, 6352, 6355, 6355,
-		6357, 6357, 6358, 6358, 6359, 6359, 6360, 6360,
-		6361, 6361, 6361, 6361, 6361, 6361, 6361, 6361,
-	}
-	expectedHash := "11c82f95204c29f7fe7731fe933c20dfd75a8b996463eaa22f430cecf58bb759"
-
-	compareGoldenInt16(t, "Mix_ExtraPSGSamples", mixed, expectedFirst, expectedHash)
 }
 
 func TestMixGolden_AsymmetricStereo(t *testing.T) {
@@ -326,41 +224,22 @@ func TestMixGolden_AsymmetricStereo(t *testing.T) {
 	ym.WritePort(0, 0xB4)
 	ym.WritePort(1, 0x80) // panL=true, panR=false
 
-	psg := sn76489.New(3579545, 48000, 1024, sn76489.Sega)
-	psg.SetGain(1898.0)
+	psg := newMixTestPSG()
+	psgSingleTone(psg)
 
-	// PSG: ch0 ~440Hz, vol=0 (max), others silent
-	psg.Write(0x80 | 0x0E)
-	psg.Write(0x0F)
-	psg.Write(0x90 | 0x00)
-	psg.Write(0xBF)
-	psg.Write(0xDF)
-	psg.Write(0xFF)
-
-	// Generate one frame per-scanline
-	cyclesPerScanline := (7670454 / 60) / 262
-	z80CyclesPerScanline := (3579545 / 60) / 262
-	psg.ResetBuffer()
-	for i := 0; i < 262; i++ {
-		ym.GenerateSamples(cyclesPerScanline)
-		psg.Run(z80CyclesPerScanline)
-	}
-
-	ymBuf := ym.GetBuffer()
-	psgBuf, psgCount := psg.GetBuffer()
-	mixed := lowPassStereo(mixBuffers(ymBuf, psgBuf, psgCount))
+	mixed := mixFrame(ym, psg)
 
 	expectedFirst := []int16{
-		792, 515, 1612, 994, 2349, 1343, 3042, 1597,
-		3686, 1783, 4277, 1918, 4842, 2017, 5254, 2089,
-		5554, 2141, 5773, 2179, 5933, 2207, 6049, 2227,
-		6134, 2242, 6196, 2253, 6241, 2261, 6274, 2267,
-		6298, 2271, 6315, 2274, 6328, 2276, 6337, 2278,
-		6344, 2279, 6349, 2280, 6352, 2280, 6355, 2281,
-		6357, 2281, 6358, 2281, 6359, 2282, 6360, 2282,
-		6361, 2282, 6361, 2282, 6361, 2282, 6361, 2282,
+		654, 515, 1372, 994, 2035, 1343, 2657, 1597,
+		3267, 1783, 3850, 1918, 4396, 2017, 4929, 2089,
+		5317, 2141, 5600, 2179, 5807, 2207, 5957, 2227,
+		6067, 2242, 6147, 2253, 6205, 2261, 6248, 2267,
+		6279, 2271, 6301, 2274, 6318, 2276, 6330, 2278,
+		6338, 2279, 6345, 2280, 6349, 2280, 6353, 2281,
+		6355, 2281, 6357, 2281, 6358, 2282, 6359, 2282,
+		6360, 2282, 6361, 2282, 6361, 2282, 6361, 2282,
 	}
-	expectedHash := "9fc1d85df70fb51cd7674049efc6a3b58ca44ce3a82388e96546ed3216763f73"
+	expectedHash := "3f945d177c615d442b50912df783f8936eee0aab94bd3e15c3bbb4acfbd56f17"
 
 	compareGoldenInt16(t, "Mix_AsymmetricStereo", mixed, expectedFirst, expectedHash)
 }

@@ -11,29 +11,36 @@ const (
 	VideoPAL
 )
 
-// VideoTiming holds timing constants for a specific video standard.
-// The Genesis has two CPUs with different clock rates.
+// VideoTiming holds timing constants for a specific video standard. Every
+// component is clocked from the system clock, the master oscillator
+// (genesis_system_reference.md sections 10.1 and 10.2): the 68K at
+// system clock / 7, the Z80 and PSG at system clock / 15, the YM2612 at
+// system clock / 7 with a native sample every 144 of its clocks.
 type VideoTiming struct {
-	M68KClockHz int // Motorola 68000 clock frequency
-	Z80ClockHz  int // Z80 sound CPU clock frequency
-	Scanlines   int // Total scanlines per frame
-	FPS         int // Frames per second
+	SystemClockHz int // System (master) clock frequency
+	Scanlines     int // Total scanlines per frame
+	FPS           int // Frames per second
 }
 
-// NTSCTiming: M68K 7.670454 MHz, Z80 3.579545 MHz, 262 scanlines, 60 Hz
+// NTSCTiming: system clock 53.693175 MHz, 262 scanlines, 60 Hz
 var NTSCTiming = VideoTiming{
-	M68KClockHz: 7670454,
-	Z80ClockHz:  3579545,
-	Scanlines:   262,
-	FPS:         60,
+	SystemClockHz: 53693175,
+	Scanlines:     262,
+	FPS:           60,
 }
 
-// PALTiming: M68K 7.600489 MHz, Z80 3.546893 MHz, 313 scanlines, 50 Hz
+// PALTiming: system clock 53.203424 MHz, 313 scanlines, 50 Hz
 var PALTiming = VideoTiming{
-	M68KClockHz: 7600489,
-	Z80ClockHz:  3546893,
-	Scanlines:   313,
-	FPS:         50,
+	SystemClockHz: 53203424,
+	Scanlines:     313,
+	FPS:           50,
+}
+
+// PSGClockHz returns the PSG input clock, system clock / 15, rounded to
+// the nearest integer: NTSC 3579545 exactly, PAL 3546894.93 to 3546895
+// (section 10.2 gives 3.546895 MHz).
+func (t VideoTiming) PSGClockHz() int {
+	return (t.SystemClockHz + systemCyclesPerZ80Cycle/2) / systemCyclesPerZ80Cycle
 }
 
 // GetVideoTiming returns the appropriate timing constants.

@@ -8,8 +8,7 @@ const ymOperators = 6 * 4
 
 // buildState writes the YM2612 state as tagged fields. Operator fields
 // are arrays of 24 values indexed by channel*4 + slot; channel fields are
-// arrays of 6. The sample rate, clock and output buffer are configuration
-// or per-frame output and are not stored.
+// arrays of 6.
 func (y *YM2612) buildState(w *fieldWriter) {
 	var u8 [ymOperators]uint8
 	var fl [ymOperators]bool
@@ -119,9 +118,8 @@ func (y *YM2612) buildState(w *fieldWriter) {
 	w.u8("lfoStep", y.lfoStep)
 	w.u8("lfoAMOut", y.lfoAMOut)
 
-	w.i64("cycleAccum", int64(y.cycleAccum))
-	w.i64("resampAccum", int64(y.resampAccum))
 	w.u64("nativeSampleCount", y.nativeSampleCount)
+	w.i16s("lastOut", y.lastOut[:])
 	w.u64("busyUntilCycle", y.busyUntil)
 	w.u8("lastStatus", y.lastStatus)
 	w.u64("lastStatusSample", y.lastStatusSample)
@@ -190,9 +188,8 @@ func (y *YM2612) decodeState(r *fieldReader) func() {
 	lfoStep := r.u8max("lfoStep", 0x7F)
 	lfoAMOut := r.u8("lfoAMOut")
 
-	cycleAccum := r.i64range("cycleAccum", 0, 143)
-	resampAccum := r.i64range("resampAccum", 0, int64(y.nativeClock)-1)
 	nativeSampleCount := r.u64("nativeSampleCount")
+	lastOut := r.i16s("lastOut", len(y.lastOut))
 	busyUntil := r.u64("busyUntilCycle")
 	lastStatus := r.u8("lastStatus")
 	lastStatusSample := r.u64("lastStatusSample")
@@ -262,9 +259,8 @@ func (y *YM2612) decodeState(r *fieldReader) func() {
 		y.lfoStep = lfoStep
 		y.lfoAMOut = lfoAMOut
 
-		y.cycleAccum = cycleAccum
-		y.resampAccum = resampAccum
 		y.nativeSampleCount = nativeSampleCount
+		copy(y.lastOut[:], lastOut)
 		y.busyUntil = busyUntil
 		y.lastStatus = lastStatus
 		y.lastStatusSample = lastStatusSample

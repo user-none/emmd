@@ -74,8 +74,8 @@ func compareGoldenInt16(t *testing.T, name string, buf []int16, expectedFirst []
 
 func TestYM2612Golden_Algo0Serial(t *testing.T) {
 	y := setupTestChannel(0)
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1920, 1920, -1360, -1360, -240, -240, -1808, -1808,
@@ -94,8 +94,8 @@ func TestYM2612Golden_Algo0Serial(t *testing.T) {
 
 func TestYM2612Golden_Algo4DualCarrier(t *testing.T) {
 	y := setupTestChannel(4)
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		4464, 4464, 4464, 4464, -752, -752, -3816, -3816,
@@ -114,8 +114,8 @@ func TestYM2612Golden_Algo4DualCarrier(t *testing.T) {
 
 func TestYM2612Golden_Algo7Additive(t *testing.T) {
 	y := setupTestChannel(7)
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1408, 1408, 1920, 1920, 2432, 2432, 3008, 3008,
@@ -133,7 +133,7 @@ func TestYM2612Golden_Algo7Additive(t *testing.T) {
 }
 
 func TestYM2612Golden_DACMode(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable DAC and write max sample
 	y.WritePort(0, 0x2B)
@@ -146,8 +146,8 @@ func TestYM2612Golden_DACMode(t *testing.T) {
 	y.WritePort(2, 0xB6) // 0xB4 + 2 = 0xB6
 	y.WritePort(3, 0xC0) // L+R pan
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		4448, 4448, 4448, 4448, 4448, 4448, 4448, 4448,
@@ -169,16 +169,16 @@ func TestYM2612Golden_KeyOnOff(t *testing.T) {
 
 	// Generate half frame with key on
 	halfCycles := (7670454 / 60) / 2
-	y.GenerateSamples(halfCycles)
+	ymGenerate(y, halfCycles)
 
 	// Key off all operators
 	y.WritePort(0, 0x28)
 	y.WritePort(1, 0x00) // ch0, all ops off
 
 	// Generate second half
-	y.GenerateSamples(halfCycles)
+	ymGenerate(y, halfCycles)
 
-	buf := y.GetBuffer()
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1408, 1408, 1920, 1920, 2432, 2432, 3008, 3008,
@@ -206,8 +206,8 @@ func TestYM2612Golden_LFOWithPM(t *testing.T) {
 	y.WritePort(0, 0xB4)
 	y.WritePort(1, 0xC7) // L+R, AMS=0, FMS=7
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1408, 1408, 1920, 1920, 2432, 2432, 3008, 3008,
@@ -225,7 +225,7 @@ func TestYM2612Golden_LFOWithPM(t *testing.T) {
 }
 
 func TestYM2612Golden_Ch3Special(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable ch3 special mode
 	y.WritePort(0, 0x27)
@@ -300,8 +300,8 @@ func TestYM2612Golden_Ch3Special(t *testing.T) {
 	y.WritePort(0, 0x28)
 	y.WritePort(1, 0xF2) // ch2 = 0x02, all ops on
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		2000, 2000, 2816, 2816, 3600, 3600, 4416, 4416,
@@ -320,8 +320,8 @@ func TestYM2612Golden_Ch3Special(t *testing.T) {
 
 func TestYM2612Golden_Algo1(t *testing.T) {
 	y := setupTestChannel(1)
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		2512, 2512, 2112, 2112, -240, -240, -2960, -2960,
@@ -340,8 +340,8 @@ func TestYM2612Golden_Algo1(t *testing.T) {
 
 func TestYM2612Golden_Algo2(t *testing.T) {
 	y := setupTestChannel(2)
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		4432, 4432, -2928, -2928, 896, 896, 3696, 3696,
@@ -360,8 +360,8 @@ func TestYM2612Golden_Algo2(t *testing.T) {
 
 func TestYM2612Golden_Algo3(t *testing.T) {
 	y := setupTestChannel(3)
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		4432, 4432, -2928, -2928, 896, 896, 3696, 3696,
@@ -380,8 +380,8 @@ func TestYM2612Golden_Algo3(t *testing.T) {
 
 func TestYM2612Golden_Algo5(t *testing.T) {
 	y := setupTestChannel(5)
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		4464, 4464, 4464, 4464, -1264, -1264, -3816, -3816,
@@ -400,8 +400,8 @@ func TestYM2612Golden_Algo5(t *testing.T) {
 
 func TestYM2612Golden_Algo6(t *testing.T) {
 	y := setupTestChannel(6)
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		4464, 4464, 3664, 3664, 896, 896, -2032, -2032,
@@ -426,8 +426,8 @@ func TestYM2612Golden_Feedback(t *testing.T) {
 	y.WritePort(0, 0xB0)
 	y.WritePort(1, 0x38) // algo=0, fb=7
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		-3792, -3792, 1600, 1600, -1104, -1104, 4224, 4224,
@@ -461,8 +461,8 @@ func TestYM2612Golden_LFOWithAM(t *testing.T) {
 		y.WritePort(1, 0x80) // AM=1, D1R=0
 	}
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		640, 640, 768, 768, 896, 896, 1024, 1024,
@@ -496,8 +496,8 @@ func TestYM2612Golden_Detune(t *testing.T) {
 	y.WritePort(0, 0x3C)
 	y.WritePort(1, 0x71)
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1408, 1408, 1920, 1920, 2432, 2432, 2976, 2976,
@@ -531,8 +531,8 @@ func TestYM2612Golden_MUL(t *testing.T) {
 	y.WritePort(0, 0x3C)
 	y.WritePort(1, 0x08)
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		4048, 4048, 4464, 4464, 4464, 4464, 4464, 4464,
@@ -566,8 +566,8 @@ func TestYM2612Golden_TLAttenuation(t *testing.T) {
 	y.WritePort(0, 0x4C)
 	y.WritePort(1, 0x40)
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		464, 464, 496, 496, 544, 544, 576, 576,
@@ -586,8 +586,8 @@ func TestYM2612Golden_TLAttenuation(t *testing.T) {
 
 func TestYM2612Golden_AllChannels(t *testing.T) {
 	y := setupMaxOutputYM2612()
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		6528, 6528, 9600, 9600, 12672, 12672, 16128, 16128,
@@ -612,8 +612,8 @@ func TestYM2612Golden_PanLeftOnly(t *testing.T) {
 	y.WritePort(0, 0xB4)
 	y.WritePort(1, 0x80) // panL=true, panR=false
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1408, 384, 1920, 384, 2432, 384, 3008, 384,
@@ -636,8 +636,8 @@ func TestYM2612Golden_PanRightOnly(t *testing.T) {
 	y.WritePort(0, 0xB4)
 	y.WritePort(1, 0x40) // panL=false, panR=true
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		384, 1408, 384, 1920, 384, 2432, 384, 3008,
@@ -660,8 +660,8 @@ func TestYM2612Golden_PanDisabled(t *testing.T) {
 	y.WritePort(0, 0xB4)
 	y.WritePort(1, 0x00) // panL=false, panR=false
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		384, 384, 384, 384, 384, 384, 384, 384,
@@ -681,7 +681,7 @@ func TestYM2612Golden_PanDisabled(t *testing.T) {
 // --- Envelope ADSR Golden Test ---
 
 func TestYM2612Golden_EnvelopeDecaySustain(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Ch0: algo 7, fb=0
 	y.WritePort(0, 0xB0)
@@ -734,16 +734,16 @@ func TestYM2612Golden_EnvelopeDecaySustain(t *testing.T) {
 
 	// Generate first half frame
 	halfCycles := (7670454 / 60) / 2
-	y.GenerateSamples(halfCycles)
+	ymGenerate(y, halfCycles)
 
 	// Key off all operators
 	y.WritePort(0, 0x28)
 	y.WritePort(1, 0x00)
 
 	// Generate second half frame
-	y.GenerateSamples(halfCycles)
+	ymGenerate(y, halfCycles)
 
-	buf := y.GetBuffer()
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1408, 1408, 1856, 1856, 2304, 2304, 2880, 2880,
@@ -804,7 +804,7 @@ func TestYM2612Golden_RateScaling(t *testing.T) {
 		{"RS3", 0xCF}, // RS=3, AR=15
 	} {
 		t.Run(tc.name, func(t *testing.T) {
-			y := NewYM2612(7670454, 48000)
+			y := NewYM2612()
 
 			// Ch0: algo 7, fb=0
 			y.WritePort(0, 0xB0)
@@ -855,8 +855,8 @@ func TestYM2612Golden_RateScaling(t *testing.T) {
 			y.WritePort(0, 0x28)
 			y.WritePort(1, 0xF0)
 
-			y.GenerateSamples(7670454 / 60)
-			buf := y.GetBuffer()
+			ymGenerate(y, 7670454/60)
+			buf := ymTakeBuffer(y)
 
 			g := goldens[tc.name]
 			compareGoldenInt16(t, "YM2612_RateScaling_"+tc.name, buf, g.first, g.hash)
@@ -867,7 +867,7 @@ func TestYM2612Golden_RateScaling(t *testing.T) {
 // --- DAC Variants Golden Test ---
 
 func TestYM2612Golden_DACVariants(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable DAC
 	y.WritePort(0, 0x2B)
@@ -883,16 +883,16 @@ func TestYM2612Golden_DACVariants(t *testing.T) {
 
 	// Generate first half frame
 	halfCycles := (7670454 / 60) / 2
-	y.GenerateSamples(halfCycles)
+	ymGenerate(y, halfCycles)
 
 	// Change DAC to 0x80 (center/silence: (128-128)<<6 = 0)
 	y.WritePort(0, 0x2A)
 	y.WritePort(1, 0x80)
 
 	// Generate second half frame
-	y.GenerateSamples(halfCycles)
+	ymGenerate(y, halfCycles)
 
-	buf := y.GetBuffer()
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		-3824, -3824, -3824, -3824, -3824, -3824, -3824, -3824,
@@ -912,7 +912,7 @@ func TestYM2612Golden_DACVariants(t *testing.T) {
 // --- Multi-Channel Mixed Algos Golden Test ---
 
 func TestYM2612Golden_MultiChannelMixedAlgos(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// --- Ch0 (Part I, slot 0): algo 0 (serial) ---
 	y.WritePort(0, 0xB0)
@@ -1039,8 +1039,8 @@ func TestYM2612Golden_MultiChannelMixedAlgos(t *testing.T) {
 	y.WritePort(2, 0xB6)
 	y.WritePort(3, 0xC0) // Ch5 pan L+R
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		9072, 9072, 6304, 6304, 2720, 2720, -1336, -1336,
@@ -1060,7 +1060,7 @@ func TestYM2612Golden_MultiChannelMixedAlgos(t *testing.T) {
 // --- PM + Ch3 Special Golden Test ---
 
 func TestYM2612Golden_PMWithCh3Special(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable ch3 special mode
 	y.WritePort(0, 0x27)
@@ -1139,8 +1139,8 @@ func TestYM2612Golden_PMWithCh3Special(t *testing.T) {
 	y.WritePort(0, 0x28)
 	y.WritePort(1, 0xF2)
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		2000, 2000, 2816, 2816, 3600, 3600, 4416, 4416,
@@ -1160,7 +1160,7 @@ func TestYM2612Golden_PMWithCh3Special(t *testing.T) {
 // --- Round 2 Golden Tests ---
 
 func TestYM2612Golden_DACPanLeft(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable DAC
 	y.WritePort(0, 0x2B)
@@ -1174,8 +1174,8 @@ func TestYM2612Golden_DACPanLeft(t *testing.T) {
 	y.WritePort(2, 0xB6)
 	y.WritePort(3, 0x80)
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		2432, 384, 2432, 384, 2432, 384, 2432, 384,
@@ -1235,7 +1235,7 @@ func TestYM2612Golden_FreqExtremes(t *testing.T) {
 		{"LowFreq", 0x01, 0x00},  // block=0, fNum=0x100
 	} {
 		t.Run(tc.name, func(t *testing.T) {
-			y := NewYM2612(7670454, 48000)
+			y := NewYM2612()
 
 			// Ch0: algo 7, fb=0
 			y.WritePort(0, 0xB0)
@@ -1286,8 +1286,8 @@ func TestYM2612Golden_FreqExtremes(t *testing.T) {
 			y.WritePort(0, 0x28)
 			y.WritePort(1, 0xF0)
 
-			y.GenerateSamples(7670454 / 60)
-			buf := y.GetBuffer()
+			ymGenerate(y, 7670454/60)
+			buf := ymTakeBuffer(y)
 
 			g := goldens[tc.name]
 			compareGoldenInt16(t, "YM2612_FreqExtremes_"+tc.name, buf, g.first, g.hash)
@@ -1296,7 +1296,7 @@ func TestYM2612Golden_FreqExtremes(t *testing.T) {
 }
 
 func TestYM2612Golden_D1L15Boundary(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Ch0: algo 7, fb=0
 	y.WritePort(0, 0xB0)
@@ -1347,8 +1347,8 @@ func TestYM2612Golden_D1L15Boundary(t *testing.T) {
 	y.WritePort(0, 0x28)
 	y.WritePort(1, 0xF0)
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1408, 1408, 1792, 1792, 2240, 2240, 2752, 2752,
@@ -1366,7 +1366,7 @@ func TestYM2612Golden_D1L15Boundary(t *testing.T) {
 }
 
 func TestYM2612Golden_PartIIChannel(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Ch3 (Part II slot 0): algo 7, fb=0
 	y.WritePort(2, 0xB0)
@@ -1412,8 +1412,8 @@ func TestYM2612Golden_PartIIChannel(t *testing.T) {
 	y.WritePort(0, 0x28)
 	y.WritePort(1, 0xF4)
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1408, 1408, 1920, 1920, 2432, 2432, 3008, 3008,
@@ -1449,16 +1449,16 @@ func TestYM2612Golden_LFODisableMidFrame(t *testing.T) {
 
 	// Generate first half frame with LFO enabled
 	halfCycles := (7670454 / 60) / 2
-	y.GenerateSamples(halfCycles)
+	ymGenerate(y, halfCycles)
 
 	// Disable LFO
 	y.WritePort(0, 0x22)
 	y.WritePort(1, 0x00)
 
 	// Generate second half frame
-	y.GenerateSamples(halfCycles)
+	ymGenerate(y, halfCycles)
 
-	buf := y.GetBuffer()
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		640, 640, 768, 768, 896, 896, 1024, 1024,
@@ -1476,7 +1476,7 @@ func TestYM2612Golden_LFODisableMidFrame(t *testing.T) {
 }
 
 func TestYM2612Golden_FrozenSustain(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Ch0: algo 7, fb=0
 	y.WritePort(0, 0xB0)
@@ -1527,8 +1527,8 @@ func TestYM2612Golden_FrozenSustain(t *testing.T) {
 	y.WritePort(0, 0x28)
 	y.WritePort(1, 0xF0)
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1408, 1408, 1792, 1792, 2240, 2240, 2752, 2752,
@@ -1551,8 +1551,8 @@ func TestYM2612Golden_FeedbackMid(t *testing.T) {
 	y.WritePort(0, 0xB0)
 	y.WritePort(1, 0x20) // algo=0, fb=4
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		3168, 3168, -3488, -3488, -1872, -1872, -2944, -2944,
@@ -1627,8 +1627,8 @@ func TestYM2612Golden_AMSensitivity(t *testing.T) {
 				y.WritePort(1, 0x80) // AM=1, D1R=0
 			}
 
-			y.GenerateSamples(7670454 / 60)
-			buf := y.GetBuffer()
+			ymGenerate(y, 7670454/60)
+			buf := ymTakeBuffer(y)
 
 			g := goldens[tc.name]
 			compareGoldenInt16(t, "YM2612_AMSensitivity_"+tc.name, buf, g.first, g.hash)
@@ -1647,8 +1647,8 @@ func TestYM2612Golden_PMSensitivityMid(t *testing.T) {
 	y.WritePort(0, 0xB4)
 	y.WritePort(1, 0xC4) // L+R, AMS=0, FMS=4
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1408, 1408, 1920, 1920, 2432, 2432, 3008, 3008,
@@ -1676,8 +1676,8 @@ func TestYM2612Golden_PartialKeyOn(t *testing.T) {
 	y.WritePort(0, 0x28)
 	y.WritePort(1, 0x50)
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1408, 1408, 1856, 1856, 2336, 2336, 2880, 2880,
@@ -1713,8 +1713,8 @@ func TestYM2612Golden_CombinedAMPM(t *testing.T) {
 		y.WritePort(1, 0x80) // AM=1, D1R=0
 	}
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		640, 640, 768, 768, 896, 896, 1024, 1024,
@@ -1749,8 +1749,8 @@ func TestYM2612Golden_SelectiveAM(t *testing.T) {
 	y.WritePort(1, 0x80) // OP3: AM=1, D1R=0
 	// OP2 (slot2=0x68) and OP4 (slot3=0x6C) keep AM=0 from setupTestChannel
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1024, 1024, 1344, 1344, 1664, 1664, 2016, 2016,
@@ -1778,8 +1778,8 @@ func TestYM2612Golden_LFOSlowFreq(t *testing.T) {
 	y.WritePort(0, 0xB4)
 	y.WritePort(1, 0xC7) // L+R, AMS=0, FMS=7
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		1408, 1408, 1920, 1920, 2432, 2432, 3008, 3008,
@@ -1797,7 +1797,7 @@ func TestYM2612Golden_LFOSlowFreq(t *testing.T) {
 }
 
 func TestYM2612Golden_MixedPanChannels(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// --- Ch0 (Part I, slot 0): algo 7, pan Left-only ---
 	y.WritePort(0, 0xB0)
@@ -1916,8 +1916,8 @@ func TestYM2612Golden_MixedPanChannels(t *testing.T) {
 	y.WritePort(0, 0x28)
 	y.WritePort(1, 0xF4)
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	expectedFirst := []int16{
 		2432, 2432, 3456, 3456, 4480, 4480, 5632, 5632,
@@ -1981,8 +1981,8 @@ func TestYM2612Golden_FeedbackRange(t *testing.T) {
 			y.WritePort(0, 0xB0)
 			y.WritePort(1, tc.fb<<3) // algo=0, fb=tc.fb
 
-			y.GenerateSamples(7670454 / 60)
-			buf := y.GetBuffer()
+			ymGenerate(y, 7670454/60)
+			buf := ymTakeBuffer(y)
 
 			g := goldens[tc.name]
 			compareGoldenInt16(t, "YM2612_FeedbackRange_"+tc.name, buf, g.first, g.hash)

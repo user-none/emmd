@@ -8,7 +8,7 @@ import "testing"
 // --- Phase 1: Register Interface, Timers, Bus Wiring ---
 
 func TestYM2612_InitialState(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// All channels should start with panning enabled
 	for ch := 0; ch < 6; ch++ {
@@ -36,7 +36,7 @@ func TestYM2612_InitialState(t *testing.T) {
 }
 
 func TestYM2612_AddressLatch(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Port 0 latches address for Part I
 	y.WritePort(0, 0x30)
@@ -52,7 +52,7 @@ func TestYM2612_AddressLatch(t *testing.T) {
 }
 
 func TestYM2612_OperatorRegisterSlotMapping(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Register $30: channel 0 (addr&3=0), op slot 0 (S1) -> operator 0
 	// Write DT=3, MUL=5
@@ -89,7 +89,7 @@ func TestYM2612_OperatorRegisterSlotMapping(t *testing.T) {
 }
 
 func TestYM2612_OperatorRegisterPartII(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Part II $30: channel 3 (chSlot 0 + part*3 = 3), op slot 0 (S1) -> operator 0
 	y.WritePort(2, 0x30) // Latch address for Part II
@@ -117,7 +117,7 @@ func TestYM2612_OperatorRegisterPartII(t *testing.T) {
 }
 
 func TestYM2612_InvalidChannelSlot(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// addr & 3 == 3 should be ignored
 	y.WritePort(0, 0x33) // Latch $33 (slot 3 = invalid)
@@ -134,7 +134,7 @@ func TestYM2612_InvalidChannelSlot(t *testing.T) {
 }
 
 func TestYM2612_AllOperatorRegisters(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Write all operator registers to ch0 op0 (S1, addr base $30/$40/$50/$60/$70/$80/$90)
 	// $30: DT/MUL
@@ -202,7 +202,7 @@ func TestYM2612_AllOperatorRegisters(t *testing.T) {
 }
 
 func TestYM2612_ChannelRegisters(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set channel 1 frequency: Block=4, FNum=0x29A
 	// $A5: MSB (block + fnum high bits)
@@ -254,7 +254,7 @@ func TestYM2612_ChannelRegisters(t *testing.T) {
 }
 
 func TestYM2612_KeyOnOff(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Key on channel 0, all operators
 	y.WritePort(0, 0x28)
@@ -283,7 +283,7 @@ func TestYM2612_KeyOnOff(t *testing.T) {
 }
 
 func TestYM2612_KeyOnPartII(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Key on channel 4 (Part II: bit2=1, ch=1): val = 0x05 | 0xF0 = 0xF5
 	y.WritePort(0, 0x28)
@@ -303,7 +303,7 @@ func TestYM2612_KeyOnPartII(t *testing.T) {
 }
 
 func TestYM2612_KeyOnResetsPhase(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Artificially set phase counter
 	y.ch[0].op[0].phaseCounter = 0x12345
@@ -317,7 +317,7 @@ func TestYM2612_KeyOnResetsPhase(t *testing.T) {
 }
 
 func TestYM2612_DAC(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable DAC
 	y.WritePort(0, 0x2B)
@@ -342,7 +342,7 @@ func TestYM2612_DAC(t *testing.T) {
 }
 
 func TestYM2612_LFORegister(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable LFO, freq=5
 	y.WritePort(0, 0x22)
@@ -366,7 +366,7 @@ func TestYM2612_LFORegister(t *testing.T) {
 }
 
 func TestYM2612_TimerAPeriod(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Timer A = 10-bit: MSB in $24, LSB (2 bits) in $25
 	// Set period to 0x3FF (1023)
@@ -381,7 +381,7 @@ func TestYM2612_TimerAPeriod(t *testing.T) {
 }
 
 func TestYM2612_TimerBPeriod(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.WritePort(0, 0x26)
 	y.WritePort(1, 0xA5)
@@ -391,7 +391,7 @@ func TestYM2612_TimerBPeriod(t *testing.T) {
 }
 
 func TestYM2612_TimerAOverflow(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set Timer A period to 1023 (overflow every 1 sample)
 	y.WritePort(0, 0x24)
@@ -427,7 +427,7 @@ func TestYM2612_TimerAOverflow(t *testing.T) {
 }
 
 func TestYM2612_TimerBOverflow(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set Timer B period to 255 (overflow every 1 tick of 16)
 	y.WritePort(0, 0x26)
@@ -459,7 +459,7 @@ func TestYM2612_TimerBOverflow(t *testing.T) {
 }
 
 func TestYM2612_TimerNotEnabledNoOverflow(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set Timer A period to max (overflow every 1 sample)
 	y.WritePort(0, 0x24)
@@ -478,7 +478,7 @@ func TestYM2612_TimerNotEnabledNoOverflow(t *testing.T) {
 }
 
 func TestYM2612_Ch3SpecialMode(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable channel 3 special mode via bits 6-7 of $27
 	y.WritePort(0, 0x27)
@@ -510,7 +510,7 @@ func TestYM2612_Ch3SpecialMode(t *testing.T) {
 }
 
 func TestYM2612_StatusRead(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Status should read 0 initially
 	if y.ReadPort(0) != 0 {
@@ -532,7 +532,7 @@ func TestYM2612_StatusRead(t *testing.T) {
 }
 
 func TestYM2612_GlobalRegistersOnlyPartI(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Writing global register $2B via Part II should be ignored
 	y.WritePort(2, 0x2B)
@@ -549,43 +549,11 @@ func TestYM2612_GlobalRegistersOnlyPartI(t *testing.T) {
 	}
 }
 
-func TestYM2612_GenerateSamplesProducesBuffer(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-
-	// Generate samples for a reasonable number of cycles
-	y.GenerateSamples(7670454 / 60) // ~1 frame worth of cycles
-	buf := y.GetBuffer()
-
-	// Should have produced some stereo samples (pairs of L/R)
-	if len(buf) == 0 {
-		t.Error("expected non-empty buffer")
-	}
-	if len(buf)%2 != 0 {
-		t.Errorf("buffer length should be even (stereo), got %d", len(buf))
-	}
-}
-
-func TestYM2612_GetBufferResetsBuffer(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-
-	y.GenerateSamples(7670454 / 60)
-	buf1 := y.GetBuffer()
-	if len(buf1) == 0 {
-		t.Fatal("expected non-empty first buffer")
-	}
-
-	// Second call without generating should return empty
-	buf2 := y.GetBuffer()
-	if len(buf2) != 0 {
-		t.Errorf("expected empty buffer after GetBuffer, got length %d", len(buf2))
-	}
-}
-
 func TestYM2612_SilenceWhenNoKeysPressed(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	// With ladder effect: each of 6 channels (panL=true, panR=true)
 	// outputs applyLadder(0, true) = 128 per L/R. Sum = 768. After >>1 = 384.
@@ -713,7 +681,7 @@ func TestYM2612_BusPartIIFromZ80(t *testing.T) {
 }
 
 func TestYM2612_KeyOnSelectiveOperators(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Key on only S1 and S3 (bits 4 and 6) for channel 0
 	y.WritePort(0, 0x28)
@@ -793,7 +761,7 @@ func TestPhase_DT0NoDetune(t *testing.T) {
 }
 
 func TestPhase_KeyOnResetsAccumulator(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up a frequency and key on
 	y.WritePort(0, 0xA4)
@@ -813,7 +781,7 @@ func TestPhase_KeyOnResetsAccumulator(t *testing.T) {
 }
 
 func TestPhase_Accumulation(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set frequency for channel 0
 	y.WritePort(0, 0xA4)
@@ -845,7 +813,7 @@ func TestPhase_Accumulation(t *testing.T) {
 }
 
 func TestPhase_PhaseIncrementUpdatedOnFreqWrite(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set MUL=1 DT=0 first
 	y.WritePort(0, 0x30)
@@ -914,7 +882,7 @@ func TestEnvelope_TotalLevel(t *testing.T) {
 }
 
 func TestEnvelope_AttackToZero(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up operator with max attack rate
 	y.WritePort(0, 0x50) // RS/AR for ch0 op0 (S1)
@@ -935,7 +903,7 @@ func TestEnvelope_AttackToZero(t *testing.T) {
 }
 
 func TestEnvelope_InstantAttackRates62_63(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// AR=31, RS=3 should give effective rate >= 62
 	y.WritePort(0, 0x50) // RS/AR
@@ -949,7 +917,7 @@ func TestEnvelope_InstantAttackRates62_63(t *testing.T) {
 }
 
 func TestEnvelope_NonInstantAttack(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up operator with moderate attack rate (AR=15, RS=0)
 	// Effective rate = 2*15 + 0 = 30 (well below 62, NOT instant)
@@ -995,7 +963,7 @@ func TestEnvelope_NonInstantAttack(t *testing.T) {
 }
 
 func TestEnvelope_NonInstantAttackReachesZero(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	op := &y.ch[0].op[0]
 	op.egState = egAttack
@@ -1019,7 +987,7 @@ func TestEnvelope_NonInstantAttackReachesZero(t *testing.T) {
 }
 
 func TestEnvelope_RateZeroFrozen(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// AR=0 means rate=0, no attack
 	y.WritePort(0, 0x50)
@@ -1044,7 +1012,7 @@ func TestEnvelope_RateZeroFrozen(t *testing.T) {
 }
 
 func TestEnvelope_DecayToSustain(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	op := &y.ch[0].op[0]
 	// Set up: already past attack (level=0), in decay
@@ -1072,7 +1040,7 @@ func TestEnvelope_DecayToSustain(t *testing.T) {
 }
 
 func TestEnvelope_DecayToSustainLevelZero(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	op := &y.ch[0].op[0]
 	// Start in decay at level 0 with sustain level 0 (d1l=0).
@@ -1099,7 +1067,7 @@ func TestEnvelope_DecayToSustainLevelZero(t *testing.T) {
 }
 
 func TestEnvelope_SustainHoldWithD2R0(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	op := &y.ch[0].op[0]
 	op.egLevel = 0x80
@@ -1119,7 +1087,7 @@ func TestEnvelope_SustainHoldWithD2R0(t *testing.T) {
 }
 
 func TestEnvelope_ReleaseToMax(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	op := &y.ch[0].op[0]
 	op.egLevel = 0
@@ -1140,7 +1108,7 @@ func TestEnvelope_ReleaseToMax(t *testing.T) {
 }
 
 func TestEnvelope_KeyOffTransitionsToRelease(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Key on then off
 	y.WritePort(0, 0x50)
@@ -1170,7 +1138,7 @@ func TestEnvelope_SustainLevel15Mapping(t *testing.T) {
 }
 
 func TestEnvelope_EffectiveRateCalculation(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	tests := []struct {
 		rate    uint8
@@ -1272,7 +1240,7 @@ func TestOperator_OutputSignInversion(t *testing.T) {
 }
 
 func TestOperator_Algo0SerialChain(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up channel 0 with algorithm 0 (serial chain S1->S2->S3->S4)
 	y.WritePort(0, 0xB0)
@@ -1322,7 +1290,7 @@ func TestOperator_Algo0SerialChain(t *testing.T) {
 }
 
 func TestOperator_Algo7AllParallel(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Algorithm 7: all carriers
 	y.WritePort(0, 0xB0)
@@ -1390,7 +1358,7 @@ func TestOperator_FeedbackEnabled(t *testing.T) {
 }
 
 func TestOperator_DACReplacesChannel6(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable DAC
 	y.WritePort(0, 0x2B)
@@ -1416,7 +1384,7 @@ func TestOperator_DACReplacesChannel6(t *testing.T) {
 }
 
 func TestOperator_DACCenter(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.WritePort(0, 0x2B)
 	y.WritePort(1, 0x80) // DAC enable
@@ -1435,7 +1403,7 @@ func TestOperator_DACCenter(t *testing.T) {
 }
 
 func TestOperator_StereoPanning(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable DAC with non-zero sample for easy testing
 	y.WritePort(0, 0x2B)
@@ -1469,10 +1437,10 @@ func TestOperator_StereoPanning(t *testing.T) {
 }
 
 func TestOperator_GenerateSamplesFormat(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
-	y.GenerateSamples(7670454 / 60) // ~1 frame
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60) // ~1 frame
+	buf := ymTakeBuffer(y)
 
 	if len(buf)%2 != 0 {
 		t.Errorf("buffer should be stereo (even length), got %d", len(buf))
@@ -1480,7 +1448,7 @@ func TestOperator_GenerateSamplesFormat(t *testing.T) {
 }
 
 func TestOperator_NonZeroOutputWithKeyOn(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up channel 0 with a tone
 	y.WritePort(0, 0xB0)
@@ -1505,8 +1473,8 @@ func TestOperator_NonZeroOutputWithKeyOn(t *testing.T) {
 	y.WritePort(1, 0x10)
 
 	// Generate samples
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 
 	hasNonZero := false
 	for _, s := range buf {
@@ -1523,7 +1491,7 @@ func TestOperator_NonZeroOutputWithKeyOn(t *testing.T) {
 // --- Phase 5: LFO Tests ---
 
 func TestLFO_TriangleWaveShape(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoFreq = 6 // Fast LFO for quick testing
 
@@ -1574,7 +1542,7 @@ func TestLFO_PeriodForEachSpeed(t *testing.T) {
 }
 
 func TestLFO_AMModulationEffect(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 0 // Peak of triangle (AM output = 126)
 	y.stepLFOFull()
@@ -1602,7 +1570,7 @@ func TestLFO_AMModulationEffect(t *testing.T) {
 }
 
 func TestLFO_PMModulationEffect(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 4 << 2 // pmStep=4, positive quarter-wave, index 4
 
@@ -1634,7 +1602,7 @@ func TestLFO_PMModulationEffect(t *testing.T) {
 }
 
 func TestLFO_DisabledProducesNoEffect(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = false
 	y.lfoStep = 63 // Would be peak if enabled
 
@@ -1652,7 +1620,7 @@ func TestLFO_DisabledProducesNoEffect(t *testing.T) {
 }
 
 func TestLFO_CounterWraps(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoFreq = 7 // Fastest (period=5)
 	y.lfoStep = 127
@@ -1668,7 +1636,7 @@ func TestLFO_CounterWraps(t *testing.T) {
 // --- Phase 7: Channel 3 Special Mode Tests ---
 
 func TestCh3Special_PerOperatorFrequencies(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable ch3 special mode
 	y.WritePort(0, 0x27)
@@ -1733,7 +1701,7 @@ func TestCh3Special_PerOperatorFrequencies(t *testing.T) {
 }
 
 func TestCh3Special_DisabledUsesSharedFrequency(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Ensure ch3 special mode is off
 	y.WritePort(0, 0x27)
@@ -1776,7 +1744,7 @@ func TestCh3Special_DisabledUsesSharedFrequency(t *testing.T) {
 // TestYM2612_DiagnosticSignalPath traces the full signal path to find where
 // sound is lost. Simulates what a real game sound driver does.
 func TestYM2612_DiagnosticSignalPath(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// === Step 1: Program channel 0 like a real game sound driver ===
 	// Algorithm 7 (all carriers) for maximum output
@@ -1893,8 +1861,8 @@ func TestYM2612_DiagnosticSignalPath(t *testing.T) {
 	t.Logf("evaluateChannelFull(0): L=%d, R=%d", l, r)
 
 	// === Step 9: Generate actual samples ===
-	y.GenerateSamples(7670454 / 60)
-	buf := y.GetBuffer()
+	ymGenerate(y, 7670454/60)
+	buf := ymTakeBuffer(y)
 	t.Logf("Buffer length: %d samples (%d stereo pairs)", len(buf), len(buf)/2)
 
 	maxSample := int16(0)
@@ -1940,7 +1908,7 @@ func TestCh3Special_SlotMapping(t *testing.T) {
 // --- EG Counter Tests ---
 
 func TestEnvelope_CounterWraps12Bit(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set counter near overflow
 	y.egCounter = 4095
@@ -1966,7 +1934,7 @@ func TestEnvelope_CounterWraps12Bit(t *testing.T) {
 }
 
 func TestEnvelope_CounterNeverReachesZero(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// The 12-bit counter wraps from 4095 to 1, skipping 0. On real
 	// hardware (OPN2 die-shot analysis), timer=0 is a transient state
@@ -2018,7 +1986,7 @@ func TestEnvelope_HighRateTable(t *testing.T) {
 }
 
 func TestEnvelope_HighRateFasterDecay(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Compare decay speed at effective rate 48 vs 60.
 	// Rate 48 has small increments (1-2), rate 60 has large (all 8).
@@ -2052,7 +2020,7 @@ func TestEnvelope_HighRateFasterDecay(t *testing.T) {
 func TestEnvelope_RatesWithinGroupDiffer(t *testing.T) {
 	// Rates within the same group (same shift) should produce different
 	// speeds because rate&3 selects different increment patterns.
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Test group 1 (rates 4-7): all have shift=10, but different patterns.
 	// Use decay state so increments add to egLevel directly.
@@ -2153,7 +2121,7 @@ func TestEnvelope_RateContinuityAtGroupBoundary(t *testing.T) {
 	// At the boundary between rate groups (e.g., rate 7->8),
 	// the higher rate should be faster than the lower rate.
 	// The ratio should be approximately 8/7 (~1.14).
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	boundaries := []struct {
 		rateLow  uint8
@@ -2221,7 +2189,7 @@ func TestEnvelope_RateContinuityAtGroupBoundary(t *testing.T) {
 // --- PM F-number Proportionality Tests ---
 
 func TestLFO_PMProportionalToFnum(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 4 << 2 // pmStep=4, positive quarter
 
@@ -2239,7 +2207,7 @@ func TestLFO_PMProportionalToFnum(t *testing.T) {
 }
 
 func TestLFO_PMSignInversion(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 
 	// Positive half: pmStep = 4 (steps 0-15 are positive)
@@ -2262,7 +2230,7 @@ func TestLFO_PMSignInversion(t *testing.T) {
 }
 
 func TestLFO_PMZeroAtFnumZero(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 4 << 2
 

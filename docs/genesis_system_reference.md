@@ -193,10 +193,36 @@ to 68K addresses $000000-$007FFF (beginning of cartridge ROM).
 ### 3.3 Z80 Access to 68K Address Space
 
 When the Z80 reads or writes to $8000-$FFFF, the bus arbiter pauses the 68K,
-performs the access on the 68K bus, then resumes the 68K. This introduces delays
-of approximately 2-5 Z80 cycles for the Z80 and 1-6 68K cycles for the 68K per
-access. Bus conflicts between the two CPUs are resolved first come, first
-served.
+performs the access on the 68K bus, then resumes the 68K. Bus conflicts
+between the two CPUs are resolved first come, first served (Sound
+Development Manual, BANK area).
+
+The access delays both CPUs (Kabuto hardware notes, measured). Reads and
+writes behave the same. In 68K cycles the access is made of:
+
+| Part | 68K cycles |
+|------|-----------|
+| 68K releases the bus: it first finishes an access in progress or due within 2 cycles (`a`) | 1-6 (typically 1-4; up to 6 when that access is delayed by refresh) |
+| Bus grant | 3 |
+| Refresh delay of the Z80 access (`b`) | 0-2 |
+| The access | 2 |
+
+With `readdelay = a + 3 + b + 2` and `subcycle` the alignment of the 68K and
+Z80 clocks, the notes give:
+
+```
+Z80 delay = (readdelay * 7 + 4 - subcycle) / 15     (Z80 cycles)
+68K delay = (Z80 delay * 15 + subcycle + 46) / 7 - a (68K cycles)
+```
+
+The Z80 delay is 2-5 Z80 cycles, about 3.3 on average; the 68K delay is
+about 11 68K cycles on average and includes the refresh delay of the Z80's
+access. The parts run asynchronously, so a single access is not
+predictable, and consoles differ (slightly under 3 Z80 cycles on average
+measured on a Mega Drive 3).
+
+Separately, 68K bus refresh takes 2 of every 128 68K cycles; a Z80 access
+that meets it is delayed as well (Kabuto hardware notes).
 
 Sega's Mega Drive Sound Development Manual states that the 68K work RAM
 ($FF0000-$FFFFFF) can only be written, not read, through the bank window.
@@ -223,8 +249,14 @@ The 68K requests and releases the Z80 bus through this register.
 | 0 | Bus granted to 68K (Z80 halted; safe to access Z80 address space) |
 | 1 | Z80 still running / bus not yet granted |
 
-After writing $0100, the Z80 finishes its current instruction before granting
-the bus. The 68K must poll the register until bit 0 reads 0.
+After writing $0100, the Z80 gives up the bus at the end of its current
+machine cycle, not its current instruction: it samples BUSREQ on the last
+clock of every machine cycle and floats its buses on the next clock, so the
+longest response is one machine cycle (Z80 CPU User Manual, Bus
+Request/Acknowledge Cycle). The Z80 can therefore be stopped in the middle
+of an instruction, for example between the two bytes of a 16-bit access
+(Plutiedev, Using the Z80). The 68K must poll the register until bit 0
+reads 0.
 
 **Other bits:** Sega documents only bit 0 (bit 8 of a word read). The other
 bits are not driven by the register and are not documented. Software is
@@ -1127,6 +1159,8 @@ to Model 2 with FC1004.
 - Mega Drive Sound Development Manual (Sega), English translation in
   `manuals/Mega Drive Sound Development Manual.md` - Z80 map, bus request and
   reset, byte access rule, Z80 interrupt
+- Z80 CPU User Manual (Zilog, UM0080), `go-chip-z80/docs/` - bus
+  request/acknowledge timing
 - [Sega Genesis Technical Overview v1.00 (Sega, 1991)](https://segaretro.org/images/1/18/GenesisTechnicalOverview.pdf) - Official Sega hardware documentation
 - [Charles MacDonald - Genesis Hardware Notes (gen-hw.txt)](https://gendev.spritesmind.net/mirrors/cmd/gen-hw.txt) - Comprehensive hardware reference including controller protocol
 - [Plutiedev - Controllers](https://plutiedev.com/controllers) - Controller reading protocol and 6-button state machine

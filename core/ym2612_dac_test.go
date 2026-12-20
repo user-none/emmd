@@ -8,7 +8,7 @@ import "testing"
 // --- DAC value tests ---
 
 func TestDAC_Value0x00(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x2B)
 	y.WritePort(1, 0x80) // DAC enable
 	y.WritePort(0, 0x2A)
@@ -22,7 +22,7 @@ func TestDAC_Value0x00(t *testing.T) {
 }
 
 func TestDAC_Value0x01(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x2B)
 	y.WritePort(1, 0x80)
 	y.WritePort(0, 0x2A)
@@ -36,7 +36,7 @@ func TestDAC_Value0x01(t *testing.T) {
 }
 
 func TestDAC_Value0x40(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x2B)
 	y.WritePort(1, 0x80)
 	y.WritePort(0, 0x2A)
@@ -50,7 +50,7 @@ func TestDAC_Value0x40(t *testing.T) {
 }
 
 func TestDAC_Value0x80Center(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x2B)
 	y.WritePort(1, 0x80)
 	y.WritePort(0, 0x2A)
@@ -63,7 +63,7 @@ func TestDAC_Value0x80Center(t *testing.T) {
 }
 
 func TestDAC_Value0xC0(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x2B)
 	y.WritePort(1, 0x80)
 	y.WritePort(0, 0x2A)
@@ -77,7 +77,7 @@ func TestDAC_Value0xC0(t *testing.T) {
 }
 
 func TestDAC_Value0xFF(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x2B)
 	y.WritePort(1, 0x80)
 	y.WritePort(0, 0x2A)
@@ -93,7 +93,7 @@ func TestDAC_Value0xFF(t *testing.T) {
 // --- DAC monotonic ---
 
 func TestDAC_Monotonic(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x2B)
 	y.WritePort(1, 0x80) // DAC enable
 
@@ -113,7 +113,7 @@ func TestDAC_Monotonic(t *testing.T) {
 // --- DAC initial sample ---
 
 func TestDAC_InitialSample0x80(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	if y.dacSample != 0x80 {
 		t.Errorf("initial DAC sample: expected 0x80, got 0x%02X", y.dacSample)
 	}
@@ -129,7 +129,7 @@ func TestDAC_InitialSample0x80(t *testing.T) {
 // --- DAC panning ---
 
 func TestDAC_PanLeftOnly(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x2B)
 	y.WritePort(1, 0x80) // DAC enable
 	y.WritePort(0, 0x2A)
@@ -151,7 +151,7 @@ func TestDAC_PanLeftOnly(t *testing.T) {
 }
 
 func TestDAC_PanRightOnly(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x2B)
 	y.WritePort(1, 0x80)
 	y.WritePort(0, 0x2A)
@@ -170,7 +170,7 @@ func TestDAC_PanRightOnly(t *testing.T) {
 }
 
 func TestDAC_PanBoth(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x2B)
 	y.WritePort(1, 0x80)
 	y.WritePort(0, 0x2A)
@@ -192,7 +192,7 @@ func TestDAC_PanBoth(t *testing.T) {
 }
 
 func TestDAC_PanNeither(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x2B)
 	y.WritePort(1, 0x80)
 	y.WritePort(0, 0x2A)
@@ -274,7 +274,7 @@ func TestFM_PanNeither(t *testing.T) {
 }
 
 func TestFM_PanPartIIChannel(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up ch3 (Part II, index 3) with algo 7, frequency, key on
 	y.WritePort(2, 0xB0) // Part II ch3 algo
@@ -324,7 +324,7 @@ func TestFM_PanPartIIChannel(t *testing.T) {
 }
 
 func TestFM_DefaultPanLR(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	for ch := 0; ch < 6; ch++ {
 		if !y.ch[ch].panL || !y.ch[ch].panR {
 			t.Errorf("ch%d: default panning should be L+R", ch)
@@ -335,7 +335,7 @@ func TestFM_DefaultPanLR(t *testing.T) {
 // --- DAC edge cases ---
 
 func TestDAC_DuringKeyOn(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up ch5 with FM tone
 	y.WritePort(2, 0xB2) // Part II ch5 (chSlot=2)
@@ -377,7 +377,7 @@ func TestDAC_DuringKeyOn(t *testing.T) {
 }
 
 func TestDAC_DisableResumesFM(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up ch5 FM
 	y.WritePort(2, 0xB2)
@@ -430,7 +430,7 @@ func TestDAC_DisableResumesFM(t *testing.T) {
 }
 
 func TestDAC_ChangeWhileActive(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x2B)
 	y.WritePort(1, 0x80) // DAC enable
 
@@ -448,7 +448,7 @@ func TestDAC_ChangeWhileActive(t *testing.T) {
 }
 
 func TestDAC_WriteBeforeEnable(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Write DAC sample before enabling
 	y.WritePort(0, 0x2A)

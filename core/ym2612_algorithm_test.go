@@ -9,7 +9,7 @@ import "testing"
 // get TL=0, instant attack (RS=3, AR=31), MUL=1, DT=0, frequency set,
 // L+R panning, and all operators keyed on.
 func setupTestChannel(algo uint8) *YM2612 {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Algorithm/feedback
 	y.WritePort(0, 0xB0)

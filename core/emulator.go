@@ -21,23 +21,17 @@ type Emulator struct {
 	ym2612 *YM2612
 	io     *IO
 
-	// Per-scanline cycle dispensers. These distribute the exact clock rate
-	// across scanlines using a Bresenham-style accumulator so that the sum
-	// over (fps * scanlines) calls equals exactly clockHz with zero drift.
-	m68kDisp cycleDispenser
-	z80Disp  cycleDispenser
+	// lineDisp gives the scanline width in system cycles, once per frame.
+	// The system clock is divided over (fps * scanlines) lines with the
+	// remainder carried, so every line of a frame has the same width and
+	// the total follows the system clock without drift (see
+	// cycleDispenser).
+	lineDisp cycleDispenser
 
 	// Video standard timing
 	videoStd  VideoStandard
 	timing    VideoTiming
 	scanlines int
-
-	// Z80 V-blank interrupt pending delivery. Set at V-blank start,
-	// cleared when the Z80 acknowledges the interrupt (IFF1 transitions
-	// true->false). This keeps INT asserted until the Z80 is ready to
-	// take it, regardless of bus-hold or DI state, while preventing
-	// double-firing after the handler re-enables interrupts.
-	z80IntPending bool
 
 	// Pre-allocated audio buffer for external consumption
 	audioBuffer []int16
@@ -57,20 +51,43 @@ type Emulator struct {
 	// stateBuf is reused by Serialize to assemble the state body.
 	stateBuf []byte
 
-	// lineStartCycle is the 68K cycle count at the start of the current
-	// scanline, and z80LineCycles the Z80 cycles run in it. They give the
-	// time of Z80 accesses in 68K cycles.
-	lineStartCycle uint64
-	z80LineCycles  int
-	z80Active      bool
+	// System clock timebase, in system cycles since power on.
+	// systemCycles is the loop time: every component has been advanced to
+	// it. m68kPos and z80Pos are the times each CPU has run to; an
+	// instruction or stall that passes the end of a slice leaves the
+	// position past it, and the CPU waits until the loop time catches up.
+	systemCycles uint64
+	m68kPos      uint64
+	z80Pos       uint64
 
-	// z80Deficit is the T-states of a Z80 instruction that ran past the
-	// end of its scanline's budget, charged against the next budget.
-	z80Deficit int
+	// sliceEnd is the end of the slice being run. A Z80 catch-up started
+	// by a 68K write does not go past it.
+	sliceEnd uint64
 
-	// vIntDelayCycles is the 68K cycles from the line 224 H-int point to
-	// the V-int (14.7 us, vdp_reference.md section 16).
-	vIntDelayCycles int
+	// The chip cycle counters at the start of the step in progress, and
+	// whether a step is running. They give the time of a bus access
+	// (accessTime).
+	m68kStepStart uint64
+	z80StepStart  uint64
+	m68kExecuting bool
+	z80Executing  bool
+
+	// z80IntEnd is the time the Z80 INT pulse ends, 0 while INT is not
+	// asserted.
+	z80IntEnd uint64
+
+	// vIntDelay is the time from the H-int point to the V-int on the first
+	// V-blank line, in system cycles.
+	vIntDelay uint64
+
+	// bankWaitAccum carries the tenths of a Z80 clock of the bank window
+	// wait states between accesses.
+	bankWaitAccum int
+
+	// ymBuf holds the YM2612 output (stereo pairs) for each PSG sample of
+	// the frame; psgPaired is the number of PSG samples paired so far.
+	ymBuf     []int16
+	psgPaired int
 }
 
 // NewEmulator creates an empty emulator. Cartridge content is provided
@@ -90,8 +107,8 @@ func (e *Emulator) SetRom(rom []byte) {
 	vdp := NewVDP(videoStd == VideoPAL)
 	timing := GetVideoTiming(videoStd)
 
-	ym2612 := NewYM2612(timing.M68KClockHz, sampleRate)
-	psg := sn76489.New(timing.Z80ClockHz, sampleRate, psgBufferSize, sn76489.Sega)
+	ym2612 := NewYM2612()
+	psg := sn76489.New(timing.PSGClockHz(), sampleRate, psgBufferSize, sn76489.Sega)
 	psg.SetGain(psgGain)
 	io := NewIO(vdp, psg, ym2612, consoleRegion)
 
@@ -112,14 +129,20 @@ func (e *Emulator) SetRom(rom []byte) {
 	e.psg = psg
 	e.ym2612 = ym2612
 	e.io = io
-	e.m68kDisp = newCycleDispenser(timing.M68KClockHz, timing.FPS, timing.Scanlines)
-	e.z80Disp = newCycleDispenser(timing.Z80ClockHz, timing.FPS, timing.Scanlines)
+	e.lineDisp = newCycleDispenser(timing.SystemClockHz, timing.FPS, timing.Scanlines)
 	e.videoStd = videoStd
 	e.timing = timing
-	e.vIntDelayCycles = timing.M68KClockHz * 147 / 10000000
-	ym2612.SetClock(e.ymClock)
+	e.vIntDelay = vIntDelaySystemCycles(timing.SystemClockHz)
+	e.systemCycles, e.m68kPos, e.z80Pos = 0, 0, 0
+
+	bus.clock = e.accessTime
+	bus.z80Ctl = e
+	z80Mem.bankAccess = e.z80BankAccess
+	ym2612.SetClock(e.accessTime)
+
 	e.scanlines = timing.Scanlines
 	e.audioBuffer = make([]int16, 0, 2048)
+	e.ymBuf = make([]int16, 0, 2*psgBufferSize)
 	e.gameID, _ = ProductNumber(rom)
 	e.romModified = false
 }
@@ -127,140 +150,235 @@ func (e *Emulator) SetRom(rom []byte) {
 // SetDisc is a no-op; the Mega Drive is cartridge-based.
 func (e *Emulator) SetDisc(disc coreif.DiscReader) {}
 
-// RunFrame executes one frame of emulation.
+// RunFrame executes one frame of emulation. The frame is walked a
+// scanline at a time; each line is cut into slices of at most
+// sliceSystemCycles, ending early at the line's timing events. In every
+// slice the 68K runs to the slice end, then the Z80, then the audio chips.
 func (e *Emulator) RunFrame() {
 	e.audioBuffer = e.audioBuffer[:0]
 	e.psg.ResetBuffer()
+	e.ymBuf = e.ymBuf[:0]
+	e.psgPaired = 0
 
+	lineWidth := uint64(e.lineDisp.Next())
 	activeHeight := e.vdp.ActiveHeight()
 
 	for i := 0; i < e.scanlines; i++ {
-		// Clear HBlank at the start of each scanline
-		e.vdp.SetHBlank(false)
+		lineStart := e.systemCycles
+		lineEnd := lineStart + lineWidth
 
-		// Update VDP scanline state. The interrupts it reports are raised
-		// later in the line: H-int at the end of the display area and V-int
-		// vIntDelayCycles after that (vdp_reference.md section 16).
+		// Line start. The interrupts StartScanline reports are raised
+		// later in the line: H-int at the end of the display area and
+		// V-int vIntDelay after that (vdp_reference.md section 16).
 		vInt, hInt := e.vdp.StartScanline(i)
+		e.vdp.BeginScanline(lineStart, int(lineWidth))
 
-		// Z80 V-blank interrupt: independent of VDP V-int enable.
-		// On real hardware the Z80 INT is tied to the VDP V-blank output.
-		// Mark as pending at V-blank start; INT stays asserted until the
-		// Z80 acknowledges it during execution below.
+		// The Z80 INT is tied to the VDP V-blank output, independent of
+		// the VDP V-int enable. It is a pulse from V-blank start, not held
+		// until acknowledged (genesis_system_reference.md section 5.5).
 		if i == activeHeight {
-			e.z80IntPending = true
 			e.z80.INT(true, 0xFF)
+			e.z80IntEnd = lineStart + z80IntPulseSystemCycles
 		}
 
-		// Dispense this scanline's exact cycle counts for each clock domain.
-		m68kCycles := e.m68kDisp.Next()
-		z80Cycles := e.z80Disp.Next()
+		// Both points are inside the line for both regions; the bound
+		// keeps the V-int from being skipped if that ever changes.
+		displayEnd := lineStart + displayEndSystemCycles
+		vIntAt := min(displayEnd+e.vIntDelay, lineEnd)
 
-		// Initialize VDP scanline cycle tracking before M68K runs
-		e.lineStartCycle = e.m68k.Cycles()
-		e.vdp.BeginScanline(e.lineStartCycle, m68kCycles)
+		for e.systemCycles < lineEnd {
+			end := min(e.systemCycles+sliceSystemCycles, lineEnd)
+			if e.systemCycles < displayEnd {
+				end = min(end, displayEnd)
+			}
+			if vInt && e.systemCycles < vIntAt {
+				end = min(end, vIntAt)
+			}
+			if e.z80IntEnd > e.systemCycles {
+				end = min(end, e.z80IntEnd)
+			}
 
-		hIntAt := min(displayEndMCLK/mclkPerM68KCycle, m68kCycles)
-		vIntAt := min(hIntAt+e.vIntDelayCycles, m68kCycles)
+			e.sliceEnd = end
+			e.run68KTo(end)
+			e.runZ80To(end)
+			e.advanceAudio(end)
+			e.systemCycles = end
 
-		ran := e.runM68K(0, hIntAt)
-		if hInt {
-			e.vdp.RaiseHInt()
-		}
-		ran = e.runM68K(ran, vIntAt)
-		if vInt {
-			e.vdp.RaiseVInt()
-		}
-		ran = e.runM68K(ran, m68kCycles)
-		scanlineCycles := min(ran, m68kCycles)
-
-		// Update H counter based on where we ended up in the scanline
-		e.vdp.UpdateHCounter(scanlineCycles, m68kCycles)
-
-		// Enter HBlank at end of active display portion
-		e.vdp.SetHBlank(true)
-
-		// Handle Z80 reset transition (reset deasserted = Z80 can start)
-		if e.bus.z80PendingReset {
-			e.z80.Reset()
-			e.z80Deficit = 0
-			e.bus.z80PendingReset = false
-		}
-
-		// Run Z80 when not in reset and bus is not requested by the 68K.
-		// On real hardware, the Z80 is paused while the 68K holds the bus.
-		// This is critical: the 68K often deasserts Z80 reset before releasing
-		// the bus, so the Z80 must not start executing until the bus is free.
-		if e.bus.z80Reset && !e.bus.z80BusRequested {
-			budget := z80Cycles
-			e.z80Active = true
-			e.z80LineCycles = 0
-			for budget > 0 {
-				// While INT is pending, check each step for acknowledgment
-				// by watching for IFF1 to transition from true to false.
-				var prevIFF1 bool
-				if e.z80IntPending {
-					prevIFF1 = e.z80.Registers().IFF1
+			if end == displayEnd {
+				if i < activeHeight {
+					e.vdp.RenderScanline(i)
 				}
-
-				consumed := e.stepZ80(budget)
-				if consumed == 0 {
-					break // Z80 halted
-				}
-				budget -= consumed
-				e.z80LineCycles = z80Cycles - budget
-
-				if e.z80IntPending && prevIFF1 && !e.z80.Registers().IFF1 {
-					e.z80IntPending = false
-					e.z80.INT(false, 0xFF)
+				if hInt {
+					e.vdp.RaiseHInt()
 				}
 			}
-			e.z80Active = false
+			if vInt && end == vIntAt {
+				e.vdp.RaiseVInt()
+			}
+			if end == e.z80IntEnd {
+				e.z80.INT(false, 0xFF)
+				e.z80IntEnd = 0
+			}
 		}
-
-		// Render active scanlines
-		if i < activeHeight {
-			e.vdp.RenderScanline(i)
-		}
-
-		// Generate audio for this scanline
-		e.ym2612.GenerateSamples(m68kCycles)
-		e.psg.Run(z80Cycles)
 	}
 
 	e.mixAudio()
 }
 
-// ymClock returns the time of the current YM2612 access in 68K cycles:
-// the 68K cycle count, or for a Z80 access the scanline start plus the
-// Z80 cycles run in the line (the Z80 clock is master/15, the 68K
-// master/7).
-func (e *Emulator) ymClock() uint64 {
-	if e.z80Active {
-		return e.lineStartCycle + uint64(e.z80LineCycles)*15/7
+// accessTime returns the time of the current bus access in system cycles:
+// the position of the CPU whose step is running plus the cycles it has
+// charged so far in the step, or the loop time between steps.
+func (e *Emulator) accessTime() uint64 {
+	if e.z80Executing {
+		return e.z80Pos + (e.z80.Cycles()-e.z80StepStart)*systemCyclesPerZ80Cycle
 	}
-	return e.m68k.Cycles()
+	if e.m68kExecuting {
+		return e.m68kPos + (e.m68k.Cycles()-e.m68kStepStart)*systemCyclesPerM68KCycle
+	}
+	return e.systemCycles
 }
 
-// runM68K runs the 68000 from ran cycles into the scanline until target,
-// charging DMA stalls. The VDP interrupt level is driven onto the 68K
-// before every instruction, so register writes and acknowledges take
-// effect at once. It returns the cycles run into the scanline, which can
-// pass target by the last instruction or stall.
-func (e *Emulator) runM68K(ran, target int) int {
-	for ran < target {
+// run68KTo runs the 68000 until its position reaches t. The VDP interrupt
+// level is driven onto the 68K before every instruction, so register
+// writes and acknowledges take effect at once. A 68K memory to VDP DMA
+// started by the instruction stops the 68K until the DMA ends; a halted
+// 68K (double bus fault) only follows time.
+func (e *Emulator) run68KTo(t uint64) {
+	for e.m68kPos < t {
 		e.m68k.SetIPL(e.vdp.IPL(), nil)
-		consumed := e.m68k.StepCycles(target - ran)
-		if consumed == 0 {
-			break // CPU halted (double bus fault)
+		e.m68kStepStart = e.m68k.Cycles()
+		e.m68kExecuting = true
+		cost := e.m68k.Step()
+		e.m68kExecuting = false
+		if cost == 0 {
+			e.m68kPos = t
+			return
 		}
-		ran += consumed
-		if stall := e.vdp.DMAStallCycles(); stall > 0 {
-			e.m68k.AddCycles(uint64(stall))
-			ran += stall
+		e.m68kPos += uint64(cost) * systemCyclesPerM68KCycle
+		// The stall runs from the DMA trigger, inside the instruction, to
+		// the DMA end; the rest of the instruction is already in the cost.
+		// The bound keeps a restored end time from stopping the 68K
+		// without limit.
+		if e.vdp.DMAStallSystemCycles() > 0 {
+			if end := e.vdp.DMA68KEnd(); end > e.m68kPos {
+				e.m68kPos = min(end, e.m68kPos+vdpMaxStallSystemCycles)
+			}
 		}
 	}
-	return ran
+}
+
+// runZ80To runs the Z80 until its position reaches t. While the Z80 is
+// held in reset or the 68K has the bus it does not execute and its
+// position follows time.
+func (e *Emulator) runZ80To(t uint64) {
+	for e.z80Pos < t {
+		if !e.bus.z80Reset || e.bus.z80BusRequested {
+			e.z80Pos = t
+			return
+		}
+		e.z80StepStart = e.z80.Cycles()
+		e.z80Executing = true
+		e.z80.Step()
+		e.z80Executing = false
+		e.z80Pos += (e.z80.Cycles() - e.z80StepStart) * systemCyclesPerZ80Cycle
+	}
+}
+
+// catchUpZ80 runs the Z80 up to the time of a 68K access, but not past the
+// end of the slice, so a write to the bus request or reset register takes
+// effect in time order with the Z80. A write made by the Z80 itself needs
+// no catch-up.
+func (e *Emulator) catchUpZ80(t uint64) {
+	if !e.z80Executing {
+		e.runZ80To(min(t, e.sliceEnd))
+	}
+}
+
+// setBusRequest applies a write to the bus request register ($A11100). On
+// a request the Z80 runs up to the time of the write and finishes the
+// instruction in progress, then stops. The register reads granted from the
+// time of the write: hardware gives up the bus within one Z80 machine
+// cycle (genesis_system_reference.md section 4.1), and games read the
+// grant once, a few 68K cycles after the request, so a grant at the end of
+// the Z80 instruction comes too late for them. On a release the Z80
+// continues from the time of the write.
+func (e *Emulator) setBusRequest(req bool) {
+	t := e.accessTime()
+	e.catchUpZ80(t)
+	switch {
+	case req && !e.bus.z80BusRequested:
+		e.bus.grantTime = t
+	case !req && e.bus.z80BusRequested:
+		e.z80Pos = max(e.z80Pos, t)
+	}
+	e.bus.z80BusRequested = req
+}
+
+// setZ80Run applies a write to the reset register ($A11200). Releasing the
+// reset resets the Z80, which starts from $0000 at the time of the write.
+func (e *Emulator) setZ80Run(run bool) {
+	t := e.accessTime()
+	e.catchUpZ80(t)
+	if run && !e.bus.z80Reset {
+		e.z80.Reset()
+		e.z80Pos = max(e.z80Pos, t)
+	}
+	e.bus.z80Reset = run
+}
+
+// z80BankAccess charges a Z80 access to the 68K bus through the bank
+// window. During a 68K memory to VDP DMA the 68K bus is busy and the Z80
+// waits for the DMA to end (Genesis Software Manual, DMA). Every access
+// then delays the Z80 by 3.3 Z80 clocks and the 68K by 11 68K clocks on
+// average (genesis_system_reference.md section 3.3).
+func (e *Emulator) z80BankAccess() {
+	if !e.z80Executing {
+		return
+	}
+	if t, end := e.accessTime(), e.vdp.DMA68KEnd(); t < end {
+		// A DMA lasts far less than vdpMaxStallSystemCycles; the bound keeps a
+		// restored end time from stalling the Z80 without limit.
+		wait := min(end-t, vdpMaxStallSystemCycles)
+		e.z80.AddCycles((wait + systemCyclesPerZ80Cycle - 1) / systemCyclesPerZ80Cycle)
+	}
+	e.bankWaitAccum += z80BankWaitTenths
+	n := e.bankWaitAccum / 10
+	e.bankWaitAccum -= n * 10
+	e.z80.AddCycles(uint64(n))
+	e.m68kPos += m68kBankStallSystemCycles
+}
+
+// advanceAudio advances the YM2612 and the PSG from the loop time to t.
+// The YM2612 produces a native sample every systemCyclesPerYMSample from
+// time 0; the PSG is given its input clocks (every systemCyclesPerZ80Cycle
+// from time 0) up to each native sample time. Each PSG output sample is
+// paired with the YM2612's output at that time.
+func (e *Emulator) advanceAudio(t uint64) {
+	from := e.systemCycles
+	for from < t {
+		next := (from/systemCyclesPerYMSample + 1) * systemCyclesPerYMSample
+		end := min(next, t)
+		e.runPSG(from, end)
+		from = end
+		if end == next {
+			e.ym2612.Step()
+		}
+	}
+}
+
+// runPSG runs the PSG for its input clocks in (from, to] and pairs every
+// sample it produces with the current YM2612 output.
+func (e *Emulator) runPSG(from, to uint64) {
+	if n := to/systemCyclesPerZ80Cycle - from/systemCyclesPerZ80Cycle; n > 0 {
+		e.psg.Run(int(n))
+	}
+	_, count := e.psg.GetChannelBuffers()
+	if count > e.psgPaired {
+		l, r := e.ym2612.Output()
+		for ; e.psgPaired < count; e.psgPaired++ {
+			e.ymBuf = append(e.ymBuf, l, r)
+		}
+	}
 }
 
 // SetInput unpacks a button bitmask and sets controller state for the given player.
@@ -359,21 +477,3 @@ func (e *Emulator) SetOption(key string, value string) {
 
 // SetBIOS is a no-op; the Mega Drive does not use an external BIOS.
 func (e *Emulator) SetBIOS(key string, data []byte) error { return nil }
-
-// stepZ80 runs the Z80 for up to budget T-states and returns the T-states
-// used. An instruction that runs past budget uses the rest of it; the
-// excess is kept in z80Deficit and paid from the next budget before
-// another instruction runs.
-func (e *Emulator) stepZ80(budget int) int {
-	if e.z80Deficit > 0 {
-		n := min(e.z80Deficit, budget)
-		e.z80Deficit -= n
-		return n
-	}
-	cost := e.z80.Step()
-	if cost > budget {
-		e.z80Deficit = cost - budget
-		return budget
-	}
-	return cost
-}

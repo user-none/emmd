@@ -722,7 +722,7 @@ func (e *Emulator) buildBusState(w *fieldWriter) {
 	w.u8("sramCtrl", e.bus.sramControl())
 	w.flag("z80BusRequested", e.bus.z80BusRequested)
 	w.flag("z80Reset", e.bus.z80Reset)
-	w.flag("z80PendingReset", e.bus.z80PendingReset)
+	w.u64("grantTime", e.bus.grantTime)
 	w.u16("z80Bank", e.z80Mem.bankRegister)
 }
 
@@ -730,40 +730,69 @@ func (e *Emulator) decodeBusState(r *fieldReader) func() {
 	sramCtrl := r.u8max("sramCtrl", 0x03)
 	busReq := r.flag("z80BusRequested")
 	reset := r.flag("z80Reset")
-	pendingReset := r.flag("z80PendingReset")
+	grantTime := r.u64("grantTime")
 	bank := r.u16max("z80Bank", 0x1FF)
 	return func() {
 		e.bus.setSRAMControl(sramCtrl)
 		e.bus.z80BusRequested = busReq
 		e.bus.z80Reset = reset
-		e.bus.z80PendingReset = pendingReset
+		e.bus.grantTime = grantTime
 		e.z80Mem.bankRegister = bank
 	}
 }
 
-// buildEmuState writes the emulator loop state.
+// Bounds on the restored times in system cycles. stateMaxSystemCycles
+// keeps the loop far from overflow; stateMaxOvershoot bounds how far a CPU
+// position can be past the loop time at a frame end (the last instruction
+// plus a DMA stall or wait), so a crafted state cannot make the loop run a
+// CPU for an unbounded time.
+const (
+	stateMaxSystemCycles = 1 << 62
+	stateMaxOvershoot    = 1 << 28
+)
+
+// buildEmuState writes the emulator loop state. The Z80 INT pulse and the
+// audio sample positions are not stored: INT always ends within the frame,
+// and the YM2612 and PSG sample times follow from systemCycles.
 func (e *Emulator) buildEmuState(w *fieldWriter) {
-	w.flag("z80IntPending", e.z80IntPending)
 	w.f64("filterPrevL", e.filterPrevL)
 	w.f64("filterPrevR", e.filterPrevR)
-	w.i64("m68kAccum", int64(e.m68kDisp.accum))
-	w.i64("z80Accum", int64(e.z80Disp.accum))
-	w.i64("z80Deficit", int64(e.z80Deficit))
+	w.u64("systemCycles", e.systemCycles)
+	w.u64("m68kPos", e.m68kPos)
+	w.u64("z80Pos", e.z80Pos)
+	w.i64("lineAccum", int64(e.lineDisp.accum))
+	w.i64("bankWaitAccum", int64(e.bankWaitAccum))
 }
 
 func (e *Emulator) decodeEmuState(r *fieldReader) func() {
-	intPending := r.flag("z80IntPending")
 	prevL := r.f64("filterPrevL")
 	prevR := r.f64("filterPrevR")
-	m68kAccum := r.i64range("m68kAccum", 0, int64(e.m68kDisp.divisor)-1)
-	z80Accum := r.i64range("z80Accum", 0, int64(e.z80Disp.divisor)-1)
-	z80Deficit := r.i64range("z80Deficit", 0, math.MaxInt32)
+	now := r.u64("systemCycles")
+	m68kPos := r.u64("m68kPos")
+	z80Pos := r.u64("z80Pos")
+	lineAccum := r.i64range("lineAccum", 0, int64(e.lineDisp.divisor)-1)
+	bankWaitAccum := r.i64range("bankWaitAccum", 0, 9)
+	if r.err == nil {
+		switch {
+		case now > stateMaxSystemCycles:
+			r.fail("field systemCycles is %d, want at most %d", now, uint64(stateMaxSystemCycles))
+		case m68kPos < now || m68kPos-now > stateMaxOvershoot:
+			r.fail("field m68kPos is %d, want %d to %d", m68kPos, now, now+stateMaxOvershoot)
+		case z80Pos < now || z80Pos-now > stateMaxOvershoot:
+			r.fail("field z80Pos is %d, want %d to %d", z80Pos, now, now+stateMaxOvershoot)
+		}
+	}
 	return func() {
-		e.z80IntPending = intPending
 		e.filterPrevL = prevL
 		e.filterPrevR = prevR
-		e.m68kDisp.accum = m68kAccum
-		e.z80Disp.accum = z80Accum
-		e.z80Deficit = int(z80Deficit)
+		e.systemCycles = now
+		e.m68kPos = m68kPos
+		e.z80Pos = z80Pos
+		e.sliceEnd = now
+		e.lineDisp.accum = lineAccum
+		e.bankWaitAccum = bankWaitAccum
+		e.z80IntEnd = 0
+		e.m68kExecuting = false
+		e.z80Executing = false
 	}
 }

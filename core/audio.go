@@ -16,37 +16,21 @@ const (
 // Derived from: alpha = dt / (RC + dt) where RC = 1/(2*pi*fc).
 var lpfAlpha = 1.0 / (float64(sampleRate)/(2*math.Pi*lpfCutoffHz) + 1)
 
-// mixAudio collects YM2612 and PSG output buffers and mixes them into
-// the emulator's stereo audio buffer. YM2612 produces stereo L/R pairs,
-// PSG produces mono samples that are duplicated to both channels.
+// mixAudio mixes the frame's PSG samples with the YM2612 output paired with
+// each of them into the emulator's stereo audio buffer. The YM2612 output
+// is stereo L/R; the PSG is mono and added to both channels. Both buffers
+// have one entry per PSG sample.
 func (e *Emulator) mixAudio() {
-	ym2612Samples := e.ym2612.GetBuffer()
 	psgBuf, psgCount := e.psg.GetBuffer()
+	n := min(psgCount, len(e.ymBuf)/2)
 
-	ymPairs := len(ym2612Samples) / 2
-	mixCount := ymPairs
-	if psgCount < mixCount {
-		mixCount = psgCount
-	}
-
-	for i := 0; i < mixCount; i++ {
-		fmL := int32(ym2612Samples[i*2])
-		fmR := int32(ym2612Samples[i*2+1])
+	for i := 0; i < n; i++ {
+		fmL := int32(e.ymBuf[i*2])
+		fmR := int32(e.ymBuf[i*2+1])
 		psgVal := int32(psgBuf[i])
 		mixL := clampInt32(fmL+psgVal, -32768, 32767)
 		mixR := clampInt32(fmR+psgVal, -32768, 32767)
 		e.audioBuffer = append(e.audioBuffer, int16(mixL), int16(mixR))
-	}
-
-	// Append any remaining YM2612 stereo samples
-	if ymPairs > mixCount {
-		e.audioBuffer = append(e.audioBuffer, ym2612Samples[mixCount*2:]...)
-	}
-
-	// Append any remaining PSG samples as stereo (mono duplicated to L/R)
-	for i := mixCount; i < psgCount; i++ {
-		s := int16(psgBuf[i])
-		e.audioBuffer = append(e.audioBuffer, s, s)
 	}
 
 	e.applyLowPass()

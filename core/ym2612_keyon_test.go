@@ -8,7 +8,7 @@ import "testing"
 // --- Rapid toggle tests ---
 
 func TestKeyOn_RapidToggle(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set instant attack
 	y.WritePort(0, 0x50)
@@ -33,7 +33,7 @@ func TestKeyOn_RapidToggle(t *testing.T) {
 }
 
 func TestKeyOn_ToggleBack(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.WritePort(0, 0x50)
 	y.WritePort(1, 0xDF)
@@ -61,7 +61,7 @@ func TestKeyOn_ToggleBack(t *testing.T) {
 // --- Selective operator tests ---
 
 func TestKeyOn_SelectiveOP1Only(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x28)
 	y.WritePort(1, 0x10) // S1 only
 
@@ -76,7 +76,7 @@ func TestKeyOn_SelectiveOP1Only(t *testing.T) {
 }
 
 func TestKeyOn_SelectiveOP2Only(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x28)
 	y.WritePort(1, 0x20) // S2 only
 
@@ -89,7 +89,7 @@ func TestKeyOn_SelectiveOP2Only(t *testing.T) {
 }
 
 func TestKeyOn_SelectiveOP3Only(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x28)
 	y.WritePort(1, 0x40) // S3 only
 
@@ -99,7 +99,7 @@ func TestKeyOn_SelectiveOP3Only(t *testing.T) {
 }
 
 func TestKeyOn_SelectiveOP4Only(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x28)
 	y.WritePort(1, 0x80) // S4 only
 
@@ -111,7 +111,7 @@ func TestKeyOn_SelectiveOP4Only(t *testing.T) {
 // --- Re-key during different states ---
 
 func TestKeyOn_ReKeyDuringAttack(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set slow attack
 	y.WritePort(0, 0x50)
@@ -141,7 +141,7 @@ func TestKeyOn_ReKeyDuringAttack(t *testing.T) {
 }
 
 func TestKeyOn_ReKeyDuringDecay(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Instant attack, then decay
 	y.WritePort(0, 0x50)
@@ -176,7 +176,7 @@ func TestKeyOn_ReKeyDuringDecay(t *testing.T) {
 }
 
 func TestKeyOn_ReKeyDuringSustain(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	op := &y.ch[0].op[0]
 	op.egState = egSustain
@@ -205,7 +205,7 @@ func TestKeyOn_ReKeyDuringSustain(t *testing.T) {
 // --- Key-off preserves EG level ---
 
 func TestKeyOn_KeyOffPreservesLevel(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.WritePort(0, 0x50)
 	y.WritePort(1, 0xDF) // instant attack
@@ -230,7 +230,7 @@ func TestKeyOn_KeyOffPreservesLevel(t *testing.T) {
 // --- Channel encoding tests ---
 
 func TestKeyOn_Channel3Encoding(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Channel 3 = Part II, channel index 3. Encoding: bit2=1, low bits=0 -> val=0x04
 	y.WritePort(0, 0x28)
@@ -250,7 +250,7 @@ func TestKeyOn_Channel3Encoding(t *testing.T) {
 }
 
 func TestKeyOn_Channel6Encoding(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Channel 5 = Part II, channel index 5. Encoding: bit2=1, low bits=2 -> val=0x06
 	y.WritePort(0, 0x28)
@@ -266,7 +266,7 @@ func TestKeyOn_Channel6Encoding(t *testing.T) {
 // --- Invalid channel tests ---
 
 func TestKeyOn_InvalidChannel3Ignored(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Channel slot 3 (val & 3 == 3) is invalid
 	y.WritePort(0, 0x28)
@@ -283,7 +283,7 @@ func TestKeyOn_InvalidChannel3Ignored(t *testing.T) {
 }
 
 func TestKeyOn_InvalidChannel7Ignored(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Channel slot 7 (val & 3 == 3, bit2=1) is invalid
 	y.WritePort(0, 0x28)
@@ -301,7 +301,7 @@ func TestKeyOn_InvalidChannel7Ignored(t *testing.T) {
 // --- Already on/off ---
 
 func TestKeyOn_AlreadyOnNoEffect(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.WritePort(0, 0x50)
 	y.WritePort(1, 0xDF) // instant attack
@@ -324,7 +324,7 @@ func TestKeyOn_AlreadyOnNoEffect(t *testing.T) {
 }
 
 func TestKeyOn_AlreadyOffNoEffect(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	op := &y.ch[0].op[0]
 	// Already in release with keyOn=false

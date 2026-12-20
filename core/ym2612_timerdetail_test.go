@@ -8,7 +8,7 @@ import "testing"
 // --- Period extremes ---
 
 func TestTimer_APeriod0(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Timer A period 0: overflows every 1024 ticks
 	y.WritePort(0, 0x24)
@@ -37,7 +37,7 @@ func TestTimer_APeriod0(t *testing.T) {
 }
 
 func TestTimer_APeriod1023(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Timer A period 1023: overflows every 1 tick
 	y.WritePort(0, 0x24)
@@ -58,7 +58,7 @@ func TestTimer_APeriod1023(t *testing.T) {
 }
 
 func TestTimer_BPeriod0(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.WritePort(0, 0x26)
 	y.WritePort(1, 0x00)
@@ -83,7 +83,7 @@ func TestTimer_BPeriod0(t *testing.T) {
 }
 
 func TestTimer_BPeriod255(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.WritePort(0, 0x26)
 	y.WritePort(1, 0xFF)
@@ -105,7 +105,7 @@ func TestTimer_BPeriod255(t *testing.T) {
 }
 
 func TestTimer_AMidRange(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Period 512: overflows every 512 ticks
 	y.WritePort(0, 0x24)
@@ -132,7 +132,7 @@ func TestTimer_AMidRange(t *testing.T) {
 // --- Sub-counter ---
 
 func TestTimer_BSubCounter(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.WritePort(0, 0x26)
 	y.WritePort(1, 0xFF) // period 255
@@ -158,7 +158,7 @@ func TestTimer_BSubCounter(t *testing.T) {
 // --- Flag clear tests ---
 
 func TestTimer_FlagClearAOnly(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.timerAOver = true
 	y.timerBOver = true
@@ -176,7 +176,7 @@ func TestTimer_FlagClearAOnly(t *testing.T) {
 }
 
 func TestTimer_FlagClearBOnly(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.timerAOver = true
 	y.timerBOver = true
@@ -194,7 +194,7 @@ func TestTimer_FlagClearBOnly(t *testing.T) {
 }
 
 func TestTimer_FlagClearBoth(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.timerAOver = true
 	y.timerBOver = true
@@ -214,7 +214,7 @@ func TestTimer_FlagClearBoth(t *testing.T) {
 // --- Concurrent operation ---
 
 func TestTimer_ConcurrentAB(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Timer A: period 1023 (overflow every 1 tick)
 	y.WritePort(0, 0x24)
@@ -253,7 +253,7 @@ func TestTimer_ConcurrentAB(t *testing.T) {
 // --- Reload after overflow ---
 
 func TestTimer_ReloadAfterOverflow(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Timer A period 1023 (1 tick to overflow)
 	y.WritePort(0, 0x24)
@@ -284,7 +284,7 @@ func TestTimer_ReloadAfterOverflow(t *testing.T) {
 // --- Load without enable ---
 
 func TestTimer_LoadWithoutEnable(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.WritePort(0, 0x24)
 	y.WritePort(1, 0xFF)
@@ -302,7 +302,7 @@ func TestTimer_LoadWithoutEnable(t *testing.T) {
 }
 
 func TestTimer_EnableAfterLoad(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	y.WritePort(0, 0x24)
 	y.WritePort(1, 0xFF)

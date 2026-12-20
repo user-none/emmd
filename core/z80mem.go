@@ -18,6 +18,11 @@ package core
 type Z80Memory struct {
 	bus          *GenesisBus
 	bankRegister uint16 // 9-bit shift register for M68K bank address
+
+	// bankAccess is called before every access through the bank window,
+	// to charge the Z80 and 68K for the use of the 68K bus. Nil in
+	// standalone tests.
+	bankAccess func()
 }
 
 // NewZ80Memory creates a Z80Memory connected to the given GenesisBus.
@@ -52,13 +57,13 @@ func (m *Z80Memory) Read(addr uint16) uint8 {
 			}
 			return uint8(val)
 		case port <= 0x07: // VDP control/status port
-			val := m.bus.vdp.ReadControl(0)
+			val := m.bus.vdp.ReadControl(m.bus.now())
 			if addr&1 == 0 {
 				return uint8(val >> 8)
 			}
 			return uint8(val)
 		case port <= 0x0F: // HV counter (read-only)
-			val := m.bus.vdp.ReadHVCounter()
+			val := m.bus.vdp.ReadHVCounterAtCycle(m.bus.now())
 			if addr&1 == 0 {
 				return uint8(val >> 8)
 			}
@@ -71,6 +76,9 @@ func (m *Z80Memory) Read(addr uint16) uint8 {
 		return 0xFF
 	default:
 		// M68K bank window (0x8000-0xFFFF)
+		if m.bankAccess != nil {
+			m.bankAccess()
+		}
 		m68kAddr := (uint32(m.bankRegister) << 15) | uint32(addr&0x7FFF)
 		return m.bus.Read8(m68kAddr)
 	}
@@ -95,18 +103,22 @@ func (m *Z80Memory) Write(addr uint16, val uint8) {
 		word := uint16(val)<<8 | uint16(val)
 		switch {
 		case port <= 0x03: // VDP data port
-			m.bus.vdp.WriteData(0, word)
+			m.bus.vdp.WriteData(m.bus.now(), word)
 		case port <= 0x07: // VDP control port
-			m.bus.vdp.WriteControl(0, word)
+			m.bus.vdp.WriteControl(m.bus.now(), word)
 		case port >= 0x10 && port < 0x18: // PSG write port
 			m.bus.psg.Write(val)
 		}
 	case addr < 0x8000:
 		// Unused (0x6001-0x7EFF) and reserved (0x7F20-0x7FFF): ignore writes
 	default:
-		// M68K bank window (0x8000-0xFFFF)
+		// M68K bank window (0x8000-0xFFFF). The 68K's TAS write-back
+		// check does not apply to Z80 writes.
+		if m.bankAccess != nil {
+			m.bankAccess()
+		}
 		m68kAddr := (uint32(m.bankRegister) << 15) | uint32(addr&0x7FFF)
-		m.bus.Write8(m68kAddr, val)
+		m.bus.write8(m68kAddr, val)
 	}
 }
 

@@ -32,11 +32,11 @@ func (inp *Input) Set(up, down, left, right, btnA, btnB, btnC, start, btnX, btnY
 	inp.btnMode = btnMode
 }
 
-// sixButtonTimeoutCycles is the number of M68K cycles (~1.5ms at 7.67MHz)
-// after which the 6-button state counter resets to 0. The real hardware uses
-// an RC circuit, so this is approximate. The same value works for both
-// NTSC and PAL since the difference is negligible (~100 cycles).
-const sixButtonTimeoutCycles uint64 = 11506
+// sixButtonTimeoutCycles is the time in system cycles (11506 68K cycles,
+// ~1.5ms at 7.67MHz) after which the 6-button state counter resets to 0.
+// The real hardware uses an RC circuit, so this is approximate. The same
+// value works for both NTSC and PAL since the difference is negligible.
+const sixButtonTimeoutCycles uint64 = 11506 * systemCyclesPerM68KCycle
 
 // IO is a Genesis I/O controller wrapping the hardware components
 // needed for bus access.
@@ -56,11 +56,11 @@ type IO struct {
 	// 6-button controller state machine (only active when SixButton is true)
 	p1THState    uint8  // Current state counter (0-7)
 	p1LastTHHigh bool   // Previous TH value for edge detection
-	p1LastCycle  uint64 // M68K cycle of last TH transition
+	p1LastCycle  uint64 // time in system cycles of last TH transition
 
 	p2THState    uint8  // P2 state counter (0-7)
 	p2LastTHHigh bool   // P2 previous TH value for edge detection
-	p2LastCycle  uint64 // P2 M68K cycle of last TH transition
+	p2LastCycle  uint64 // P2 time in system cycles of last TH transition
 }
 
 // NewIO creates a new I/O controller.
@@ -78,7 +78,7 @@ func NewIO(vdp *VDP, psg *sn76489.SN76489, ym2612 *YM2612, consoleRegion Console
 }
 
 // ReadRegister reads an I/O register by address.
-// cycle is the current M68K cycle count, used for 6-button timeout detection.
+// cycle is the current time in system cycles, used for 6-button timeout detection.
 func (io *IO) ReadRegister(cycle uint64, addr uint32) byte {
 	switch addr {
 	case 0xA10001:
@@ -106,7 +106,7 @@ func (io *IO) ReadRegister(cycle uint64, addr uint32) byte {
 }
 
 // WriteRegister writes an I/O register by address.
-// cycle is the current M68K cycle count, used for 6-button TH edge detection.
+// cycle is the current time in system cycles, used for 6-button TH edge detection.
 func (io *IO) WriteRegister(cycle uint64, addr uint32, val byte) {
 	switch addr {
 	case 0xA10003:

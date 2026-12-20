@@ -8,7 +8,7 @@ import "testing"
 // --- CSM Mode Register Tests ---
 
 func TestCSM_ModeRegisterValues(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Normal mode: bits 7-6 = 0b00
 	y.WritePort(0, 0x27)
@@ -40,7 +40,7 @@ func TestCSM_ModeRegisterValues(t *testing.T) {
 }
 
 func TestCSM_PerOperatorFrequencies(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set CSM mode
 	y.WritePort(0, 0x27)
@@ -68,7 +68,7 @@ func TestCSM_PerOperatorFrequencies(t *testing.T) {
 // setupCSMTimerA configures CSM mode with Timer A loaded at the given period.
 // Returns the YM2612 instance.
 func setupCSMTimerA(period uint16) *YM2612 {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up ch3 ops with fast attack (AR=31) so CSM key-on is observable
 	for i := 0; i < 4; i++ {
@@ -93,7 +93,7 @@ func setupCSMTimerA(period uint16) *YM2612 {
 
 // stepNative advances the YM2612 by one native sample clock (144 M68K cycles).
 func stepNative(y *YM2612) {
-	y.GenerateSamples(144)
+	y.Step()
 }
 
 // stepsUntilTimerAOverflow steps the timer until Timer A overflows.
@@ -227,7 +227,7 @@ func TestCSM_KeyOffRespectsReg28KeyOn(t *testing.T) {
 }
 
 func TestCSM_NoFireInSpecialMode(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set Timer A period=1023 (overflows every tick)
 	y.WritePort(0, 0x24)
@@ -256,7 +256,7 @@ func TestCSM_NoFireInSpecialMode(t *testing.T) {
 }
 
 func TestCSM_NoFireInNormalMode(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set Timer A period=1023
 	y.WritePort(0, 0x24)
@@ -282,7 +282,7 @@ func TestCSM_NoFireInNormalMode(t *testing.T) {
 }
 
 func TestCSM_FiresWithoutTimerAEnable(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set Timer A period=1023
 	y.WritePort(0, 0x24)

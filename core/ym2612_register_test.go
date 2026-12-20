@@ -8,7 +8,7 @@ import "testing"
 // --- Invalid address range tests ---
 
 func TestRegister_WriteBelowAddr20Ignored(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Snapshot relevant state
 	dacBefore := y.dacSample
@@ -29,7 +29,7 @@ func TestRegister_WriteBelowAddr20Ignored(t *testing.T) {
 }
 
 func TestRegister_UnhandledGlobalRegsIgnored(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Snapshot state
 	dacEn := y.dacEnable
@@ -59,7 +59,7 @@ func TestRegister_UnhandledGlobalRegsIgnored(t *testing.T) {
 }
 
 func TestRegister_ChannelRegInvalidSlot(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Channel registers with addr&3==3 are invalid
 	// Save state of all channels
@@ -87,7 +87,7 @@ func TestRegister_ChannelRegInvalidSlot(t *testing.T) {
 // --- Frequency register latching tests ---
 
 func TestRegister_FreqMSBLatchNoPhaseUpdate(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set MUL=1 for ch0 op0
 	y.WritePort(0, 0x30)
@@ -106,7 +106,7 @@ func TestRegister_FreqMSBLatchNoPhaseUpdate(t *testing.T) {
 }
 
 func TestRegister_FreqLSBTriggersPhaseUpdate(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set MUL=1 for ch0 op0
 	y.WritePort(0, 0x30)
@@ -126,7 +126,7 @@ func TestRegister_FreqLSBTriggersPhaseUpdate(t *testing.T) {
 }
 
 func TestRegister_FreqDoubleMSBBeforeLSB(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set MUL=1 for ch0 op0
 	y.WritePort(0, 0x30)
@@ -154,7 +154,7 @@ func TestRegister_FreqDoubleMSBBeforeLSB(t *testing.T) {
 }
 
 func TestRegister_FreqPartIILatching(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set MUL=1 for ch3 op0 (Part II ch0)
 	y.WritePort(2, 0x30)
@@ -191,7 +191,7 @@ func TestRegister_OperatorOrderDirect(t *testing.T) {
 }
 
 func TestRegister_OperatorOrderRoundTrip(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Write unique DT/MUL values to all 4 slots for ch0
 	// Slot 0 ($30): DT=1, MUL=1 -> val=0x11
@@ -231,7 +231,7 @@ func TestRegister_OperatorOrderRoundTrip(t *testing.T) {
 // --- Register side effect tests ---
 
 func TestRegister_DTWriteTriggersPhaseUpdate(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set frequency first
 	y.WritePort(0, 0xA4)
@@ -251,7 +251,7 @@ func TestRegister_DTWriteTriggersPhaseUpdate(t *testing.T) {
 }
 
 func TestRegister_TLWriteNoPhaseUpdate(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set frequency and DT/MUL first
 	y.WritePort(0, 0x30)
@@ -274,7 +274,7 @@ func TestRegister_TLWriteNoPhaseUpdate(t *testing.T) {
 }
 
 func TestRegister_AMFlagSetClearViaRegister(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Register $60 = AM/D1R for slot 0, ch0
 	// Set AM=1 (bit 7) with D1R=5
@@ -298,7 +298,7 @@ func TestRegister_AMFlagSetClearViaRegister(t *testing.T) {
 }
 
 func TestRegister_D2RExtractionFrom70(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Write $70 with val=0x1F -> D2R=31
 	y.WritePort(0, 0x70)
@@ -317,16 +317,8 @@ func TestRegister_D2RExtractionFrom70(t *testing.T) {
 	}
 }
 
-func TestRegister_NewYM2612NativeClockCalc(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
-	want := 7670454 / 144
-	if y.nativeClock != want {
-		t.Errorf("nativeClock: got %d, want %d", y.nativeClock, want)
-	}
-}
-
 func TestRegister_NewYM2612DACInitial(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	if y.dacSample != 0x80 {
 		t.Errorf("initial dacSample: got 0x%02X, want 0x80", y.dacSample)
 	}

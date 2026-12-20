@@ -263,9 +263,9 @@ At 48 kHz output sample rate:
 | Scanlines per frame | 262 | 313 |
 | Samples per scanline | ~3.05 | ~3.07 |
 
-Both chips generate audio in lockstep with scanline processing. Each
-scanline, the YM2612 is advanced by the number of M68K cycles in that
-scanline, and the PSG is advanced by the number of Z80 cycles.
+The samples per frame are for an output rate of 48 kHz at 60 / 50 frames
+per second. On hardware both chips run continuously from the master clock;
+see section 9.
 
 ---
 
@@ -450,26 +450,32 @@ release the bus. The Z80 is briefly paused during this exchange.
 
 ## 9. Timing and Synchronization
 
-### 9.1 Per-Scanline Execution
+### 9.1 Continuous Timing
 
-The Genesis processes audio on a per-scanline basis. Each scanline:
+The 68000, the Z80, the YM2612 and the PSG all run continuously from the
+master clock (section 4.1); nothing in the hardware is batched by scanline
+or frame. In one scanline of 3420 master clocks
+(`genesis_system_reference.md` section 10.3):
 
-1. 68000 executes ~488 cycles (NTSC) or ~486 cycles (PAL)
-2. Z80 executes ~228 cycles (NTSC) or ~226 cycles (PAL) (when not bus-held)
-3. YM2612 advances by the scanline's M68K cycle count, generating FM samples
-   as needed (roughly 3 FM native samples per scanline)
-4. PSG advances by the scanline's Z80 cycle count, generating PSG samples
-   as needed
+| Component | Per scanline |
+|-----------|--------------|
+| 68000 | ~488.57 cycles (3420 / 7) |
+| Z80 | 228 cycles (3420 / 15), when it is not held by BUSREQ or reset |
+| YM2612 | ~3.39 native samples (one every 1008 master clocks, 144 x 7) |
+| PSG | 228 input clocks (3420 / 15) |
 
-### 9.2 Frame Boundary
+A write to the YM2612 or the PSG takes effect when it is made. A program
+can write the YM2612 DAC at any rate up to the native sample rate, so DAC
+playback depends on the time of each write, not only on the last value
+written in a scanline.
 
-At the end of each frame (after all scanlines):
+### 9.2 Frame Timing
 
-1. YM2612 buffer contains ~800 stereo sample pairs (NTSC at 48 kHz output)
-2. PSG buffer contains ~800 mono samples (NTSC at 48 kHz output)
-3. The buffers are mixed: each mono PSG sample is added to both the left and
-   right FM samples
-4. The mixed stereo buffer is delivered to the audio output system
+A frame is 262 scanlines (NTSC) or 313 (PAL), 896,040 or 1,070,460 master
+clocks, for frame rates of ~59.923 Hz and ~49.701 Hz
+(`genesis_system_reference.md` section 10.3). The sound output is
+continuous; it has no frame boundary. In a frame the YM2612 produces
+~888.9 native samples (NTSC) or ~1062.0 (PAL).
 
 ### 9.3 Resampling
 

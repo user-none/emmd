@@ -5,17 +5,17 @@ package core
 
 import "testing"
 
-// advanceNativeSamples generates enough M68K cycles to advance n native samples.
-// Each native sample requires 144 M68K cycles.
+// advanceNativeSamples steps the chip n native samples.
 func advanceNativeSamples(y *YM2612, n int) {
-	y.GenerateSamples(n * 144)
-	y.GetBuffer() // Drain buffer to avoid accumulation
+	for i := 0; i < n; i++ {
+		y.Step()
+	}
 }
 
 // --- Busy Flag Tests ---
 
 func TestYM2612_BusyFlag_SetOnDataWrite(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Write address latch then data (port 1 = data write)
 	y.WritePort(0, 0x2A) // Address latch: DAC data register
@@ -28,7 +28,7 @@ func TestYM2612_BusyFlag_SetOnDataWrite(t *testing.T) {
 }
 
 func TestYM2612_BusyFlag_SetOnPort3DataWrite(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Write via Part II (port 2/3)
 	y.WritePort(2, 0x30) // Address latch Part II
@@ -40,9 +40,9 @@ func TestYM2612_BusyFlag_SetOnPort3DataWrite(t *testing.T) {
 	}
 }
 
-// newClockedYM2612 returns a YM2612 whose time in 68K cycles is *now.
+// newClockedYM2612 returns a YM2612 whose time in system cycles is *now.
 func newClockedYM2612(now *uint64) *YM2612 {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.SetClock(func() uint64 { return *now })
 	return y
 }
@@ -116,9 +116,9 @@ func TestYM2612_BusyFlag_MultipleWritesExtend(t *testing.T) {
 }
 
 // TestYM2612_BusyFlag_SampleClock checks the fallback time without a clock:
-// native samples of 144 68K cycles each.
+// native samples of 1008 system cycles each.
 func TestYM2612_BusyFlag_SampleClock(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.WritePort(0, 0x2A)
 	advanceNativeSamples(y, 1)
 	y.WritePort(1, 0x80)
@@ -127,14 +127,14 @@ func TestYM2612_BusyFlag_SampleClock(t *testing.T) {
 	}
 	advanceNativeSamples(y, 1)
 	if status := y.ReadPort(0); status&0x80 != 0 {
-		t.Errorf("busy set one native sample (144 cycles) after a data write, got 0x%02X", status)
+		t.Errorf("busy set one native sample (1008 system cycles) after a data write, got 0x%02X", status)
 	}
 }
 
 // --- Status Port Caching Tests ---
 
 func TestYM2612_StatusCache_Port1ReturnsLastPort0(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up Timer A to overflow
 	y.WritePort(0, 0x24)
@@ -162,7 +162,7 @@ func TestYM2612_StatusCache_Port1ReturnsLastPort0(t *testing.T) {
 }
 
 func TestYM2612_StatusCache_Port3ReturnsLastPort2(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up Timer A to overflow
 	y.WritePort(0, 0x24)
@@ -189,7 +189,7 @@ func TestYM2612_StatusCache_Port3ReturnsLastPort2(t *testing.T) {
 }
 
 func TestYM2612_StatusCache_DecaysToZero(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up Timer A to overflow
 	y.WritePort(0, 0x24)
@@ -219,7 +219,7 @@ func TestYM2612_StatusCache_DecaysToZero(t *testing.T) {
 }
 
 func TestYM2612_StatusCache_Port1DoesNotUpdateCache(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Read port 0 - caches status (should be 0, no timers)
 	y.ReadPort(0)
@@ -260,7 +260,7 @@ func TestYM2612_StatusCache_Port1DoesNotUpdateCache(t *testing.T) {
 // --- Combined Tests ---
 
 func TestYM2612_BusyAndTimerCombined(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Set up Timer A to overflow
 	y.WritePort(0, 0x24)
@@ -306,7 +306,7 @@ func TestYM2612_BusyAndTimerCombined(t *testing.T) {
 }
 
 func TestYM2612_BusyCachedOnPort0Read(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Write register to set busy
 	y.WritePort(0, 0x2A)

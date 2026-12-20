@@ -8,7 +8,7 @@ import "testing"
 // --- AM at specific steps ---
 
 func TestLFODetail_AMStep0(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 0
 	y.stepLFOFull()
@@ -19,7 +19,7 @@ func TestLFODetail_AMStep0(t *testing.T) {
 }
 
 func TestLFODetail_AMStep32(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 32
 	y.stepLFOFull()
@@ -30,7 +30,7 @@ func TestLFODetail_AMStep32(t *testing.T) {
 }
 
 func TestLFODetail_AMStep63(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 63
 	y.stepLFOFull()
@@ -41,7 +41,7 @@ func TestLFODetail_AMStep63(t *testing.T) {
 }
 
 func TestLFODetail_AMStep64(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 64
 	y.stepLFOFull()
@@ -52,7 +52,7 @@ func TestLFODetail_AMStep64(t *testing.T) {
 }
 
 func TestLFODetail_AMStep96(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 96
 	y.stepLFOFull()
@@ -63,7 +63,7 @@ func TestLFODetail_AMStep96(t *testing.T) {
 }
 
 func TestLFODetail_AMStep127(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 127
 	y.stepLFOFull()
@@ -76,7 +76,7 @@ func TestLFODetail_AMStep127(t *testing.T) {
 // --- AM all 128 steps table-driven ---
 
 func TestLFODetail_AMAll128Steps(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 
 	for step := uint8(0); step < 128; step++ {
@@ -100,7 +100,7 @@ func TestLFODetail_AMAll128Steps(t *testing.T) {
 // --- AM symmetry ---
 
 func TestLFODetail_AMSymmetry(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 
 	// Triangle should be symmetric: step i has same value as step (127-i)
@@ -125,7 +125,7 @@ func TestLFODetail_AMSymmetry(t *testing.T) {
 // --- AMS all values ---
 
 func TestLFODetail_AllAMSValues(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 0 // Peak AM = 126 (step 0 is peak in descending-first triangle)
 	y.stepLFOFull()
@@ -149,7 +149,7 @@ func TestLFODetail_AllAMSValues(t *testing.T) {
 }
 
 func TestLFODetail_AMSWithSpecificAMOut(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 
 	// Test with amOut=80
@@ -176,7 +176,7 @@ func TestLFODetail_AMSWithSpecificAMOut(t *testing.T) {
 // --- FMS all values ---
 
 func TestLFODetail_AllFMSValues(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 4 << 2 // pmStep=4, positive quarter, idx=4
 
@@ -208,7 +208,7 @@ func TestLFODetail_AllFMSValues(t *testing.T) {
 }
 
 func TestLFODetail_FMSWithSpecificFNum(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 4 << 2 // pmStep=4
 
@@ -225,7 +225,7 @@ func TestLFODetail_FMSWithSpecificFNum(t *testing.T) {
 // --- PM quarter-wave ---
 
 func TestLFODetail_PMQuarterWaveStep0(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 0 // pmStep=0, idx=0
 	delta := y.lfoPMFnumDelta(7, 0x400)
@@ -236,7 +236,7 @@ func TestLFODetail_PMQuarterWaveStep0(t *testing.T) {
 }
 
 func TestLFODetail_PMQuarterWaveStep4(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 4 << 2 // pmStep=4, idx=4
 	delta := y.lfoPMFnumDelta(7, 0x400)
@@ -247,7 +247,7 @@ func TestLFODetail_PMQuarterWaveStep4(t *testing.T) {
 }
 
 func TestLFODetail_PMQuarterWaveStep7(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 7 << 2 // pmStep=7, idx=7
 	delta := y.lfoPMFnumDelta(7, 0x400)
@@ -258,7 +258,7 @@ func TestLFODetail_PMQuarterWaveStep7(t *testing.T) {
 }
 
 func TestLFODetail_PMQuarterWaveMirror(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 
 	// pmStep=9 should mirror to idx=7-1=6
@@ -275,7 +275,7 @@ func TestLFODetail_PMQuarterWaveMirror(t *testing.T) {
 }
 
 func TestLFODetail_PMQuarterWavePeak(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 
 	// pmStep=8 (0x08): idx = 8&7 = 0, but bit 3 is set so mirror: 7-0 = 7
@@ -291,7 +291,7 @@ func TestLFODetail_PMQuarterWavePeak(t *testing.T) {
 }
 
 func TestLFODetail_PMNegativeHalf(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 
 	// pmStep=16 starts negative half (bit 4 set)
@@ -312,7 +312,7 @@ func TestLFODetail_PMNegativeHalf(t *testing.T) {
 // --- Combined AM+PM ---
 
 func TestLFODetail_CombinedAMPMSimultaneous(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 32 // Non-zero for both AM and PM
 	y.stepLFOFull()
@@ -331,7 +331,7 @@ func TestLFODetail_CombinedAMPMSimultaneous(t *testing.T) {
 }
 
 func TestLFODetail_AMOnlyAffectsAMEnabled(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 0 // Peak AM = 126
 	y.stepLFOFull()
@@ -360,7 +360,7 @@ func TestLFODetail_AMOnlyAffectsAMEnabled(t *testing.T) {
 }
 
 func TestLFODetail_PMAffectsAllOps(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 4 << 2
 
@@ -374,7 +374,7 @@ func TestLFODetail_PMAffectsAllOps(t *testing.T) {
 }
 
 func TestLFODetail_DisableResetsAM(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 	y.lfoEnable = true
 	y.lfoStep = 0 // Peak AM = 126
 	y.stepLFOFull()
@@ -393,7 +393,7 @@ func TestLFODetail_DisableResetsAM(t *testing.T) {
 }
 
 func TestLFODetail_DisableResetsCounter(t *testing.T) {
-	y := NewYM2612(7670454, 48000)
+	y := NewYM2612()
 
 	// Enable LFO via register $22 (bit 3 = enable, freq=7)
 	y.WritePort(0, 0x22)

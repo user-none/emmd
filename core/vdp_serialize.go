@@ -3,9 +3,9 @@
 
 package core
 
-// vdpMaxStallCycles bounds a restored 68K DMA stall. A stall covers at
-// most the remainder of one DMA, far below this.
-const vdpMaxStallCycles = 1 << 24
+// vdpMaxStallSystemCycles bounds a restored 68K DMA stall in system cycles. A
+// stall covers at most the remainder of one DMA, far below this.
+const vdpMaxStallSystemCycles = 1 << 27
 
 // buildState writes the VDP state as tagged fields. The video standard
 // (isPAL) is configuration from the cartridge and is not stored. The
@@ -28,12 +28,11 @@ func (v *VDP) buildState(w *fieldWriter) {
 	w.flag("spriteOverflow", v.spriteOverflow)
 	w.flag("spriteCollision", v.spriteCollision)
 	w.flag("vBlank", v.vBlank)
-	w.flag("hBlank", v.hBlank)
 	w.u64("dmaEndCycle", v.dmaEndCycle)
-	w.i64("dmaStallCycles", int64(v.dmaStallCycles))
+	w.u64("dma68KEnd", v.dma68KEnd)
+	w.i64("dmaStallSystemCycles", int64(v.dmaStallSystemCycles))
 
 	w.u16("vCounter", v.vCounter)
-	w.u8("hCounter", v.hCounter)
 	w.i64("currentLine", int64(v.currentLine))
 	w.flag("hvLatched", v.hvLatched)
 	w.u16("hvLatchValue", v.hvLatchValue)
@@ -62,12 +61,11 @@ func (v *VDP) decodeState(r *fieldReader) func() {
 	spriteOverflow := r.flag("spriteOverflow")
 	spriteCollision := r.flag("spriteCollision")
 	vBlank := r.flag("vBlank")
-	hBlank := r.flag("hBlank")
 	dmaEndCycle := r.u64("dmaEndCycle")
-	dmaStallCycles := r.i64range("dmaStallCycles", 0, vdpMaxStallCycles)
+	dma68KEnd := r.u64("dma68KEnd")
+	dmaStallSystemCycles := r.i64range("dmaStallSystemCycles", 0, vdpMaxStallSystemCycles)
 
 	vCounter := r.u16max("vCounter", 0x1FF)
-	hCounter := r.u8("hCounter")
 	currentLine := r.i64range("currentLine", 0, int64(PALTiming.Scanlines)-1)
 	hvLatched := r.flag("hvLatched")
 	hvLatchValue := r.u16("hvLatchValue")
@@ -93,12 +91,11 @@ func (v *VDP) decodeState(r *fieldReader) func() {
 		v.spriteOverflow = spriteOverflow
 		v.spriteCollision = spriteCollision
 		v.vBlank = vBlank
-		v.hBlank = hBlank
 		v.dmaEndCycle = dmaEndCycle
-		v.dmaStallCycles = dmaStallCycles
+		v.dma68KEnd = dma68KEnd
+		v.dmaStallSystemCycles = dmaStallSystemCycles
 
 		v.vCounter = vCounter
-		v.hCounter = hCounter
 		v.currentLine = currentLine
 		v.hvLatched = hvLatched
 		v.hvLatchValue = hvLatchValue
