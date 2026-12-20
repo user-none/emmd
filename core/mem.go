@@ -100,22 +100,33 @@ func NewGenesisBus(rom []byte, vdp *VDP, io *IO, psg *sn76489.SN76489, ym2612 *Y
 		ym2612: ym2612,
 	}
 	crc := crc32.ChecksumIEEE(rom)
-	cfg, ok := eepromGames[crc]
-	bus.initSaveMemory(cfg, ok)
+	bus.initSaveMemory(crc)
 	bus.initMapper(mapperGames[crc])
 	bus.updateSRAMMapping()
 	return bus
 }
 
-// initSaveMemory sets up the cartridge's save memory: the serial EEPROM
-// when the game is in the EEPROM table (hasEEPROM), whatever its header
-// declares, otherwise the SRAM its header declares.
-func (b *GenesisBus) initSaveMemory(cfg eepromConfig, hasEEPROM bool) {
-	if hasEEPROM {
+// initSaveMemory sets up the save memory of the cartridge whose ROM has the
+// given CRC-32: the serial EEPROM of a game in the EEPROM table, whatever
+// its header declares; the SRAM of a game in the SRAM table, which its
+// header does not declare; otherwise the SRAM its header declares.
+func (b *GenesisBus) initSaveMemory(crc uint32) {
+	if cfg, ok := eepromGames[crc]; ok {
 		b.eeprom = newEEPROM(cfg)
 		return
 	}
+	if r, ok := sramGames[crc]; ok {
+		b.initSRAM(r.start, r.end)
+		return
+	}
 	b.parseSRAMHeader()
+}
+
+// initSRAM creates the SRAM at start-end.
+func (b *GenesisBus) initSRAM(start, end uint32) {
+	b.sram = make([]byte, end-start+1)
+	b.sramStart = start
+	b.sramEnd = end
 }
 
 // SetCPU sets the CPU reference for instruction-aware bus behavior.
@@ -193,11 +204,7 @@ func (b *GenesisBus) parseSRAMHeader() {
 	if start < 0x200000 || end < start || end > 0x3FFFFF {
 		return
 	}
-
-	size := end - start + 1
-	b.sram = make([]byte, size)
-	b.sramStart = start
-	b.sramEnd = end
+	b.initSRAM(start, end)
 }
 
 // sramReadByte returns the SRAM byte value, or 0 if out of range.

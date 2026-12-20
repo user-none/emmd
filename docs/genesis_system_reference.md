@@ -930,6 +930,14 @@ defined by the start and end addresses in the ROM header ($1B4-$1BB).
 Most games with battery-backed SRAM use odd-byte addressing in the range
 $200001-$20FFFF (32 KB effective, appearing at odd addresses only).
 
+The SRAM and the logic that answers $A130F1 are on the cartridge; the console
+does not read the header. A header can therefore leave out SRAM the cartridge
+has. With Sonic & Knuckles locked on to Sonic The Hedgehog 3, the header at $1B0
+is the Sonic & Knuckles header, which declares no SRAM. The SRAM is on the
+Sonic The Hedgehog 3 cartridge, whose header, at $2001B0 in the combined
+address space, gives $200001-$2003FF. The game writes $01 to $A130F1, accesses
+the SRAM with MOVEP at odd addresses from $200011, and writes $00 afterwards.
+
 ### 8.3 Typical Access Pattern
 
 For a cartridge with more than 2 MB of ROM:

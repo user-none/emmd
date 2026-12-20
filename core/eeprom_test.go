@@ -16,7 +16,7 @@ import (
 // given configuration.
 func makeTestBusWithEEPROM(cfg eepromConfig) *GenesisBus {
 	bus := makeTestBus()
-	bus.initSaveMemory(cfg, true)
+	bus.eeprom = newEEPROM(cfg)
 	return bus
 }
 
@@ -334,7 +334,7 @@ func TestEEPROM_ROMLanes(t *testing.T) {
 	ym := NewYM2612()
 	bus := NewGenesisBus(rom, vdp, NewIO(vdp, psg, ym, ConsoleUSA), psg, ym)
 	bus.SetCPU(m68k.New(bus))
-	bus.initSaveMemory(eepromConfig3, true)
+	bus.eeprom = newEEPROM(eepromConfig3)
 	if got := bus.Read8(0x200000); got != 0xAB {
 		t.Fatalf("Read8($200000) = %02X, want ROM AB", got)
 	}
@@ -352,7 +352,7 @@ func TestEEPROM_ROMLanes(t *testing.T) {
 func TestEEPROM_SaveMemory(t *testing.T) {
 	bus := makeTestBusWithSRAM()
 	bus.sram = nil
-	bus.initSaveMemory(eepromConfig6, true)
+	bus.initSaveMemory(0x3ED83362) // Bill Walsh College Football, configuration 6
 	if bus.sram != nil {
 		t.Fatal("SRAM created for an EEPROM game")
 	}
@@ -400,7 +400,7 @@ func TestEEPROM_GameTable(t *testing.T) {
 // protocol state survive a save state.
 func TestEEPROM_SaveStateRoundTrip(t *testing.T) {
 	e := createTestEmulator()
-	e.bus.initSaveMemory(eepromConfig4, true)
+	e.bus.eeprom = newEEPROM(eepromConfig4)
 	m := newEEPROMMaster(t, e.bus)
 	m.writeDevice(eepromOneByte, 0x321, []byte{9, 8, 7})
 	m.start()
@@ -410,7 +410,7 @@ func TestEEPROM_SaveStateRoundTrip(t *testing.T) {
 	state := mustSerialize(t, e)
 
 	e2 := createTestEmulator()
-	e2.bus.initSaveMemory(eepromConfig4, true)
+	e2.bus.eeprom = newEEPROM(eepromConfig4)
 	if err := e2.Deserialize(state); err != nil {
 		t.Fatal(err)
 	}
@@ -429,7 +429,7 @@ func TestEEPROM_SaveStateRoundTrip(t *testing.T) {
 // memory is rejected.
 func TestEEPROM_SaveStateRejects(t *testing.T) {
 	e := createTestEmulator()
-	e.bus.initSaveMemory(eepromConfig1, true)
+	e.bus.eeprom = newEEPROM(eepromConfig1)
 	state := mustSerialize(t, e)
 	if err := createTestEmulator().Deserialize(state); err == nil {
 		t.Fatal("EEPROM state loaded into a game without an EEPROM")
