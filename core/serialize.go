@@ -40,7 +40,7 @@ const (
 	// rejects a file whose version is greater (written by a newer emmd).
 	// Raised when fields are added; older files lack the new fields,
 	// which read as zero values on load.
-	stateVersion = uint32(6)
+	stateVersion = uint32(3)
 
 	// stateMinVersion is the oldest version Deserialize accepts. Raised
 	// only when a format change drops compatibility with older files.
@@ -51,7 +51,7 @@ const (
 	// go-chip-z80 tagged state (its version 2), which rejects the
 	// fixed-layout Z80 blob of earlier files, and the Z80 cycle deficit,
 	// now kept by emmd, in the EMU chunk.
-	stateMinVersion = uint32(6)
+	stateMinVersion = uint32(3)
 
 	// stateLegacyMagic starts the fixed-offset format used before
 	// version 3, which is no longer supported.
