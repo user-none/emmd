@@ -3,6 +3,11 @@
 
 package core
 
+import (
+	"encoding/binary"
+	"math/bits"
+)
+
 // decodeTilePixel returns the color index (0-15) for a pixel within a tile.
 // tileAddr is the VRAM base address of the tile (tileIndex * tileSize).
 // px, py are pixel coordinates within the tile (px: 0-7, py: 0-7 normal or 0-15 interlace).
@@ -24,6 +29,92 @@ func (v *VDP) decodeTilePixel(tileAddr uint16, px, py int, hFlip, vFlip bool) ui
 		return (b >> 4) & 0x0F // left pixel = high nibble
 	}
 	return b & 0x0F // right pixel = low nibble
+}
+
+// cellPixels returns the 8 pixels of one row of a nametable entry's cell in
+// the line buffer format, the leftmost pixel in the high byte.
+func (v *VDP) cellPixels(entry uint16, row int) uint64 {
+	if entry&entryVFlip != 0 {
+		row = v.tileRows() - 1 - row
+	}
+	// Tiles are aligned to their size, so a row never wraps.
+	addr := (entry&entryTileMask)*v.tileSize() + uint16(row)*4
+
+	// Spread the 8 nibbles of the row over 8 bytes.
+	p := uint64(binary.BigEndian.Uint32(v.vram[addr:]))
+	p = (p | p<<16) & 0x0000FFFF0000FFFF
+	p = (p | p<<8) & 0x00FF00FF00FF00FF
+	p = (p | p<<4) & 0x0F0F0F0F0F0F0F0F
+	if entry&entryHFlip != 0 {
+		p = bits.ReverseBytes64(p)
+	}
+
+	// Entry bits 15:13 (priority, palette) are pixel bits 6:4.
+	return p | uint64(entry>>entryPalShift)<<4*0x0101010101010101
+}
+
+// nametableEntry returns the nametable word at addr (always even).
+func (v *VDP) nametableEntry(addr uint16) uint16 {
+	return binary.BigEndian.Uint16(v.vram[addr:])
+}
+
+// renderPlanes fills lineBufB with Plane B and lineBufA with Plane A and the
+// window for the first width pixels of the line.
+func (v *VDP) renderPlanes(line, width int) {
+	hScrollA, hScrollB := v.hScrollValues(line)
+	v.renderPlane(&v.lineBufB, true, v.planeBNametable(), hScrollB, line, 0, width)
+
+	// The window range starts at 0 or ends at the line end, on a 16 pixel
+	// boundary. It is drawn after Plane A, whose last cell can reach into it.
+	winStart, winEnd := v.windowBounds(line, width)
+	ntBase := v.planeANametable()
+	v.renderPlane(&v.lineBufA, false, ntBase, hScrollA, line, 0, winStart)
+	v.renderPlane(&v.lineBufA, false, ntBase, hScrollA, line, winEnd, width)
+	v.renderWindow(line, winStart, winEnd)
+}
+
+// renderPlane draws the pixels [startX, endX) of a scrolled plane into buf.
+// It can write up to 7 pixels past endX.
+func (v *VDP) renderPlane(buf *[lineBufSize]uint8, planeB bool, ntBase uint16, hScroll, line, startX, endX int) {
+	hCells, vCells := v.nametableSize()
+	tileRows := v.tileRows()
+
+	for x := startX; x < endX; {
+		// The V scroll is constant for the line, or for each 16 pixel
+		// column in per-2-cell mode. A cell that crosses a column boundary
+		// is fetched once for each column, from that column's row.
+		spanEnd := endX
+		if v.regs[11]&0x04 != 0 {
+			spanEnd = min(x&^15+16, endX)
+		}
+		y := (line + v.vScrollValue(x, planeB)) & (vCells*tileRows - 1)
+		rowBase := ntBase + uint16(y/tileRows*hCells)*2
+		tileRow := y % tileRows
+
+		planeX := x - hScroll
+		cell := planeX >> 3
+		skip := planeX & 7 // Pixels of the first cell left of the span
+		for x < spanEnd {
+			entry := v.nametableEntry(rowBase + uint16(cell&(hCells-1))*2)
+			binary.BigEndian.PutUint64(buf[x:], v.cellPixels(entry, tileRow)<<(skip*8))
+			x += 8 - skip
+			skip = 0
+			cell++
+		}
+		x = spanEnd
+	}
+}
+
+// renderWindow draws the window pixels [startX, endX) into lineBufA. The
+// window does not scroll and its range is a whole number of cells.
+func (v *VDP) renderWindow(line, startX, endX int) {
+	tileRows := v.tileRows()
+	rowBase := v.windowNametableBase() + uint16(line/tileRows*v.windowNametableWidth())*2
+	tileRow := line % tileRows
+	for x := startX; x < endX; x += 8 {
+		entry := v.nametableEntry(rowBase + uint16(x>>3)*2)
+		binary.BigEndian.PutUint64(v.lineBufA[x:], v.cellPixels(entry, tileRow))
+	}
 }
 
 // nametableSize returns the nametable dimensions in cells from register 16.

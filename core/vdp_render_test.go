@@ -458,3 +458,57 @@ func TestVDP_RenderScanline_ShadowHighlight(t *testing.T) {
 		t.Errorf("pixel 16: expected shadow blue (0,0,127), got (%d,%d,%d)", pix[p], pix[p+1], pix[p+2])
 	}
 }
+
+// TestVDP_CompositeLine_Priority checks the priority order outside
+// shadow/highlight mode. Each layer has its own color, 0 for transparent.
+func TestVDP_CompositeLine_Priority(t *testing.T) {
+	const (
+		backdrop = 0x3A
+		planeA   = 0x11
+		planeB   = 0x22
+		sprite   = 0x33
+		hi       = pixelPriority
+	)
+	tests := []struct {
+		name    string
+		a, b    uint8
+		spr     uint8
+		sprHigh bool
+		want    uint8
+	}{
+		{"high sprite over all high", planeA | hi, planeB | hi, sprite, true, sprite},
+		{"high A over high B and low sprite", planeA | hi, planeB | hi, sprite, false, planeA},
+		{"high B over low sprite and low A", planeA, planeB | hi, sprite, false, planeB},
+		{"low sprite over low planes", planeA, planeB, sprite, false, sprite},
+		{"low A over low B", planeA, planeB, 0, false, planeA},
+		{"low B over backdrop", 0, planeB, 0, false, planeB},
+		{"backdrop", 0, 0, 0, false, backdrop},
+		{"transparent high cells are skipped", hi | 0x10, hi | 0x20, 0, true, backdrop},
+		{"transparent high A does not hide low B", hi | 0x10, planeB, 0, false, planeB},
+	}
+	for _, tc := range tests {
+		vdp := makeTestVDP()
+		vdp.regs[7] = backdrop
+		vdp.regs[12] = 0x81
+		vdp.lineBufA[100], vdp.lineBufB[100] = tc.a, tc.b
+		vdp.lineBufSpr[100] = layerPixel{colorIndex: tc.spr & 0x0F, palette: tc.spr >> 4, priority: tc.sprHigh}
+		vdp.compositeLine(320)
+		if got := vdp.lineBufOut[100]; got != tc.want {
+			t.Errorf("%s: $%02X, want $%02X", tc.name, got, tc.want)
+		}
+	}
+}
+
+func TestVDP_CompositeLine_LeftColumnBlank(t *testing.T) {
+	vdp := makeTestVDP()
+	vdp.regs[0] = 0x20
+	vdp.regs[7] = 0x15
+	vdp.regs[12] = 0x81
+	for x := range vdp.lineBufA {
+		vdp.lineBufA[x] = 0x02
+	}
+	vdp.compositeLine(320)
+	if l, r := vdp.lineBufOut[7], vdp.lineBufOut[8]; l != 0x15 || r != 0x02 {
+		t.Errorf("pixels 7 and 8 = $%02X, $%02X, want $15 (backdrop), $02", l, r)
+	}
+}

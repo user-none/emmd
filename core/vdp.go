@@ -8,6 +8,10 @@ import "image"
 const (
 	ScreenWidth     = 320
 	MaxScreenHeight = 480
+
+	// Plane line buffer size: a cell drawn at the last pixel of the line
+	// writes up to 7 pixels past it.
+	lineBufSize = ScreenWidth + 8
 )
 
 // Scanline timing in system cycles (vdp_reference.md sections 1 and 16).
@@ -89,8 +93,11 @@ type VDP struct {
 	// Framebuffer
 	framebuffer *image.RGBA
 
-	// Scanline rendering line buffer (pre-allocated, reused each scanline)
-	lineBufSpr [320]layerPixel
+	// Line buffers, reused each scanline
+	lineBufA   [lineBufSize]uint8 // Plane A and window
+	lineBufB   [lineBufSize]uint8 // Plane B
+	lineBufSpr [ScreenWidth]layerPixel
+	lineBufOut [ScreenWidth]uint8 // Composited pixels: CRAM index and level
 
 	// Mid-scanline CRAM change tracking
 	cramSnapshot        [128]uint8   // CRAM state at start of scanline (before M68K)

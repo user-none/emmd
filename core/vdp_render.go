@@ -10,11 +10,11 @@ func boolToInt(b bool) int {
 	return 0
 }
 
-// layerPixel holds one layer's result for one pixel position.
+// layerPixel is one pixel of the sprite line buffer.
 type layerPixel struct {
 	colorIndex uint8 // 0 = transparent
 	palette    uint8 // palette line 0-3
-	priority   bool  // tile/sprite priority bit
+	priority   bool  // sprite priority bit
 }
 
 // cramColor converts a CRAM color index (0-63) to R, G, B values.
@@ -129,11 +129,20 @@ func (v *VDP) stretchScanline(line, srcWidth int) {
 	}
 }
 
-// brightness levels for shadow/highlight mode
+// Line buffer pixel format: a CRAM index (palette in bits 5:4, color in bits
+// 3:0) and flags. Color 0 is transparent in every palette.
 const (
-	brightnessShadow    = 0
-	brightnessNormal    = 1
-	brightnessHighlight = 2
+	pixelColorMask = 0x0F
+	pixelIndexMask = 0x3F
+	pixelPriority  = 0x40 // Planes: the cell's priority bit
+)
+
+// Composited pixel format: a CRAM index (bits 5:0) and a brightness level.
+const (
+	levelMask      = 0xC0
+	levelNormal    = 0x00
+	levelShadow    = 0x40
+	levelHighlight = 0x80
 )
 
 // Nametable/sprite attribute entry bit fields.
@@ -147,433 +156,124 @@ const (
 	entryTileMask = 0x07FF // bits 10:0: tile index
 )
 
-// renderMergedRange renders Plane B, Plane A/Window, and composites into the
-// framebuffer in a single pass for normal (non-SH) mode. Sprites are read from
-// lineBufSpr which must already be rendered. Takes the source scanline, the
-// framebuffer line, and the X range to render.
-func (v *VDP) renderMergedRange(line, fbLine, startX, endX int) {
-	// Backdrop
-	bdPal, bdIdx := v.backdropColor()
-	leftBlank := v.leftColumnBlank()
-
-	// Framebuffer
-	pix := v.framebuffer.Pix
-	stride := v.framebuffer.Stride
-	offset := fbLine * stride
-
-	// Plane B invariants
-	hCellsB, vCellsB := v.nametableSize()
-	ntBaseB := v.planeBNametable()
-	_, hScrollB := v.hScrollValues(line)
-	tileRows := v.tileRows()
-	tileSz := v.tileSize()
-	ntWidthPxB := hCellsB * 8
-	ntHeightPxB := vCellsB * tileRows
-	hMaskB := ntWidthPxB - 1
-	vMaskB := ntHeightPxB - 1
-	tileRowMask := tileRows - 1
-	tileRowShift := uint(3)
-	if tileRows == 16 {
-		tileRowShift = 4
+// compositeLine resolves priority between the plane, window and sprite line
+// buffers and writes the result to lineBufOut. It does not read CRAM.
+//
+// Priority order, highest first: high-priority sprite, Plane A/Window and
+// Plane B, then low-priority sprite, Plane A/Window and Plane B, then the
+// backdrop. Transparent pixels are skipped.
+//
+// In shadow/highlight mode every pixel starts in shadow and high-priority
+// layers are normal. Low-priority palette 3 sprite pixels are normal, except
+// colors 14 (highlight) and 15 (shadow), which are not displayed and set the
+// level of the pixel below them.
+func (v *VDP) compositeLine(width int) {
+	sh := v.shadowHighlightMode()
+	backdrop := v.regs[7] & pixelIndexMask
+	base := uint8(levelNormal)
+	if sh {
+		base = levelShadow
 	}
 
-	// Plane A invariants
-	hCellsA, vCellsA := v.nametableSize()
-	ntBaseA := v.planeANametable()
-	hScrollA, _ := v.hScrollValues(line)
-	ntWidthPxA := hCellsA * 8
-	ntHeightPxA := vCellsA * tileRows
-	hMaskA := ntWidthPxA - 1
-	vMaskA := ntHeightPxA - 1
+	planeA, planeB := v.lineBufA[:width], v.lineBufB[:width]
+	sprites, out := v.lineBufSpr[:width], v.lineBufOut[:width]
+	for x := range out {
+		a, b, spr := planeA[x], planeB[x], sprites[x]
+		aOpaque := a&pixelColorMask != 0
+		bOpaque := b&pixelColorMask != 0
+		sprOpaque := spr.colorIndex != 0
 
-	// Window bounds
-	winStartX, winEndX := v.windowBounds(line, endX)
-
-	// Window invariants
-	winNtBase := v.windowNametableBase()
-	winNtWidth := v.windowNametableWidth()
-
-	// V-scroll: hoist out of per-pixel loop.
-	// vsMode 0 = full-screen (constant for entire line)
-	// vsMode 1 = per-2-cell (changes every 16 pixels)
-	vsMode := (v.regs[11] >> 2) & 0x01
-	vScrollA := v.vScrollValue(startX, false)
-	vScrollB := v.vScrollValue(startX, true)
-	prevVSCol := startX >> 4
-
-	for x := startX; x < endX; x++ {
-		// Update vscroll at 2-cell column boundaries (per-2-cell mode)
-		if vsMode != 0 {
-			if col := x >> 4; col != prevVSCol {
-				vScrollA = v.vScrollValue(x, false)
-				vScrollB = v.vScrollValue(x, true)
-				prevVSCol = col
-			}
-		}
-
-		// --- Plane B pixel ---
-		vramXB := (x - hScrollB) & hMaskB
-		vramYB := (line + vScrollB) & vMaskB
-		cellXB := vramXB >> 3
-		cellYB := vramYB >> tileRowShift
-		pixXB := vramXB & 7
-		pixYB := vramYB & tileRowMask
-
-		ntAddrB := (ntBaseB + uint16(cellYB*hCellsB+cellXB)*2) & 0xFFFF
-		entryB := uint16(v.vram[ntAddrB])<<8 | uint16(v.vram[(ntAddrB+1)&0xFFFF])
-		bPri := entryB&entryPriority != 0
-		bPal := uint8((entryB >> entryPalShift) & entryPalMask)
-		bColorIdx := v.decodeTilePixel(
-			(entryB&entryTileMask)*tileSz, pixXB, pixYB,
-			entryB&entryHFlip != 0, entryB&entryVFlip != 0,
-		)
-
-		// --- Plane A / Window pixel ---
-		var aPri bool
-		var aPal, aColorIdx uint8
-
-		if x >= winStartX && x < winEndX {
-			// Window pixel (no scrolling)
-			cellXW := x >> 3
-			pixXW := x & 7
-			cellYW := line >> tileRowShift
-			pixYW := line & tileRowMask
-
-			ntAddrW := (winNtBase + uint16(cellYW*winNtWidth+cellXW)*2) & 0xFFFF
-			entryW := uint16(v.vram[ntAddrW])<<8 | uint16(v.vram[(ntAddrW+1)&0xFFFF])
-			aPri = entryW&entryPriority != 0
-			aPal = uint8((entryW >> entryPalShift) & entryPalMask)
-			aColorIdx = v.decodeTilePixel(
-				(entryW&entryTileMask)*tileSz, pixXW, pixYW,
-				entryW&entryHFlip != 0, entryW&entryVFlip != 0,
-			)
-		} else {
-			// Plane A pixel
-			vramXA := (x - hScrollA) & hMaskA
-			vramYA := (line + vScrollA) & vMaskA
-			cellXA := vramXA >> 3
-			cellYA := vramYA >> tileRowShift
-			pixXA := vramXA & 7
-			pixYA := vramYA & tileRowMask
-
-			ntAddrA := (ntBaseA + uint16(cellYA*hCellsA+cellXA)*2) & 0xFFFF
-			entryA := uint16(v.vram[ntAddrA])<<8 | uint16(v.vram[(ntAddrA+1)&0xFFFF])
-			aPri = entryA&entryPriority != 0
-			aPal = uint8((entryA >> entryPalShift) & entryPalMask)
-			aColorIdx = v.decodeTilePixel(
-				(entryA&entryTileMask)*tileSz, pixXA, pixYA,
-				entryA&entryHFlip != 0, entryA&entryVFlip != 0,
-			)
-		}
-
-		// --- Sprite pixel ---
-		spr := v.lineBufSpr[x]
-
-		// --- Priority resolution ---
-		// Priority order (highest to lowest):
-		// 1. High-priority sprite (non-transparent)
-		// 2. High-priority Plane A/Window (non-transparent)
-		// 3. High-priority Plane B (non-transparent)
-		// 4. Low-priority sprite (non-transparent)
-		// 5. Low-priority Plane A/Window (non-transparent)
-		// 6. Low-priority Plane B (non-transparent)
-		// 7. Backdrop
-		var cpal, cidx uint8
+		index, level := backdrop, base
 		switch {
-		case spr.priority && spr.colorIndex != 0:
-			cpal, cidx = spr.palette, spr.colorIndex
-		case aPri && aColorIdx != 0:
-			cpal, cidx = aPal, aColorIdx
-		case bPri && bColorIdx != 0:
-			cpal, cidx = bPal, bColorIdx
-		case !spr.priority && spr.colorIndex != 0:
-			cpal, cidx = spr.palette, spr.colorIndex
-		case !aPri && aColorIdx != 0:
-			cpal, cidx = aPal, aColorIdx
-		case !bPri && bColorIdx != 0:
-			cpal, cidx = bPal, bColorIdx
+		case sprOpaque && spr.priority:
+			index, level = spr.palette<<4|spr.colorIndex, levelNormal
+		case aOpaque && a&pixelPriority != 0:
+			index, level = a, levelNormal
+		case bOpaque && b&pixelPriority != 0:
+			index, level = b, levelNormal
+		case sprOpaque && sh && spr.palette == 3 && spr.colorIndex >= 14:
+			if aOpaque {
+				index = a
+			} else if bOpaque {
+				index = b
+			}
+			if spr.colorIndex == 14 {
+				level = levelHighlight
+			}
+		case sprOpaque:
+			index = spr.palette<<4 | spr.colorIndex
+			if spr.palette == 3 {
+				level = levelNormal
+			}
+		case aOpaque:
+			index = a
+		case bOpaque:
+			index = b
+		}
+		out[x] = index&pixelIndexMask | level
+	}
+
+	if v.leftColumnBlank() {
+		for x := range out[:8] {
+			out[x] = backdrop | base
+		}
+	}
+}
+
+// writeLineColors converts lineBufOut in [startX, endX) to RGBA with the
+// current CRAM and writes it to the framebuffer.
+func (v *VDP) writeLineColors(fbLine, startX, endX int) {
+	pix := v.framebuffer.Pix[fbLine*v.framebuffer.Stride:]
+	for x := startX; x < endX; x++ {
+		pixel := v.lineBufOut[x]
+		var r, g, b uint8
+		switch pixel & levelMask {
+		case levelShadow:
+			r, g, b = v.cramColorShadow(pixel)
+		case levelHighlight:
+			r, g, b = v.cramColorHighlight(pixel)
 		default:
-			cpal, cidx = bdPal, bdIdx
+			r, g, b = v.cramColor(pixel)
 		}
-
-		r, g, bv := v.cramColor(cpal*16 + cidx)
-
-		if leftBlank && x < 8 {
-			r, g, bv = v.cramColor(bdPal*16 + bdIdx)
-		}
-
-		p := offset + x*4
+		p := x * 4
 		pix[p] = r
 		pix[p+1] = g
-		pix[p+2] = bv
+		pix[p+2] = b
 		pix[p+3] = 0xFF
 	}
 }
 
-// renderMergedSHRange renders Plane B, Plane A/Window, and composites into the
-// framebuffer in a single pass with shadow/highlight mode. Sprites are read from
-// lineBufSpr which must already be rendered.
-func (v *VDP) renderMergedSHRange(line, fbLine, startX, endX int) {
-	bdPal, bdIdx := v.backdropColor()
-	leftBlank := v.leftColumnBlank()
-
-	pix := v.framebuffer.Pix
-	stride := v.framebuffer.Stride
-	offset := fbLine * stride
-
-	// Plane B invariants
-	hCellsB, vCellsB := v.nametableSize()
-	ntBaseB := v.planeBNametable()
-	_, hScrollB := v.hScrollValues(line)
-	tileRows := v.tileRows()
-	tileSz := v.tileSize()
-	ntWidthPxB := hCellsB * 8
-	ntHeightPxB := vCellsB * tileRows
-	hMaskB := ntWidthPxB - 1
-	vMaskB := ntHeightPxB - 1
-	tileRowMask := tileRows - 1
-	tileRowShift := uint(3)
-	if tileRows == 16 {
-		tileRowShift = 4
-	}
-
-	// Plane A invariants
-	hCellsA, vCellsA := v.nametableSize()
-	ntBaseA := v.planeANametable()
-	hScrollA, _ := v.hScrollValues(line)
-	ntWidthPxA := hCellsA * 8
-	ntHeightPxA := vCellsA * tileRows
-	hMaskA := ntWidthPxA - 1
-	vMaskA := ntHeightPxA - 1
-
-	// Window bounds
-	winStartX, winEndX := v.windowBounds(line, endX)
-
-	// Window invariants
-	winNtBase := v.windowNametableBase()
-	winNtWidth := v.windowNametableWidth()
-
-	// V-scroll: hoist out of per-pixel loop.
-	vsMode := (v.regs[11] >> 2) & 0x01
-	vScrollA := v.vScrollValue(startX, false)
-	vScrollB := v.vScrollValue(startX, true)
-	prevVSCol := startX >> 4
-
-	for x := startX; x < endX; x++ {
-		// Update vscroll at 2-cell column boundaries (per-2-cell mode)
-		if vsMode != 0 {
-			if col := x >> 4; col != prevVSCol {
-				vScrollA = v.vScrollValue(x, false)
-				vScrollB = v.vScrollValue(x, true)
-				prevVSCol = col
-			}
-		}
-
-		// --- Plane B pixel ---
-		vramXB := (x - hScrollB) & hMaskB
-		vramYB := (line + vScrollB) & vMaskB
-		cellXB := vramXB >> 3
-		cellYB := vramYB >> tileRowShift
-		pixXB := vramXB & 7
-		pixYB := vramYB & tileRowMask
-
-		ntAddrB := (ntBaseB + uint16(cellYB*hCellsB+cellXB)*2) & 0xFFFF
-		entryB := uint16(v.vram[ntAddrB])<<8 | uint16(v.vram[(ntAddrB+1)&0xFFFF])
-		bPri := entryB&entryPriority != 0
-		bPal := uint8((entryB >> entryPalShift) & entryPalMask)
-		bColorIdx := v.decodeTilePixel(
-			(entryB&entryTileMask)*tileSz, pixXB, pixYB,
-			entryB&entryHFlip != 0, entryB&entryVFlip != 0,
-		)
-
-		// --- Plane A / Window pixel ---
-		var aPri bool
-		var aPal, aColorIdx uint8
-
-		if x >= winStartX && x < winEndX {
-			cellXW := x >> 3
-			pixXW := x & 7
-			cellYW := line >> tileRowShift
-			pixYW := line & tileRowMask
-
-			ntAddrW := (winNtBase + uint16(cellYW*winNtWidth+cellXW)*2) & 0xFFFF
-			entryW := uint16(v.vram[ntAddrW])<<8 | uint16(v.vram[(ntAddrW+1)&0xFFFF])
-			aPri = entryW&entryPriority != 0
-			aPal = uint8((entryW >> entryPalShift) & entryPalMask)
-			aColorIdx = v.decodeTilePixel(
-				(entryW&entryTileMask)*tileSz, pixXW, pixYW,
-				entryW&entryHFlip != 0, entryW&entryVFlip != 0,
-			)
-		} else {
-			vramXA := (x - hScrollA) & hMaskA
-			vramYA := (line + vScrollA) & vMaskA
-			cellXA := vramXA >> 3
-			cellYA := vramYA >> tileRowShift
-			pixXA := vramXA & 7
-			pixYA := vramYA & tileRowMask
-
-			ntAddrA := (ntBaseA + uint16(cellYA*hCellsA+cellXA)*2) & 0xFFFF
-			entryA := uint16(v.vram[ntAddrA])<<8 | uint16(v.vram[(ntAddrA+1)&0xFFFF])
-			aPri = entryA&entryPriority != 0
-			aPal = uint8((entryA >> entryPalShift) & entryPalMask)
-			aColorIdx = v.decodeTilePixel(
-				(entryA&entryTileMask)*tileSz, pixXA, pixYA,
-				entryA&entryHFlip != 0, entryA&entryVFlip != 0,
-			)
-		}
-
-		// --- Sprite pixel ---
-		spr := v.lineBufSpr[x]
-
-		// --- Shadow/Highlight priority resolution ---
-		// Same priority order as normal mode. All pixels default to shadow
-		// brightness. High-priority layers promote to normal brightness.
-		// Palette 3 low-priority sprites with color 14 or 15 are operators:
-		// they modify the underlying pixel's brightness without displaying.
-		brightness := brightnessShadow
-		var cpal, cidx uint8
-		sprIsOperator := false
-
-		// Palette 3 sprite operator check (color 14 = highlight, 15 = shadow)
-		if !spr.priority && spr.colorIndex != 0 && spr.palette == 3 {
-			if spr.colorIndex == 14 || spr.colorIndex == 15 {
-				sprIsOperator = true
-			}
-		}
-
-		switch {
-		case spr.priority && spr.colorIndex != 0:
-			// High-priority sprite: always normal brightness
-			cpal, cidx = spr.palette, spr.colorIndex
-			brightness = brightnessNormal
-		case aPri && aColorIdx != 0:
-			// High-priority Plane A/Window: normal brightness
-			cpal, cidx = aPal, aColorIdx
-			brightness = brightnessNormal
-		case bPri && bColorIdx != 0:
-			// High-priority Plane B: normal brightness
-			cpal, cidx = bPal, bColorIdx
-			brightness = brightnessNormal
-		case !spr.priority && spr.colorIndex != 0:
-			if sprIsOperator {
-				// Operator: select underlying plane/backdrop pixel,
-				// then apply brightness modification
-				switch {
-				case aColorIdx != 0:
-					cpal, cidx = aPal, aColorIdx
-				case bColorIdx != 0:
-					cpal, cidx = bPal, bColorIdx
-				default:
-					cpal, cidx = bdPal, bdIdx
-				}
-				if spr.colorIndex == 14 {
-					brightness = brightnessHighlight
-				} else {
-					brightness = brightnessShadow
-				}
-			} else if spr.palette == 3 {
-				// Palette 3 non-operator: normal brightness
-				cpal, cidx = spr.palette, spr.colorIndex
-				brightness = brightnessNormal
-			} else {
-				// Other low-priority sprites: remain at shadow brightness
-				cpal, cidx = spr.palette, spr.colorIndex
-			}
-		case aColorIdx != 0:
-			// Low-priority Plane A/Window: remains at shadow brightness
-			cpal, cidx = aPal, aColorIdx
-		case bColorIdx != 0:
-			// Low-priority Plane B: remains at shadow brightness
-			cpal, cidx = bPal, bColorIdx
-		default:
-			cpal, cidx = bdPal, bdIdx
-		}
-
-		var r, g, bv uint8
-		switch brightness {
-		case brightnessShadow:
-			r, g, bv = v.cramColorShadow(cpal*16 + cidx)
-		case brightnessNormal:
-			r, g, bv = v.cramColor(cpal*16 + cidx)
-		case brightnessHighlight:
-			r, g, bv = v.cramColorHighlight(cpal*16 + cidx)
-		}
-
-		if leftBlank && x < 8 {
-			r, g, bv = v.cramColorShadow(bdPal*16 + bdIdx)
-		}
-
-		p := offset + x*4
-		pix[p] = r
-		pix[p+1] = g
-		pix[p+2] = bv
-		pix[p+3] = 0xFF
-	}
-}
-
-// renderMergedScanline is the merged rendering entry point used by RenderScanline.
-// It clears only the sprite buffer, renders sprites, then performs plane rendering
-// and compositing in a single pass.
-func (v *VDP) renderMergedScanline(line, fbLine int) {
+// renderDisplayLine renders a line with the display enabled: planes, window
+// and sprites into the line buffers, one composite pass, then the color
+// conversion. CRAM writes made during the line split only the color
+// conversion.
+func (v *VDP) renderDisplayLine(line, fbLine int) {
 	width := v.activeWidth()
 
-	// Only clear sprite buffer (planes are computed inline)
-	for i := 0; i < width; i++ {
-		v.lineBufSpr[i] = layerPixel{}
-	}
-
-	// Render sprites into lineBufSpr (unchanged - sprites traverse SAT in link order)
+	clear(v.lineBufSpr[:width])
 	v.renderSprites(line)
+	v.renderPlanes(line, width)
+	v.compositeLine(width)
 
 	if len(v.cramChanges) == 0 {
-		// Fast path: no mid-scanline CRAM changes
-		if v.shadowHighlightMode() {
-			v.renderMergedSHRange(line, fbLine, 0, width)
-		} else {
-			v.renderMergedRange(line, fbLine, 0, width)
-		}
+		v.writeLineColors(fbLine, 0, width)
 		v.fillH32Backdrop(fbLine)
-
-		if width < ScreenWidth {
-			v.stretchScanline(fbLine, width)
-		}
-		return
-	}
-
-	// Slow path: mid-scanline CRAM changes - render in segments
-	savedCRAM := v.cram
-	v.cram = v.cramSnapshot
-
-	sh := v.shadowHighlightMode()
-	startX := 0
-
-	for _, c := range v.cramChanges {
-		if c.pixelX > startX && startX < width {
-			endX := c.pixelX
-			if endX > width {
-				endX = width
+	} else {
+		savedCRAM := v.cram
+		v.cram = v.cramSnapshot
+		startX := 0
+		for _, c := range v.cramChanges {
+			if endX := min(c.pixelX, width); endX > startX {
+				v.writeLineColors(fbLine, startX, endX)
+				startX = endX
 			}
-			if sh {
-				v.renderMergedSHRange(line, fbLine, startX, endX)
-			} else {
-				v.renderMergedRange(line, fbLine, startX, endX)
-			}
-			startX = endX
+			v.cram[c.addr] = c.hi
+			v.cram[c.addr+1] = c.lo
 		}
-		v.cram[c.addr] = c.hi
-		v.cram[c.addr+1] = c.lo
+		v.writeLineColors(fbLine, startX, width)
+		v.fillH32Backdrop(fbLine)
+		v.cram = savedCRAM
 	}
-
-	if startX < width {
-		if sh {
-			v.renderMergedSHRange(line, fbLine, startX, width)
-		} else {
-			v.renderMergedRange(line, fbLine, startX, width)
-		}
-	}
-
-	v.fillH32Backdrop(fbLine)
-	v.cram = savedCRAM
 
 	if width < ScreenWidth {
 		v.stretchScanline(fbLine, width)
@@ -598,5 +298,5 @@ func (v *VDP) RenderScanline(line int) {
 		return
 	}
 
-	v.renderMergedScanline(line, fbLine)
+	v.renderDisplayLine(line, fbLine)
 }

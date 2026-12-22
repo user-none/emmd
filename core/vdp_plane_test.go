@@ -86,6 +86,36 @@ func TestVDP_DecodeTilePixel_HVFlip(t *testing.T) {
 	}
 }
 
+// TestVDP_CellPixels checks the pixels of a cell row for each flip, tile size
+// and tile row against decodeTilePixel, and that priority and palette are in
+// every pixel.
+func TestVDP_CellPixels(t *testing.T) {
+	const attr = 0xC000 // Priority, palette 2
+	for _, reg12 := range []uint8{0x81, 0x87} {
+		vdp := makeTestVDP()
+		vdp.regs[12] = reg12
+		size := vdp.tileSize()
+		for _, tile := range []uint16{1, 0x7FF} {
+			base := tile * size
+			for i := uint16(0); i < size; i++ {
+				vdp.vram[base+i] = uint8(i*37 + 11)
+			}
+			for _, flip := range []uint16{0, entryHFlip, entryVFlip, entryHFlip | entryVFlip} {
+				for row := 0; row < vdp.tileRows(); row++ {
+					got := vdp.cellPixels(attr|flip|tile, row)
+					for x := 0; x < 8; x++ {
+						color := vdp.decodeTilePixel(base, x, row, flip&entryHFlip != 0, flip&entryVFlip != 0)
+						want := pixelPriority | 2<<4 | color
+						if px := uint8(got >> (56 - 8*x)); px != want {
+							t.Fatalf("reg12 $%02X tile $%03X flip $%04X row %d x %d: $%02X, want $%02X", reg12, tile, flip, row, x, px, want)
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
 // --- Nametable size tests ---
 
 func TestVDP_NametableSize_32x32(t *testing.T) {
@@ -357,5 +387,120 @@ func TestVDP_VSRAMChangeTracking_Per2Cell(t *testing.T) {
 	va3 := vdp.vScrollValue(48, false)
 	if va3 != 7 {
 		t.Errorf("column 3 (different addr): expected 7, got %d", va3)
+	}
+}
+
+// --- Plane line tests ---
+
+// setSolidTile fills tile index with one color.
+func setSolidTile(vdp *VDP, tile int, color uint8) {
+	size := int(vdp.tileSize())
+	for i := tile * size; i < (tile+1)*size; i++ {
+		vdp.vram[i] = color<<4 | color
+	}
+}
+
+// redLevel returns the red channel of a framebuffer pixel. The plane line
+// tests use a palette where color n has red level n, so it identifies the
+// color shown.
+func redLevel(vdp *VDP, x, line int) uint8 {
+	return vdp.framebuffer.Pix[line*vdp.framebuffer.Stride+x*4]
+}
+
+func setRedPalette(vdp *VDP) {
+	for i := 0; i < 8; i++ {
+		vdp.cram[i*2+1] = uint8(i) << 1
+	}
+}
+
+// red returns the framebuffer value of red level n.
+func red(n uint8) uint8 {
+	return n<<5 | n<<2 | n>>1
+}
+
+// TestVDP_PlaneCellAcrossVScrollColumn checks per-2-cell V scroll with an H
+// scroll that is not a multiple of 8: a cell that crosses a 16 pixel column
+// takes each part from the row of its own column.
+func TestVDP_PlaneCellAcrossVScrollColumn(t *testing.T) {
+	vdp := makeTestVDP()
+	vdp.regs[1] = 0x44
+	vdp.regs[2] = 0x30  // Plane A at $C000
+	vdp.regs[4] = 0x07  // Plane B at $E000, all tile 0
+	vdp.regs[5] = 0x58  // SAT at $B000, empty
+	vdp.regs[11] = 0x04 // per-2-cell V scroll
+	vdp.regs[12] = 0x81
+	vdp.regs[13] = 0x28 // H scroll table at $A000
+	vdp.regs[16] = 0x01 // 64x32
+	setRedPalette(vdp)
+
+	// Cell row n of Plane A uses solid tile n+1 (color n+1).
+	for row := 0; row < 4; row++ {
+		setSolidTile(vdp, row+1, uint8(row+1))
+		for c := 0; c < 64; c++ {
+			vdp.vram[0xC000+(row*64+c)*2+1] = uint8(row + 1)
+		}
+	}
+	vdp.vram[0xA001] = 3 // Plane A H scroll 3
+	// Columns use cell rows 0, 1, 2, 3, 0, ...
+	for col := 0; col < 20; col++ {
+		vdp.vsram[col*4+1] = uint8(col%4) * 8
+	}
+
+	vdp.BeginScanline(0, 3416)
+	vdp.RenderScanline(0)
+
+	for x := 0; x < 320; x++ {
+		want := red(uint8((x/16)%4 + 1))
+		if got := redLevel(vdp, x, 0); got != want {
+			t.Fatalf("x=%d: red %d, want %d", x, got, want)
+		}
+	}
+}
+
+// TestVDP_PlaneAWindowBoundary checks that Plane A with a fine H scroll does
+// not reach into the window and the window does not reach into Plane A.
+func TestVDP_PlaneAWindowBoundary(t *testing.T) {
+	tests := []struct {
+		name       string
+		reg17      uint8
+		start, end int // window range
+	}{
+		{"window on the left", 0x02, 0, 32},
+		{"window on the right", 0x82, 32, 320},
+	}
+	for _, tc := range tests {
+		t.Run(tc.name, func(t *testing.T) {
+			vdp := makeTestVDP()
+			vdp.regs[1] = 0x44
+			vdp.regs[2] = 0x30 // Plane A at $C000
+			vdp.regs[3] = 0x34 // Window at $D000
+			vdp.regs[4] = 0x07
+			vdp.regs[5] = 0x58
+			vdp.regs[12] = 0x81
+			vdp.regs[13] = 0x28
+			vdp.regs[16] = 0x01
+			vdp.regs[17] = tc.reg17
+			setRedPalette(vdp)
+			setSolidTile(vdp, 1, 1)
+			setSolidTile(vdp, 2, 2)
+			for c := 0; c < 64; c++ {
+				vdp.vram[0xC000+c*2+1] = 1
+				vdp.vram[0xD000+c*2+1] = 2
+			}
+			vdp.vram[0xA001] = 5
+
+			vdp.BeginScanline(0, 3416)
+			vdp.RenderScanline(0)
+
+			for x := 0; x < 320; x++ {
+				want := red(1)
+				if x >= tc.start && x < tc.end {
+					want = red(2)
+				}
+				if got := redLevel(vdp, x, 0); got != want {
+					t.Fatalf("x=%d: red %d, want %d", x, got, want)
+				}
+			}
+		})
 	}
 }
