@@ -176,17 +176,7 @@ func (v *VDP) executeDMA68K(cycle uint64) {
 				v.vram[(wordAddr+1)&0xFFFF] = uint8(word >> 8)
 			}
 		case target == 0x03: // CRAM
-			addr := v.address & 0x7F
-			hi := uint8(word>>8) & 0x0E
-			lo := uint8(word) & 0xEE
-			v.cram[addr&0x7E] = hi
-			v.cram[(addr&0x7E)+1] = lo
-			v.cramChanges = append(v.cramChanges, cramChange{
-				pixelX: v.cycleToPixel(currentCycle),
-				addr:   uint8(addr & 0x7E),
-				hi:     hi,
-				lo:     lo,
-			})
+			v.writeCRAM(word, currentCycle)
 		case target == 0x05: // VSRAM
 			addr := v.address & 0x7F
 			if addr < 80 {

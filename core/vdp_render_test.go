@@ -7,14 +7,26 @@ import "testing"
 
 // --- CRAM color conversion tests ---
 
+// setCRAM sets a CRAM entry and its output colors.
+func setCRAM(vdp *VDP, index uint8, val uint16) {
+	vdp.cram[index*2] = uint8(val >> 8)
+	vdp.cram[index*2+1] = uint8(val)
+	vdp.updateColor(index, uint8(val>>8), uint8(val))
+}
+
+// outputColor returns the output color of a composited pixel.
+func outputColor(vdp *VDP, pixel uint8) (r, g, b uint8) {
+	c := vdp.colors[pixel]
+	return uint8(c), uint8(c >> 8), uint8(c >> 16)
+}
+
 func TestVDP_CRAMColor_White(t *testing.T) {
 	vdp := makeTestVDP()
 	// White: BBB=7 (0x0E), GGG=7, RRR=7
 	// High byte: 0000_1110 = 0x0E (blue=7 in bits 3:1)
 	// Low byte: 1110_1110 = 0xEE (green=7 in bits 7:5, red=7 in bits 3:1)
-	vdp.cram[0] = 0x0E
-	vdp.cram[1] = 0xEE
-	r, g, b := vdp.cramColor(0)
+	setCRAM(vdp, 0, 0x0EEE)
+	r, g, b := outputColor(vdp, 0)
 	// Each 3-bit component 7 -> (7<<5)|(7<<2)|(7>>1) = 224+28+3 = 255
 	if r != 255 || g != 255 || b != 255 {
 		t.Errorf("expected white (255,255,255), got (%d,%d,%d)", r, g, b)
@@ -23,9 +35,8 @@ func TestVDP_CRAMColor_White(t *testing.T) {
 
 func TestVDP_CRAMColor_Black(t *testing.T) {
 	vdp := makeTestVDP()
-	vdp.cram[0] = 0x00
-	vdp.cram[1] = 0x00
-	r, g, b := vdp.cramColor(0)
+	setCRAM(vdp, 0, 0x0000)
+	r, g, b := outputColor(vdp, 0)
 	if r != 0 || g != 0 || b != 0 {
 		t.Errorf("expected black (0,0,0), got (%d,%d,%d)", r, g, b)
 	}
@@ -34,9 +45,8 @@ func TestVDP_CRAMColor_Black(t *testing.T) {
 func TestVDP_CRAMColor_PureRed(t *testing.T) {
 	vdp := makeTestVDP()
 	// Red only: RRR=7 -> low byte bits 3:1 = 0x0E
-	vdp.cram[0] = 0x00
-	vdp.cram[1] = 0x0E
-	r, g, b := vdp.cramColor(0)
+	setCRAM(vdp, 0, 0x000E)
+	r, g, b := outputColor(vdp, 0)
 	if r != 255 || g != 0 || b != 0 {
 		t.Errorf("expected pure red (255,0,0), got (%d,%d,%d)", r, g, b)
 	}
@@ -45,9 +55,8 @@ func TestVDP_CRAMColor_PureRed(t *testing.T) {
 func TestVDP_CRAMColor_PureGreen(t *testing.T) {
 	vdp := makeTestVDP()
 	// Green only: GGG=7 -> low byte bits 7:5 = 0xE0
-	vdp.cram[0] = 0x00
-	vdp.cram[1] = 0xE0
-	r, g, b := vdp.cramColor(0)
+	setCRAM(vdp, 0, 0x00E0)
+	r, g, b := outputColor(vdp, 0)
 	if r != 0 || g != 255 || b != 0 {
 		t.Errorf("expected pure green (0,255,0), got (%d,%d,%d)", r, g, b)
 	}
@@ -56,9 +65,8 @@ func TestVDP_CRAMColor_PureGreen(t *testing.T) {
 func TestVDP_CRAMColor_PureBlue(t *testing.T) {
 	vdp := makeTestVDP()
 	// Blue only: BBB=7 -> high byte bits 3:1 = 0x0E
-	vdp.cram[0] = 0x0E
-	vdp.cram[1] = 0x00
-	r, g, b := vdp.cramColor(0)
+	setCRAM(vdp, 0, 0x0E00)
+	r, g, b := outputColor(vdp, 0)
 	if r != 0 || g != 0 || b != 255 {
 		t.Errorf("expected pure blue (0,0,255), got (%d,%d,%d)", r, g, b)
 	}
@@ -67,35 +75,20 @@ func TestVDP_CRAMColor_PureBlue(t *testing.T) {
 func TestVDP_CRAMColor_SecondEntry(t *testing.T) {
 	vdp := makeTestVDP()
 	// Color index 1 -> cram[2], cram[3]
-	vdp.cram[2] = 0x04 // Blue=2
-	vdp.cram[3] = 0x44 // Green=2, Red=2
-	r, g, b := vdp.cramColor(1)
+	setCRAM(vdp, 1, 0x0444) // Blue=2 Green=2, Red=2
+	r, g, b := outputColor(vdp, 1)
 	// 2 -> (2<<5)|(2<<2)|(2>>1) = 64+8+1 = 73
 	if r != 73 || g != 73 || b != 73 {
 		t.Errorf("expected (73,73,73), got (%d,%d,%d)", r, g, b)
 	}
 }
 
-func TestVDP_CRAMColor_IndexMasked(t *testing.T) {
-	vdp := makeTestVDP()
-	// Index 64 should wrap to 0 (mask &0x3F)
-	vdp.cram[0] = 0x0E
-	vdp.cram[1] = 0xEE
-	r, g, b := vdp.cramColor(64)
-	if r != 255 || g != 255 || b != 255 {
-		t.Errorf("index 64 should wrap to 0, got (%d,%d,%d)", r, g, b)
-	}
-}
-
-// --- Backdrop tests ---
-
 func TestVDP_FillBackdrop(t *testing.T) {
 	vdp := makeTestVDP()
 	// Set backdrop to palette 0, color 1
 	vdp.regs[7] = 0x01
 	// Set CRAM color 1 to pure red
-	vdp.cram[2] = 0x00
-	vdp.cram[3] = 0x0E
+	setCRAM(vdp, 1, 0x000E)
 
 	// H40 mode for full 320px width
 	vdp.regs[12] = 0x81
@@ -121,8 +114,7 @@ func TestVDP_RenderScanline_DisplayDisabled(t *testing.T) {
 	// Set backdrop to palette 1, color 2 -> CRAM index 18
 	vdp.regs[7] = 0x12
 	// Set CRAM color 18: pure green
-	vdp.cram[36] = 0x00
-	vdp.cram[37] = 0xE0
+	setCRAM(vdp, 18, 0x00E0)
 
 	vdp.regs[12] = 0x81 // H40
 
@@ -168,17 +160,13 @@ func TestVDP_RenderScanline_FullPipeline(t *testing.T) {
 
 	// --- Load palette to CRAM ---
 	// Color 0 = black (transparent)
-	vdp.cram[0] = 0x00
-	vdp.cram[1] = 0x00
+	setCRAM(vdp, 0, 0x0000)
 	// Color 1 = white (0x0EEE)
-	vdp.cram[2] = 0x0E
-	vdp.cram[3] = 0xEE
+	setCRAM(vdp, 1, 0x0EEE)
 	// Color 2 = blue (0x0E00) - this is the backdrop
-	vdp.cram[4] = 0x0E
-	vdp.cram[5] = 0x00
+	setCRAM(vdp, 2, 0x0E00)
 	// Color 3 = red (0x000E)
-	vdp.cram[6] = 0x00
-	vdp.cram[7] = 0x0E
+	setCRAM(vdp, 3, 0x000E)
 
 	// --- Load tile data to VRAM ---
 	// Tile 1 at VRAM address 32: all pixels = color 1 (white) for all 8 rows
@@ -260,9 +248,8 @@ func TestVDP_ShadowHighlight_ModeDetection(t *testing.T) {
 func TestVDP_CRAMColor_Shadow(t *testing.T) {
 	vdp := makeTestVDP()
 	// White: all 255
-	vdp.cram[0] = 0x0E
-	vdp.cram[1] = 0xEE
-	r, g, b := vdp.cramColorShadow(0)
+	setCRAM(vdp, 0, 0x0EEE)
+	r, g, b := outputColor(vdp, 0|levelShadow)
 	// 255 >> 1 = 127
 	if r != 127 || g != 127 || b != 127 {
 		t.Errorf("expected shadow white (127,127,127), got (%d,%d,%d)", r, g, b)
@@ -272,17 +259,15 @@ func TestVDP_CRAMColor_Shadow(t *testing.T) {
 func TestVDP_CRAMColor_Highlight(t *testing.T) {
 	vdp := makeTestVDP()
 	// Black: all 0 -> highlight = 0 + 128 = 128
-	vdp.cram[0] = 0x00
-	vdp.cram[1] = 0x00
-	r, g, b := vdp.cramColorHighlight(0)
+	setCRAM(vdp, 0, 0x0000)
+	r, g, b := outputColor(vdp, 0|levelHighlight)
 	if r != 128 || g != 128 || b != 128 {
 		t.Errorf("expected highlight black (128,128,128), got (%d,%d,%d)", r, g, b)
 	}
 
 	// White: all 255 -> highlight = 255 + 128 = 383 -> clamped to 255
-	vdp.cram[2] = 0x0E
-	vdp.cram[3] = 0xEE
-	r, g, b = vdp.cramColorHighlight(1)
+	setCRAM(vdp, 1, 0x0EEE)
+	r, g, b = outputColor(vdp, 1|levelHighlight)
 	if r != 255 || g != 255 || b != 255 {
 		t.Errorf("expected highlight white clamped (255,255,255), got (%d,%d,%d)", r, g, b)
 	}
@@ -320,14 +305,10 @@ func TestVDP_RenderScanline_WindowRendering(t *testing.T) {
 	vdp.regs[18] = 0x00 // no V boundary
 
 	// CRAM setup
-	vdp.cram[0] = 0x00
-	vdp.cram[1] = 0x00 // color 0 = black (transparent)
-	vdp.cram[2] = 0x0E
-	vdp.cram[3] = 0xEE // color 1 = white
-	vdp.cram[4] = 0x0E
-	vdp.cram[5] = 0x00 // color 2 = blue (backdrop)
-	vdp.cram[6] = 0x00
-	vdp.cram[7] = 0x0E // color 3 = red
+	setCRAM(vdp, 0, 0x0000) // color 0 = black (transparent)
+	setCRAM(vdp, 1, 0x0EEE) // color 1 = white
+	setCRAM(vdp, 2, 0x0E00) // color 2 = blue (backdrop)
+	setCRAM(vdp, 3, 0x000E) // color 3 = red
 
 	// Tile 1 at VRAM 32: all color 1 (white) - for window
 	for row := 0; row < 8; row++ {
@@ -405,12 +386,9 @@ func TestVDP_RenderScanline_ShadowHighlight(t *testing.T) {
 	vdp.regs[7] = 0x02
 
 	// CRAM setup
-	vdp.cram[0] = 0x00
-	vdp.cram[1] = 0x00 // color 0 = black (transparent)
-	vdp.cram[2] = 0x0E
-	vdp.cram[3] = 0xEE // color 1 = white
-	vdp.cram[4] = 0x0E
-	vdp.cram[5] = 0x00 // color 2 = blue (backdrop)
+	setCRAM(vdp, 0, 0x0000) // color 0 = black (transparent)
+	setCRAM(vdp, 1, 0x0EEE) // color 1 = white
+	setCRAM(vdp, 2, 0x0E00) // color 2 = blue (backdrop)
 
 	// Tile 1 at VRAM 32: all color 1 (white)
 	for row := 0; row < 8; row++ {
@@ -510,4 +488,84 @@ func TestVDP_CompositeLine_LeftColumnBlank(t *testing.T) {
 	if l, r := vdp.lineBufOut[7], vdp.lineBufOut[8]; l != 0x15 || r != 0x02 {
 		t.Errorf("pixels 7 and 8 = $%02X, $%02X, want $15 (backdrop), $02", l, r)
 	}
+}
+
+// TestVDP_CRAMWriteDuringLine checks that a CRAM write during the display
+// changes the color from its pixel on, that a later write to the same entry
+// replaces it, and that the next line starts with the last value.
+func TestVDP_CRAMWriteDuringLine(t *testing.T) {
+	vdp := makeTestVDP()
+	vdp.regs[1] = 0x44
+	vdp.regs[5] = 0x58 // SAT at $B000, empty
+	vdp.regs[12] = 0x81
+	vdp.regs[15] = 0
+	// CRAM entry 0 is the backdrop, and every plane pixel is transparent.
+	writeBackdrop := func(cycle uint64, color uint16) {
+		vdp.WriteControl(cycle, 0xC000)
+		vdp.WriteControl(cycle, 0x0000)
+		vdp.WriteData(cycle, color)
+	}
+	writeBackdrop(0, 0x0002)
+	vdp.BeginScanline(0, 3416)
+	const first, second, late = 700, 1500, 3000
+	writeBackdrop(first, 0x0004)
+	writeBackdrop(second, 0x0006)
+	x1, x2 := vdp.cycleToPixel(first), vdp.cycleToPixel(second)
+	vdp.RenderScanline(0)
+	writeBackdrop(late, 0x0008)
+	vdp.BeginScanline(3416, 3416)
+	vdp.RenderScanline(1)
+
+	for x := 0; x < 320; x++ {
+		want := red(1)
+		if x >= x2 {
+			want = red(3)
+		} else if x >= x1 {
+			want = red(2)
+		}
+		if got := redLevel(vdp, x, 0); got != want {
+			t.Fatalf("line 0 x=%d: red %d, want %d", x, got, want)
+		}
+		if got := redLevel(vdp, x, 1); got != red(4) {
+			t.Fatalf("line 1 x=%d: red %d, want %d", x, got, red(4))
+		}
+	}
+}
+
+// TestVDP_OutputColorsMatchCRAM checks that the output colors follow CRAM
+// writes from the data port and from DMA, also when a line is rendered after
+// them, and that they start valid.
+func TestVDP_OutputColorsMatchCRAM(t *testing.T) {
+	check := func(when string, vdp *VDP) {
+		t.Helper()
+		got := vdp.colors
+		vdp.updateColors()
+		if got != vdp.colors {
+			t.Errorf("%s: output colors do not match CRAM", when)
+		}
+	}
+
+	check("new VDP", NewVDP(false))
+
+	vdp := makeTestVDP()
+	vdp.SetBus(&mockBusReader{data: map[uint32]uint16{0: 0x0EEE, 2: 0xFFFF, 4: 0x0246}})
+	vdp.BeginScanline(0, 3416)
+	for _, w := range []uint16{0x8154, 0x8C81, 0x8F02, 0xC006, 0x0000} {
+		vdp.WriteControl(0, w)
+	}
+	vdp.WriteData(500, 0x0E42)
+	vdp.WriteData(900, 0xFFFF)
+	check("data port", vdp)
+
+	// DMA of 3 words to entry 3, over the two entries just written.
+	for _, w := range []uint16{0x9303, 0x9400, 0x9500, 0x9600, 0x9700, 0xC006, 0x0080} {
+		vdp.WriteControl(1000, w)
+	}
+	check("DMA", vdp)
+	if len(vdp.cramChanges) != 5 {
+		t.Fatalf("CRAM writes logged: %d, want 5", len(vdp.cramChanges))
+	}
+
+	vdp.RenderScanline(0)
+	check("rendered line", vdp)
 }

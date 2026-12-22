@@ -216,6 +216,11 @@ func TestSerialize_RoundTrip(t *testing.T) {
 			t.Errorf("%s = %#x, want %#x", c.name, c.got, c.want)
 		}
 	}
+	colors := e.vdp.colors
+	e.vdp.updateColors()
+	if colors != e.vdp.colors {
+		t.Error("output colors do not match the restored CRAM")
+	}
 	if e.filterPrevL != 0.25 {
 		t.Errorf("filterPrevL = %v, want 0.25", e.filterPrevL)
 	}

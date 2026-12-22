@@ -1525,8 +1525,7 @@ func TestVDP_InterlaceMode2_RenderScanline(t *testing.T) {
 
 	// Set backdrop to color 1 = pure red
 	vdp.regs[7] = 0x01
-	vdp.cram[2] = 0x00
-	vdp.cram[3] = 0x0E
+	setCRAM(vdp, 1, 0x000E)
 
 	pix := vdp.framebuffer.Pix
 	stride := vdp.framebuffer.Stride
@@ -1688,8 +1687,7 @@ func TestVDP_NormalMode_Unchanged(t *testing.T) {
 
 	// Set backdrop to color 1 = pure red
 	vdp.regs[7] = 0x01
-	vdp.cram[2] = 0x00
-	vdp.cram[3] = 0x0E
+	setCRAM(vdp, 1, 0x000E)
 
 	vdp.RenderScanline(0)
 

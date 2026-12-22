@@ -93,6 +93,10 @@ type VDP struct {
 	// Framebuffer
 	framebuffer *image.RGBA
 
+	// Output colors by composited pixel (CRAM index and level), derived from
+	// CRAM. The size covers every pixel value.
+	colors [256]uint32
+
 	// Line buffers, reused each scanline
 	lineBufA   [lineBufSize]uint8 // Plane A and window
 	lineBufB   [lineBufSize]uint8 // Plane B
@@ -112,11 +116,13 @@ type VDP struct {
 
 // NewVDP creates a new VDP.
 func NewVDP(isPAL bool) *VDP {
-	return &VDP{
+	v := &VDP{
 		isPAL:       isPAL,
 		frameHeight: 224,
 		framebuffer: image.NewRGBA(image.Rect(0, 0, ScreenWidth, MaxScreenHeight)),
 	}
+	v.updateColors()
+	return v
 }
 
 // SetBus sets the bus reader for DMA transfers.
@@ -265,10 +271,6 @@ func (v *VDP) isHBlankAtCycle(cycle uint64) bool {
 	relative := int(cycle - v.scanlineStartCycle)
 	activeBoundary := (v.scanlineTotalCycles * 73) / 100
 	return relative >= activeBoundary
-}
-
-func (v *VDP) backdropColor() (palette uint8, index uint8) {
-	return (v.regs[7] >> 4) & 0x03, v.regs[7] & 0x0F
 }
 
 func (v *VDP) hvCounterLatchEnabled() bool {
@@ -437,6 +439,23 @@ func (v *VDP) writeRegister(reg uint8, data uint8) {
 
 // --- Data port ---
 
+// writeCRAM writes a word to the CRAM entry at the current address at time
+// cycle, updates its output colors, and logs the write for the line renderer.
+func (v *VDP) writeCRAM(val uint16, cycle uint64) {
+	addr := uint8(v.address & 0x7E) // 128 bytes, word aligned
+	hi := uint8(val>>8) & 0x0E
+	lo := uint8(val) & 0xEE
+	v.cram[addr] = hi
+	v.cram[addr+1] = lo
+	v.updateColor(addr>>1, hi, lo)
+	v.cramChanges = append(v.cramChanges, cramChange{
+		pixelX: v.cycleToPixel(cycle),
+		addr:   addr,
+		hi:     hi,
+		lo:     lo,
+	})
+}
+
 // WriteData writes to the VDP data port.
 func (v *VDP) WriteData(cycle uint64, val uint16) {
 	v.writePending = false
@@ -460,18 +479,7 @@ func (v *VDP) WriteData(cycle uint64, val uint16) {
 			v.vram[(wordAddr+1)&0xFFFF] = uint8(val >> 8)
 		}
 	case target == 0x03: // CRAM write
-		addr := v.address & 0x7F // 128 bytes (mask to 7 bits)
-		hi := uint8(val>>8) & 0x0E
-		lo := uint8(val) & 0xEE
-		v.cram[addr&0x7E] = hi
-		v.cram[(addr&0x7E)+1] = lo
-		// Log the change with pixel position for mid-scanline rendering
-		v.cramChanges = append(v.cramChanges, cramChange{
-			pixelX: v.cycleToPixel(cycle),
-			addr:   uint8(addr & 0x7E),
-			hi:     hi,
-			lo:     lo,
-		})
+		v.writeCRAM(val, cycle)
 	case target == 0x05: // VSRAM write
 		addr := v.address & 0x7F // 80 bytes
 		if addr < 80 {

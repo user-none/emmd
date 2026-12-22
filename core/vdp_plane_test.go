@@ -427,8 +427,8 @@ func redLevel(vdp *VDP, x, line int) uint8 {
 }
 
 func setRedPalette(vdp *VDP) {
-	for i := 0; i < 8; i++ {
-		vdp.cram[i*2+1] = uint8(i) << 1
+	for i := uint8(0); i < 8; i++ {
+		setCRAM(vdp, i, uint16(i)<<1)
 	}
 }
 

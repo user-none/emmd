@@ -77,6 +77,7 @@ func (v *VDP) decodeState(r *fieldReader) func() {
 	return func() {
 		copyOrZero(v.vram[:], vram)
 		copyOrZero(v.cram[:], cram)
+		v.updateColors()
 		copyOrZero(v.vsram[:], vsram)
 		copyOrZero(v.regs[:], regs)
 

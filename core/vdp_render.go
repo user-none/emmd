@@ -3,6 +3,8 @@
 
 package core
 
+import "encoding/binary"
+
 func boolToInt(b bool) int {
 	if b {
 		return 1
@@ -10,98 +12,53 @@ func boolToInt(b bool) int {
 	return 0
 }
 
-// cramColor converts a CRAM color index (0-63) to R, G, B values.
-// CRAM stores big-endian words. Format: 0000BBB0 GGG0RRR0
-// High byte cram[i*2]: Blue in bits 3:1
-// Low byte cram[i*2+1]: Green in bits 7:5, Red in bits 3:1
-func (v *VDP) cramColor(index uint8) (r, g, b uint8) {
-	idx := int(index&0x3F) * 2
-	hi := v.cram[idx]
-	lo := v.cram[idx+1]
-
-	blue := (hi >> 1) & 0x07
-	green := (lo >> 5) & 0x07
-	red := (lo >> 1) & 0x07
-
-	r = (red << 5) | (red << 2) | (red >> 1)
-	g = (green << 5) | (green << 2) | (green >> 1)
-	b = (blue << 5) | (blue << 2) | (blue >> 1)
-	return
+// updateColor recomputes the output colors of CRAM entry index (0-63) from
+// its two bytes, in the format 0000BBB0 GGG0RRR0.
+func (v *VDP) updateColor(index, hi, lo uint8) {
+	expand := func(level uint8) uint32 {
+		level &= 0x07
+		return uint32(level<<5 | level<<2 | level>>1)
+	}
+	r, g, b := expand(lo>>1), expand(lo>>5), expand(hi>>1)
+	index &= pixelIndexMask
+	v.colors[index|levelNormal] = packRGBA(r, g, b)
+	v.colors[index|levelShadow] = packRGBA(r>>1, g>>1, b>>1)
+	v.colors[index|levelHighlight] = packRGBA(min(r+128, 255), min(g+128, 255), min(b+128, 255))
 }
 
-// cramColorShadow returns half-brightness color values.
-func (v *VDP) cramColorShadow(index uint8) (r, g, b uint8) {
-	nr, ng, nb := v.cramColor(index)
-	return nr >> 1, ng >> 1, nb >> 1
+// updateColors recomputes the output colors of all CRAM entries.
+func (v *VDP) updateColors() {
+	for i := 0; i < len(v.cram); i += 2 {
+		v.updateColor(uint8(i/2), v.cram[i], v.cram[i+1])
+	}
 }
 
-// cramColorHighlight returns 1.5x brightness color values (clamped to 255).
-func (v *VDP) cramColorHighlight(index uint8) (r, g, b uint8) {
-	nr, ng, nb := v.cramColor(index)
-	ri := uint16(nr) + 128
-	gi := uint16(ng) + 128
-	bi := uint16(nb) + 128
-	if ri > 255 {
-		ri = 255
-	}
-	if gi > 255 {
-		gi = 255
-	}
-	if bi > 255 {
-		bi = 255
-	}
-	return uint8(ri), uint8(gi), uint8(bi)
+// packRGBA returns an opaque pixel whose little-endian bytes are R, G, B, A.
+func packRGBA(r, g, b uint32) uint32 {
+	return r | g<<8 | b<<16 | 0xFF<<24
 }
 
-// fillBackdrop fills a scanline in the framebuffer with the backdrop color.
-func (v *VDP) fillBackdrop(line int) {
-	pal, idx := v.backdropColor()
-	r, g, b := v.cramColor(pal*16 + idx)
-
-	pix := v.framebuffer.Pix
-	stride := v.framebuffer.Stride
-	offset := line * stride
-
-	for x := 0; x < ScreenWidth; x++ {
-		p := offset + x*4
-		pix[p] = r
-		pix[p+1] = g
-		pix[p+2] = b
-		pix[p+3] = 0xFF
+// fillLine fills the pixels [startX, endX) of a framebuffer line.
+func (v *VDP) fillLine(fbLine, startX, endX int, color uint32) {
+	offset := fbLine * v.framebuffer.Stride
+	pix := v.framebuffer.Pix[offset+startX*4 : offset+endX*4]
+	for ; len(pix) >= 4; pix = pix[4:] {
+		binary.LittleEndian.PutUint32(pix, color)
 	}
+}
+
+// fillBackdrop fills a framebuffer line with the backdrop color.
+func (v *VDP) fillBackdrop(fbLine int) {
+	v.fillLine(fbLine, 0, ScreenWidth, v.colors[v.regs[7]&pixelIndexMask])
 }
 
 // fillH32Backdrop fills remaining pixels beyond the active width with backdrop color.
-func (v *VDP) fillH32Backdrop(line int) {
-	width := v.activeWidth()
-	if width >= ScreenWidth {
-		return
-	}
-
-	pal, idx := v.backdropColor()
-	pix := v.framebuffer.Pix
-	stride := v.framebuffer.Stride
-	offset := line * stride
-
+func (v *VDP) fillH32Backdrop(fbLine int) {
+	level := uint8(levelNormal)
 	if v.shadowHighlightMode() {
-		br, bg, bb := v.cramColorShadow(pal*16 + idx)
-		for x := width; x < ScreenWidth; x++ {
-			p := offset + x*4
-			pix[p] = br
-			pix[p+1] = bg
-			pix[p+2] = bb
-			pix[p+3] = 0xFF
-		}
-	} else {
-		br, bg, bb := v.cramColor(pal*16 + idx)
-		for x := width; x < ScreenWidth; x++ {
-			p := offset + x*4
-			pix[p] = br
-			pix[p+1] = bg
-			pix[p+2] = bb
-			pix[p+3] = 0xFF
-		}
+		level = levelShadow
 	}
+	v.fillLine(fbLine, v.activeWidth(), ScreenWidth, v.colors[v.regs[7]&pixelIndexMask|level])
 }
 
 // stretchScanline stretches srcWidth pixels to fill ScreenWidth in the framebuffer.
@@ -217,26 +174,14 @@ func (v *VDP) compositeLine(width int) {
 	}
 }
 
-// writeLineColors converts lineBufOut in [startX, endX) to RGBA with the
-// current CRAM and writes it to the framebuffer.
+// writeLineColors writes lineBufOut in [startX, endX) to the framebuffer with
+// the current output colors.
 func (v *VDP) writeLineColors(fbLine, startX, endX int) {
-	pix := v.framebuffer.Pix[fbLine*v.framebuffer.Stride:]
-	for x := startX; x < endX; x++ {
-		pixel := v.lineBufOut[x]
-		var r, g, b uint8
-		switch pixel & levelMask {
-		case levelShadow:
-			r, g, b = v.cramColorShadow(pixel)
-		case levelHighlight:
-			r, g, b = v.cramColorHighlight(pixel)
-		default:
-			r, g, b = v.cramColor(pixel)
-		}
-		p := x * 4
-		pix[p] = r
-		pix[p+1] = g
-		pix[p+2] = b
-		pix[p+3] = 0xFF
+	offset := fbLine * v.framebuffer.Stride
+	pix := v.framebuffer.Pix[offset+startX*4 : offset+endX*4]
+	for _, pixel := range v.lineBufOut[startX:endX] {
+		binary.LittleEndian.PutUint32(pix, v.colors[pixel])
+		pix = pix[4:]
 	}
 }
 
@@ -252,27 +197,24 @@ func (v *VDP) renderDisplayLine(line, fbLine int) {
 	v.renderPlanes(line, width)
 	v.compositeLine(width)
 
-	if len(v.cramChanges) == 0 {
-		v.writeLineColors(fbLine, 0, width)
-		v.fillH32Backdrop(fbLine)
-	} else {
-		savedCRAM := v.cram
-		v.cram = v.cramSnapshot
-		startX := 0
-		for _, c := range v.cramChanges {
-			if endX := min(c.pixelX, width); endX > startX {
-				v.writeLineColors(fbLine, startX, endX)
-				startX = endX
-			}
-			v.cram[c.addr] = c.hi
-			v.cram[c.addr+1] = c.lo
-		}
-		v.writeLineColors(fbLine, startX, width)
-		v.fillH32Backdrop(fbLine)
-		v.cram = savedCRAM
+	// Put the colors written during the line back to their values at its
+	// start, then apply each write at its pixel. Every write since the
+	// snapshot is in cramChanges, so the colors match CRAM again at the end.
+	for _, c := range v.cramChanges {
+		v.updateColor(c.addr>>1, v.cramSnapshot[c.addr], v.cramSnapshot[c.addr+1])
 	}
+	startX := 0
+	for _, c := range v.cramChanges {
+		if endX := min(c.pixelX, width); endX > startX {
+			v.writeLineColors(fbLine, startX, endX)
+			startX = endX
+		}
+		v.updateColor(c.addr>>1, c.hi, c.lo)
+	}
+	v.writeLineColors(fbLine, startX, width)
 
 	if width < ScreenWidth {
+		v.fillH32Backdrop(fbLine)
 		v.stretchScanline(fbLine, width)
 	}
 }
