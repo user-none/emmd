@@ -738,8 +738,11 @@ tileIndex = baseTile + cellCol * vSizeCells + cellRow
 
 When the sprite-per-line limit is exceeded, the sprite overflow flag (status bit 6)
 is set and remaining sprites on that line are not rendered. When the pixel limit
-is reached part way through a sprite, that sprite is cut off: Sega's example
-shows the 11th 32-pixel-wide sprite in H32 displayed for only 16 pixels.
+is reached part way through a sprite, that sprite is cut off. Sega's examples
+(Genesis Software Manual page 57): 4-cell-wide sprites, 8 per line in H32 and
+10 in H40; 3-cell-wide sprites, 11 per line with the 11th shown for only 16
+pixels "in the H40 cell mode". The second example adds up to 256 pixels, the
+H32 limit, not the H40 limit of 320, so Sega's example is inconsistent.
 
 ### X=0 Masking
 
@@ -916,6 +919,10 @@ wraps within the bank.
   not bytes; one V-blank line can transfer all of CRAM and VSRAM.
 
 ### VRAM Fill
+
+Sega describes fill for VRAM only ("FILL for only VRAM", Genesis Software
+Manual page 28, Sega Technical Overview page 38); the result of a fill with a
+CRAM or VSRAM destination is not described.
 
 Uses a two-step "fill pending" mechanism:
 
