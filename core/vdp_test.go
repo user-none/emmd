@@ -6,8 +6,12 @@ package core
 import "testing"
 
 // makeTestVDP creates a VDP configured for NTSC (isPAL=false).
+// makeTestVDP returns an NTSC VDP in Mega Drive mode (register 1 bit 2), so
+// registers 11-23 can be written.
 func makeTestVDP() *VDP {
-	return NewVDP(false)
+	vdp := NewVDP(false)
+	vdp.regs[1] = 0x04
+	return vdp
 }
 
 // mockBusReader provides word-level reads from a map for DMA testing.
@@ -597,6 +601,46 @@ func TestVDP_DMA68KToCRAM_LogsChanges(t *testing.T) {
 	if vdp.cramChanges[1].addr != 2 || vdp.cramChanges[1].hi != 0x00 || vdp.cramChanges[1].lo != 0x0E {
 		t.Errorf("cramChanges[1] = {addr:%d hi:0x%02X lo:0x%02X}, want {addr:2 hi:0x00 lo:0x0E}",
 			vdp.cramChanges[1].addr, vdp.cramChanges[1].hi, vdp.cramChanges[1].lo)
+	}
+}
+
+// TestVDP_RegisterLock checks that registers 11-23 ignore writes while
+// register 1 bit 2 is 0, and that registers 0-10 are always writable.
+func TestVDP_RegisterLock(t *testing.T) {
+	vdp := NewVDP(false)
+	write := func(reg int, val uint8) {
+		vdp.WriteControl(0, 0x8000|uint16(reg)<<8|uint16(val))
+	}
+	check := func(when string, reg int, want uint8) {
+		t.Helper()
+		if got := vdp.regs[reg]; got != want {
+			t.Errorf("%s: reg %d = $%02X, want $%02X", when, reg, got, want)
+		}
+	}
+
+	// Power on: register 1 is 0. Register 1 is written without bit 2.
+	for reg := 0; reg < 24; reg++ {
+		write(reg, 0x51)
+	}
+	for reg := 0; reg < 24; reg++ {
+		want := uint8(0x51)
+		if reg >= 11 {
+			want = 0
+		}
+		check("locked", reg, want)
+	}
+
+	write(1, 0x04)
+	for reg := 11; reg < 24; reg++ {
+		write(reg, 0x62)
+		check("unlocked", reg, 0x62)
+	}
+
+	// Clearing bit 2 locks the registers again and keeps their values.
+	write(1, 0x00)
+	for reg := 11; reg < 24; reg++ {
+		write(reg, 0x73)
+		check("locked again", reg, 0x62)
 	}
 }
 

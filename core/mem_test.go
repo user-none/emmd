@@ -209,6 +209,7 @@ func TestGenesisBus_VDPControlRead(t *testing.T) {
 // register write of $8F to register $0F, as on the Z80 path.
 func TestGenesisBus_VDPByteWriteBothHalves(t *testing.T) {
 	bus := makeTestBus()
+	bus.vdp.regs[1] = 0x04 // Mega Drive mode, unlocks registers 11-23
 	bus.Write8(0xC00004, 0x8F)
 	if bus.vdp.regs[0x0F] != 0x8F {
 		t.Errorf("register $0F: expected 0x8F, got 0x%02X", bus.vdp.regs[0x0F])

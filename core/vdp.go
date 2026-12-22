@@ -412,6 +412,11 @@ func (v *VDP) writeRegister(reg uint8, data uint8) {
 	if reg >= 24 {
 		return
 	}
+	// Registers 11-23 cannot be written unless reg 1 bit 2 (Mega Drive
+	// mode) is set.
+	if reg >= 11 && v.regs[1]&0x04 == 0 {
+		return
+	}
 	oldVal := v.regs[reg]
 
 	// When reg 0 bit 1 transitions from set to clear, release HV latch

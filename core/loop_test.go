@@ -285,6 +285,7 @@ func TestLoop_RenderAtDisplayEnd(t *testing.T) {
 		return words(m68kMoveL(0xC0000000, 0xC00004), m68kMoveW(color, 0xC00000), []uint16{op68kRTE})
 	}
 	main := words(
+		m68kMoveW(0x8104, 0xC00004), // Mega Drive mode, unlocks registers 11-23
 		m68kMoveW(0x8A00, 0xC00004),
 		m68kMoveW(0x8014, 0xC00004),
 		m68kMoveW(0x8C81, 0xC00004),
