@@ -4,73 +4,26 @@
 package core
 
 // windowBounds returns the X range [startX, endX) that is window for a given scanline.
-// Returns (0, 0) for no window, (0, width) for all window.
-// reg 17: H boundary (bit 7 = right side, bits 4:0 = boundary in 16px units)
-// reg 18: V boundary (bit 7 = bottom side, bits 4:0 = boundary in 8px units)
+// Returns an empty range for no window, (0, width) for all window.
+// reg 17: H position (bit 7 RIGT, bits 4:0 = position in 16px units)
+// reg 18: V position (bit 7 DOWN, bits 4:0 = position in 8px units)
+//
+// The window runs from the left/top edge to the position, or with RIGT/DOWN
+// set from the position to the right/bottom edge, so position 0 is an empty
+// area without RIGT/DOWN and the full area with it. The window is the union
+// of the H and V areas.
 func (v *VDP) windowBounds(line, width int) (startX, endX int) {
-	hReg := v.regs[17]
-	hRight := hReg&0x80 != 0
-	hBoundary := int(hReg&0x1F) * 16
-
-	vReg := v.regs[18]
-	vBottom := vReg&0x80 != 0
-	vBoundary := int(vReg&0x1F) * 8
-
-	// If both boundaries are 0, no window
-	if hBoundary == 0 && vBoundary == 0 {
-		return 0, 0
-	}
-
-	hActive := hBoundary != 0
-	vActive := vBoundary != 0
-
-	// Determine if this line is inside the V constraint
-	var inV bool
-	if vActive {
-		if vBottom {
-			inV = line >= vBoundary
-		} else {
-			inV = line < vBoundary
-		}
-	}
-
-	// If only V is active, it determines everything
-	if !hActive {
-		if inV {
-			return 0, width
-		}
-		return 0, 0
-	}
-
-	// Compute H range
-	var hStart, hEnd int
-	if hRight {
-		hStart = hBoundary
-		hEnd = width
-	} else {
-		hStart = 0
-		hEnd = hBoundary
-	}
-	// Clamp to active width
-	if hStart > width {
-		hStart = width
-	}
-	if hEnd > width {
-		hEnd = width
-	}
-
-	// If only H is active, use the H range directly
-	if !vActive {
-		return hStart, hEnd
-	}
-
-	// Both active: window covers the union (H OR V).
-	// If V matches, entire line is window.
-	if inV {
+	vPos := int(v.regs[18]&0x1F) * 8
+	down := v.regs[18]&0x80 != 0
+	if (line >= vPos) == down {
 		return 0, width
 	}
-	// V doesn't match, only the H range is window.
-	return hStart, hEnd
+
+	hPos := min(int(v.regs[17]&0x1F)*16, width)
+	if v.regs[17]&0x80 != 0 {
+		return hPos, width
+	}
+	return 0, hPos
 }
 
 // windowNametableBase returns the VRAM base address for the Window nametable.
