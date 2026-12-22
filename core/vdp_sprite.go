@@ -15,7 +15,6 @@ func (v *VDP) renderSprites(line int) {
 	h40 := v.h40Mode()
 	width := v.activeWidth()
 	tileRows := v.tileRows()
-	tileSz := v.tileSize()
 	// Power-of-2 mask and shift for tile row divmod
 	tileRowMask := tileRows - 1 // 7 or 15
 	tileRowShift := uint(3)     // log2(8) = 3
@@ -30,20 +29,19 @@ func (v *VDP) renderSprites(line int) {
 	}
 
 	// Per-line limits
-	var maxSprites, maxPixels int
-	var maxTotal int
+	var maxSprites, maxCells, maxTotal int
 	if h40 {
 		maxSprites = 20
-		maxPixels = 320
+		maxCells = 40 // 320 pixels
 		maxTotal = 80
 	} else {
 		maxSprites = 16
-		maxPixels = 256
+		maxCells = 32 // 256 pixels
 		maxTotal = 64
 	}
 
 	spritesOnLine := 0
-	pixelsOnLine := 0
+	cellsOnLine := 0
 	firstSpriteFound := false
 	spriteIndex := 0
 
@@ -78,12 +76,6 @@ func (v *VDP) renderSprites(line int) {
 			attrLo := v.vram[(entryAddr+5)&0xFFFF]
 			attr := uint16(attrHi)<<8 | uint16(attrLo)
 
-			priority := attr&entryPriority != 0
-			pal := uint8((attr >> entryPalShift) & entryPalMask)
-			vFlip := attr&entryVFlip != 0
-			hFlip := attr&entryHFlip != 0
-			baseTile := attr & entryTileMask
-
 			// Byte 6-7: X position (9 bits)
 			xRaw := int(uint16(v.vram[(entryAddr+6)&0xFFFF])<<8|uint16(v.vram[(entryAddr+7)&0xFFFF])) & 0x01FF
 
@@ -96,65 +88,30 @@ func (v *VDP) renderSprites(line int) {
 				firstSpriteFound = true
 			}
 
-			xPos := xRaw - 128
-			spriteWidth := hSizeCells * 8
-
-			// Calculate which row within the sprite this scanline hits
+			// Row of the sprite on this line, then its cell row and tile
+			// row. V flip mirrors the whole sprite, so it is applied here
+			// and removed from the cell's entry.
 			spriteRow := line - yPos
-			if vFlip {
+			if attr&entryVFlip != 0 {
 				spriteRow = spriteHeight - 1 - spriteRow
 			}
+			cellRow := spriteRow >> tileRowShift
+			tileRow := spriteRow & tileRowMask
+			cellAttr := attr &^ (entryVFlip | entryTileMask)
 
-			// Draw each pixel of the sprite
-			for sx := 0; sx < spriteWidth; sx++ {
-				pixelsOnLine++
-				if pixelsOnLine > maxPixels {
-					break
+			// The pixel limit is a whole number of cells. Cells off screen
+			// count toward it.
+			for cell := 0; cell < min(hSizeCells, maxCells-cellsOnLine); cell++ {
+				// Tiles are in column order; H flip mirrors the columns.
+				cellCol := cell
+				if attr&entryHFlip != 0 {
+					cellCol = hSizeCells - 1 - cell
 				}
-
-				screenX := xPos + sx
-				if screenX < 0 || screenX >= width {
-					continue
-				}
-
-				// Column within sprite (before H-flip)
-				spriteCol := sx
-				if hFlip {
-					spriteCol = spriteWidth - 1 - spriteCol
-				}
-
-				// Multi-cell sprites use column-major tile order.
-				// Shift and mask split pixel coords into cell and offset
-				// (equivalent to divmod by 8 and tileRows).
-				cellCol := spriteCol >> 3            // spriteCol / 8
-				cellRow := spriteRow >> tileRowShift // spriteRow / tileRows
-				tileInSprite := uint16(cellCol*vSizeCells + cellRow)
-				tileIndex := baseTile + tileInSprite
-
-				pixX := spriteCol & 7           // spriteCol % 8
-				pixY := spriteRow & tileRowMask // spriteRow % tileRows
-
-				tileAddr := (tileIndex * tileSz) & 0xFFFF
-				colorIdx := v.decodeTilePixel(tileAddr, pixX, pixY, false, false)
-
-				if colorIdx == 0 {
-					continue
-				}
-
-				// Collision: two non-transparent sprite pixels at the same position
-				if v.lineBufSpr[screenX].colorIndex != 0 {
-					v.spriteCollision = true
-					continue
-				}
-
-				v.lineBufSpr[screenX] = layerPixel{
-					colorIndex: colorIdx,
-					palette:    pal,
-					priority:   priority,
-				}
+				tile := attr + uint16(cellCol*vSizeCells+cellRow)
+				v.drawSpriteCell(v.cellPixels(cellAttr|tile&entryTileMask, tileRow), xRaw-128+cell*8, width)
 			}
-
-			if pixelsOnLine > maxPixels {
+			cellsOnLine += hSizeCells
+			if cellsOnLine > maxCells {
 				break
 			}
 		}
@@ -164,5 +121,25 @@ func (v *VDP) renderSprites(line int) {
 			break
 		}
 		spriteIndex = int(link)
+	}
+}
+
+// drawSpriteCell draws one row of a sprite cell (see cellPixels) into
+// lineBufSpr with its left edge at x. A pixel already drawn by an earlier
+// sprite is kept, and the overlap sets the collision flag.
+func (v *VDP) drawSpriteCell(pixels uint64, x, width int) {
+	if pixels&0x0F0F0F0F0F0F0F0F == 0 {
+		return // Transparent
+	}
+	for ; pixels != 0; pixels <<= 8 {
+		pixel := uint8(pixels >> 56)
+		if pixel&pixelColorMask != 0 && x >= 0 && x < width {
+			if v.lineBufSpr[x] != 0 {
+				v.spriteCollision = true
+			} else {
+				v.lineBufSpr[x] = pixel
+			}
+		}
+		x++
 	}
 }

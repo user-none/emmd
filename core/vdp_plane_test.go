@@ -7,7 +7,19 @@ import "testing"
 
 // --- Tile decoding tests ---
 
-func TestVDP_DecodeTilePixel_Basic(t *testing.T) {
+// tilePixel returns the color of pixel (x, y) of tile 0 with the given flips.
+func tilePixel(vdp *VDP, x, y int, hFlip, vFlip bool) uint8 {
+	var entry uint16
+	if hFlip {
+		entry |= entryHFlip
+	}
+	if vFlip {
+		entry |= entryVFlip
+	}
+	return uint8(vdp.cellPixels(entry, y)>>(56-8*x)) & pixelColorMask
+}
+
+func TestVDP_TilePixel_Basic(t *testing.T) {
 	vdp := makeTestVDP()
 
 	// Tile at address 0: 8x8 pixels, 4bpp
@@ -19,7 +31,7 @@ func TestVDP_DecodeTilePixel_Basic(t *testing.T) {
 	vdp.vram[3] = 0x78 // pixel(6,0)=7, pixel(7,0)=8
 
 	for px := 0; px < 8; px++ {
-		got := vdp.decodeTilePixel(0, px, 0, false, false)
+		got := tilePixel(vdp, px, 0, false, false)
 		want := uint8(px + 1)
 		if got != want {
 			t.Errorf("pixel(%d,0): expected %d, got %d", px, want, got)
@@ -27,12 +39,12 @@ func TestVDP_DecodeTilePixel_Basic(t *testing.T) {
 	}
 }
 
-func TestVDP_DecodeTilePixel_Row1(t *testing.T) {
+func TestVDP_TilePixel_Row1(t *testing.T) {
 	vdp := makeTestVDP()
 	// Row 1 starts at byte 4
 	vdp.vram[4] = 0xAB // pixel(0,1)=0xA, pixel(1,1)=0xB
-	got0 := vdp.decodeTilePixel(0, 0, 1, false, false)
-	got1 := vdp.decodeTilePixel(0, 1, 1, false, false)
+	got0 := tilePixel(vdp, 0, 1, false, false)
+	got1 := tilePixel(vdp, 1, 1, false, false)
 	if got0 != 0x0A {
 		t.Errorf("pixel(0,1): expected 0x0A, got 0x%02X", got0)
 	}
@@ -41,7 +53,7 @@ func TestVDP_DecodeTilePixel_Row1(t *testing.T) {
 	}
 }
 
-func TestVDP_DecodeTilePixel_HFlip(t *testing.T) {
+func TestVDP_TilePixel_HFlip(t *testing.T) {
 	vdp := makeTestVDP()
 	vdp.vram[0] = 0x12
 	vdp.vram[1] = 0x34
@@ -49,17 +61,17 @@ func TestVDP_DecodeTilePixel_HFlip(t *testing.T) {
 	vdp.vram[3] = 0x78
 
 	// With H-flip, pixel 0 should read from the last pixel position (7->8)
-	got := vdp.decodeTilePixel(0, 0, 0, true, false)
+	got := tilePixel(vdp, 0, 0, true, false)
 	if got != 8 {
 		t.Errorf("H-flip pixel(0,0): expected 8, got %d", got)
 	}
-	got = vdp.decodeTilePixel(0, 7, 0, true, false)
+	got = tilePixel(vdp, 7, 0, true, false)
 	if got != 1 {
 		t.Errorf("H-flip pixel(7,0): expected 1, got %d", got)
 	}
 }
 
-func TestVDP_DecodeTilePixel_VFlip(t *testing.T) {
+func TestVDP_TilePixel_VFlip(t *testing.T) {
 	vdp := makeTestVDP()
 	// Row 0 data
 	vdp.vram[0] = 0x10 // pixel(0,0) = 1
@@ -67,27 +79,27 @@ func TestVDP_DecodeTilePixel_VFlip(t *testing.T) {
 	vdp.vram[28] = 0xF0 // pixel(0,7) = 0xF
 
 	// V-flip: pixel(0,0) should read from row 7
-	got := vdp.decodeTilePixel(0, 0, 0, false, true)
+	got := tilePixel(vdp, 0, 0, false, true)
 	if got != 0x0F {
 		t.Errorf("V-flip pixel(0,0): expected 0x0F, got 0x%02X", got)
 	}
 }
 
-func TestVDP_DecodeTilePixel_HVFlip(t *testing.T) {
+func TestVDP_TilePixel_HVFlip(t *testing.T) {
 	vdp := makeTestVDP()
 	// Put a known value at pixel(7,7) = row 7, pixel 7
 	// Row 7 = bytes 28-31, pixel 7 = low nibble of byte 31
 	vdp.vram[31] = 0x0F // pixel(6,7)=0, pixel(7,7)=0xF
 
 	// With both H and V flip, pixel(0,0) should read pixel(7,7)
-	got := vdp.decodeTilePixel(0, 0, 0, true, true)
+	got := tilePixel(vdp, 0, 0, true, true)
 	if got != 0x0F {
 		t.Errorf("HV-flip pixel(0,0): expected 0x0F, got 0x%02X", got)
 	}
 }
 
 // TestVDP_CellPixels checks the pixels of a cell row for each flip, tile size
-// and tile row against decodeTilePixel, and that priority and palette are in
+// and tile row against the VRAM nibbles, and that priority and palette are in
 // every pixel.
 func TestVDP_CellPixels(t *testing.T) {
 	const attr = 0xC000 // Priority, palette 2
@@ -104,10 +116,17 @@ func TestVDP_CellPixels(t *testing.T) {
 				for row := 0; row < vdp.tileRows(); row++ {
 					got := vdp.cellPixels(attr|flip|tile, row)
 					for x := 0; x < 8; x++ {
-						color := vdp.decodeTilePixel(base, x, row, flip&entryHFlip != 0, flip&entryVFlip != 0)
+						px, py := x, row
+						if flip&entryHFlip != 0 {
+							px = 7 - x
+						}
+						if flip&entryVFlip != 0 {
+							py = vdp.tileRows() - 1 - row
+						}
+						color := vdp.vram[int(base)+py*4+px/2] >> (4 * (1 - px%2)) & 0x0F
 						want := pixelPriority | 2<<4 | color
-						if px := uint8(got >> (56 - 8*x)); px != want {
-							t.Fatalf("reg12 $%02X tile $%03X flip $%04X row %d x %d: $%02X, want $%02X", reg12, tile, flip, row, x, px, want)
+						if pixel := uint8(got >> (56 - 8*x)); pixel != want {
+							t.Fatalf("reg12 $%02X tile $%03X flip $%04X row %d x %d: $%02X, want $%02X", reg12, tile, flip, row, x, pixel, want)
 						}
 					}
 				}

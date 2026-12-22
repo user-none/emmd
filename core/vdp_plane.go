@@ -8,29 +8,6 @@ import (
 	"math/bits"
 )
 
-// decodeTilePixel returns the color index (0-15) for a pixel within a tile.
-// tileAddr is the VRAM base address of the tile (tileIndex * tileSize).
-// px, py are pixel coordinates within the tile (px: 0-7, py: 0-7 normal or 0-15 interlace).
-// hFlip and vFlip apply horizontal/vertical mirroring.
-func (v *VDP) decodeTilePixel(tileAddr uint16, px, py int, hFlip, vFlip bool) uint8 {
-	if vFlip {
-		py = v.tileRows() - 1 - py
-	}
-	if hFlip {
-		px = 7 - px
-	}
-
-	// Each row is 4 bytes. Each byte holds 2 pixels (high nibble = left, low nibble = right).
-	rowAddr := (tileAddr + uint16(py*4)) & 0xFFFF
-	byteOffset := uint16(px >> 1)
-	b := v.vram[(rowAddr+byteOffset)&0xFFFF]
-
-	if px&1 == 0 {
-		return (b >> 4) & 0x0F // left pixel = high nibble
-	}
-	return b & 0x0F // right pixel = low nibble
-}
-
 // cellPixels returns the 8 pixels of one row of a nametable entry's cell in
 // the line buffer format, the leftmost pixel in the high byte.
 func (v *VDP) cellPixels(entry uint16, row int) uint64 {

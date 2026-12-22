@@ -42,6 +42,12 @@ func setupSpriteSAT(vdp *VDP, satBase uint16, index int, yRaw, hSize, vSize, lin
 	vdp.vram[(addr+7)&0xFFFF] = uint8(xRaw)
 }
 
+// sprColor returns the color of a sprite line buffer pixel, 0 when it is
+// transparent.
+func sprColor(vdp *VDP, x int) uint8 {
+	return vdp.lineBufSpr[x] & pixelColorMask
+}
+
 func TestVDP_RenderSprites_SingleSprite(t *testing.T) {
 	vdp := makeTestVDP()
 	vdp.regs[12] = 0x81 // H40
@@ -60,20 +66,18 @@ func TestVDP_RenderSprites_SingleSprite(t *testing.T) {
 	vdp.vram[35] = 0x33
 
 	// Clear sprite buffer
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
 	for x := 0; x < 8; x++ {
-		if vdp.lineBufSpr[x].colorIndex != 3 {
-			t.Errorf("pixel %d: expected colorIndex 3, got %d", x, vdp.lineBufSpr[x].colorIndex)
+		if sprColor(vdp, x) != 3 {
+			t.Errorf("pixel %d: expected colorIndex 3, got %d", x, sprColor(vdp, x))
 		}
 	}
 	// Pixel 8 should be transparent (no sprite there)
-	if vdp.lineBufSpr[8].colorIndex != 0 {
-		t.Errorf("pixel 8: expected transparent, got %d", vdp.lineBufSpr[8].colorIndex)
+	if sprColor(vdp, 8) != 0 {
+		t.Errorf("pixel 8: expected transparent, got %d", sprColor(vdp, 8))
 	}
 }
 
@@ -100,15 +104,13 @@ func TestVDP_RenderSprites_LinkOrder(t *testing.T) {
 	vdp.vram[66] = 0x22
 	vdp.vram[67] = 0x22
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
 	// Sprite 0 should win (first in link order)
-	if vdp.lineBufSpr[0].colorIndex != 1 {
-		t.Errorf("expected colorIndex 1 (sprite 0 wins), got %d", vdp.lineBufSpr[0].colorIndex)
+	if sprColor(vdp, 0) != 1 {
+		t.Errorf("expected colorIndex 1 (sprite 0 wins), got %d", sprColor(vdp, 0))
 	}
 }
 
@@ -134,22 +136,20 @@ func TestVDP_RenderSprites_MultiCell(t *testing.T) {
 	vdp.vram[66] = 0x77
 	vdp.vram[67] = 0x77
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
 	// First 8 pixels from tile 1
 	for x := 0; x < 8; x++ {
-		if vdp.lineBufSpr[x].colorIndex != 5 {
-			t.Errorf("pixel %d: expected 5, got %d", x, vdp.lineBufSpr[x].colorIndex)
+		if sprColor(vdp, x) != 5 {
+			t.Errorf("pixel %d: expected 5, got %d", x, sprColor(vdp, x))
 		}
 	}
 	// Next 8 pixels from tile 2
 	for x := 8; x < 16; x++ {
-		if vdp.lineBufSpr[x].colorIndex != 7 {
-			t.Errorf("pixel %d: expected 7, got %d", x, vdp.lineBufSpr[x].colorIndex)
+		if sprColor(vdp, x) != 7 {
+			t.Errorf("pixel %d: expected 7, got %d", x, sprColor(vdp, x))
 		}
 	}
 }
@@ -176,23 +176,21 @@ func TestVDP_RenderSprites_PerLineLimit(t *testing.T) {
 	vdp.vram[34] = 0x33
 	vdp.vram[35] = 0x33
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
 	// First 20 sprites should render (pixels 0-159)
-	if vdp.lineBufSpr[0].colorIndex != 3 {
-		t.Errorf("sprite 0 should render, got colorIndex %d", vdp.lineBufSpr[0].colorIndex)
+	if sprColor(vdp, 0) != 3 {
+		t.Errorf("sprite 0 should render, got colorIndex %d", sprColor(vdp, 0))
 	}
-	if vdp.lineBufSpr[19*8].colorIndex != 3 {
-		t.Errorf("sprite 19 should render, got colorIndex %d", vdp.lineBufSpr[19*8].colorIndex)
+	if sprColor(vdp, 19*8) != 3 {
+		t.Errorf("sprite 19 should render, got colorIndex %d", sprColor(vdp, 19*8))
 	}
 
 	// 21st sprite should NOT render
-	if vdp.lineBufSpr[20*8].colorIndex != 0 {
-		t.Errorf("sprite 20 should be masked (per-line limit), got colorIndex %d", vdp.lineBufSpr[20*8].colorIndex)
+	if sprColor(vdp, 20*8) != 0 {
+		t.Errorf("sprite 20 should be masked (per-line limit), got colorIndex %d", sprColor(vdp, 20*8))
 	}
 }
 
@@ -223,20 +221,18 @@ func TestVDP_RenderSprites_X0Masking(t *testing.T) {
 	vdp.vram[66] = 0x55
 	vdp.vram[67] = 0x55
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
 	// Sprite 0 should render at x=16
-	if vdp.lineBufSpr[16].colorIndex != 3 {
-		t.Errorf("sprite 0 should render at x=16, got %d", vdp.lineBufSpr[16].colorIndex)
+	if sprColor(vdp, 16) != 3 {
+		t.Errorf("sprite 0 should render at x=16, got %d", sprColor(vdp, 16))
 	}
 
 	// Sprite 2 should NOT render (masked by X=0 sprite)
-	if vdp.lineBufSpr[24].colorIndex != 0 {
-		t.Errorf("sprite 2 should be masked by X=0, got %d", vdp.lineBufSpr[24].colorIndex)
+	if sprColor(vdp, 24) != 0 {
+		t.Errorf("sprite 2 should be masked by X=0, got %d", sprColor(vdp, 24))
 	}
 }
 
@@ -261,9 +257,7 @@ func TestVDP_RenderSprites_VFlip(t *testing.T) {
 	vdp.vram[66] = 0x99
 	vdp.vram[67] = 0x99
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	// With V-flip on a 1x2 sprite, line 0 should read from the bottom tile's bottom row
 	// Sprite row = 0 -> after V-flip = 15
@@ -277,8 +271,8 @@ func TestVDP_RenderSprites_VFlip(t *testing.T) {
 
 	vdp.renderSprites(0)
 
-	if vdp.lineBufSpr[0].colorIndex != 0x0A {
-		t.Errorf("V-flip line 0: expected colorIndex 0x0A, got 0x%02X", vdp.lineBufSpr[0].colorIndex)
+	if sprColor(vdp, 0) != 0x0A {
+		t.Errorf("V-flip line 0: expected colorIndex 0x0A, got 0x%02X", sprColor(vdp, 0))
 	}
 }
 
@@ -303,19 +297,17 @@ func TestVDP_RenderSprites_HFlip(t *testing.T) {
 	vdp.vram[66] = 0x22
 	vdp.vram[67] = 0x22
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
 	// Without H-flip: col 0 = tile 1, col 1 = tile 2
 	// With H-flip: pixels 0-7 should be from tile 2, pixels 8-15 from tile 1
-	if vdp.lineBufSpr[0].colorIndex != 2 {
-		t.Errorf("H-flip pixel 0: expected 2 (tile 2), got %d", vdp.lineBufSpr[0].colorIndex)
+	if sprColor(vdp, 0) != 2 {
+		t.Errorf("H-flip pixel 0: expected 2 (tile 2), got %d", sprColor(vdp, 0))
 	}
-	if vdp.lineBufSpr[8].colorIndex != 1 {
-		t.Errorf("H-flip pixel 8: expected 1 (tile 1), got %d", vdp.lineBufSpr[8].colorIndex)
+	if sprColor(vdp, 8) != 1 {
+		t.Errorf("H-flip pixel 8: expected 1 (tile 1), got %d", sprColor(vdp, 8))
 	}
 }
 
@@ -346,9 +338,7 @@ func TestVDP_SpriteCollisionFlag(t *testing.T) {
 		vdp.vram[base+3] = 0x22
 	}
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
@@ -388,9 +378,7 @@ func TestVDP_SpriteCollision_NoOverlap(t *testing.T) {
 	vdp.vram[66] = 0x22
 	vdp.vram[67] = 0x22
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
@@ -416,9 +404,7 @@ func TestVDP_SpriteCollision_TransparentNoCollision(t *testing.T) {
 	vdp.vram[35] = 0x11
 	// Tile 2: all transparent (color 0) - already zeros
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
@@ -454,9 +440,7 @@ func TestVDP_SpriteCollision_PersistsAcrossFrame(t *testing.T) {
 		vdp.vram[base+3] = 0x22
 	}
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 	vdp.renderSprites(0)
 
 	if !vdp.spriteCollision {
@@ -498,9 +482,7 @@ func TestVDP_SpriteOverflowFlag(t *testing.T) {
 	vdp.vram[34] = 0x33
 	vdp.vram[35] = 0x33
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
@@ -540,9 +522,7 @@ func TestVDP_SpriteOverflow_AtLimit(t *testing.T) {
 	vdp.vram[34] = 0x33
 	vdp.vram[35] = 0x33
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
@@ -572,9 +552,7 @@ func TestVDP_SpriteOverflow_H32(t *testing.T) {
 	vdp.vram[34] = 0x33
 	vdp.vram[35] = 0x33
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
@@ -608,14 +586,12 @@ func TestVDP_SpriteX0Mask_MultipleZeroX(t *testing.T) {
 		vdp.vram[base+3] = 0x55
 	}
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
 	// Sprite 2 at screen X=32 (160-128) should have rendered
-	if vdp.lineBufSpr[32].colorIndex == 0 {
+	if sprColor(vdp, 32) == 0 {
 		t.Error("sprite at X=160 should render; multiple xRaw=0 sprites should not trigger masking")
 	}
 }
@@ -644,14 +620,12 @@ func TestVDP_SpriteX0Mask_AfterNonZero(t *testing.T) {
 		vdp.vram[base+3] = 0x33
 	}
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
 	// Sprite 2 at screen X=72 (200-128) should NOT have rendered
-	if vdp.lineBufSpr[72].colorIndex != 0 {
+	if sprColor(vdp, 72) != 0 {
 		t.Error("sprite at X=200 should be masked after xRaw=0 following a non-zero-X sprite")
 	}
 }
@@ -694,15 +668,13 @@ func TestVDP_SpriteOffScreenPixelsCountTowardLimit(t *testing.T) {
 		vdp.vram[base+3] = 0x22
 	}
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
 	// Sprite 8 at screenX=32 should NOT render because the pixel limit
 	// was already exhausted by the 8 off-screen sprites (8*32=256).
-	if vdp.lineBufSpr[32].colorIndex != 0 {
+	if sprColor(vdp, 32) != 0 {
 		t.Error("sprite should not render; off-screen pixels should count toward per-line pixel limit")
 	}
 }
@@ -728,15 +700,13 @@ func TestVDP_RenderSprites_H40SATAlignment(t *testing.T) {
 		vdp.vram[base+3] = 0x33
 	}
 
-	for i := range vdp.lineBufSpr {
-		vdp.lineBufSpr[i] = layerPixel{}
-	}
+	clear(vdp.lineBufSpr[:])
 
 	vdp.renderSprites(0)
 
 	// Should find the sprite at $8000, not at $8200 (the misaligned address)
-	if vdp.lineBufSpr[0].colorIndex != 3 {
-		t.Errorf("H40 SAT alignment: expected colorIndex 3, got %d", vdp.lineBufSpr[0].colorIndex)
+	if sprColor(vdp, 0) != 3 {
+		t.Errorf("H40 SAT alignment: expected colorIndex 3, got %d", sprColor(vdp, 0))
 	}
 }
 
@@ -772,9 +742,84 @@ func TestVDP_RenderSprites_YWidth(t *testing.T) {
 
 			vdp.renderSprites(0)
 
-			if drawn := vdp.lineBufSpr[0].colorIndex == 3; drawn != tc.drawn {
+			if drawn := sprColor(vdp, 0) == 3; drawn != tc.drawn {
 				t.Errorf("Y word $%04X: drawn = %v, want %v", tc.yRaw, drawn, tc.drawn)
 			}
 		})
+	}
+}
+
+// TestVDP_RenderSprites_ScreenEdges checks sprites cut by the left and right
+// edges at a position that is not a multiple of 8, in both H modes.
+func TestVDP_RenderSprites_ScreenEdges(t *testing.T) {
+	for _, tc := range []struct {
+		reg12 uint8
+		width int
+	}{{0x00, 256}, {0x81, 320}} {
+		vdp := makeTestVDP()
+		vdp.regs[12] = tc.reg12
+		vdp.regs[5] = 0x40
+		// Two cells wide, starting 11 pixels left of the screen and 5
+		// pixels before the right edge.
+		setupSpriteSAT(vdp, 0x8000, 0, 128, 2, 1, 1, false, false, false, 0, 1, 128-11)
+		setupSpriteSAT(vdp, 0x8000, 1, 128, 2, 1, 0, false, false, true, 0, 1, 128+tc.width-5)
+		// Tile 1 row 0 is colors 1-8, tile 2 row 0 is colors 9-15 and 1.
+		copy(vdp.vram[32:], []uint8{0x12, 0x34, 0x56, 0x78})
+		copy(vdp.vram[64:], []uint8{0x9A, 0xBC, 0xDE, 0xF1})
+
+		vdp.renderSprites(0)
+
+		want := make([]uint8, tc.width)
+		copy(want, []uint8{12, 13, 14, 15, 1})
+		copy(want[tc.width-5:], []uint8{1, 15, 14, 13, 12}) // H flipped
+		for x := range want {
+			if got := sprColor(vdp, x); got != want[x] {
+				t.Errorf("width %d x=%d: color %d, want %d", tc.width, x, got, want[x])
+			}
+		}
+	}
+}
+
+// TestVDP_RenderSprites_PixelLimitCutsSprite checks that the sprite that
+// crosses the pixel limit is drawn up to the limit, from its left edge, and
+// that no sprite after it is drawn.
+func TestVDP_RenderSprites_PixelLimitCutsSprite(t *testing.T) {
+	for _, hFlip := range []bool{false, true} {
+		vdp := makeTestVDP()
+		vdp.regs[12] = 0x81 // 320 pixels
+		vdp.regs[5] = 0x40
+		for i := uint16(32); i < 64; i++ {
+			vdp.vram[i] = 0x11
+		}
+		// 9 sprites of 32 pixels and one of 24 leave 8 pixels.
+		for i := 0; i < 9; i++ {
+			setupSpriteSAT(vdp, 0x8000, i, 128, 4, 1, i+1, false, false, false, 0, 0, 128)
+		}
+		setupSpriteSAT(vdp, 0x8000, 9, 128, 3, 1, 10, false, false, false, 0, 0, 128)
+		// Tiles 4-7 are colors 4-7.
+		for tile := 4; tile < 8; tile++ {
+			setSolidTile(vdp, tile, uint8(tile))
+		}
+		setupSpriteSAT(vdp, 0x8000, 10, 128, 4, 1, 11, false, false, hFlip, 0, 4, 128+100)
+		setupSpriteSAT(vdp, 0x8000, 11, 128, 1, 1, 0, false, false, false, 0, 4, 128+200)
+
+		vdp.renderSprites(0)
+
+		first := uint8(4)
+		if hFlip {
+			first = 7
+		}
+		for x := 100; x < 132; x++ {
+			want := uint8(0)
+			if x < 108 {
+				want = first
+			}
+			if got := sprColor(vdp, x); got != want {
+				t.Errorf("hFlip %v x=%d: color %d, want %d", hFlip, x, got, want)
+			}
+		}
+		if got := sprColor(vdp, 200); got != 0 {
+			t.Errorf("hFlip %v: sprite after the limit drawn with color %d", hFlip, got)
+		}
 	}
 }

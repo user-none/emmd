@@ -470,28 +470,27 @@ func TestVDP_CompositeLine_Priority(t *testing.T) {
 		hi       = pixelPriority
 	)
 	tests := []struct {
-		name    string
-		a, b    uint8
-		spr     uint8
-		sprHigh bool
-		want    uint8
+		name string
+		a, b uint8
+		spr  uint8
+		want uint8
 	}{
-		{"high sprite over all high", planeA | hi, planeB | hi, sprite, true, sprite},
-		{"high A over high B and low sprite", planeA | hi, planeB | hi, sprite, false, planeA},
-		{"high B over low sprite and low A", planeA, planeB | hi, sprite, false, planeB},
-		{"low sprite over low planes", planeA, planeB, sprite, false, sprite},
-		{"low A over low B", planeA, planeB, 0, false, planeA},
-		{"low B over backdrop", 0, planeB, 0, false, planeB},
-		{"backdrop", 0, 0, 0, false, backdrop},
-		{"transparent high cells are skipped", hi | 0x10, hi | 0x20, 0, true, backdrop},
-		{"transparent high A does not hide low B", hi | 0x10, planeB, 0, false, planeB},
+		{"high sprite over all high", planeA | hi, planeB | hi, sprite | hi, sprite},
+		{"high A over high B and low sprite", planeA | hi, planeB | hi, sprite, planeA},
+		{"high B over low sprite and low A", planeA, planeB | hi, sprite, planeB},
+		{"low sprite over low planes", planeA, planeB, sprite, sprite},
+		{"low A over low B", planeA, planeB, 0, planeA},
+		{"low B over backdrop", 0, planeB, 0, planeB},
+		{"backdrop", 0, 0, 0, backdrop},
+		{"transparent high cells are skipped", hi | 0x10, hi | 0x20, 0, backdrop},
+		{"transparent high A does not hide low B", hi | 0x10, planeB, 0, planeB},
 	}
 	for _, tc := range tests {
 		vdp := makeTestVDP()
 		vdp.regs[7] = backdrop
 		vdp.regs[12] = 0x81
 		vdp.lineBufA[100], vdp.lineBufB[100] = tc.a, tc.b
-		vdp.lineBufSpr[100] = layerPixel{colorIndex: tc.spr & 0x0F, palette: tc.spr >> 4, priority: tc.sprHigh}
+		vdp.lineBufSpr[100] = tc.spr
 		vdp.compositeLine(320)
 		if got := vdp.lineBufOut[100]; got != tc.want {
 			t.Errorf("%s: $%02X, want $%02X", tc.name, got, tc.want)

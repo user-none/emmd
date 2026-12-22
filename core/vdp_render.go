@@ -10,13 +10,6 @@ func boolToInt(b bool) int {
 	return 0
 }
 
-// layerPixel is one pixel of the sprite line buffer.
-type layerPixel struct {
-	colorIndex uint8 // 0 = transparent
-	palette    uint8 // palette line 0-3
-	priority   bool  // sprite priority bit
-}
-
 // cramColor converts a CRAM color index (0-63) to R, G, B values.
 // CRAM stores big-endian words. Format: 0000BBB0 GGG0RRR0
 // High byte cram[i*2]: Blue in bits 3:1
@@ -132,9 +125,17 @@ func (v *VDP) stretchScanline(line, srcWidth int) {
 // Line buffer pixel format: a CRAM index (palette in bits 5:4, color in bits
 // 3:0) and flags. Color 0 is transparent in every palette.
 const (
-	pixelColorMask = 0x0F
-	pixelIndexMask = 0x3F
-	pixelPriority  = 0x40 // Planes: the cell's priority bit
+	pixelColorMask   = 0x0F
+	pixelPaletteMask = 0x30
+	pixelIndexMask   = 0x3F
+	pixelPriority    = 0x40 // Priority bit of the cell or sprite
+)
+
+// Low-priority sprite pixels of palette 3 with color 14 or 15 are operators in
+// shadow/highlight mode.
+const (
+	spriteHighlight = 0x3E
+	spriteShadow    = 0x3F
 )
 
 // Composited pixel format: a CRAM index (bits 5:0) and a brightness level.
@@ -148,9 +149,7 @@ const (
 // Nametable/sprite attribute entry bit fields.
 // Format: P PAL[1:0] VF HF TILE[10:0]
 const (
-	entryPriority = 0x8000 // bit 15: priority flag
-	entryPalShift = 13     // bits 14:13: palette line (shift count)
-	entryPalMask  = 0x03   // palette mask after shifting
+	entryPalShift = 13     // bits 15:13: priority, palette line (shift count)
 	entryVFlip    = 0x1000 // bit 12: vertical flip
 	entryHFlip    = 0x0800 // bit 11: horizontal flip
 	entryTileMask = 0x07FF // bits 10:0: tile index
@@ -178,37 +177,35 @@ func (v *VDP) compositeLine(width int) {
 	planeA, planeB := v.lineBufA[:width], v.lineBufB[:width]
 	sprites, out := v.lineBufSpr[:width], v.lineBufOut[:width]
 	for x := range out {
-		a, b, spr := planeA[x], planeB[x], sprites[x]
+		a, b := planeA[x], planeB[x]
 		aOpaque := a&pixelColorMask != 0
 		bOpaque := b&pixelColorMask != 0
-		sprOpaque := spr.colorIndex != 0
-
 		index, level := backdrop, base
-		switch {
-		case sprOpaque && spr.priority:
-			index, level = spr.palette<<4|spr.colorIndex, levelNormal
-		case aOpaque && a&pixelPriority != 0:
-			index, level = a, levelNormal
-		case bOpaque && b&pixelPriority != 0:
-			index, level = b, levelNormal
-		case sprOpaque && sh && spr.palette == 3 && spr.colorIndex >= 14:
-			if aOpaque {
-				index = a
-			} else if bOpaque {
-				index = b
-			}
-			if spr.colorIndex == 14 {
-				level = levelHighlight
-			}
-		case sprOpaque:
-			index = spr.palette<<4 | spr.colorIndex
-			if spr.palette == 3 {
-				level = levelNormal
-			}
-		case aOpaque:
+
+		// The highest plane pixel and its level
+		if aOpaque && (a&pixelPriority != 0 || !bOpaque || b&pixelPriority == 0) {
 			index = a
-		case bOpaque:
+		} else if bOpaque {
 			index = b
+		}
+		if index&pixelPriority != 0 {
+			level = levelNormal
+		}
+
+		// A sprite pixel is 0 when transparent. It is below a high-priority
+		// plane pixel unless it is high priority itself.
+		if spr := sprites[x]; spr != 0 && (spr|^index)&pixelPriority != 0 {
+			switch {
+			case sh && spr == spriteHighlight:
+				level = levelHighlight
+			case sh && spr == spriteShadow:
+				// The plane pixel stays, already in shadow.
+			default:
+				index = spr
+				if spr&pixelPriority != 0 || spr&pixelPaletteMask == pixelPaletteMask {
+					level = levelNormal
+				}
+			}
 		}
 		out[x] = index&pixelIndexMask | level
 	}

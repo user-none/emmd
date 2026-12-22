@@ -96,7 +96,7 @@ type VDP struct {
 	// Line buffers, reused each scanline
 	lineBufA   [lineBufSize]uint8 // Plane A and window
 	lineBufB   [lineBufSize]uint8 // Plane B
-	lineBufSpr [ScreenWidth]layerPixel
+	lineBufSpr [ScreenWidth]uint8 // Sprites, 0 where transparent
 	lineBufOut [ScreenWidth]uint8 // Composited pixels: CRAM index and level
 
 	// Mid-scanline CRAM change tracking

@@ -1500,19 +1500,19 @@ func TestVDP_InterlaceMode2_TileAddressing(t *testing.T) {
 	vdp.vram[63] = 0x22
 
 	// Read row 0 pixel
-	c := vdp.decodeTilePixel(0, 0, 0, false, false)
+	c := tilePixel(vdp, 0, 0, false, false)
 	if c != 1 {
 		t.Errorf("expected color 1 at row 0, got %d", c)
 	}
 
 	// Read row 15 pixel
-	c = vdp.decodeTilePixel(0, 0, 15, false, false)
+	c = tilePixel(vdp, 0, 15, false, false)
 	if c != 2 {
 		t.Errorf("expected color 2 at row 15, got %d", c)
 	}
 
 	// VFlip: row 0 should read row 15 (16-row flip)
-	c = vdp.decodeTilePixel(0, 0, 0, false, true)
+	c = tilePixel(vdp, 0, 0, false, true)
 	if c != 2 {
 		t.Errorf("expected color 2 at row 0 with VFlip, got %d", c)
 	}
