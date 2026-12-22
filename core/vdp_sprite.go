@@ -23,6 +23,12 @@ func (v *VDP) renderSprites(line int) {
 		tileRowShift = 4 // log2(16) = 4
 	}
 
+	// Y position is 9 bits, 10 in interlace 2
+	yMask := 0x01FF
+	if v.interlaceDoubleRes() {
+		yMask = 0x03FF
+	}
+
 	// Per-line limits
 	var maxSprites, maxPixels int
 	var maxTotal int
@@ -45,8 +51,8 @@ func (v *VDP) renderSprites(line int) {
 		// SAT entry: 8 bytes per sprite
 		entryAddr := (satBase + uint16(spriteIndex)*8) & 0xFFFF
 
-		// Byte 0-1: Y position (10 bits)
-		yRaw := int(uint16(v.vram[entryAddr])<<8|uint16(v.vram[(entryAddr+1)&0xFFFF])) & 0x03FF
+		// Byte 0-1: Y position
+		yRaw := int(uint16(v.vram[entryAddr])<<8|uint16(v.vram[(entryAddr+1)&0xFFFF])) & yMask
 		yPos := yRaw - 128
 
 		// Byte 2: size and link

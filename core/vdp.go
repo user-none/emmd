@@ -461,7 +461,7 @@ func (v *VDP) WriteData(cycle uint64, val uint16) {
 	case target == 0x05: // VSRAM write
 		addr := v.address & 0x7F // 80 bytes
 		if addr < 80 {
-			hi := uint8(val>>8) & 0x03
+			hi := uint8(val>>8) & 0x07
 			lo := uint8(val)
 			v.vsram[addr&0x7E] = hi
 			if (addr&0x7E)+1 < 80 {

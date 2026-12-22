@@ -191,7 +191,7 @@ func (v *VDP) executeDMA68K(cycle uint64) {
 		case target == 0x05: // VSRAM
 			addr := v.address & 0x7F
 			if addr < 80 {
-				hi := uint8(word>>8) & 0x03
+				hi := uint8(word>>8) & 0x07
 				lo := uint8(word)
 				v.vsram[addr&0x7E] = hi
 				if (addr&0x7E)+1 < 80 {

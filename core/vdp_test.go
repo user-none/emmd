@@ -272,7 +272,7 @@ func TestVDP_VSRAMWriteRead(t *testing.T) {
 	}
 }
 
-func TestVDP_VSRAMWriteRead_MaskedTo10Bits(t *testing.T) {
+func TestVDP_VSRAMWriteRead_MaskedTo11Bits(t *testing.T) {
 	vdp := makeTestVDP()
 	vdp.WriteControl(0, 0x8F02)
 
@@ -280,7 +280,7 @@ func TestVDP_VSRAMWriteRead_MaskedTo10Bits(t *testing.T) {
 	vdp.WriteControl(0, 0x4000)
 	vdp.WriteControl(0, 0x0010)
 
-	// Write 0xFFFF - only 10 bits should be retained (0x03FF)
+	// Write 0xFFFF - only 11 bits should be retained (0x07FF)
 	vdp.WriteData(0, 0xFFFF)
 
 	// VSRAM read: code = 0x04 (CD1:CD0=00 in first word, CD2=1 in second word bit 4)
@@ -288,8 +288,8 @@ func TestVDP_VSRAMWriteRead_MaskedTo10Bits(t *testing.T) {
 	vdp.WriteControl(0, 0x0010)
 
 	val := vdp.ReadData()
-	if val != 0x03FF {
-		t.Errorf("VSRAM should mask to 10 bits: expected 0x03FF, got 0x%04X", val)
+	if val != 0x07FF {
+		t.Errorf("VSRAM should mask to 11 bits: expected 0x07FF, got 0x%04X", val)
 	}
 }
 
@@ -640,6 +640,27 @@ func TestVDP_DMA68KToVSRAM_LogsChanges(t *testing.T) {
 	if vdp.vsramChanges[1].addr != 2 || vdp.vsramChanges[1].hi != 0x02 || vdp.vsramChanges[1].lo != 0x60 {
 		t.Errorf("vsramChanges[1] = {addr:%d hi:0x%02X lo:0x%02X}, want {addr:2 hi:0x02 lo:0x60}",
 			vdp.vsramChanges[1].addr, vdp.vsramChanges[1].hi, vdp.vsramChanges[1].lo)
+	}
+}
+
+func TestVDP_DMA68KToVSRAM_MaskedTo11Bits(t *testing.T) {
+	vdp := makeTestVDP()
+	vdp.SetBus(&mockBusReader{data: map[uint32]uint16{0x000000: 0xFFFF}})
+	vdp.BeginScanline(0, 488)
+
+	// DMA enabled, length 1, source 0
+	for _, w := range []uint16{0x8114, 0x8F02, 0x9301, 0x9400, 0x9500, 0x9600, 0x9700} {
+		vdp.WriteControl(0, w)
+	}
+	// VSRAM write with DMA to address 0
+	vdp.WriteControl(0, 0x4000)
+	vdp.WriteControl(0, 0x0090)
+
+	if vdp.vsram[0] != 0x07 || vdp.vsram[1] != 0xFF {
+		t.Errorf("VSRAM entry 0 = $%02X%02X, want $07FF", vdp.vsram[0], vdp.vsram[1])
+	}
+	if len(vdp.vsramChanges) != 1 || vdp.vsramChanges[0].hi != 0x07 {
+		t.Errorf("vsramChanges = %+v, want one change with hi $07", vdp.vsramChanges)
 	}
 }
 

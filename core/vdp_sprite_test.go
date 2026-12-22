@@ -739,3 +739,42 @@ func TestVDP_RenderSprites_H40SATAlignment(t *testing.T) {
 		t.Errorf("H40 SAT alignment: expected colorIndex 3, got %d", vdp.lineBufSpr[0].colorIndex)
 	}
 }
+
+// TestVDP_RenderSprites_YWidth checks that bit 9 of the sprite Y word is
+// ignored except in interlace 2, where Y is 10 bits. Bits 10-15 are always
+// ignored.
+func TestVDP_RenderSprites_YWidth(t *testing.T) {
+	tests := []struct {
+		name  string
+		reg12 uint8
+		yRaw  int
+		drawn bool
+	}{
+		{"non-interlace bit 9 clear", 0x81, 0x080, true},
+		{"non-interlace bit 9 set", 0x81, 0x280, true},
+		{"non-interlace bits 15-9 set", 0x81, 0xFE80, true},
+		{"non-interlace bit 8 set", 0x81, 0x180, false},
+		{"interlace 1 bit 9 set", 0x83, 0x280, true},
+		{"interlace 2 bit 9 set", 0x87, 0x280, false},
+		{"interlace 2 bits 15-10 set", 0x87, 0xFC80, true},
+	}
+	for _, tc := range tests {
+		t.Run(tc.name, func(t *testing.T) {
+			vdp := makeTestVDP()
+			vdp.regs[12] = tc.reg12
+			vdp.regs[5] = 0x40 // SAT at 0x8000
+			setupSpriteSAT(vdp, 0x8000, 0, tc.yRaw, 1, 1, 0, false, false, false, 0, 1, 128)
+
+			// Tile 1 is all color 3 for both the 32 and 64 byte tile size.
+			for i := 32; i < 128; i++ {
+				vdp.vram[i] = 0x33
+			}
+
+			vdp.renderSprites(0)
+
+			if drawn := vdp.lineBufSpr[0].colorIndex == 3; drawn != tc.drawn {
+				t.Errorf("Y word $%04X: drawn = %v, want %v", tc.yRaw, drawn, tc.drawn)
+			}
+		})
+	}
+}
