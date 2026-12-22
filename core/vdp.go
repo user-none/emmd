@@ -69,6 +69,7 @@ type VDP struct {
 	// Counters
 	vCounter     uint16
 	currentLine  int    // Linear scanline index within the frame (set by StartScanline)
+	frameHeight  int    // Active height of the current frame, taken at line 0
 	hvLatched    bool   // HV counter latch active
 	hvLatchValue uint16 // Latched HV counter value
 
@@ -106,6 +107,7 @@ type VDP struct {
 func NewVDP(isPAL bool) *VDP {
 	return &VDP{
 		isPAL:       isPAL,
+		frameHeight: 224,
 		framebuffer: image.NewRGBA(image.Rect(0, 0, ScreenWidth, MaxScreenHeight)),
 	}
 }
@@ -643,9 +645,11 @@ func (v *VDP) StartScanline(line int) (vInt, hInt bool) {
 	v.currentLine = line
 	v.vCounter = v.vCounterValue(line)
 
-	activeHeight := v.ActiveHeight()
-
 	if line == 0 {
+		// A V30 change during the frame applies to the next one, so every
+		// frame enters V-blank once.
+		v.frameHeight = v.ActiveHeight()
+
 		// Start of active display. A V-int request not taken during
 		// V-blank is dropped (vdp_reference.md, "V-int enable and pending
 		// interaction").
@@ -653,7 +657,7 @@ func (v *VDP) StartScanline(line int) (vInt, hInt bool) {
 		v.vIntPending = false
 	}
 
-	if line == activeHeight {
+	if line == v.frameHeight {
 		// Entering VBlank
 		v.vBlank = true
 		v.vipStatus = true
@@ -663,14 +667,14 @@ func (v *VDP) StartScanline(line int) (vInt, hInt bool) {
 
 	// H-int counter: on real hardware the counter is loaded from register
 	// 10 at line 0 and at each VBlank line. It only decrements during
-	// active display (lines 0 to activeHeight-1). When it underflows
+	// active display (lines 0 to frameHeight-1). When it underflows
 	// below 0, H-int fires (if enabled) and the counter reloads.
 	// During VBlank the counter is reloaded each line but does not
 	// decrement and H-ints do not fire.
-	if line == 0 || line >= activeHeight {
+	if line == 0 || line >= v.frameHeight {
 		v.hIntCounter = int(v.regs[10])
 	}
-	if line < activeHeight {
+	if line < v.frameHeight {
 		v.hIntCounter--
 		if v.hIntCounter < 0 {
 			v.hIntCounter = int(v.regs[10])

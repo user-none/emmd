@@ -65,7 +65,6 @@ func (v *VDP) dmaCalcEndCycle(triggerCycle uint64, totalBytes int, mode int) uin
 	}
 
 	scanlineCycles := v.scanlineTotalCycles
-	activeHeight := v.ActiveHeight()
 	total := v.totalScanlines()
 	displayOn := v.displayEnabled()
 
@@ -81,7 +80,7 @@ func (v *VDP) dmaCalcEndCycle(triggerCycle uint64, totalBytes int, mode int) uin
 
 		// Lines left in this region: VBlank runs to the end of the
 		// frame, active display to VBlank start.
-		regionEnd := activeHeight
+		regionEnd := v.frameHeight
 		if inVBlank {
 			regionEnd = total
 		}
@@ -99,7 +98,7 @@ func (v *VDP) dmaCalcEndCycle(triggerCycle uint64, totalBytes int, mode int) uin
 		if inVBlank {
 			line = 0
 		} else {
-			line = activeHeight
+			line = v.frameHeight
 		}
 		inVBlank = !inVBlank
 	}

@@ -1741,6 +1741,81 @@ func TestVDP_VRAMWrite_EvenAddress_Normal(t *testing.T) {
 	}
 }
 
+// --- Active height tests ---
+
+// TestVDP_ActiveHeightFixedForFrame checks that a V30 change during a frame
+// does not add or skip a V-blank entry in that frame, and that the next
+// frame uses the new height.
+func TestVDP_ActiveHeightFixedForFrame(t *testing.T) {
+	const v28, v30 = 0x04, 0x0C
+	tests := []struct {
+		name        string
+		start, next uint8
+		changeLine  int
+		wantLine    int
+		wantNext    int
+	}{
+		{"set in display", v28, v30, 100, 224, 240},
+		{"set on the V-blank line", v28, v30, 225, 224, 240},
+		{"set before line 240", v28, v30, 239, 224, 240},
+		{"cleared in display", v30, v28, 100, 240, 224},
+		{"cleared after line 224", v30, v28, 230, 240, 224},
+		{"cleared before line 240", v30, v28, 239, 240, 224},
+	}
+	for _, tc := range tests {
+		t.Run(tc.name, func(t *testing.T) {
+			vdp := NewVDP(true)
+			vdp.regs[1] = tc.start
+
+			// runFrame returns the lines that entered V-blank.
+			runFrame := func(changeLine int) []int {
+				var entries []int
+				for line := 0; line < vdp.totalScanlines(); line++ {
+					if line == changeLine {
+						vdp.regs[1] = tc.next
+					}
+					field := vdp.oddField
+					vInt, _ := vdp.StartScanline(line)
+					if vInt != (vdp.oddField != field) {
+						t.Errorf("line %d: V-int %v but field toggle %v", line, vInt, vdp.oddField != field)
+					}
+					if vInt {
+						entries = append(entries, line)
+					}
+				}
+				return entries
+			}
+
+			if got := runFrame(tc.changeLine); len(got) != 1 || got[0] != tc.wantLine {
+				t.Errorf("frame with the change: V-blank entered on lines %v, want [%d]", got, tc.wantLine)
+			}
+			if got := runFrame(-1); len(got) != 1 || got[0] != tc.wantNext {
+				t.Errorf("next frame: V-blank entered on lines %v, want [%d]", got, tc.wantNext)
+			}
+		})
+	}
+}
+
+// TestVDP_DMAEndUsesFrameHeight checks that a V30 change during a frame
+// does not move the V-blank start used to time a DMA in that frame.
+func TestVDP_DMAEndUsesFrameHeight(t *testing.T) {
+	// A DMA long enough to run from line 220 into V-blank.
+	dmaEnd := func(changed bool) uint64 {
+		vdp := NewVDP(true)
+		vdp.regs[1] = 0x44 // display on, V28
+		vdp.StartScanline(0)
+		vdp.StartScanline(220)
+		vdp.BeginScanline(0, 3400)
+		if changed {
+			vdp.regs[1] |= 0x08
+		}
+		return vdp.dmaCalcEndCycle(0, 2000, 0)
+	}
+	if got, want := dmaEnd(true), dmaEnd(false); got != want {
+		t.Errorf("DMA end after a V30 change = %d, want %d", got, want)
+	}
+}
+
 // --- PAL V30 V-counter tests ---
 
 func TestVDP_PAL_V30_VCounter_ActiveLines(t *testing.T) {
