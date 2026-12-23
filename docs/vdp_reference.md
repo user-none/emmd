@@ -1148,7 +1148,12 @@ unchanged; the effect is a slight vertical shimmer on real CRT hardware.
 
 - Tiles become 8x16 pixels (64 bytes each instead of 32)
 - Effective vertical resolution doubles: 224 becomes 448, 240 becomes 480
-- Scanline N renders to framebuffer row `N*2 + oddField`
+- Each field shows its own rows: scanline N shows picture row `N*2 + oddField`,
+  so the first field shows rows 0, 2, 4 of a cell and the second rows 1, 3, 5
+  (Genesis Software Manual page 70)
+- V scroll values and sprite Y positions count picture rows (sections 7 and 9)
+- The number of cells on screen is unchanged, so the window V position still
+  selects the same cell row
 - The odd/even field flag toggles at the start of each VBlank
 
 ---

@@ -6,7 +6,7 @@ package core
 import "testing"
 
 // setupSpriteSAT writes a sprite entry into the SAT.
-// yRaw and xRaw are raw values (screen + 128).
+// yRaw and xRaw are raw values (screen + 128; Y + 256 in interlace 2).
 func setupSpriteSAT(vdp *VDP, satBase uint16, index int, yRaw, hSize, vSize, link int, priority, vFlip, hFlip bool, palette, baseTile, xRaw int) {
 	addr := satBase + uint16(index)*8
 
@@ -725,8 +725,9 @@ func TestVDP_RenderSprites_YWidth(t *testing.T) {
 		{"non-interlace bits 15-9 set", 0x81, 0xFE80, true},
 		{"non-interlace bit 8 set", 0x81, 0x180, false},
 		{"interlace 1 bit 9 set", 0x83, 0x280, true},
-		{"interlace 2 bit 9 set", 0x87, 0x280, false},
-		{"interlace 2 bits 15-10 set", 0x87, 0xFC80, true},
+		{"interlace 2 bit 9 clear", 0x87, 0x100, true},
+		{"interlace 2 bit 9 set", 0x87, 0x300, false},
+		{"interlace 2 bits 15-10 set", 0x87, 0xFD00, true},
 	}
 	for _, tc := range tests {
 		t.Run(tc.name, func(t *testing.T) {

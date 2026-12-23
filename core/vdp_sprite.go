@@ -22,11 +22,14 @@ func (v *VDP) renderSprites(line int) {
 		tileRowShift = 4 // log2(16) = 4
 	}
 
-	// Y position is 9 bits, 10 in interlace 2
-	yMask := 0x01FF
-	if v.interlaceDoubleRes() {
-		yMask = 0x03FF
+	// Y is 9 bits with the display from $080. In interlace 2 it counts frame
+	// rows: 10 bits with the display from $100.
+	yMask, yOffset := 0x01FF, 128
+	double := v.interlaceDoubleRes()
+	if double {
+		yMask, yOffset = 0x03FF, 256
 	}
+	row := v.frameRow(line, double)
 
 	// Per-line limits
 	var maxSprites, maxCells, maxTotal int
@@ -51,7 +54,7 @@ func (v *VDP) renderSprites(line int) {
 
 		// Byte 0-1: Y position
 		yRaw := int(uint16(v.vram[entryAddr])<<8|uint16(v.vram[(entryAddr+1)&0xFFFF])) & yMask
-		yPos := yRaw - 128
+		yPos := yRaw - yOffset
 
 		// Byte 2: size and link
 		sizeLink := v.vram[(entryAddr+2)&0xFFFF]
@@ -64,7 +67,7 @@ func (v *VDP) renderSprites(line int) {
 		spriteHeight := vSizeCells * tileRows
 
 		// Check if this sprite intersects the current scanline
-		if line >= yPos && line < yPos+spriteHeight {
+		if row >= yPos && row < yPos+spriteHeight {
 			spritesOnLine++
 			if spritesOnLine > maxSprites {
 				v.spriteOverflow = true
@@ -91,7 +94,7 @@ func (v *VDP) renderSprites(line int) {
 			// Row of the sprite on this line, then its cell row and tile
 			// row. V flip mirrors the whole sprite, so it is applied here
 			// and removed from the cell's entry.
-			spriteRow := line - yPos
+			spriteRow := row - yPos
 			if attr&entryVFlip != 0 {
 				spriteRow = spriteHeight - 1 - spriteRow
 			}

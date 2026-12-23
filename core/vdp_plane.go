@@ -36,23 +36,26 @@ func (v *VDP) nametableEntry(addr uint16) uint16 {
 }
 
 // renderPlanes fills lineBufB with Plane B and lineBufA with Plane A and the
-// window for the first width pixels of the line.
+// window for the first width pixels of the line. The H scroll table and the
+// window position count lines; the cells are drawn from the line's frame row.
 func (v *VDP) renderPlanes(line, width int) {
+	row := v.frameRow(line, v.interlaceDoubleRes())
 	hScrollA, hScrollB := v.hScrollValues(line)
-	v.renderPlane(&v.lineBufB, true, v.planeBNametable(), hScrollB, line, 0, width)
+	v.renderPlane(&v.lineBufB, true, v.planeBNametable(), hScrollB, row, 0, width)
 
 	// The window range starts at 0 or ends at the line end, on a 16 pixel
 	// boundary. It is drawn after Plane A, whose last cell can reach into it.
 	winStart, winEnd := v.windowBounds(line, width)
 	ntBase := v.planeANametable()
-	v.renderPlane(&v.lineBufA, false, ntBase, hScrollA, line, 0, winStart)
-	v.renderPlane(&v.lineBufA, false, ntBase, hScrollA, line, winEnd, width)
-	v.renderWindow(line, winStart, winEnd)
+	v.renderPlane(&v.lineBufA, false, ntBase, hScrollA, row, 0, winStart)
+	v.renderPlane(&v.lineBufA, false, ntBase, hScrollA, row, winEnd, width)
+	v.renderWindow(row, winStart, winEnd)
 }
 
-// renderPlane draws the pixels [startX, endX) of a scrolled plane into buf.
+// renderPlane draws the pixels [startX, endX) of a scrolled plane at a frame
+// row into buf.
 // It can write up to 7 pixels past endX.
-func (v *VDP) renderPlane(buf *[lineBufSize]uint8, planeB bool, ntBase uint16, hScroll, line, startX, endX int) {
+func (v *VDP) renderPlane(buf *[lineBufSize]uint8, planeB bool, ntBase uint16, hScroll, row, startX, endX int) {
 	hCells, vCells := v.nametableSize()
 	tileRows := v.tileRows()
 
@@ -64,7 +67,7 @@ func (v *VDP) renderPlane(buf *[lineBufSize]uint8, planeB bool, ntBase uint16, h
 		if v.regs[11]&0x04 != 0 {
 			spanEnd = min(x&^15+16, endX)
 		}
-		y := (line + v.vScrollValue(x, planeB)) & (vCells*tileRows - 1)
+		y := (row + v.vScrollValue(x, planeB)) & (vCells*tileRows - 1)
 		rowBase := ntBase + uint16(y/tileRows*hCells)*2
 		tileRow := y % tileRows
 
@@ -82,12 +85,13 @@ func (v *VDP) renderPlane(buf *[lineBufSize]uint8, planeB bool, ntBase uint16, h
 	}
 }
 
-// renderWindow draws the window pixels [startX, endX) into lineBufA. The
-// window does not scroll and its range is a whole number of cells.
-func (v *VDP) renderWindow(line, startX, endX int) {
+// renderWindow draws the window pixels [startX, endX) at a frame row into
+// lineBufA. The window does not scroll and its range is a whole number of
+// cells.
+func (v *VDP) renderWindow(row, startX, endX int) {
 	tileRows := v.tileRows()
-	rowBase := v.windowNametableBase() + uint16(line/tileRows*v.windowNametableWidth())*2
-	tileRow := line % tileRows
+	rowBase := v.windowNametableBase() + uint16(row/tileRows*v.windowNametableWidth())*2
+	tileRow := row % tileRows
 	for x := startX; x < endX; x += 8 {
 		entry := v.nametableEntry(rowBase + uint16(x>>3)*2)
 		binary.BigEndian.PutUint64(v.lineBufA[x:], v.cellPixels(entry, tileRow))

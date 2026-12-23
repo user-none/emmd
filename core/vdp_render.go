@@ -82,6 +82,15 @@ func (v *VDP) lineMatchesFrame() bool {
 		v.interlaceDoubleRes() == v.frameDouble
 }
 
+// frameRow returns the row of the full picture that line shows. In interlace
+// 2 (double) a field shows every other row, the odd field the odd ones.
+func (v *VDP) frameRow(line int, double bool) int {
+	if double {
+		return line*2 + boolToInt(v.oddField)
+	}
+	return line
+}
+
 // Line buffer pixel format: a CRAM index (palette in bits 5:4, color in bits
 // 3:0) and flags. Color 0 is transparent in every palette.
 const (
@@ -233,11 +242,7 @@ func (v *VDP) RenderScanline(line int) {
 	if line < 0 || line >= v.frameHeight {
 		return
 	}
-	row := line
-	if v.frameDouble {
-		row = line*2 + boolToInt(v.oddField)
-	}
-	pix := v.framebufferLine(row)
+	pix := v.framebufferLine(v.frameRow(line, v.frameDouble))
 
 	// Without the display the line is backdrop, whatever the mode.
 	if !v.displayEnabled() {
