@@ -838,35 +838,43 @@ across the 8 intensity values.
 
 ### Rules
 
-1. Default brightness is **shadow** (everything starts shadowed)
-2. High-priority plane pixels (Plane A, B, Window with priority=1) = **normal**
-3. High-priority sprite pixels = **normal**
-4. Low-priority sprite pixels from **palette 3** (non-operator) = **normal**
-5. Other low-priority sprite pixels = **shadow**
-6. Low-priority plane pixels = **shadow**
+From the figures of the Genesis Software Manual, pages 63-66:
+
+1. A pixel is in **shadow** where the priority bits of both the Plane A cell
+   and the Plane B cell are 0. This does not depend on which layer is visible:
+   it applies to plane pixels, low-priority sprite pixels and the backdrop,
+   and the priority bit of a cell counts where its pixel is transparent.
+2. Where either priority bit is 1, every layer is **normal**, low-priority
+   layers included.
+3. High-priority sprite pixels are always **normal**.
+
+Sprite colors 0-15 of palettes 0-2 and 0-13 of palette 3 all follow these
+rules.
 
 ### Palette 3 Special Operators
 
-When a **low-priority** sprite pixel uses **palette 3** with specific color indices,
-it acts as a brightness modifier instead of displaying its own color:
+Sprite pixels of palette 3 with color 14 or 15 are operators, for low- and
+high-priority sprites. They are not displayed. They act on the layers below
+the sprite in priority, so a low-priority operator has no effect on a visible
+high-priority plane pixel.
 
-| Palette 3 Index | Effect |
-|-----------------|--------|
-| 14 | **Highlight operator**: sprite is invisible, underlying pixel at highlight brightness |
-| 15 | **Shadow operator**: sprite is invisible, underlying pixel at shadow brightness |
+| Palette 3 Color | Operator | Effect on the pixel below |
+|-----------------|----------|---------------------------|
+| 14 | **Highlight** | Shadow becomes normal, normal becomes highlight |
+| 15 | **Shadow** | Becomes shadow |
 
-These operators only apply to low-priority sprites. High-priority palette 3 sprites
-with index 14 or 15 render normally (not as operators).
+Planes have no operators: their palette 3 colors 14 and 15 are ordinary
+colors.
 
-Note: Sega's diagrams (Genesis Software Manual pages 63-65) differ from the
-rules above and need validation against hardware:
-- They show palette 3 index 14 and 15 acting as operators (sprite not
-  displayed) for high-priority sprites as well.
-- They state shadow applies where the priority bits of both Plane A and
-  Plane B are 0, rather than deciding by the visible pixel's priority.
+### Not Covered by Sega's Sources
 
-The underlying pixel for an operator is found by checking Plane A, then Plane B,
-then backdrop.
+- The window's part in rule 1. It takes Plane A's place on screen, so its
+  cell priority bit is taken to replace Plane A's.
+- An operator pixel over another sprite's pixel. Sprite order is resolved
+  first (section 9), so the operator is taken to act on the plane or backdrop
+  pixel, and the other sprite is hidden.
+- Whether operator pixels count for sprite collision.
+- The level of the left column blank (register $00 bit 5).
 
 ---
 

@@ -3,7 +3,10 @@
 
 package core
 
-import "testing"
+import (
+	"strings"
+	"testing"
+)
 
 // --- CRAM color conversion tests ---
 
@@ -258,18 +261,27 @@ func TestVDP_CRAMColor_Shadow(t *testing.T) {
 
 func TestVDP_CRAMColor_Highlight(t *testing.T) {
 	vdp := makeTestVDP()
-	// Black: all 0 -> highlight = 0 + 128 = 128
+	// Black: 0 >> 1 + 128 = 128
 	setCRAM(vdp, 0, 0x0000)
 	r, g, b := outputColor(vdp, 0|levelHighlight)
 	if r != 128 || g != 128 || b != 128 {
 		t.Errorf("expected highlight black (128,128,128), got (%d,%d,%d)", r, g, b)
 	}
 
-	// White: all 255 -> highlight = 255 + 128 = 383 -> clamped to 255
+	// White: 255 >> 1 + 128 = 255
 	setCRAM(vdp, 1, 0x0EEE)
 	r, g, b = outputColor(vdp, 1|levelHighlight)
 	if r != 255 || g != 255 || b != 255 {
-		t.Errorf("expected highlight white clamped (255,255,255), got (%d,%d,%d)", r, g, b)
+		t.Errorf("expected highlight white (255,255,255), got (%d,%d,%d)", r, g, b)
+	}
+
+	// The 8 levels stay distinct: red n is red(n) >> 1 + 128.
+	for n := uint8(0); n < 8; n++ {
+		setCRAM(vdp, 2, uint16(n)<<1)
+		want := red(n)>>1 + 128
+		if r, _, _ := outputColor(vdp, 2|levelHighlight); r != want {
+			t.Errorf("highlight red %d: got %d, want %d", n, r, want)
+		}
 	}
 }
 
@@ -462,6 +474,8 @@ func TestVDP_CompositeLine_Priority(t *testing.T) {
 		{"backdrop", 0, 0, 0, backdrop},
 		{"transparent high cells are skipped", hi | 0x10, hi | 0x20, 0, backdrop},
 		{"transparent high A does not hide low B", hi | 0x10, planeB, 0, planeB},
+		{"palette 3 color 14 is a color", planeA, planeB, spriteHighlight, spriteHighlight},
+		{"palette 3 color 15 is a color", planeA, planeB, spriteShadow, spriteShadow},
 	}
 	for _, tc := range tests {
 		vdp := makeTestVDP()
@@ -472,6 +486,92 @@ func TestVDP_CompositeLine_Priority(t *testing.T) {
 		vdp.compositeLine(320)
 		if got := vdp.lineBufOut[100]; got != tc.want {
 			t.Errorf("%s: $%02X, want $%02X", tc.name, got, tc.want)
+		}
+	}
+}
+
+// TestVDP_CompositeLine_ShadowHighlight checks the figures of the Genesis
+// Software Manual, pages 63 to 66. A figure gives the layers from front to
+// back for one combination of priority bits, and the level each one is shown
+// at: '-' normal, 's' shadow, 'h' highlight. An operator sprite is not shown
+// ('.'). Every layer is checked by making the ones in front of it transparent.
+func TestVDP_CompositeLine_ShadowHighlight(t *testing.T) {
+	const (
+		backdrop = 0x3A
+		planeA   = 0x11
+		planeB   = 0x22
+		noSprite = 0
+	)
+	levels := map[byte]uint8{'-': levelNormal, 's': levelShadow, 'h': levelHighlight}
+
+	// Figures in the order of the priority bits A, B, S: 000, 001, 010,
+	// 011, 100, 101, 110, 111.
+	tests := []struct {
+		name    string
+		sprites []uint8
+		figures [8]string
+	}{
+		{"color", []uint8{0x05, 0x1F, 0x2E, 0x31, 0x3D}, [8]string{
+			"Ss As Bs Gs", "S- As Bs Gs", "B- S- A- G-", "S- B- A- G-",
+			"A- S- B- G-", "S- A- B- G-", "A- B- S- G-", "S- A- B- G-",
+		}},
+		{"shadow operator", []uint8{0x3F}, [8]string{
+			"S. As Bs Gs", "S. As Bs Gs", "B- S. As Gs", "S. Bs As Gs",
+			"A- S. Bs Gs", "S. As Bs Gs", "A- B- S. Gs", "S. As Bs Gs",
+		}},
+		{"highlight operator", []uint8{0x3E}, [8]string{
+			"S. A- B- G-", "S. A- B- G-", "B- S. Ah Gh", "S. Bh Ah Gh",
+			"A- S. Bh Gh", "S. Ah Bh Gh", "A- B- S. Gh", "S. Ah Bh Gh",
+		}},
+		{"no sprite", []uint8{noSprite}, [8]string{
+			"As Bs Gs", "As Bs Gs", "B- A- G-", "B- A- G-",
+			"A- B- G-", "A- B- G-", "A- B- G-", "A- B- G-",
+		}},
+	}
+	for _, tc := range tests {
+		for _, sprite := range tc.sprites {
+			for bits, figure := range tc.figures {
+				a, b, s := uint8(planeA), uint8(planeB), sprite
+				if bits&4 != 0 {
+					a |= pixelPriority
+				}
+				if bits&2 != 0 {
+					b |= pixelPriority
+				}
+				if bits&1 != 0 && sprite != noSprite {
+					s |= pixelPriority
+				}
+				for _, layer := range strings.Fields(figure) {
+					if layer[1] == '.' {
+						continue
+					}
+					vdp := makeTestVDP()
+					vdp.regs[7] = backdrop
+					vdp.regs[12] = 0x89
+					vdp.lineBufA[100], vdp.lineBufB[100], vdp.lineBufSpr[100] = a, b, s
+					vdp.compositeLine(320)
+
+					var want uint8
+					switch layer[0] {
+					case 'S':
+						want = sprite
+						s = noSprite
+					case 'A':
+						want = planeA
+						a &^= pixelColorMask
+					case 'B':
+						want = planeB
+						b &^= pixelColorMask
+					case 'G':
+						want = backdrop
+					}
+					want |= levels[layer[1]]
+					if got := vdp.lineBufOut[100]; got != want {
+						t.Errorf("%s $%02X, priority ABS %03b, layer %c: $%02X, want $%02X",
+							tc.name, sprite, bits, layer[0], got, want)
+					}
+				}
+			}
 		}
 	}
 }

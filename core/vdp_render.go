@@ -23,7 +23,7 @@ func (v *VDP) updateColor(index, hi, lo uint8) {
 	index &= pixelIndexMask
 	v.colors[index|levelNormal] = packRGBA(r, g, b)
 	v.colors[index|levelShadow] = packRGBA(r>>1, g>>1, b>>1)
-	v.colors[index|levelHighlight] = packRGBA(min(r+128, 255), min(g+128, 255), min(b+128, 255))
+	v.colors[index|levelHighlight] = packRGBA(r>>1+128, g>>1+128, b>>1+128)
 }
 
 // updateColors recomputes the output colors of all CRAM entries.
@@ -85,14 +85,13 @@ func (v *VDP) lineMatchesFrame() bool {
 // Line buffer pixel format: a CRAM index (palette in bits 5:4, color in bits
 // 3:0) and flags. Color 0 is transparent in every palette.
 const (
-	pixelColorMask   = 0x0F
-	pixelPaletteMask = 0x30
-	pixelIndexMask   = 0x3F
-	pixelPriority    = 0x40 // Priority bit of the cell or sprite
+	pixelColorMask = 0x0F
+	pixelIndexMask = 0x3F
+	pixelPriority  = 0x40 // Priority bit of the cell or sprite
 )
 
-// Low-priority sprite pixels of palette 3 with color 14 or 15 are operators in
-// shadow/highlight mode.
+// CRAM indexes of the sprite pixels that are operators in shadow/highlight
+// mode: palette 3 colors 14 and 15.
 const (
 	spriteHighlight = 0x3E
 	spriteShadow    = 0x3F
@@ -122,14 +121,15 @@ const (
 // Plane B, then low-priority sprite, Plane A/Window and Plane B, then the
 // backdrop. Transparent pixels are skipped.
 //
-// In shadow/highlight mode every pixel starts in shadow and high-priority
-// layers are normal. Low-priority palette 3 sprite pixels are normal, except
-// colors 14 (highlight) and 15 (shadow), which are not displayed and set the
-// level of the pixel below them.
+// In shadow/highlight mode a pixel is in shadow where the cells of both planes
+// are low priority, transparent or not, and a high-priority sprite pixel is
+// always normal. Sprite pixels of palette 3 colors 14 and 15 are operators:
+// they are not displayed and change the level of the pixel below them. Shadow
+// puts it in shadow, highlight raises shadow to normal and normal to highlight.
 func (v *VDP) compositeLine(width int) {
 	sh := v.shadowHighlightMode()
 	backdrop := v.regs[7] & pixelIndexMask
-	base := uint8(levelNormal)
+	base := uint8(levelNormal) // Level where both planes are low priority
 	if sh {
 		base = levelShadow
 	}
@@ -141,30 +141,33 @@ func (v *VDP) compositeLine(width int) {
 		aOpaque := a&pixelColorMask != 0
 		bOpaque := b&pixelColorMask != 0
 		index, level := backdrop, base
+		if (a|b)&pixelPriority != 0 {
+			level = levelNormal
+		}
 
-		// The highest plane pixel and its level
+		// The highest plane pixel
 		if aOpaque && (a&pixelPriority != 0 || !bOpaque || b&pixelPriority == 0) {
 			index = a
 		} else if bOpaque {
 			index = b
 		}
-		if index&pixelPriority != 0 {
-			level = levelNormal
-		}
 
 		// A sprite pixel is 0 when transparent. It is below a high-priority
 		// plane pixel unless it is high priority itself.
 		if spr := sprites[x]; spr != 0 && (spr|^index)&pixelPriority != 0 {
+			op := spr & pixelIndexMask
 			switch {
-			case sh && spr == spriteHighlight:
-				level = levelHighlight
-			case sh && spr == spriteShadow:
-				// The plane pixel stays, already in shadow.
-			default:
+			case !sh || op < spriteHighlight:
 				index = spr
-				if spr&pixelPriority != 0 || spr&pixelPaletteMask == pixelPaletteMask {
+				if spr&pixelPriority != 0 {
 					level = levelNormal
 				}
+			case op == spriteShadow:
+				level = levelShadow
+			case level == levelShadow:
+				level = levelNormal
+			default:
+				level = levelHighlight
 			}
 		}
 		out[x] = index&pixelIndexMask | level
