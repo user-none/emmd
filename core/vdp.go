@@ -3,8 +3,6 @@
 
 package core
 
-import "image"
-
 const (
 	ScreenWidth     = 320
 	MaxScreenHeight = 480
@@ -12,6 +10,9 @@ const (
 	// Plane line buffer size: a cell drawn at the last pixel of the line
 	// writes up to 7 pixels past it.
 	lineBufSize = ScreenWidth + 8
+
+	// Bytes per framebuffer row, 4 per pixel
+	framebufferStride = ScreenWidth * 4
 )
 
 // Scanline timing in system cycles (vdp_reference.md sections 1 and 16).
@@ -91,7 +92,7 @@ type VDP struct {
 	bus BusReader
 
 	// Framebuffer
-	framebuffer *image.RGBA
+	framebuffer []byte // RGBA rows of framebufferStride bytes
 
 	// Output colors by composited pixel (CRAM index and level), derived from
 	// CRAM. The size covers every pixel value.
@@ -119,7 +120,7 @@ func NewVDP(isPAL bool) *VDP {
 	v := &VDP{
 		isPAL:       isPAL,
 		frameHeight: 224,
-		framebuffer: image.NewRGBA(image.Rect(0, 0, ScreenWidth, MaxScreenHeight)),
+		framebuffer: make([]byte, framebufferStride*MaxScreenHeight),
 	}
 	v.updateColors()
 	return v
@@ -704,10 +705,10 @@ func (v *VDP) StartScanline(line int) (vInt, hInt bool) {
 
 // GetFramebuffer returns the raw RGBA pixel data.
 func (v *VDP) GetFramebuffer() []byte {
-	return v.framebuffer.Pix
+	return v.framebuffer
 }
 
 // GetStride returns the stride (bytes per row) of the framebuffer.
 func (v *VDP) GetStride() int {
-	return v.framebuffer.Stride
+	return framebufferStride
 }

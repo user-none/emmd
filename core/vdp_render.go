@@ -38,10 +38,16 @@ func packRGBA(r, g, b uint32) uint32 {
 	return r | g<<8 | b<<16 | 0xFF<<24
 }
 
+// framebufferPixels returns the bytes of the pixels [startX, endX) of a
+// framebuffer line.
+func (v *VDP) framebufferPixels(fbLine, startX, endX int) []byte {
+	offset := fbLine * framebufferStride
+	return v.framebuffer[offset+startX*4 : offset+endX*4]
+}
+
 // fillLine fills the pixels [startX, endX) of a framebuffer line.
 func (v *VDP) fillLine(fbLine, startX, endX int, color uint32) {
-	offset := fbLine * v.framebuffer.Stride
-	pix := v.framebuffer.Pix[offset+startX*4 : offset+endX*4]
+	pix := v.framebufferPixels(fbLine, startX, endX)
 	for ; len(pix) >= 4; pix = pix[4:] {
 		binary.LittleEndian.PutUint32(pix, color)
 	}
@@ -64,14 +70,11 @@ func (v *VDP) fillH32Backdrop(fbLine int) {
 // stretchScanline stretches srcWidth pixels to fill ScreenWidth in the framebuffer.
 // Works right-to-left so source pixels are not overwritten before being read.
 func (v *VDP) stretchScanline(line, srcWidth int) {
-	pix := v.framebuffer.Pix
-	stride := v.framebuffer.Stride
-	offset := line * stride
-
+	pix := v.framebufferPixels(line, 0, ScreenWidth)
 	for dx := ScreenWidth - 1; dx >= 0; dx-- {
 		sx := dx * srcWidth / ScreenWidth
-		sp := offset + sx*4
-		dp := offset + dx*4
+		sp := sx * 4
+		dp := dx * 4
 		pix[dp] = pix[sp]
 		pix[dp+1] = pix[sp+1]
 		pix[dp+2] = pix[sp+2]
@@ -177,8 +180,7 @@ func (v *VDP) compositeLine(width int) {
 // writeLineColors writes lineBufOut in [startX, endX) to the framebuffer with
 // the current output colors.
 func (v *VDP) writeLineColors(fbLine, startX, endX int) {
-	offset := fbLine * v.framebuffer.Stride
-	pix := v.framebuffer.Pix[offset+startX*4 : offset+endX*4]
+	pix := v.framebufferPixels(fbLine, startX, endX)
 	for _, pixel := range v.lineBufOut[startX:endX] {
 		binary.LittleEndian.PutUint32(pix, v.colors[pixel])
 		pix = pix[4:]

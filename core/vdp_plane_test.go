@@ -423,7 +423,7 @@ func setSolidTile(vdp *VDP, tile int, color uint8) {
 // tests use a palette where color n has red level n, so it identifies the
 // color shown.
 func redLevel(vdp *VDP, x, line int) uint8 {
-	return vdp.framebuffer.Pix[line*vdp.framebuffer.Stride+x*4]
+	return vdp.framebuffer[line*framebufferStride+x*4]
 }
 
 func setRedPalette(vdp *VDP) {

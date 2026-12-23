@@ -95,7 +95,7 @@ func TestVDP_FillBackdrop(t *testing.T) {
 
 	vdp.fillBackdrop(0)
 
-	pix := vdp.framebuffer.Pix
+	pix := vdp.framebuffer
 	// Check first pixel
 	if pix[0] != 255 || pix[1] != 0 || pix[2] != 0 || pix[3] != 0xFF {
 		t.Errorf("expected red pixel at (0,0), got (%d,%d,%d,%d)", pix[0], pix[1], pix[2], pix[3])
@@ -120,7 +120,7 @@ func TestVDP_RenderScanline_DisplayDisabled(t *testing.T) {
 
 	vdp.RenderScanline(0)
 
-	pix := vdp.framebuffer.Pix
+	pix := vdp.framebuffer
 	if pix[0] != 0 || pix[1] != 255 || pix[2] != 0 || pix[3] != 0xFF {
 		t.Errorf("expected green backdrop, got (%d,%d,%d,%d)", pix[0], pix[1], pix[2], pix[3])
 	}
@@ -204,7 +204,7 @@ func TestVDP_RenderScanline_FullPipeline(t *testing.T) {
 	// --- Render scanline 0 ---
 	vdp.RenderScanline(0)
 
-	pix := vdp.framebuffer.Pix
+	pix := vdp.framebuffer
 
 	// Pixels 0-7 should be white (tile 1, color 1)
 	for x := 0; x < 8; x++ {
@@ -340,7 +340,7 @@ func TestVDP_RenderScanline_WindowRendering(t *testing.T) {
 
 	vdp.RenderScanline(0)
 
-	pix := vdp.framebuffer.Pix
+	pix := vdp.framebuffer
 
 	// Pixels 0-7 should be white (window tile 1)
 	for x := 0; x < 8; x++ {
@@ -411,7 +411,7 @@ func TestVDP_RenderScanline_ShadowHighlight(t *testing.T) {
 
 	vdp.RenderScanline(0)
 
-	pix := vdp.framebuffer.Pix
+	pix := vdp.framebuffer
 
 	// Pixels 0-7: high-priority plane A -> normal brightness white (255,255,255)
 	for x := 0; x < 8; x++ {

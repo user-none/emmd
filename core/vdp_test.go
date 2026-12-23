@@ -1527,8 +1527,8 @@ func TestVDP_InterlaceMode2_RenderScanline(t *testing.T) {
 	vdp.regs[7] = 0x01
 	setCRAM(vdp, 1, 0x000E)
 
-	pix := vdp.framebuffer.Pix
-	stride := vdp.framebuffer.Stride
+	pix := vdp.framebuffer
+	stride := framebufferStride
 
 	// Even field: scanline 0 -> fb row 0 or 1 depending on oddField
 	vdp.StartScanline(0) // toggles oddField
@@ -1691,7 +1691,7 @@ func TestVDP_NormalMode_Unchanged(t *testing.T) {
 
 	vdp.RenderScanline(0)
 
-	pix := vdp.framebuffer.Pix
+	pix := vdp.framebuffer
 	// In normal mode, scanline 0 writes to fb row 0
 	if pix[0] != 255 || pix[1] != 0 || pix[2] != 0 {
 		t.Errorf("expected red at fb row 0, got (%d,%d,%d)", pix[0], pix[1], pix[2])
