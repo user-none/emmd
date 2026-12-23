@@ -36,7 +36,7 @@ type BusReader interface {
 
 // cramChange records a CRAM write that occurred during active display.
 type cramChange struct {
-	pixelX int   // pixel position (0-319)
+	pixelX int   // pixel position, the width after the display end
 	addr   uint8 // CRAM byte address (always even, 0-126)
 	hi     uint8 // high byte
 	lo     uint8 // low byte
@@ -44,7 +44,7 @@ type cramChange struct {
 
 // vsramChange records a VSRAM write that occurred during active display.
 type vsramChange struct {
-	pixelX int   // pixel position when write occurred
+	pixelX int   // pixel position, the width after the display end
 	addr   int   // VSRAM byte address (even, 0-78)
 	hi     uint8 // high byte (bits 9:8)
 	lo     uint8 // low byte (bits 7:0)
@@ -257,31 +257,35 @@ func (v *VDP) BeginScanline(startCycle uint64, totalCycles int) {
 	v.scanlineTotalCycles = totalCycles
 }
 
-// cycleToPixel maps a time in system cycles to a pixel position within the current
-// scanline.
+// linePosition returns the position in the line, in system cycles, of a read
+// at time cycle. A CPU can finish its instruction past the end of the line,
+// and its reads there are at the start of the next line.
+func (v *VDP) linePosition(cycle uint64) int {
+	if v.scanlineTotalCycles == 0 || cycle < v.scanlineStartCycle {
+		return 0
+	}
+	return int((cycle - v.scanlineStartCycle) % uint64(v.scanlineTotalCycles))
+}
+
+// cycleToPixel returns the pixel of the current line displayed at time cycle.
+// From the display end on it is the width, so a write there changes no pixel
+// of the line.
 func (v *VDP) cycleToPixel(cycle uint64) int {
 	if cycle <= v.scanlineStartCycle {
 		return 0
 	}
-	relative := int(cycle - v.scanlineStartCycle)
-	// Active display is ~73% of scanline cycles
-	activeEnd := (v.scanlineTotalCycles * 73) / 100
 	width := v.activeWidth()
-	if relative >= activeEnd {
-		return width - 1
+	relative := cycle - v.scanlineStartCycle
+	if relative >= displayEndSystemCycles {
+		return width
 	}
-	return (relative * width) / activeEnd
+	return int(relative) * width / displayEndSystemCycles
 }
 
-// isHBlankAtCycle returns true if the given time in system cycles falls in the HBlank
-// portion of the current scanline (the last ~27% of the scanline).
+// isHBlankAtCycle reports whether time cycle is in H-blank, from the display
+// end to the line end.
 func (v *VDP) isHBlankAtCycle(cycle uint64) bool {
-	if v.scanlineTotalCycles == 0 || cycle < v.scanlineStartCycle {
-		return false
-	}
-	relative := int(cycle - v.scanlineStartCycle)
-	activeBoundary := (v.scanlineTotalCycles * 73) / 100
-	return relative >= activeBoundary
+	return v.linePosition(cycle) >= displayEndSystemCycles
 }
 
 func (v *VDP) hvCounterLatchEnabled() bool {
@@ -608,36 +612,26 @@ func (v *VDP) ReadHVCounterAtCycle(cycle uint64) uint16 {
 	return v.formatHVCounter(h)
 }
 
-// hCounterRanges returns the active-end and HBlank-start H counter values
-// for the current display mode.
+// hCounterFromCycle returns the H counter at time cycle. It counts once per 2
+// pixels from the line start and skips part of its range in H-blank:
 //
-//	H32: active $00-$93, HBlank $E9-$FF
-//	H40: active $00-$B6, HBlank $E4-$FF
-func (v *VDP) hCounterRanges() (activeEnd, hblankStart int) {
-	if v.h40Mode() {
-		return 0xB6, 0xE4
-	}
-	return 0x93, 0xE9
-}
-
-// hCounterFromCycle computes the H counter value from the time in system cycles within
-// the current scanline.
+//	H32: $00-$93, $E9-$FF, 20 system cycles per count
+//	H40: $00-$B6, $E4-$FF, 16 system cycles per count
+//
+// The line length comes from the frame rate and is a few system cycles short
+// of the hardware's 3420, and the H40 counts here are all the same length. The
+// counter follows the line: the line end cuts off the last counts in H32, and
+// $FF is held up to the line end in H40.
 func (v *VDP) hCounterFromCycle(cycle uint64) uint8 {
-	if v.scanlineTotalCycles == 0 || cycle < v.scanlineStartCycle {
-		return 0
+	cyclesPerCount, jumpFrom, jumpTo := 20, 0x93, 0xE9
+	if v.h40Mode() {
+		cyclesPerCount, jumpFrom, jumpTo = 16, 0xB6, 0xE4
 	}
-	relative := int(cycle - v.scanlineStartCycle)
-	activeBoundary := (v.scanlineTotalCycles * 73) / 100
-	activeEnd, hblankStart := v.hCounterRanges()
-	if relative < activeBoundary {
-		return uint8((relative * activeEnd) / activeBoundary)
+	count := v.linePosition(cycle) / cyclesPerCount
+	if count > jumpFrom {
+		count += jumpTo - (jumpFrom + 1)
 	}
-	hblankCycles := relative - activeBoundary
-	hblankTotal := v.scanlineTotalCycles - activeBoundary
-	if hblankTotal > 0 {
-		return uint8(hblankStart) + uint8((hblankCycles*(0xFF-hblankStart))/hblankTotal)
-	}
-	return uint8(hblankStart)
+	return uint8(min(count, 0xFF))
 }
 
 // LatchHVCounter captures the HV counter at time cycle (system cycles) if latch

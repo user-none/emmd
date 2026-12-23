@@ -632,6 +632,61 @@ func TestVDP_CRAMWriteDuringLine(t *testing.T) {
 	}
 }
 
+// TestVDP_WriteAfterDisplayEnd checks that CRAM and VSRAM writes from the
+// display end on change no pixel of the line and show on the next one.
+func TestVDP_WriteAfterDisplayEnd(t *testing.T) {
+	for _, tt := range []struct {
+		name  string
+		cycle uint64
+		last  uint8 // Red level of the last pixel of line 0
+	}{
+		{"last pixel", displayEndSystemCycles - 1, 2},
+		{"display end", displayEndSystemCycles, 1},
+	} {
+		t.Run("CRAM "+tt.name, func(t *testing.T) {
+			vdp := makeTestVDP()
+			vdp.regs[1] = 0x44
+			vdp.regs[5] = 0x58 // SAT at $B000, empty
+			vdp.regs[12] = 0x81
+			vdp.address = 0
+			vdp.writeCRAM(0x0002, 0)
+			vdp.BeginScanline(0, 3416)
+			vdp.writeCRAM(0x0004, tt.cycle)
+			vdp.RenderScanline(0)
+			vdp.BeginScanline(3416, 3416)
+			vdp.RenderScanline(1)
+			if got := redLevel(vdp, 318, 0); got != red(1) {
+				t.Errorf("line 0 x=318: red %d, want %d", got, red(1))
+			}
+			if got := redLevel(vdp, 319, 0); got != red(tt.last) {
+				t.Errorf("line 0 x=319: red %d, want %d", got, red(tt.last))
+			}
+			if got := redLevel(vdp, 0, 1); got != red(2) {
+				t.Errorf("line 1 x=0: red %d, want %d", got, red(2))
+			}
+		})
+	}
+
+	t.Run("VSRAM", func(t *testing.T) {
+		vdp := makeTestVDP()
+		vdp.regs[1] = 0x44
+		vdp.regs[11] = 0x04 // V scroll per 2 cells
+		vdp.regs[12] = 0x81
+		vdp.regs[15] = 2
+		vdp.BeginScanline(0, 3416)
+		vdp.WriteControl(0, 0x404C) // VSRAM entry 38: column 19, plane A
+		vdp.WriteControl(0, 0x0010)
+		vdp.WriteData(displayEndSystemCycles, 5)
+		if got := vdp.vScrollValue(304, false); got != 0 {
+			t.Errorf("same line: V scroll %d, want 0", got)
+		}
+		vdp.BeginScanline(3416, 3416)
+		if got := vdp.vScrollValue(304, false); got != 5 {
+			t.Errorf("next line: V scroll %d, want 5", got)
+		}
+	})
+}
+
 // TestVDP_OutputColorsMatchCRAM checks that the output colors follow CRAM
 // writes from the data port and from DMA, also when a line is rendered after
 // them, and that they start valid.

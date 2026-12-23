@@ -1017,9 +1017,11 @@ the low byte of the 16-bit result.
 
 The H counter is internally 9 bits; the upper 8 bits are externally readable.
 
+The readable value counts once per 2 pixels from the first displayed pixel.
+
 **Ranges (external 8-bit values):**
 
-| Mode | Count before jump | Gap | HBlank |
+| Mode | Count before jump | Gap | Count after jump |
 |------|--------|-----|--------|
 | H32 | $00-$93 | $94-$E8 skipped | $E9-$FF |
 | H40 | $00-$B6 | $B7-$E3 skipped | $E4-$FF |
@@ -1027,9 +1029,9 @@ The H counter is internally 9 bits; the upper 8 bits are externally readable.
 Sega gives the counter range for the displayed area as $00-$7F (H32) and
 $00-$9F (H40), and $00-$DF (V28) or $00-$EF (V30) for the V counter (Genesis
 Software Manual; Sega Technical Overview page 36). Sega states the HV counter
-value is not valid during vertical blanking. The jump points and the HBlank
-column above are not in Sega's sources and need validation; the HBlank start
-conflicts with section 16 (see H-Blank there).
+value is not valid during vertical blanking. The values after the displayed
+area, including the jump points, are not in Sega's sources and need validation.
+The counter jumps inside H-blank, not at its start (section 16).
 
 ### V Counter
 
@@ -1121,15 +1123,15 @@ not displayed; V30 displays the full screen.
 
 ### H-Blank
 
-- **Start:** After active display (H counter ~$B2 in H40, ~$92 in H32)
-- **End:** Near start of next active display (H counter ~$05)
-- Duration: approximately 27% of each scanline
+- **Start:** The end of the display period, just after the H-int point. The H
+  counter passes from $7F to $80 (H32) or from $9F to $A0 (H40).
+- **End:** The start of the next line's display period (H counter $00)
+- **Duration:** 860 of the 3420 master clocks, about 25% of a line, with the
+  2560 clock display period above
 
-These values are not from Sega's sources and need validation. They conflict
-with the HBlank column of the H counter table in section 15 ($E4 in H40, $E9
-in H32). The Genesis Software Manual, the Sega Technical Overview, the
-Complement and the Japanese manuals define the HB status bit only as "during
-H blanking" and give no H counter values for its start or end.
+The figure on page 9 of the Genesis Software Manual shows the display period
+followed directly by horizontal retrace, with H-int just before it. The manual
+defines the HB status bit as "during H blanking".
 
 ---
 

@@ -1220,41 +1220,96 @@ func TestVDP_RenderScanlineNoOp(t *testing.T) {
 // testLineSystemCycles is a scanline width in system cycles (488 68K cycles).
 const testLineSystemCycles = 488 * systemCyclesPerM68KCycle
 
-// hCounterAt returns the H counter at offset system cycles into a line that starts
-// at 0.
-func hCounterAt(vdp *VDP, offset uint64) uint8 {
-	vdp.BeginScanline(0, testLineSystemCycles)
-	return uint8(vdp.ReadHVCounterAtCycle(offset))
+// TestVDP_HCounter checks the H counter across a line: one count per 2 pixels
+// from the line start, the jump in the blanking, and the line end, which cuts
+// the last counts short in H32 and holds $FF in H40. A read past the line end
+// is in the next line.
+func TestVDP_HCounter(t *testing.T) {
+	const ntsc, pal = 3416, 3399
+	tests := []struct {
+		name  string
+		reg12 uint8
+		width int
+		pos   uint64
+		want  uint8
+	}{
+		{"H32 line start", 0x00, ntsc, 0, 0x00},
+		{"H32 first count end", 0x00, ntsc, 19, 0x00},
+		{"H32 second count", 0x00, ntsc, 20, 0x01},
+		{"H32 last displayed", 0x00, ntsc, 2559, 0x7F},
+		{"H32 display end", 0x00, ntsc, 2560, 0x80},
+		{"H32 before the jump", 0x00, ntsc, 0x94*20 - 1, 0x93},
+		{"H32 after the jump", 0x00, ntsc, 0x94 * 20, 0xE9},
+		{"H32 NTSC line end", 0x00, ntsc, ntsc - 1, 0xFF},
+		{"H32 PAL line end", 0x00, pal, pal - 1, 0xFE},
+		{"H32 next line", 0x00, ntsc, ntsc + 40, 0x02},
+		{"H40 line start", 0x81, ntsc, 0, 0x00},
+		{"H40 second count", 0x81, ntsc, 16, 0x01},
+		{"H40 last displayed", 0x81, ntsc, 2559, 0x9F},
+		{"H40 display end", 0x81, ntsc, 2560, 0xA0},
+		{"H40 before the jump", 0x81, ntsc, 0xB7*16 - 1, 0xB6},
+		{"H40 after the jump", 0x81, ntsc, 0xB7 * 16, 0xE4},
+		{"H40 last count", 0x81, ntsc, 3360, 0xFF},
+		{"H40 NTSC line end", 0x81, ntsc, ntsc - 1, 0xFF},
+		{"H40 PAL line end", 0x81, pal, pal - 1, 0xFF},
+		{"H40 next line", 0x81, pal, pal + 32, 0x02},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			vdp := makeTestVDP()
+			vdp.regs[12] = tt.reg12
+			vdp.BeginScanline(1000, tt.width)
+			if h := uint8(vdp.ReadHVCounterAtCycle(1000 + tt.pos)); h != tt.want {
+				t.Errorf("H counter at %d = $%02X, want $%02X", tt.pos, h, tt.want)
+			}
+		})
+	}
 }
 
-func TestVDP_HCounter_H32(t *testing.T) {
+// TestVDP_HBlankFlag checks that HB is set from the display end to the line
+// end.
+func TestVDP_HBlankFlag(t *testing.T) {
+	const width = 3416
 	vdp := makeTestVDP()
-	vdp.regs[12] = 0x00 // H32 mode: active $00-$93, HBlank $E9-$FF
-
-	if h := hCounterAt(vdp, 0); h != 0 {
-		t.Errorf("expected H counter 0 at line start, got 0x%02X", h)
+	if vdp.ReadControl(3000)&(1<<2) != 0 {
+		t.Error("HB set before the first line")
 	}
-	// About half of the active region (73% of the line)
-	if h := hCounterAt(vdp, 178*systemCyclesPerM68KCycle); h < 0x40 || h > 0x55 {
-		t.Errorf("expected H counter in mid-range (0x40-0x55) at midpoint, got 0x%02X", h)
-	}
-	if h := hCounterAt(vdp, 450*systemCyclesPerM68KCycle); h < 0xE9 {
-		t.Errorf("expected H counter >= 0xE9 in HBlank (H32), got 0x%02X", h)
+	vdp.BeginScanline(1000, width)
+	for _, tt := range []struct {
+		pos  uint64
+		want bool
+	}{
+		{0, false}, {2559, false}, {2560, true}, {width - 1, true}, {width, false},
+	} {
+		if got := vdp.ReadControl(1000+tt.pos)&(1<<2) != 0; got != tt.want {
+			t.Errorf("HB at %d = %v, want %v", tt.pos, got, tt.want)
+		}
 	}
 }
 
-func TestVDP_HCounter_H40(t *testing.T) {
+// TestVDP_CycleToPixel checks the pixel of a write during the line. From the
+// display end on it is the width, past the last pixel.
+func TestVDP_CycleToPixel(t *testing.T) {
+	tests := []struct {
+		reg12 uint8
+		pos   uint64
+		want  int
+	}{
+		{0x00, 0, 0}, {0x00, 9, 0}, {0x00, 10, 1}, {0x00, 2559, 255},
+		{0x00, 2560, 256}, {0x00, 3500, 256},
+		{0x81, 0, 0}, {0x81, 7, 0}, {0x81, 8, 1}, {0x81, 2559, 319},
+		{0x81, 2560, 320}, {0x81, 3500, 320},
+	}
 	vdp := makeTestVDP()
-	vdp.regs[12] = 0x81 // H40 mode: active $00-$B6, HBlank $E4-$FF
-
-	if h := hCounterAt(vdp, 0); h != 0 {
-		t.Errorf("expected H counter 0 at line start, got 0x%02X", h)
+	vdp.BeginScanline(1000, 3416)
+	for _, tt := range tests {
+		vdp.regs[12] = tt.reg12
+		if got := vdp.cycleToPixel(1000 + tt.pos); got != tt.want {
+			t.Errorf("reg 12 $%02X position %d: pixel %d, want %d", tt.reg12, tt.pos, got, tt.want)
+		}
 	}
-	if h := hCounterAt(vdp, 178*systemCyclesPerM68KCycle); h < 0x50 || h > 0x65 {
-		t.Errorf("expected H counter in mid-range (0x50-0x65) at midpoint, got 0x%02X", h)
-	}
-	if h := hCounterAt(vdp, 450*systemCyclesPerM68KCycle); h < 0xE4 {
-		t.Errorf("expected H counter >= 0xE4 in HBlank (H40), got 0x%02X", h)
+	if got := vdp.cycleToPixel(900); got != 0 {
+		t.Errorf("before the line: pixel %d, want 0", got)
 	}
 }
 
@@ -1336,25 +1391,6 @@ func TestVDP_HVCounterLatch_ReleaseOnRegWrite(t *testing.T) {
 	// Should now return live value
 	if readHV := vdp.ReadHVCounterAtCycle(400 * systemCyclesPerM68KCycle); readHV == latchedHV {
 		t.Error("after latch release, should return live HV value")
-	}
-}
-
-func TestVDP_HBlankFlag(t *testing.T) {
-	vdp := makeTestVDP()
-
-	// Before any scanline HBlank is clear
-	if status := vdp.ReadControl(0); status&(1<<2) != 0 {
-		t.Error("HBlank should be clear initially")
-	}
-
-	// HBlank follows the access time: clear in the active part of the
-	// line, set in its last ~27%.
-	vdp.BeginScanline(1000, testLineSystemCycles)
-	if status := vdp.ReadControl(1000 + 100); status&(1<<2) != 0 {
-		t.Error("HBlank should be clear early in the line")
-	}
-	if status := vdp.ReadControl(1000 + testLineSystemCycles - 10); status&(1<<2) == 0 {
-		t.Error("HBlank should be set late in the line")
 	}
 }
 
@@ -1924,62 +1960,6 @@ func TestVDP_ReadHVCounterAtCycle_StartOfScanline(t *testing.T) {
 	}
 }
 
-func TestVDP_ReadHVCounterAtCycle_MidActive_H32(t *testing.T) {
-	vdp := makeTestVDP()
-	vdp.regs[12] = 0x00 // H32
-	vdp.StartScanline(42)
-	vdp.BeginScanline(1000, 488)
-
-	// ~50% through active region: 0.5 * (488*73/100) ~= 178
-	hv := vdp.ReadHVCounterAtCycle(1178)
-	h := hv & 0xFF
-	// Should be roughly midpoint of 0x00-0x93 ~= 0x4A
-	if h < 0x40 || h > 0x55 {
-		t.Errorf("expected H~=0x4A at mid-active (H32), got 0x%02X", h)
-	}
-}
-
-func TestVDP_ReadHVCounterAtCycle_MidActive_H40(t *testing.T) {
-	vdp := makeTestVDP()
-	vdp.regs[12] = 0x81 // H40
-	vdp.StartScanline(42)
-	vdp.BeginScanline(1000, 488)
-
-	hv := vdp.ReadHVCounterAtCycle(1178)
-	h := hv & 0xFF
-	// Should be roughly midpoint of 0x00-0xB6 ~= 0x5B
-	if h < 0x50 || h > 0x65 {
-		t.Errorf("expected H~=0x5B at mid-active (H40), got 0x%02X", h)
-	}
-}
-
-func TestVDP_ReadHVCounterAtCycle_HBlank_H32(t *testing.T) {
-	vdp := makeTestVDP()
-	vdp.regs[12] = 0x00 // H32
-	vdp.StartScanline(42)
-	vdp.BeginScanline(1000, 488)
-
-	// Past active display (73% of 488 ~= 356): cycle 1400 = 400 into scanline
-	hv := vdp.ReadHVCounterAtCycle(1400)
-	h := hv & 0xFF
-	if h < 0xE9 {
-		t.Errorf("expected H>=0xE9 in HBlank (H32), got 0x%02X", h)
-	}
-}
-
-func TestVDP_ReadHVCounterAtCycle_HBlank_H40(t *testing.T) {
-	vdp := makeTestVDP()
-	vdp.regs[12] = 0x81 // H40
-	vdp.StartScanline(42)
-	vdp.BeginScanline(1000, 488)
-
-	hv := vdp.ReadHVCounterAtCycle(1400)
-	h := hv & 0xFF
-	if h < 0xE4 {
-		t.Errorf("expected H>=0xE4 in HBlank (H40), got 0x%02X", h)
-	}
-}
-
 func TestVDP_ReadHVCounterAtCycle_Latched(t *testing.T) {
 	vdp := makeTestVDP()
 	// Enable HV counter latch
@@ -2100,31 +2080,9 @@ func TestVDP_H40Mode(t *testing.T) {
 	}
 }
 
-func TestVDP_HBlankAtCycle_DuringActive(t *testing.T) {
-	vdp := makeTestVDP()
-	vdp.BeginScanline(1000, 488)
-
-	// Cycle 1100 is 100 cycles into a 488-cycle scanline.
-	// Active boundary is (488*73)/100 = 356 cycles. 100 < 356, so active.
-	if vdp.isHBlankAtCycle(1100) {
-		t.Error("expected active display (not HBlank) at cycle 1100")
-	}
-}
-
-func TestVDP_HBlankAtCycle_DuringHBlank(t *testing.T) {
-	vdp := makeTestVDP()
-	vdp.BeginScanline(1000, 488)
-
-	// Cycle 1400 is 400 cycles into a 488-cycle scanline.
-	// Active boundary is 356. 400 >= 356, so HBlank.
-	if !vdp.isHBlankAtCycle(1400) {
-		t.Error("expected HBlank at cycle 1400")
-	}
-}
-
 func TestVDP_ReadControl_HBlankCycleAware(t *testing.T) {
 	vdp := makeTestVDP()
-	vdp.BeginScanline(1000, 488)
+	vdp.BeginScanline(1000, testLineSystemCycles)
 
 	// Mid-scanline (active): bit 2 should be clear
 	status := vdp.ReadControl(1100)
@@ -2134,7 +2092,7 @@ func TestVDP_ReadControl_HBlankCycleAware(t *testing.T) {
 
 	// Late scanline (HBlank): bit 2 should be set
 	// ReadControl clears writePending/vIntPending, but not hBlank-related state
-	status = vdp.ReadControl(1400)
+	status = vdp.ReadControl(1000 + displayEndSystemCycles)
 	if status&(1<<2) == 0 {
 		t.Error("HBlank bit should be set during HBlank portion of scanline")
 	}
@@ -2780,7 +2738,7 @@ func TestVDP_DMA68KToCRAM_PerWordPixelOffset(t *testing.T) {
 
 	// H40 mode, active display
 	vdp.regs[12] = 0x81
-	vdp.BeginScanline(0, 488)
+	vdp.BeginScanline(0, testLineSystemCycles)
 
 	// Enable DMA + display
 	vdp.WriteControl(0, 0x8154)
@@ -2801,10 +2759,9 @@ func TestVDP_DMA68KToCRAM_PerWordPixelOffset(t *testing.T) {
 		t.Fatalf("expected 7 cramChanges, got %d", len(vdp.cramChanges))
 	}
 
-	// H40 active: 18 bytes/line = 9 words/line, cyclesPerWord = 488/9 = 54
-	// activeEnd = (488*73)/100 = 356, width = 320
-	// pixel = (relative * 320) / 356
-	wantPixels := []int{0, 48, 97, 145, 194, 242, 291}
+	// H40 active: 18 bytes/line = 9 words/line, cyclesPerWord = 3416/9 = 379,
+	// 8 system cycles per pixel
+	wantPixels := []int{0, 47, 94, 142, 189, 236, 284}
 	for i, want := range wantPixels {
 		got := vdp.cramChanges[i].pixelX
 		if got != want {
@@ -2835,7 +2792,7 @@ func TestVDP_DMA68KToVSRAM_PerWordPixelOffset(t *testing.T) {
 
 	// H40 mode, active display
 	vdp.regs[12] = 0x81
-	vdp.BeginScanline(0, 488)
+	vdp.BeginScanline(0, testLineSystemCycles)
 
 	// Enable DMA + display
 	vdp.WriteControl(0, 0x8154)
@@ -2856,8 +2813,8 @@ func TestVDP_DMA68KToVSRAM_PerWordPixelOffset(t *testing.T) {
 		t.Fatalf("expected 4 vsramChanges, got %d", len(vdp.vsramChanges))
 	}
 
-	// Same timing as CRAM: cyclesPerWord = 54
-	wantPixels := []int{0, 48, 97, 145}
+	// Same timing as CRAM: cyclesPerWord = 379
+	wantPixels := []int{0, 47, 94, 142}
 	for i, want := range wantPixels {
 		got := vdp.vsramChanges[i].pixelX
 		if got != want {
