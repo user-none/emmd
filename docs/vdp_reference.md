@@ -347,8 +347,14 @@ The 68K sees the request while IE0 = 1, so clearing and setting IE0 inside
 the same V-blank, before the 68K takes the interrupt, still raises it. The
 "line 0" rule is one of two that fit Fatal Rewind and The Killing Game Show;
 "cleared when IE0 is written 0" fits them as well. A hardware test is needed
-to tell them apart. The H-int request works the same way: set at the H-int
-point only when IE1 = 1, cleared by its acknowledge.
+to tell them apart.
+
+**H-int enable and pending interaction:** The H-int request is set at the H-int
+point whatever IE1 is, and stays until its acknowledge. IE1 only masks it toward
+the 68K. Addendum #3, Solution A shows this for line 224: IE1 is cleared before
+the end of line 223 and set again later "in order to make HINT valid", and the
+line 224 H-int is then processed. That the other lines behave the same is
+inferred.
 
 ### Register $02 - Plane A Nametable Base Address
 
@@ -408,9 +414,15 @@ The backdrop fills any pixel not covered by a non-transparent plane or sprite.
 |------|----------|
 | 7:0 | H-interrupt interval (0-255 scanlines) |
 
-Loaded at line 0 and each time H-int fires. Decremented each active scanline.
-When it underflows below 0, H-int fires (if enabled) and counter reloads.
-Value 0 = fire every line; value 1 = every 2 lines.
+The counter is loaded at line 0. It steps at the H-int point, the end of the
+display period, on each displayed line and on the first V-blank line. When it
+underflows below 0, an H-int is requested and the counter reloads from this
+register. On the later V-blank lines it is only reloaded. Value 0 = every line;
+value 1 = every 2 lines.
+
+The step point is not in Sega's sources; it is derived from Coach K College
+Basketball, whose H-int handler writes $FF during line 223 and must not get an
+H-int on line 224. The reload at the end of line 223 has to use the new value.
 
 ### Register $0B - Mode Set 3
 
@@ -1045,8 +1057,15 @@ The V counter is internally 9 bits with 8 bits externally readable.
 | PAL V28 | $00-$FF, $00-$02 | $02 | $CA | 313 |
 | PAL V30 | $00-$FF, $00-$0A | $0A | $D2 | 313 |
 
-The point within a line at which the V counter advances is not given in any of
-Sega's sources.
+The V counter advances at the end of the display period, where the H-int occurs
+(section 16). A read earlier in a line returns the previous line's value. This
+is not stated in Sega's sources; it is derived from games and from Addendum #3,
+which labels the H-int of line 224 with V counter $E0:
+
+- Lemmings 2 reads the counter 779-933 master clocks after H counter $00 in its
+  H-int handler and needs the previous line's value.
+- Krusty's Super Fun House, Bubble and Squeak and Sub-Terrania poll for $E0
+  and need to see it before the V-int of line 224 (section 16).
 
 ### HV Counter Read Format ($C00008)
 
@@ -1111,15 +1130,18 @@ not displayed; V30 displays the full screen.
   line but not the line on which the interrupt occurred.
 - With register $0A = 0, an H-int occurs on line 224 (V counter $E0) and V-int
   follows it by 14.7 us (a line is 63.7 us) (Genesis Software Manual Addendum
-  #3; Genesis Software Development Manual Complement). The V-int is therefore raised near
-  the end of line 224, not at its start: the V counter reads $E0 and VB reads
-  1 for most of the line before it. Krusty's Super Fun House and Bubble and
-  Squeak poll `cmpi.b #$E0,$C00008` with a V-int handler that runs longer than
-  a line, and Sub-Terrania (USA) does the same; raising the V-int at the start
-  of line 224 makes them miss $E0 and wait forever. If the line 224 H-int is still
-  being accepted when V-int is due, V-int is cancelled and an H-int occurs on
-  line 225 instead (Addendum #3). An H-int that is not acknowledged stays
-  pending and is processed later.
+  #3; Genesis Software Development Manual Complement). The V-int is therefore
+  raised near the end of line 224, not at its start: VB reads 1 from the start
+  of the line, and the V counter reads $E0 from the H-int point, 14.7 us before
+  the V-int. Krusty's Super Fun House and Bubble and Squeak poll
+  `cmpi.b #$E0,$C00008` with a V-int handler that runs longer than a line, and
+  Sub-Terrania (USA) does the same; raising the V-int at the start of line 224
+  makes them miss $E0 and wait forever. If the line 224 H-int is still being
+  accepted when V-int is due, V-int is cancelled and an H-int occurs on line
+  225 instead (Addendum #3). An H-int that is not acknowledged stays pending
+  and is processed later. The cancel happens when the 68K acknowledges the line
+  224 H-int after the V-int has been raised: the VDP takes the acknowledge as
+  the one for the V-int.
 
 ### H-Blank
 

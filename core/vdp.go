@@ -76,13 +76,14 @@ type VDP struct {
 	dmaStallSystemCycles int    // System cycles the 68K is stalled by a 68K->VDP DMA (0 = none)
 
 	// Counters
-	vCounter     uint16
+	vCounter     uint16 // V counter from the display end of the current line on
+	vCounterPrev uint16 // V counter before it, from the previous line (not saved)
 	currentLine  int    // Linear scanline index within the frame (set by StartScanline)
 	hvLatched    bool   // HV counter latch active
 	hvLatchValue uint16 // Latched HV counter value
 
 	// Interrupt tracking
-	hIntCounter    int  // Reloaded from reg 10
+	hIntCounter    int  // Lines to the next H-int, reloaded from reg 10
 	dmaFillPending bool // Waiting for data port write to trigger fill
 
 	// Interlace
@@ -166,9 +167,24 @@ func (v *VDP) RaiseVInt() {
 	}
 }
 
-// RaiseHInt latches the H-int request. The 68K sees it while IE1 is set.
-func (v *VDP) RaiseHInt() {
-	v.hIntPending = true
+// StepHIntCounter runs the H-int counter at the display end of the current
+// line. The counter runs on the displayed lines and on the first V-blank
+// line; when it expires it reloads from register $0A and latches the H-int
+// request. The request is latched whatever IE1 is; the 68K sees it while IE1
+// is set.
+//
+// On hardware the acknowledge of the H-int on the first V-blank line can also
+// cancel the V-int that follows (vdp_reference.md section 16). That is not
+// emulated: each acknowledge clears only its own request.
+func (v *VDP) StepHIntCounter() {
+	if v.currentLine > v.frameHeight {
+		return
+	}
+	v.hIntCounter--
+	if v.hIntCounter < 0 {
+		v.hIntCounter = int(v.regs[10])
+		v.hIntPending = true
+	}
 }
 
 // IPL returns the interrupt level the VDP drives on the 68K: a latched
@@ -579,37 +595,44 @@ func (v *VDP) prefetch() {
 // readout, applying interlace mode bit rearrangement.
 //
 // Non-interlace:    V[7:0] | H[7:0]
-// Interlace normal: V[7:1]:V[8] | H[7:0]  (9-bit V = vCounter | oddField<<8)
-// Interlace double: V[7:1]:V[8] | H[7:0]  (9-bit V = vCounter*2 + oddField)
-func (v *VDP) formatHVCounter(h uint8) uint16 {
-	var vByte uint16
+// Interlace normal: V[7:1]:V[8] | H[7:0]  (9-bit V = vc | oddField<<8)
+// Interlace double: V[7:1]:V[8] | H[7:0]  (9-bit V = vc*2 + oddField)
+func (v *VDP) formatHVCounter(vc uint16, h uint8) uint16 {
+	vc &= 0xFF
 	switch v.interlaceMode() {
 	case 1:
-		v9 := v.vCounter & 0xFF
 		if v.oddField {
-			v9 |= 0x100
+			vc |= 0x100
 		}
-		vByte = (v9 & 0xFE) | ((v9 >> 8) & 1)
+		vc = (vc & 0xFE) | (vc >> 8)
 	case 3:
-		v9 := (v.vCounter & 0xFF) * 2
+		vc *= 2
 		if v.oddField {
-			v9 |= 1
+			vc |= 1
 		}
-		vByte = (v9 & 0xFE) | ((v9 >> 8) & 1)
-	default:
-		vByte = v.vCounter & 0xFF
+		vc = (vc & 0xFE) | (vc >> 8)
 	}
-	return vByte<<8 | uint16(h)
+	return vc<<8 | uint16(h)
 }
 
-// ReadHVCounterAtCycle returns the HV counter with H computed from the
-// given time in system cycles.
+// hvCounterAtCycle returns the live HV counter at time cycle. The V counter
+// advances at the display end, where the H-int occurs, so before it in a
+// line it still has the previous line's value (vdp_reference.md section 15).
+func (v *VDP) hvCounterAtCycle(cycle uint64) uint16 {
+	vc := v.vCounterPrev
+	if cycle >= v.scanlineStartCycle+displayEndSystemCycles {
+		vc = v.vCounter
+	}
+	return v.formatHVCounter(vc, v.hCounterFromCycle(cycle))
+}
+
+// ReadHVCounterAtCycle returns the HV counter at time cycle, or the latched
+// value while the counter is latched.
 func (v *VDP) ReadHVCounterAtCycle(cycle uint64) uint16 {
 	if v.hvLatched {
 		return v.hvLatchValue
 	}
-	h := v.hCounterFromCycle(cycle)
-	return v.formatHVCounter(h)
+	return v.hvCounterAtCycle(cycle)
 }
 
 // hCounterFromCycle returns the H counter at time cycle. It counts once per 2
@@ -638,7 +661,7 @@ func (v *VDP) hCounterFromCycle(cycle uint64) uint8 {
 // mode is enabled.
 func (v *VDP) LatchHVCounter(cycle uint64) {
 	if v.hvCounterLatchEnabled() {
-		v.hvLatchValue = v.formatHVCounter(v.hCounterFromCycle(cycle))
+		v.hvLatchValue = v.hvCounterAtCycle(cycle)
 		v.hvLatched = true
 	}
 }
@@ -675,10 +698,10 @@ func (v *VDP) vCounterValue(line int) uint16 {
 
 // StartScanline updates VDP state for the start of a scanline. vInt
 // reports that the V-int point is on this line (RaiseVInt checks IE0 when
-// it is reached); hInt reports that an H-int is due with IE1 set.
-func (v *VDP) StartScanline(line int) (vInt, hInt bool) {
+// it is reached).
+func (v *VDP) StartScanline(line int) (vInt bool) {
 	v.currentLine = line
-	v.vCounter = v.vCounterValue(line)
+	v.vCounterPrev, v.vCounter = v.vCounter, v.vCounterValue(line)
 
 	if line == 0 {
 		// The height is fixed for the frame with the rest of its size, so
@@ -701,26 +724,13 @@ func (v *VDP) StartScanline(line int) (vInt, hInt bool) {
 		vInt = true
 	}
 
-	// H-int counter: on real hardware the counter is loaded from register
-	// 10 at line 0 and at each VBlank line. It only decrements during
-	// active display (lines 0 to frameHeight-1). When it underflows
-	// below 0, H-int fires (if enabled) and the counter reloads.
-	// During VBlank the counter is reloaded each line but does not
-	// decrement and H-ints do not fire.
-	if line == 0 || line >= v.frameHeight {
+	// The H-int counter is held at register $0A in V-blank after the first
+	// line, and loaded for the new frame at line 0. StepHIntCounter runs it.
+	if line == 0 || line > v.frameHeight {
 		v.hIntCounter = int(v.regs[10])
 	}
-	if line < v.frameHeight {
-		v.hIntCounter--
-		if v.hIntCounter < 0 {
-			v.hIntCounter = int(v.regs[10])
-			if v.hIntEnabled() {
-				hInt = true
-			}
-		}
-	}
 
-	return vInt, hInt
+	return vInt
 }
 
 // GetFramebuffer returns the raw RGBA pixel data.

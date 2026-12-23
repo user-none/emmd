@@ -244,8 +244,7 @@ func TestZ80Memory_VDPDataRead(t *testing.T) {
 func TestZ80Memory_HVCounterRead(t *testing.T) {
 	mem := makeTestZ80Memory()
 
-	// ReadHVCounter returns formatHVCounter(hCounter).
-	// With fresh VDP: vCounter=0, hCounter=0, non-interlace.
+	// With fresh VDP: V counter 0, H counter 0, non-interlace.
 	// Format: V7:V0 | H8:H1 = 0x0000 for both zero.
 	hi := mem.Read(0x7F08)
 	lo := mem.Read(0x7F09)

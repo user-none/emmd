@@ -167,10 +167,10 @@ func (e *Emulator) RunFrame() {
 		lineStart := e.systemCycles
 		lineEnd := lineStart + lineWidth
 
-		// Line start. The interrupts StartScanline reports are raised
-		// later in the line: H-int at the end of the display area and
-		// V-int vIntDelay after that (vdp_reference.md section 16).
-		vInt, hInt := e.vdp.StartScanline(i)
+		// Line start. The interrupts are raised later in the line: H-int
+		// at the end of the display area and V-int vIntDelay after that
+		// (vdp_reference.md section 16).
+		vInt := e.vdp.StartScanline(i)
 		e.vdp.BeginScanline(lineStart, int(lineWidth))
 
 		// The Z80 INT is tied to the VDP V-blank output, independent of
@@ -208,9 +208,7 @@ func (e *Emulator) RunFrame() {
 				if i < activeHeight {
 					e.vdp.RenderScanline(i)
 				}
-				if hInt {
-					e.vdp.RaiseHInt()
-				}
+				e.vdp.StepHIntCounter()
 			}
 			if vInt && end == vIntAt {
 				e.vdp.RaiseVInt()

@@ -224,6 +224,7 @@ func TestGenesisBus_VDPByteWriteBothHalves(t *testing.T) {
 func TestGenesisBus_HVCounterLongRead(t *testing.T) {
 	bus := makeTestBus()
 	bus.vdp.StartScanline(100)
+	bus.vdp.StartScanline(101) // The reads are before the V counter advances
 	val := bus.Read32(0xC00008)
 	if val>>16 != val&0xFFFF {
 		t.Errorf("expected HV in both words, got 0x%08X", val)

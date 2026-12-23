@@ -391,17 +391,16 @@ interrupt for a handler to execute.
 ### 5.4 HBlank Interrupt Counter (VDP Register $0A)
 
 The VDP maintains an internal counter loaded with the value in register $0A at
-the top of the active display area. The counter decrements each scanline. When
-it reaches zero:
+line 0. The counter decrements at the end of the display period of each
+displayed line and of the first V-blank line. When it expires:
 
-- If IE1 is set, a Level 4 interrupt is generated
+- A Level 4 interrupt is requested; the 68K sees it while IE1 is set
 - The counter is reloaded from register $0A
 
 Register $0A = $00 generates an interrupt every scanline, $01 every other
 scanline, $02 every third scanline, etc.
 
-During VBlank, the counter continues to run but is reloaded from register $0A
-each line.
+On the later V-blank lines the counter is only reloaded from register $0A.
 
 ### 5.5 Z80 Interrupt
 

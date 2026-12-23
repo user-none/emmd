@@ -265,13 +265,45 @@ func TestLoop_HIntAtDisplayEnd(t *testing.T) {
 	e.RunFrame()
 
 	entries := handlerEntries(*times, frameStart)
-	if len(entries) != 224 {
-		t.Fatalf("H-int handler entries in a frame: %d, want 224", len(entries))
+	if len(entries) != 225 { // Lines 0-224
+		t.Fatalf("H-int handler entries in a frame: %d, want 225", len(entries))
 	}
 	for line, at := range entries {
 		hIntAt := frameStart + uint64(line)*width + displayEndSystemCycles
 		if at < hIntAt || at >= hIntAt+interruptLatency {
 			t.Fatalf("line %d: H-int handler at %d, want %d to %d", line, at, hIntAt, hIntAt+interruptLatency)
+		}
+	}
+}
+
+// TestLoop_VIntAfterLine224HInt checks that the H-int of line 224 does not
+// replace the V-int that follows it.
+func TestLoop_VIntAfterLine224HInt(t *testing.T) {
+	main := words(
+		m68kMoveW(0x8A00, 0xC00004), // H-int every line
+		m68kMoveW(0x8014, 0xC00004), // IE1
+		m68kMoveW(0x8164, 0xC00004), // display on, IE0
+		m68kSR2000,
+		[]uint16{op68kBraSelf},
+	)
+	handler := words(m68kTstW(0xC00004), []uint16{op68kRTE})
+	e := newLoopTestEmulator(t, loopTestROM(main, handler, handler))
+	e.RunFrame()
+
+	times := recordAccessTimes(e)
+	frameStart := e.systemCycles
+	width := nextLineWidth(e)
+	e.RunFrame()
+
+	entries := handlerEntries(*times, frameStart)
+	if len(entries) != 226 {
+		t.Fatalf("handler entries in a frame: %d, want 226", len(entries))
+	}
+	hIntAt := frameStart + 224*width + displayEndSystemCycles
+	vIntAt := hIntAt + vIntDelaySystemCycles(NTSCTiming.SystemClockHz)
+	for i, want := range []uint64{hIntAt, vIntAt} {
+		if at := entries[224+i]; at < want || at >= want+interruptLatency {
+			t.Errorf("entry %d at %d, want %d to %d", 224+i, at, want, want+interruptLatency)
 		}
 	}
 }
