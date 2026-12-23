@@ -10,9 +10,13 @@ const (
 	// Plane line buffer size: a cell drawn at the last pixel of the line
 	// writes up to 7 pixels past it.
 	lineBufSize = ScreenWidth + 8
+)
 
-	// Bytes per framebuffer row, 4 per pixel
-	framebufferStride = ScreenWidth * 4
+// Pixel aspect ratios of the two widths (the H40 value is derived in the
+// adapter's SystemInfo)
+const (
+	parH40 = 32.0 / 35.0
+	parH32 = parH40 * 320 / 256 // 8/7
 )
 
 // Scanline timing in system cycles (vdp_reference.md sections 1 and 16).
@@ -74,7 +78,6 @@ type VDP struct {
 	// Counters
 	vCounter     uint16
 	currentLine  int    // Linear scanline index within the frame (set by StartScanline)
-	frameHeight  int    // Active height of the current frame, taken at line 0
 	hvLatched    bool   // HV counter latch active
 	hvLatchValue uint16 // Latched HV counter value
 
@@ -92,7 +95,13 @@ type VDP struct {
 	bus BusReader
 
 	// Framebuffer
-	framebuffer []byte // RGBA rows of framebufferStride bytes
+	framebuffer []byte // RGBA rows of frameWidth pixels
+
+	// Size of the current frame, taken from the registers at line 0
+	frameWidth  int  // 256 or 320
+	frameHeight int  // 224 or 240, one field in interlace 2
+	frameDouble bool // Interlace 2: two rows per line
+	frameMixed  bool // A displayed line was in another mode
 
 	// Output colors by composited pixel (CRAM index and level), derived from
 	// CRAM. The size covers every pixel value.
@@ -119,8 +128,9 @@ type VDP struct {
 func NewVDP(isPAL bool) *VDP {
 	v := &VDP{
 		isPAL:       isPAL,
+		framebuffer: make([]byte, ScreenWidth*MaxScreenHeight*4),
+		frameWidth:  ScreenWidth,
 		frameHeight: 224,
-		framebuffer: make([]byte, framebufferStride*MaxScreenHeight),
 	}
 	v.updateColors()
 	return v
@@ -309,12 +319,27 @@ func (v *VDP) tileRows() int {
 	return 8
 }
 
-// RenderHeight returns the framebuffer render height. Double in interlace mode 2.
+// RenderHeight returns the height of the current frame in rows, doubled in
+// interlace mode 2.
 func (v *VDP) RenderHeight() int {
-	if v.interlaceDoubleRes() {
-		return v.ActiveHeight() * 2
+	if v.frameDouble {
+		return v.frameHeight * 2
 	}
-	return v.ActiveHeight()
+	return v.frameHeight
+}
+
+// PixelAspectRatio returns the pixel aspect ratio of the current frame. The
+// displayed area has the same shape in every mode: 256 and 320 pixels span the
+// same time, and interlace 2 puts two rows in the height of one.
+func (v *VDP) PixelAspectRatio() float64 {
+	par := parH40
+	if v.frameWidth != ScreenWidth {
+		par = parH32
+	}
+	if v.frameDouble {
+		par *= 2
+	}
+	return par
 }
 
 // --- Control port ---
@@ -662,9 +687,9 @@ func (v *VDP) StartScanline(line int) (vInt, hInt bool) {
 	v.vCounter = v.vCounterValue(line)
 
 	if line == 0 {
-		// A V30 change during the frame applies to the next one, so every
-		// frame enters V-blank once.
-		v.frameHeight = v.ActiveHeight()
+		// The height is fixed for the frame with the rest of its size, so
+		// every frame enters V-blank once.
+		v.startFrame()
 
 		// Start of active display. A V-int request not taken during
 		// V-blank is dropped (vdp_reference.md, "V-int enable and pending
@@ -675,6 +700,7 @@ func (v *VDP) StartScanline(line int) (vInt, hInt bool) {
 
 	if line == v.frameHeight {
 		// Entering VBlank
+		v.finishFrame()
 		v.vBlank = true
 		v.vipStatus = true
 		v.oddField = !v.oddField
@@ -708,7 +734,8 @@ func (v *VDP) GetFramebuffer() []byte {
 	return v.framebuffer
 }
 
-// GetStride returns the stride (bytes per row) of the framebuffer.
+// GetStride returns the stride (bytes per row) of the current frame, 4 bytes
+// per pixel.
 func (v *VDP) GetStride() int {
-	return framebufferStride
+	return v.frameWidth * 4
 }

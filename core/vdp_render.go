@@ -33,53 +33,53 @@ func (v *VDP) updateColors() {
 	}
 }
 
+// colorBlack is opaque black in the packRGBA format.
+const colorBlack = 0xFF << 24
+
 // packRGBA returns an opaque pixel whose little-endian bytes are R, G, B, A.
 func packRGBA(r, g, b uint32) uint32 {
-	return r | g<<8 | b<<16 | 0xFF<<24
+	return r | g<<8 | b<<16 | colorBlack
 }
 
-// framebufferPixels returns the bytes of the pixels [startX, endX) of a
-// framebuffer line.
-func (v *VDP) framebufferPixels(fbLine, startX, endX int) []byte {
-	offset := fbLine * framebufferStride
-	return v.framebuffer[offset+startX*4 : offset+endX*4]
+// framebufferLine returns the bytes of a framebuffer row.
+func (v *VDP) framebufferLine(row int) []byte {
+	stride := v.GetStride()
+	return v.framebuffer[row*stride : (row+1)*stride]
 }
 
-// fillLine fills the pixels [startX, endX) of a framebuffer line.
-func (v *VDP) fillLine(fbLine, startX, endX int, color uint32) {
-	pix := v.framebufferPixels(fbLine, startX, endX)
+// fillPixels fills pix with one color.
+func fillPixels(pix []byte, color uint32) {
 	for ; len(pix) >= 4; pix = pix[4:] {
 		binary.LittleEndian.PutUint32(pix, color)
 	}
 }
 
-// fillBackdrop fills a framebuffer line with the backdrop color.
-func (v *VDP) fillBackdrop(fbLine int) {
-	v.fillLine(fbLine, 0, ScreenWidth, v.colors[v.regs[7]&pixelIndexMask])
+// startFrame takes the frame's size from the registers. The size is fixed for
+// the frame, because a frame cannot change size part way; a change during the
+// frame applies to the next one. When the size changes the framebuffer is
+// cleared: an interlace 2 field draws every other row, so the other rows
+// would keep data laid out for the old size.
+func (v *VDP) startFrame() {
+	width, height, double := v.activeWidth(), v.ActiveHeight(), v.interlaceDoubleRes()
+	if width != v.frameWidth || height != v.frameHeight || double != v.frameDouble {
+		fillPixels(v.framebuffer, colorBlack)
+	}
+	v.frameWidth, v.frameHeight, v.frameDouble = width, height, double
+	v.frameMixed = false
 }
 
-// fillH32Backdrop fills remaining pixels beyond the active width with backdrop color.
-func (v *VDP) fillH32Backdrop(fbLine int) {
-	level := uint8(levelNormal)
-	if v.shadowHighlightMode() {
-		level = levelShadow
+// finishFrame is called when the last displayed line is done. A frame with a
+// displayed line in another mode cannot be shown, so it is output black.
+func (v *VDP) finishFrame() {
+	if v.frameMixed {
+		fillPixels(v.framebuffer, colorBlack)
 	}
-	v.fillLine(fbLine, v.activeWidth(), ScreenWidth, v.colors[v.regs[7]&pixelIndexMask|level])
 }
 
-// stretchScanline stretches srcWidth pixels to fill ScreenWidth in the framebuffer.
-// Works right-to-left so source pixels are not overwritten before being read.
-func (v *VDP) stretchScanline(line, srcWidth int) {
-	pix := v.framebufferPixels(line, 0, ScreenWidth)
-	for dx := ScreenWidth - 1; dx >= 0; dx-- {
-		sx := dx * srcWidth / ScreenWidth
-		sp := sx * 4
-		dp := dx * 4
-		pix[dp] = pix[sp]
-		pix[dp+1] = pix[sp+1]
-		pix[dp+2] = pix[sp+2]
-		pix[dp+3] = pix[sp+3]
-	}
+// lineMatchesFrame reports whether the registers select the frame's size.
+func (v *VDP) lineMatchesFrame() bool {
+	return v.activeWidth() == v.frameWidth && v.ActiveHeight() == v.frameHeight &&
+		v.interlaceDoubleRes() == v.frameDouble
 }
 
 // Line buffer pixel format: a CRAM index (palette in bits 5:4, color in bits
@@ -177,25 +177,33 @@ func (v *VDP) compositeLine(width int) {
 	}
 }
 
-// writeLineColors writes lineBufOut in [startX, endX) to the framebuffer with
-// the current output colors.
-func (v *VDP) writeLineColors(fbLine, startX, endX int) {
-	pix := v.framebufferPixels(fbLine, startX, endX)
+// writeLineColors writes lineBufOut in [startX, endX) to the framebuffer row
+// pix with the current output colors.
+func (v *VDP) writeLineColors(pix []byte, startX, endX int) {
+	pix = pix[startX*4 : endX*4]
 	for _, pixel := range v.lineBufOut[startX:endX] {
 		binary.LittleEndian.PutUint32(pix, v.colors[pixel])
 		pix = pix[4:]
 	}
 }
 
-// renderDisplayLine renders a line with the display enabled: planes, window
-// and sprites into the line buffers, one composite pass, then the color
-// conversion. CRAM writes made during the line split only the color
-// conversion.
-func (v *VDP) renderDisplayLine(line, fbLine int) {
+// renderDisplayLine renders a line with the display enabled into the
+// framebuffer row pix: planes, window and sprites into the line buffers, one
+// composite pass, then the color conversion. CRAM writes made during the line
+// split only the color conversion.
+func (v *VDP) renderDisplayLine(line int, pix []byte) {
 	width := v.activeWidth()
 
 	clear(v.lineBufSpr[:width])
 	v.renderSprites(line)
+
+	// A line in another mode has a different width or row layout and is never
+	// written to the framebuffer. Its sprites still set the status flags.
+	if !v.lineMatchesFrame() {
+		v.frameMixed = true
+		return
+	}
+
 	v.renderPlanes(line, width)
 	v.compositeLine(width)
 
@@ -208,36 +216,30 @@ func (v *VDP) renderDisplayLine(line, fbLine int) {
 	startX := 0
 	for _, c := range v.cramChanges {
 		if endX := min(c.pixelX, width); endX > startX {
-			v.writeLineColors(fbLine, startX, endX)
+			v.writeLineColors(pix, startX, endX)
 			startX = endX
 		}
 		v.updateColor(c.addr>>1, c.hi, c.lo)
 	}
-	v.writeLineColors(fbLine, startX, width)
-
-	if width < ScreenWidth {
-		v.fillH32Backdrop(fbLine)
-		v.stretchScanline(fbLine, width)
-	}
+	v.writeLineColors(pix, startX, width)
 }
 
-// RenderScanline renders a single scanline into the framebuffer.
+// RenderScanline renders a displayed line (0 to the frame's height - 1) into
+// the framebuffer.
 func (v *VDP) RenderScanline(line int) {
-	// Compute framebuffer row
-	fbLine := line
-	if v.interlaceDoubleRes() {
-		fbLine = line*2 + boolToInt(v.oddField)
-	}
-
-	if fbLine < 0 || fbLine >= MaxScreenHeight {
+	if line < 0 || line >= v.frameHeight {
 		return
 	}
+	row := line
+	if v.frameDouble {
+		row = line*2 + boolToInt(v.oddField)
+	}
+	pix := v.framebufferLine(row)
 
-	// If display is disabled, fill with backdrop and return
+	// Without the display the line is backdrop, whatever the mode.
 	if !v.displayEnabled() {
-		v.fillBackdrop(fbLine)
+		fillPixels(pix, v.colors[v.regs[7]&pixelIndexMask])
 		return
 	}
-
-	v.renderDisplayLine(line, fbLine)
+	v.renderDisplayLine(line, pix)
 }

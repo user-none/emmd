@@ -417,12 +417,18 @@ func (e *Emulator) GetFramebuffer() []byte {
 	return e.vdp.GetFramebuffer()
 }
 
-// GetFramebufferStride returns the stride (bytes per row) of the framebuffer.
+// GetFramebufferStride returns the stride (bytes per row) of the current frame.
 func (e *Emulator) GetFramebufferStride() int {
 	return e.vdp.GetStride()
 }
 
-// GetActiveHeight returns the current active display height.
+// PixelAspectRatio returns the pixel aspect ratio of the current frame, which
+// depends on its width and on interlace mode 2.
+func (e *Emulator) PixelAspectRatio() float64 {
+	return e.vdp.PixelAspectRatio()
+}
+
+// GetActiveHeight returns the height of the current frame.
 // Returns doubled height for interlace mode 2.
 func (e *Emulator) GetActiveHeight() int {
 	return e.vdp.RenderHeight()

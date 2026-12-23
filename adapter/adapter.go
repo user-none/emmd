@@ -27,9 +27,10 @@ func (f *Factory) SystemInfo() coreif.SystemInfo {
 		// these active times scaled by the sample counts:
 		// PAR = (2560/53693175) / (720/13500000) * (720/320)
 		//     = 32/35
-		// Both H32 (256px) and H40 (320px) share the same 2560 master
-		// clock active time. H32 pixels are stretched to 320px in the
-		// framebuffer, so the same PAR applies to both modes.
+		// H32 (256px) and H40 (320px) share the same 2560 master clock
+		// active time, so H32 pixels are wider: 32/35 * 320/256 = 8/7.
+		// This is the H40 value; the emulator reports each frame's own
+		// ratio through coreif.AspectProvider.
 		// The PAL master clock (53.203424 MHz) differs by <1%, producing
 		// a negligible PAR difference, so this value is used for both.
 		PixelAspectRatio: 32.0 / 35.0,

@@ -83,7 +83,7 @@ func TestVDP_CRAMColor_SecondEntry(t *testing.T) {
 	}
 }
 
-func TestVDP_FillBackdrop(t *testing.T) {
+func TestVDP_RenderScanline_Backdrop(t *testing.T) {
 	vdp := makeTestVDP()
 	// Set backdrop to palette 0, color 1
 	vdp.regs[7] = 0x01
@@ -93,7 +93,7 @@ func TestVDP_FillBackdrop(t *testing.T) {
 	// H40 mode for full 320px width
 	vdp.regs[12] = 0x81
 
-	vdp.fillBackdrop(0)
+	vdp.RenderScanline(0) // Display off
 
 	pix := vdp.framebuffer
 	// Check first pixel

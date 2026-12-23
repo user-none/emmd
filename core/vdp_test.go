@@ -1463,14 +1463,19 @@ func TestVDP_InterlaceMode2_RenderHeight(t *testing.T) {
 		t.Errorf("expected render height 224, got %d", vdp.RenderHeight())
 	}
 
-	// Interlace double-res: 448
+	// Interlace double-res: 448, from the next frame on
 	vdp.regs[12] = 0x06
+	if vdp.RenderHeight() != 224 {
+		t.Errorf("render height changed during the frame: %d", vdp.RenderHeight())
+	}
+	vdp.StartScanline(0)
 	if vdp.RenderHeight() != 448 {
 		t.Errorf("expected render height 448, got %d", vdp.RenderHeight())
 	}
 
 	// V30 + interlace double-res: 480
 	vdp.regs[1] = 0x08
+	vdp.StartScanline(0)
 	if vdp.RenderHeight() != 480 {
 		t.Errorf("expected render height 480, got %d", vdp.RenderHeight())
 	}
@@ -1528,7 +1533,7 @@ func TestVDP_InterlaceMode2_RenderScanline(t *testing.T) {
 	setCRAM(vdp, 1, 0x000E)
 
 	pix := vdp.framebuffer
-	stride := framebufferStride
+	stride := ScreenWidth * 4
 
 	// Even field: scanline 0 -> fb row 0 or 1 depending on oddField
 	vdp.StartScanline(0) // toggles oddField
