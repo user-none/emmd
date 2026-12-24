@@ -1308,6 +1308,9 @@ The V counter is internally 9 bits with 8 bits externally readable.
 | PAL V28 | $00-$FF, $00-$02 | $02 | $CA | 313 |
 | PAL V30 | $00-$FF, $00-$0A | $0A | $D2 | 313 |
 
+V30 cannot be used in NTSC mode (Japanese manual page 6), and the values the counter
+takes there are unknown.
+
 The V counter advances at the end of the display period, where the H-int occurs
 (section 16). A read earlier in a line returns the previous line's value. This
 is not stated in Sega's sources; it is derived from games and from Addendum #3,

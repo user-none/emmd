@@ -149,7 +149,7 @@ the FM timers poll the YM2612 status register.
 | Address Range | Function |
 |---------------|----------|
 | `$A00000`-`$A01FFF` | Z80 RAM (8KB, requires bus grant, byte access only) |
-| `$A02000`-`$A03FFF` | Z80 RAM mirror |
+| `$A02000`-`$A03FFF` | Reserved, use prohibited (`genesis_system_reference.md` section 3) |
 | `$A04000`-`$A04003` | YM2612 ports (requires bus grant) |
 | `$A04004`-`$A05FFF` | YM2612 port mirrors |
 | `$A11100`-`$A11101` | Z80 bus request/grant |

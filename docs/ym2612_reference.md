@@ -71,8 +71,9 @@ The YM2612 is accessed through 4 ports:
 
 Note: both manuals (Japanese page 11, English page 9) draw the timer flags as "A
 B" across D1-D0, which places Timer A in bit 1 and Timer B in bit 0. In $27 both
-draw the same pairs as "B A". The bit 0 = Timer A assignment above needs
-validation against hardware.
+draw the same pairs as "B A". The assignment above is from retail games. In a survey
+of the library, 150 titles that enable only Timer A test bit 0 and none of them
+tests bit 1, and 110 titles that enable only Timer B test bit 1.
 
 **Manual conflict - status address:** The Japanese manual (page 5) reads the
 status only at A1,A0 = 0,0 ($4000). The English manual (page 9) says any of the
@@ -195,7 +196,7 @@ that is correct (for example Timer B $CB for 16 ms).
 | 00 | Normal (all operators share frequency) |
 | 01 | Special (per-operator frequencies) |
 | 10 | CSM (composite sine mode / speech synthesis) |
-| 11 | See below |
+| 11 | Per-operator frequencies (see below) |
 
 In CSM mode the operators also have individual frequencies, and Timer A
 overflow keys channel 3's operators on and off.
@@ -211,8 +212,13 @@ overflow keys channel 3's operators on and off.
 
 The table above follows the English manual for 01. Neither manual prints 10 as
 CSM. The only support for it in these sources is a handwritten note on the scan
-of the Japanese manual, which marks the 01 and 10 rows as the wrong way round. The
-values of 10 and 11 need hardware validation.
+of the Japanese manual, which marks the 01 and 10 rows as the wrong way round.
+
+Retail games use 10 and 11 and write separate operator frequencies in them. Micro
+Machines uses 10 with Timer A stopped and keys the notes on itself. Chakan,
+Marsupilami and Dick Vitale's "Awesome, Baby!" College Hoops use 11. So both values
+give per-operator frequencies. Whether Timer A also keys the operators on in 10
+(CSM) or in 11 is not shown by these games and needs hardware validation.
 
 ### $28 - Key On/Off
 
@@ -869,6 +875,8 @@ Algorithm 7: S1, S2, S3, S4           Output: S1 + S2 + S3 + S4
 - Algorithm 5: S1->S3 uses previous sample
 - Algorithms 4, 6, 7: no delays needed
 
+The manuals do not describe these delays, and the list needs validation.
+
 ### Multi-Carrier Output Clamping
 
 When an algorithm has multiple carriers, outputs are summed and clamped to
@@ -976,7 +984,10 @@ Then apply per-channel AMS sensitivity:
 - AMS 2: lfo_am >> 1 (~5.9 dB max)
 - AMS 3: lfo_am (full, ~11.8 dB max)
 
-Tremolo is enabled per-operator via the AMON bit in register $60+.
+Tremolo is enabled per-operator via the AMON bit in register $60+. With the LFO off
+it has no effect: the AMON bit "is not relevant" unless the LFO is enabled and AMS
+is not 0 (English manual page 15). The formula above applies only while the LFO is
+on; the counter value of 0 that is held while it is off would give the full depth.
 
 The Japanese manual (page 31) calls the LFO waveform a sine wave. The counter
 above gives a triangle; it is from hardware research, not from Sega's manuals. The
@@ -1027,7 +1038,8 @@ channel_output = clamp(sum_of_quantized_carriers, -0x1FF0, +0x1FE0)
 ### Ladder Effect (YM2612 only, not YM3438)
 
 The DAC has nonlinear crossover distortion: the voltage gap between samples
--1 and 0 is twice as large as linear.
+-1 and 0 is 8 times as large as linear. With the values below, -1 becomes -4 and 0
+becomes +4.
 
 **DAC crossover distortion compensation (from die-shot analysis):**
 
