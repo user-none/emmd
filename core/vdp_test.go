@@ -2355,6 +2355,72 @@ func TestVDP_DMA68K_StallCycles(t *testing.T) {
 	}
 }
 
+// TestVDP_DMA68K_TargetWidth checks the 68K DMA time for each target. The
+// accesses per line are the same; a VRAM access is a byte, a CRAM or VSRAM
+// access is a word.
+func TestVDP_DMA68K_TargetWidth(t *testing.T) {
+	const lineCycles = 3416
+	modes := []struct {
+		name            string
+		h40             bool
+		vBlank          bool
+		displayOff      bool
+		accessesPerLine int
+	}{
+		{"H32 display", false, false, false, 16},
+		{"H40 display", true, false, false, 18},
+		{"H32 blank", false, true, false, 167},
+		{"H40 blank", true, true, false, 205},
+		{"H40 display off", true, false, true, 205},
+	}
+	targets := []struct {
+		name            string
+		first, second   uint16
+		accessesPerWord int
+	}{
+		{"VRAM", 0x4000, 0x0080, 2},
+		{"CRAM", 0xC000, 0x0080, 1},
+		{"VSRAM", 0x4000, 0x0090, 1},
+	}
+	for _, m := range modes {
+		for _, tgt := range targets {
+			for _, words := range []int{1, 8, 40} {
+				vdp := makeTestVDP()
+				vdp.SetBus(&mockBusReader{data: map[uint32]uint16{}})
+				if m.h40 {
+					vdp.regs[12] = 0x81
+				}
+				vdp.vBlank = m.vBlank
+				if m.vBlank {
+					vdp.currentLine = vdp.frameHeight
+				}
+				vdp.BeginScanline(0, lineCycles)
+				mode2 := uint16(0x8154) // display and DMA on
+				if m.displayOff {
+					mode2 = 0x8114
+				}
+				for _, val := range []uint16{
+					mode2, 0x8F02, 0x9300 | uint16(words), 0x9400,
+					0x9500, 0x9600, 0x9700, tgt.first, tgt.second,
+				} {
+					vdp.WriteControl(0, val)
+				}
+
+				// Whole lines, then the rest of a line.
+				n := words * tgt.accessesPerWord
+				want := n/m.accessesPerLine*lineCycles +
+					n%m.accessesPerLine*lineCycles/m.accessesPerLine
+				if got := vdp.DMAStallSystemCycles(); got != want {
+					t.Errorf("%s, %s, %d words: stall = %d, want %d", m.name, tgt.name, words, got, want)
+				}
+				if got := vdp.DMA68KEnd(); got != uint64(want) {
+					t.Errorf("%s, %s, %d words: 68K end = %d, want %d", m.name, tgt.name, words, got, want)
+				}
+			}
+		}
+	}
+}
+
 func TestVDP_DMAFill_NoStall(t *testing.T) {
 	vdp := makeTestVDP()
 
@@ -2750,9 +2816,9 @@ func TestVDP_DMA68KToCRAM_PerWordPixelOffset(t *testing.T) {
 		t.Fatalf("expected 7 cramChanges, got %d", len(vdp.cramChanges))
 	}
 
-	// H40 active: 18 bytes/line = 9 words/line, cyclesPerWord = 3416/9 = 379,
+	// H40 active: 18 words/line, cyclesPerWord = 3416/18 = 189,
 	// 8 system cycles per pixel
-	wantPixels := []int{0, 47, 94, 142, 189, 236, 284}
+	wantPixels := []int{0, 23, 47, 70, 94, 118, 141}
 	for i, want := range wantPixels {
 		got := vdp.cramChanges[i].pixelX
 		if got != want {
@@ -2804,8 +2870,8 @@ func TestVDP_DMA68KToVSRAM_PerWordPixelOffset(t *testing.T) {
 		t.Fatalf("expected 4 vsramChanges, got %d", len(vdp.vsramChanges))
 	}
 
-	// Same timing as CRAM: cyclesPerWord = 379
-	wantPixels := []int{0, 47, 94, 142}
+	// Same timing as CRAM: cyclesPerWord = 189
+	wantPixels := []int{0, 23, 47, 70}
 	for i, want := range wantPixels {
 		got := vdp.vsramChanges[i].pixelX
 		if got != want {

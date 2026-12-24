@@ -108,7 +108,6 @@ const (
 
 // Composited pixel format: a CRAM index (bits 5:0) and a brightness level.
 const (
-	levelMask      = 0xC0
 	levelNormal    = 0x00
 	levelShadow    = 0x40
 	levelHighlight = 0x80

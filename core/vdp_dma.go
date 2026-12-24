@@ -3,7 +3,8 @@
 
 package core
 
-// dmaBytesPerLine returns DMA throughput in bytes per scanline.
+// dmaBytesPerLine returns DMA throughput in bytes per scanline. For a 68K DMA
+// to CRAM or VSRAM the count is words: each access there is a word.
 // Mode 0 = 68K->VDP, Mode 1 = VRAM Fill, Mode 2 = VRAM Copy.
 func (v *VDP) dmaBytesPerLine(mode int, blank bool) int {
 	h40 := v.h40Mode()
@@ -54,7 +55,7 @@ func (v *VDP) totalScanlines() int {
 }
 
 // dmaCalcEndCycle computes the time in system cycles at which a DMA of totalBytes
-// started at triggerCycle finishes. The transfer runs at the active display
+// (words for CRAM and VSRAM, see dmaBytesPerLine) started at triggerCycle finishes. The transfer runs at the active display
 // rate during active lines and at the blanking rate during VBlank (or the
 // whole time when the display is disabled); a DMA longer than the rest of
 // the current region continues through the following regions, each at its
@@ -138,7 +139,15 @@ func (v *VDP) executeDMA68K(cycle uint64) {
 		length = 0x10000
 	}
 
-	v.dmaEndCycle = v.dmaCalcEndCycle(cycle, int(length)*2, 0)
+	target := v.code & 0x0F
+
+	// A word is two accesses to VRAM and one to CRAM or VSRAM
+	// (vdp_reference.md section 13).
+	accesses := int(length)
+	if target != 0x03 && target != 0x05 {
+		accesses *= 2
+	}
+	v.dmaEndCycle = v.dmaCalcEndCycle(cycle, accesses, 0)
 	v.dma68KEnd = v.dmaEndCycle
 	if v.dmaEndCycle > cycle {
 		v.dmaStallSystemCycles = int(v.dmaEndCycle - cycle)
@@ -147,18 +156,11 @@ func (v *VDP) executeDMA68K(cycle uint64) {
 	// Source address from regs 21-23 (22-bit, shifted left 1)
 	source := (uint32(v.regs[23]&0x7F) << 17) | (uint32(v.regs[22]) << 9) | (uint32(v.regs[21]) << 1)
 
-	target := v.code & 0x0F
 	inc := v.autoIncrement()
 
 	// Per-word offset in system cycles for mid-scanline CRAM/VSRAM change tracking
-	var cyclesPerWord uint64
-	if v.scanlineTotalCycles > 0 {
-		bytesPerLine := v.dmaBytesPerLine(0, v.vBlank || !v.displayEnabled())
-		wordsPerLine := bytesPerLine / 2
-		if wordsPerLine > 0 {
-			cyclesPerWord = uint64(v.scanlineTotalCycles / wordsPerLine)
-		}
-	}
+	wordsPerLine := v.dmaBytesPerLine(0, v.vBlank || !v.displayEnabled())
+	cyclesPerWord := uint64(v.scanlineTotalCycles / wordsPerLine)
 	currentCycle := cycle
 
 	for i := uint32(0); i < length; i++ {

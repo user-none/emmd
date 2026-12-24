@@ -997,6 +997,11 @@ Bytes transferred per scanline:
 
 VRAM Copy is roughly half-speed because each byte needs both a read and write slot.
 
+For a 68K to VDP transfer to CRAM or VSRAM the figures count words, because each
+access there is a word (Genesis Software Manual page 24, Mega Drive Software
+Development Manual pages 26 and 36). The same number of words takes half the time
+of a transfer to VRAM.
+
 "Blank" applies to VBlank and when the display is forcibly disabled via register 1
 bit 6. When the display is disabled, DMA operates at blanking rates during the
 entire frame.
