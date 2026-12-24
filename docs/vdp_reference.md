@@ -1125,9 +1125,26 @@ not displayed; V30 displays the full screen.
   488.57 in a line). The pixel clocks are not given in any of the Sega sources
   above, and none says where a line starts relative to H counter $00; the
   2560 value assumes the line starts at $00 and needs hardware validation.
-- The VDP loads the next line's display settings, including register values,
-  about 36 CPU clocks after H-int, so an H-int handler can change the next
-  line but not the line on which the interrupt occurred.
+- The VDP loads the display settings for a line, including register values,
+  about 36 CPU clocks after the H-int before it. Sega's sources differ on what
+  an H-int handler can change:
+  - The Genesis Software Manual (page 9) and the Sega Technical Overview
+    (page 16) say the CPU can control the display of the next line, but not
+    the line on which the interrupt occurs.
+  - The Japanese Mega Drive Software Development Manual (pages 9 and 10) says
+    that saving the CPU registers already takes longer than the 36 clocks, so
+    a handler changes the line after the next one. Pages 8 and 14 say the
+    registers are read into the display circuit at the end of horizontal
+    retrace.
+- Games need the first reading: register and vertical scroll writes made by an
+  H-int handler, later than 36 clocks after the H-int, have to reach the next
+  line. Formula One and Burning Force show stray rows if register writes take
+  a line longer, and The Lawnmower Man, Nigel Mansell's World Championship
+  Racing and Super Monaco GP lose parts of the picture if full screen vertical
+  scroll writes do. The exact load point is unvalidated.
+- None of these sources says when VSRAM is read. For full screen vertical
+  scroll the start of the line (H counter $00) is an assumption and needs
+  hardware validation.
 - With register $0A = 0, an H-int occurs on line 224 (V counter $E0) and V-int
   follows it by 14.7 us (a line is 63.7 us) (Genesis Software Manual Addendum
   #3; Genesis Software Development Manual Complement). The V-int is therefore
