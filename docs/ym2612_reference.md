@@ -2,6 +2,17 @@
 
 Compiled from multiple sources for emulator development reference.
 
+Two manuals are compared, with their printed page numbers:
+
+- **Japanese manual:** the YM2612 Application Manual, as contained in Sega's
+  Complement to the Mega Drive Software Development Manual (1991-03-17). It is
+  translated in `manuals/Mega Drive Software Development Manual Complement.md`
+  (PDF pages 35-74); `manuals/YM2612 Application Manual.md` is the same manual from
+  another scan
+- **English manual:** Genesis Sound Software Manual (1992-02-21)
+
+Where they disagree, a **Manual conflict** note gives both statements.
+
 ---
 
 ## 1. Overview
@@ -58,15 +69,15 @@ The YM2612 is accessed through 4 ports:
 | 1 | Timer B overflow flag |
 | 0 | Timer A overflow flag |
 
-Note: the YM2612 Application Manual and the Genesis Sound Software Manual both
-draw the timer flags as "A B" across D1-D0, which places Timer A in bit 1 and
-Timer B in bit 0. The bit 0 = Timer A assignment above needs validation against
-hardware.
+Note: both manuals (Japanese page 11, English page 9) draw the timer flags as "A
+B" across D1-D0, which places Timer A in bit 1 and Timer B in bit 0. In $27 both
+draw the same pairs as "B A". The bit 0 = Timer A assignment above needs
+validation against hardware.
 
-Sega's Technical Bulletin #11 requires the busy flag to be read only at $4000
-(A1,A0 = 0,0); reads at other addresses do not return a valid busy flag. The
-Genesis Sound Software Manual says status can be read at any of the four
-addresses, which the bulletin corrects.
+**Manual conflict - status address:** The Japanese manual (page 5) reads the
+status only at A1,A0 = 0,0 ($4000). The English manual (page 9) says any of the
+four addresses. Sega's Corrections and Technical Bulletin #11 withdraw that:
+reads at other addresses do not return a valid busy flag.
 
 **Hardware variant differences:**
 - Discrete YM2612: reads from $4001-$4003 return decaying last-read value (~250ms decay)
@@ -74,8 +85,8 @@ addresses, which the bulletin corrects.
 
 ### Write Wait Times
 
-After each write the chip is busy for a number of master clock cycles that
-depends on the register written:
+After each write software has to wait for a number of master clock cycles that
+depends on the register written (Japanese manual page 8):
 
 | Write | Registers | Wait (master clock cycles) |
 |-------|-----------|----------------------------|
@@ -83,13 +94,17 @@ depends on the register written:
 | Data | $21-$9E | 83 |
 | Data | $A0-$B6 | 47 |
 
+Neither manual says how long the busy flag stays set. That it is set for these
+times is an assumption. The English manual gives no cycle counts and tells
+software to poll the busy flag before each write (page 9).
+
 ### Register Address Ranges
 
 | Range | Type |
 |-------|------|
 | $20-$2F | Global registers (part I only; part II has none) |
 | $30-$9F | Per-operator registers |
-| $A0-$BF | Per-channel registers |
+| $A0-$B6 | Per-channel registers |
 
 $21 and $2C are LSI test registers and are not used by software. Within each
 per-operator group, addresses with the low two bits equal to 3 ($33, $37, $3B
@@ -97,7 +112,12 @@ and so on) do not exist.
 
 ### Reset
 
-The /IC reset pulse must be held low for 192 master clock cycles.
+The /IC reset pulse is 192 master clock cycles long, 24 us at 8 MHz (Japanese
+manual page 36). The value is in the "standard" column; no minimum is given.
+
+**Manual conflict - reset time:** Sega's sound manuals print 26 ms (Japanese sound
+manual page 3, English manual page 2). See `genesis_system_reference.md` section
+4.2.
 
 ---
 
@@ -145,10 +165,12 @@ Timer A overflow period: `tA = 144 * (1024 - TMRA) / masterClock`, which is
 Timer B overflow period: `tB = 2304 * (256 - TMRB) / masterClock`, which is
 `(0x100 - TMRB) * 300.34 us` at the NTSC master clock.
 
-The YM2612 Application Manual prints these formulas with constants 72 and 1152.
-The Sega sound tool material bound with it states that the manual's constants
-are wrong and twice that constant is correct (for example Timer B $CB for
-16 ms), which gives the 144 and 2304 above.
+**Manual conflict - timer periods:** The Japanese manual (page 13) prints these
+formulas with constants 72 and 1152, 9 and 144 us per step at 8 MHz. The English
+manual (page 12) gives 18 and 288 us per step, exactly twice as much, which are
+the 144 and 2304 above at 8 MHz. The Sega sound tool material bound with the
+other scan of the Japanese manual also says that its constants are wrong and twice
+that is correct (for example Timer B $CB for 16 ms).
 
 ### $27 - Channel 3 Mode / Timer Control
 
@@ -169,14 +191,24 @@ are wrong and twice that constant is correct (for example Timer B $CB for
 | 00 | Normal (all operators share frequency) |
 | 01 | Special (per-operator frequencies) |
 | 10 | CSM (composite sine mode / speech synthesis) |
+| 11 | See below |
 
 In CSM mode the operators also have individual frequencies, and Timer A
 overflow keys channel 3's operators on and off.
 
-Note: the sources disagree on the values. The Genesis Sound Software Manual
-lists 00 Normal, 01 Special, 1x Illegal, and does not mention CSM. The YM2612
-Application Manual (preliminary) lists 00 Normal, 01 CSM, 10 effect sound mode
-(per-slot frequencies). The values above follow the Sega manual for 01.
+**Manual conflict - mode values:**
+
+| Value | Japanese manual (page 14) | English manual (page 12) |
+|-------|---------------------------|--------------------------|
+| 00 | Normal | Normal |
+| 01 | CSM | Special (four separate frequencies) |
+| 10 | Sound effect (separate frequencies) | Illegal |
+| 11 | Not listed | Illegal |
+
+The table above follows the English manual for 01. Neither manual prints 10 as
+CSM. The only support for it in these sources is a handwritten note on the scan
+of the Japanese manual, which marks the 01 and 10 rows as the wrong way round. The
+values of 10 and 11 need hardware validation.
 
 ### $28 - Key On/Off
 
@@ -259,13 +291,44 @@ Channels 1-3 use Part I (address port $4000), channels 4-6 use Part II ($4002).
 
 **DT values:** (bit 6 is the sign)
 - 000: no detune
-- 001-011: positive detune (+1 to +3 units, tone-dependent)
+- 001-011: positive detune, FD = 1 to 3 in the table below
 - 100: no detune
-- 101-111: negative detune (-1 to -3 units, tone-dependent)
+- 101-111: negative detune, FD = 1 to 3 in the table below
 
 Detune uses a 32-entry lookup table indexed by 5-bit key code derived from F-number
-and block. Maximum delta is 22 phase increment units. The YM2612 Application Manual
-(Table 2.4) lists the detune amounts per block and note for a master clock of 8 MHz.
+and block. The Japanese manual (page 25, Table 2.4) lists the amounts per block and
+note without a unit. The values are multiples of 0.053, which is one phase
+increment step in Hz at 8 MHz (8 MHz / 144 / 2^20). Divided by that step they
+give these phase increment units:
+
+| Block | Note | FD=1 | FD=2 | FD=3 |
+|-------|------|------|------|------|
+| 0 | 0-3 | 0 | 1 | 2 |
+| 1 | 0 | 1 | 2 | 2 |
+| 1 | 1-3 | 1 | 2 | 3 |
+| 2 | 0 | 1 | 2 | 4 |
+| 2 | 1-2 | 1 | 3 | 4 |
+| 2 | 3 | 1 | 3 | 5 |
+| 3 | 0 | 2 | 4 | 5 |
+| 3 | 1-2 | 2 | 4 | 6 |
+| 3 | 3 | 2 | 5 | 7 |
+| 4 | 0 | 2 | 5 | 8 |
+| 4 | 1 | 3 | 6 | 8 |
+| 4 | 2 | 3 | 6 | 9 |
+| 4 | 3 | 3 | 7 | 10 |
+| 5 | 0 | 4 | 8 | 11 |
+| 5 | 1 | 4 | 8 | 12 |
+| 5 | 2 | 4 | 9 | 13 |
+| 5 | 3 | 5 | 10 | 14 |
+| 6 | 0 | 5 | 11 | 16 |
+| 6 | 1 | 6 | 12 | 17 |
+| 6 | 2 | 6 | 13 | 19 |
+| 6 | 3 | 7 | 14 | 20 |
+| 7 | 0-3 | 8 | 16 | 22 |
+
+**Manual conflict - kind of detune:** The English manual (page 14) describes detune
+as a factor, x (1 +/- E) to x (1 +/- 3E) with "E" a small number. A factor cannot
+give the Japanese table, where the three steps are not multiples of each other.
 
 **Detune overflow:** Subtractive detune can underflow from 0 to 0x1FFFF. This is
 intentional and important for GEMS sound driver compatibility.
@@ -335,6 +398,11 @@ value R in the rate calculation (Section 7).
 
 See Section 9 for detailed SSG-EG documentation.
 
+**Manual conflict - SSG-EG:** The Japanese manual (page 29) documents this register
+and its eight envelope shapes. The English manual calls it "a proprietary
+register whose usage is unknown" (page 9) and says to set it to zero (pages 9 and
+15).
+
 ---
 
 ## 5. Per-Channel Registers
@@ -401,6 +469,12 @@ clock; the official manuals list F-numbers computed for an 8 MHz clock, such as
 | A# | 1146 |
 | B | 1214 |
 
+**Manual conflict - F-number tables:** Both manuals list one octave for 8 MHz. The
+Japanese one (page 24) runs from C# (654) to C (1234), the English one (page 16)
+from 617 to 1164, taken to be C to B, so C is in a different block. The English
+values for C#, D#, A, A# and B are 1 lower than the bits printed in the Japanese
+table.
+
 ### Channel 3 Special Mode - Per-Operator Frequencies
 
 When $27 bits 7-6 enable special mode, channel 3 operators get individual frequencies:
@@ -415,11 +489,15 @@ When $27 bits 7-6 enable special mode, channel 3 operators get individual freque
 Note: The register address order ($A8, $A9, $AA) does NOT match the slot
 order. $A8/$AC is S3 (OP2), $A9/$AD is S1 (OP1), $AA/$AE is S2 (OP3).
 
-This mapping follows the YM2612 Application Manual (Table 2.1). The Genesis
-Sound Software Manual instead gives operator 1 = $A2/$A6, operator 2 =
-$A8/$AC, operator 3 = $A9/$AD and operator 4 = $AA/$AE, and states that
-channel 6 also has the special mode. The YM2612 Application Manual describes
-the special mode for channel 3 only.
+**Manual conflict - channel 3 special mode:**
+- *Registers:* The mapping above follows the Japanese manual (page 16, Table 2.1).
+  The English manual (pages 11, 12 and 16) gives operator 1 = $A2/$A6, operator 2 =
+  $A8/$AC, operator 3 = $A9/$AD and operator 4 = $AA/$AE. This is not only a
+  different numbering: $A2/$A6 is the last operator in one table and the first in
+  the other.
+- *Channels:* The Japanese manual describes the mode for channel 3 only (pages 14
+  and 16). The English manual says channels 3 and 6 have it (pages 4 and 12), but
+  its register map names only channel 3 (page 10).
 
 OP4 uses the standard channel 3 frequency registers.
 
@@ -449,6 +527,11 @@ OP4 uses the standard channel 3 frequency registers.
 
 **IMPORTANT:** All panning bits should be initialized to 1 at power-on. Some games
 (e.g., After Burner II) depend on this.
+
+With an output set to 0, the channel may still be slightly audible on that side,
+depending on the voice and total level (Japanese manual page 33). This fits the
+output of muted channels described under Ladder Effect (section 11). The English
+manual says only that 0 is off (page 16).
 
 **AMS values (tremolo depth):**
 
@@ -507,6 +590,12 @@ key_code = (block << 2) | (N4 << 1) | N3
 
 N4 and N3 divide each octave into 4 parts; with the 3-bit block this gives
 32 key codes over 8 octaves.
+
+**Manual conflict - key code:** The formula is from the Japanese manual (page 24)
+and agrees with every row of its F-number table. The English manual (page 15) calls
+the top five bits of the frequency, 3 octave bits and 2 note bits, the key code.
+That would make N3 = F10, which gives other key codes for some F-numbers, such as
+617-872.
 
 ### Vibrato (LFO FM)
 
@@ -572,6 +661,15 @@ Where R is the register value for the current phase:
 - Sustain: SR (5-bit, 0-31)
 - Release: 2*RR + 1 (RR is 4-bit, so R is always odd, minimum 1)
 
+The envelope does not change at rate 0: with AR = 0 it does not start, with DR = 0
+it stays at the maximum level, and with SR = 0 it stays at the sustain level
+(Japanese manual pages 26 and 27).
+
+**Manual conflict - rates:** The rules above are from the Japanese manual (page
+28). The English manual (pages 14 and 15) has the same 2 * rate + key scaling, but
+without the exception for R = 0, the limit of 63 or the conversion of RR. It says
+that all rates range from 0 to 31.
+
 ### Rate Scaling (Rks)
 
 ```
@@ -586,7 +684,7 @@ RS is the 2-bit rate scaling field. Higher RS = more pitch-dependent envelope sp
 - 12-bit global counter, shared by all operators
 - Wraps from 0xFFF to 1 (skips 0)
 - Update frequency depends on rate:
-  - Rate 0-3: every 2^11 cycles
+  - Rate 0-3: every 2^11 cycles (no change at rate 0)
   - Rate 4-7: every 2^10 cycles
   - ...
   - Rate 44-63: every cycle
@@ -868,6 +966,10 @@ Then apply per-channel AMS sensitivity:
 
 Tremolo is enabled per-operator via the AMON bit in register $60+.
 
+The Japanese manual (page 31) calls the LFO waveform a sine wave. The counter
+above gives a triangle; it is from hardware research, not from Sega's manuals. The
+English manual names no waveform.
+
 ### Vibrato (Frequency Modulation)
 
 Vibrato modifies F-number using the LFO counter's top 5 bits.
@@ -886,7 +988,9 @@ PMS is set per-channel in register $B4+ bits 2-0.
 The YM2612 internally produces signed 14-bit samples but uses a 9-bit DAC.
 The lowest 5 bits are truncated during output. Because the DAC is 9 bits the
 analog output covers 54 dB, so parameters that suit the OPN can overflow or
-underflow on the YM2612.
+underflow on the YM2612. The analog output is 1.5 Vpp at maximum volume (1.4 to
+1.6) around 3.0 V with a 2.2 kohm load, with a maximum amplitude of 2/5 of the
+supply voltage (Japanese manual pages 35 and 36).
 
 With $2B enabled, data written to $2A is converted at the FM sample rate
 (master clock / 144, 55.5 kHz for an 8 MHz clock).
@@ -977,14 +1081,14 @@ Genesis: the timers do not cause interrupts and software polls the flags.
 5. **Envelope counter** wraps to 1, not 0 (skips 0 on overflow).
 
 6. **SSG-EG** implementation varies between real YM2612 and YM3438 clones.
-   Setting to 0 ensures compatibility.
+   Setting to 0 ensures compatibility, as the English manual requires (page 9).
 
 7. **The ladder effect** is most pronounced on the original YM2612; reduced on
    YM3438; largely eliminated on ASIC versions. See Appendix B.
 
-8. **Busy flag** duration after a write is 17 master clock cycles for an
-   address write, 83 for a data write to $21-$9E and 47 for a data write to
-   $A0-$B6.
+8. **Busy flag** duration after a write is taken to be the wait time from the
+   Japanese manual: 17 master clock cycles for an address write, 83 for a data
+   write to $21-$9E and 47 for a data write to $A0-$B6 (section 2).
 
 ## Appendix B: Hardware Revisions
 
@@ -1289,9 +1393,10 @@ The recommended reference target for emulation is the **Model 1 VA3-VA6.8**:
 
 ## Sources
 
-- YM2612 Application Manual (Yamaha, preliminary), English translation in
-  `manuals/YM2612 Application Manual.md`
-- Genesis Sound Software Manual (Sega, 1992), `manuals/`
+- YM2612 Application Manual (Yamaha), English translations from two scans in
+  `manuals/Mega Drive Software Development Manual Complement.md` and
+  `manuals/YM2612 Application Manual.md` (preliminary edition)
+- Genesis Sound Software Manual (Sega, 1992) and Corrections, `manuals/`
 - Genesis Technical Bulletins (Sega), `manuals/` - busy flag read address
 - [SMS Power - YM2612 Sega Genesis Technical Manual](https://www.smspower.org/maxim/Documents/YM2612)
 - [Plutiedev - YM2612 Register Reference](https://www.plutiedev.com/ym2612-registers)

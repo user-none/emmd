@@ -5,6 +5,14 @@ English translation of the Yamaha YM2612 Application Manual
 Tool Materials". Page 40 is a feedback/connection table bound with it.
 Printed page 21 (Figure 2.2, algorithm diagrams) is not in the scan.
 
+The same manual is part of `Mega Drive Software Development Manual
+Complement.md`, PDF pages 35-74, from another scan that includes printed page
+21 (PDF page 57). These values are hard to read here and were taken from that
+scan: the width of DR and SR on page 12, address 6E in Table 2.1, the bits of
+A and A# and the missing digit of F# in the F-Number table, the 2^20 in the
+F-Number formula, LFO frequencies 2 and 3, the L in D7 of $B4-$B6, and the
+minimum and standard Vcc.
+
 Each page starts with a `<!-- page N -->` marker matching the PDF page
 number, so any statement can be checked against the scan. Values that
 could not be read with certainty are marked `[unclear]` or `[illegible]`;
@@ -317,8 +325,8 @@ Bit layout columns are D7 (left) to D0 (right). "/" indicates an unused bit as p
 | $30-$3E | / | DT (D6-D4) | | | MULTI (D3-D0) | | | | Detune/Multiple (addresses 33, 37, 3B do not exist) |
 | $40-$4E | / | TL (D6-D0) | | | | | | | Total Level (addresses 43, 47, 4B do not exist) |
 | $50-$5E | KS (D7-D6) | | / | AR (D4-D0) | | | | | Key Scale/Attack Rate (addresses 53, 57, 5B do not exist) |
-| $60-$6E | AM | / | / | (blank) [unclear] | DR (D3-D0) [unclear] | | | | AMON/Decay Rate (addresses 63, 67, 6B do not exist) |
-| $70-$7E | / | / | / | (blank) [unclear] | SR (D3-D0) [unclear] | | | | Sustain Rate (addresses 73, 77, 7B do not exist) |
+| $60-$6E | AM | / | / | DR (D4-D0) | | | | | AMON/Decay Rate (addresses 63, 67, 6B do not exist) |
+| $70-$7E | / | / | / | SR (D4-D0) | | | | | Sustain Rate (addresses 73, 77, 7B do not exist) |
 | $80-$8E | SL (D7-D4) | | | | RR (D3-D0) | | | | Sustain Level/Release Rate (addresses 83, 87, 8B do not exist) |
 | $90-$9E | / | / | / | / | SSG-EG (D3-D0) | | | | SSG-Type Envelop Control (addresses 93, 97, 9B do not exist) |
 | $A0, $A1, $A2 | F-Num. 1 (D7-D0) | | | | | | | | F-Number/BLOCK |
@@ -329,7 +337,7 @@ Bit layout columns are D7 (left) to D0 (right). "/" indicates an unused bit as p
 | $B4, $B5, $B6 | L | R | AMS (D5-D4) | | // (D3) | PMS (D2-D0) | | | LR/AMS/PMS |
 
 Notes on the layout as printed:
-- In the $60-$6E and $70-$7E rows, the cell for D4 is drawn without a "/" mark and the DR / SR fields are drawn in the box spanning D3-D0. [unclear: the D4 cell boundary may be a field divider rather than a separate cell.]
+- In the $60-$6E and $70-$7E rows, the cell for D4 is drawn without a "/" mark and the DR / SR fields look as if they span only D3-D0. The other scan shows both fields over D4-D0.
 - Comment column text in parentheses for $30-$9E reads, in the original, "(xx, xx, xx no adoresu wa nashi)", i.e. "these addresses do not exist".
 
 Handwritten annotations on this page:
@@ -549,7 +557,7 @@ Table 2.1 Relationship between register addresses and channels/slots
 | DT/MULTI | 3* | 30 | 34 | 38 | 3C | 31 | 35 | 39 | 3D | 32 | 36 | 3A | 3E |
 | TL | 4* | 40 | 44 | 48 | 4C | 41 | 45 | 49 | 4D | 42 | 46 | 4A | 4E |
 | KS/AR | 5* | 50 | 54 | 58 | 5C | 51 | 55 | 59 | 5D | 52 | 56 | 5A | 5E |
-| AM/DR | 6* | 60 | 64 | 68 | 6C | 61 | 65 | 69 | 6D | 62 | 66 | 6A | CE [unclear] |
+| AM/DR | 6* | 60 | 64 | 68 | 6C | 61 | 65 | 69 | 6D | 62 | 66 | 6A | 6E |
 | SR | 7* | 70 | 74 | 78 | 7C | 71 | 75 | 79 | 7D | 72 | 76 | 7A | 7E |
 | SL/RR | 8* | 80 | 84 | 88 | 8C | 81 | 85 | 89 | 8D | 82 | 86 | 8A | 8E |
 | SSG-EG | 9* | 90 | 94 | 98 | 9C | 91 | 95 | 99 | 9D | 92 | 96 | 9A | 9E |
@@ -822,8 +830,8 @@ formula once the master clock and the required pitch frequency are determined.
 F-Number = (144 x fnote x 2^20 / phiM) / 2^(B-1)
 
 [TN: The exponent of the first power of 2 is printed small and could read "20"
-or "28"; the worked example below evaluates to 1038.1 with 2^20.] 2^20
-[unclear]
+or "28" in this scan. The other scan prints 20, and the worked example below
+evaluates to 1038.1 with 2^20.]
 
 - fnote: Note frequency
 - phiM: Master clock
@@ -873,15 +881,17 @@ phiM = 8 MHz, octave: 4 (C4# - C5), A4 = 440 Hz.
 | D# | 311.1 | 734.0 | 010 | 1101 | 1110 | 0 | 0 | 0 |
 | E | 329.6 | 777.7 | 011 | 0000 | 1001 | 0 | 0 | 0 |
 | F | 349.2 | 823.9 | 011 | 0011 | 0111 | 0 | 0 | 0 |
-| F# | 370.0 | 872.9 | 011 | 0110 | 10[illegible]0 | 0 | 0 | 0 |
+| F# | 370.0 | 872.9 | 011 | 0110 | 10[blank]0 | 0 | 0 | 0 |
 | G | 392.0 | 924.8 | 011 | 1001 | 1100 | 0 | 1 | 1 |
 | G# | 415.3 | 979.8 | 011 | 1101 | 0011 | 0 | 1 | 1 |
-| A | 440.0 | 1038.1 | 100 | 0000 [unclear] | 1110 | 1 | 0 | 2 |
-| A# | 466.2 | 1099.8 | 100 | 0100 [unclear] | 1100 | 1 | 0 | 2 |
+| A | 440.0 | 1038.1 | 100 | 0000 | 1110 | 1 | 0 | 2 |
+| A# | 466.2 | 1099.8 | 100 | 0100 | 1100 | 1 | 0 | 2 |
 | B | 493.9 | 1165.2 | 100 | 1000 | 1101 | 1 | 1 | 3 |
 | C | 523.3 | 1234.5 | 100 | 1101 | 0010 | 1 | 1 | 3 |
 
 [stamp: A04062, overlapping the A and A# rows]
+
+[TN: In the F# row the second lowest bit is not printed. 872 needs 1000.]
 
 ### 2-3-3. Creating the Key Code from the F-Number
 
@@ -1249,7 +1259,7 @@ D2-D0: Oscillation frequency setting.
 
 | FREQ.CONT | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---|---|---|---|---|---|---|---|
-| freq(Hz) | 3.98 | 5.56 | 6.02 [unclear] | 6.37 [unclear] | 6.88 | 9.63 | 48.1 | 72.2 |
+| freq(Hz) | 3.98 | 5.56 | 6.02 | 6.37 | 6.88 | 9.63 | 48.1 | 72.2 |
 
 [stamp: A04062, overlapping FREQ.CONT 2 and 3 values]
 
@@ -1272,9 +1282,9 @@ modulator the timbre changes.
 
 | | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 |
 |---|---|---|---|---|---|---|---|---|
-| $B4-$B6 | [shaded, label illegible] | [shaded, R] | AMS | AMS | / | PMS | PMS | PMS |
+| $B4-$B6 | [shaded, L] | [shaded, R] | AMS | AMS | / | PMS | PMS | PMS |
 
-[TN: D7 and D6 are shaded in the original; the D6 cell shows a faint "R", the D7 label is not legible.]
+[TN: D7 and D6 are shaded in the original; the D6 cell shows a faint "R", the D7 label is legible only in the other scan.]
 
 | PMS | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 |
 |---|---|---|---|---|---|---|---|---|
@@ -1385,7 +1395,7 @@ depending on the configured voice parameters and total level.
 
 | Item | Symbol | Min | Typ | Max | Unit |
 |---|---|---|---|---|---|
-| Supply voltage | Vcc | 4.75 [unclear] | 5.0 [unclear] | 5.25 | V |
+| Supply voltage | Vcc | 4.75 | 5.0 | 5.25 | V |
 | | GND | | 0 | | V |
 
 [stamp: A04062, printed over the Min/Typ values of the Vcc row]
