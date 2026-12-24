@@ -327,29 +327,39 @@ func TestVDP_VSRAMChangeTracking_FullScreen(t *testing.T) {
 	vdp.vsram[0] = 0x00
 	vdp.vsram[1] = 0x0A // Plane A = 10
 
-	vdp.BeginScanline(0, 488)
+	vdp.BeginScanline(0, 3420)
 
-	// Simulate a mid-scanline VSRAM write: Plane A changes to 30
-	vdp.vsram[0] = 0x00
-	vdp.vsram[1] = 0x1E
-	vdp.vsramChanges = append(vdp.vsramChanges, vsramChange{
-		pixelX: 160,
-		addr:   0,
-		hi:     0x00,
-		lo:     0x1E,
-	})
-
-	// Full-screen mode should return snapshot (pre-write) value
-	va := vdp.vScrollValue(0, false)
-	if va != 10 {
-		t.Errorf("full-screen should latch at scanline start: expected 10, got %d", va)
+	check := func(when string, planeB bool, want int) {
+		t.Helper()
+		for _, x := range []int{0, 200} {
+			if got := vdp.vScrollValue(x, planeB); got != want {
+				t.Errorf("%s, x=%d, plane B %v: V scroll %d, want %d", when, x, planeB, got, want)
+			}
+		}
 	}
 
-	// Even at a pixel past the write, full-screen mode still uses snapshot
-	va2 := vdp.vScrollValue(200, false)
-	if va2 != 10 {
-		t.Errorf("full-screen past write pixel: expected 10, got %d", va2)
-	}
+	vdp.WriteControl(0, 0x4000) // VSRAM address 0
+	vdp.WriteControl(0, 0x0010)
+
+	// A write during the display applies to the whole line.
+	vdp.WriteData(displayEndSystemCycles/2, 30)
+	check("write during the display", false, 30)
+
+	// The last write before the display end is the one used.
+	vdp.WriteControl(displayEndSystemCycles/2, 0x4000)
+	vdp.WriteControl(displayEndSystemCycles/2, 0x0010)
+	vdp.WriteData(displayEndSystemCycles-1, 40)
+	check("write just before the display end", false, 40)
+
+	// A write from the display end on applies to the next line.
+	vdp.WriteControl(displayEndSystemCycles, 0x4000)
+	vdp.WriteControl(displayEndSystemCycles, 0x0010)
+	vdp.WriteData(displayEndSystemCycles, 50)
+	check("write at the display end", false, 40)
+	check("write to the other plane", true, 0)
+
+	vdp.BeginScanline(3420, 3420)
+	check("next line", false, 50)
 }
 
 func TestVDP_VSRAMChangeTracking_Per2Cell(t *testing.T) {

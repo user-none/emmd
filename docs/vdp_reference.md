@@ -1166,8 +1166,12 @@ not displayed; V30 displays the full screen.
   Racing and Super Monaco GP lose parts of the picture if full screen vertical
   scroll writes do. The exact load point is unvalidated.
 - None of these sources says when VSRAM is read. For full screen vertical
-  scroll the start of the line (H counter $00) is an assumption and needs
-  hardware validation.
+  scroll, one value for the whole line that includes the writes made up to the
+  display end is an assumption and needs hardware validation. An H-int that
+  waits for a long 68000 instruction puts the handler's write after the start
+  of the line (H counter $00). Panorama Cotton, Ayrton Senna's Super Monaco GP
+  II and OutRun 2019 show stray rows if such a write misses the line. Burning
+  Force shows a stray row at its waterline if it does not.
 - With register $0A = 0, an H-int occurs on line 224 (V counter $E0) and V-int
   follows it by 14.7 us (a line is 63.7 us) (Genesis Software Manual Addendum
   #3; Genesis Software Development Manual Complement). The V-int is therefore

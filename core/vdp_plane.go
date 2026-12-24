@@ -202,17 +202,17 @@ func (v *VDP) vScrollValue(screenX int, planeB bool) int {
 		return int(uint16(v.vsram[addr])<<8 | uint16(v.vsram[addr+1]))
 	}
 
-	// Full-screen mode: VDP latches at scanline start
+	// Replay the changes up to the column start in per-2-cell mode, and up
+	// to the display end in full-screen mode, where the whole line uses one
+	// value (vdp_reference.md section 16).
+	lastPixelX := (screenX / 16) * 16
 	if vsMode == 0 {
-		return int(uint16(v.vsramSnapshot[addr])<<8 | uint16(v.vsramSnapshot[addr+1]))
+		lastPixelX = v.activeWidth() - 1
 	}
-
-	// Per-2-cell: replay changes up to column start pixel
-	columnPixelX := (screenX / 16) * 16
 	hi := v.vsramSnapshot[addr]
 	lo := v.vsramSnapshot[addr+1]
 	for _, c := range v.vsramChanges {
-		if c.pixelX > columnPixelX {
+		if c.pixelX > lastPixelX {
 			break
 		}
 		if c.addr == addr {
