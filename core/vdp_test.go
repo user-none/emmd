@@ -3,7 +3,10 @@
 
 package core
 
-import "testing"
+import (
+	"encoding/binary"
+	"testing"
+)
 
 // makeTestVDP creates a VDP configured for NTSC (isPAL=false).
 // makeTestVDP returns an NTSC VDP in Mega Drive mode (register 1 bit 2), so
@@ -885,39 +888,55 @@ func TestVDP_DMAFill_InitialWriteToCRAM(t *testing.T) {
 	}
 }
 
+// TestVDP_DMACopy checks the words left by a VRAM copy. Source and destination
+// both address the other byte of the word (vdp_reference.md section 13).
 func TestVDP_DMACopy(t *testing.T) {
-	vdp := makeTestVDP()
-	// Pre-populate VRAM source data
-	vdp.vram[0x100] = 0xAA
-	vdp.vram[0x101] = 0xBB
-	vdp.vram[0x102] = 0xCC
-
-	// Enable DMA
-	vdp.WriteControl(0, 0x8114)
-	// Auto-increment = 1
-	vdp.WriteControl(0, 0x8F01)
-	// DMA length = 3
-	vdp.WriteControl(0, 0x9303)
-	vdp.WriteControl(0, 0x9400)
-	// DMA source (within VRAM): reg 21=0x00, reg 22=0x01 -> source=0x0100
-	vdp.WriteControl(0, 0x9500)
-	vdp.WriteControl(0, 0x9601)
-	// DMA copy mode: reg 23 bits 7:6 = 11 -> 0xC0
-	vdp.WriteControl(0, 0x97C0)
-
-	// Set up VRAM write at address 0x0200 with CD5=1
-	vdp.WriteControl(0, 0x4200) // addr low = 0x0200
-	vdp.WriteControl(0, 0x00C0) // CD5=1, CD4=1 (copy), upper addr = 0
-
-	// Verify copied data
-	if vdp.vram[0x200] != 0xAA {
-		t.Errorf("VRAM[0x200] expected 0xAA, got 0x%02X", vdp.vram[0x200])
+	source := []uint16{0x1122, 0x3344, 0x5566, 0x7788, 0x99AA, 0xBBCC}
+	tests := []struct {
+		name          string
+		src, dst      uint16
+		inc, length   uint16
+		want          []uint16
+		wantSourceReg uint16
+	}{
+		{"even length", 0x1000, 0x2000, 1, 4, []uint16{0x1122, 0x3344, 0xF00D}, 0x1004},
+		{"odd length", 0x1000, 0x2000, 1, 3, []uint16{0x1122, 0xF044, 0xF00D}, 0x1003},
+		{"increment 2", 0x1000, 0x2000, 2, 3, []uint16{0xF022, 0xF011, 0xF044, 0xF00D}, 0x1003},
+		{"odd destination", 0x1000, 0x2001, 1, 9, []uint16{0x220D, 0x4411, 0x6633, 0x8855, 0xAA77, 0xF00D}, 0x1009},
+		{"odd source", 0x1001, 0x2000, 1, 9, []uint16{0x4411, 0x6633, 0x8855, 0xAA77, 0xF099, 0xF00D}, 0x100A},
+		{"odd source and destination", 0x1001, 0x2001, 1, 9, []uint16{0x110D, 0x3344, 0x5566, 0x7788, 0x99AA, 0xF00D}, 0x100A},
+		{"overlap", 0x1000, 0x1001, 1, 10, []uint16{0x2222, 0x2222, 0x2222, 0x2222, 0x2222, 0xBB22}, 0x100A},
 	}
-	if vdp.vram[0x201] != 0xBB {
-		t.Errorf("VRAM[0x201] expected 0xBB, got 0x%02X", vdp.vram[0x201])
-	}
-	if vdp.vram[0x202] != 0xCC {
-		t.Errorf("VRAM[0x202] expected 0xCC, got 0x%02X", vdp.vram[0x202])
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			vdp := makeTestVDP()
+			for i := range 8 {
+				binary.BigEndian.PutUint16(vdp.vram[0x2000+i*2:], 0xF00D)
+			}
+			for i, w := range source {
+				binary.BigEndian.PutUint16(vdp.vram[0x1000+i*2:], w)
+			}
+
+			vdp.WriteControl(0, 0x8114) // DMA enable
+			vdp.WriteControl(0, 0x8F00|tt.inc)
+			vdp.WriteControl(0, 0x9300|tt.length)
+			vdp.WriteControl(0, 0x9400)
+			vdp.WriteControl(0, 0x9500|tt.src&0xFF)
+			vdp.WriteControl(0, 0x9600|tt.src>>8)
+			vdp.WriteControl(0, 0x97C0) // VRAM copy
+			vdp.WriteControl(0, tt.dst&0x3FFF)
+			vdp.WriteControl(0, 0x00C0|tt.dst>>14)
+
+			for i, want := range tt.want {
+				addr := int(tt.dst&^1) + i*2
+				if got := binary.BigEndian.Uint16(vdp.vram[addr:]); got != want {
+					t.Errorf("VRAM[0x%04X] = 0x%04X, want 0x%04X", addr, got, want)
+				}
+			}
+			if got := uint16(vdp.regs[22])<<8 | uint16(vdp.regs[21]); got != tt.wantSourceReg {
+				t.Errorf("source registers = 0x%04X, want 0x%04X", got, tt.wantSourceReg)
+			}
+		})
 	}
 }
 

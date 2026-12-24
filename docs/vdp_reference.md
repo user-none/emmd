@@ -970,24 +970,36 @@ Uses a two-step "fill pending" mechanism:
 
 The 68K CPU is **not** halted during VRAM fill.
 
-Sega's description of a word fill with auto-increment 1 differs from the rule
-above: at an even address the low byte is written to the address, the high
-byte to address + 1, and the high byte at each following step; at an odd
-address the high byte goes to address - 1 and the low byte to the address.
-Sega's own examples are inconsistent (Example 2 labels the following steps
-"lower"), so this needs validation against hardware.
+Sega's fill examples (Mega Drive Software Development Manual pages 32 and 33)
+number the two bytes of a word the other way round from its word write tables
+(page 20), which put the high byte at the even address. In the examples a word
+fill at an even address writes the low byte to the address, the high byte to
+address + 1, and then the high byte at each step of the auto-increment; at an
+odd address the high byte goes to address - 1 and the low byte to the address.
+With `n` in the examples standing for `vram[n ^ 1]`, they give the rule above.
+The "lower" labels on the following steps in the English versions of Example 2
+are not in the Japanese original.
 
 ### VRAM Copy
 
 Byte-by-byte copy within VRAM:
 
-1. Read byte from `vram[source]`
-2. Write byte to `vram[destination]`
+1. Read byte from `vram[source ^ 1]`
+2. Write byte to `vram[destination ^ 1]`
 3. Source += 1 (linear)
 4. Destination += auto-increment
 5. Length -= 1
 
 Source uses registers $15-$16 as a 16-bit VRAM byte address (not shifted).
+
+The XOR with 1 makes no difference when source, destination and length are even
+and the auto-increment is 1. In other cases it does: copying 3 bytes from a word
+pair `1122 3344` to an even address writes `22`, `11` and `44`, and leaves the
+high byte of the second destination word as it was. A VDP port access test ROM
+expects these results for odd addresses, odd lengths, auto-increments of 0, 1, 2
+and 4, and overlapping areas. Sega's copy example (Mega Drive Software
+Development Manual page 34) shows the bytes in plain order; it agrees if it uses
+the byte numbering of the fill examples.
 
 The 68K CPU is **not** halted during VRAM copy.
 
@@ -1029,7 +1041,7 @@ When a 16-bit write targets an odd VRAM address:
 
 This occurs because VRAM address bit 0 is used internally for byte-lane selection,
 not address decode. The same mechanism causes the `address ^ 1` behavior in VRAM
-fill and the 8-bit VRAM read mode.
+fill, VRAM copy and the 8-bit VRAM read mode.
 
 ### Odd-Address Read
 

@@ -256,11 +256,13 @@ func (v *VDP) executeDMACopy(cycle uint64) {
 
 	inc := v.autoIncrement()
 
-	// Byte-by-byte copy: source increments linearly, dest by auto-increment
+	// Byte-by-byte copy: source increments linearly, dest by auto-increment.
+	// Like the fill, both address the other byte of the word
+	// (vdp_reference.md section 13).
 	for i := uint32(0); i < length; i++ {
 		srcAddr := source & 0xFFFF
 		dstAddr := v.address & 0xFFFF
-		v.vram[dstAddr] = v.vram[srcAddr]
+		v.vram[dstAddr^1] = v.vram[srcAddr^1]
 		source++
 		v.address += inc
 	}
