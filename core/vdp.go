@@ -70,6 +70,7 @@ type VDP struct {
 	vipStatus            bool   // Status bit 7: set at VBlank start, cleared by a status read
 	spriteOverflow       bool   // Bit 6: too many sprites on a scanline
 	spriteCollision      bool   // Bit 5: two sprite pixels overlap
+	spriteDotLimit       bool   // The last line drawn used all of its sprite pixels (not saved)
 	vBlank               bool   // Bit 3: in VBlank
 	dmaEndCycle          uint64 // time in system cycles at which the current DMA completes (0 = idle)
 	dma68KEnd            uint64 // time in system cycles at which the last 68K memory to VDP DMA completes

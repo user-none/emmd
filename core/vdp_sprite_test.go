@@ -275,6 +275,121 @@ func TestVDP_RenderSprites_X0Masking(t *testing.T) {
 	}
 }
 
+// setupDotLimitSprites puts an X=0 sprite first in the list on lines 1-8 and a
+// visible one at screen X 16 on lines 2-9, then fills line 1 with sprites off
+// the left edge until line 1 uses the given number of cells.
+func setupDotLimitSprites(vdp *VDP, cells int) {
+	const satBase = 0x8000
+	vdp.regs[1] = 0x44 // Display on, mode 5
+	vdp.regs[5] = 0x40 // SAT at 0x8000
+
+	// Tile 1: all color 3
+	for i := 32; i < 64; i++ {
+		vdp.vram[i] = 0x33
+	}
+	setupSpriteSAT(vdp, satBase, 0, 128+1, 4, 1, 1, false, false, false, 0, 1, 0)
+	setupSpriteSAT(vdp, satBase, 1, 128+2, 1, 1, 2, false, false, false, 0, 1, 128+16)
+	index := 2
+	for left := cells - 4; left > 0; index++ {
+		width := min(left, 4)
+		left -= width
+		link := index + 1
+		if left == 0 {
+			link = 0
+		}
+		setupSpriteSAT(vdp, satBase, index, 128+1, width, 1, link, false, false, false, 0, 1, 64)
+	}
+}
+
+// An X=0 sprite that is first on its line masks when the line before it used
+// all of its sprite pixels.
+func TestVDP_RenderSprites_X0MaskingAfterDotLimit(t *testing.T) {
+	for _, tt := range []struct {
+		name   string
+		reg12  uint8
+		cells  int
+		masked bool
+	}{
+		// The visible sprite adds a cell from line 2 on.
+		{"H32 below the limit", 0x00, 30, false},
+		{"H32 at the limit", 0x00, 32, true},
+		{"H32 over the limit", 0x00, 36, true},
+		{"H40 below the limit", 0x81, 38, false},
+		{"H40 at the limit", 0x81, 40, true},
+		{"H40 over the limit", 0x81, 44, true},
+	} {
+		t.Run(tt.name, func(t *testing.T) {
+			vdp := makeTestVDP()
+			vdp.regs[12] = tt.reg12
+			setupDotLimitSprites(vdp, tt.cells)
+
+			// Masked sprites still use up pixels, so masking carries on
+			// from line to line.
+			for line := 1; line <= 8; line++ {
+				clear(vdp.lineBufSpr[:])
+				vdp.renderSprites(line)
+				if line < 2 {
+					continue
+				}
+				if masked := sprColor(vdp, 16) == 0; masked != tt.masked {
+					t.Errorf("line %d: masked = %v, want %v", line, masked, tt.masked)
+				}
+			}
+		})
+	}
+}
+
+// Only a displayed line before the current one counts: not a line with the
+// display off, and not the last line of the frame before.
+func TestVDP_RenderSprites_DotLimitCleared(t *testing.T) {
+	t.Run("display off", func(t *testing.T) {
+		vdp := makeTestVDP()
+		vdp.regs[12] = 0x81
+		setupDotLimitSprites(vdp, 40)
+		vdp.RenderScanline(1)
+		vdp.regs[1] &^= 0x40
+		vdp.RenderScanline(2)
+		vdp.regs[1] |= 0x40
+		clear(vdp.lineBufSpr[:])
+		// Line 3 has more cells than the limit but line 2 drew none.
+		vdp.renderSprites(3)
+		if sprColor(vdp, 16) == 0 {
+			t.Error("sprite masked after a line with the display off")
+		}
+	})
+
+	t.Run("first line", func(t *testing.T) {
+		vdp := makeTestVDP()
+		vdp.regs[12] = 0x81
+		setupDotLimitSprites(vdp, 40)
+		vdp.renderSprites(1)
+		// Move the X=0 sprite and the visible one to line 0.
+		vdp.vram[0x8001] = 128
+		vdp.vram[0x8009] = 128
+		clear(vdp.lineBufSpr[:])
+		vdp.renderSprites(0)
+		if sprColor(vdp, 16) == 0 {
+			t.Error("sprite on the first line masked by the frame before")
+		}
+	})
+}
+
+// Reaching the pixel limit exactly does not end the line: a sprite after it
+// still counts toward the sprite limit and sets the overflow flag.
+func TestVDP_SpriteOverflow_AtDotLimit(t *testing.T) {
+	const satBase = 0x8000
+	vdp := makeTestVDP()
+	vdp.regs[12] = 0x81
+	vdp.regs[5] = 0x40 // SAT at 0x8000
+	for i := 0; i < 21; i++ {
+		setupSpriteSAT(vdp, satBase, i, 128, 2, 1, (i+1)%21, false, false, false, 0, 1, 128)
+	}
+	vdp.renderSprites(0)
+	if !vdp.spriteOverflow {
+		t.Error("overflow not set by the 21st sprite after 20 sprites used 320 pixels")
+	}
+}
+
 func TestVDP_RenderSprites_VFlip(t *testing.T) {
 	vdp := makeTestVDP()
 	vdp.regs[12] = 0x81

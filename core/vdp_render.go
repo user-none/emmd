@@ -245,6 +245,7 @@ func (v *VDP) RenderScanline(line int) {
 
 	// Without the display the line is backdrop, whatever the mode.
 	if !v.displayEnabled() {
+		v.spriteDotLimit = false
 		fillPixels(pix, v.colors[v.regs[7]&pixelIndexMask])
 		return
 	}

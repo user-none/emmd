@@ -45,8 +45,14 @@ func (v *VDP) renderSprites(line int) {
 
 	spritesOnLine := 0
 	cellsOnLine := 0
-	firstSpriteFound := false
 	spriteIndex := 0
+
+	// An X=0 sprite masks the sprites after it when a sprite with another X
+	// is before it on the line, or when the line before used all of its
+	// sprite pixels. The first line has no line before it.
+	canMask := v.spriteDotLimit && line > 0
+	masked := false
+	v.spriteDotLimit = false
 
 	for i := 0; i < maxTotal; i++ {
 		// SAT entry: 8 bytes per sprite
@@ -82,13 +88,10 @@ func (v *VDP) renderSprites(line int) {
 			// Byte 6-7: X position (9 bits)
 			xRaw := int(uint16(v.vram[(entryAddr+6)&0xFFFF])<<8|uint16(v.vram[(entryAddr+7)&0xFFFF])) & 0x01FF
 
-			// X=0 masking: if xRaw is 0 and we already found a sprite on this line,
-			// mask all remaining sprites
-			if xRaw == 0 && firstSpriteFound {
-				break
-			}
 			if xRaw != 0 {
-				firstSpriteFound = true
+				canMask = true
+			} else if canMask {
+				masked = true
 			}
 
 			// Row of the sprite on this line, then its cell row and tile
@@ -103,8 +106,12 @@ func (v *VDP) renderSprites(line int) {
 			cellAttr := attr &^ (entryVFlip | entryTileMask)
 
 			// The pixel limit is a whole number of cells. Cells off screen
-			// count toward it.
-			for cell := 0; cell < min(hSizeCells, maxCells-cellsOnLine); cell++ {
+			// and masked sprites count toward it.
+			visibleCells := min(hSizeCells, maxCells-cellsOnLine)
+			if masked {
+				visibleCells = 0
+			}
+			for cell := 0; cell < visibleCells; cell++ {
 				// Tiles are in column order; H flip mirrors the columns.
 				cellCol := cell
 				if attr&entryHFlip != 0 {
@@ -114,6 +121,7 @@ func (v *VDP) renderSprites(line int) {
 				v.drawSpriteCell(v.cellPixels(cellAttr|tile&entryTileMask, tileRow), xRaw-128+cell*8, width)
 			}
 			cellsOnLine += hSizeCells
+			v.spriteDotLimit = cellsOnLine >= maxCells
 			if cellsOnLine > maxCells {
 				break
 			}

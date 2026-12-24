@@ -764,6 +764,15 @@ sprite on the same scanline had a non-zero X position, all subsequent sprites on
 that scanline are masked. This is commonly used to hide sprites at screen edges
 during scrolling.
 
+The previous sprite is not needed when the scanline before reached its pixel
+limit (256 in H32, 320 in H40): an X=0 sprite that is first on the line then
+masks too. Reaching the limit exactly is enough. Masked sprites are not drawn
+but still use up pixels of the line's limit.
+
+Unconfirmed: that the first line of the screen and a line after one with the
+display off count as having no such line before them, and that masked sprites
+also count toward the sprites-per-line limit and its overflow flag.
+
 ### Sprite Collision
 
 When two non-transparent sprite pixels overlap at the same position, the collision
