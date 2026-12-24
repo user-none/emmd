@@ -52,6 +52,13 @@ type IO struct {
 	p1Ctrl byte // Port 1 ctrl register (1=output, 0=input)
 	p2Data byte // Port 2 data register
 	p2Ctrl byte // Port 2 ctrl register
+	p3Data byte // Port 3 (expansion) data register
+	p3Ctrl byte // Port 3 ctrl register
+
+	// Serial registers of ports 1-3. Nothing serial is connected, so they
+	// only hold what is written: no data is sent or received.
+	txData [3]byte
+	sCtrl  [3]byte
 
 	// 6-button controller state machine (only active when SixButton is true)
 	p1THState    uint8  // Current state counter (0-7)
@@ -77,10 +84,15 @@ func NewIO(vdp *VDP, psg *sn76489.SN76489, ym2612 *YM2612, consoleRegion Console
 	}
 }
 
-// ReadRegister reads an I/O register by address.
+// sCtrlWritable is the writable part of S-Ctrl: BPS1-0, SIN, SOUT and RINT.
+// Bits 2-0 (RERR, RRDY, TFUL) are read-only status.
+const sCtrlWritable = 0xF8
+
+// ReadRegister reads an I/O register by address. The registers are at the odd
+// addresses; the even address before each one reads the same register.
 // cycle is the current time in system cycles, used for 6-button timeout detection.
 func (io *IO) ReadRegister(cycle uint64, addr uint32) byte {
-	switch addr {
+	switch addr | 1 {
 	case 0xA10001:
 		// Version register: bit 7 = overseas, bit 6 = PAL,
 		// bit 5 = no expansion (1), bits 3-0 = hardware version
@@ -96,11 +108,28 @@ func (io *IO) ReadRegister(cycle uint64, addr uint32) byte {
 		return io.readPort1(cycle)
 	case 0xA10005:
 		return io.readPort2(cycle)
+	case 0xA10007:
+		return io.readPort3()
 	case 0xA10009:
 		return io.p1Ctrl
 	case 0xA1000B:
 		return io.p2Ctrl
+	case 0xA1000D:
+		return io.p3Ctrl
+	case 0xA1000F:
+		return io.txData[0]
+	case 0xA10013:
+		return io.sCtrl[0]
+	case 0xA10015:
+		return io.txData[1]
+	case 0xA10019:
+		return io.sCtrl[1]
+	case 0xA1001B:
+		return io.txData[2]
+	case 0xA1001F:
+		return io.sCtrl[2]
 	default:
+		// RxData ($A10011, $A10017, $A1001D): nothing received
 		return 0x00
 	}
 }
@@ -167,7 +196,30 @@ func (io *IO) WriteRegister(cycle uint64, addr uint32, val byte) {
 		io.p1Ctrl = val
 	case 0xA1000B:
 		io.p2Ctrl = val
+	case 0xA10007:
+		io.p3Data = val
+	case 0xA1000D:
+		io.p3Ctrl = val
+	case 0xA1000F:
+		io.txData[0] = val
+	case 0xA10013:
+		io.sCtrl[0] = val & sCtrlWritable
+	case 0xA10015:
+		io.txData[1] = val
+	case 0xA10019:
+		io.sCtrl[1] = val & sCtrlWritable
+	case 0xA1001B:
+		io.txData[2] = val
+	case 0xA1001F:
+		io.sCtrl[2] = val & sCtrlWritable
 	}
+}
+
+// readPort3 reads the expansion port, which has nothing connected: input
+// pins are pulled high. Bit 7 has no pin and reads back as written.
+func (io *IO) readPort3() byte {
+	latched := io.p3Ctrl | 0x80
+	return io.p3Data&latched | ^latched
 }
 
 // readPort1 reads Player 1 controller data, combining output pins from the

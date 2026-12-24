@@ -165,6 +165,10 @@ func TestSerialize_RoundTrip(t *testing.T) {
 	e.ym2612.lfoFreq = 5
 	e.io.p1Ctrl = 0x40
 	e.io.p2THState = 4
+	e.io.p3Data = 0x85
+	e.io.p3Ctrl = 0x0F
+	e.io.txData = [3]byte{0x11, 0x22, 0x33}
+	e.io.sCtrl = [3]byte{0x48, 0x90, 0xF8}
 	e.z80Mem.bankRegister = 0x1A3
 	e.filterPrevL = 0.25
 
@@ -186,6 +190,10 @@ func TestSerialize_RoundTrip(t *testing.T) {
 	e.ym2612.lfoFreq = 0
 	e.io.p1Ctrl = 0
 	e.io.p2THState = 0
+	e.io.p3Data = 0
+	e.io.p3Ctrl = 0
+	e.io.txData = [3]byte{}
+	e.io.sCtrl = [3]byte{}
 	e.z80Mem.bankRegister = 0
 	e.filterPrevL = 0
 
@@ -209,6 +217,14 @@ func TestSerialize_RoundTrip(t *testing.T) {
 		{"ym lfoFreq", int(e.ym2612.lfoFreq), 5},
 		{"io p1Ctrl", int(e.io.p1Ctrl), 0x40},
 		{"io p2THState", int(e.io.p2THState), 4},
+		{"io p3Data", int(e.io.p3Data), 0x85},
+		{"io p3Ctrl", int(e.io.p3Ctrl), 0x0F},
+		{"io txData 1", int(e.io.txData[0]), 0x11},
+		{"io txData 2", int(e.io.txData[1]), 0x22},
+		{"io txData 3", int(e.io.txData[2]), 0x33},
+		{"io sCtrl 1", int(e.io.sCtrl[0]), 0x48},
+		{"io sCtrl 2", int(e.io.sCtrl[1]), 0x90},
+		{"io sCtrl 3", int(e.io.sCtrl[2]), 0xF8},
 		{"z80 bank", int(e.z80Mem.bankRegister), 0x1A3},
 	}
 	for _, c := range checks {

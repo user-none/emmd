@@ -63,15 +63,85 @@ func TestIO_ReadRegister_ControllerData(t *testing.T) {
 	}
 }
 
-func TestIO_ReadRegister_Unknown(t *testing.T) {
-	vdp := NewVDP(false)
-	psg := sn76489.New(3579545, 48000, psgBufferSize, sn76489.Sega)
-	ym := NewYM2612()
-	io := NewIO(vdp, psg, ym, ConsoleUSA)
+func TestIO_Port3_NothingAttached(t *testing.T) {
+	io := createTestEmulator().io
 
-	val := io.ReadRegister(0, 0xA10007)
-	if val != 0x00 {
-		t.Errorf("expected 0x00 for unknown register, got 0x%02X", val)
+	if got := io.ReadRegister(0, 0xA10007); got != 0x7F {
+		t.Errorf("power-on data = 0x%02X, want 0x7F", got)
+	}
+	if got := io.ReadRegister(0, 0xA1000D); got != 0x00 {
+		t.Errorf("power-on ctrl = 0x%02X, want 0x00", got)
+	}
+
+	tests := []struct{ ctrl, data, want byte }{
+		{0x00, 0x00, 0x7F}, // all inputs: pins pulled high
+		{0x00, 0x80, 0xFF}, // bit 7 has no pin and reads back as written
+		{0x7F, 0x55, 0x55}, // all outputs: written value
+		{0x7F, 0xAA, 0xAA},
+		{0x40, 0x00, 0x3F}, // only TH is an output
+		{0x0F, 0x05, 0x75},
+	}
+	for _, tt := range tests {
+		io.WriteRegister(0, 0xA1000D, tt.ctrl)
+		io.WriteRegister(0, 0xA10007, tt.data)
+		if got := io.ReadRegister(0, 0xA10007); got != tt.want {
+			t.Errorf("ctrl 0x%02X data 0x%02X: read 0x%02X, want 0x%02X", tt.ctrl, tt.data, got, tt.want)
+		}
+	}
+}
+
+func TestIO_SerialRegisters(t *testing.T) {
+	io := createTestEmulator().io
+
+	// A different value goes in every register before any is read, so a
+	// register that shares storage with another one shows up.
+	tests := []struct {
+		name        string
+		addr        uint32
+		write, want byte
+	}{
+		{"TxData 1", 0xA1000F, 0x55, 0x55},
+		{"RxData 1", 0xA10011, 0xFF, 0x00},
+		{"S-Ctrl 1", 0xA10013, 0xFF, 0xF8}, // bits 2-0 are read-only status
+		{"TxData 2", 0xA10015, 0xAA, 0xAA},
+		{"RxData 2", 0xA10017, 0xFF, 0x00},
+		{"S-Ctrl 2", 0xA10019, 0x37, 0x30},
+		{"TxData 3", 0xA1001B, 0xCC, 0xCC},
+		{"RxData 3", 0xA1001D, 0xFF, 0x00},
+		{"S-Ctrl 3", 0xA1001F, 0xC8, 0xC8},
+	}
+	for _, tt := range tests {
+		if got := io.ReadRegister(0, tt.addr); got != 0 {
+			t.Errorf("%s at power-on = 0x%02X, want 0", tt.name, got)
+		}
+	}
+	for _, tt := range tests {
+		io.WriteRegister(0, tt.addr, tt.write)
+	}
+	for _, tt := range tests {
+		if got := io.ReadRegister(0, tt.addr); got != tt.want {
+			t.Errorf("%s = 0x%02X, want 0x%02X", tt.name, got, tt.want)
+		}
+	}
+}
+
+func TestIO_WordAccess(t *testing.T) {
+	bus := createTestEmulator().bus
+
+	// Only the low byte of a word write is used, and a read returns the
+	// register in both bytes.
+	for _, addr := range []uint32{0xA10008, 0xA1000A, 0xA1000C, 0xA1000E, 0xA10014, 0xA1001A} {
+		bus.Write16(addr, 0x55AA)
+		if got := bus.Read16(addr); got != 0xAAAA {
+			t.Errorf("word read of $%06X = 0x%04X, want 0xAAAA", addr, got)
+		}
+		if got := bus.Read8(addr); got != 0xAA {
+			t.Errorf("byte read of $%06X = 0x%02X, want 0xAA", addr, got)
+		}
+	}
+	bus.Write32(0xA10008, 0x11223344)
+	if got := bus.Read32(0xA10008); got != 0x22224444 {
+		t.Errorf("long read of $A10008 = 0x%08X, want 0x22224444", got)
 	}
 }
 

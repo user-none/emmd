@@ -478,7 +478,8 @@ Common composite values (no expansion unit):
 | $E0 | Europe PAL (Mega Drive) |
 
 The I/O registers accept byte and word access; on a word access only the lower
-byte is meaningful.
+byte is meaningful. A word read returns the register in both bytes, so the even
+address before each register reads the same value.
 
 #### 6.2.2 Data Registers ($A10003, $A10005, $A10007)
 
