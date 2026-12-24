@@ -70,9 +70,9 @@ func TestZ80Memory_YM2612Write(t *testing.T) {
 func TestZ80Memory_UnusedRange(t *testing.T) {
 	mem := makeTestZ80Memory()
 
-	// 0x6001-0x7EFF returns 0xFF
-	if got := mem.Read(0x6001); got != 0xFF {
-		t.Errorf("unused range read at 0x6001: expected 0xFF, got 0x%02X", got)
+	// 0x6100-0x7EFF returns 0xFF
+	if got := mem.Read(0x6100); got != 0xFF {
+		t.Errorf("unused range read at 0x6100: expected 0xFF, got 0x%02X", got)
 	}
 	if got := mem.Read(0x7EFF); got != 0xFF {
 		t.Errorf("unused range read at 0x7EFF: expected 0xFF, got 0x%02X", got)
@@ -163,6 +163,29 @@ func TestZ80Memory_BankRegisterSpecificValue(t *testing.T) {
 
 	if mem.bankRegister != 0x100 {
 		t.Errorf("bank register: expected 0x100, got 0x%03X", mem.bankRegister)
+	}
+}
+
+func TestZ80Memory_BankRegisterMirror(t *testing.T) {
+	mem := makeTestZ80Memory()
+
+	// A program may move to the next address after each of the nine writes.
+	const bank uint16 = 0x1A5
+	for i := uint16(0); i < 9; i++ {
+		mem.Write(0x6000+i, uint8(bank>>i&1))
+	}
+	if mem.bankRegister != bank {
+		t.Errorf("nine writes to 0x6000-0x6008: bank = 0x%03X, want 0x%03X", mem.bankRegister, bank)
+	}
+
+	mem.bankRegister = 0
+	mem.Write(0x60FF, 0x01)
+	if mem.bankRegister != 0x100 {
+		t.Errorf("write to 0x60FF: bank = 0x%03X, want 0x100", mem.bankRegister)
+	}
+	mem.Write(0x6100, 0x01)
+	if mem.bankRegister != 0x100 {
+		t.Errorf("write to 0x6100 changed the bank to 0x%03X", mem.bankRegister)
 	}
 }
 

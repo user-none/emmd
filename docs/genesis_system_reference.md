@@ -159,8 +159,8 @@ port space is unused on the Genesis.
 | $0000-$1FFF | 8 KB | Z80 RAM (program and data) |
 | $2000-$3FFF | 8 KB | Z80 RAM mirror |
 | $4000-$5FFF | 8 KB | YM2612 ports (4 registers, heavily mirrored) |
-| $6000 | 1 byte | Bank address register (write-only; reads return $FF) |
-| $6001-$7EFF | | Unused (reads return $FF) |
+| $6000-$60FF | 256 bytes | Bank address register, mirrored (write-only; reads return $FF) |
+| $6100-$7EFF | | Unused (reads return $FF) |
 | $7F00-$7F1F | 32 bytes | VDP ports (same layout as 68K $C00000-$C0001F) |
 | $7F20-$7FFF | | Reserved (accessing can lock the system) |
 | $8000-$FFFF | 32 KB | 68K address space bank window |
@@ -203,6 +203,12 @@ shifts in one bit:
 ```
 bank_register = (bank_register >> 1) | ((written_value & 1) << 8)
 ```
+
+The register is mirrored above $6000. Sega documents only $6000 and tells
+programs not to use the addresses after it, but software exists that makes the
+nine writes to $6000-$6008. The end of the mirror at $60FF is unconfirmed;
+Sega's emulator setup in the Development Manual Complement assigns $6000-$63FF
+to the bank register.
 
 After reset, the bank register defaults to $000 (all zero), mapping $8000-$FFFF
 to 68K addresses $000000-$007FFF (beginning of cartridge ROM).

@@ -10,8 +10,8 @@ package core
 //	0x0000-0x1FFF  Z80 RAM (8KB)
 //	0x2000-0x3FFF  Z80 RAM mirror
 //	0x4000-0x5FFF  YM2612 ports
-//	0x6000         Bank register (write-only, bit-by-bit)
-//	0x6001-0x7EFF  Unused (reads return 0xFF)
+//	0x6000-0x60FF  Bank register, mirrored (write-only, bit-by-bit)
+//	0x6100-0x7EFF  Unused (reads return 0xFF)
 //	0x7F00-0x7F1F  VDP ports (data, control, HV counter, PSG)
 //	0x7F20-0x7FFF  Reserved
 //	0x8000-0xFFFF  M68K bank window (32KB via bank register)
@@ -72,7 +72,7 @@ func (m *Z80Memory) Read(addr uint16) uint8 {
 			return 0xFF
 		}
 	case addr < 0x8000:
-		// Bank register (0x6000), unused (0x6001-0x7EFF), reserved (0x7F20-0x7FFF)
+		// Bank register (0x6000-0x60FF), unused (0x6100-0x7EFF), reserved (0x7F20-0x7FFF)
 		return 0xFF
 	default:
 		// M68K bank window (0x8000-0xFFFF)
@@ -93,8 +93,8 @@ func (m *Z80Memory) Write(addr uint16, val uint8) {
 	case addr < 0x6000:
 		// YM2612 ports
 		m.bus.ym2612.WritePort(uint8((addr-0x4000)&0x03), val)
-	case addr == 0x6000:
-		// Bank register: shift in bit 0, 9 bits total
+	case addr < 0x6100:
+		// Bank register and mirrors: shift in bit 0, 9 bits total
 		m.bankRegister = (m.bankRegister >> 1) | (uint16(val&1) << 8)
 	case addr >= 0x7F00 && addr < 0x7F20:
 		// VDP ports (0x7F00-0x7F1F): same layout as 68K $C00000-$C0001F.
@@ -110,7 +110,7 @@ func (m *Z80Memory) Write(addr uint16, val uint8) {
 			m.bus.psg.Write(val)
 		}
 	case addr < 0x8000:
-		// Unused (0x6001-0x7EFF) and reserved (0x7F20-0x7FFF): ignore writes
+		// Unused (0x6100-0x7EFF) and reserved (0x7F20-0x7FFF): ignore writes
 	default:
 		// M68K bank window (0x8000-0xFFFF). The 68K's TAS write-back
 		// check does not apply to Z80 writes.
