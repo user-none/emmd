@@ -357,6 +357,11 @@ resets the YM2612, whose manual gives a reset pulse of 192 of its master clock
 cycles, 24 us at 8 MHz. The YM2612 master clock is the 68K clock, so software
 waits at least 192 68K cycles (about 25 us).
 
+A shorter pulse resets the YM2612 too. Many games hold the reset for only 16 to 40
+68K cycles. Mega Games 3 (Europe, Asia) holds it for 36 while the YM2612's DAC is
+still on, does not turn the DAC off, and then plays music on channel 6, which the
+DAC would mute. The shortest pulse that works is not known.
+
 **Manual conflict - YM2612 reset time:** The 192 cycles are from the YM2612 part of
 the Japanese Complement (its page 36), as a standard value without a minimum. Both
 sound manuals print 26 ms (Japanese page 3, English page 2), about 1000 times as

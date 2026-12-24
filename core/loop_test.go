@@ -5,6 +5,7 @@ package core
 
 import (
 	"encoding/binary"
+	"reflect"
 	"testing"
 )
 
@@ -505,6 +506,65 @@ func TestLoop_ResetReleaseAtWriteTime(t *testing.T) {
 	}
 	if pc := e.z80.Registers().PC; pc != 0 {
 		t.Errorf("Z80 PC after reset release = %#x, want 0", pc)
+	}
+}
+
+func TestLoop_Z80ResetResetsYM2612(t *testing.T) {
+	e := busReqTestEmulator(t)
+	y := e.ym2612
+	write := func(reg, val uint8) {
+		y.WritePort(0, reg)
+		y.WritePort(1, val)
+	}
+
+	// A sounding note, the DAC, both timers and the LFO running
+	write(0x22, 0x0F)
+	write(0x24, 0xFF)
+	write(0x26, 0xFF)
+	write(0x27, 0x4F)
+	write(0x2A, 0x20)
+	write(0x2B, 0x80)
+	write(0x50, 0x1F)
+	write(0xA4, 0x22)
+	write(0xA0, 0x9A)
+	write(0xB0, 0x07)
+	write(0xB4, 0x00)
+	write(0x28, 0xF0)
+	for range 100 {
+		y.Step()
+	}
+	samples := y.nativeSampleCount
+	if !y.timerAOver || y.ch[0].op[0].egLevel != 0 {
+		t.Fatal("setup: the chip is not active before the reset")
+	}
+
+	// Asserting the reset puts the chip in its power-on state. Time and the
+	// sample already output are kept.
+	e.bus.Write16(0xA11200, 0x0000)
+	if y.nativeSampleCount != samples {
+		t.Errorf("sample count = %d, want %d", y.nativeSampleCount, samples)
+	}
+	if y.clock == nil {
+		t.Fatal("the reset removed the clock")
+	}
+	got, want := *y, *NewYM2612()
+	got.clock = nil
+	want.nativeSampleCount, want.lastOut = y.nativeSampleCount, y.lastOut
+	if !reflect.DeepEqual(got, want) {
+		t.Errorf("state after the reset:\n got %+v\nwant %+v", got, want)
+	}
+
+	// Only asserting it resets the chip, not releasing it or writing the
+	// same value again
+	e.bus.Write16(0xA11200, 0x0100)
+	write(0x2B, 0x80)
+	e.bus.Write16(0xA11200, 0x0100)
+	if !y.dacEnable {
+		t.Error("a write without a reset edge reset the YM2612")
+	}
+	e.bus.Write16(0xA11200, 0x0000)
+	if y.dacEnable {
+		t.Error("the second reset did not reset the YM2612")
 	}
 }
 

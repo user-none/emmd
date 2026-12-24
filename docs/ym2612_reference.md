@@ -113,7 +113,11 @@ and so on) do not exist.
 ### Reset
 
 The /IC reset pulse is 192 master clock cycles long, 24 us at 8 MHz (Japanese
-manual page 36). The value is in the "standard" column; no minimum is given.
+manual page 36). The value is in the "standard" column; no minimum is given. It
+initializes the internal registers (Japanese manual, /IC pin). On the console the
+pin is on the Z80 reset line ($A11200), and games show that shorter pulses work
+(`genesis_system_reference.md` section 4.2). The register values after a reset are
+not listed in the manuals; the same state as at power-on is assumed.
 
 **Manual conflict - reset time:** Sega's sound manuals print 26 ms (Japanese sound
 manual page 3, English manual page 2). See `genesis_system_reference.md` section

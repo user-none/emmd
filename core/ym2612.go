@@ -141,8 +141,20 @@ type YM2612 struct {
 
 // NewYM2612 creates a new YM2612 FM synthesizer.
 func NewYM2612() *YM2612 {
-	y := &YM2612{
-		dacSample: 0x80, // Center value: (0x80-128)<<6 = 0, no DC offset
+	y := &YM2612{}
+	y.Reset()
+	return y
+}
+
+// Reset puts the chip in its power-on state, as its /IC input does. The
+// clock, the sample count and the last output are not chip registers and are
+// kept.
+func (y *YM2612) Reset() {
+	*y = YM2612{
+		dacSample:         0x80, // Center value: (0x80-128)<<6 = 0, no DC offset
+		clock:             y.clock,
+		nativeSampleCount: y.nativeSampleCount,
+		lastOut:           y.lastOut,
 	}
 	// Initialize all channels with panning enabled (L+R)
 	for ch := range y.ch {
@@ -153,7 +165,6 @@ func NewYM2612() *YM2612 {
 			y.ch[ch].op[op].egLevel = 0x3FF // Silent
 		}
 	}
-	return y
 }
 
 // ReadPort reads from a YM2612 port (0-3).

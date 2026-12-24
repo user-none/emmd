@@ -316,12 +316,17 @@ func (e *Emulator) setBusRequest(req bool) {
 
 // setZ80Run applies a write to the reset register ($A11200). Releasing the
 // reset resets the Z80, which starts from $0000 at the time of the write.
+// The YM2612 is on the same reset line and is reset when it is asserted
+// (genesis_system_reference.md section 4.2).
 func (e *Emulator) setZ80Run(run bool) {
 	t := e.accessTime()
 	e.catchUpZ80(t)
-	if run && !e.bus.z80Reset {
+	switch {
+	case run && !e.bus.z80Reset:
 		e.z80.Reset()
 		e.z80Pos = max(e.z80Pos, t)
+	case !run && e.bus.z80Reset:
+		e.ym2612.Reset()
 	}
 	e.bus.z80Reset = run
 }
