@@ -415,16 +415,9 @@ func TestPhaseGen_Ch3EnableDisableTransitions(t *testing.T) {
 		t.Error("ch3 special mode: ops should have different phase increments")
 	}
 
-	// Disable ch3 special mode - note: phaseInc won't automatically revert
-	// until a frequency write triggers recomputation
+	// Disable ch3 special mode
 	y.WritePort(0, 0x27)
 	y.WritePort(1, 0x00)
-
-	// Rewrite channel frequency to trigger recomputation
-	y.WritePort(0, 0xA6)
-	y.WritePort(1, 0x22)
-	y.WritePort(0, 0xA2)
-	y.WritePort(1, 0x9A)
 
 	// Now all ops should share channel frequency again
 	if y.ch[2].op[0].phaseInc != y.ch[2].op[1].phaseInc {
@@ -725,17 +718,20 @@ func TestPhaseGen_Ch3FreqStoredWhenDisabled(t *testing.T) {
 	y.WritePort(0, 0x36)
 	y.WritePort(1, 0x01)
 
-	// Now enable ch3 special and rewrite LSB to trigger update
+	// The channel frequency is still 0
+	if y.ch[2].op[2].phaseInc != 0 {
+		t.Errorf("before enable: phaseInc got %d, want 0", y.ch[2].op[2].phaseInc)
+	}
+
+	// Now enable ch3 special
 	y.WritePort(0, 0x27)
 	y.WritePort(1, 0x40)
-	y.WritePort(0, 0xA8)
-	y.WritePort(1, 0x50) // Rewrite LSB
 
 	// Now phaseInc should reflect the stored freq
 	kc := computeKeyCode(0x550, 5)
 	expectedInc := computePhaseIncrement(0x550, 5, kc, 0, 1)
 	if y.ch[2].op[2].phaseInc != expectedInc {
-		t.Errorf("after enable+rewrite: phaseInc got %d, want %d",
+		t.Errorf("after enable: phaseInc got %d, want %d",
 			y.ch[2].op[2].phaseInc, expectedInc)
 	}
 }
@@ -753,7 +749,7 @@ func TestPhaseGen_Ch3EnableUsesStoredFreq(t *testing.T) {
 	y.WritePort(0, 0x27)
 	y.WritePort(1, 0x40)
 
-	// Write DT/MUL to trigger updatePhaseIncrement
+	// A DT/MUL write uses the stored freq too
 	y.WritePort(0, 0x3A) // ch2 op S3 = OP2 (op1)
 	y.WritePort(1, 0x01) // DT=0, MUL=1
 
@@ -1013,12 +1009,6 @@ func TestPhaseGen_Ch3DisableRevertsToChannelFreq(t *testing.T) {
 	y.WritePort(0, 0x27)
 	y.WritePort(1, 0x00)
 
-	// Rewrite channel freq to trigger recompute
-	y.WritePort(0, 0xA6)
-	y.WritePort(1, 0x22)
-	y.WritePort(0, 0xA2)
-	y.WritePort(1, 0x9A)
-
 	// All ops should now share the same phaseInc
 	inc0 := y.ch[2].op[0].phaseInc
 	for i := 1; i < 4; i++ {
@@ -1026,6 +1016,58 @@ func TestPhaseGen_Ch3DisableRevertsToChannelFreq(t *testing.T) {
 			t.Errorf("after disable: op%d phaseInc=%d should match op0=%d",
 				i, y.ch[2].op[i].phaseInc, inc0)
 		}
+	}
+}
+
+func TestPhaseGen_Ch3ModeChangeUpdatesOperators(t *testing.T) {
+	type freq struct {
+		fNum  uint16
+		block uint8
+	}
+	channel := freq{0x29A, 4}
+	// By operator index: S1 = $A9, S2 = $AA, S3 = $A8, S4 = the channel's
+	perOp := [4]freq{{0x400, 5}, {0x300, 3}, {0x550, 1}, channel}
+
+	check := func(t *testing.T, y *YM2612, want [4]freq) {
+		t.Helper()
+		for i, f := range want {
+			op := &y.ch[2].op[i]
+			kc := computeKeyCode(f.fNum, f.block)
+			if op.keyCode != kc {
+				t.Errorf("op%d keyCode: got %d, want %d", i, op.keyCode, kc)
+			}
+			if inc := computePhaseIncrement(f.fNum, f.block, kc, 3, 1); op.phaseInc != inc {
+				t.Errorf("op%d phaseInc: got %d, want %d", i, op.phaseInc, inc)
+			}
+		}
+	}
+
+	for _, mode := range []uint8{0x40, 0x80, 0xC0} {
+		y := NewYM2612()
+		write := func(reg, val uint8) {
+			y.WritePort(0, reg)
+			y.WritePort(1, val)
+		}
+		writeFreq := func(hi, lo uint8, f freq) {
+			write(hi, f.block<<3|uint8(f.fNum>>8))
+			write(lo, uint8(f.fNum))
+		}
+
+		// DT=3, MUL=1, so a wrong key code changes the increment too
+		for _, reg := range []uint8{0x32, 0x36, 0x3A, 0x3E} {
+			write(reg, 0x31)
+		}
+		writeFreq(0xA6, 0xA2, channel)
+		writeFreq(0xAD, 0xA9, perOp[0])
+		writeFreq(0xAE, 0xAA, perOp[1])
+		writeFreq(0xAC, 0xA8, perOp[2])
+		check(t, y, [4]freq{channel, channel, channel, channel})
+
+		write(0x27, mode)
+		check(t, y, perOp)
+
+		write(0x27, 0x00)
+		check(t, y, [4]freq{channel, channel, channel, channel})
 	}
 }
 

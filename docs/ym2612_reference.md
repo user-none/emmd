@@ -501,6 +501,14 @@ order. $A8/$AC is S3 (OP2), $A9/$AD is S1 (OP1), $AA/$AE is S2 (OP3).
 
 OP4 uses the standard channel 3 frequency registers.
 
+$A8-$AE can be written in any mode. They are used only while the special or CSM
+mode is on (Japanese manual page 16); in normal mode all four operators use
+$A2/$A6. The manuals do not say when a mode change takes effect. Streets of Rage 2
+and Streets of Rage 3 write all four frequencies in normal mode, then turn the
+special mode on with $27 and key the channel on without writing a frequency
+again, so the stored frequencies have to be used from the $27 write on. The same
+timing for turning the mode off is inferred.
+
 ### $B0-$B2 - Algorithm and Feedback
 
 | Bits | Field | Description |

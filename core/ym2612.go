@@ -270,8 +270,12 @@ func (y *YM2612) writeGlobalRegister(addr, val uint8) {
 		y.timerB.period = uint16(val)
 	case 0x27:
 		// Timer control / Channel 3 mode
-		// Bits 7-6: channel 3 mode
-		y.ch3Mode = (val >> 6) & 0x03
+		// Bits 7-6: channel 3 mode. It selects which frequencies the
+		// operators of channel 3 use.
+		if mode := (val >> 6) & 0x03; mode != y.ch3Mode {
+			y.ch3Mode = mode
+			y.updateChannelFrequency(2)
+		}
 		// Bit 0: Timer A load
 		y.timerALoad = val&0x01 != 0
 		// Bit 1: Timer B load
