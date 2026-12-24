@@ -60,9 +60,10 @@ type VDP struct {
 
 	// Control port state machine
 	writePending bool
-	code         uint8  // CD5-CD0 (6 bits)
-	address      uint16 // 16-bit VRAM/CRAM/VSRAM address
-	readBuffer   uint16 // Pre-fetch buffer for data reads
+	code         uint8     // CD5-CD0 (6 bits)
+	address      uint16    // 16-bit VRAM/CRAM/VSRAM address
+	readBuffer   uint16    // Pre-fetch buffer for data reads
+	lastWrites   [4]uint16 // Last data words written, oldest first
 
 	// Status
 	vIntPending          bool   // V-int request latch, cleared when the 68K acknowledges it
@@ -536,6 +537,7 @@ func (v *VDP) writeCRAM(val uint16, cycle uint64) {
 // WriteData writes to the VDP data port.
 func (v *VDP) WriteData(cycle uint64, val uint16) {
 	v.writePending = false
+	v.recordWrite(val)
 
 	// If a DMA fill is pending, the initial write goes through normal
 	// routing below, then the fill loop runs afterward.
@@ -593,6 +595,18 @@ func (v *VDP) ReadData() uint16 {
 	return result
 }
 
+// recordWrite keeps a data word written by the 68K or by DMA for unusedBits.
+func (v *VDP) recordWrite(val uint16) {
+	v.lastWrites = [4]uint16{v.lastWrites[1], v.lastWrites[2], v.lastWrites[3], val}
+}
+
+// unusedBits returns the bits read where the target only has the bits in used.
+// They come from the oldest of the last four data words written
+// (vdp_reference.md section 3).
+func (v *VDP) unusedBits(used uint16) uint16 {
+	return v.lastWrites[0] &^ used
+}
+
 // prefetch reads the next value into readBuffer based on current code and address.
 func (v *VDP) prefetch() {
 	target := v.code & 0x0F
@@ -604,16 +618,16 @@ func (v *VDP) prefetch() {
 	case target == 0x04: // VSRAM read
 		addr := v.address & 0x7F
 		if addr < 80 {
-			v.readBuffer = uint16(v.vsram[addr&0x7E])<<8 | uint16(v.vsram[(addr&0x7E)+1])
+			v.readBuffer = uint16(v.vsram[addr&0x7E])<<8 | uint16(v.vsram[(addr&0x7E)+1]) | v.unusedBits(0x07FF)
 		} else {
 			v.readBuffer = 0
 		}
 	case target == 0x08: // CRAM read
 		addr := v.address & 0x7F
-		v.readBuffer = uint16(v.cram[addr&0x7E])<<8 | uint16(v.cram[(addr&0x7E)+1])
+		v.readBuffer = uint16(v.cram[addr&0x7E])<<8 | uint16(v.cram[(addr&0x7E)+1]) | v.unusedBits(0x0EEE)
 	case target == 0x0C: // VRAM 8-bit read
 		addr := v.address & 0xFFFF
-		v.readBuffer = uint16(v.vram[addr^1])
+		v.readBuffer = uint16(v.vram[addr^1]) | v.unusedBits(0x00FF)
 	default:
 		v.readBuffer = 0
 	}

@@ -334,6 +334,64 @@ func TestVDP_VSRAMWriteRead_MaskedTo11Bits(t *testing.T) {
 	}
 }
 
+// TestVDP_ReadUnusedBits checks that the bits a read target does not have come
+// from the oldest of the last four words written, by the 68K or by DMA, to any
+// target.
+func TestVDP_ReadUnusedBits(t *testing.T) {
+	write := func(words ...uint16) func(*VDP) {
+		return func(vdp *VDP) {
+			for _, w := range words {
+				vdp.WriteData(0, w)
+			}
+		}
+	}
+	tests := []struct {
+		name  string
+		write func(*VDP)
+		read  uint16 // second command word
+		want  uint16
+	}{
+		{"CRAM", write(0x1111, 0x2222, 0xFFFF, 0x4444, 0x5555, 0x6666), 0x0020, 0xF357},
+		{"VSRAM", write(0x1111, 0x2222, 0xFFFF, 0x4444, 0x5555, 0x6666), 0x0010, 0xF923},
+		{"VRAM 8 bit", write(0x1111, 0x2222, 0xFFFF, 0x4444, 0x5555, 0x6666), 0x0030, 0xFFCD},
+		{"VRAM", write(0x1111, 0x2222, 0xFFFF, 0x4444, 0x5555, 0x6666), 0x0000, 0xABCD},
+		{"three writes", write(0xFFFF, 0xFFFF, 0xFFFF), 0x0020, 0x0246},
+		{"read target", func(vdp *VDP) {
+			vdp.WriteControl(0, 0x0100)
+			vdp.WriteControl(0, 0x0000)
+			write(0xF000, 0x2222, 0x3333, 0x4444)(vdp)
+		}, 0x0020, 0xF246},
+		{"DMA", func(vdp *VDP) {
+			vdp.SetBus(&mockBusReader{data: map[uint32]uint16{0: 0x1111, 2: 0xFFFF, 4: 0x2222, 6: 0x3333, 8: 0x4444}})
+			vdp.WriteControl(0, 0x8114)
+			vdp.WriteControl(0, 0x9305)
+			vdp.WriteControl(0, 0x9400)
+			vdp.WriteControl(0, 0x9500)
+			vdp.WriteControl(0, 0x9600)
+			vdp.WriteControl(0, 0x9700)
+			vdp.WriteControl(0, 0x4100)
+			vdp.WriteControl(0, 0x0080)
+		}, 0x0020, 0xF357},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			vdp := makeTestVDP()
+			vdp.WriteControl(0, 0x8F02)
+			vdp.WriteControl(0, 0x4100) // The words go to VRAM $0100
+			vdp.WriteControl(0, 0x0000)
+			tt.write(vdp)
+			vdp.vram[0], vdp.vram[1] = 0xAB, 0xCD
+			vdp.cram[0], vdp.cram[1] = 0x02, 0x46
+			vdp.vsram[0], vdp.vsram[1] = 0x01, 0x23
+			vdp.WriteControl(0, 0x0000)
+			vdp.WriteControl(0, tt.read)
+			if got := vdp.ReadData(); got != tt.want {
+				t.Errorf("got 0x%04X, want 0x%04X", got, tt.want)
+			}
+		})
+	}
+}
+
 func TestVDP_PrefetchOnReadSetup(t *testing.T) {
 	vdp := makeTestVDP()
 	vdp.WriteControl(0, 0x8F02)

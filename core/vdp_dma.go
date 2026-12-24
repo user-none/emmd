@@ -165,6 +165,7 @@ func (v *VDP) executeDMA68K(cycle uint64) {
 
 	for i := uint32(0); i < length; i++ {
 		word := v.bus.ReadWord(source & 0xFFFFFF)
+		v.recordWrite(word)
 
 		switch {
 		case target == 0x01: // VRAM

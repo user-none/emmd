@@ -21,6 +21,7 @@ func (v *VDP) buildState(w *fieldWriter) {
 	w.u8("code", v.code)
 	w.u16("address", v.address)
 	w.u16("readBuffer", v.readBuffer)
+	w.u16s("lastWrites", v.lastWrites[:])
 
 	w.flag("vIntPending", v.vIntPending)
 	w.flag("vipStatus", v.vipStatus)
@@ -54,6 +55,7 @@ func (v *VDP) decodeState(r *fieldReader) func() {
 	code := r.u8max("code", 0x3F)
 	address := r.u16("address")
 	readBuffer := r.u16("readBuffer")
+	lastWrites := r.u16s("lastWrites", len(v.lastWrites), 0xFFFF)
 
 	vIntPending := r.flag("vIntPending")
 	vipStatus := r.flag("vipStatus")
@@ -85,6 +87,7 @@ func (v *VDP) decodeState(r *fieldReader) func() {
 		v.code = code
 		v.address = address
 		v.readBuffer = readBuffer
+		copy(v.lastWrites[:], lastWrites)
 
 		v.vIntPending = vIntPending
 		v.vipStatus = vipStatus

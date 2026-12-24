@@ -247,6 +247,24 @@ immediately pre-fetches the value at the current address into an internal read
 buffer and increments the address by the auto-increment value. Subsequent data port
 reads return the pre-fetched value, then fetch the next.
 
+### Unused Bits in Data Port Reads
+
+CRAM, VSRAM and the 8-bit VRAM read do not supply all 16 bits:
+
+| Read | Bits supplied |
+|------|---------------|
+| CRAM | `$0EEE` |
+| VSRAM | `$07FF` |
+| 8-bit VRAM | `$00FF` |
+
+Sega marks the other CRAM bits as undefined (Mega Drive Software Development
+Manual page 24), leaves the VSRAM bits blank (page 25) and does not describe the
+8-bit read. A VDP port access test ROM expects the unused bits to hold the same
+bits of the oldest of the last four data words written. The four words match the
+depth of the write FIFO (page 26). Every data port write counts, whatever its
+target, and so does every word of a 68K to VDP DMA. The value for a VSRAM read
+at $50-$7F is unknown.
+
 ---
 
 ## 4. Status Register

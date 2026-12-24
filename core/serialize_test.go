@@ -160,6 +160,7 @@ func TestSerialize_RoundTrip(t *testing.T) {
 	e.vdp.vram[0x8000] = 0x77
 	e.vdp.cram[5] = 0x0E
 	e.vdp.vsram[3] = 0x21
+	e.vdp.lastWrites = [4]uint16{0x1234, 0x5678, 0x9ABC, 0xDEF0}
 	e.ym2612.ch[2].op[1].tl = 0x42
 	e.ym2612.ch[5].fNum = 0x3A5
 	e.ym2612.lfoFreq = 5
@@ -185,6 +186,7 @@ func TestSerialize_RoundTrip(t *testing.T) {
 	e.vdp.vram[0x8000] = 0
 	e.vdp.cram[5] = 0
 	e.vdp.vsram[3] = 0
+	e.vdp.lastWrites = [4]uint16{}
 	e.ym2612.ch[2].op[1].tl = 0
 	e.ym2612.ch[5].fNum = 0
 	e.ym2612.lfoFreq = 0
@@ -212,6 +214,10 @@ func TestSerialize_RoundTrip(t *testing.T) {
 		{"vram", int(e.vdp.vram[0x8000]), 0x77},
 		{"cram", int(e.vdp.cram[5]), 0x0E},
 		{"vsram", int(e.vdp.vsram[3]), 0x21},
+		{"vdp lastWrites 1", int(e.vdp.lastWrites[0]), 0x1234},
+		{"vdp lastWrites 2", int(e.vdp.lastWrites[1]), 0x5678},
+		{"vdp lastWrites 3", int(e.vdp.lastWrites[2]), 0x9ABC},
+		{"vdp lastWrites 4", int(e.vdp.lastWrites[3]), 0xDEF0},
 		{"ym tl", int(e.ym2612.ch[2].op[1].tl), 0x42},
 		{"ym fNum", int(e.ym2612.ch[5].fNum), 0x3A5},
 		{"ym lfoFreq", int(e.ym2612.lfoFreq), 5},
