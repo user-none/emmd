@@ -2,6 +2,14 @@
 
 Compiled from multiple sources for emulator development reference.
 
+Two of Sega's manuals are compared throughout, with their printed page numbers:
+
+- **Japanese manual:** Mega Drive Software Development Manual (1991-03-17),
+  translated in `manuals/Mega Drive Software Development Manual.md`
+- **English manual:** Genesis Software Manual (1992-02-24)
+
+Where they disagree, a **Manual conflict** note gives both statements.
+
 ---
 
 ## 1. Overview
@@ -139,8 +147,9 @@ this 2 MB region.
 | $C00011 | PSG | W | SN76489 PSG write port |
 | $C0001C | Debug | R/W | Undocumented test/debug register |
 
-Sega's port table documents only $C00000, $C00004, $C00008 and $C00011, and
-lists $C0000A-$C0000E as prohibited.
+Sega's port table documents $C00000 to $C00008 and $C00011. $C00002 and $C00006
+can be used like $C00000 and $C00004. $C0000A-$C0000E are listed as prohibited
+(Japanese manual pages 11 and 12, English manual pages 10 and 11).
 
 **68000 byte reads:** Even address returns high byte; odd address returns low byte
 of the 16-bit port value.
@@ -155,13 +164,41 @@ Technical Bulletins #13 and #15):**
   BSET, ADDI) cannot be used on the VDP ports, and TAS is not supported.
 - VRAM is always read in words; A0 is ignored and no byte swap occurs on a
   read from an odd address.
-- In CRAM, A0 is used in the increment but not in the address decode.
+- In CRAM and VSRAM, A0 is used in the increment but not in the address decode
+  (Japanese manual pages 24 and 25).
 - After the last VRAM read, wait more than 116 CPU clocks (display and
   H-blank) or more than 12 CPU clocks (V-blank) before the next address set,
   or the data may be read incorrectly. Continuous reads are not affected.
 
+**Manual conflict - byte access to VRAM, CRAM and VSRAM:** The Japanese manual
+(page 20) says byte access is not possible. The English manual (pages 19-23)
+describes byte writes, with a byte column in its address tables. Sega's
+Corrections and the English Complement (page 19) withdraw that text.
+
 **68000 long word access:** Two sequential 16-bit operations. For the control port,
 a long word write sends both halves of a two-word command in one instruction.
+
+### CPU Access Timing
+
+The CPU and the VDP share access to VRAM, CRAM and VSRAM. The number of CPU
+accesses per line is limited (Japanese manual page 26). An access is a byte for
+VRAM and a word for CRAM and VSRAM:
+
+| Period | H32 | H40 |
+|--------|-----|-----|
+| Display period | 16 | 18 |
+| V-blank or display off | 167 | 205 |
+
+When a CPU access meets a VDP access, the CPU waits until the VDP access ends.
+The longest wait, in the display period, is about 5.96 us in H32 and 4.77 us in
+H40 (both manuals). Writes go through the 4-word FIFO and wait only when it is
+full.
+
+**Manual conflict - V-blank access:** The Japanese manual limits V-blank accesses
+to 167 or 205 per line. The English manual (page 24) says the CPU has unlimited
+access during V-blank and never waits, but its own chart on that page gives 167
+and 205. The same chart prints 167 and 205 for the active scan too, which its
+text (16 accesses in H32) and its DMA table (page 34) contradict.
 
 ---
 
@@ -273,7 +310,7 @@ Reading the control port ($C00004) returns a 16-bit status value:
 
 | Bit | Name | Description |
 |-----|------|-------------|
-| 15-10 | - | Fixed bits (typically read as `011101`) |
+| 15-10 | - | Not used (see below) |
 | 9 | FE | FIFO empty: 1 = write FIFO has no pending entries |
 | 8 | FF | FIFO full: 1 = FIFO full (4 entries), 68K stalled |
 | 7 | VIP | V-interrupt pending: set at VBlank start |
@@ -284,6 +321,16 @@ Reading the control port ($C00004) returns a 16-bit status value:
 | 2 | HB | Horizontal blanking: 1 = in HBlank |
 | 1 | DMA | DMA busy: 1 = DMA transfer in progress |
 | 0 | PAL | Region: 1 = PAL (50 Hz, 313 lines), 0 = NTSC (60 Hz, 262 lines) |
+
+**Bits 15-10:** Both manuals mark these bits "NO USE" (Japanese manual page 12,
+English manual page 11). The Japanese manual also calls them undefined (page 30)
+and the English one "Not care" (page 29). The value `011101` often given for them
+is not from Sega and needs validation.
+
+**Manual conflict - sprite overflow count:** The Japanese manual (page 12) sets
+SOV for 17 or more sprites on a line in H32 and 21 or more in H40. The English
+manual (page 11) says "Over 17" and "Over 21". Only the Japanese wording fits the
+limits of 16 and 20 that both manuals give.
 
 **Side effects of reading status:**
 - Clears `writePending`
@@ -303,6 +350,31 @@ $01).
 ---
 
 ## 5. VDP Register Set
+
+### Fixed Bits
+
+Sega gives the bits that software must keep fixed in 40-cell NTSC mode
+(Complement page 6, English manual page 87). `.` is a bit that software sets:
+
+| Register | Bits 7-0 | Register | Bits 7-0 |
+|----------|----------|----------|----------|
+| $00 | `000. 0100` | $0A | `.... ....` |
+| $01 | `0... 0100` | $0B | `0000 0...` |
+| $02 | `00.. .000` | $0C | `1000 ...1` |
+| $03 | `00.. ...0` | $0D | `00.. ....` |
+| $04 | `0000 0...` | $0E | `0000 0000` |
+| $05 | `0... ....` | $0F | `.... ....` |
+| $06 | `0000 0000` | $10 | `00.. 00..` |
+| $07 | `00.. ....` | $11 | `.00. ....` |
+| $08 | `0000 0000` | $12 | `.00. ....` |
+| $09 | `0000 0000` | $13-$17 | `.... ....` |
+
+This is a rule for software, not a description of what the bits do: M3 in
+register $00, M2 in register $01 and IE2 in register $0B are fixed to 0 here but
+have a function.
+
+**Manual conflict - register $0C bits 6-4:** The Complement, in both languages,
+fixes them to 0. The English manual prints `-` for them on page 87.
 
 ### Register $00 - Mode Set 1
 
@@ -370,9 +442,18 @@ to tell them apart.
 **H-int enable and pending interaction:** The H-int request is set at the H-int
 point whatever IE1 is, and stays until its acknowledge. IE1 only masks it toward
 the 68K. Addendum #3, Solution A shows this for line 224: IE1 is cleared before
-the end of line 223 and set again later "in order to make HINT valid", and the
-line 224 H-int is then processed. That the other lines behave the same is
-inferred.
+the line 223 H-int handler ends and set again later "in order to make H_INT
+valid", and the line 224 H-int is then processed. That the other lines behave the
+same is inferred.
+
+**Manual conflict - Solution A:**
+- *Register:* The Complement (page 15, both languages) prints register #1 and
+  IE0 for this step. The Addendum prints register #0 and IE1, which fits the
+  purpose of the step and the start of the same section in the Complement.
+- *When to enable H-int again:* The Complement says to accept the V-int and set
+  the bit before that ends ("Before the receipt of V_INT is completed" in the
+  English version). The Addendum says before the V-int is accepted, but for the
+  same step of Solution B "prior to the end of V_INT processing".
 
 ### Register $02 - Plane A Nametable Base Address
 
@@ -441,6 +522,13 @@ value 1 = every 2 lines.
 The step point is not in Sega's sources; it is derived from Coach K College
 Basketball, whose H-int handler writes $FF during line 223 and must not get an
 H-int on line 224. The reload at the end of line 223 has to use the new value.
+
+**Manual conflict - interval:** The English manual (page 9) gives every line for
+$00, every other line for $01 and every third line for $02. The Japanese manual
+(page 9) prints "every raster" for $00, "every 1 line" for $01 and "every 2
+lines" for $02, which read literally makes $00 and $01 the same. The Japanese
+wording for the register on page 15 can also mean "with N lines skipped between",
+which agrees with the English values.
 
 ### Register $0B - Mode Set 3
 
@@ -512,8 +600,11 @@ Commonly set to 2 for sequential word access. Value 0 = no increment.
 |-------|-------|--------|
 | 00 | 32 | 256 |
 | 01 | 64 | 512 |
-| 10 | Invalid (treated as 32) |
+| 10 | Prohibited | - |
 | 11 | 128 | 1024 |
+
+Sega does not say what the prohibited value does. Treating it as 32 cells is an
+assumption that needs validation.
 
 Both planes share this size setting. The nametable cannot exceed 8192 bytes,
 limiting valid combinations (e.g., 128x128 is invalid).
@@ -523,14 +614,20 @@ limiting valid combinations (e.g., 128x128 is invalid).
 | Bit | Name | Function |
 |-----|------|----------|
 | 7 | RGHT | 0 = left edge to boundary, 1 = boundary to right edge |
-| 4:0 | WHP | Boundary in 2-cell (16-pixel) units |
+| 4:0 | WHP | Boundary in 2-cell (16-pixel) units: 0-16 in H32, 0-20 in H40 |
+
+**Manual conflict - unit:** The Japanese manual (page 17) moves the boundary by 2
+cells per step. The English manual says 1 cell on page 16, but 2 cells on page
+46.
 
 ### Register $12 - Window Vertical Position
 
 | Bit | Name | Function |
 |-----|------|----------|
 | 7 | DOWN | 0 = top to boundary, 1 = boundary to bottom |
-| 4:0 | WVP | Boundary in 1-cell (8-pixel) units |
+| 4:0 | WVP | Boundary in 1-cell (8-pixel) units: 0-28 in V28, 0-30 in V30 |
+
+Sega does not say what position values above these ranges do.
 
 ### Registers $13-$14 - DMA Length
 
@@ -548,7 +645,7 @@ words. For VRAM fill and copy, the unit is bytes.
 |----------|---------|
 | $15 | Source address bits 8-1 (A0 not stored) |
 | $16 | Source address bits 16-9 |
-| $17 | Mode bits 7:6, source address bits 22-17 in 5:0 |
+| $17 | 68K transfer: bit 7 = 0, source address bits 23-17 in 6:0. Fill and copy: mode in bits 7:6 |
 
 **DMA modes (reg $17 bits 7:6):**
 
@@ -600,6 +697,11 @@ Bytes 28-31: Row 7
 
 The tile VRAM address is `tileIndex * 32` (or `tileIndex * 64` in interlace
 double-res). The 11-bit tile index field allows addressing tiles 0-2047.
+
+**Manual conflict - number of tiles:** The Japanese manual (page 6) gives a maximum
+of 2048. The English manual (page 6) gives 1300-1800, "depending on general system
+configuration". The English figure is taken to be what is left in VRAM beside
+the tables, not a hardware limit.
 
 ### Nametable Entry Format
 
@@ -669,7 +771,8 @@ V-scroll is added to the screen Y coordinate:
 
 The scroll value is 11 bits (VS10-VS0, $000-$7FF); 10 bits are used in
 non-interlace and standard interlace, and all 11 in double-resolution
-interlace. Bits 15-11 are undefined.
+interlace. Bits 15-11 are undefined. The English manual calls VSRAM entries 10
+bits wide on page 6, but 11 bits on page 41.
 
 With per-2-cell vertical scroll and a horizontal scroll that is not a multiple
 of 16, the partly visible column at the left edge needs a 21st entry. Sega
@@ -703,7 +806,9 @@ Defined by registers $11 (horizontal) and $12 (vertical):
 
 Sega notes that when the window is on the left and Plane A is scrolled
 horizontally, the two cells of Plane A to the right of the boundary are
-displayed incorrectly. The window nametable is at most 4 KB.
+displayed incorrectly. This does not happen when Plane A is only scrolled
+vertically, or when the window is on the right (Japanese and English manual page
+50). The window nametable is at most 4 KB.
 
 ---
 
@@ -740,7 +845,7 @@ Sega's ranges: V position $000-$1FF with the display at $080-$15F (V28) or
 $080-$16F (V30); in double-resolution interlace $000-$3FF with the display at
 $100-$2BF (V28) or $100-$2DF (V30). H position $001-$1FF with the display at
 $080-$17F (H32) or $080-$1BF (H40); H position 0 is a special mode (see X=0
-Masking).
+Masking). Software can use the unused bits (`-`) freely.
 
 ### Link List Traversal
 
@@ -754,7 +859,9 @@ ends the list.
 ### Sprite Sizes
 
 Sprites can be 1-4 cells wide and 1-4 cells tall (8x8 to 32x32 pixels). All 16
-combinations are valid. Tiles within multi-cell sprites use **column-major order**:
+combinations are valid. In double-resolution interlace a cell is 8x16 pixels, so
+the height doubles (up to 32x64). Tiles within multi-cell sprites use
+**column-major order**:
 
 ```
 tileIndex = baseTile + cellCol * vSizeCells + cellRow
@@ -770,10 +877,17 @@ tileIndex = baseTile + cellCol * vSizeCells + cellRow
 When the sprite-per-line limit is exceeded, the sprite overflow flag (status bit 6)
 is set and remaining sprites on that line are not rendered. When the pixel limit
 is reached part way through a sprite, that sprite is cut off. Sega's examples
-(Genesis Software Manual page 57): 4-cell-wide sprites, 8 per line in H32 and
-10 in H40; 3-cell-wide sprites, 11 per line with the 11th shown for only 16
-pixels "in the H40 cell mode". The second example adds up to 256 pixels, the
-H32 limit, not the H40 limit of 320, so Sega's example is inconsistent.
+(page 57 of both manuals):
+
+| Sprite width | H32 | H40 |
+|--------------|-----|-----|
+| 1 cell | 16 | 20 |
+| 4 cells | 8 | 10 |
+| 3 cells | 11, the 11th for only 16 pixels | 14, the 14th for only 8 pixels |
+
+**Manual conflict - 3-cell-wide sprites:** The values above are from the Japanese
+manual and add up to the limits of 256 and 320 pixels. The English manual gives
+the H32 value for H40 and has no value for H32.
 
 ### X=0 Masking
 
@@ -786,6 +900,26 @@ The previous sprite is not needed when the scanline before reached its pixel
 limit (256 in H32, 320 in H40): an X=0 sprite that is first on the line then
 masks too. Reaching the limit exactly is enough. Masked sprites are not drawn
 but still use up pixels of the line's limit.
+
+The X=0 sprite and the sprite before it count toward the sprites-per-line limit
+even when they are off screen (Japanese manual page 54).
+
+**Manual conflict - when an X=0 sprite masks:**
+- The English manual (page 54) says that sprites of lower priority on the same
+  line are not displayed, with no condition. The Japanese manual has the same
+  sentence on page 53.
+- The Japanese manual adds an explanation with four examples (pages 54 and 55)
+  that is not in the English one. Masking needs two sprites. The first must not
+  have H position 0, the second has H position 0, and only the lines where the
+  two overlap are masked. If they do not overlap, nothing is masked.
+- The figure in both manuals (Japanese page 53, English page 54) disagrees with
+  that explanation: the whole height of the X=0 sprite masks, although the sprite
+  before it overlaps only the upper half.
+- The Japanese text names the sprite directly before the X=0 sprite in link
+  order. The rule above accepts any earlier sprite on the line. The four
+  examples give the same result either way.
+
+Neither manual mentions the case where the line before reached its pixel limit.
 
 Unconfirmed: that the first line of the screen and a line after one with the
 display off count as having no such line before them, and that masked sprites
@@ -878,7 +1012,7 @@ across the 8 intensity values.
 
 ### Rules
 
-From the figures of the Genesis Software Manual, pages 63-66:
+From the figures of the Japanese and English manuals, pages 63-66:
 
 1. A pixel is in **shadow** where the priority bits of both the Plane A cell
    and the Plane B cell are 0. This does not depend on which layer is visible:
@@ -906,6 +1040,13 @@ high-priority plane pixel.
 Planes have no operators: their palette 3 colors 14 and 15 are ordinary
 colors.
 
+**Manual conflict - planes in front of a shadow operator:** For a low-priority
+sprite with color 15 and only one high-priority plane, the Japanese manual (page
+64) leaves that plane unshaded. The English manual (page 64) shades it. The text
+of both manuals says the operator acts on layers of lower priority than the
+sprite, and both leave the planes unshaded when Plane A and Plane B are both
+high priority, so the Japanese figure is followed.
+
 ### Not Covered by Sega's Sources
 
 - The window's part in rule 1. It takes Plane A's place on screen, so its
@@ -931,7 +1072,11 @@ Selected by register $17 bits 7:6:
 | VRAM Copy | 11 | Copy data within VRAM |
 
 DMA must be globally enabled via register $01 bit 4. DMA is triggered when CD5=1
-in the command word.
+in the command word. Sega says to set the enable bit only while a DMA is
+performed and does not guarantee operation if it is 1 at other times (Japanese
+manual pages 29, 30 and 34, English manual page 27). **Manual conflict:** the fill
+section of the English manual (page 28) says only that the bit "should be 1 in
+the DMA transfer", without the limit to that time.
 
 ### 68K to VDP Transfer
 
@@ -947,30 +1092,52 @@ Reads word-aligned data from 68K bus and writes to the target VDP memory.
 6. Repeat until length = 0
 
 **Bus behavior:** The 68K CPU is halted during the transfer (bus seized by VDP).
+The transfer starts when the second command word has been written. In Sega's bus
+chart (Complement page 18) the VDP requests the bus during that write: /BR falls
+near its start, /BG inside it and /BGACK after it.
 
-**Source register update:** Registers $15-$17 are updated to reflect the final
-source address after completion. Mode bits (reg $17 bit 7) are preserved.
+**Source register update:** Registers $15 and $16 work as a counter and hold the
+final source address after completion. Register $17 is the bank and the mode and
+does not change (Japanese manual page 37).
 
-**128KB boundary:** Transfers must not cross a 128KB boundary. The source address
-wraps within the bank.
+**128KB boundary:** The source address wraps within its 128 KB bank, because only
+address bits 16-1 are incremented. Sega's example (Japanese manual page 37): a
+transfer of $2000 words from $01E000 reads $01E000-$01FFFF and then
+$000000-$001FFF. The English manual does not describe this.
 
 **Sega's rules for 68K to VDP DMA:**
-- Sources are $000000-$3FFFFF and $FF0000-$FFFFFF.
-- For ROM to VRAM transfers, DMA can occasionally fail unless the
-  destination address write to $C00004 is a word write and the final write
-  is made from work RAM.
-- For every 68K source, Addendum #4 requires a Z80 bus request, the
-  destination address write from work RAM, and, for work RAM sources,
-  rewriting the first word of data after the DMA.
+- Sources are $000000-$3FFFFF and $FF0000-$FFFFFF. The DMA registers must select
+  only memory that exists; techniques that use images of it are not allowed
+  (Complement page 6).
+- Request the Z80 bus.
+- Access work RAM immediately before the last write that sets up the DMA, or run
+  the program from work RAM.
+- Make that last write a word write.
+- Rewrite the first word of data after the DMA. The first word is sometimes
+  corrupted.
 - The Z80 keeps running during the DMA unless it accesses the 68K bus.
 - For CRAM and VSRAM destinations the per-line throughput figures count words,
   not bytes; one V-blank line can transfer all of CRAM and VSRAM.
 
+**Manual conflict - when these rules apply:**
+
+| Rule | Japanese manual (page 28) | English manual (page 26) | Addendum #4 |
+|------|---------------------------|--------------------------|-------------|
+| Z80 bus request | Every source | Not mentioned | Every source |
+| Work RAM access or program | Every source | ROM sources | Every source |
+| Last write is a word | Every source | ROM sources | Not mentioned |
+| Rewrite the first word | Every source | Not mentioned | Work RAM sources |
+
 ### VRAM Fill
 
-Sega describes fill for VRAM only ("FILL for only VRAM", Genesis Software
-Manual page 28, Sega Technical Overview page 38); the result of a fill with a
-CRAM or VSRAM destination is not described.
+Both manuals say fill works only for VRAM (Japanese manual page 30, English
+manual page 28); the result of a fill with a CRAM or VSRAM destination is not
+described.
+
+**Manual conflict - fill and copy destinations:** The Japanese manual limits fill
+(page 30) and copy (page 34) to VRAM. The English manual says on page 26 that all
+three DMA modes work on VRAM, CRAM and VSRAM, contradicts that for fill on page
+28, and gives no limit for copy.
 
 Uses a two-step "fill pending" mechanism:
 
@@ -995,8 +1162,24 @@ fill at an even address writes the low byte to the address, the high byte to
 address + 1, and then the high byte at each step of the auto-increment; at an
 odd address the high byte goes to address - 1 and the low byte to the address.
 With `n` in the examples standing for `vram[n ^ 1]`, they give the rule above.
-The "lower" labels on the following steps in the English versions of Example 2
-are not in the Japanese original.
+
+When the fill data is written as a byte, every filled address gets that byte,
+whichever half of the data port it is written to (Japanese manual page 33). Sega
+states elsewhere that byte access to the data port is not possible (section 2).
+
+**Manual conflict - fill:**
+- *Example 2, auto-increment 2:* The Japanese manual (page 33) writes the high
+  byte at each step and leaves the addresses in between blank. The English
+  manual (page 31) labels the steps "lower" for an even start address, and
+  labels most of the skipped addresses as written. That contradicts its own
+  Example 1 (page 30), which writes the upper side at each step.
+- *Start address:* The English manual (page 28) says a fill starts at an even
+  address. Its own examples include odd ones, and the Japanese manual (page 30)
+  has no such limit.
+- *Example 1, address + 1:* The Japanese manual (page 32) describes that the VDP
+  writes this address twice, first with the high byte of the first word and then
+  with the first step. The English manual (page 30) words it as something the
+  programmer must do.
 
 ### VRAM Copy
 
@@ -1008,7 +1191,8 @@ Byte-by-byte copy within VRAM:
 4. Destination += auto-increment
 5. Length -= 1
 
-Source uses registers $15-$16 as a 16-bit VRAM byte address (not shifted).
+Source uses registers $15-$16 as a 16-bit VRAM byte address (not shifted). It
+wraps from $FFFF to $0000 (Japanese manual page 37).
 
 The XOR with 1 makes no difference when source, destination and length are even
 and the auto-increment is 1. In other cases it does: copying 3 bytes from a word
@@ -1092,11 +1276,18 @@ The readable value counts once per 2 pixels from the first displayed pixel.
 | H40 | $00-$B6 | $B7-$E3 skipped | $E4-$FF |
 
 Sega gives the counter range for the displayed area as $00-$7F (H32) and
-$00-$9F (H40), and $00-$DF (V28) or $00-$EF (V30) for the V counter (Genesis
-Software Manual; Sega Technical Overview page 36). Sega states the HV counter
-value is not valid during vertical blanking. The values after the displayed
-area, including the jump points, are not in Sega's sources and need validation.
-The counter jumps inside H-blank, not at its start (section 16).
+$00-$9F (H40), and $00-$DF (V28) or $00-$EF (V30) for the V counter (Japanese
+manual page 27, English manual page 25, Sega Technical Overview page 36). The
+values after the displayed area, including the jump points, are not in Sega's
+sources and need validation. The counter jumps inside H-blank, not at its start
+(section 16).
+
+**Manual conflict - counter in blanking:** The Japanese manual (page 27) says the
+counter has values during blanking that also occur in the active screen, so
+software has to use the HB and VB status bits to tell them apart, and that it can
+be read at any time. The English manual (page 25) says the value is not valid
+during vertical blanking. Addendum #3 labels line 224, after the display, with
+counter value $E0, which fits the Japanese text.
 
 ### V Counter
 
@@ -1128,19 +1319,32 @@ which labels the H-int of line 224 with V counter $E0:
 
 **Interlace double-res:** `V7:V1:V8 | H8:H1` (counter doubled: V = vCounter*2 + oddField, bit 8 to bit 0)
 
+In interlace, V8 tells the even and odd fields apart (Japanese manual page 27).
+The register figure on page 25 of the English manual prints VC0 there; its text
+and its page 12 agree with VC8.
+
+With M3 = 0 a read at the moment the counter changes can, very rarely, return an
+extremely strange value. Sega suggests reading two or three times (Japanese
+manual page 27).
+
 ### HV Counter Latching
 
 Controlled by register $00 bit 1 (M3):
 
-- Setting bit 1 to 1: captures the current HV counter value
-- While bit 1 is set: reads return the latched value
-- Clearing bit 1 (transition 1 to 0): releases the latch
+- M3 = 1: the trigger signal on the VDP's HL pin latches the counter, and reads
+  return the latched value. Setting M3 does not capture a value by itself.
+- M3 = 0: the trigger does not latch the counter, and reads return the current
+  value. That clearing M3 releases a latched value follows from this.
 
-The TH pin on controller ports also triggers latching (used by light guns).
+The HL pin is connected to the interrupt output of the peripheral circuits, so
+the trigger comes from the TH pin of a controller port (used by light guns). The
+same signal causes the external interrupt (level 2), if it is enabled (Japanese
+manual page 10).
 
-Sega's manual describes M3 as "H, V counter stop" and states that when M3 is set
-the HV counter freezes when the external trigger HL goes high, which also
-raises a level 2 interrupt.
+**Manual conflict - latch edge:** The Japanese manual latches the counter when HL
+goes from high to low (page 14), and its figure on page 10 shows this. The text
+of the English manual (page 25) says HL "goes high", but its own figure (page 10)
+shows the falling edge too.
 
 ---
 
@@ -1156,8 +1360,8 @@ raises a level 2 interrupt.
 
 The VB and VIP status bits and the odd/even field flag change at the end of the
 display period of the VBlank start line, where the V counter advances to that
-line. The exact point is unconfirmed: Sega's manuals give no clocks, only that
-the V-int occurs just after V-blank begins (Genesis Software Manual and Mega
+line. The exact point is unconfirmed: Sega's manuals give no clocks for it, only
+that the V-int occurs just after V-blank begins (Genesis Software Manual and Mega
 Drive Software Development Manual, page 9), and that the V-int comes 14.7 us
 after the H-int of line 224 (section 16, Interrupt Timing). The Overdrive 2
 demo waits for VB, sets IE0 and then its handler pointer, which needs the V-int
@@ -1177,7 +1381,10 @@ not displayed; V30 displays the full screen.
   the start of the bottom retrace; page 16 interrupt figures) and the Japanese
   Mega Drive Software Development Manual (page 9: H-int "immediately before
   entering the horizontal retrace period", V-int "after entering the vertical
-  retrace period"). None gives the point in clocks or as an H counter value.
+  retrace period"). None gives the H-int point as an H counter value or its
+  distance from the start of H-blank. The Japanese manual (page 10) gives the
+  lengths of H-blank and of the rest of the line in CPU clocks (see H-Blank
+  below).
 - Sega's displayed H counter range is $00-$7F (H32) and $00-$9F (H40)
   (section 15), 256 and 320 pixels. With the pixel clocks in section 1 (H32
   10 MCLK per pixel, H40 8 MCLK per display pixel, the 10 MCLK pixels being in
@@ -1187,8 +1394,8 @@ not displayed; V30 displays the full screen.
   above, and none says where a line starts relative to H counter $00; the
   2560 value assumes the line starts at $00 and needs hardware validation.
 - The VDP loads the display settings for a line, including register values,
-  about 36 CPU clocks after the H-int before it. Sega's sources differ on what
-  an H-int handler can change:
+  about 36 CPU clocks after the H-int before it. **Manual conflict - what an
+  H-int handler can change:**
   - The Genesis Software Manual (page 9) and the Sega Technical Overview
     (page 16) say the CPU can control the display of the next line, but not
     the line on which the interrupt occurs.
@@ -1197,6 +1404,9 @@ not displayed; V30 displays the full screen.
     a handler changes the line after the next one. Pages 8 and 14 say the
     registers are read into the display circuit at the end of horizontal
     retrace.
+  - The figure below the text is the same in both manuals (page 9). It shows the
+    INT before an H-blank, the settings changed during the display after it, and
+    the changed display one line later.
 - Games need the first reading: register and vertical scroll writes made by an
   H-int handler, later than 36 clocks after the H-int, have to reach the next
   line. Formula One and Burning Force show stray rows if register writes take
@@ -1219,11 +1429,17 @@ not displayed; V30 displays the full screen.
   V-int handler that runs longer than a line, and Sub-Terrania (USA) does the
   same; raising the V-int at the start of line 224
   makes them miss $E0 and wait forever. If the line 224 H-int is still being
-  accepted when V-int is due, V-int is cancelled and an H-int occurs on line
-  225 instead (Addendum #3). An H-int that is not acknowledged stays pending
-  and is processed later. The cancel happens when the 68K acknowledges the line
-  224 H-int after the V-int has been raised: the VDP takes the acknowledge as
-  the one for the V-int.
+  accepted when V-int is due, V-int is cancelled and Sega's "No. 225" H-int
+  occurs instead (Addendum #3, Complement page 15). The cancel happens when the
+  68K acknowledges the line 224 H-int after the V-int has been raised: the VDP
+  takes the acknowledge as the one for the V-int and keeps the H-int request.
+  "No. 225" is that kept request. The 68K takes it when the first H-int handler
+  returns, so the handler runs twice.
+- **Manual conflict - V-int cancel:** The Complement cancels the V-int only if the
+  line 224 H-int is accepted after the V-int is due. The text of Addendum #3
+  reads as if accepting the line 224 H-int always cancels it, but its example
+  (a multiply instruction that delays the acknowledge) is the same as the
+  Complement's.
 
 ### H-Blank
 
@@ -1231,7 +1447,14 @@ not displayed; V30 displays the full screen.
   counter passes from $7F to $80 (H32) or from $9F to $A0 (H40).
 - **End:** The start of the next line's display period (H counter $00)
 - **Duration:** 860 of the 3420 master clocks, about 25% of a line, with the
-  2560 clock display period above
+  2560 clock display period above. This differs from Sega's figure:
+
+The Japanese manual (page 10) gives H-blank as 73.7 CPU clocks and the time from
+its end to the next H-blank as 413.3, 487.0 in total. That is about 516 and 2893
+master clocks, so H-blank is about 15% of a line. The manual does not say which
+horizontal mode this is for, or how its H-blank relates to the HB status bit, the
+H counter or the borders. The English manual does not have the figure. Which
+length the HB bit follows needs hardware validation.
 
 The figure on page 9 of the Genesis Software Manual shows the display period
 followed directly by horizontal retrace, with H-int just before it. The manual
@@ -1248,7 +1471,15 @@ Standard progressive display. Each frame shows all lines.
 ### Mode 1 (Standard Interlace)
 
 Alternates odd/even fields each frame. The ODD status flag toggles. Resolution is
-unchanged; the effect is a slight vertical shimmer on real CRT hardware.
+unchanged; the effect is a slight vertical shimmer on real CRT hardware. Both
+fields show the same pattern, so a cell is defined as 8x8 pixels but displayed as
+8x16 (page 69 of both manuals).
+
+**Manual conflict - mode name:** For LSM = 01 the Japanese manual (page 69) says
+"in interlace mode". The English manual (page 69) says "in the non-interlace
+mode", but names the row "Interlace 1" as the Japanese one does. The text below
+the table has the opposite slip: the English "interlace mode and Interlace 1"
+is "non-interlace mode and interlace 1" in the Japanese manual.
 
 ### Mode 3 (Double Resolution Interlace)
 
@@ -1348,7 +1579,9 @@ hardware pin (cartridge pin B30 active low).
 
 **What works:**
 
-- Standard Mode 4 (256x192)
+- Standard Mode 4 (256x192). The Japanese manual (page 7) gives 192 display and 70
+  blanking lines for NTSC, 262 in total. It prints 130 blanking lines for PAL,
+  which does not fit its total of 312.
 - Full SMS tile rendering, scrolling, sprites
 - SMS 6-bit color palette
 - Z80 runs SMS code natively
@@ -1392,6 +1625,8 @@ hardware pin (cartridge pin B30 active low).
 
 - Genesis Software Manual (Sega, 1992), Addendum, Corrections, Software
   Development Manual Complement and Technical Bulletins, in `manuals/`
+- Mega Drive Software Development Manual and its Complement (Sega, 1991, in
+  Japanese), English translations in `manuals/`
 - [SMS Power - YM2612 / VDP Technical Manual](https://www.smspower.org/maxim/Documents/YM2612)
 - [Plutiedev - VDP Registers](https://www.plutiedev.com/vdp-registers)
 - [Plutiedev - SEGA Mega Drive / Genesis Hardware Notes (Kabuto)](https://plutiedev.com/mirror/kabuto-hardware-notes)
