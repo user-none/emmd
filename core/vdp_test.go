@@ -178,6 +178,40 @@ func TestVDP_VRAMWriteRead(t *testing.T) {
 	}
 }
 
+// TestVDP_VRAMRead_OddAddress checks that a VRAM read returns the word that
+// holds the address, without a byte swap, and that address bit 0 still counts
+// in the auto-increment.
+func TestVDP_VRAMRead_OddAddress(t *testing.T) {
+	words := map[uint16]uint16{0x0000: 0x1122, 0x0002: 0x3344, 0xFFFE: 0x5566}
+	tests := []struct {
+		name string
+		addr uint16
+		inc  uint16
+		want []uint16
+	}{
+		{"increment 2", 0x0001, 2, []uint16{0x1122, 0x3344}},
+		{"increment 1", 0x0001, 1, []uint16{0x1122, 0x3344, 0x3344}},
+		{"end of VRAM", 0xFFFF, 1, []uint16{0x5566, 0x1122}},
+	}
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			vdp := makeTestVDP()
+			for addr, w := range words {
+				vdp.vram[addr] = uint8(w >> 8)
+				vdp.vram[addr+1] = uint8(w)
+			}
+			vdp.WriteControl(0, 0x8F00|tt.inc)
+			vdp.WriteControl(0, tt.addr&0x3FFF)
+			vdp.WriteControl(0, tt.addr>>14)
+			for i, want := range tt.want {
+				if got := vdp.ReadData(); got != want {
+					t.Errorf("read %d: got 0x%04X, want 0x%04X", i, got, want)
+				}
+			}
+		})
+	}
+}
+
 func TestVDP_AutoIncrement(t *testing.T) {
 	vdp := makeTestVDP()
 	// Set auto-increment to 2

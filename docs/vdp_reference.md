@@ -1031,6 +1031,14 @@ This occurs because VRAM address bit 0 is used internally for byte-lane selectio
 not address decode. The same mechanism causes the `address ^ 1` behavior in VRAM
 fill and the 8-bit VRAM read mode.
 
+### Odd-Address Read
+
+A VRAM read (code `0x00`) always returns a whole word. Address bit 0 is ignored
+and, unlike a write, the bytes are not swapped: reads from an even address and
+from the odd address after it return the same value. Bit 0 is still used when
+the auto-increment is added (Mega Drive Software Development Manual page 23,
+Sega Technical Overview page 32, Genesis Software Manual page 22).
+
 ### 8-Bit VRAM Read
 
 Command code `0x0C` reads a single byte from `vram[address ^ 1]`, returning it in

@@ -598,8 +598,9 @@ func (v *VDP) prefetch() {
 	target := v.code & 0x0F
 	switch {
 	case target == 0x00: // VRAM read
-		addr := v.address & 0xFFFF
-		v.readBuffer = uint16(v.vram[addr])<<8 | uint16(v.vram[(addr+1)&0xFFFF])
+		// Address bit 0 is ignored and the bytes are not swapped.
+		addr := v.address &^ 1
+		v.readBuffer = uint16(v.vram[addr])<<8 | uint16(v.vram[addr+1])
 	case target == 0x04: // VSRAM read
 		addr := v.address & 0x7F
 		if addr < 80 {
