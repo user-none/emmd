@@ -432,18 +432,16 @@ func (v *VDP) WriteControl(cycle uint64, val uint16) {
 }
 
 // ReadControl returns the VDP status register at time cycle, in system
-// cycles.
+// cycles. The VDP does not drive bits 15-10: they are 0 here, and the bus
+// fills them in for the CPU that reads.
 // Reading the status register clears writePending and vIntPending.
 func (v *VDP) ReadControl(cycle uint64) uint16 {
 	if cycle >= v.scanlineStartCycle+displayEndSystemCycles {
 		v.startVBlank()
 	}
 
-	// Bits 15:10 read as fixed value 011101
-	var status uint16 = 0x7400
-
 	// Bit 9: FIFO empty (always 1, no FIFO emulation)
-	status |= 1 << 9
+	var status uint16 = 1 << 9
 
 	// Bit 7: V-int occurred
 	if v.vipStatus {

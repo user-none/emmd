@@ -121,12 +121,11 @@ func TestVDP_TwoWordCommand(t *testing.T) {
 	}
 }
 
-func TestVDP_StatusFixedUpperBits(t *testing.T) {
+// TestVDP_StatusUnusedBits checks that the VDP does not drive bits 15-10.
+func TestVDP_StatusUnusedBits(t *testing.T) {
 	vdp := makeTestVDP()
-	status := vdp.ReadControl(0)
-	upper := status & 0xFC00
-	if upper != 0x7400 {
-		t.Errorf("status bits 15:10 expected 0x7400 (011101), got 0x%04X", upper)
+	if upper := vdp.ReadControl(0) & 0xFC00; upper != 0 {
+		t.Errorf("status bits 15-10: expected 0, got 0x%04X", upper)
 	}
 }
 
@@ -2264,9 +2263,9 @@ func TestVDP_ReadControl_HBlankCycleAware(t *testing.T) {
 		t.Error("HBlank bit should be set during HBlank portion of scanline")
 	}
 
-	// Verify other bits are unaffected (FIFO empty + fixed upper bits)
-	if status&0xFE00 != 0x7600 {
-		t.Errorf("expected upper bits 0x7600, got 0x%04X", status&0xFE00)
+	// Verify the upper bits are unaffected (FIFO empty)
+	if status&0xFE00 != 0x0200 {
+		t.Errorf("expected upper bits 0x0200, got 0x%04X", status&0xFE00)
 	}
 }
 

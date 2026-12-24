@@ -207,8 +207,8 @@ func TestZ80Memory_BankWindowReadsROM(t *testing.T) {
 func TestZ80Memory_VDPStatusRead(t *testing.T) {
 	mem := makeTestZ80Memory()
 
-	// A fresh NTSC VDP returns 0x7600 from ReadControl:
-	//   0x7400 (fixed bits 15:10 = 011101) | 0x0200 (FIFO empty)
+	// A fresh NTSC VDP reads as 0x7600:
+	//   0x7400 (unused bits 15-10 for the Z80) | 0x0200 (FIFO empty)
 	// Even address ($7F04) returns high byte, odd ($7F05) returns low byte.
 	hi := mem.Read(0x7F04)
 	if hi != 0x76 {

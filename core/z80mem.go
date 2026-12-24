@@ -57,7 +57,8 @@ func (m *Z80Memory) Read(addr uint16) uint8 {
 			}
 			return uint8(val)
 		case port <= 0x07: // VDP control/status port
-			val := m.bus.vdp.ReadControl(m.bus.now())
+			// What the Z80 reads in the unused bits 15-10 is not known
+			val := m.bus.vdp.ReadControl(m.bus.now()) | 0x7400
 			if addr&1 == 0 {
 				return uint8(val >> 8)
 			}

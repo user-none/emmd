@@ -324,8 +324,11 @@ Reading the control port ($C00004) returns a 16-bit status value:
 
 **Bits 15-10:** Both manuals mark these bits "NO USE" (Japanese manual page 12,
 English manual page 11). The Japanese manual also calls them undefined (page 30)
-and the English one "Not care" (page 29). The value `011101` often given for them
-is not from Sega and needs validation.
+and the English one "Not care" (page 29). The VDP does not drive them: a 68K read
+returns the same bits of the instruction word the 68K prefetched last, as for the
+undriven bits of $A11100 (`genesis_system_reference.md` section 4.1). This is from
+two test ROMs, a VDP port access test and a 68000 memory map test, not from Sega.
+What a Z80 read returns in these bits is unknown.
 
 **Manual conflict - sprite overflow count:** The Japanese manual (page 12) sets
 SOV for 17 or more sprites on a line in H32 and 21 or more in H40. The English

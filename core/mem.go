@@ -256,7 +256,7 @@ func (b *GenesisBus) Read8(addr uint32) uint8 {
 			}
 			return uint8(val)
 		case port <= 0x07:
-			val := b.vdp.ReadControl(b.now())
+			val := b.readVDPStatus()
 			if addr&1 == 0 {
 				return uint8(val >> 8)
 			}
@@ -313,7 +313,7 @@ func (b *GenesisBus) Read16(addr uint32) uint16 {
 		case port <= 0x03:
 			return b.vdp.ReadData()
 		case port <= 0x07:
-			return b.vdp.ReadControl(b.now())
+			return b.readVDPStatus()
 		case port <= 0x0F:
 			return b.vdp.ReadHVCounterAtCycle(b.now())
 		default:
@@ -366,9 +366,8 @@ func (b *GenesisBus) Read32(addr uint32) uint32 {
 			lo := uint32(b.vdp.ReadData())
 			return hi<<16 | lo
 		case port <= 0x07:
-			cycle := b.now()
-			hi := uint32(b.vdp.ReadControl(cycle))
-			lo := uint32(b.vdp.ReadControl(cycle))
+			hi := uint32(b.readVDPStatus())
+			lo := uint32(b.readVDPStatus())
 			return hi<<16 | lo
 		case port <= 0x0F:
 			hv := uint32(b.vdp.ReadHVCounterAtCycle(b.now()))
@@ -561,10 +560,16 @@ func (b *GenesisBus) AcknowledgeInterrupt(level uint8) {
 	b.vdp.AcknowledgeInterrupt(level)
 }
 
+// readVDPStatus returns the VDP status register as the 68K reads it. The VDP
+// does not drive bits 15-10 (vdp_reference.md section 4).
+func (b *GenesisBus) readVDPStatus() uint16 {
+	return b.vdp.ReadControl(b.now()) | b.openBus()&0xFC00
+}
+
 // openBus returns the value of undriven data bus lines: the instruction
 // word after the current instruction, which is what the 68000 last
 // prefetched. Used for the undocumented bits of $A11100
-// (genesis_system_reference.md section 4.1).
+// (genesis_system_reference.md section 4.1) and of the VDP status register.
 func (b *GenesisBus) openBus() uint16 {
 	if b.cpu == nil {
 		return 0

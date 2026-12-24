@@ -199,8 +199,9 @@ func TestGenesisBus_IOControllerPorts(t *testing.T) {
 func TestGenesisBus_VDPControlRead(t *testing.T) {
 	bus := makeTestBus()
 	val := bus.Read16(0xC00004)
-	if val != 0x7600 {
-		t.Errorf("expected VDP status 0x7600, got 0x%04X", val)
+	// The prefetched NOP ($4E71) in bits 15-10, and FIFO empty
+	if val != 0x4E00 {
+		t.Errorf("expected VDP status 0x4E00, got 0x%04X", val)
 	}
 }
 
@@ -277,6 +278,31 @@ func TestGenesisBus_Z80BusRequestOpenBusRAM(t *testing.T) {
 	bus.cpu.SetState(regs)
 	if val := bus.Read16(0xA11100); val != 0x6712 {
 		t.Errorf("expected 0x6712, got 0x%04X", val)
+	}
+}
+
+// TestGenesisBus_VDPStatusUnusedBits checks that bits 15-10 of a status read
+// come from the instruction word the 68K prefetched, and bits 9-0 from the VDP
+// (vdp_reference.md section 4).
+func TestGenesisBus_VDPStatusUnusedBits(t *testing.T) {
+	bus := makeTestBus()
+	bus.Write16(0xFF1002, 0x65FF)
+	regs := bus.cpu.Registers()
+	regs.PC = 0xFF1002
+	bus.cpu.SetState(regs)
+
+	const want = 0x6400 | 0x0200 // Prefetched bits, FIFO empty
+	if val := bus.Read16(0xC00004); val != want {
+		t.Errorf("word read: expected 0x%04X, got 0x%04X", want, val)
+	}
+	if val := bus.Read32(0xC00004); val != want<<16|want {
+		t.Errorf("long read: expected 0x%08X, got 0x%08X", want<<16|want, val)
+	}
+	if val := bus.Read8(0xC00004); val != want>>8 {
+		t.Errorf("even byte read: expected 0x%02X, got 0x%02X", want>>8, val)
+	}
+	if val := bus.Read8(0xC00005); val != want&0xFF {
+		t.Errorf("odd byte read: expected 0x%02X, got 0x%02X", want&0xFF, val)
 	}
 }
 
