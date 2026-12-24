@@ -2356,6 +2356,40 @@ func TestVDP_DMA68K_BusyDuration(t *testing.T) {
 	}
 }
 
+// TestVDP_DMAFill_BusyBeforeData checks that a fill reads as busy from its
+// command on, before the data write that starts it.
+func TestVDP_DMAFill_BusyBeforeData(t *testing.T) {
+	vdp := makeTestVDP()
+	cycle := uint64(1000)
+	vdp.BeginScanline(cycle, 3420)
+	busy := func() bool { return vdp.ReadControl(cycle)&(1<<1) != 0 }
+
+	vdp.WriteControl(cycle, 0x8154)
+	vdp.WriteControl(cycle, 0x8F01)
+	vdp.WriteControl(cycle, 0x9304)
+	vdp.WriteControl(cycle, 0x9400)
+	vdp.WriteControl(cycle, 0x9780)
+	if busy() {
+		t.Error("busy before the fill command")
+	}
+
+	vdp.WriteControl(cycle, 0x4000)
+	vdp.WriteControl(cycle, 0x0080)
+	if !busy() {
+		t.Error("not busy after the fill command")
+	}
+	cycle += 3000
+	if !busy() {
+		t.Error("not busy while waiting for the data write")
+	}
+
+	vdp.WriteData(cycle, 0xFF00)
+	cycle = vdp.dmaEndCycle
+	if busy() {
+		t.Error("busy after the end of the fill")
+	}
+}
+
 func TestVDP_DMAFill_BusyDuration(t *testing.T) {
 	vdp := makeTestVDP()
 

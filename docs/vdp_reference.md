@@ -330,6 +330,10 @@ undriven bits of $A11100 (`genesis_system_reference.md` section 4.1). This is fr
 two test ROMs, a VDP port access test and a 68000 memory map test, not from Sega.
 What a Z80 read returns in these bits is unknown.
 
+**DMA busy during a fill:** Bit 1 is set from the fill command on, before the data
+write that starts the fill. This is from the VDP port access test ROM; the manuals
+say only that the bit is 1 while DMA is busy.
+
 **Manual conflict - sprite overflow count:** The Japanese manual (page 12) sets
 SOV for 17 or more sprites on a line in H32 and 21 or more in H40. The English
 manual (page 11) says "Over 17" and "Over 21". Only the Japanese wording fits the

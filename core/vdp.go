@@ -473,8 +473,9 @@ func (v *VDP) ReadControl(cycle uint64) uint16 {
 		status |= 1 << 2
 	}
 
-	// Bit 1: DMA busy (active until dmaEndCycle)
-	if cycle < v.dmaEndCycle {
+	// Bit 1: DMA busy (active until dmaEndCycle, and from a fill command to
+	// the data write that starts the fill)
+	if cycle < v.dmaEndCycle || v.dmaFillPending {
 		status |= 1 << 1
 	}
 
