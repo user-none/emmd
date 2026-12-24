@@ -9,6 +9,10 @@ could not be read with certainty are marked `[unclear]` or `[illegible]`;
 translator notes are marked `[TN: ...]`. Values are transcribed as
 printed, including misprints.
 
+A later edition (1991-03-17) is part of `Mega Drive Software Development Manual
+Complement.md`, PDF pages 27-34. It adds that bank switching cannot be done
+from the 68000.
+
 <!-- page 41 -->
 
 MEGA DRIVE SOUND

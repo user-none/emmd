@@ -6,6 +6,16 @@ routes CPU control to them, and mixes their outputs into a final stereo signal.
 For details on the YM2612 FM synthesizer internals (operators, algorithms,
 envelope generator, etc.), see `ym2612_reference.md`.
 
+Two sources from Sega are compared, with their printed page numbers:
+
+- **Japanese sound manual, Japanese PSG manual:** parts of the Complement to the
+  Mega Drive Software Development Manual (1991-03-17), translated in
+  `manuals/Mega Drive Software Development Manual Complement.md`. Each part has
+  its own page numbers
+- **English sound manual:** Genesis Sound Software Manual (1992-02-21)
+
+Where they disagree, a **Manual conflict** note gives both statements.
+
 ---
 
 ## 1. System Audio Architecture
@@ -62,8 +72,8 @@ of labor is:
 ### 2.2 Z80 as Sound Processor
 
 The Z80 is the designated sound CPU. It has its own 8KB of RAM for sound
-driver code and data. The boot sequence given in Sega's Mega Drive Sound
-Development Manual is:
+driver code and data. The boot sequence given in both sound manuals (Japanese
+page 3, English page 2) is:
 
 1. 68000 requests Z80 bus (`$A11100` = `$0100`)
 2. 68000 releases Z80 reset (`$A11200` = `$0100`)
@@ -97,13 +107,20 @@ When the 68000 holds the Z80 bus, the Z80 is frozen and the 68000 can
 read/write Z80 RAM and YM2612 ports directly through the `$A00000`-`$A0FFFF`
 window. The Z80 cannot execute while the bus is held.
 
+**Manual conflict - bus grant bit:** The table follows the Japanese sound manual
+(page 4) and both software manuals. The English sound manual (page 2) prints the
+opposite, 1 when the 68000 can access. See `genesis_system_reference.md` section
+4.1.
+
 The Z80 can also access 68000 address space through a bank window
 (`$8000`-`$FFFF` in Z80 space), configured via the bank register at `$6000`.
 This allows the Z80 to read ROM data (instrument definitions, sample data)
-without 68000 intervention. Sega's manual states that the 68000 work RAM
-(`$FF0000`-`$FFFFFF`) can only be written, not read, through this window.
-The English Genesis Sound Software Manual says only that the Z80 can access
-all of 68000 memory by bank switching.
+without 68000 intervention.
+
+**Manual conflict - work RAM through the window:** The Japanese sound manual (page
+1) says the 68000 work RAM (`$FF0000`-`$FFFFFF`) can only be written, not read,
+through this window. The English sound manual (page 1) says only that the Z80 can
+access all of 68000 memory by bank switching.
 
 ### 2.4 Z80 Interrupt
 
@@ -115,6 +132,10 @@ The interrupt is active-low and is asserted at the start of vertical blank
 for one scanline (about 64 us). It is not held until acknowledged; if the Z80
 has interrupts disabled for the whole pulse, the interrupt is missed. See
 `genesis_system_reference.md` section 5.5.
+
+**Manual conflict - interrupt length:** The 64 us are from the Japanese sound manual
+(page 2). The English sound manual (page 1) prints "64ms", longer than the 16 ms
+period it gives in the same sentence.
 
 The YM2612 timer interrupts are not connected to the Z80. Drivers that use
 the FM timers poll the YM2612 status register.
@@ -198,13 +219,37 @@ latched immediately, so no wait is needed between writes.
 | `$Ex` / `$Fx` | Noise control / attenuation |
 
 Noise control byte: `1110 x FB NF1 NF0`. FB = 0 selects periodic noise, FB = 1
-white noise. NF1/NF0 select the shift clock N / (32 x K) with K = 512, 1024
-or 2048, or 11 to follow tone 3. Writing the noise control register clears
-the shift register. Periodic noise is a pulse with a 6.25% duty cycle (high
-for 1 shift clock of 16).
+white noise. NF1/NF0 select the shift clock, with N the PSG input clock
+(Japanese PSG manual page 3A):
+
+| NF1 NF0 | Shift clock | Divider of N |
+|---------|-------------|--------------|
+| 00 | N / (32 x 16) | 512 |
+| 01 | N / (32 x 32) | 1024 |
+| 10 | N / (32 x 64) | 2048 |
+| 11 | Tone 3 output, N / (32 x n) | 32 x n |
+
+Writing the noise control register clears the shift register. Periodic noise is a
+pulse with a 6.25% duty cycle (high for 1 shift clock of 16), so its frequency is
+the shift clock / 16.
 
 Attenuation is 2 dB per step from 0 (0 dB) to 14 (28 dB); 15 turns the
 channel off.
+
+**Manual conflict - noise shift clock:** The table is from the PSG manual revised
+on October 24, 1989. An older revision (October 4, 1989, `manuals/Mega Drive PSG
+Manual.md`) prints 512, 1024 and 2048 in place of 16, 32 and 64, which are the
+total dividers of the later table. The English sound manual (page 19) prints
+Clock/2, Clock/4 and Clock/8 without giving a frequency for "Clock". The ratio of
+1 : 2 : 4 is the same in all three.
+
+**Manual conflict - unused bits:** The Japanese PSG manual marks bit 6 of the
+second tone byte and bit 3 of the noise control byte with `x`. The English sound
+manual (pages 18 and 19) prints both as 0.
+
+Both manuals describe a second byte only for the tone period; the Japanese one
+calls attenuation and noise control "1st byte only". What a data byte does after
+one of those is not in Sega's manuals.
 
 ---
 
@@ -281,6 +326,9 @@ see section 9.
 - **Panning:** Per-channel, binary on/off for left and right (register `$B4+`)
 - **Channel 6 DAC mode:** Replaces FM output with 8-bit unsigned PCM
   (register `$2A`, enabled by register `$2B` bit 7)
+- **Analog level:** 1.5 Vpp at maximum volume (1.4 to 1.6) around 3.0 V, with a
+  2.2 kohm load (YM2612 manual in the Complement, page 35). Sega gives no level
+  for the PSG
 
 The YM2612 uses time-division multiplexing on real hardware: each channel's
 9-bit sample is output sequentially through the DAC, and the external
@@ -503,7 +551,10 @@ At power-on or reset, the sound system should be initialized to:
 | YM2612 DAC enable | Off (FM output on channel 6) |
 | YM2612 all operators | Release state, attenuation = max (silent) |
 | PSG all channels | Maximum attenuation (silent) |
-| Z80 | Held in reset |
+| Z80 | Held in reset, with the bus request applied |
+
+The PSG output is turned off by the power-on reset. Sega asks software to turn it
+off as well (Japanese PSG manual page 1).
 
 Some games depend on panning bits being set at power-on. After Burner II, for
 example, does not explicitly set panning and relies on the default L+R
@@ -524,9 +575,10 @@ enabled state.
 ## Sources
 
 - Genesis Sound Software Manual (Sega, 1992), `manuals/`
-- Mega Drive Sound Development Manual (Sega), English translation in
-  `manuals/Mega Drive Sound Development Manual.md`
-- Mega Drive PSG Manual (Sega, 1989), English translation in
+- Mega Drive Software Development Manual Complement (Sega, 1991, in Japanese),
+  English translation in `manuals/` - sound, YM2612 and PSG manuals
+- Older editions of the sound manual and the PSG manual, English translations in
+  `manuals/Mega Drive Sound Development Manual.md` and
   `manuals/Mega Drive PSG Manual.md`
 - [Sega Genesis Technical Manual (Sega, 1989)](https://segaretro.org/Sega_Mega_Drive/Technical_specifications) - Official hardware specifications
 - [Sega2 Doc v1.1 (Charles MacDonald)](https://segaretro.org/Sega_Mega_Drive/Technical_specifications) - Comprehensive Genesis hardware documentation

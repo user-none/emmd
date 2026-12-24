@@ -9,6 +9,11 @@ could not be read with certainty are marked `[unclear]` or `[illegible]`;
 translator notes are marked `[TN: ...]`. Values are transcribed as
 printed, including misprints.
 
+A later revision (1989-10-24) is part of `Mega Drive Software Development
+Manual Complement.md`, PDF pages 75-83. It prints 16, 32 and 64 for the noise
+shift clock constant K, where this one has 512, 1024 and 2048, and adds pitch
+tables, write order examples and figures.
+
 <!-- page 103 -->
 
 ## PSG Manual
