@@ -349,12 +349,68 @@ func TestVDP_VBlankFlag(t *testing.T) {
 		t.Error("VBlank should be clear initially")
 	}
 
-	// Trigger VBlank by starting scanline at activeHeight
+	// VB and VIP are set at the display end of line 224, not at its start.
+	const flags = 1<<3 | 1<<7
 	vdp.StartScanline(0) // clear vBlank
+	vdp.StartScanline(223)
+	vdp.EndDisplay()
+	if status = vdp.ReadControl(0); status&flags != 0 {
+		t.Errorf("status = $%04X after the display end of line 223, want VB and VIP clear", status)
+	}
 	vdp.StartScanline(224)
-	status = vdp.ReadControl(0)
-	if status&(1<<3) == 0 {
-		t.Error("VBlank should be set after entering VBlank scanline")
+	if status = vdp.ReadControl(0); status&flags != 0 {
+		t.Errorf("status = $%04X at the start of line 224, want VB and VIP clear", status)
+	}
+	vdp.EndDisplay()
+	if status = vdp.ReadControl(0); status&flags != flags {
+		t.Errorf("status = $%04X at the display end of line 224, want VB and VIP set", status)
+	}
+}
+
+// A status read is placed by its own time: an instruction that runs past the
+// display end of line 224 sees VB and VIP before EndDisplay runs, and VIP
+// cleared by that read stays clear.
+func TestVDP_VBlankFlagAtReadTime(t *testing.T) {
+	vdp := makeTestVDP()
+	const flags = 1<<3 | 1<<7
+	const start = 10000
+	field := vdp.oddField
+	vdp.StartScanline(0)
+	for _, line := range []int{223, 224} {
+		vdp.StartScanline(line)
+		vdp.BeginScanline(start, 3420)
+		if status := vdp.ReadControl(start + displayEndSystemCycles - 1); status&flags != 0 {
+			t.Errorf("line %d: status = $%04X before the display end, want VB and VIP clear", line, status)
+		}
+		want := uint16(0)
+		if line == 224 {
+			want = flags
+		}
+		if status := vdp.ReadControl(start + displayEndSystemCycles); status&flags != want {
+			t.Errorf("line %d: status = $%04X at the display end, want VB and VIP $%02X", line, status, want)
+		}
+		vdp.EndDisplay()
+	}
+	if status := vdp.ReadControl(start + displayEndSystemCycles + 1); status&flags != 1<<3 {
+		t.Errorf("status = $%04X after EndDisplay, want VB set and VIP clear", status)
+	}
+	if vdp.oddField == field {
+		t.Error("the field flag did not change once")
+	}
+}
+
+// The first line below the picture is not displayed, so a DMA on it runs at
+// the blanking rate before V-blank starts too.
+func TestVDP_DMARateOnFirstVBlankLine(t *testing.T) {
+	vdp := makeTestVDP()
+	vdp.WriteControl(0, 0x8154)
+	vdp.StartScanline(0)
+	vdp.StartScanline(224)
+	vdp.BeginScanline(0, 3420)
+	before := vdp.dmaCalcEndCycle(0, 100, 0)
+	vdp.EndDisplay()
+	if after := vdp.dmaCalcEndCycle(0, 100, 0); before != after {
+		t.Errorf("DMA of 100 bytes takes %d before V-blank starts, %d after", before, after)
 	}
 }
 
@@ -364,7 +420,8 @@ func TestVDP_VIntClearedOnStatusRead(t *testing.T) {
 	vdp.WriteControl(0, 0x8120)
 
 	vdp.StartScanline(0)
-	vdp.StartScanline(224) // triggers vIntPending
+	vdp.StartScanline(224)
+	vdp.EndDisplay() // sets status bit 7
 
 	// First read should have V-int pending
 	status := vdp.ReadControl(0)
@@ -903,8 +960,9 @@ func TestVDP_VBlankEntry(t *testing.T) {
 	}
 
 	vInt := vdp.StartScanline(224)
+	vdp.EndDisplay()
 	if !vdp.vBlank {
-		t.Error("vBlank should be true at line 224")
+		t.Error("vBlank should be true from the display end of line 224")
 	}
 	if !vInt {
 		t.Error("vInt should fire at line 224 when enabled")
@@ -914,7 +972,9 @@ func TestVDP_VBlankEntry(t *testing.T) {
 // enterVBlankVInt runs line 224 up to its V-int point.
 func enterVBlankVInt(vdp *VDP) {
 	vdp.StartScanline(0)
-	if vInt := vdp.StartScanline(224); vInt {
+	vInt := vdp.StartScanline(224)
+	vdp.EndDisplay()
+	if vInt {
 		vdp.RaiseVInt()
 	}
 }
@@ -1121,6 +1181,7 @@ func TestVDP_VBlankClearsAtLine0(t *testing.T) {
 	// Trigger vBlank
 	vdp.StartScanline(0)
 	vdp.StartScanline(224)
+	vdp.EndDisplay()
 	if !vdp.vBlank {
 		t.Error("vBlank should be set")
 	}
@@ -1427,12 +1488,15 @@ func TestVDP_InterlaceMode2_FieldToggle(t *testing.T) {
 	// oddField toggles at VBlank start (line == activeHeight)
 	activeHeight := vdp.ActiveHeight()
 	vdp.StartScanline(activeHeight)
+	vdp.EndDisplay()
 	if vdp.oddField == initial {
 		t.Error("oddField should toggle at VBlank start")
 	}
 
-	// Second VBlank start toggles back
+	// The VBlank start of the next frame toggles back
+	vdp.StartScanline(0)
 	vdp.StartScanline(activeHeight)
+	vdp.EndDisplay()
 	if vdp.oddField != initial {
 		t.Error("oddField should toggle again on next VBlank start")
 	}
@@ -1774,6 +1838,7 @@ func TestVDP_ActiveHeightFixedForFrame(t *testing.T) {
 					}
 					field := vdp.oddField
 					vInt := vdp.StartScanline(line)
+					vdp.EndDisplay()
 					if vInt != (vdp.oddField != field) {
 						t.Errorf("line %d: V-int %v but field toggle %v", line, vInt, vdp.oddField != field)
 					}

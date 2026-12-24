@@ -69,7 +69,7 @@ func (v *VDP) dmaCalcEndCycle(triggerCycle uint64, totalBytes int, mode int) uin
 	total := v.totalScanlines()
 	displayOn := v.displayEnabled()
 
-	inVBlank := v.vBlank
+	inVBlank := v.undisplayedLine()
 	line := v.currentLine
 	remaining := totalBytes
 	duration := 0
@@ -159,7 +159,7 @@ func (v *VDP) executeDMA68K(cycle uint64) {
 	inc := v.autoIncrement()
 
 	// Per-word offset in system cycles for mid-scanline CRAM/VSRAM change tracking
-	wordsPerLine := v.dmaBytesPerLine(0, v.vBlank || !v.displayEnabled())
+	wordsPerLine := v.dmaBytesPerLine(0, v.undisplayedLine() || !v.displayEnabled())
 	cyclesPerWord := uint64(v.scanlineTotalCycles / wordsPerLine)
 	currentCycle := cycle
 

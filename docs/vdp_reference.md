@@ -1116,7 +1116,15 @@ raises a level 2 interrupt.
 | VBlank end | Line 0 (next frame) | Line 0 | Line 0 |
 | VBlank duration | 38 lines | 89 lines | 73 lines |
 
-V-interrupt pending flag is set simultaneously with VBlank start.
+The VB and VIP status bits and the odd/even field flag change at the end of the
+display period of the VBlank start line, where the V counter advances to that
+line. The exact point is unconfirmed: Sega's manuals give no clocks, only that
+the V-int occurs just after V-blank begins (Genesis Software Manual and Mega
+Drive Software Development Manual, page 9), and that the V-int comes 14.7 us
+after the H-int of line 224 (section 16, Interrupt Timing). The Overdrive 2
+demo waits for VB, sets IE0 and then its handler pointer, which needs the V-int
+point less than about 1500 master clocks after VB is set. The start of the line
+would put it 3349 master clocks after.
 
 In PAL V28 mode one cell row at the top and the bottom of the 30-row screen is
 not displayed; V30 displays the full screen.
@@ -1163,11 +1171,11 @@ not displayed; V30 displays the full screen.
 - With register $0A = 0, an H-int occurs on line 224 (V counter $E0) and V-int
   follows it by 14.7 us (a line is 63.7 us) (Genesis Software Manual Addendum
   #3; Genesis Software Development Manual Complement). The V-int is therefore
-  raised near the end of line 224, not at its start: VB reads 1 from the start
-  of the line, and the V counter reads $E0 from the H-int point, 14.7 us before
-  the V-int. Krusty's Super Fun House and Bubble and Squeak poll
-  `cmpi.b #$E0,$C00008` with a V-int handler that runs longer than a line, and
-  Sub-Terrania (USA) does the same; raising the V-int at the start of line 224
+  raised near the end of line 224, not at its start: VB reads 1 and the V
+  counter reads $E0 from the H-int point, 14.7 us before the V-int. Krusty's
+  Super Fun House and Bubble and Squeak poll `cmpi.b #$E0,$C00008` with a
+  V-int handler that runs longer than a line, and Sub-Terrania (USA) does the
+  same; raising the V-int at the start of line 224
   makes them miss $E0 and wait forever. If the line 224 H-int is still being
   accepted when V-int is due, V-int is cancelled and an H-int occurs on line
   225 instead (Addendum #3). An H-int that is not acknowledged stays pending

@@ -67,7 +67,7 @@ type VDP struct {
 	// Status
 	vIntPending          bool   // V-int request latch, cleared when the 68K acknowledges it
 	hIntPending          bool   // H-int request latch, cleared when the 68K acknowledges it
-	vipStatus            bool   // Status bit 7: set at VBlank start, cleared by a status read
+	vipStatus            bool   // Status bit 7: set at VBlank start (EndDisplay), cleared by a status read
 	spriteOverflow       bool   // Bit 6: too many sprites on a scanline
 	spriteCollision      bool   // Bit 5: two sprite pixels overlap
 	spriteDotLimit       bool   // The last line drawn used all of its sprite pixels (not saved)
@@ -166,6 +166,32 @@ func (v *VDP) RaiseVInt() {
 	if v.vIntEnabled() {
 		v.vIntPending = true
 	}
+}
+
+// EndDisplay runs the events at the end of the display area of the current
+// line: V-blank starts on the first line after the picture, together with the
+// V counter advance to that line, and the H-int counter steps.
+func (v *VDP) EndDisplay() {
+	v.startVBlank()
+	v.StepHIntCounter()
+}
+
+// startVBlank starts V-blank when the current line is the one it starts on and
+// it has not started yet. A status read placed after the display end can come
+// before EndDisplay, in an instruction that runs past that point.
+func (v *VDP) startVBlank() {
+	if v.currentLine != v.frameHeight || v.vBlank {
+		return
+	}
+	v.vBlank = true
+	v.vipStatus = true
+	v.oddField = !v.oddField
+}
+
+// undisplayedLine reports whether the current line is below the picture. It
+// includes the part of the first such line before V-blank starts.
+func (v *VDP) undisplayedLine() bool {
+	return v.vBlank || v.currentLine >= v.frameHeight
 }
 
 // StepHIntCounter runs the H-int counter at the display end of the current
@@ -408,6 +434,10 @@ func (v *VDP) WriteControl(cycle uint64, val uint16) {
 // cycles.
 // Reading the status register clears writePending and vIntPending.
 func (v *VDP) ReadControl(cycle uint64) uint16 {
+	if cycle >= v.scanlineStartCycle+displayEndSystemCycles {
+		v.startVBlank()
+	}
+
 	// Bits 15:10 read as fixed value 011101
 	var status uint16 = 0x7400
 
@@ -717,11 +747,8 @@ func (v *VDP) StartScanline(line int) (vInt bool) {
 	}
 
 	if line == v.frameHeight {
-		// Entering VBlank
+		// The line V-blank starts on, at its display end (EndDisplay)
 		v.finishFrame()
-		v.vBlank = true
-		v.vipStatus = true
-		v.oddField = !v.oddField
 		vInt = true
 	}
 

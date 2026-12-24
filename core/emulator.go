@@ -168,14 +168,16 @@ func (e *Emulator) RunFrame() {
 		lineEnd := lineStart + lineWidth
 
 		// Line start. The interrupts are raised later in the line: H-int
-		// at the end of the display area and V-int vIntDelay after that
+		// at the end of the display area, where V-blank also starts on its
+		// first line, and V-int vIntDelay after that
 		// (vdp_reference.md section 16).
 		vInt := e.vdp.StartScanline(i)
 		e.vdp.BeginScanline(lineStart, int(lineWidth))
 
 		// The Z80 INT is tied to the VDP V-blank output, independent of
-		// the VDP V-int enable. It is a pulse from V-blank start, not held
-		// until acknowledged (genesis_system_reference.md section 5.5).
+		// the VDP V-int enable. It is a pulse from the start of the first
+		// V-blank line, not held until acknowledged
+		// (genesis_system_reference.md section 5.5).
 		if i == activeHeight {
 			e.z80.INT(true, 0xFF)
 			e.z80IntEnd = lineStart + z80IntPulseSystemCycles
@@ -208,7 +210,7 @@ func (e *Emulator) RunFrame() {
 				if i < activeHeight {
 					e.vdp.RenderScanline(i)
 				}
-				e.vdp.StepHIntCounter()
+				e.vdp.EndDisplay()
 			}
 			if vInt && end == vIntAt {
 				e.vdp.RaiseVInt()
