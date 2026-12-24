@@ -730,7 +730,8 @@ Sprites are NOT rendered in linear SAT order. The VDP starts at sprite 0 and
 follows the link field chain. A link value of 0 terminates the list. This allows
 reordering sprite priority without moving SAT data. Sega states link values
 must be from 0 to the maximum sprite count - 1; other values are not
-guaranteed.
+guaranteed. A link past the last sprite (64 or more in H32, 80 or more in H40)
+ends the list.
 
 ### Sprite Sizes
 

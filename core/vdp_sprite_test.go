@@ -114,6 +114,45 @@ func TestVDP_RenderSprites_LinkOrder(t *testing.T) {
 	}
 }
 
+// A link past the last sprite of the mode ends the list.
+func TestVDP_RenderSprites_LinkPastLastSprite(t *testing.T) {
+	const satBase = 0x8000
+
+	for _, tt := range []struct {
+		name  string
+		reg12 uint8
+		link  int
+		drawn bool
+	}{
+		{"H32 last sprite", 0x00, 63, true},
+		{"H32 past the end", 0x00, 64, false},
+		{"H40 last sprite", 0x81, 79, true},
+		{"H40 past the end", 0x81, 80, false},
+	} {
+		t.Run(tt.name, func(t *testing.T) {
+			vdp := makeTestVDP()
+			vdp.regs[12] = tt.reg12
+			vdp.regs[5] = 0x40 // SAT at 0x8000
+
+			// Tile 1: row 0 all color 3
+			for i := 32; i < 36; i++ {
+				vdp.vram[i] = 0x33
+			}
+			setupSpriteSAT(vdp, satBase, 0, 128, 1, 1, tt.link, false, false, false, 0, 1, 128)
+			setupSpriteSAT(vdp, satBase, tt.link, 128, 1, 1, 0, false, false, false, 0, 1, 128+16)
+
+			vdp.renderSprites(0)
+
+			if sprColor(vdp, 0) != 3 {
+				t.Error("sprite 0 not drawn")
+			}
+			if drawn := sprColor(vdp, 16) != 0; drawn != tt.drawn {
+				t.Errorf("sprite %d drawn = %v, want %v", tt.link, drawn, tt.drawn)
+			}
+		})
+	}
+}
+
 func TestVDP_RenderSprites_MultiCell(t *testing.T) {
 	vdp := makeTestVDP()
 	vdp.regs[12] = 0x81

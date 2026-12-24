@@ -119,8 +119,8 @@ func (v *VDP) renderSprites(line int) {
 			}
 		}
 
-		// Follow link
-		if link == 0 {
+		// Follow the link. 0 or a number past the last sprite ends the list.
+		if link == 0 || int(link) >= maxTotal {
 			break
 		}
 		spriteIndex = int(link)
