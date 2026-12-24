@@ -13,6 +13,17 @@ This document does not cover the Motorola 68000 or Zilog Z80 CPU internals, nor
 the TI SN76489 PSG internals, as those are documented in their respective module
 source trees.
 
+Sega's manuals are compared throughout, with their printed page numbers:
+
+- **Japanese manual:** Mega Drive Software Development Manual (1991-03-17)
+- **English manual:** Genesis Software Manual (1992-02-24)
+- **Complement:** the Complement to the Software Development Manual, in Japanese
+  (1991-03-17) and English (1991-07-09). Its Japanese edition also contains a
+  sound manual with its own page numbers, called the Japanese sound manual here
+- **English sound manual:** Genesis Sound Software Manual (1992-02-21)
+
+Where they disagree, a **Manual conflict** note gives both statements.
+
 ---
 
 ## 1. System Overview
@@ -81,16 +92,25 @@ The 68000 has a 24-bit address bus, providing a 16 MB address space. The upper
 | $E00000-$FFFFFF | 2 MB | 68K work RAM (64 KB physical, mirrored every $10000) |
 
 The table describes how the hardware decodes addresses. Sega's memory maps
-(Genesis Software Manual pages 1-4) document less and mark the rest as
-"SEGA RESERVED" or "ACCESS PROHIBITED" for software: $400000-$7FFFFF,
-$900000-$9FFFFF, $A12000 onward within $A10000-$AFFFFF, $B00000-$BFFFFF,
-$C00012-$DFFFFF and $E00000-$FEFFFF (work RAM is documented only at
-$FF0000-$FFFFFF). Technical Bulletin #15 warns that an access to an illegal
-area may not return DTACK and can hang the console. The official maps also do
-not show $A130F0 or $A14000.
+(pages 1-4 of the Japanese and English manuals) document less and mark the rest
+for software:
+
+- **Reserved:** $400000-$9FFFFF, $A12000-$AFFFFF and $B00000-$BFFFFF
+- **Access prohibited:** $A10020-$A10FFF, $A11002-$A110FF, $A11102-$A111FF,
+  $A11202-$A11FFF, $C00012-$DFFFFF and $E00000-$FEFFFF
+
+Work RAM is documented only at $FF0000-$FFFFFF. The Japanese map labels
+$E00000-$FEFFFF "RAM IMAGE", so it shows the mirroring; the English map does not.
+Page 3 of both manuals prints $A1FFFF as the end of the I/O area and of the
+control area, while the map on page 1 ends them at $A11000 and $A12000.
+
+Technical Bulletin #15 warns that an access to an illegal area may not return
+DTACK and can hang the console. The official maps also do not show $A130F0 or
+$A14000.
 
 $A11000 is the memory mode register: only D8 is used, write-only, 0 = ROM mode,
-1 = D-RAM mode (development hardware). Byte access is allowed.
+1 = D-RAM mode (development hardware). It is in ROM mode at power-on (Japanese
+manual page 76). Byte access is allowed.
 
 ### 2.1 VDP Port Mirroring ($C00000-$DFFFFF)
 
@@ -107,8 +127,13 @@ within the $C00000-$DFFFFF range are ignored, creating extensive mirroring.
 | $C00011 | SN76489 PSG write | 8-bit write-only (odd byte) |
 | $C00013-$C00017 | PSG (mirrors) | 8-bit write-only |
 
-Sega's port table documents only $C00000, $C00004, $C00008 and $C00011, and
-lists $C0000A-$C0000E and the upper byte of $C00010 as prohibited.
+The access sizes in the table are what the port decodes. For software, Sega
+allows only word and long word access to VRAM, CRAM and VSRAM through the data
+port (`vdp_reference.md` section 2).
+
+Sega's port table documents $C00000 to $C00008 and $C00011, with $C00002 and
+$C00006 usable like $C00000 and $C00004. It lists $C0000A-$C0000E and the upper
+byte of $C00010 as prohibited.
 
 ### 2.2 Bank-Switching / SRAM Registers ($A130F0-$A130FF)
 
@@ -171,9 +196,14 @@ It marks $2000-$3FFF as reserved and $4004-$5FFF and the rest of $6000-$7FFF
 as access prohibited. The VDP ports at $7F00-$7F1F other than the PSG are not
 documented by Sega.
 
-From the 68K side, Sega marks $A02000-$A03FFF, $A04004-$A05FFF,
-$A06002-$A07FFF and $A08000-$A0FFFF as prohibited, and states that the 68K
-must not access the Z80 bank area.
+**Manual conflict - PSG address:** Page 78 of the English manual starts the VDP
+area of its Z80 map at $7FF0. The Japanese manual has $7F11 there, as do page 2 of
+both manuals and both sound manuals.
+
+From the 68K side, Sega marks $A04004-$A05FFF, $A06002-$A07FFF and
+$A08000-$A0FFFF as prohibited, and states that the 68K must not access the Z80
+bank area. $A02000-$A03FFF is "SEGA RESERVED" on page 2 and prohibited on page 77
+of both manuals.
 
 ### 3.1 YM2612 Ports
 
@@ -195,20 +225,30 @@ at Z80 addresses $8000-$FFFF. The lower 15 bits of the 68K address come from the
 Z80 address lines. The upper 9 bits (bits 15-23) are set via the bank register.
 
 **Programming**: Write 9 times to bit 0 of address $6000, LSB first (bit 15
-first, bit 23 last). The bank register must be written by the Z80 (Genesis
-Software Manual Corrections and Technical Bulletin #13 withdraw the manual's
-statement that the 68K can set it). The value cannot be read back. Each write
-shifts in one bit:
+first, bit 23 last). The bank register must be written by the Z80. The value
+cannot be read back. Each write shifts in one bit:
 
 ```
 bank_register = (bank_register >> 1) | ((written_value & 1) << 8)
 ```
 
+**Manual conflict - write order:** Both sound manuals write A15 first (Japanese
+sound manual pages 1 and 2, English sound manual page 1). The Japanese one has a
+worked example: for $C00000 the bits are 0, 0, 0, 0, 0, 0, 0, 1, 1. The table on
+page 78 of both the Japanese and the English manual has the opposite order, A23
+for the first write and A15 for the ninth.
+
+**Manual conflict - setting it from the 68K:** The Japanese manual (page 77) and
+the Japanese sound manual (page 1) say this is not possible. The English manual
+(page 77) says it is. Sega's Corrections and Technical Bulletin #13 withdraw the
+English statement.
+
 The register is mirrored above $6000. Sega documents only $6000 and tells
 programs not to use the addresses after it, but software exists that makes the
-nine writes to $6000-$6008. The end of the mirror at $60FF is unconfirmed;
-Sega's emulator setup in the Development Manual Complement assigns $6000-$63FF
-to the bank register.
+nine writes to $6000-$6008. The end of the mirror at $60FF is unconfirmed.
+Sega's emulator setup in the Complement (page 7) assigns $6000-$63FF to the bank
+register, but the same list also uses $400 blocks for the YM2612 and the PSG, so
+it probably does not show the address decode.
 
 After reset, the bank register defaults to $000 (all zero), mapping $8000-$FFFF
 to 68K addresses $000000-$007FFF (beginning of cartridge ROM).
@@ -247,8 +287,10 @@ measured on a Mega Drive 3).
 Separately, 68K bus refresh takes 2 of every 128 68K cycles; a Z80 access
 that meets it is delayed as well (Kabuto hardware notes).
 
-Sega's Mega Drive Sound Development Manual states that the 68K work RAM
-($FF0000-$FFFFFF) can only be written, not read, through the bank window.
+**Manual conflict - work RAM through the bank window:** The Japanese sound manual
+(page 1) says the 68K work RAM ($FF0000-$FFFFFF) can only be written, not read.
+The English sound manual (page 1) says the Z80 can access all of 68K memory, and
+page 78 of the Japanese and the English manual gives no exception either.
 
 ---
 
@@ -271,6 +313,10 @@ The 68K requests and releases the Z80 bus through this register.
 |-------------|---------|
 | 0 | Bus granted to 68K (Z80 halted; safe to access Z80 address space) |
 | 1 | Z80 still running / bus not yet granted |
+
+**Manual conflict - bit 0 polarity:** The table follows page 76 of the Japanese
+and the English manual, and the Japanese sound manual (page 4). The English sound
+manual (page 2) prints the opposite: "0 - Z-80 is using", "1 - 68K can access".
 
 After writing $0100, the Z80 gives up the bus at the end of its current
 machine cycle, not its current instruction: it samples BUSREQ on the last
@@ -307,10 +353,14 @@ The Z80 /RESET line must be held low for a minimum of 3 Z80 clock cycles
 (~838 ns) for the reset to take effect.
 
 **IMPORTANT**: The YM2612 shares the Z80 reset line. Resetting the Z80 also
-resets the YM2612, which needs its reset held for 192 of its master clock
-cycles. The YM2612 master clock is the 68K clock, so software waits at least
-192 68K cycles (about 25 us). Sega's Mega Drive Sound Development Manual
-prints the required reset time as "26ms".
+resets the YM2612, whose manual gives a reset pulse of 192 of its master clock
+cycles, 24 us at 8 MHz. The YM2612 master clock is the 68K clock, so software
+waits at least 192 68K cycles (about 25 us).
+
+**Manual conflict - YM2612 reset time:** The 192 cycles are from the YM2612 part of
+the Japanese Complement (its page 36), as a standard value without a minimum. Both
+sound manuals print 26 ms (Japanese page 3, English page 2), about 1000 times as
+long. "26 us" is probably meant, which is close to 192 cycles.
 
 ### 4.3 Standard Z80 Initialization Sequence
 
@@ -345,17 +395,23 @@ operation:
   is not in reset
 - The Z80 data bus is 8 bits wide: only byte accesses (reads and writes) to
   the Z80 area transfer correct data
-- For every DMA from 68K memory (all DMA except fill and copy), Sega's
-  Addendum #4 requires a Z80 bus request first, the DMA destination address
-  write to be done from work RAM, and, for work RAM sources, the first word
-  of data to be rewritten after the DMA. The 68K is stopped during a memory to
+- For every DMA from 68K memory (all DMA except fill and copy), Sega requires a
+  Z80 bus request first. The other rules, and where the manuals differ on them,
+  are in `vdp_reference.md` section 13. The 68K is stopped during a memory to
   VRAM/CRAM/VSRAM DMA; the Z80 keeps running unless it accesses the 68K bus.
 - If the 68K accesses $A100xx just before a Z80 bus cycle on the 68K bus, the
-  Z80 cycle is shortened and the Z80 cannot read or write correct data
-  (Addendum #3). Reading $A10000-$A100FF without a Z80 bus request changes the
-  Z80's wait state from 250 ns to 110 ns (Technical Bulletin #4).
-- At power-on reset the Z80 is reset automatically and the 68K has access to
-  the Z80 bus.
+  Z80 cycle is shortened. Sega's remedy is to request the Z80 bus before the
+  $A100xx access and release it afterwards. Reading $A10000-$A100FF without a Z80
+  bus request changes the Z80's wait state from 250 ns to 110 ns (Technical
+  Bulletin #4).
+- At power-on both the bus request and the reset are applied to the Z80 (Japanese
+  manual page 76). The English manual (page 76) says that the 68K has access to
+  the Z80 bus and that the Z80 is reset automatically.
+
+**Manual conflict - Z80 cycle after $A100xx:** The Complement (page 14) says the
+Z80 sometimes cannot read or write correct data; the English version says the
+cycle may become too short. Addendum #3 first says "there are times when", then
+that the Z80 cannot do it.
 
 ---
 
@@ -367,7 +423,7 @@ The 68000 supports 7 hardware interrupt priority levels. The Genesis uses three:
 
 | Level | Vector # | Vector Address | Source | Description |
 |-------|----------|----------------|--------|-------------|
-| 2 | 26 | $068 | External / TH pin | Controller TH-pin interrupt (when enabled via I/O control register bit 7) |
+| 2 | 26 | $068 | External / TH pin | Controller TH-pin interrupt (when enabled via I/O control register bit 7), signaled to the VDP by a falling edge on its HL pin |
 | 4 | 28 | $070 | HBlank (VDP) | Horizontal blank interrupt, configurable via VDP register $0A |
 | 6 | 30 | $078 | VBlank (VDP) | Vertical blank interrupt, once per frame at start of vertical blanking |
 
@@ -404,7 +460,8 @@ displayed line and of the first V-blank line. When it expires:
 - The counter is reloaded from register $0A
 
 Register $0A = $00 generates an interrupt every scanline, $01 every other
-scanline, $02 every third scanline, etc.
+scanline, $02 every third scanline, etc. This is the English manual's list; the
+Japanese one differs (`vdp_reference.md`, register $0A).
 
 On the later V-blank lines the counter is only reloaded from register $0A.
 
@@ -425,6 +482,20 @@ that frame. The Z80 has no NMI connection in normal Genesis operation.
 
 The VBlank interrupt is the only Z80 interrupt source. The YM2612 timer
 interrupts are not connected.
+
+**Manual conflict - interrupt length:** The Japanese sound manual (page 2) gives
+one line, about 64 us, from the start of V-blank. The English sound manual (page
+1) prints a 16 ms period and a "64ms length", which does not fit in the period.
+
+### 5.6 Interrupt During Serial Reception
+
+When a serial receive interrupt (level 2) overlaps with an H-int or V-int, the
+VDP can take the acknowledge of one for the other, as it does between H-int and
+V-int (`vdp_reference.md` section 16). An H-int can then turn into a second
+receive interrupt. The receive flag tells the two apart: it is set together with
+a real receive interrupt and is clear in the false one. For V-int, Sega suggests
+turning V-int off and polling the VB status bit instead (Complement page 16,
+Addendum #3).
 
 ---
 
@@ -501,12 +572,12 @@ Bit layout:
 
 | Bit 7 | Bit 6 | Bit 5 | Bit 4 | Bit 3 | Bit 2 | Bit 1 | Bit 0 |
 |-------|-------|-------|-------|-------|-------|-------|-------|
-| - | TH | TL | TR | D3 (Right) | D2 (Left) | D1 (Down) | D0 (Up) |
+| - | TH | TR | TL | D3 (Right) | D2 (Left) | D1 (Down) | D0 (Up) |
 
 - **Bit 7**: Not connected to the connector; latches any value written to it
 - **Bit 6 (TH)**: DB-9 pin 7, select line for controllers
-- **Bit 5 (TL)**: DB-9 pin 6, Button B/A
-- **Bit 4 (TR)**: DB-9 pin 9, Button C/Start
+- **Bit 5 (TR)**: DB-9 pin 9, Button C/Start
+- **Bit 4 (TL)**: DB-9 pin 6, Button B/A
 - **Bits 3-0 (D3-D0)**: DB-9 pins 4-1, direction/button data
 
 Writing to the data port sets the value of pins configured as outputs. Reading
@@ -567,6 +638,10 @@ RINT = 1 allows an interrupt when receive data is ready.
 SIN/SOUT enable serial mode on the TR/TL pins respectively. In serial mode, TL
 becomes serial data out and TR becomes serial data in.
 
+**Manual conflict - receive pin:** The port diagram of the English manual (page
+73) draws the receive line to TL. The Japanese diagram (page 73) draws it to TR,
+which fits the SIN and SOUT bits in both manuals (page 75).
+
 ### 6.3 Three-Button Controller Protocol
 
 #### 6.3.1 Setup
@@ -598,6 +673,15 @@ All button bits are active-low: 0 = pressed, 1 = released.
 When TH=0, bits 3 and 2 (normally Left and Right) are forced to 0 by the
 controller hardware. This serves as a controller-connected detection mechanism:
 if both bits read low when TH is low, a controller is present.
+
+The pad circuit drawing in the Complement (page 13, both languages) has B and C
+the other way round. Its bit tables and sample program (pages 11 and 12) agree
+with the layout above.
+
+**Manual conflict - opposite directions:** Up and down, or left and right, can in
+rare cases be pressed together. The Japanese Complement (page 19) and the
+Corrections say software has to be able to process this input. The English
+Complement (page 19) says to design software not to accept it.
 
 ### 6.4 Six-Button Controller Protocol
 
@@ -659,6 +743,10 @@ Pad data is valid 2 us after TH changes, for both the 3-button and 6-button
 pads. Wait at least 4 NOP instructions (2 us at the 68000 clock, including
 prefetch) after each write before reading; data read earlier is not
 guaranteed.
+
+The older Complement (page 11) gives about 1 us, the time of 2 NOPs, for the
+3-button pad, with undefined data until then. Software written to it reads after
+2 NOPs.
 
 #### 6.4.5 Backward Compatibility
 
@@ -767,6 +855,15 @@ All text fields are ASCII, space-padded to their full length.
 | $1C8-$1EF | 40 bytes | Memo / reserved |
 | $1F0-$1FF | 16 bytes | Region codes |
 
+**Manual conflict - $1C8:** The English manual (page 83) calls this field "Memo".
+The Complement (page 1, both languages) prohibits its use and has it filled with
+spaces.
+
+**Manual conflict - modem field $1BC:** The Complement (page 4, both languages)
+gives `'MO'`, company, `'xx,y'` (game number and version) and `'zz'` (region and
+microphone). The English manual (page 84) gives `'MO'`, company and `'yy.z'`
+(modem number and version), without the last part.
+
 #### 7.3.1 System Type ($100-$10F)
 
 16-byte ASCII string identifying the platform:
@@ -837,6 +934,10 @@ trailing byte, the missing bytes are not defined by Sega.
 Most cartridge games specify `"J"` or `"J6"`. Sega's lists do not include `G`
 or `L`. Technical Bulletin #28 says to use `6` only when the X, Y and Z buttons
 are used, otherwise `J`.
+
+**Manual conflict - Master System joypad code:** The English manual (page 83)
+prints the digit 0. The Complement (page 1, both languages) prints what looks like
+the letter O. The manuals do not settle which is right.
 
 #### 7.3.7 ROM and RAM Address Ranges ($1A0-$1AF)
 
@@ -921,6 +1022,8 @@ Combined states:
 Bit 1 is "0: WRITE, 1: PROTECT" in Technical Bulletin #20, which matches the
 Genesis Software Manual's RAM card procedure (write 1 for read/write, 3 for
 write protect). At reset the write protect is off and the cartridge area is ROM.
+The RAM card procedure (page 86) names the address $A130F0; a word write there
+also drives $A130F1.
 
 The register is needed only on cartridges whose ROM extends past $200000. On a
 cartridge of up to 16 Mbit (2 MB) ROM, backup RAM sits at $200000-$20FFFF and
@@ -1047,14 +1150,24 @@ Each scanline is exactly 3420 master clock cycles in both regions. The frame
 rate difference comes solely from the different number of scanlines per frame.
 
 V30 mode is for PAL only; Sega's manual states the V30 bit is always 0 in NTSC
-mode. The Genesis Software Manual prints 312 PAL lines per frame with 98 or 82
-retrace lines, which do not sum to 312; its DMA section gives 87 (V28) and 71
-(V30) PAL blanking lines and the Complement gives V-blank periods of about
-5.6 ms and 4.6 ms. The 313-line total above matches the PAL frame rate.
+mode. The Japanese and the English manual print the same line counts, and both are
+inconsistent in themselves:
 
-For NTSC the Genesis Software Manual's raster table gives 38 retrace lines,
-while its DMA summary says there are 36 scan lines during VBLANK; the 38 above
-follows the raster table and the 262-line total.
+| Mode | Lines per frame | Blanking lines, raster table (page 7) | Blanking lines, DMA section (Japanese page 36, English page 34) |
+|------|-----------------|------------------------------|----------------------------|
+| NTSC V28 | 262 | 38 | 36 |
+| PAL V28 | 312 | 98 | 87 |
+| PAL V30 | 312 | 82 | 71 |
+
+The PAL display and blanking lines of the raster table add up to 322, not 312. The
+Complement gives PAL V-blank periods of about 5.6 ms and 4.6 ms. The 313-line
+total above matches the PAL frame rate, and the 38 lines for NTSC follow the
+raster table and the 262-line total.
+
+On PAL, a color change made at the start of the V-int shows at the bottom of the
+screen, so software waits about 3 ms first (Complement page 20). The Japanese
+version makes this a minimum ("about 3 msec or more"); the English one says "about
+3msec".
 
 ### 10.4 Region Detection
 
@@ -1079,9 +1192,11 @@ regions are specified.
 The reset button resets the CPU but not the VDP (Technical Bulletin #12). A DMA
 in progress continues after reset, and VDP accesses made while it runs have no
 effect, so software checks the DMA busy flag in the VDP status register before
-accessing the VDP after reset. The Corrections add that a reset between the
-CPU setting the DMA parameters and the DMA starting also causes trouble. VDP
-registers are 0 at power-on (Addendum #4).
+accessing the VDP after reset. A reset between the CPU setting the DMA parameters
+and the DMA starting also causes trouble (Complement page 18, Corrections). The
+chart there marks the time from the end of the register $17 write until /BG falls,
+during the write of the second command word. VDP registers are 0 at power-on
+(Addendum #4).
 
 ### 11.2 Typical Software Initialization
 
@@ -1170,7 +1285,9 @@ to Model 2 with FC1004.
 2. **TMSS**: Version register bits 0-3 = 0 means no TMSS. Non-zero requires
    $A14000 write before VDP access.
 
-3. **TAS instruction**: The 315-6123 GOAC (Model 3 VA2) fixed TAS to properly
+3. **TAS instruction**: Sega does not support TAS on the console. The test
+   completes, but the write of the set bit is ignored (Complement page 8). The
+   315-6123 GOAC (Model 3 VA2) fixed TAS to properly
    assert /UDS and /LDS, which broke Gargoyles (which relied on the original
    bug).
 
@@ -1190,9 +1307,15 @@ to Model 2 with FC1004.
 - Genesis Technical Bulletins (Sega), `manuals/` - pad read timing and
   frequency, peripheral ID, region code, bank-switching and SRAM register,
   reset behavior
-- Mega Drive Sound Development Manual (Sega), English translation in
-  `manuals/Mega Drive Sound Development Manual.md` - Z80 map, bus request and
-  reset, byte access rule, Z80 interrupt
+- Mega Drive Software Development Manual and its Complement (Sega, 1991, in
+  Japanese), English translations in `manuals/` - memory maps, I/O registers, Z80
+  control, cartridge header, pad timing; the Complement also has the sound manual
+  with the Z80 map, bus request and reset, byte access rule and Z80 interrupt
+- Genesis Sound Software Manual (Sega, 1992), `manuals/` - Z80 map, bus request
+  and reset, Z80 interrupt
+- Mega Drive Sound Development Manual (Sega), older edition of the sound manual
+  in the Complement, English translation in
+  `manuals/Mega Drive Sound Development Manual.md`
 - Z80 CPU User Manual (Zilog, UM0080), `go-chip-z80/docs/` - bus
   request/acknowledge timing
 - [Sega Genesis Technical Overview v1.00 (Sega, 1991)](https://segaretro.org/images/1/18/GenesisTechnicalOverview.pdf) - Official Sega hardware documentation
