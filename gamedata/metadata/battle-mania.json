@@ -108,7 +108,8 @@
     {
       "label": "Beta",
       "content": "beta",
-      "id_use": "none",
+      "id": "exerciseonly",
+      "id_use": "own",
       "regions": [
         "jp"
       ],

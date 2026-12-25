@@ -25,6 +25,7 @@
       "content": "final",
       "distribution": "retail",
       "revision": "Original",
+      "id": "T-43013-00",
       "regions": [
         "jp"
       ],
@@ -75,7 +76,8 @@
     {
       "label": "Proto",
       "content": "proto",
-      "id_use": "none",
+      "id": "T-34036-00",
+      "id_use": "own",
       "regions": [
         "us"
       ],

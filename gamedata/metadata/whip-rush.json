@@ -112,7 +112,8 @@
     {
       "label": "Beta",
       "content": "beta",
-      "id_use": "none",
+      "id": "forCESonly",
+      "id_use": "own",
       "regions": [
         "us"
       ],

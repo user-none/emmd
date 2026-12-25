@@ -182,7 +182,8 @@
     {
       "label": "Beta 2",
       "content": "beta",
-      "id_use": "none",
+      "id": "MK-1547-00",
+      "id_use": "retail",
       "regions": [
         "us"
       ],
@@ -209,7 +210,8 @@
     {
       "label": "Beta 3",
       "content": "beta",
-      "id_use": "none",
+      "id": "MK-1547-00",
+      "id_use": "retail",
       "regions": [
         "us"
       ],
@@ -600,7 +602,8 @@
     {
       "label": "Beta 4",
       "content": "beta",
-      "id_use": "none",
+      "id": "MM-57-0",
+      "id_use": "own",
       "regions": [
         "asia"
       ],
