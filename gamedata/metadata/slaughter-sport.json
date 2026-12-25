@@ -1,0 +1,231 @@
+{
+  "title": "Slaughter Sport",
+  "category": "Games",
+  "developer": "Brian A. Rice, Inc.",
+  "genres": [
+    "Fighting"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 4
+        },
+        {
+          "category": "Gameplay",
+          "score": 3
+        },
+        {
+          "category": "FunFactor",
+          "score": 4
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 8
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 71
+        }
+      ]
+    },
+    {
+      "source": "Famitsu",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 8
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "total"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.0396
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-56046"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "RazorSoft"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-12-20"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "aab2c6c4",
+          "md5": "31cf641f25e21895300d1dd46e9948ec",
+          "sha1": "850b6d8db3015fad9dd7497d036124fe90ae1699",
+          "sha256": "fb3746a8105f0add29837f04934ea128ff746d3f38403728786809deaa8d6bb8",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Slaughter Sport (USA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ファットマン"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-44013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sanritsu"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-10-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 655360,
+          "crc32": "7867da3a",
+          "md5": "20870a554b4bdcf2e2891bd541bd2e2a",
+          "sha1": "9c2791e44f1ff236cbab742c2942defc7b378e2c",
+          "sha256": "5db84e462c64e5260c77352b87f5a6c48aaa085ca58396a6367e89202bfd64dd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Fatman (Japan) (En)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id_use": "none",
+      "regions": [
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Mondu's Fight Palace"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-07-03",
+      "media": [
+        {
+          "size": 786432,
+          "crc32": "754188f9",
+          "md5": "313949538eb777c6e9725df2681672ea",
+          "sha1": "fef389f588b06803168a8f9e9dd216ac0fccb1e0",
+          "sha256": "8256459eb49c6d12e0ee8f3f41b2717b96b6ee2903734ed76557c42909857219",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mondu's Fight Palace (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "title": "Thunder Pro Wrestling Retsuden",
+  "category": "Games",
+  "developer": "Human",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.2519
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "サンダープロレスリング列伝"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-43013"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Human"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1992-03-27"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "24408c73",
+          "md5": "b3a6322647260b29dbd584bc528f05e5",
+          "sha1": "7f41afbf62d83424067f872a5dfe2c0f0ec40052",
+          "sha256": "026d7ddf8d5e1e18e4329b53764f7dbc8d96fa299d0271f22191234f72ff1ffd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Thunder Pro Wrestling Retsuden (Japan)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Proto",
+      "content": "proto",
+      "id_use": "none",
+      "regions": [
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Jesse 'The Body' Ventura: Wrestling Superstars"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1992-03-02",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "65242680",
+          "md5": "45146951c9643897cea7303b19ba522f",
+          "sha1": "6ce2029c50f2da0537fb802cc3004bf4f266a884",
+          "sha256": "fe128ee1a98899c9d3888a08a21890e68b79ab9f4eb69fbe1efcc193abb39c9f",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Jesse 'The Body' Ventura - Wrestling Superstars (USA) (Proto)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

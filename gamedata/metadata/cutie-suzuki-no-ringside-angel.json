@@ -1,0 +1,76 @@
+{
+  "title": "Cutie Suzuki no Ringside Angel",
+  "category": "Games",
+  "developer": "Copya System",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 6.4364
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "キューティー鈴木の リングサイドエンジェル"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "T-20033"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Asmik"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-12-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "13795dca",
+          "md5": "880181f9ade316969f0472b234f00978",
+          "sha1": "4e3f222c7333d39fc5452b37aebc14fa09ff8d5e",
+          "sha256": "61fbbf96f49995016d22054bb5ba5b2308ae5bf0a76d21b9f58c4a6c9170aff4",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Cutie Suzuki no Ringside Angel (Japan)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

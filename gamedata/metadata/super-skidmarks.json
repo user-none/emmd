@@ -1,0 +1,134 @@
+{
+  "title": "Super Skidmarks",
+  "category": "Games",
+  "developer": "Acid Software",
+  "genres": [
+    "Racing"
+  ],
+  "max_players": 4,
+  "age_ratings": [
+    {
+      "system": "ELSPA",
+      "rating": "3+"
+    }
+  ],
+  "critic_ratings": [
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 85
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 82
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 91
+        }
+      ]
+    },
+    {
+      "source": "MAN!AC",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 64
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "T-120136-50"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Codemasters"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1995-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "4a9c62f9",
+          "md5": "533b890ed1113547691f36ad1c59e346",
+          "sha1": "957850ce688dcf9c5966f6712b4804f0a5b7457d",
+          "sha256": "78705e4d3c91c8dc078fb61a08bf37c9c8e2f7ee9e9b13ddfe8279e54e6e9c6b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Skidmarks (Europe) (J-Cart)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "eu"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1995-09-22",
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "720cc7cb",
+          "md5": "0ff3cb4877f3e4d9af165ad757805532",
+          "sha1": "2d4312874a5b5aa0031daad21b602b0dec6e0810",
+          "sha256": "2e5a9c29fd0f01310ad81ac9ea59d0165b4f23d9d9133e6412e81c62ba8189d0",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Super Skidmarks (Europe) (Beta) (J-Cart)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

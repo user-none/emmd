@@ -1,0 +1,64 @@
+{
+  "title": "Bass Masters Classic: Pro Edition",
+  "category": "Games",
+  "developer": "Black Pearl Software",
+  "genres": [
+    "Sports"
+  ],
+  "max_players": 1,
+  "age_ratings": [
+    {
+      "system": "ESRB",
+      "rating": "K-A"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-100116-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "T-100116"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Black Pearl Software"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1996-10"
+        }
+      ],
+      "media": [
+        {
+          "size": 2097152,
+          "crc32": "9eddeb3d",
+          "md5": "622e303c560db177fe386229243ab7b6",
+          "sha1": "9af4f7138d261122dfbc88c8afcbc769ce923816",
+          "sha256": "176fa70baa7fd40221c03fdcfd669728994265427cb7e17662249d1dd3478a8a",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Bass Masters Classic - Pro Edition (USA)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

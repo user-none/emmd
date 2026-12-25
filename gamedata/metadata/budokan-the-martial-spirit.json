@@ -1,0 +1,140 @@
+{
+  "title": "Budokan: The Martial Spirit",
+  "category": "Games",
+  "developer": "Electronic Arts",
+  "genres": [
+    "Fighting",
+    "Sports"
+  ],
+  "max_players": 2,
+  "critic_ratings": [
+    {
+      "source": "EGM",
+      "region": "us",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 3
+        },
+        {
+          "score": 3
+        },
+        {
+          "score": 4
+        },
+        {
+          "score": 5
+        }
+      ],
+      "combine": "average"
+    },
+    {
+      "source": "Mean Machines Sega",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 89
+        }
+      ]
+    },
+    {
+      "source": "Sega Power",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 70
+        }
+      ]
+    },
+    {
+      "source": "Sega Pro",
+      "region": "eu",
+      "scale": 100,
+      "scores": [
+        {
+          "score": 56
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-50016-00",
+      "id_use": "reused",
+      "regions": [
+        "eu"
+      ],
+      "product_numbers": [
+        {
+          "region": "eu",
+          "number": "E117SMXI"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "eu",
+          "name": "Electronic Arts"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "eu",
+          "date": "1990-12"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "97add5bd",
+          "md5": "4942999ca5961c0d94e2450e33729f09",
+          "sha1": "004f3d6f333795315a072f3f0661ce4e5e91a4ae",
+          "sha256": "f6ec8d1987c462debad6d248bedea9b7d9b270b9ed053c377b0a146924cc184b",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Budokan - The Martial Spirit (Europe)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "revision": "Rev 1",
+      "id": "T-50016-00",
+      "id_use": "reused",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1990-09-25",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "43532e3d",
+          "md5": "14e3eca30411f3f7b962f5f9c305cc38",
+          "sha1": "6af2f007bf65d49eba169bc1540952d87fc5d248",
+          "sha256": "f5f17dcdb4c57075c83d6c90dd296af66d5c647599f483ac23767cf3986851d6",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Budokan - The Martial Spirit (USA) (Rev 1) (Beta)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

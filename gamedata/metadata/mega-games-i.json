@@ -1,0 +1,84 @@
+{
+  "title": "Mega Games I",
+  "category": "Games",
+  "developer": "Sega Europe",
+  "genres": [
+    "Compilation"
+  ],
+  "max_players": 2,
+  "age_ratings": [
+    {
+      "system": "Sega",
+      "rating": "GA"
+    }
+  ],
+  "releases": [
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "00000000-00",
+      "id_use": "placeholder",
+      "regions": [
+        "us",
+        "eu"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Triple Score: 3 Games in 1"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "1702"
+        },
+        {
+          "region": "eu",
+          "number": "1702"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "Sega of America"
+        },
+        {
+          "region": "eu",
+          "name": "Sega Europe"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1993-08-16"
+        },
+        {
+          "region": "eu",
+          "date": "1992-10-01"
+        }
+      ],
+      "media": [
+        {
+          "size": 1048576,
+          "crc32": "db753224",
+          "md5": "6d581c3457366bfe9eadc3d83c270e78",
+          "sha1": "076df34a01094ce0893f32600e24323567e2a23b",
+          "sha256": "275032eabf4ff16ce5c32e941d88f3246260793ed49f0447e83e14101b24cc77",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Mega Games I (USA, Europe)"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
