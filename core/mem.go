@@ -611,11 +611,6 @@ func (b *GenesisBus) openBus() uint16 {
 // contents, so nothing changes here.
 func (b *GenesisBus) Reset() {}
 
-// sramDirectROMSize is the largest ROM whose backup RAM at $200000 is
-// accessed directly, without the SRAM control register
-// (genesis_system_reference.md section 8.1).
-const sramDirectROMSize = 0x200000
-
 // sramControl returns the SRAM control register ($A130F1) value as last
 // written.
 func (b *GenesisBus) sramControl() uint8 {
@@ -629,12 +624,11 @@ func (b *GenesisBus) setSRAMControl(val uint8) {
 	b.updateSRAMMapping()
 }
 
-// updateSRAMMapping derives whether SRAM is mapped and writable. On a
-// cartridge of up to 2 MB of ROM, or with the SRAM between two parts of the
-// ROM, nothing else is at its addresses, so SRAM is always mapped and
-// writable; otherwise the control register decides.
+// updateSRAMMapping derives whether SRAM is mapped and writable. SRAM that
+// shares no addresses with the ROM is always mapped and writable; otherwise the
+// control register decides (genesis_system_reference.md section 8.1).
 func (b *GenesisBus) updateSRAMMapping() {
-	if len(b.rom) <= sramDirectROMSize || b.inROMGap(b.sramStart, b.sramEnd) {
+	if !b.romOverlaps(b.sramStart, b.sramEnd) {
 		b.sramEnabled = true
 		b.sramWritable = true
 		return

@@ -4,6 +4,7 @@
 package core
 
 import (
+	"encoding/binary"
 	"testing"
 
 	"github.com/user-none/go-chip-m68k"
@@ -425,6 +426,43 @@ func TestGenesisBus_SRAMMappedUpTo2MB(t *testing.T) {
 	bus.Write8(0x200000, 0x43)
 	if val := bus.Read8(0x200000); val != 0x43 {
 		t.Errorf("expected 0x43 after $A130F1 = 3, got 0x%02X", val)
+	}
+}
+
+// TestGenesisBus_SRAMPastROM checks that SRAM starting after the end of a ROM
+// over 2 MB is mapped and writable whatever $A130F1 holds, and that SRAM
+// starting inside the ROM is not, even when it ends after it.
+func TestGenesisBus_SRAMPastROM(t *testing.T) {
+	for _, c := range []struct {
+		name    string
+		romSize int
+		start   uint32
+		mapped  bool
+	}{
+		{"at the ROM end", 0x300000, 0x300000, true},
+		{"after the ROM end", 0x220000, 0x3C0001, true},
+		{"on the last ROM byte", 0x300000, 0x2FFFFF, false},
+	} {
+		t.Run(c.name, func(t *testing.T) {
+			rom := make([]byte, c.romSize)
+			copy(rom[0x1B0:], "RA\xF8\x20")
+			binary.BigEndian.PutUint32(rom[0x1B4:], c.start)
+			binary.BigEndian.PutUint32(rom[0x1B8:], c.start+0x3FFE)
+			bus := newBusFromROM(rom)
+			for i, reg := range []uint8{0x00, 0x03, 0x00} {
+				if i > 0 {
+					bus.Write8(0xA130F1, reg)
+				}
+				val := uint8(0x41 + i)
+				bus.Write8(c.start, val)
+				if got := bus.GetSRAM()[0] == val; got != c.mapped {
+					t.Errorf("write %d with $A130F1 = %d reached SRAM: %v, want %v", i, reg, got, c.mapped)
+				}
+				if got := bus.Read8(c.start) == val; got != c.mapped {
+					t.Errorf("read %d with $A130F1 = %d from SRAM: %v, want %v", i, reg, got, c.mapped)
+				}
+			}
+		})
 	}
 }
 

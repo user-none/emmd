@@ -1059,12 +1059,23 @@ write protect). At reset the write protect is off and the cartridge area is ROM.
 The RAM card procedure (page 86) names the address $A130F0; a word write there
 also drives $A130F1.
 
-The register is needed only on cartridges whose ROM extends past $200000. On a
-cartridge of up to 16 Mbit (2 MB) ROM, backup RAM sits at $200000-$20FFFF and
+The register is needed only on cartridges whose ROM and SRAM share addresses. On
+a cartridge of up to 16 Mbit (2 MB) ROM, backup RAM sits at $200000-$20FFFF and
 is accessed the same way as work RAM, without writing $A130F1 (Genesis Software
-Development Manual Complement; Technical Bulletin #20). The Triple Play games do
-the same with 3 MB of ROM: their SRAM at $200001-$20FFFF is in the gap of the ROM
-(section 2.2), and they never write $A130F1.
+Development Manual Complement; Technical Bulletin #20).
+
+Some games with more than 2 MB of ROM have their SRAM at addresses without ROM,
+and access it without writing $A130F1:
+
+| Game | ROM | SRAM |
+|------|-----|------|
+| Triple Play 96, Triple Play - Gold Edition | $000000-$1FFFFF, $300000-$3FFFFF (section 2.2) | $200001-$20FFFF |
+| HardBall '95 | $000000-$2FFFFF | $300001-$30FFFF |
+| NBA Hang Time | $000000-$2FFFFF | $300001-$303FFF |
+| Legend of Wukong | $000000-$21FFFF | $3C0001-$3C3FFF |
+
+That such SRAM is always mapped is inferred from these games; the Sega documents
+describe only SRAM at $200000.
 
 ### 8.2 Address Mapping
 
@@ -1085,7 +1096,7 @@ the SRAM with MOVEP at odd addresses from $200011, and writes $00 afterwards.
 
 ### 8.3 Typical Access Pattern
 
-For a cartridge with more than 2 MB of ROM:
+For a cartridge whose ROM and SRAM share addresses:
 
 1. Write $01 to $A130F1 (enable SRAM, writable) or $03 (write-protected)
 2. Read/write SRAM at header-specified address range

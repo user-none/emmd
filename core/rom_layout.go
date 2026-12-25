@@ -27,8 +27,9 @@ func (b *GenesisBus) layoutROM(rom []byte, layout romLayout) {
 	b.romLayout = layout
 }
 
-// inROMGap reports whether the addresses start-end are all between the two
-// parts of the ROM.
-func (b *GenesisBus) inROMGap(start, end uint32) bool {
-	return start >= b.romLayout.split && end < b.romLayout.base
+// romOverlaps reports whether any of the addresses start-end hold ROM: they do
+// not when they start after the end of the ROM or are all between its two parts.
+func (b *GenesisBus) romOverlaps(start, end uint32) bool {
+	inGap := start >= b.romLayout.split && end < b.romLayout.base
+	return start < uint32(len(b.rom)) && !inGap
 }
