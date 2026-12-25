@@ -7,8 +7,29 @@ import (
 	"bytes"
 	"io/fs"
 	"os"
+	"strings"
 	"testing"
 )
+
+// TestRumbleKeys checks that every embedded rumble file is named by the
+// game key of a metadata file, since the running game's key is what looks
+// it up.
+func TestRumbleKeys(t *testing.T) {
+	files, err := fs.ReadDir(Rumbles, "rumbles")
+	if err != nil {
+		t.Fatalf("read embedded rumbles: %v", err)
+	}
+	metadata, err := Metadata()
+	if err != nil {
+		t.Fatalf("open metadata: %v", err)
+	}
+	for _, f := range files {
+		key := strings.TrimSuffix(f.Name(), ".erumble")
+		if _, err := fs.Stat(metadata, key+".json"); err != nil {
+			t.Errorf("rumble file %s has no metadata file: %v", f.Name(), err)
+		}
+	}
+}
 
 // TestEmbeddedSets checks that each embedded set holds exactly the files
 // of its source directory, with the same bytes, each under its bare file

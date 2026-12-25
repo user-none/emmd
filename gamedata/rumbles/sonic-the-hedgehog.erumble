@@ -1,0 +1,99 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Sonic The Hedgehog
+system: mega drive
+---
+variant orig ids 00001009-00
+variant reva ids 00004049-01
+
+# Game mode: 0x0C = in a level. Demos are 0x08, and bit 7 is set while a
+# level loads.
+watch mode byte 0xFFF600
+def ingame mode == 0x0C
+
+# Sonic's routine: 2 = in control, 4 = knocked back, 6 = dying.
+watch routine byte 0xFFD024
+
+# Death. Covers hits without rings, crushing, pits and drowning.
+on routine changed to 6 while ingame:
+    pattern (1.0 200ms, off 60ms, 0.8 400ms) priority 2
+
+# Hurt, whether it cost the rings or the shield.
+on routine changed to 4 while ingame:
+    pulse 0.85/0.6 250ms
+
+# Vertical velocity, 0x100 per pixel per frame, positive while falling.
+watch yvel word 0xFFD012 signed
+
+# Status bit 1 is set while in the air.
+watch air byte 0xFFD022 mask 0x02
+
+# Hard landing, scaled by the fall speed lost on impact. A jump leaves the
+# ground at 0x680, so one that lands at the same height never fires.
+# Landings on steeper slopes can keep their vertical velocity and do not
+# fire.
+on yvel decreased by at least 0x800 and yvel == 0 and air == 0 while ingame and routine == 2:
+    pulse 0.6/0.5 200ms scale 0x800..0x1000 -> 0.5..1.0 priority -1
+
+# Zone boss hits left. The object is found in the object table by its
+# sprite mapping pointer, which the five zone bosses share. The final boss
+# uses a different one.
+const boss_map orig 0x00017D0C reva 0x000184B8
+watch boss_hp byte 0xFFD800 stride 0x40 count 96
+    key 4 boss_map field 0x21
+
+# Zone number. 1 = Labyrinth, 5 = Scrap Brain and Final Zone.
+watch zone byte 0xFFFE10
+
+# Set by the last hit and cleared when the explosions stop, about 3 seconds
+# later, or 2 in Star Light. The Labyrinth boss never clears it.
+watch boss_dead byte 0xFFD800 stride 0x40 count 96
+    key 4 boss_map field 0x22 mask 0x80
+
+# The Labyrinth boss has its own flag, set while it climbs the shaft
+# exploding and cleared when it flies away.
+watch lz_boss_dead byte 0xFFD800 stride 0x40 count 96
+    key 4 boss_map field 0x3D
+
+# Zone and act. 0x0502 = Final Zone.
+watch act word 0xFFFE10
+def final_zone act == 0x0502
+
+# The final boss has its own sprite mapping pointer. The object keeps it
+# until it boards the escape ship, which uses the zone boss pointer.
+const fz_map orig 0x00019A34 reva 0x0001A1E4
+watch fz_hp byte 0xFFD800 stride 0x40 count 96
+    key 4 fz_map field 0x21
+
+# Fight phase: 2 = cylinders, 4 = energy balls, 6 and up = defeated.
+watch fz_phase byte 0xFFD800 stride 0x40 count 96
+    key 4 fz_map field 0x34
+
+# 1 while a pair of cylinders is moving.
+watch fz_cylinders word 0xFFD800 stride 0x40 count 96
+    key 4 fz_map field 0x32
+
+# After the last hit the final boss stays in phase 2, exploding, until the
+# cylinders have pulled back.
+def fz_exploding final_zone and fz_hp == 0 and fz_phase == 2
+
+# The final boss's escape ship takes one hit, then goes down until the
+# ending starts, which changes the game mode.
+def fz_ship_down final_zone and ingame and boss_dead != 0
+
+def boss_exploding (zone not in (1, 5) and boss_dead != 0) or (zone == 1 and lz_boss_dead != 0) or fz_exploding or fz_ship_down
+
+# Final boss hit. Strong enough to stand out over the moving cylinders.
+on fz_hp decreased while ingame and final_zone:
+    pulse 1.0/0.9 180ms
+
+# Cylinders moving.
+on fz_cylinders == 1 and fz_phase == 2 while ingame and final_zone: hold 0.2/0.3
+
+# Boss defeated. Repeats until the explosions stop.
+on boss_exploding while ingame:
+    pattern (1.0 140ms, 0.55 130ms, 0.85/0.7 130ms, 0.45/0.55 130ms,
+             0.95/0.8 140ms, 0.6 130ms, 0.75/0.65 130ms, 0.5 130ms) level clip priority 1
+
+# Zone boss hit.
+on boss_hp decreased while ingame:
+    pulse 0.5/0.6 120ms

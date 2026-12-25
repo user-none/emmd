@@ -8,3 +8,13 @@
 // directory, built by the Makefile; other builds embed the files as
 // stored.
 package gamedata
+
+import "embed"
+
+// Rumbles holds the .erumble rumble files under rumbles/, one per game,
+// named by the same game key as the game's metadata file, for example
+// rumbles/sonic-the-hedgehog.erumble. A file's variant statements name the
+// builds of the game it applies to.
+//
+//go:embed rumbles/*.erumble
+var Rumbles embed.FS

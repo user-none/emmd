@@ -9,6 +9,7 @@ package main
 
 import (
 	_ "embed"
+	"io/fs"
 	"log"
 	"strings"
 
@@ -53,6 +54,10 @@ func main() {
 	if err != nil {
 		log.Fatalf("game cheats: %v", err)
 	}
+	rumbles, err := fs.Sub(gamedata.Rumbles, "rumbles")
+	if err != nil {
+		log.Fatalf("game rumble files: %v", err)
+	}
 
 	emu := desktop.Emulator{
 		Name:                       emmd.Name,
@@ -75,6 +80,7 @@ func main() {
 		},
 		Metadata: metadata,
 		Cheats:   cheats,
+		Rumble:   rumbles,
 	}
 
 	if err := desktop.Run(factory, emu); err != nil {
