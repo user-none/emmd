@@ -1013,6 +1013,16 @@ Serial EEPROM cartridges, their protocol and wiring are covered in
 Multi-region ROMs combine codes: `"JUE"` for worldwide, `"JU "` for Japan +
 Americas.
 
+A few headers have a word instead of codes:
+
+| Word | Same as | Seen in |
+|------|---------|---------|
+| `EUROPE` | E | Superman - The Man of Steel (Europe), Another World (Europe) |
+| `JAPAN` | J | Daikoukai Jidai, Royal Blood, Sangokushi II and others |
+
+The `U` in `EUROPE` is not the code for the Americas: Superman runs only on a
+PAL console.
+
 **Hex digit format** (Technical Bulletin #31, later games): a single ASCII hex
 character at $1F0, with $1F1-$1FF filled with spaces. Each bit enables one
 hardware type: bit 0 = Japan NTSC, bit 1 = Japan PAL, bit 2 = Overseas NTSC

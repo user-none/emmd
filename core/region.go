@@ -67,6 +67,7 @@ const (
 // and returns the console region. The field uses either character format
 // ('J', 'U', 'E') or hex digit format ('0'-'9', 'A'-'F') where bits encode
 // regions: bit 0 = Japan, bit 2 = Americas, bit 3 = Europe.
+// A few headers have the word EUROPE instead, whose U is not a region code.
 // Character format is checked first. If no character codes are found, the
 // first non-space byte is parsed as a hex digit.
 // For multi-region ROMs, priority is U > J > E.
@@ -74,6 +75,11 @@ const (
 func DetectConsoleRegion(rom []byte) ConsoleRegion {
 	if len(rom) < 0x200 {
 		return ConsoleUSA
+	}
+
+	const europe = "EUROPE"
+	if string(rom[0x1F0:0x1F0+len(europe)]) == europe {
+		return ConsoleEurope
 	}
 
 	hasJ := false

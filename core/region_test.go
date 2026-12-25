@@ -98,6 +98,30 @@ func TestDetectConsoleRegion_JE(t *testing.T) {
 	}
 }
 
+// Some headers have the region as a word. The U of EUROPE is not the code for
+// the Americas; the codes that start the same are read as codes.
+func TestDetectConsoleRegion_Words(t *testing.T) {
+	cases := []struct {
+		field string
+		want  ConsoleRegion
+		video VideoStandard
+	}{
+		{"EUROPE", ConsoleEurope, VideoPAL},
+		{"JAPAN", ConsoleJapan, VideoNTSC},
+		{"EU", ConsoleUSA, VideoNTSC},
+		{"EUJ", ConsoleUSA, VideoNTSC},
+	}
+	for _, c := range cases {
+		rom := makeROM(c.field)
+		if got := DetectConsoleRegion(rom); got != c.want {
+			t.Errorf("%s: got region %v, want %v", c.field, got, c.want)
+		}
+		if got := DetectVideoStandard(rom); got != c.video {
+			t.Errorf("%s: got video %v, want %v", c.field, got, c.video)
+		}
+	}
+}
+
 func TestDetectConsoleRegion_Empty(t *testing.T) {
 	if got := DetectConsoleRegion(makeROM("")); got != ConsoleUSA {
 		t.Errorf("empty: got %v, want ConsoleUSA (default)", got)
