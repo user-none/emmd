@@ -55,6 +55,11 @@ type GenesisBus struct {
 	// A game with an EEPROM has no SRAM.
 	eeprom *eeprom
 
+	// romLayout is where the parts of a ROM that is not at consecutive
+	// addresses are (rom_layout.go); zero for any other. rom is already laid
+	// out.
+	romLayout romLayout
+
 	// Bank switching (mapper.go). hasMapper is set for a cartridge with
 	// the bank registers; bankReg holds each area's register as written
 	// (area 0 always 0) and bankBase the image offset of its bank.
@@ -97,13 +102,13 @@ func NewGenesisBus(rom []byte, vdp *VDP, io *IO, psg *sn76489.SN76489, ym2612 *Y
 	}
 
 	bus := &GenesisBus{
-		rom:    rom,
 		vdp:    vdp,
 		io:     io,
 		psg:    psg,
 		ym2612: ym2612,
 	}
 	crc := crc32.ChecksumIEEE(rom)
+	bus.layoutROM(rom, romLayoutGames[crc])
 	bus.initSaveMemory(crc)
 	bus.initMapper(mapperGames[crc])
 	bus.updateSRAMMapping()
@@ -628,10 +633,11 @@ func (b *GenesisBus) setSRAMControl(val uint8) {
 }
 
 // updateSRAMMapping derives whether SRAM is mapped and writable. On a
-// cartridge of up to 2 MB of ROM nothing else is at $200000, so SRAM is
-// always mapped and writable; above that the control register decides.
+// cartridge of up to 2 MB of ROM, or with the SRAM between two parts of the
+// ROM, nothing else is at its addresses, so SRAM is always mapped and
+// writable; otherwise the control register decides.
 func (b *GenesisBus) updateSRAMMapping() {
-	if len(b.rom) <= sramDirectROMSize {
+	if len(b.rom) <= sramDirectROMSize || b.inROMGap(b.sramStart, b.sramEnd) {
 		b.sramEnabled = true
 		b.sramWritable = true
 		return

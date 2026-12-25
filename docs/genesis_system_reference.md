@@ -172,6 +172,21 @@ Not documented: what a read of a bank register returns, what a word write
 to the range does (a word write to $A130F2 also drives $A130F3), and what a
 bank number past the end of the ROM reads.
 
+**ROM with a gap:** The cartridge decides which addresses its ROM answers, and
+some cartridges have two parts with a gap between them. A ROM file holds the
+parts one after the other, without the gap:
+
+| Cartridge | First part | Second part |
+|-----------|------------|-------------|
+| Triple Play 96, Triple Play - Gold Edition | $000000-$1FFFFF | $300000-$3FFFFF |
+| QuackShot (World) (Rev A) | $000000-$03FFFF | $100000-$13FFFF |
+
+This is derived from the games, not from a document: their code calls addresses
+in the second part, the header's ROM end address is the end of the second part,
+and QuackShot's header checksum, which the game computes up to that address,
+matches with the gap in place. What a read of the gap returns is unknown;
+QuackShot's checksum fits both $00 and $FF.
+
 ---
 
 ## 3. Z80 Memory Map
@@ -1033,7 +1048,9 @@ also drives $A130F1.
 The register is needed only on cartridges whose ROM extends past $200000. On a
 cartridge of up to 16 Mbit (2 MB) ROM, backup RAM sits at $200000-$20FFFF and
 is accessed the same way as work RAM, without writing $A130F1 (Genesis Software
-Development Manual Complement; Technical Bulletin #20).
+Development Manual Complement; Technical Bulletin #20). The Triple Play games do
+the same with 3 MB of ROM: their SRAM at $200001-$20FFFF is in the gap of the ROM
+(section 2.2), and they never write $A130F1.
 
 ### 8.2 Address Mapping
 
