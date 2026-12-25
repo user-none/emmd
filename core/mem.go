@@ -254,7 +254,7 @@ func (b *GenesisBus) Read8(addr uint32) uint8 {
 		port := addr & 0x1F
 		switch {
 		case port <= 0x03:
-			val := b.vdp.ReadData()
+			val := b.readVDPData()
 			if addr&1 == 0 {
 				return uint8(val >> 8)
 			}
@@ -315,7 +315,7 @@ func (b *GenesisBus) Read16(addr uint32) uint16 {
 		port := addr & 0x1F
 		switch {
 		case port <= 0x03:
-			return b.vdp.ReadData()
+			return b.readVDPData()
 		case port <= 0x07:
 			return b.readVDPStatus()
 		case port <= 0x0F:
@@ -366,8 +366,8 @@ func (b *GenesisBus) Read32(addr uint32) uint32 {
 		port := addr & 0x1F
 		switch {
 		case port <= 0x03:
-			hi := uint32(b.vdp.ReadData())
-			lo := uint32(b.vdp.ReadData())
+			hi := uint32(b.readVDPData())
+			lo := uint32(b.readVDPData())
 			return hi<<16 | lo
 		case port <= 0x07:
 			hi := uint32(b.readVDPStatus())
@@ -560,6 +560,17 @@ func (b *GenesisBus) Write32(addr uint32, val uint32) {
 // the only device that interrupts the 68K.
 func (b *GenesisBus) AcknowledgeInterrupt(level uint8) {
 	b.vdp.AcknowledgeInterrupt(level)
+}
+
+// readVDPData reads a word from the VDP data port. The VDP does the read after
+// the writes in the FIFO, and the CPU waits for it.
+func (b *GenesisBus) readVDPData() uint16 {
+	if now := b.now(); b.hold != nil {
+		if idle := b.vdp.fifoIdle(now); idle > now {
+			b.hold(idle - now)
+		}
+	}
+	return b.vdp.ReadData()
 }
 
 // writeVDPData writes a word to the VDP data port. While the write FIFO is

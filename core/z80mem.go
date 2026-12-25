@@ -51,7 +51,7 @@ func (m *Z80Memory) Read(addr uint16) uint8 {
 		port := addr & 0x1F
 		switch {
 		case port <= 0x03: // VDP data port
-			val := m.bus.vdp.ReadData()
+			val := m.bus.readVDPData()
 			if addr&1 == 0 {
 				return uint8(val >> 8)
 			}

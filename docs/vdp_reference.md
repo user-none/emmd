@@ -244,7 +244,12 @@ displayed line.
   word FIFO only with this delay; it is not a direct measurement.
 - Control port writes do not wait for the FIFO to empty (VDP port access test
   ROM).
-- That a Z80 write waits like one of the 68K is an assumption.
+- Reads do not use the FIFO, but the VDP does them after the queued writes, so a
+  data port read holds the CPU until the FIFO is empty. Setting up a read does not
+  wait (VDP Internals thread, from the author of the VDP port access test ROM,
+  which expects the empty flag after a read). The slots the read itself takes are
+  unknown.
+- That a Z80 access waits like one of the 68K is an assumption.
 - The exact slot at which the empty and full flags change is unknown.
 
 ---

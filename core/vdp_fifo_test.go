@@ -298,6 +298,77 @@ func TestLoop_FIFOHoldsZ80(t *testing.T) {
 	}
 }
 
+func TestLoop_ReadWaitsForEmptyFIFO(t *testing.T) {
+	// Four words, a read command and two reads: the command does not wait,
+	// the first read waits until the FIFO is empty and the second does not.
+	body := []uint16{
+		0x2280, 0x2280, // move.l d0,(a1) twice
+		0x2341, 0x0004, // move.l d1,4(a1)
+		0x3411, 0x3611, // move.w (a1),d2; move.w (a1),d3
+		op68kBraSelf,
+	}
+	e := newLoopTestEmulator(t, loopTestROM(fifoTestProgram(body...), nil, nil))
+	regs := e.m68k.Registers()
+	regs.D[0], regs.D[1] = 0x12345678, 0
+	e.m68k.SetState(regs)
+	e.vdp.currentLine = 100
+	e.vdp.BeginScanline(0, fifoTestLine)
+
+	step := func() uint64 {
+		e.m68kPos = e.m68k.Cycles() * systemCyclesPerM68KCycle
+		e.m68kStepStart = e.m68k.Cycles()
+		e.m68kExecuting = true
+		defer func() { e.m68kExecuting = false }()
+		return uint64(e.m68k.Step())
+	}
+	for i := 0; i < 7; i++ {
+		step()
+	}
+	if cost := step(); cost != 16 {
+		t.Errorf("read command took %d cycles, want 16", cost)
+	}
+	empty := e.vdp.fifoLast()
+	if now := e.m68k.Cycles() * systemCyclesPerM68KCycle; now >= empty {
+		t.Fatalf("the FIFO is empty at %d, before the read at %d", empty, now)
+	}
+	if cost := step(); cost <= 8 {
+		t.Errorf("read with words queued took %d cycles, want more than 8", cost)
+	}
+	now := e.m68k.Cycles() * systemCyclesPerM68KCycle
+	if now < empty || now > empty+9*systemCyclesPerM68KCycle {
+		t.Errorf("read done at %d, want just after the FIFO is empty at %d", now, empty)
+	}
+	if cost := step(); cost != 8 {
+		t.Errorf("read with the FIFO empty took %d cycles, want 8", cost)
+	}
+	if d := e.m68k.Registers().D; uint16(d[2]) != 0x1234 || uint16(d[3]) != 0x5678 {
+		t.Errorf("read $%04X $%04X, want the words written $1234 $5678", uint16(d[2]), uint16(d[3]))
+	}
+}
+
+func TestLoop_ReadHoldsZ80(t *testing.T) {
+	for _, addr := range []uint16{0x7F00, 0x8000} {
+		e := newLoopTestEmulator(t, loopTestROM([]uint16{op68kBraSelf}, nil, nil))
+		e.z80Mem.bankRegister = 0xC00000 >> 15
+		e.vdp.regs[1] |= 0x44
+		e.vdp.code = 0x01
+		e.vdp.currentLine = 100
+		e.vdp.BeginScanline(0, fifoTestLine)
+		e.vdp.WriteData(0, 0)
+		e.vdp.code = 0x00
+		beginZ80Step(e, 0)
+		z80Cycles, m68kCycles := e.z80.Cycles(), e.m68k.Cycles()
+		empty := e.vdp.fifoLast()
+		e.z80Mem.Read(addr)
+		if got := (e.z80.Cycles() - z80Cycles) * systemCyclesPerZ80Cycle; got < empty {
+			t.Errorf("$%04X: Z80 held for %d system cycles, want at least %d", addr, got, empty)
+		}
+		if e.m68k.Cycles() != m68kCycles {
+			t.Errorf("$%04X: the 68K was held by a Z80 read", addr)
+		}
+	}
+}
+
 func TestSerialize_FIFO(t *testing.T) {
 	e := createTestEmulator()
 	e.RunFrame()
