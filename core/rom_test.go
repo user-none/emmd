@@ -5,6 +5,7 @@ package core
 
 import (
 	"encoding/binary"
+	"strings"
 	"testing"
 )
 
@@ -249,8 +250,37 @@ func TestProductNumber_NoSerial(t *testing.T) {
 	}
 }
 
+func TestProductNumber_NUL(t *testing.T) {
+	tests := []struct {
+		field string
+		want  string
+	}{
+		{"GM T139066-00\x00", "T139066-00"},
+		{"GM T-23016   \x00", "T-23016"},
+		{"GM G4031  -00\x00", "G4031-00"},
+		{"SF-001\x00\x00\x00\x00\x00\x00\x00\x00", "SF-001"},
+		{"GM T\x00\x00\x00\x0043 -00", "T43-00"},
+		{"\x00GM-1234-00\x00\x00\x00", "GM-1234-00"},
+	}
+	for _, tt := range tests {
+		got, ok := ProductNumber(productCodeROM(0x200, tt.field))
+		if !ok || got != tt.want {
+			t.Errorf("%q: got %q, %v; want %q, true", tt.field, got, ok, tt.want)
+		}
+	}
+	for _, field := range []string{
+		strings.Repeat("\x00", 14),
+		"GM \x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00",
+		"g\x00\x01\x98B9\x00\xFFp\x01#\xFC\xC0\x00",
+	} {
+		if got, ok := ProductNumber(productCodeROM(0x200, field)); ok {
+			t.Errorf("%q: got %q, true; want false", field, got)
+		}
+	}
+}
+
 func TestProductNumber_InvalidBytes(t *testing.T) {
-	for _, c := range []byte{0x00, 0x1F, 0x7F, 0x80, 0xFF} {
+	for _, c := range []byte{0x01, 0x1F, 0x7F, 0x80, 0xFF} {
 		for _, pos := range []int{0, 5, 13} {
 			rom := productCodeROM(0x200, "GM T-25046 -00")
 			rom[productCodeStart+pos] = c

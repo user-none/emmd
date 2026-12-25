@@ -36,12 +36,14 @@ const (
 )
 
 // ProductNumber returns the cartridge serial from the ROM header product
-// code at $180-$18D, with the type (when present) removed, padding
-// spaces dropped and leading dashes trimmed ("GM G-4098  -00" gives
+// code at $180-$18D, with the type (when present) removed, spaces and NUL
+// bytes dropped and leading dashes trimmed ("GM G-4098  -00" gives
 // "G-4098-00", "MK-1136       " gives "MK-1136", "GM -T-69046-00" gives
-// "T-69046-00"). It returns false when the ROM is too short to hold the
-// field, the field holds a byte that is not printable ASCII, no serial
-// remains, or the serial is not a valid product number: a character
+// "T-69046-00"). Some carts, retail ones included, have NUL bytes in the
+// field, usually as its last byte ("GM T139066-00\x00" gives
+// "T139066-00"). It returns false when the ROM is too short to hold the
+// field, the field holds any other byte that is not printable ASCII, no
+// serial remains, or the serial is not a valid product number: a character
 // other than a letter, digit or one of - . , _ (the only characters
 // found in real headers), or a trailing dot. Prototypes often carry
 // such placeholders ("??-????-00").
@@ -51,7 +53,7 @@ func ProductNumber(rom []byte) (string, bool) {
 	}
 	field := rom[productCodeStart:productCodeEnd]
 	for _, c := range field {
-		if c < 0x20 || c > 0x7E {
+		if c != 0 && (c < 0x20 || c > 0x7E) {
 			return "", false
 		}
 	}
@@ -60,7 +62,7 @@ func ProductNumber(rom []byte) (string, bool) {
 	}
 	var b strings.Builder
 	for _, c := range field {
-		if c != ' ' {
+		if c != ' ' && c != 0 {
 			b.WriteByte(c)
 		}
 	}
