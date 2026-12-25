@@ -9,26 +9,6 @@
   "max_players": 2,
   "critic_ratings": [
     {
-      "source": "EGM",
-      "region": "us",
-      "scale": 10,
-      "scores": [
-        {
-          "score": 3
-        },
-        {
-          "score": 3
-        },
-        {
-          "score": 4
-        },
-        {
-          "score": 5
-        }
-      ],
-      "combine": "average"
-    },
-    {
       "source": "Mean Machines Sega",
       "region": "eu",
       "scale": 100,

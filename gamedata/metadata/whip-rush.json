@@ -53,6 +53,16 @@
         }
       ],
       "combine": "average"
+    },
+    {
+      "source": "SSM JP Readers",
+      "region": "jp",
+      "scale": 10,
+      "scores": [
+        {
+          "score": 5.7834
+        }
+      ]
     }
   ],
   "releases": [
@@ -132,6 +142,59 @@
             {
               "project": "No-Intro",
               "filename": "Whip Rush (USA) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "G4031-00",
+      "regions": [
+        "jp"
+      ],
+      "titles": [
+        {
+          "region": "jp",
+          "language": "ja",
+          "title": "ウィップラッシュ 惑星ボルテガスの謎"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "jp",
+          "number": "G-4031"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "jp",
+          "name": "Sega Enterprises"
+        }
+      ],
+      "languages": [
+        "ja"
+      ],
+      "release_dates": [
+        {
+          "region": "jp",
+          "date": "1990-05-26"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "8084b4d1",
+          "md5": "d0325f369183f1153e0ce825283e6d7a",
+          "sha1": "c7aac47bd0ecd6018ec1f1f4b42e53f27e318b15",
+          "sha256": "862e61f06bbacd4f2724c919e3e0f15645ee57c53dc566842ce3931750fff629",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Whip Rush - Wakusei Voltegas no Nazo (Japan)"
             }
           ]
         }

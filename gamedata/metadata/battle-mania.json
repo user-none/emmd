@@ -8,6 +8,33 @@
   "max_players": 1,
   "critic_ratings": [
     {
+      "source": "GamePro",
+      "region": "us",
+      "scale": 5,
+      "scores": [
+        {
+          "category": "Graphics",
+          "score": 5
+        },
+        {
+          "category": "Sound",
+          "score": 5
+        },
+        {
+          "category": "Gameplay",
+          "score": 5
+        },
+        {
+          "category": "FunFactor",
+          "score": 5
+        },
+        {
+          "category": "Challenge",
+          "score": 5
+        }
+      ]
+    },
+    {
       "source": "Famitsu",
       "region": "jp",
       "scale": 10,
@@ -128,6 +155,87 @@
             {
               "project": "No-Intro",
               "filename": "Battle Mania (Japan) (Beta)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Retail",
+      "content": "final",
+      "distribution": "retail",
+      "revision": "Original",
+      "id": "T-23016",
+      "regions": [
+        "us"
+      ],
+      "titles": [
+        {
+          "region": "us",
+          "language": "en",
+          "title": "Trouble Shooter"
+        }
+      ],
+      "product_numbers": [
+        {
+          "region": "us",
+          "number": "23016"
+        }
+      ],
+      "publishers": [
+        {
+          "region": "us",
+          "name": "VIC Tokai"
+        }
+      ],
+      "languages": [
+        "en"
+      ],
+      "release_dates": [
+        {
+          "region": "us",
+          "date": "1991-11"
+        }
+      ],
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "becfc39b",
+          "md5": "f29c5049a48f37a37b811a22dc731e3c",
+          "sha1": "3fc9ffa49ece5e9cbba1f2a5ba1dfd068b86c65d",
+          "sha256": "cc4e6374eb458776a1d184901851d71ecfa26eaa89853fec65cd9a7a533a00a9",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Trouble Shooter (USA)"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Beta",
+      "content": "beta",
+      "id": "T-23016",
+      "id_use": "retail",
+      "regions": [
+        "us"
+      ],
+      "languages": [
+        "en"
+      ],
+      "build_date": "1991-09-12",
+      "media": [
+        {
+          "size": 524288,
+          "crc32": "4ab3033c",
+          "md5": "a2d9f8c669a59fe39acb8e23d24e6344",
+          "sha1": "e60aef86ed80283e3f03af581931b57c5487a519",
+          "sha256": "6cd79af88e497dab213a116969ab0c7720fafe4007ee3a18c3fc9441100779bd",
+          "preservation_names": [
+            {
+              "project": "No-Intro",
+              "filename": "Trouble Shooter (USA) (Beta)"
             }
           ]
         }
