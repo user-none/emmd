@@ -1023,6 +1023,10 @@ A few headers have a word instead of codes:
 The `U` in `EUROPE` is not the code for the Americas: Superman runs only on a
 PAL console.
 
+The field can be wrong. Back to the Future Part III (Europe) has `JUE`, but it
+tests bit 6 (PAL) of the version register ($A10001) at startup and stops with a
+black screen on an NTSC console.
+
 **Hex digit format** (Technical Bulletin #31, later games): a single ASCII hex
 character at $1F0, with $1F1-$1FF filled with spaces. Each bit enables one
 hardware type: bit 0 = Japan NTSC, bit 1 = Japan PAL, bit 2 = Overseas NTSC

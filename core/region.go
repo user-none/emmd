@@ -3,6 +3,8 @@
 
 package core
 
+import "hash/crc32"
+
 // VideoStandard represents the video standard (NTSC or PAL).
 type VideoStandard int
 
@@ -58,13 +60,15 @@ func GetVideoTiming(v VideoStandard) VideoTiming {
 type ConsoleRegion int
 
 const (
-	ConsoleJapan  ConsoleRegion = iota // Domestic, NTSC
-	ConsoleUSA                         // Overseas, NTSC
-	ConsoleEurope                      // Overseas, PAL
+	ConsoleUnknown ConsoleRegion = iota // No region given
+	ConsoleJapan                        // Domestic, NTSC
+	ConsoleUSA                          // Overseas, NTSC
+	ConsoleEurope                       // Overseas, PAL
 )
 
-// DetectConsoleRegion inspects the ROM header region field at offset $1F0-$1F2
-// and returns the console region. The field uses either character format
+// DetectConsoleRegion returns the console region for a ROM: the one cartGames
+// gives for the cartridge, otherwise the region in the ROM header field at
+// offset $1F0-$1F2. The field uses either character format
 // ('J', 'U', 'E') or hex digit format ('0'-'9', 'A'-'F') where bits encode
 // regions: bit 0 = Japan, bit 2 = Americas, bit 3 = Europe.
 // A few headers have the word EUROPE instead, whose U is not a region code.
@@ -75,6 +79,10 @@ const (
 func DetectConsoleRegion(rom []byte) ConsoleRegion {
 	if len(rom) < 0x200 {
 		return ConsoleUSA
+	}
+
+	if r := cartGames[crc32.ChecksumIEEE(rom)].region; r != ConsoleUnknown {
+		return r
 	}
 
 	const europe = "EUROPE"
@@ -137,9 +145,9 @@ func DetectConsoleRegion(rom []byte) ConsoleRegion {
 	return ConsoleUSA
 }
 
-// DetectVideoStandard inspects the ROM header region field at offset $1F0-$1F2
-// and returns the video standard. ConsoleEurope maps to PAL;
-// ConsoleJapan and ConsoleUSA map to NTSC.
+// DetectVideoStandard returns the video standard of the console region for a ROM
+// (DetectConsoleRegion). ConsoleEurope maps to PAL; ConsoleJapan and ConsoleUSA
+// map to NTSC.
 func DetectVideoStandard(rom []byte) VideoStandard {
 	if DetectConsoleRegion(rom) == ConsoleEurope {
 		return VideoPAL

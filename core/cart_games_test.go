@@ -9,7 +9,7 @@ import "testing"
 // that cannot be on one cartridge. CRC uniqueness is enforced by the compiler
 // (duplicate map keys).
 func TestCartGames_Entries(t *testing.T) {
-	var eeproms, srams, mappers, layouts int
+	var eeproms, srams, mappers, layouts, regions int
 	for crc, info := range cartGames {
 		if info == (cartInfo{}) {
 			t.Errorf("CRC %08X: empty entry", crc)
@@ -48,10 +48,20 @@ func TestCartGames_Entries(t *testing.T) {
 				t.Errorf("CRC %08X: layout %+v", crc, l)
 			}
 		}
+		if info.region != ConsoleUnknown {
+			regions++
+		}
 	}
-	if eeproms != 83 || srams != 3 || mappers != 6 || layouts != 3 {
-		t.Errorf("%d EEPROM, %d SRAM, %d mapper, %d layout entries; want 83, 3, 6, 3",
-			eeproms, srams, mappers, layouts)
+	if eeproms != 83 || srams != 3 || mappers != 6 || layouts != 3 || regions != 1 {
+		t.Errorf("%d EEPROM, %d SRAM, %d mapper, %d layout, %d region entries; want 83, 3, 6, 3, 1",
+			eeproms, srams, mappers, layouts, regions)
+	}
+}
+
+func TestCartGames_Region(t *testing.T) {
+	// Back to the Future Part III (Europe)
+	if got := cartGames[0x2737F92E].region; got != ConsoleEurope {
+		t.Errorf("CRC 2737F92E: region %v, want ConsoleEurope", got)
 	}
 }
 

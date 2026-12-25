@@ -20,6 +20,12 @@ type cartInfo struct {
 	// layout is set for a ROM that is not at consecutive addresses
 	// (rom_layout.go).
 	layout romLayout
+
+	// region is the console region for a game that does not run in the one
+	// its header gives (region.go), otherwise ConsoleUnknown. A game that
+	// runs in its header's region has none, even if it was only sold
+	// elsewhere.
+	region ConsoleRegion
 }
 
 // sramRange is the address range of a cartridge's SRAM, as the header's
@@ -49,6 +55,11 @@ var cartGames = map[uint32]cartInfo{
 	0x9E5BE31B: {layout: romLayout{0x200000, 0x300000}}, // Triple Play 96 (USA)
 	0x5396796F: {layout: romLayout{0x200000, 0x300000}}, // Triple Play - Gold Edition (USA)
 	0x5DD28DD7: {layout: romLayout{0x40000, 0x100000}},  // QuackShot Starring Donald Duck (World) (En,Ja) (Rev A)
+
+	// Wrong region in the header. Back to the Future Part III tests bit 6
+	// (PAL) of the version register $A10001 at $000312 and stops with a black
+	// screen on an NTSC console, but its header gives JUE.
+	0x2737F92E: {region: ConsoleEurope}, // Back to the Future Part III (Europe)
 
 	// Undeclared SRAM. The Sonic & Knuckles + Sonic The Hedgehog 3 lock-on
 	// combinations start with the Sonic & Knuckles header, which declares no

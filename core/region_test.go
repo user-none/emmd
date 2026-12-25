@@ -3,7 +3,10 @@
 
 package core
 
-import "testing"
+import (
+	"hash/crc32"
+	"testing"
+)
 
 // makeROM builds a 0x200-byte ROM with the given region string at offset 0x1F0.
 func makeROM(region string) []byte {
@@ -119,6 +122,34 @@ func TestDetectConsoleRegion_Words(t *testing.T) {
 		if got := DetectVideoStandard(rom); got != c.video {
 			t.Errorf("%s: got video %v, want %v", c.field, got, c.video)
 		}
+	}
+}
+
+// The region in the cartridge table is used whatever the header says; an entry
+// without one leaves it to the header.
+func TestDetectConsoleRegion_CartridgeTable(t *testing.T) {
+	cases := []struct {
+		field string
+		table ConsoleRegion
+		want  ConsoleRegion
+		video VideoStandard
+	}{
+		{"JUE", ConsoleEurope, ConsoleEurope, VideoPAL},
+		{"JUE", ConsoleJapan, ConsoleJapan, VideoNTSC},
+		{"E", ConsoleUSA, ConsoleUSA, VideoNTSC},
+		{"E", ConsoleUnknown, ConsoleEurope, VideoPAL},
+	}
+	for _, c := range cases {
+		rom := makeROM(c.field)
+		crc := crc32.ChecksumIEEE(rom)
+		cartGames[crc] = cartInfo{region: c.table}
+		if got := DetectConsoleRegion(rom); got != c.want {
+			t.Errorf("%s, table %v: got region %v, want %v", c.field, c.table, got, c.want)
+		}
+		if got := DetectVideoStandard(rom); got != c.video {
+			t.Errorf("%s, table %v: got video %v, want %v", c.field, c.table, got, c.video)
+		}
+		delete(cartGames, crc)
 	}
 }
 
