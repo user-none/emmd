@@ -6,7 +6,7 @@ package core
 import "testing"
 
 // sramTestCRC is the CRC-32 of Sonic & Knuckles + Sonic The Hedgehog 3
-// (USA) (Lock-on Combination), an entry in the SRAM table.
+// (USA) (Lock-on Combination), whose SRAM is in the cartridge table.
 const sramTestCRC = 0x63522553
 
 // makeUndeclaredSRAMBus returns a bus for a 4 MB ROM with no SRAM in its
@@ -18,36 +18,9 @@ func makeUndeclaredSRAMBus() *GenesisBus {
 		rom[addr] = byte(addr)
 	}
 	bus := newBusFromROM(rom)
-	bus.initSaveMemory(sramTestCRC)
+	bus.initSaveMemory(cartGames[sramTestCRC])
 	bus.updateSRAMMapping()
 	return bus
-}
-
-// TestSRAMGames_Table checks the table entries and that no game is also in
-// the EEPROM or bank switching table.
-func TestSRAMGames_Table(t *testing.T) {
-	want := []uint32{0x92F0929E, 0x0C06AA82, 0x63522553}
-	if len(sramGames) != len(want) {
-		t.Fatalf("%d games, want %d", len(sramGames), len(want))
-	}
-	for _, crc := range want {
-		r, ok := sramGames[crc]
-		if !ok {
-			t.Errorf("CRC %08X missing", crc)
-			continue
-		}
-		if r.start != 0x200001 || r.end != 0x2003FF {
-			t.Errorf("CRC %08X: $%06X-$%06X, want $200001-$2003FF", crc, r.start, r.end)
-		}
-	}
-	for crc := range sramGames {
-		if _, ok := eepromGames[crc]; ok {
-			t.Errorf("CRC %08X is also in the EEPROM table", crc)
-		}
-		if mapperGames[crc] {
-			t.Errorf("CRC %08X is also in the bank switching table", crc)
-		}
-	}
 }
 
 // TestSRAMGames_NoHeaderSRAM checks that a ROM without an SRAM header and

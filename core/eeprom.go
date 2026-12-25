@@ -7,7 +7,7 @@ package core
 // chip's clock (SCL) and data (SDA) lines by writing bits to cartridge
 // addresses and reads the data line back. Which addresses and bits carry
 // the lines (the wiring), how the chip is addressed, its size and its page
-// size come from a table of games keyed by ROM CRC-32 (eeprom_games.go);
+// size come from a table of games keyed by ROM CRC-32 (cart_games.go);
 // the header cannot identify them (eeprom_reference.md section 6.3).
 
 // eepromForm is how the chip is addressed after a START
@@ -58,6 +58,30 @@ type eepromConfig struct {
 	size   int
 	page   int
 }
+
+// The configurations of the known cartridges (eeprom_reference.md section
+// 6.3).
+var (
+	// 1: wiring A, word address only, 128 bytes, 4-byte page (X24C01).
+	eepromConfig1 = eepromConfig{wiring: eepromWiringA, form: eepromWordOnly, size: 128, page: 4}
+	// 2: wiring B, one address byte, 256 bytes, 8-byte page (24C02).
+	eepromConfig2 = eepromConfig{wiring: eepromWiringB, form: eepromOneByte, size: 256, page: 8}
+	// 3: wiring C, one address byte, 256 bytes, 8-byte page (24C02).
+	eepromConfig3 = eepromConfig{wiring: eepromWiringC, form: eepromOneByte, size: 256, page: 8}
+	// 4: wiring C, block bits and one address byte, 2 KB, 16-byte page (AT24C16A).
+	eepromConfig4 = eepromConfig{wiring: eepromWiringC, form: eepromOneByte, size: 2048, page: 16}
+	// 5: wiring C, two address bytes, 8 KB, 32-byte page (24C64).
+	eepromConfig5 = eepromConfig{wiring: eepromWiringC, form: eepromTwoByte, size: 8192, page: 32}
+	// 6: wiring D, word address only, 128 bytes, 4-byte page (X24C01).
+	eepromConfig6 = eepromConfig{wiring: eepromWiringD, form: eepromWordOnly, size: 128, page: 4}
+	// 7: wiring E, block bits and one address byte, 1 KB, 16-byte page (AT24C08A).
+	eepromConfig7 = eepromConfig{wiring: eepromWiringE, form: eepromOneByte, size: 1024, page: 16}
+	// 8: wiring E, block bits and one address byte, 2 KB, 16-byte page (AT24C16A).
+	eepromConfig8 = eepromConfig{wiring: eepromWiringE, form: eepromOneByte, size: 2048, page: 16}
+	// 9: wiring E, two address bytes, 8 KB, 64-byte page (24C65, see the
+	// page write below).
+	eepromConfig9 = eepromConfig{wiring: eepromWiringE, form: eepromTwoByte, size: 8192, page: 64}
+)
 
 // Protocol phases.
 const (

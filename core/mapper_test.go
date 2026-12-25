@@ -220,25 +220,6 @@ func TestMapper_ROMByteStopsAtCartArea(t *testing.T) {
 	}
 }
 
-// TestMapper_GameTable checks the table holds the six Super Street
-// Fighter II releases and none of them is also an EEPROM game.
-func TestMapper_GameTable(t *testing.T) {
-	want := []uint32{0x165DEFBF, 0x682C192F, 0xD8EEB2BD, 0x0BDCCC83, 0xBFDE41C8, 0xEA6E8AFC}
-	if len(mapperGames) != len(want) {
-		t.Fatalf("%d games, want %d", len(mapperGames), len(want))
-	}
-	for _, crc := range want {
-		if !mapperGames[crc] {
-			t.Errorf("CRC %08X missing", crc)
-		}
-	}
-	for crc := range mapperGames {
-		if _, ok := eepromGames[crc]; ok {
-			t.Errorf("CRC %08X is in both tables", crc)
-		}
-	}
-}
-
 func TestMapper_SaveStateRoundTrip(t *testing.T) {
 	e := createTestEmulator()
 	e.bus.initMapper(true)

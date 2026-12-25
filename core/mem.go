@@ -107,28 +107,25 @@ func NewGenesisBus(rom []byte, vdp *VDP, io *IO, psg *sn76489.SN76489, ym2612 *Y
 		psg:    psg,
 		ym2612: ym2612,
 	}
-	crc := crc32.ChecksumIEEE(rom)
-	bus.layoutROM(rom, romLayoutGames[crc])
-	bus.initSaveMemory(crc)
-	bus.initMapper(mapperGames[crc])
+	info := cartGames[crc32.ChecksumIEEE(rom)]
+	bus.layoutROM(rom, info.layout)
+	bus.initSaveMemory(info)
+	bus.initMapper(info.mapper)
 	bus.updateSRAMMapping()
 	return bus
 }
 
-// initSaveMemory sets up the save memory of the cartridge whose ROM has the
-// given CRC-32: the serial EEPROM of a game in the EEPROM table, whatever
-// its header declares; the SRAM of a game in the SRAM table, which its
-// header does not declare; otherwise the SRAM its header declares.
-func (b *GenesisBus) initSaveMemory(crc uint32) {
-	if cfg, ok := eepromGames[crc]; ok {
-		b.eeprom = newEEPROM(cfg)
-		return
+// initSaveMemory sets up the save memory of the cartridge: its serial EEPROM or
+// undeclared SRAM when info has one, otherwise the SRAM its header declares.
+func (b *GenesisBus) initSaveMemory(info cartInfo) {
+	switch {
+	case info.eeprom != nil:
+		b.eeprom = newEEPROM(*info.eeprom)
+	case info.sram != nil:
+		b.initSRAM(info.sram.start, info.sram.end)
+	default:
+		b.parseSRAMHeader()
 	}
-	if r, ok := sramGames[crc]; ok {
-		b.initSRAM(r.start, r.end)
-		return
-	}
-	b.parseSRAMHeader()
 }
 
 // initSRAM creates the SRAM at start-end.

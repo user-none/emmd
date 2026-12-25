@@ -11,16 +11,6 @@ type romLayout struct {
 	base  uint32
 }
 
-// romLayoutGames maps a ROM's CRC-32 (IEEE), of the whole ROM as loaded, to its
-// layout. The header's ROM end address is past the end of the file for these
-// games, but also for some with a normal layout, so it cannot identify them.
-// Only exact dumps match; any other ROM is at consecutive addresses.
-var romLayoutGames = map[uint32]romLayout{
-	0x9E5BE31B: {0x200000, 0x300000}, // Triple Play 96 (USA)
-	0x5396796F: {0x200000, 0x300000}, // Triple Play - Gold Edition (USA)
-	0x5DD28DD7: {0x40000, 0x100000},  // QuackShot Starring Donald Duck (World) (En,Ja) (Rev A)
-}
-
 // layoutROM sets the ROM to an image with the parts at their addresses. The gap
 // between them reads as 0, like the addresses after the end of any ROM. A
 // file with no second part is used as it is.

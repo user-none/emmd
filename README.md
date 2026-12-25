@@ -283,8 +283,9 @@ core/                  Core emulator (platform-independent)
   vdp_dma.go             DMA transfer implementation
   mem.go                 68000 bus: ROM, RAM, SRAM, I/O, VDP port mapping
   mapper.go              Cartridge bank switching ($A130F3-$A130FF)
-  mapper_games.go        ROM CRC-32s of the cartridges with bank switching
-  sram_games.go          SRAM of the games whose header does not declare it
+  eeprom.go              Serial EEPROM on the cartridge
+  rom_layout.go          ROMs in two parts with a gap between them
+  cart_games.go          Cartridge features that the ROM header does not tell, by ROM CRC-32
   z80mem.go              Z80 memory: RAM, YM2612 ports, bank switching
   io.go                  Controller ports, version register, I/O control
   region.go              NTSC/PAL timing constants and ROM region detection

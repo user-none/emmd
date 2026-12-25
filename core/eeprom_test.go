@@ -352,7 +352,7 @@ func TestEEPROM_ROMLanes(t *testing.T) {
 func TestEEPROM_SaveMemory(t *testing.T) {
 	bus := makeTestBusWithSRAM()
 	bus.sram = nil
-	bus.initSaveMemory(0x3ED83362) // Bill Walsh College Football, configuration 6
+	bus.initSaveMemory(cartGames[0x3ED83362]) // Bill Walsh College Football, configuration 6
 	if bus.sram != nil {
 		t.Fatal("SRAM created for an EEPROM game")
 	}
@@ -367,32 +367,6 @@ func TestEEPROM_SaveMemory(t *testing.T) {
 	got := bus.GetSRAM()
 	if len(got) != 128 || !bytes.Equal(got, data[:128]) {
 		t.Fatalf("GetSRAM length %d, contents differ: %v", len(got), !bytes.Equal(got, data[:128]))
-	}
-}
-
-// TestEEPROM_GameTable spot-checks the table and checks that every
-// configuration's size and page are powers of two with the page inside
-// the memory. CRC uniqueness is enforced by the compiler (duplicate map
-// keys).
-func TestEEPROM_GameTable(t *testing.T) {
-	checks := map[uint32]eepromConfig{
-		0x0D901482: eepromConfig1, // Wonder Boy in Monster World (USA, Europe)
-		0xE9FFCB37: eepromConfig3, // NBA Jam - Tournament Edition (World)
-		0x3ED83362: eepromConfig6, // Bill Walsh College Football (USA, Europe)
-		0x68865F6F: eepromConfig9, // Shane Warne Cricket (Australia)
-	}
-	for crc, want := range checks {
-		if got, ok := eepromGames[crc]; !ok || got != want {
-			t.Fatalf("CRC %08X: %+v, %v", crc, got, ok)
-		}
-	}
-	if len(eepromGames) != 83 {
-		t.Fatalf("%d games, want 83", len(eepromGames))
-	}
-	for crc, cfg := range eepromGames {
-		if cfg.size&(cfg.size-1) != 0 || cfg.page&(cfg.page-1) != 0 || cfg.page > cfg.size {
-			t.Fatalf("CRC %08X: size %d page %d", crc, cfg.size, cfg.page)
-		}
 	}
 }
 

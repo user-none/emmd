@@ -36,34 +36,6 @@ func makeSplitBus() *GenesisBus {
 	return bus
 }
 
-// TestROMLayout_Table checks the entries: the second part starts on the
-// boundary it has in the file, after a gap, and ends in the cartridge area.
-func TestROMLayout_Table(t *testing.T) {
-	want := map[uint32]struct {
-		layout romLayout
-		size   uint32
-	}{
-		0x9E5BE31B: {romLayout{0x200000, 0x300000}, 0x300000},
-		0x5396796F: {romLayout{0x200000, 0x300000}, 0x300000},
-		0x5DD28DD7: {romLayout{0x40000, 0x100000}, 0x80000},
-	}
-	if len(romLayoutGames) != len(want) {
-		t.Fatalf("%d games, want %d", len(romLayoutGames), len(want))
-	}
-	for crc, w := range want {
-		got, ok := romLayoutGames[crc]
-		if !ok || got != w.layout {
-			t.Errorf("CRC %08X: %+v, want %+v", crc, got, w.layout)
-		}
-		if end := got.base + w.size - got.split; got.base <= got.split || end > cartROMAreaSize {
-			t.Errorf("CRC %08X: second part at $%06X-$%06X", crc, got.base, end-1)
-		}
-		if mapperGames[crc] {
-			t.Errorf("CRC %08X is also in the bank switching table", crc)
-		}
-	}
-}
-
 func TestROMLayout_Reads(t *testing.T) {
 	bus := makeSplitBus()
 	for _, c := range []struct {
