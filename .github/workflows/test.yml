@@ -12,9 +12,6 @@ permissions:
 jobs:
   test:
     name: Test
-    # Disabled until emmd's go.mod points at tagged eblitui versions with
-    # the cartridge identifier. Remove this line to enable the workflow.
-    if: false
     runs-on: ubuntu-latest
     steps:
       - name: Checkout

@@ -22,9 +22,6 @@ permissions:
 jobs:
   build:
     name: Build (${{ matrix.os }})
-    # Disabled until emmd's go.mod points at tagged eblitui versions with
-    # the cartridge identifier. Remove this line to enable the workflow.
-    if: false
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
