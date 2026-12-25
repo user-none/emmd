@@ -166,7 +166,7 @@
           "code": "663T-BA4R"
         },
         {
-          "name": "Level select menu",
+          "name": "Level select menu (hold A and press Start at the title screen)",
           "code": "AJ3A-AA4G"
         },
         {
@@ -356,8 +356,8 @@
       ],
       "action_replay": [
         {
-          "name": "Enable Stage Select",
-          "code": "FFFFD0:0100"
+          "name": "Enable Stage Select (hold A and press Start at the title screen)",
+          "code": "FFFFE0:0001"
         },
         {
           "name": "Hyper Mode (Sonic)",
