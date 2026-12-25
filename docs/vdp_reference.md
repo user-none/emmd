@@ -200,6 +200,53 @@ access during V-blank and never waits, but its own chart on that page gives 167
 and 205. The same chart prints 167 and 205 for the active scan too, which its
 text (16 accesses in H32) and its DMA table (page 34) contradict.
 
+### Access Slots
+
+A line is a fixed series of memory accesses of 2 pixels each, 171 in H32 and 210
+in H40. Sega gives the number of CPU accesses and the longest wait, but not the
+order. The order below is from the Kabuto hardware notes. `~` is a CPU slot, `r`
+a refresh, and every other letter an access of the VDP itself (`H` horizontal
+scroll, `A` `B` name tables, `a` `b` plane tiles, `S` sprite table and tiles, `s`
+sprite tiles):
+
+```
+H40: Hssss AsaaBsbb ((A~aaBSbb)*3 AraaBSbb)*5 ~~ s*23 ~ s*11
+H32: Hssss AsaaBsbb ((A~aaBSbb)*3 AraaBSbb)*4 ~~ s*13 ~ s*13 ~
+```
+
+- On a line that is not displayed the CPU has every slot except the refresh. The
+  order then has Sega's 167 and 205 slots, and 16 and 18 on a displayed line. The
+  longest gap in the display area is 16 slots, Sega's 5.96 us and 4.77 us. In the
+  H40 H-blank the gaps are longer, up to 26 slots.
+- The order in H32 agrees with a logic analyser measurement up to the end of the
+  cells (VDP VRAM Access Timing thread). The H40 order has no such check slot by
+  slot. The number of refresh slots on a line that is not displayed is
+  unconfirmed: one measurement has one more in each mode.
+- The second CPU slot of a line is at pixel -3 (Kabuto hardware notes, H40), so
+  the first slot starts 47 pixels before the first displayed pixel. The same
+  position in H32 is an assumption.
+- The slots from `~~` on fetch the sprites of the next line, so they follow
+  whether that line is displayed. The 17 slots before HSYNC on the last displayed
+  line were measured as free (VDP Internals thread).
+- In H40 the pixel clock is slower during HSYNC. How the 60 extra master clocks
+  of the line are spread over it is an assumption.
+
+### Write FIFO
+
+The FIFO holds four data port writes (Japanese manual page 26), each with its own
+address and target. A VRAM word takes two slots, a CRAM or VSRAM word one. A
+write to a full FIFO holds the CPU until the oldest word is done. A loop that
+writes faster than the slots allow is held to 8 (H32) or 9 (H40) VRAM words per
+displayed line.
+
+- A word is written no earlier than about 3 slots after it enters the FIFO. This
+  is inferred from the DMA costs in the Kabuto hardware notes, which fit a four
+  word FIFO only with this delay; it is not a direct measurement.
+- Control port writes do not wait for the FIFO to empty (VDP port access test
+  ROM).
+- That a Z80 write waits like one of the 68K is an assumption.
+- The exact slot at which the empty and full flags change is unknown.
+
 ---
 
 ## 3. Control Port Protocol
@@ -311,8 +358,8 @@ Reading the control port ($C00004) returns a 16-bit status value:
 | Bit | Name | Description |
 |-----|------|-------------|
 | 15-10 | - | Not used (see below) |
-| 9 | FE | FIFO empty: 1 = write FIFO has no pending entries |
-| 8 | FF | FIFO full: 1 = FIFO full (4 entries), 68K stalled |
+| 9 | FE | FIFO empty: 1 = write FIFO has no pending entries (section 2) |
+| 8 | FF | FIFO full: 1 = FIFO full (4 entries), the next data port write waits |
 | 7 | VIP | V-interrupt pending: set at VBlank start |
 | 6 | SOV | Sprite overflow: too many sprites on a scanline |
 | 5 | SCL | Sprite collision: two non-transparent sprite pixels overlap |
@@ -1654,6 +1701,7 @@ hardware pin (cartridge pin B30 active low).
 - [Copetti - Mega Drive / Genesis Architecture](https://www.copetti.org/writings/consoles/mega-drive-genesis/)
 - [SpritesMind Forums - VDP Hardware Research](https://gendev.spritesmind.net/forum/viewtopic.php?t=768)
 - [SpritesMind Forums - VDP VRAM Access Timing (RS0/RS1 analysis)](https://gendev.spritesmind.net/forum/viewtopic.php?t=851)
+- [SpritesMind Forums - VDP Internals](https://gendev.spritesmind.net/forum/viewtopic.php?t=1291)
 - [SpritesMind Forums - Enable/Disable V-int in Mode Register 2 (hardware test)](https://gendev.spritesmind.net/forum/viewtopic.php?t=3337)
 - [Console5 TechWiki - 315-5313](https://wiki.console5.com/wiki/315-5313)
 - [ConsoleMods Wiki - Genesis ASIC Information](https://consolemods.org/wiki/Genesis:ASIC_Information)

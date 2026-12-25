@@ -7,6 +7,9 @@ package core
 // stall covers at most the remainder of one DMA, far below this.
 const vdpMaxStallSystemCycles = 1 << 27
 
+// fifoFieldNames are the fields of the write FIFO entries, oldest first.
+var fifoFieldNames = [fifoSize]string{"fifo0", "fifo1", "fifo2", "fifo3"}
+
 // buildState writes the VDP state as tagged fields. The video standard
 // (isPAL) is configuration from the cartridge and is not stored. The
 // per-scanline CRAM/VSRAM change tracking and the framebuffer are rebuilt
@@ -22,6 +25,9 @@ func (v *VDP) buildState(w *fieldWriter) {
 	w.u16("address", v.address)
 	w.u16("readBuffer", v.readBuffer)
 	w.u16s("lastWrites", v.lastWrites[:])
+	for i, name := range fifoFieldNames {
+		w.u64(name, v.fifo[(v.fifoNext+i)%fifoSize])
+	}
 
 	w.flag("vIntPending", v.vIntPending)
 	w.flag("vipStatus", v.vipStatus)
@@ -56,6 +62,10 @@ func (v *VDP) decodeState(r *fieldReader) func() {
 	address := r.u16("address")
 	readBuffer := r.u16("readBuffer")
 	lastWrites := r.u16s("lastWrites", len(v.lastWrites), 0xFFFF)
+	var fifo [fifoSize]uint64
+	for i, name := range fifoFieldNames {
+		fifo[i] = r.u64(name)
+	}
 
 	vIntPending := r.flag("vIntPending")
 	vipStatus := r.flag("vipStatus")
@@ -88,6 +98,8 @@ func (v *VDP) decodeState(r *fieldReader) func() {
 		v.address = address
 		v.readBuffer = readBuffer
 		copy(v.lastWrites[:], lastWrites)
+		v.fifo = fifo
+		v.fifoNext = 0
 
 		v.vIntPending = vIntPending
 		v.vipStatus = vipStatus

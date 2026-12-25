@@ -65,6 +65,10 @@ type VDP struct {
 	readBuffer   uint16    // Pre-fetch buffer for data reads
 	lastWrites   [4]uint16 // Last data words written, oldest first
 
+	// Write FIFO: the time in system cycles at which each entry is free
+	fifo     [fifoSize]uint64
+	fifoNext int // Oldest entry, used by the next write
+
 	// Status
 	vIntPending          bool   // V-int request latch, cleared when the 68K acknowledges it
 	hIntPending          bool   // H-int request latch, cleared when the 68K acknowledges it
@@ -440,8 +444,17 @@ func (v *VDP) ReadControl(cycle uint64) uint16 {
 		v.startVBlank()
 	}
 
-	// Bit 9: FIFO empty (always 1, no FIFO emulation)
-	var status uint16 = 1 << 9
+	var status uint16
+
+	// Bit 9: FIFO empty
+	if v.fifoLast() <= cycle {
+		status |= 1 << 9
+	}
+
+	// Bit 8: FIFO full
+	if v.fifo[v.fifoNext] > cycle {
+		status |= 1 << 8
+	}
 
 	// Bit 7: V-int occurred
 	if v.vipStatus {
@@ -533,10 +546,12 @@ func (v *VDP) writeCRAM(val uint16, cycle uint64) {
 	})
 }
 
-// WriteData writes to the VDP data port.
+// WriteData writes to the VDP data port. The caller holds the CPU for
+// fifoWait first.
 func (v *VDP) WriteData(cycle uint64, val uint16) {
 	v.writePending = false
 	v.recordWrite(val)
+	v.fifoPush(cycle)
 
 	// If a DMA fill is pending, the initial write goes through normal
 	// routing below, then the fill loop runs afterward.

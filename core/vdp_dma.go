@@ -147,7 +147,7 @@ func (v *VDP) executeDMA68K(cycle uint64) {
 	if target != 0x03 && target != 0x05 {
 		accesses *= 2
 	}
-	v.dmaEndCycle = v.dmaCalcEndCycle(cycle, accesses, 0)
+	v.dmaEndCycle = v.dmaCalcEndCycle(v.fifoIdle(cycle), accesses, 0)
 	v.dma68KEnd = v.dmaEndCycle
 	if v.dmaEndCycle > cycle {
 		v.dmaStallSystemCycles = int(v.dmaEndCycle - cycle)
@@ -250,7 +250,7 @@ func (v *VDP) executeDMACopy(cycle uint64) {
 		length = 0x10000
 	}
 
-	v.dmaEndCycle = v.dmaCalcEndCycle(cycle, int(length), 2)
+	v.dmaEndCycle = v.dmaCalcEndCycle(v.fifoIdle(cycle), int(length), 2)
 
 	// Source address from regs 21-22 (within VRAM, not shifted)
 	source := uint32(v.regs[22])<<8 | uint32(v.regs[21])

@@ -73,6 +73,10 @@ type GenesisBus struct {
 	// 68K's cycle count is used.
 	clock func() uint64
 
+	// hold makes the CPU whose access is running wait for a time in system
+	// cycles. When nil no access waits.
+	hold func(cycles uint64)
+
 	// z80Ctl applies writes to the bus request and reset registers in
 	// time order with the Z80. When nil the registers are set directly.
 	z80Ctl z80Controller
@@ -429,12 +433,11 @@ func (b *GenesisBus) write8(addr uint32, val uint8) {
 		}
 	case addr >= 0xC00000 && addr <= 0xDFFFFF:
 		port := addr & 0x1F
-		cycle := b.now()
 		switch {
 		case port <= 0x03:
-			b.vdp.WriteData(cycle, uint16(val)<<8|uint16(val))
+			b.writeVDPData(uint16(val)<<8 | uint16(val))
 		case port <= 0x07:
-			b.vdp.WriteControl(cycle, uint16(val)<<8|uint16(val))
+			b.vdp.WriteControl(b.now(), uint16(val)<<8|uint16(val))
 		case port >= 0x10 && port < 0x18:
 			b.psg.Write(val)
 		}
@@ -479,12 +482,11 @@ func (b *GenesisBus) Write16(addr uint32, val uint16) {
 		b.writeZ80Reset(val&0x0100 != 0)
 	case addr >= 0xC00000 && addr <= 0xDFFFFF:
 		port := addr & 0x1F
-		cycle := b.now()
 		switch {
 		case port <= 0x03:
-			b.vdp.WriteData(cycle, val)
+			b.writeVDPData(val)
 		case port <= 0x07:
-			b.vdp.WriteControl(cycle, val)
+			b.vdp.WriteControl(b.now(), val)
 		case port >= 0x10 && port < 0x18:
 			b.psg.Write(byte(val))
 		}
@@ -530,12 +532,12 @@ func (b *GenesisBus) Write32(addr uint32, val uint32) {
 		b.writeZ80Reset(val&0x0100 != 0)
 	case addr >= 0xC00000 && addr <= 0xDFFFFF:
 		port := addr & 0x1F
-		cycle := b.now()
 		switch {
 		case port <= 0x03:
-			b.vdp.WriteData(cycle, uint16(val>>16))
-			b.vdp.WriteData(cycle, uint16(val))
+			b.writeVDPData(uint16(val >> 16))
+			b.writeVDPData(uint16(val))
 		case port <= 0x07:
+			cycle := b.now()
 			b.vdp.WriteControl(cycle, uint16(val>>16))
 			b.vdp.WriteControl(cycle, uint16(val))
 		case port >= 0x10 && port < 0x18:
@@ -558,6 +560,15 @@ func (b *GenesisBus) Write32(addr uint32, val uint32) {
 // the only device that interrupts the 68K.
 func (b *GenesisBus) AcknowledgeInterrupt(level uint8) {
 	b.vdp.AcknowledgeInterrupt(level)
+}
+
+// writeVDPData writes a word to the VDP data port. While the write FIFO is
+// full the VDP does not end the bus cycle and the CPU waits.
+func (b *GenesisBus) writeVDPData(val uint16) {
+	if wait := b.vdp.fifoWait(b.now()); wait > 0 && b.hold != nil {
+		b.hold(wait)
+	}
+	b.vdp.WriteData(b.now(), val)
 }
 
 // readVDPStatus returns the VDP status register as the 68K reads it. The VDP

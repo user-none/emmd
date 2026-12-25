@@ -104,7 +104,7 @@ func (m *Z80Memory) Write(addr uint16, val uint8) {
 		word := uint16(val)<<8 | uint16(val)
 		switch {
 		case port <= 0x03: // VDP data port
-			m.bus.vdp.WriteData(m.bus.now(), word)
+			m.bus.writeVDPData(word)
 		case port <= 0x07: // VDP control port
 			m.bus.vdp.WriteControl(m.bus.now(), word)
 		case port >= 0x10 && port < 0x18: // PSG write port

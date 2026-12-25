@@ -136,6 +136,7 @@ func (e *Emulator) SetRom(rom []byte) {
 	e.systemCycles, e.m68kPos, e.z80Pos = 0, 0, 0
 
 	bus.clock = e.accessTime
+	bus.hold = e.holdAccess
 	bus.z80Ctl = e
 	z80Mem.bankAccess = e.z80BankAccess
 	ym2612.SetClock(e.accessTime)
@@ -282,6 +283,16 @@ func (e *Emulator) runZ80To(t uint64) {
 		e.z80Executing = false
 		e.z80Pos += (e.z80.Cycles() - e.z80StepStart) * systemCyclesPerZ80Cycle
 	}
+}
+
+// holdAccess makes the CPU whose step is running wait for a time in system
+// cycles, rounded up to its clock. The wait is part of the step's cost.
+func (e *Emulator) holdAccess(cycles uint64) {
+	if e.z80Executing {
+		e.z80.AddCycles((cycles + systemCyclesPerZ80Cycle - 1) / systemCyclesPerZ80Cycle)
+		return
+	}
+	e.m68k.AddCycles((cycles + systemCyclesPerM68KCycle - 1) / systemCyclesPerM68KCycle)
 }
 
 // catchUpZ80 runs the Z80 up to the time of a 68K access, but not past the
