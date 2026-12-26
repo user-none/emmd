@@ -1,0 +1,149 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Mortal Kombat II
+system: mega drive
+---
+# Each fighter has two records. Player 1's are at 0xFFB608 and 0xFFB696,
+# player 2's at 0xFFB6F8 and 0xFFB786. In the first, +0x1A is the health left
+# out of 120, +0x4A what the fighter is doing and +0x4E flags. In the second,
+# +0x22 is the ROM address of the set of pictures the fighter is drawn with
+# and +0x36 the height on screen, smaller being higher.
+
+# Bit 0 is set while a person controls the fighter. It is clear for the
+# computer, so its fighters and the demos do not rumble.
+watch p1_human byte 0xFFB657 mask 0x01
+watch p2_human byte 0xFFB747 mask 0x01
+def p1_playing p1_human == 1
+def p2_playing p2_human == 1
+
+# Health left. It drops by the damage as a hit lands and goes back to 120
+# for the next round. Most hits do 6 to 30, blocked ones a quarter of that.
+watch p1_health word 0xFFB622
+watch p2_health word 0xFFB712
+
+# What the fighter is doing. 0x400 = dazed, waiting to be finished,
+# 0x401 = frozen, 0x503 = hit, 0x700 = blocking, 0x701 = blocking while
+# crouched.
+watch p1_action word 0xFFB652
+watch p2_action word 0xFFB742
+def p1_blocking p1_action in (0x700, 0x701)
+def p2_blocking p2_action in (0x700, 0x701)
+
+# Hit, stronger the more damage it does. A throw gets through a block, and
+# is told from a blocked hit by its damage.
+on p1_health decreased by at least 12 while p1_playing:
+    pulse 1.0/0.85 200ms scale 5..30 -> 0.45..1.0
+on p2_health decreased by at least 12 while p2_playing:
+    pulse 1.0/0.85 200ms scale 5..30 -> 0.45..1.0 player 2
+
+# Lighter hit, short enough to feel each punch of a combo, which land 11
+# frames apart.
+on p1_health decreased while p1_playing and not p1_blocking:
+    pulse 1.0/0.85 130ms scale 5..30 -> 0.45..1.0 priority -1
+on p2_health decreased while p2_playing and not p2_blocking:
+    pulse 1.0/0.85 130ms scale 5..30 -> 0.45..1.0 priority -1 player 2
+
+# Blocked hit.
+on p1_health decreased while p1_playing and p1_blocking:
+    pulse 0.25/0.35 80ms priority -1
+on p2_health decreased while p2_playing and p2_blocking:
+    pulse 0.25/0.35 80ms priority -1 player 2
+
+# Frozen by Sub-Zero, which does no damage.
+on p1_action changed to 0x401 while p1_playing:
+    pulse 0.3/0.6 300ms
+on p2_action changed to 0x401 while p2_playing:
+    pulse 0.3/0.6 300ms player 2
+
+# Frames of the game's own screen shake left. Hard hits and bodies hitting
+# the floor start one. It changes every 3 frames during a shake.
+watch shake word 0xFFEE92
+event shaking shake changed for 100ms
+on shaking while p1_playing: hold 0.2/0.3
+on shaking while p2_playing: hold 0.2/0.3 player 2
+
+# Finishing move: 0 = none, 5 = friendship, 7 = babality, 0xFFFF = done,
+# anything else = a fatality under way. The second is set as a friendship or
+# a babality ends.
+watch finisher word 0xFFF024
+watch friendly word 0xFFF026
+def fatality finisher not in (0, 5, 7) and friendly == 0
+
+# A hit that takes the last of the health, or an ordinary one on a dazed
+# fighter, which has none left to lose.
+on p1_action changed to 0x503 while p1_playing and p1_health == 0 and finisher == 0:
+    pulse 0.8/0.7 200ms
+on p2_action changed to 0x503 while p2_playing and p2_health == 0 and finisher == 0:
+    pulse 0.8/0.7 200ms player 2
+
+# Who is fighting. 2 = Johnny Cage, 4 = Kitana, 5 = Mileena,
+# 6 = Shang Tsung.
+watch p1_fighter word 0xFFAB86
+watch p2_fighter word 0xFFAB88
+
+# Frames left in which the fighters may stand inside each other.
+watch overlap word 0xFFF01C
+
+# Two sets of pictures belong to no fighter: 0x2FA5FC is of losers swelling
+# up, stretched or crushed and 0x2F8516 of them burning.
+watch p1_pictures long 0xFFB6B8
+watch p2_pictures long 0xFFB7A8
+def p1_deformed p1_pictures in (0x2FA5FC, 0x2F8516)
+def p2_deformed p2_pictures in (0x2FA5FC, 0x2F8516)
+
+# The loser stays dazed until the blow lands. One fatality each of Cage,
+# Kitana, Mileena and Shang Tsung ends the daze too soon, as the winner moves
+# in close. The overlap is then above 0x100, or 0 for Kitana's, and the
+# change of pictures marks the blow.
+def p1_early (p2_fighter in (2, 4, 5, 6) and overlap > 0x100) or (p2_fighter == 4 and overlap == 0)
+def p2_early (p1_fighter in (2, 4, 5, 6) and overlap > 0x100) or (p1_fighter == 4 and overlap == 0)
+def p1_finished fatality and p1_health == 0 and (p1_deformed or (p1_action != 0x400 and not p1_early))
+def p2_finished fatality and p2_health == 0 and (p2_deformed or (p2_action != 0x400 and not p2_early))
+
+# Fatality on the loser.
+on p1_finished while p1_playing:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 2
+on p2_finished while p2_playing:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 2 player 2
+
+# Fatality by the winner.
+on p2_finished while p1_playing:
+    pulse 0.7/0.6 300ms priority 1
+on p1_finished while p2_playing:
+    pulse 0.7/0.6 300ms priority 1 player 2
+
+# Johnny Cage tearing the loser in half, which does not change pictures. The
+# top half jumps up as it comes off.
+watch p1_height word 0xFFB6CC
+watch p2_height word 0xFFB7BC
+on p1_height decreased by at least 16 while finisher == 1 and p1_health == 0 and p2_fighter == 2 and p1_playing:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 2
+on p2_height decreased by at least 16 while finisher == 1 and p2_health == 0 and p1_fighter == 2 and p2_playing:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 2 player 2
+on p2_height decreased by at least 16 while finisher == 1 and p2_health == 0 and p1_fighter == 2 and p1_playing:
+    pulse 0.7/0.6 300ms priority 1
+on p1_height decreased by at least 16 while finisher == 1 and p1_health == 0 and p2_fighter == 2 and p2_playing:
+    pulse 0.7/0.6 300ms priority 1 player 2
+
+# The loser blown apart, often some time after the first blow. The shakes
+# when a body falls start at 6 or less.
+def burst fatality and shake > 6
+on burst while p1_playing and p1_health == 0:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 3
+on burst while p2_playing and p2_health == 0:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 3 player 2
+on burst while p1_playing and p1_health != 0:
+    pulse 0.7/0.6 300ms priority 1
+on burst while p2_playing and p2_health != 0:
+    pulse 0.7/0.6 300ms priority 1 player 2
+
+# The loser landing at the bottom of the Pit. The view is jolted between
+# 0x200 and 0x203 five times.
+watch view word 0xFFAB5E
+on view changed to 0x203 while finisher == 6 and p1_playing and p1_health == 0:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 2
+on view changed to 0x203 while finisher == 6 and p2_playing and p2_health == 0:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 2 player 2
+on view changed to 0x203 while finisher == 6 and p1_playing and p1_health != 0:
+    pulse 0.7/0.6 300ms priority 1
+on view changed to 0x203 while finisher == 6 and p2_playing and p2_health != 0:
+    pulse 0.7/0.6 300ms priority 1 player 2
