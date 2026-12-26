@@ -1,0 +1,104 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Mortal Kombat
+system: mega drive
+---
+# Each fighter has a record, player 1's at 0xFFCA94 and player 2's at
+# 0xFFCB94. In both, +0x24 is the health left out of 120, +0x26 the damage
+# still to be taken off it, +0x6A what the fighter is doing and +0x6E flags.
+
+# Bit 0 is set while a person controls the fighter. It is clear for the
+# computer, so its fighters and the demos do not rumble.
+watch p1_human byte 0xFFCB03 mask 0x01
+watch p2_human byte 0xFFCC03 mask 0x01
+
+# Nonzero from the start of a round until the next one is set up.
+watch fighting word 0xFFAB30
+
+def p1_playing fighting != 0 and p1_human == 1
+def p2_playing fighting != 0 and p2_human == 1
+
+# What the fighter is doing. 0x200 = letting go of block, 0x201 = blocking,
+# 0x400 = dazed, waiting to be finished, 0x401 = frozen.
+watch p1_action word 0xFFCAFE
+watch p2_action word 0xFFCBFE
+def p1_blocking p1_action in (0x200, 0x201)
+def p2_blocking p2_action in (0x200, 0x201)
+
+# Goes up by the damage of each hit, then drains by 1 every frame. Hits do 6
+# to 30. Blocked ones do 1 to 8.
+watch p1_damage word 0xFFCABA
+watch p2_damage word 0xFFCBBA
+
+# Hit, stronger the more damage it does. A hit that lands just as the
+# fighter lets go of block is told from a blocked one by its damage.
+on p1_damage increased by at least 5 while p1_playing and not p1_blocking:
+    pulse 1.0/0.85 200ms scale 5..30 -> 0.45..1.0
+on p1_damage increased by at least 9 while p1_playing and p1_blocking:
+    pulse 1.0/0.85 200ms scale 5..30 -> 0.45..1.0
+on p2_damage increased by at least 5 while p2_playing and not p2_blocking:
+    pulse 1.0/0.85 200ms scale 5..30 -> 0.45..1.0 player 2
+on p2_damage increased by at least 9 while p2_playing and p2_blocking:
+    pulse 1.0/0.85 200ms scale 5..30 -> 0.45..1.0 player 2
+
+# Blocked hit.
+on p1_damage increased while p1_playing and p1_blocking:
+    pulse 0.25/0.35 80ms priority -1
+on p2_damage increased while p2_playing and p2_blocking:
+    pulse 0.25/0.35 80ms priority -1 player 2
+
+# Frozen by Sub-Zero, which does no damage.
+on p1_action changed to 0x401 while p1_playing:
+    pulse 0.3/0.6 300ms
+on p2_action changed to 0x401 while p2_playing:
+    pulse 0.3/0.6 300ms player 2
+
+# Frames of the game's own screen shake left. Hard hits and bodies hitting
+# the floor start one. It changes every 3 frames during a shake.
+watch shake word 0xFFAB82
+event shaking shake changed for 100ms
+on shaking while p1_playing: hold 0.2/0.3
+on shaking while p2_playing: hold 0.2/0.3 player 2
+
+# Fatality: 1 = under way, 2 = done.
+watch fatality word 0xFFAB2C
+
+# Rounds won. The winner has 2 by the time the loser can be finished.
+watch p1_rounds word 0xFFAB8A
+watch p2_rounds word 0xFFAB8C
+
+# Counts down from 0x200 while Rayden electrocutes the loser. Nothing else
+# sets it above 0x100.
+watch electrocution word 0xFFAB28
+
+# The loser stays dazed until the blow lands. Johnny Cage's and Rayden's
+# victims stay dazed after it, but Cage's blow starts a shake of 8. The
+# shakes when the body then falls start at 6.
+def p1_finished fatality != 0 and p2_rounds == 2 and (p1_action != 0x400 or electrocution > 0x100 or shake > 6)
+def p2_finished fatality != 0 and p1_rounds == 2 and (p2_action != 0x400 or electrocution > 0x100 or shake > 6)
+
+# Fatality on the loser.
+on p1_finished while p1_playing:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 2
+on p2_finished while p2_playing:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 2 player 2
+
+# Fatality by the winner.
+on p2_finished while p1_playing:
+    pulse 0.7/0.6 300ms priority 1
+on p1_finished while p2_playing:
+    pulse 0.7/0.6 300ms priority 1 player 2
+
+# Test Your Might. Bit 0 is set when the block breaks and bit 1 when it does
+# not. Bit 1 can also be set some time after a break.
+watch p1_broke byte 0xFFAAEC mask 0x01
+watch p2_broke byte 0xFFAAED mask 0x01
+watch p1_failed byte 0xFFAAEC mask 0x02
+watch p2_failed byte 0xFFAAED mask 0x02
+on p1_broke changed to 0x01:
+    pulse 1.0/0.9 250ms
+on p2_broke changed to 0x01:
+    pulse 1.0/0.9 250ms player 2
+on p1_failed changed to 0x02 while p1_broke == 0:
+    pulse 0.5/0.6 150ms
+on p2_failed changed to 0x02 while p2_broke == 0:
+    pulse 0.5/0.6 150ms player 2
