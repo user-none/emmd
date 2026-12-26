@@ -1,0 +1,94 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Gunstar Heroes
+system: mega drive
+---
+# The part of the game being run, 0x38 = a stage. The story scenes have
+# others.
+watch mode word 0xFFA284
+
+# Each player has a record, player 1's at 0xFFA400 and player 2's at
+# 0xFFA600. In both, +0x00 is the kind of object it is (0 = not in use),
+# +0x04 what the player is doing, +0x24 the vitality left and +0x75 is 0x10
+# while the game plays for them in the demo.
+watch p1_object word 0xFFA400
+watch p2_object word 0xFFA600
+watch p1_demo byte 0xFFA475 mask 0x10
+watch p2_demo byte 0xFFA675 mask 0x10
+def p1_playing mode == 0x38 and p1_object != 0 and p1_demo == 0
+def p2_playing mode == 0x38 and p2_object != 0 and p2_demo == 0
+
+watch p1_vitality word 0xFFA424 signed
+watch p2_vitality word 0xFFA624 signed
+
+# A player who comes back takes half of the other's vitality.
+event p1_joined p1_object changed from 0 for 100ms
+event p2_joined p2_object changed from 0 for 100ms
+
+# Out of vitality.
+def p1_dead p1_vitality <= 0
+def p2_dead p2_vitality <= 0
+on p1_dead while p1_playing:
+    pattern (1.0 300ms, off 60ms, 0.8 500ms) priority 3
+on p2_dead while p2_playing:
+    pattern (1.0 300ms, off 60ms, 0.8 500ms) priority 3 player 2
+
+# Hit, stronger the more damage it does. Shots do 2, a fall 20. Most hits are
+# small, so they start strong enough to stand out from the explosions.
+on p1_vitality decreased while p1_playing and not p2_joined:
+    pulse 1.0/0.85 200ms scale 2..20 -> 0.78..1.0 priority 2
+on p2_vitality decreased while p2_playing and not p1_joined:
+    pulse 1.0/0.85 200ms scale 2..20 -> 0.78..1.0 priority 2 player 2
+
+# 0x98 = hits the ground after being knocked over, 0x4C and 0x50 = throwing
+# an enemy from the ground and in the air.
+watch p1_action word 0xFFA404
+watch p2_action word 0xFFA604
+on p1_action changed to 0x98 while p1_playing:
+    pulse 0.6/0.5 120ms priority 1
+on p2_action changed to 0x98 while p2_playing:
+    pulse 0.6/0.5 120ms priority 1 player 2
+def p1_throwing p1_action in (0x4C, 0x50)
+def p2_throwing p2_action in (0x4C, 0x50)
+on p1_throwing while p1_playing:
+    pulse 0.35/0.45 100ms
+on p2_throwing while p2_playing:
+    pulse 0.35/0.45 100ms player 2
+
+# The game's own screen shake, up and down and side to side. Each counts
+# down by 1 a frame and the view moves by a quarter of it, so below 4 it does
+# not move. Explosions and heavy landings set it to 16. There are many of
+# them, so they stay well below a hit.
+watch shake word 0xFFA010
+watch shake_side word 0xFFA014
+def shaking shake >= 4
+def swaying shake_side >= 4
+on shaking while p1_playing:
+    hold 0.45/0.4 scale shake 4..16 -> 0.4..1.0 priority 2
+on shaking while p2_playing:
+    hold 0.45/0.4 scale shake 4..16 -> 0.4..1.0 priority 2 player 2
+on swaying while p1_playing:
+    hold 0.45/0.4 scale shake_side 4..16 -> 0.4..1.0 priority 1
+on swaying while p2_playing:
+    hold 0.45/0.4 scale shake_side 4..16 -> 0.4..1.0 priority 1 player 2
+
+# What is shown over the view. 0x1C = the word DEFEATED, 0x24 = the vitality
+# of a boss that goes without the word. Shots that land on a boss are left
+# out, as the player does not touch it.
+watch overlay word 0xFF80C2
+
+# A boss is beaten. Repeats while the word is shown and then for as long as
+# its explosions shake the view, for 8 seconds at most.
+event beaten overlay changed to 0x1C for 8000ms
+def boss_dying overlay == 0x1C or (beaten and shake >= 4)
+on boss_dying while p1_playing:
+    pattern (1.0 140ms, 0.55 130ms, 0.85/0.7 130ms, 0.45/0.55 130ms,
+             0.95/0.8 140ms, 0.6 130ms, 0.75/0.65 130ms, 0.5 130ms) level clip 300ms priority 1
+on boss_dying while p2_playing:
+    pattern (1.0 140ms, 0.55 130ms, 0.85/0.7 130ms, 0.45/0.55 130ms,
+             0.95/0.8 140ms, 0.6 130ms, 0.75/0.65 130ms, 0.5 130ms) level clip 300ms priority 1 player 2
+
+# A boss that goes without the word.
+on overlay changed from 0x24 while p1_playing:
+    pattern (0.9 200ms, 0.45 120ms, 1.0 300ms) priority 1
+on overlay changed from 0x24 while p2_playing:
+    pattern (0.9 200ms, 0.45 120ms, 1.0 300ms) priority 1 player 2
