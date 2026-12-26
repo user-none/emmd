@@ -1,0 +1,321 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Sonic & Knuckles
+system: mega drive
+---
+# Every combination starts with the same Sonic & Knuckles ROM. Alone, with
+# Sonic 3 and with Sonic 1 (the Blue Sphere game) that ROM runs the game, so
+# they share every address. With Sonic 2 a separate program runs, which
+# keeps Sonic 2's memory layout.
+variant sk ids "MK-1563-00"
+variant s2 crc32 2ac1e7c6
+
+# Game mode: 0x0C = in a level. Demos are 0x08, and bit 7 is set while a
+# level loads.
+watch mode byte 0xFFF600
+def ingame mode == 0x0C
+
+# Nonzero in competition mode, where the second character is player 2. In
+# a one player game Tails has no rumble of his own.
+const versus_addr sk 0xFFFFE8 s2 0xFFFFDC
+watch versus word versus_addr
+
+# Player 1's routine: 2 = in control, 4 = knocked back, 6 = dying,
+# 0x0C = drowning.
+const routine_addr sk 0xFFB005 s2 0xFFB024
+const p2_routine_addr sk 0xFFB04F s2 0xFFB064
+watch routine byte routine_addr
+watch p2_routine byte p2_routine_addr
+def dying routine in (6, 0x0C)
+def p2_dying p2_routine in (6, 0x0C)
+
+# Death. Covers hits without rings, crushing, pits and drowning.
+on dying while ingame:
+    pattern (1.0 200ms, off 60ms, 0.8 400ms) priority 2
+on p2_dying while ingame and versus != 0:
+    pattern (1.0 200ms, off 60ms, 0.8 400ms) priority 2 player 2
+
+# Hurt, whether it cost the rings or the shield.
+on routine changed to 4 while ingame:
+    pulse 0.85/0.6 250ms
+on p2_routine changed to 4 while ingame and versus != 0:
+    pulse 0.85/0.6 250ms player 2
+
+# Vertical velocity, 0x100 per pixel per frame, positive while falling.
+const yvel_addr sk 0xFFB01A s2 0xFFB012
+const p2_yvel_addr sk 0xFFB064 s2 0xFFB052
+watch yvel word yvel_addr signed
+watch p2_yvel word p2_yvel_addr signed
+
+# Status bit 1 is set while in the air.
+const air_addr sk 0xFFB02A s2 0xFFB022
+const p2_air_addr sk 0xFFB074 s2 0xFFB062
+watch air byte air_addr mask 0x02
+watch p2_air byte p2_air_addr mask 0x02
+
+# Nonzero while an object such as a transport tube moves the player.
+const carried_addr sk 0xFFB02E s2 0xFFB02A
+const p2_carried_addr sk 0xFFB078 s2 0xFFB06A
+watch carried byte carried_addr
+watch p2_carried byte p2_carried_addr
+
+# Hard landing, scaled by the fall speed lost on impact. A jump leaves the
+# ground at 0x680 or less, so one that lands at the same height never
+# fires. Landings on steeper slopes can keep their vertical velocity and do
+# not fire.
+on yvel decreased by at least 0x800 and yvel == 0 and air == 0 while ingame and routine == 2 and carried == 0:
+    pulse 0.6/0.5 200ms scale 0x800..0x1000 -> 0.5..1.0 priority -1
+on p2_yvel decreased by at least 0x800 and p2_yvel == 0 and p2_air == 0 while ingame and versus != 0 and p2_routine == 2 and p2_carried == 0:
+    pulse 0.6/0.5 200ms scale 0x800..0x1000 -> 0.5..1.0 priority -1 player 2
+
+# ---- Sonic & Knuckles alone, with Sonic 3 and with Sonic 1 ----
+
+# Sphere stage, which is also the whole Blue Sphere game. The stage is left
+# either by touching a red sphere or by finishing it, and stage_clear is
+# nonzero once it is finished. The mode then becomes 0x48, or 0x2C in the
+# Blue Sphere game.
+watch stage_leaving byte 0xFFE433 only sk
+watch stage_clear byte 0xFFE44C only sk
+on stage_leaving changed to 1 while mode in (0x48, 0x2C) and stage_clear == 0:
+    pulse 0.85/0.6 250ms only sk
+
+# Set when a bumper sphere throws the player back.
+watch bumped byte 0xFFE42B only sk
+on bumped changed to 1 while mode == 0x34:
+    pulse 0.5/0.6 120ms only sk
+
+# The offset the game's own screen shake adds to the picture. It changes
+# at least every second frame during a shake and is constant otherwise.
+# The flag that starts a shake is not used, since it can stay set after
+# the game stops acting on it.
+watch shake_offset word 0xFFEECE only sk
+event sk_shaking shake_offset changed for 100ms only sk
+on sk_shaking and routine < 6 while ingame: hold 0.2/0.3 only sk
+
+# Boss hits left in the Sonic 3 zones. Each boss is found in the object
+# table by its sprite mapping pointer. The parts a boss is built from can
+# share its pointer, but they are created after it, so the boss is the one
+# selected.
+watch aiz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x003624D0 field 0x29 only sk
+watch aiz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00361FD6 field 0x29 only sk
+watch hcz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x003629E0 field 0x29 only sk
+watch hcz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x003634D4 field 0x29 only sk
+watch mgz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00361972 field 0x29 only sk
+watch mgz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00362608 field 0x29 only sk
+# The Carnival Night Act 1 boss keeps its own count.
+watch cnz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00362ED4 field 0x45 only sk
+watch cnz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x003609AA field 0x29 only sk
+watch icz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00363344 field 0x29 only sk
+watch icz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00362CB4 field 0x29 only sk
+watch lbz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x003602C8 field 0x29 only sk
+watch lbz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00360896 field 0x29 only sk
+
+# The other bosses are found by their code pointer, since many of them
+# share a mapping pointer.
+
+# Launch Base: Robotnik's ship, which changes its code pointer on its way
+# out, then the last two bosses.
+watch lbz_ship_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0008CB56 field 0x29 only sk
+watch lbz_ship_leaving_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0008CD4C field 0x29 only sk
+watch lbz_final1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x000729BA field 0x29 only sk
+watch lbz_final2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x00074262 field 0x29 only sk
+
+# Mushroom Hill.
+watch mhz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x000751CA field 0x29 only sk
+watch mhz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x00075FD4 field 0x29 only sk
+
+# Flying Battery: Act 1, the Act 2 laser and the Act 2 boss.
+watch fbz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0006EE68 field 0x29 only sk
+watch fbz_laser_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0006FD0C field 0x29 only sk
+watch fbz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0007063A field 0x29 only sk
+
+# Sandopolis Act 1. This boss has no hits to count: each hit knocks it back
+# until it falls off the platform. Bit 6 is set while it reels from a hit.
+watch soz1_reeling byte 0xFFB128 stride 0x4A count 90
+    key 0 0x00076A92 field 0x2A mask 0x40 only sk
+
+# Sandopolis Act 2.
+watch soz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0007764E field 0x29 only sk
+
+# Lava Reef: Act 1 and the last boss.
+watch lrz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x00078538 field 0x29 only sk
+watch lrz3_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x000797FA field 0x29 only sk
+
+# Hidden Palace: Knuckles, then Robotnik's ship taking the emerald, which
+# changes its code pointer twice.
+watch knuckles_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x00063DE0 field 0x29 only sk
+watch hpz_ship_a_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x00064F70 field 0x29 only sk
+watch hpz_ship_b_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x00064FA0 field 0x29 only sk
+watch hpz_ship_c_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x00064FDC field 0x29 only sk
+
+# Sky Sanctuary: the two returning bosses, then Mecha Sonic. The last one
+# is Mecha Sonic's second form at the end of Knuckles's game.
+watch ssz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0007A29C field 0x29 only sk
+watch ssz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0007A71A field 0x29 only sk
+watch mecha_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0007B288 field 0x29 only sk
+watch super_mecha_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0007BD4C field 0x29 only sk
+
+# Death Egg Act 1. This boss counts the hits it has taken, in two phases.
+watch dez1_hits_a byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0007DE6E field 0x29 only sk
+watch dez1_hits_b byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0007E0A6 field 0x29 only sk
+
+# Death Egg Act 2, then the two targets on the final boss.
+watch dez2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0007F0DA field 0x29 only sk
+watch dez_final1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x00080160 field 0x29 only sk
+watch dez_final2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x00080542 field 0x29 only sk
+
+# The Doomsday: two targets that each take their own hits.
+watch ddz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x00081E3C field 0x29 only sk
+watch ddz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x000817DA field 0x29 only sk
+
+# Code pointer of every object. 0x00083F68 is the boss explosion, and
+# 0x00083F9E the one used where the level scrolls by itself. A defeated boss
+# creates one every 3 frames for as long as it is blowing up.
+watch sk_object long 0xFFB128 stride 0x4A count 90 only sk
+
+# The Lava Reef Act 1 boss's arms (0x0007897A) and the Death Egg final
+# boss's fingers (0x00080D30) are several identical objects that each count
+# their own hits, so no single one can be watched. A hit starts a 0x20 frame
+# flash that has run for one frame when it is first seen.
+watch flash byte 0xFFB148 stride 0x4A count 90 only sk
+def arm_hit flash == 0x1F and sk_object == 0x0007897A only sk
+def finger_hit flash == 0x1F and sk_object == 0x00080D30 only sk
+
+# Objects freeze while the player is dying, so that is left out.
+def sk_exploding sk_object in (0x00083F68, 0x00083F9E) and routine < 6 only sk
+
+# Boss defeated. Repeats until the explosions stop.
+on sk_exploding while ingame:
+    pattern (1.0 140ms, 0.55 130ms, 0.85/0.7 130ms, 0.45/0.55 130ms,
+             0.95/0.8 140ms, 0.6 130ms, 0.75/0.65 130ms, 0.5 130ms) level clip priority 1 only sk
+
+# Boss hit.
+on aiz1_hp decreased or aiz2_hp decreased or hcz1_hp decreased or hcz2_hp decreased or mgz1_hp decreased or mgz2_hp decreased or cnz1_hp decreased or cnz2_hp decreased or icz1_hp decreased or icz2_hp decreased or lbz1_hp decreased or lbz2_hp decreased while ingame:
+    pulse 0.5/0.6 120ms only sk
+on lbz_ship_hp decreased or lbz_ship_leaving_hp decreased or lbz_final1_hp decreased or lbz_final2_hp decreased or mhz1_hp decreased or mhz2_hp decreased or fbz1_hp decreased or fbz_laser_hp decreased or fbz2_hp decreased or soz1_reeling changed to 0x40 or soz2_hp decreased or lrz1_hp decreased or lrz3_hp decreased while ingame:
+    pulse 0.5/0.6 120ms only sk
+on knuckles_hp decreased or hpz_ship_a_hp decreased or hpz_ship_b_hp decreased or hpz_ship_c_hp decreased or ssz1_hp decreased or ssz2_hp decreased or mecha_hp decreased or super_mecha_hp decreased or dez1_hits_a increased or dez1_hits_b increased or dez2_hp decreased while ingame:
+    pulse 0.5/0.6 120ms only sk
+on arm_hit while ingame:
+    pulse 0.5/0.6 120ms only sk
+
+# Final boss hit. Strong enough to stand out over the screen shake, which
+# starts just before a hit on a finger that is slamming down.
+on finger_hit or dez_final1_hp decreased or dez_final2_hp decreased or ddz1_hp decreased or ddz2_hp decreased while ingame:
+    pulse 1.0/0.9 180ms only sk
+
+# ---- With Sonic 2 ----
+
+# Special stage. Object 0x09 is the player. A bomb sets the hit flag, which
+# stays set until the spin it causes ends.
+watch p1_object byte 0xFFB000 only s2
+watch p1_bombed byte 0xFFB021 only s2
+on p1_bombed changed to 1 while mode == 0x10 and p1_object == 0x09:
+    pulse 0.85/0.6 250ms only s2
+
+# Zone number. 0x07 = Hill Top, 0x0E = Death Egg.
+watch zone byte 0xFFFE10 only s2
+
+# The game's own screen shake flag: the Hill Top earthquakes, the Aquatic
+# Ruin pillars rising, the Mystic Cave boss digging, and the Death Egg
+# robot landing and blowing up.
+watch shake byte 0xFFEEBD only s2
+
+# Nonzero inside a Hill Top earthquake area. Leaving one can leave the
+# shake flag set, and the game then ignores it.
+watch quake_area byte 0xFFEEBC only s2
+
+def s2_shaking shake != 0 and (zone != 0x07 or quake_area != 0) only s2
+on s2_shaking and routine < 6 while ingame: hold 0.2/0.3 only s2
+
+# Boss hits left, found by sprite mapping pointer.
+watch s2_ehz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 0x00328FF0 field 0x21 only s2
+watch s2_cpz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 0x003282D6 field 0x21 only s2
+watch s2_arz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 0x0032A232 field 0x32 only s2
+watch s2_cnz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 0x0032B43A field 0x32 only s2
+watch s2_htz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 0x0032975A field 0x32 only s2
+watch s2_mcz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 0x0032AAA6 field 0x32 only s2
+watch s2_ooz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 0x0032CA06 field 0x32 only s2
+watch s2_mtz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 0x0032C0D2 field 0x32 only s2
+watch s2_wfz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 0x00335A6A field 0x21 only s2
+watch s2_mecha_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 0x00332CFC field 0x21 only s2
+watch s2_robot_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 0x00337370 field 0x21 only s2
+
+# Mecha Sonic's routine: 0x0C = blowing up. He is removed when it ends,
+# while his last explosions are still fading.
+watch s2_mecha_routine byte 0xFFB400 stride 0x40 count 112
+    key 4 0x00332CFC field 0x24 only s2
+
+# Object 0x58 is the boss explosion. A defeated boss creates one every 8
+# frames for as long as it is blowing up, and each lasts about a second.
+watch s2_object byte 0xFFB400 stride 0x40 count 112 only s2
+
+# In the Death Egg the explosions only count for the robot, which has no
+# hits left by then. Its hits have no value until it is loaded, well after
+# Mecha Sonic is gone.
+def s2_explosions s2_object == 0x58 and (zone != 0x0E or s2_robot_hp == 0) only s2
+
+# Objects freeze while the player is dying, so that is left out.
+def s2_exploding (s2_explosions or s2_mecha_routine == 0x0C) and routine < 6 only s2
+
+# Final boss hit. Strong enough to stand out over the screen shake.
+on s2_robot_hp decreased while ingame:
+    pulse 1.0/0.9 180ms only s2
+
+# Boss defeated. Repeats until the explosions stop.
+on s2_exploding while ingame:
+    pattern (1.0 140ms, 0.55 130ms, 0.85/0.7 130ms, 0.45/0.55 130ms,
+             0.95/0.8 140ms, 0.6 130ms, 0.75/0.65 130ms, 0.5 130ms) level clip priority 1 only s2
+
+# Boss hit.
+on s2_ehz_hp decreased or s2_cpz_hp decreased or s2_arz_hp decreased or s2_cnz_hp decreased or s2_htz_hp decreased or s2_mcz_hp decreased or s2_ooz_hp decreased or s2_mtz_hp decreased or s2_wfz_hp decreased or s2_mecha_hp decreased while ingame:
+    pulse 0.5/0.6 120ms only s2

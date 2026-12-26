@@ -1,6 +1,16 @@
 {
   "sets": [
     {
+      "crc32": [
+        "0658f691",
+        "87f40b6a",
+        "c7249cdf",
+        "63522553",
+        "92f0929e",
+        "0c06aa82",
+        "198de33e"
+      ],
+      "notes": "Sonic & Knuckles alone and with Sonic The Hedgehog 3 locked on run the same program. With Sonic The Hedgehog 2 locked on it does not run, and with the first game only the Blue Sphere stages do.",
       "game_genie": [
         {
           "name": "1 Hit Kills Bosses",
@@ -79,14 +89,6 @@
           "code": "AANT-CAG6"
         },
         {
-          "name": "Become Super Tails With 0 Rings",
-          "code": "ABJT-CACJ"
-        },
-        {
-          "name": "Become Super Tails Without Collecting Emeralds First",
-          "code": "ABJT-CACA"
-        },
-        {
           "name": "Become Super/Hyper Knuckles with 0 rings",
           "code": "AB6A-CADA"
         },
@@ -103,10 +105,6 @@
           "code": "AV8A-AAE6"
         },
         {
-          "name": "Blue Spheres Disappear And Count As Rings",
-          "code": "RGSA-A6WY"
-        },
-        {
           "name": "Bonus round always activated after every checkpoint",
           "code": "RHJA-E60L"
         },
@@ -117,10 +115,6 @@
         {
           "name": "Bonus round is always Slot Machine",
           "code": "BXLA-EA5G"
-        },
-        {
-          "name": "Can Access 'Sound Test' Menu From Title Screen",
-          "code": "AVFA-AR74"
         },
         {
           "name": "Can Always Stand On Platforms (Read Note)",
@@ -143,36 +137,12 @@
           "code": "C2NT-CA82"
         },
         {
-          "name": "Can Become Super Tails At Any Time By Doing a Double Jump. See notes.",
-          "code": "CBJT-CA36"
-        },
-        {
-          "name": "Can Carry Fire Bubble Underwater!",
-          "code": "RGMA-C6VJ"
-        },
-        {
-          "name": "Can Carry Ring Magnet underwater!",
-          "code": "ACMT-CA4T"
-        },
-        {
-          "name": "Can Run At Full Speed In Water",
-          "code": "RYHA-C6W6"
-        },
-        {
-          "name": "Can't drown",
-          "code": "ACCT-CA2R"
-        },
-        {
           "name": "Cliffs Don't Kill",
           "code": "RYMA-C61N"
         },
         {
           "name": "Disable Transformation Music",
           "code": "A2PA-CA6R\nA3JT-CA9Y\nA36T-CA30\nA5PA-CA30\nA5PT-CA3E\nRFPT-T6YC"
-        },
-        {
-          "name": "Disable Various Stuff",
-          "code": "AC5A-CAHN"
         },
         {
           "name": "Don't lose rings when hit",
@@ -209,14 +179,6 @@
         {
           "name": "Enable Debugger",
           "code": "RFTT-A6XW"
-        },
-        {
-          "name": "Enable Level Select",
-          "code": "RFLA-A6W4"
-        },
-        {
-          "name": "Enables level select. See notes.",
-          "code": "AVFA-AA7J"
         },
         {
           "name": "Enter Debug Mode By Pressing Down",
@@ -309,10 +271,6 @@
         {
           "name": "Jump In Midair - Sonic",
           "code": "CTNA-CA8A\nHTNA-DER0\nAANA-DZ82\nANNA-DP86\nATNA-CR9C\nC2NA-CA9J"
-        },
-        {
-          "name": "Jump In Midair - Tails",
-          "code": "BVJA-CA88\nABJA-DZ9R\nRFJA-C61Y\nPPJA-DP92\nAVJA-CR98\nC3JT-CA2E\nRZJT-C6W6"
         },
         {
           "name": "Keep Rings Between Levels",
@@ -469,22 +427,6 @@
         {
           "name": "Less gravity. Makes Sonic or Knuckles do high moon jumps with slow descent",
           "code": "C4ZT-CACE"
-        },
-        {
-          "name": "Level Select",
-          "code": "AJNA-AA32"
-        },
-        {
-          "name": "Make Rings And All Red Spheres Turn Into Rings",
-          "code": "RCST-ACAJ"
-        },
-        {
-          "name": "Marble Garden Act 1 with Flying Battery Palette",
-          "code": "XWDT-ZBE8"
-        },
-        {
-          "name": "Marble Garden Act 2 with Flying Battery Palette",
-          "code": "XWDT-ZBFG"
         },
         {
           "name": "Mega jump for Knuckles",
@@ -695,14 +637,6 @@
           "code": "DARA-CAAA"
         },
         {
-          "name": "Music Still Plays When You Pause The Game",
-          "code": "AALA-AAA8"
-        },
-        {
-          "name": "Never Drown",
-          "code": "ACCT-CA6W"
-        },
-        {
           "name": "No Game Over After Lives Counter Hit Zero",
           "code": "RYWA-C6WN"
         },
@@ -717,10 +651,6 @@
         {
           "name": "No Spin When JumpIng",
           "code": "AANA-DYYY"
-        },
-        {
-          "name": "Only 1 blue sphere needed to get a chaos emerald",
-          "code": "RGSA-A6YY"
         },
         {
           "name": "Only 1 chaos emerald needed to become Super Knuckles",
@@ -771,20 +701,12 @@
           "code": "A2NT-CAG6"
         },
         {
-          "name": "Only One Blue Sphere Needed To Win Emerald",
-          "code": "9WSA-BCET"
-        },
-        {
           "name": "Orbital jump for Knuckles",
           "code": "AB5T-DTCR"
         },
         {
           "name": "Orbital jump for Sonic",
           "code": "AANA-DYA0"
-        },
-        {
-          "name": "Pause the game and press A for Level Select menu. See notes.",
-          "code": "RELA-A6V8\nFALA-AACL"
         },
         {
           "name": "Pause the game and press A to play Special Stages. See notes.",
@@ -835,10 +757,6 @@
           "code": "A26A-AA8C"
         },
         {
-          "name": "Press Start In-game to exit gameplay.",
-          "code": "AJLA-AA38"
-        },
-        {
           "name": "Press the jump button twice to become invincible. See notes.",
           "code": "AX9A-AA9A"
         },
@@ -859,14 +777,6 @@
           "code": "9WDT-YZCG"
         },
         {
-          "name": "Red spheres give you rings",
-          "code": "ACMT-AA5L"
-        },
-        {
-          "name": "Red Spheres Have No Effect",
-          "code": "A4MT-AA5J"
-        },
-        {
           "name": "Remove Breakable Walls",
           "code": "R18T-C6T8"
         },
@@ -877,18 +787,6 @@
         {
           "name": "Rings aren't used up as Super [or Super-Duper] Sonic/Knuckles",
           "code": "NTPT-CA50"
-        },
-        {
-          "name": "Rings Leave Sparkles In The Special Stages",
-          "code": "RGSA-A6AN"
-        },
-        {
-          "name": "Rings Stay In Special Stage",
-          "code": "RCSA-ACA6"
-        },
-        {
-          "name": "Rings worth 10 in special stage",
-          "code": "BLNA-AACR"
         },
         {
           "name": "Rings Worth 109",
@@ -903,24 +801,8 @@
           "code": "SCWT-DXZR"
         },
         {
-          "name": "Rings worth 2 in special stage",
-          "code": "ALNA-AACR"
-        },
-        {
           "name": "Rings Worth 22",
           "code": "SCWT-D1ZR"
-        },
-        {
-          "name": "Rings worth 3 in special stage",
-          "code": "ARNA-AACR"
-        },
-        {
-          "name": "Rings worth 4 in special stage",
-          "code": "AWNA-AACR"
-        },
-        {
-          "name": "Rings worth 5 in special stage",
-          "code": "A0NA-AACR"
         },
         {
           "name": "Rings Worth 51",
@@ -937,10 +819,6 @@
         {
           "name": "Slide/Roll Over Certain Objects",
           "code": "BDTT-CA6G"
-        },
-        {
-          "name": "Some Rings Fall Through The Ground When Hit",
-          "code": "R00A-C6V0"
         },
         {
           "name": "Sonic Accelerates Much Faster.",
@@ -1035,56 +913,12 @@
           "code": "ATRA-CAAA\nBTRA-CAAA\nCTRA-CAAA\nDTRA-CAAA\nETRA-CAAA\nFTRA-CAAA\nBARA-CAAA\nCARA-CAAA\nDARA-CAAA\nEARA-CAAA\nFARA-CAAA\nGARA-CAAA\nAERA-CAAA\nBERA-CAAA\nCERA-CAAA\nDERA-CAAA\nEERA-CAAA\nFERA-CAAA\nGERA-CAAA\nAJRA-CAAA\nBJRA-CAAA\nCJRA-CAAA\nDJRA-CAAA\nEJRA-CAAA\nGJRA-CAAA\nANRA-CAAA\nBNRA-CAAA\nCNRA-CAAA\nDNRA-CAAA\nENRA-CAAA\nAYRA-CAAA\nBYRA-CAAA\nCYRA-CAAA\nDYRA-CAAA\nEYRA-CAAA\nFYRA-CAAA\nA2RA-CAAA\nB2RA-CAAA\nC2RA-CAAA\nD2RA-CAAA\nE2RA-CAAA\nF2RA-CAAA\nA6RA-CAAA\nB6RA-CAAA\nC6RA-CAAA\nD6RA-CAAA\nE6RA-CAAA\nF6RA-CAAA"
         },
         {
-          "name": "Start with 1 life instead of 3",
-          "code": "AFKT-AAG0"
-        },
-        {
-          "name": "Start with 2 lives",
-          "code": "AKKT-AAG0"
-        },
-        {
-          "name": "Start with 25 lives",
-          "code": "DFKT-AAG0"
-        },
-        {
-          "name": "Start with 4 lives",
-          "code": "AVKT-AAG0"
-        },
-        {
-          "name": "Start with 5 lives",
-          "code": "AZKT-AAG0"
-        },
-        {
-          "name": "Start with 50 lives",
-          "code": "GKKT-AAG0"
-        },
-        {
-          "name": "Start with 7 lives",
-          "code": "A7KT-AAG0"
-        },
-        {
-          "name": "Start with 9 lives",
-          "code": "BFKT-AAG0"
-        },
-        {
-          "name": "Start with 99 lives",
-          "code": "NPKT-AAG0"
-        },
-        {
           "name": "Super jump for Knuckles",
           "code": "AB5T-CWCR"
         },
         {
           "name": "Super jump for Sonic",
           "code": "2ANA-CWA0"
-        },
-        {
-          "name": "Tails accelerates much faster.",
-          "code": "KJ5T-CAAW"
-        },
-        {
-          "name": "Tails Through Level Select",
-          "code": "AK8A-AAE6"
         },
         {
           "name": "The Clock Runs Fast But When It Reaches 10 Minutes It Returns To 9 Minutes",
@@ -1132,6 +966,34 @@
         }
       ],
       "action_replay": [
+        {
+          "name": "Enable Stage Select",
+          "code": "FFFFE0:0001"
+        },
+        {
+          "name": "Infinite Shield Slice/Hyper Sonic Dash",
+          "code": "FFB02F:0000"
+        },
+        {
+          "name": "Knuckles Level Layout",
+          "code": "FFB038:0002"
+        },
+        {
+          "name": "Play As Knuckles",
+          "code": "FFFF0B:0003"
+        },
+        {
+          "name": "Play As Sonic",
+          "code": "FFFF0B:0001"
+        },
+        {
+          "name": "Sonic Level Layout",
+          "code": "FFB038:0000"
+        },
+        {
+          "name": "Walk/Run Thru Walls",
+          "code": "FFB047:00FF"
+        },
         {
           "name": "Zone Select - Death Egg Act 1",
           "code": "FFFE10:0B00\nFFEE4E:0B00"
@@ -1188,10 +1050,9 @@
     },
     {
       "crc32": [
-        "c7249cdf",
-        "198de33e"
+        "2ac1e7c6"
       ],
-      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
+      "notes": "Every code patches the program that runs when Sonic The Hedgehog 2 is locked on.",
       "game_genie": [
         {
           "name": "Become Super Knuckles With 0 Emeralds",
@@ -1300,10 +1161,6 @@
         {
           "name": "Super jump for Knuckles",
           "code": "ABWD-CWDC"
-        },
-        {
-          "name": "The Regular Level Music Plays When Super Knuckles, Instead of The Super Theme",
-          "code": "ADFW-8AF6"
         }
       ]
     },
@@ -1311,12 +1168,22 @@
       "crc32": [
         "0658f691",
         "87f40b6a",
-        "198de33e"
+        "c7249cdf",
+        "63522553",
+        "92f0929e",
+        "0c06aa82",
+        "198de33e",
+        "2ac1e7c6"
       ],
+      "notes": "Both programs keep these values at the same addresses.",
       "action_replay": [
         {
-          "name": "Disable Water",
-          "code": "FFF730:0000"
+          "name": "Have All Emeralds",
+          "code": "FFFFB1:0007"
+        },
+        {
+          "name": "Infinite Continues",
+          "code": "FFFE18:0009"
         },
         {
           "name": "Infinite Lives",
@@ -1327,96 +1194,263 @@
           "code": "FFFE20:00C8"
         },
         {
-          "name": "Infinite Shield Slice/Hyper Sonic Dash",
-          "code": "FFB02F:0000"
-        },
-        {
           "name": "Infinite Time",
           "code": "FFFE24:0005"
         },
         {
-          "name": "Invincible (Only Tested On Sonic & Knuckles With Sonic 2)",
-          "code": "FFB02A:0002"
+          "name": "Invincible",
+          "code": "FFB02B:0002"
         },
         {
-          "name": "Knuckles Level Layout",
-          "code": "FFB038:0002"
+          "name": "Ultimate Invincibility! (On An Actual System)",
+          "code": "FFB02B:0066"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "63522553",
+        "92f0929e",
+        "0c06aa82",
+        "198de33e",
+        "2ac1e7c6"
+      ],
+      "notes": "No zone of Sonic & Knuckles alone has water.",
+      "action_replay": [
+        {
+          "name": "Disable Water",
+          "code": "FFF730:0000"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "63522553",
+        "92f0929e",
+        "0c06aa82",
+        "198de33e"
+      ],
+      "notes": "Codes for the title menu, zones, water and Tails that only exist with Sonic The Hedgehog 3 locked on.",
+      "game_genie": [
+        {
+          "name": "Become Super Tails With 0 Rings",
+          "code": "ABJT-CACJ"
         },
         {
-          "name": "Play As Knuckles",
-          "code": "FFFF0B:0003"
+          "name": "Become Super Tails Without Collecting Emeralds First",
+          "code": "ABJT-CACA"
         },
         {
-          "name": "Play As Sonic",
-          "code": "FFFF0B:0001"
+          "name": "Can Access 'Sound Test' Menu From Title Screen",
+          "code": "AVFA-AR74"
+        },
+        {
+          "name": "Can Become Super Tails At Any Time By Doing a Double Jump. See notes.",
+          "code": "CBJT-CA36"
+        },
+        {
+          "name": "Can Carry Fire Bubble Underwater!",
+          "code": "RGMA-C6VJ"
+        },
+        {
+          "name": "Can Carry Ring Magnet underwater!",
+          "code": "ACMT-CA4T"
+        },
+        {
+          "name": "Can Run At Full Speed In Water",
+          "code": "RYHA-C6W6"
+        },
+        {
+          "name": "Can't drown",
+          "code": "ACCT-CA2R"
+        },
+        {
+          "name": "Disable Various Stuff",
+          "code": "AC5A-CAHN"
+        },
+        {
+          "name": "Enables level select. See notes.",
+          "code": "AVFA-AA7J"
+        },
+        {
+          "name": "Jump In Midair - Tails",
+          "code": "BVJA-CA88\nABJA-DZ9R\nRFJA-C61Y\nPPJA-DP92\nAVJA-CR98\nC3JT-CA2E\nRZJT-C6W6"
+        },
+        {
+          "name": "Marble Garden Act 1 with Flying Battery Palette",
+          "code": "XWDT-ZBE8"
+        },
+        {
+          "name": "Marble Garden Act 2 with Flying Battery Palette",
+          "code": "XWDT-ZBFG"
+        },
+        {
+          "name": "Never Drown",
+          "code": "ACCT-CA6W"
+        },
+        {
+          "name": "Tails accelerates much faster.",
+          "code": "KJ5T-CAAW"
+        },
+        {
+          "name": "Tails Through Level Select",
+          "code": "AK8A-AAE6"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "P2 Tails Can't Spin",
+          "code": "FFB087:0000"
         },
         {
           "name": "Play As Tails",
           "code": "FFFF0B:0002"
         },
         {
-          "name": "Sonic Level Layout",
-          "code": "FFB038:0000"
-        },
-        {
-          "name": "Switch F/X On For Levitate Jump For Sonic Or Knuckles",
-          "code": "FFB01A:00FE"
-        },
-        {
           "name": "Tails Level Layout",
           "code": "FFB038:0001"
-        },
-        {
-          "name": "Ultimate Invincibility! (On An Actual System)",
-          "code": "FFB02B:0066"
-        },
-        {
-          "name": "Walk/Run Thru Walls",
-          "code": "FFB047:00FF"
-        }
-      ]
-    },
-    {
-      "notes": "Not seen working by the verification on any finished build; applied to the builds where it does not fail.",
-      "action_replay": [
-        {
-          "name": "Have All Emeralds",
-          "code": "FFFFB1:0007"
-        },
-        {
-          "name": "P2 Tails Can't Spin",
-          "code": "FFB087:0000"
-        }
-      ]
-    },
-    {
-      "crc32": [
-        "0658f691"
-      ],
-      "action_replay": [
-        {
-          "name": "Infinite Continues",
-          "code": "FFFE18:0009"
-        },
-        {
-          "name": "Only Need 1 Blue Sphere For Chaos Emerald",
-          "code": "FFE438:0001"
-        },
-        {
-          "name": "Only Need 1 Blue Sphere For Chaos Emerald (On An Actual System)",
-          "code": "FFE439:0001"
         }
       ]
     },
     {
       "crc32": [
         "0658f691",
-        "87f40b6a"
+        "87f40b6a",
+        "c7249cdf"
+      ],
+      "notes": "The game starts from its own title screen only when nothing is locked on. The levitate code stops the other builds from starting.",
+      "game_genie": [
+        {
+          "name": "Enable Level Select",
+          "code": "RFLA-A6W4"
+        },
+        {
+          "name": "Start with 1 life instead of 3",
+          "code": "AFKT-AAG0"
+        },
+        {
+          "name": "Start with 2 lives",
+          "code": "AKKT-AAG0"
+        },
+        {
+          "name": "Start with 25 lives",
+          "code": "DFKT-AAG0"
+        },
+        {
+          "name": "Start with 4 lives",
+          "code": "AVKT-AAG0"
+        },
+        {
+          "name": "Start with 5 lives",
+          "code": "AZKT-AAG0"
+        },
+        {
+          "name": "Start with 50 lives",
+          "code": "GKKT-AAG0"
+        },
+        {
+          "name": "Start with 7 lives",
+          "code": "A7KT-AAG0"
+        },
+        {
+          "name": "Start with 9 lives",
+          "code": "BFKT-AAG0"
+        },
+        {
+          "name": "Start with 99 lives",
+          "code": "NPKT-AAG0"
+        }
       ],
       "action_replay": [
         {
-          "name": "Stage Select (Press A + Start)",
-          "code": "FFFFE0:0001"
+          "name": "Switch F/X On For Levitate Jump For Sonic Or Knuckles",
+          "code": "FFB01A:00FE"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "0658f691",
+        "87f40b6a",
+        "c7249cdf",
+        "63522553",
+        "92f0929e",
+        "0c06aa82",
+        "198de33e",
+        "e01f6ed5",
+        "b6c67eac"
+      ],
+      "notes": "Codes for the sphere stages and the pause handling, which the Blue Sphere game also uses when the first Sonic The Hedgehog is locked on.",
+      "game_genie": [
+        {
+          "name": "Blue Spheres Disappear And Count As Rings",
+          "code": "RGSA-A6WY"
+        },
+        {
+          "name": "Make Rings And All Red Spheres Turn Into Rings",
+          "code": "RCST-ACAJ"
+        },
+        {
+          "name": "Music Still Plays When You Pause The Game",
+          "code": "AALA-AAA8"
+        },
+        {
+          "name": "Only 1 blue sphere needed to get a chaos emerald",
+          "code": "RGSA-A6YY"
+        },
+        {
+          "name": "Only One Blue Sphere Needed To Win Emerald",
+          "code": "9WSA-BCET"
+        },
+        {
+          "name": "Pause the game and press A for Level Select menu. See notes.",
+          "code": "RELA-A6V8\nFALA-AACL"
+        },
+        {
+          "name": "Press Start In-game to exit gameplay.",
+          "code": "AJLA-AA38"
+        },
+        {
+          "name": "Red spheres give you rings",
+          "code": "ACMT-AA5L"
+        },
+        {
+          "name": "Red Spheres Have No Effect",
+          "code": "A4MT-AA5J"
+        },
+        {
+          "name": "Rings Leave Sparkles In The Special Stages",
+          "code": "RGSA-A6AN"
+        },
+        {
+          "name": "Rings Stay In Special Stage",
+          "code": "RCSA-ACA6"
+        },
+        {
+          "name": "Rings worth 10 in special stage",
+          "code": "BLNA-AACR"
+        },
+        {
+          "name": "Rings worth 2 in special stage",
+          "code": "ALNA-AACR"
+        },
+        {
+          "name": "Rings worth 3 in special stage",
+          "code": "ARNA-AACR"
+        },
+        {
+          "name": "Rings worth 4 in special stage",
+          "code": "AWNA-AACR"
+        },
+        {
+          "name": "Rings worth 5 in special stage",
+          "code": "A0NA-AACR"
+        }
+      ],
+      "action_replay": [
+        {
+          "name": "Only Need 1 Blue Sphere For Chaos Emerald (On An Actual System)",
+          "code": "FFE439:0001"
         }
       ]
     }

@@ -1,0 +1,151 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Sonic The Hedgehog 2
+system: mega drive
+---
+variant orig ids 00001051-00
+variant reva ids 00001051-01
+
+# Game mode: 0x0C = in a level, 0x10 = special stage. Demos are 0x08, and
+# bit 7 is set while a level loads.
+watch mode byte 0xFFF600
+def ingame mode == 0x0C
+
+# Nonzero in a two player versus level, where Tails is player 2. In a one
+# player game Tails has no rumble of his own.
+watch versus word 0xFFFFD8
+
+# Player 1's routine: 2 = in control, 4 = knocked back, 6 = dying. This is
+# Tails when he is played alone.
+watch routine byte 0xFFB024
+watch p2_routine byte 0xFFB064
+
+# Death. Covers hits without rings, crushing, pits and drowning.
+on routine changed to 6 while ingame:
+    pattern (1.0 200ms, off 60ms, 0.8 400ms) priority 2
+on p2_routine changed to 6 while ingame and versus != 0:
+    pattern (1.0 200ms, off 60ms, 0.8 400ms) priority 2 player 2
+
+# Hurt, whether it cost the rings or the shield.
+on routine changed to 4 while ingame:
+    pulse 0.85/0.6 250ms
+on p2_routine changed to 4 while ingame and versus != 0:
+    pulse 0.85/0.6 250ms player 2
+
+# Vertical velocity, 0x100 per pixel per frame, positive while falling.
+watch yvel word 0xFFB012 signed
+watch p2_yvel word 0xFFB052 signed
+
+# Status bit 1 is set while in the air.
+watch air byte 0xFFB022 mask 0x02
+watch p2_air byte 0xFFB062 mask 0x02
+
+# Nonzero while an object such as a transport tube moves the player.
+watch carried byte 0xFFB02A
+watch p2_carried byte 0xFFB06A
+
+# Hard landing, scaled by the fall speed lost on impact. A jump leaves the
+# ground at 0x680, so one that lands at the same height never fires.
+# Landings on steeper slopes can keep their vertical velocity and do not
+# fire.
+on yvel decreased by at least 0x800 and yvel == 0 and air == 0 while ingame and routine == 2 and carried == 0:
+    pulse 0.6/0.5 200ms scale 0x800..0x1000 -> 0.5..1.0 priority -1
+on p2_yvel decreased by at least 0x800 and p2_yvel == 0 and p2_air == 0 while ingame and versus != 0 and p2_routine == 2 and p2_carried == 0:
+    pulse 0.6/0.5 200ms scale 0x800..0x1000 -> 0.5..1.0 priority -1 player 2
+
+# Special stage. Object 0x09 is Sonic and 0x10 is Tails. A bomb sets the
+# hit flag, which stays set until the spin it causes ends.
+watch p1_object byte 0xFFB000
+watch p2_object byte 0xFFB040
+watch p1_bombed byte 0xFFB021
+watch p2_bombed byte 0xFFB061
+
+# Nonzero in a two player special stage.
+watch versus_stage byte 0xFFFE00
+
+on p1_bombed changed to 1 while mode == 0x10 and p1_object in (0x09, 0x10):
+    pulse 0.85/0.6 250ms
+on p2_bombed changed to 1 while mode == 0x10 and p2_object == 0x10 and versus_stage != 0:
+    pulse 0.85/0.6 250ms player 2
+
+# Zone number. 0x07 = Hill Top, 0x0E = Death Egg.
+watch zone byte 0xFFFE10
+
+# The game's own screen shake flag: the Hill Top earthquakes, the Aquatic
+# Ruin pillars rising, the Mystic Cave boss digging, and the Death Egg
+# robot landing and blowing up.
+watch shake byte 0xFFEEBD
+
+# Nonzero inside a Hill Top earthquake area. Leaving one can leave the
+# shake flag set, and the game then ignores it.
+watch quake_area byte 0xFFEEBC
+
+def shaking shake != 0 and (zone != 0x07 or quake_area != 0)
+on shaking and routine < 6 while ingame: hold 0.2/0.3
+
+# Boss hits left. Each boss is found in the object table by its sprite
+# mapping pointer. The parts a boss is built from can share its pointer,
+# but they are created after it, so the boss is the one selected.
+const ehz_map orig 0x0002FAE8 reva 0x0002FAF8
+const cpz_map orig 0x0002ED7C reva 0x0002ED8C
+const arz_map orig 0x00030DF4 reva 0x00030E04
+const cnz_map orig 0x000320DA reva 0x000320EA
+const htz_map orig 0x000302AC reva 0x000302BC
+const mcz_map orig 0x000316DC reva 0x000316EC
+const ooz_map orig 0x00033746 reva 0x00033756
+const mtz_map orig 0x00032DB6 reva 0x00032DC6
+const wfz_map orig 0x0003CCC8 reva 0x0003CCD8
+const mecha_map orig 0x00039E58 reva 0x00039E68
+const robot_map orig 0x0003E5E8 reva 0x0003E5F8
+
+watch ehz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 ehz_map field 0x21
+watch cpz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 cpz_map field 0x21
+watch arz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 arz_map field 0x32
+watch cnz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 cnz_map field 0x32
+watch htz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 htz_map field 0x32
+watch mcz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 mcz_map field 0x32
+watch ooz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 ooz_map field 0x32
+watch mtz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 mtz_map field 0x32
+watch wfz_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 wfz_map field 0x21
+watch mecha_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 mecha_map field 0x21
+watch robot_hp byte 0xFFB400 stride 0x40 count 112
+    key 4 robot_map field 0x21
+
+# Mecha Sonic's routine: 0x0C = blowing up. He is removed when it ends,
+# while his last explosions are still fading.
+watch mecha_routine byte 0xFFB400 stride 0x40 count 112
+    key 4 mecha_map field 0x24
+
+# Object 0x58 is the boss explosion. A defeated boss creates one every 8
+# frames for as long as it is blowing up, and each lasts about a second.
+watch object byte 0xFFB400 stride 0x40 count 112
+
+# In the Death Egg the explosions only count for the robot, which has no
+# hits left by then. Its hits have no value until it is loaded, well after
+# Mecha Sonic is gone.
+def explosions object == 0x58 and (zone != 0x0E or robot_hp == 0)
+
+# Objects freeze while the player is dying, so that is left out.
+def boss_exploding (explosions or mecha_routine == 0x0C) and routine < 6
+
+# Final boss hit. Strong enough to stand out over the screen shake.
+on robot_hp decreased while ingame:
+    pulse 1.0/0.9 180ms
+
+# Boss defeated. Repeats until the explosions stop.
+on boss_exploding while ingame:
+    pattern (1.0 140ms, 0.55 130ms, 0.85/0.7 130ms, 0.45/0.55 130ms,
+             0.95/0.8 140ms, 0.6 130ms, 0.75/0.65 130ms, 0.5 130ms) level clip priority 1
+
+# Boss hit.
+on ehz_hp decreased or cpz_hp decreased or arz_hp decreased or cnz_hp decreased or htz_hp decreased or mcz_hp decreased or ooz_hp decreased or mtz_hp decreased or wfz_hp decreased or mecha_hp decreased while ingame:
+    pulse 0.5/0.6 120ms

@@ -1,0 +1,89 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Sonic 3D Blast
+system: mega drive
+---
+# The game has no mode number. The vertical interrupt handler it installs
+# tells the screens apart: levels switch between these two every frame.
+watch handler long 0xFF0400
+
+# Nonzero during the attract mode demos.
+watch demo word 0xFF0410
+
+# Negative while paused, 0 or 1 while playing.
+watch paused word 0xFF0AE0 mask 0x8000
+
+def ingame handler in (0x54E2, 0x54EC) and demo == 0 and paused == 0
+
+# Hit state: 0xFFFE = knocked back, then it counts down the time Sonic
+# blinks. A hit that is about to be handled is 0xFFFF.
+watch hit word 0xFFC224
+
+# Counts down the death animation, and is 0 while Sonic is alive.
+watch death word 0xFFC228
+def dying death != 0
+
+# Death. Covers hits without rings.
+on dying while ingame:
+    pattern (1.0 200ms, off 60ms, 0.8 400ms) priority 2
+
+# Hurt, whether it cost the rings or the shield.
+on hit changed to 0xFFFE while ingame and not dying:
+    pulse 0.85/0.6 250ms
+
+# Vertical velocity in 1/0x10000 pixel per frame, positive while falling.
+# It never goes above 0x70000.
+watch yvel long 0xFFC1FC signed
+
+# 0 while in the air.
+watch grounded word 0xFFC22A
+
+# Hard landing, scaled by the fall speed lost on impact. A jump that lands
+# at the height it started from stays under 0x58000, so it never fires.
+on yvel decreased by at least 0x60000 and yvel == 0 and grounded != 0 while ingame and not dying:
+    pulse 0.6/0.5 200ms scale 0x60000..0x70000 -> 0.6..1.0 priority -1
+
+# Special stage. Set to 0xFFFF when a spiked ball is hit, which also throws
+# Sonic off the ground. The stage uses the same interrupt handler as the
+# menus.
+watch stage_hit word 0xFFA1FE
+watch stage_grounded word 0xFFA20E
+on stage_hit changed to 0xFFFF while handler == 0x5476 and stage_grounded == 0:
+    pulse 0.85/0.6 250ms
+
+# Level number. The bosses are 3 = Green Grove, 8 = Rusty Ruin,
+# 17 = Spring Stadium, 11 = Diamond Dust, 14 = Volcano Valley,
+# 18 = Gene Gadget, 21 = Panic Puppet and 22 = The Final Fight.
+watch act word 0xFF0678
+
+# Every boss keeps its state in the same place, which other levels use for
+# their own objects.
+watch boss_hp word 0xFF0BA8
+
+# The Panic Puppet boss has two targets that each take their own hits, and
+# leaves boss_hp alone.
+watch puppet_hp1 word 0xFF0B82
+watch puppet_hp2 word 0xFF0B94
+
+# Set by the last hit and counted down to 0 while the boss blows up. The
+# Panic Puppet boss then sets it again, so the act has to be running too.
+watch boss_timer word 0xFF0BAA
+
+# Nonzero once the act is over.
+watch act_over word 0xFF0A1C
+
+def boss_exploding boss_timer != 0 and act_over == 0
+
+# Boss defeated. Repeats until the explosions stop.
+on boss_exploding while ingame and act in (3, 8, 17, 11, 14, 18, 21, 22):
+    pattern (1.0 140ms, 0.55 130ms, 0.85/0.7 130ms, 0.45/0.55 130ms,
+             0.95/0.8 140ms, 0.6 130ms, 0.75/0.65 130ms, 0.5 130ms) level clip priority 1
+
+# Boss hit.
+on boss_hp decreased while ingame and act in (3, 8, 17, 11, 14, 18):
+    pulse 0.5/0.6 120ms
+on puppet_hp1 decreased or puppet_hp2 decreased while ingame and act == 21:
+    pulse 0.5/0.6 120ms
+
+# Final boss hit.
+on boss_hp decreased while ingame and act == 22:
+    pulse 1.0/0.9 180ms

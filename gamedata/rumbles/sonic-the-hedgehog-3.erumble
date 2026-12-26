@@ -1,0 +1,131 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Sonic The Hedgehog 3
+system: mega drive
+---
+# The USA, Europe and Japan versions differ only in the header's region
+# letter, so one set of addresses covers them all.
+
+# Game mode: 0x0C = in a level, 0x34 = special stage, 0x48 = leaving a
+# special stage. Demos are 0x08, and bit 7 is set while a level loads.
+watch mode byte 0xFFF600
+def ingame mode == 0x0C
+
+# Nonzero in competition mode, where the second character is player 2. In
+# a one player game Tails has no rumble of his own.
+watch versus word 0xFFFFD8
+
+# Player 1's routine: 2 = in control, 4 = knocked back, 6 = dying,
+# 0x0C = drowning. This is Tails when he is played alone.
+watch routine byte 0xFFB005
+watch p2_routine byte 0xFFB04F
+def dying routine in (6, 0x0C)
+def p2_dying p2_routine in (6, 0x0C)
+
+# Death. Covers hits without rings, crushing, pits and drowning.
+on dying while ingame:
+    pattern (1.0 200ms, off 60ms, 0.8 400ms) priority 2
+on p2_dying while ingame and versus != 0:
+    pattern (1.0 200ms, off 60ms, 0.8 400ms) priority 2 player 2
+
+# Hurt, whether it cost the rings or the shield.
+on routine changed to 4 while ingame:
+    pulse 0.85/0.6 250ms
+on p2_routine changed to 4 while ingame and versus != 0:
+    pulse 0.85/0.6 250ms player 2
+
+# Vertical velocity, 0x100 per pixel per frame, positive while falling.
+watch yvel word 0xFFB01A signed
+watch p2_yvel word 0xFFB064 signed
+
+# Status bit 1 is set while in the air.
+watch air byte 0xFFB02A mask 0x02
+watch p2_air byte 0xFFB074 mask 0x02
+
+# Nonzero while an object such as a transport tube moves the player.
+watch carried byte 0xFFB02E
+watch p2_carried byte 0xFFB078
+
+# Hard landing, scaled by the fall speed lost on impact. A jump leaves the
+# ground at 0x680, so one that lands at the same height never fires.
+# Landings on steeper slopes can keep their vertical velocity and do not
+# fire.
+on yvel decreased by at least 0x800 and yvel == 0 and air == 0 while ingame and routine == 2 and carried == 0:
+    pulse 0.6/0.5 200ms scale 0x800..0x1000 -> 0.5..1.0 priority -1
+on p2_yvel decreased by at least 0x800 and p2_yvel == 0 and p2_air == 0 while ingame and versus != 0 and p2_routine == 2 and p2_carried == 0:
+    pulse 0.6/0.5 200ms scale 0x800..0x1000 -> 0.5..1.0 priority -1 player 2
+
+# Special stage. The stage is left either by touching a red sphere or by
+# finishing it, and stage_clear is nonzero once it is finished.
+watch stage_clear byte 0xFFE44C
+on mode changed to 0x48 while stage_clear == 0:
+    pulse 0.85/0.6 250ms
+
+# Set when a bumper sphere throws the player back.
+watch bumped byte 0xFFE42B
+on bumped changed to 1 while mode == 0x34:
+    pulse 0.5/0.6 120ms
+
+# The offset the game's own screen shake adds to the picture. It changes
+# at least every second frame during a shake and is constant otherwise.
+# The flag that starts a shake is not used, since it can stay set after
+# the game stops acting on it.
+watch shake_offset word 0xFFEECE
+event shaking shake_offset changed for 100ms
+on shaking and routine < 6 while ingame: hold 0.2/0.3
+
+# Boss hits left. Each boss is found in the object table by its sprite
+# mapping pointer. The parts a boss is built from can share its pointer,
+# but they are created after it, so the boss is the one selected.
+watch aiz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x001624D0 field 0x29
+watch aiz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00161FD6 field 0x29
+watch hcz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x001629E0 field 0x29
+watch hcz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x001634D4 field 0x29
+watch mgz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00161972 field 0x29
+watch mgz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00162608 field 0x29
+# The Carnival Night Act 1 boss keeps its own count.
+watch cnz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00162ED4 field 0x45
+watch cnz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x001609AA field 0x29
+watch icz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00163344 field 0x29
+watch icz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00162CB4 field 0x29
+watch lbz1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x001602C8 field 0x29
+watch lbz2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0x0C 0x00160896 field 0x29
+
+# Robotnik's ship in Launch Base and the last two bosses share a mapping
+# pointer, so these are found by their code pointer instead. The ship
+# changes its code pointer once, on its way out.
+watch ship_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0005A2C0 field 0x29
+watch ship_leaving_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0005A49A field 0x29
+watch final1_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x0004F9AC field 0x29
+watch final2_hp byte 0xFFB128 stride 0x4A count 90
+    key 0 0x00050CAA field 0x29
+
+# Code pointer of every object. 0x0005296A is the boss explosion. A
+# defeated boss creates one every 3 frames for as long as it is blowing up.
+watch object long 0xFFB128 stride 0x4A count 90
+
+# Objects freeze while the player is dying, so that is left out.
+def boss_exploding object == 0x0005296A and routine < 6
+
+# Boss defeated. Repeats until the explosions stop.
+on boss_exploding while ingame:
+    pattern (1.0 140ms, 0.55 130ms, 0.85/0.7 130ms, 0.45/0.55 130ms,
+             0.95/0.8 140ms, 0.6 130ms, 0.75/0.65 130ms, 0.5 130ms) level clip priority 1
+
+# Boss hit.
+on aiz1_hp decreased or aiz2_hp decreased or hcz1_hp decreased or hcz2_hp decreased or mgz1_hp decreased or mgz2_hp decreased or cnz1_hp decreased or cnz2_hp decreased or icz1_hp decreased or icz2_hp decreased or lbz1_hp decreased or lbz2_hp decreased or ship_hp decreased or ship_leaving_hp decreased or final1_hp decreased or final2_hp decreased while ingame:
+    pulse 0.5/0.6 120ms
