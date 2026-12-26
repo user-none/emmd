@@ -1,0 +1,124 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Mortal Kombat 3
+system: mega drive
+---
+# The USA and Europe builds use the same RAM. Their code is 0x1C to 0x36
+# bytes apart, and the code ranges below hold for both.
+#
+# Each fighter is run by a process whose record moves from round to round.
+# 0xFFF85C points at player 1's and 0xFFF9CE at player 2's. In it, +0x1C is
+# the code address the process waits at, +0x3E what the fighter is doing and
+# +0x42 flags. The end of its stack, up to +0xDD, tells which finishing move
+# it is in.
+
+# Bit 0 is set while a person controls the fighter. It is clear for the
+# computer, so its fighters and the demos do not rumble.
+watch p1_human byte ptr 0xFFF85C offset 0x43 mask 0x01
+watch p2_human byte ptr 0xFFF9CE offset 0x43 mask 0x01
+
+# Set from the start of a round until the next one is set up. The health is
+# cleared as it ends.
+watch fighting word 0xFFFB3E
+def p1_playing fighting != 0 and p1_human == 1
+def p2_playing fighting != 0 and p2_human == 1
+
+# Health left out of 166. It drops by the damage as a hit lands.
+watch p1_health word 0xFFF864
+watch p2_health word 0xFFF9D6
+
+# What the fighter is doing. 0x400 = dazed, waiting to be finished,
+# 0x503 = hit, 0x700 = blocking, 0x701 = blocking while crouched.
+watch p1_action word ptr 0xFFF85C offset 0x3E
+watch p2_action word ptr 0xFFF9CE offset 0x3E
+def p1_blocking p1_action in (0x700, 0x701)
+def p2_blocking p2_action in (0x700, 0x701)
+
+# Hit, stronger the more damage it does. A throw gets through a block, and
+# is told from a blocked hit by its damage.
+on p1_health decreased by at least 16 while p1_playing:
+    pulse 1.0/0.85 200ms scale 6..30 -> 0.45..1.0
+on p2_health decreased by at least 16 while p2_playing:
+    pulse 1.0/0.85 200ms scale 6..30 -> 0.45..1.0 player 2
+
+# Lighter hit, short enough to feel each one of a combo.
+on p1_health decreased while p1_playing and not p1_blocking:
+    pulse 1.0/0.85 130ms scale 6..30 -> 0.45..1.0 priority -1
+on p2_health decreased while p2_playing and not p2_blocking:
+    pulse 1.0/0.85 130ms scale 6..30 -> 0.45..1.0 priority -1 player 2
+
+# Blocked hit.
+on p1_health decreased while p1_playing and p1_blocking:
+    pulse 0.25/0.35 80ms priority -1
+on p2_health decreased while p2_playing and p2_blocking:
+    pulse 0.25/0.35 80ms priority -1 player 2
+
+# Steps of the game's own screen shake left, 4 or 5 frames each. Hard hits
+# and bodies hitting the floor start one of up to 6.
+watch shake byte 0xFF9F50
+event shaking shake changed for 100ms
+on shaking while p1_playing: hold 0.2/0.3
+on shaking while p2_playing: hold 0.2/0.3 player 2
+
+# Finishing move: 0 = none, 1 = fatality, 2 = stage fatality, 3 = animality,
+# 4 = friendship, 5 = babality, 0xFFFF = done. The second keeps the number
+# after the move is done, except that a stage fatality leaves it at 0.
+watch finisher word 0xFFFB3A
+watch finisher_kind word 0xFFFBE6
+
+# A hit that takes the last of the health, or an ordinary one on a dazed
+# fighter, which has none left to lose.
+on p1_action changed to 0x503 while p1_playing and p1_health == 0 and finisher == 0:
+    pulse 0.8/0.7 200ms
+on p2_action changed to 0x503 while p2_playing and p2_health == 0 and finisher == 0:
+    pulse 0.8/0.7 200ms player 2
+
+# The finishing move a fighter is in, as a code address. A person's is
+# deeper in the stack than the computer's.
+watch p1_move long ptr 0xFFF85C offset 0xD6
+watch p1_cpu_move long ptr 0xFFF85C offset 0xDA
+watch p2_move long ptr 0xFFF9CE offset 0xD6
+watch p2_cpu_move long ptr 0xFFF9CE offset 0xDA
+
+# The loser stays dazed until the blow lands. These moves end the daze well
+# before it. In order: Smoke's bombs and Liu Kang's arcade machine, the end
+# of the latter, Shang Tsung's spikes, Sheeva's skin rip, Jax's giant boot,
+# Stryker's bomb, and Kano's animality up to its first strike. The blow
+# starts a shake of 5 or more.
+def p1_slow_a (p1_move >= 0x19226 and p1_move < 0x19632) or (p1_move >= 0x196F0 and p1_move < 0x19712) or (p1_move >= 0x198FC and p1_move < 0x19A74) or (p1_move >= 0x19C3A and p1_move < 0x19DA0)
+def p1_slow_b (p1_move >= 0x1AA2A and p1_move < 0x1ABCA) or (p1_move >= 0x1B292 and p1_move < 0x1B428) or (p1_move >= 0x3FBD8 and p1_move < 0x3FC80) or (p1_move >= 0x40F00 and p1_move < 0x40FA0) or (p1_move >= 0x407A0 and p1_move < 0x40820)
+def p1_slow_c (p1_cpu_move >= 0x19226 and p1_cpu_move < 0x19632) or (p1_cpu_move >= 0x196F0 and p1_cpu_move < 0x19712) or (p1_cpu_move >= 0x198FC and p1_cpu_move < 0x19A74) or (p1_cpu_move >= 0x19C3A and p1_cpu_move < 0x19DA0)
+def p1_slow_d (p1_cpu_move >= 0x1AA2A and p1_cpu_move < 0x1ABCA) or (p1_cpu_move >= 0x1B292 and p1_cpu_move < 0x1B428)
+def p2_slow_a (p2_move >= 0x19226 and p2_move < 0x19632) or (p2_move >= 0x196F0 and p2_move < 0x19712) or (p2_move >= 0x198FC and p2_move < 0x19A74) or (p2_move >= 0x19C3A and p2_move < 0x19DA0)
+def p2_slow_b (p2_move >= 0x1AA2A and p2_move < 0x1ABCA) or (p2_move >= 0x1B292 and p2_move < 0x1B428) or (p2_move >= 0x3FBD8 and p2_move < 0x3FC80) or (p2_move >= 0x40F00 and p2_move < 0x40FA0) or (p2_move >= 0x407A0 and p2_move < 0x40820)
+def p2_slow_c (p2_cpu_move >= 0x19226 and p2_cpu_move < 0x19632) or (p2_cpu_move >= 0x196F0 and p2_cpu_move < 0x19712) or (p2_cpu_move >= 0x198FC and p2_cpu_move < 0x19A74) or (p2_cpu_move >= 0x19C3A and p2_cpu_move < 0x19DA0)
+def p2_slow_d (p2_cpu_move >= 0x1AA2A and p2_cpu_move < 0x1ABCA) or (p2_cpu_move >= 0x1B292 and p2_cpu_move < 0x1B428)
+def p1_slow p1_slow_a or p1_slow_b or p1_slow_c or p1_slow_d
+def p2_slow p2_slow_a or p2_slow_b or p2_slow_c or p2_slow_d
+
+def deadly finisher in (1, 2, 3)
+def p1_finished deadly and p1_health == 0 and p1_action != 0x400 and (shake > 4 or not p2_slow)
+def p2_finished deadly and p2_health == 0 and p2_action != 0x400 and (shake > 4 or not p1_slow)
+
+# Finishing move on the loser.
+on p1_finished while p1_playing:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 2
+on p2_finished while p2_playing:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 2 player 2
+
+# Finishing move by the winner.
+on p2_finished while p1_playing:
+    pulse 0.7/0.6 300ms priority 1
+on p1_finished while p2_playing:
+    pulse 0.7/0.6 300ms priority 1 player 2
+
+# The loser blown apart, crushed or shattered, often some time after the
+# first blow.
+def burst finisher != 0 and finisher_kind not in (4, 5) and shake > 6
+on burst while p1_playing and p1_health == 0:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 3
+on burst while p2_playing and p2_health == 0:
+    pattern (1.0 250ms, off 60ms, 0.9 500ms) priority 3 player 2
+on burst while p1_playing and p1_health != 0:
+    pulse 0.7/0.6 300ms priority 1
+on burst while p2_playing and p2_health != 0:
+    pulse 0.7/0.6 300ms priority 1 player 2
