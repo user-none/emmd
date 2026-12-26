@@ -1,0 +1,60 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Streets of Rage
+system: mega drive
+---
+# Each player has a record, player 1's at 0xFFB800 and player 2's at
+# 0xFFB880. In both, +0x00 is nonzero while the player is in the game, +0x30
+# what they are doing and +0x32 the health left out of 80. The lowest bit of
+# +0x30 is the way they face.
+watch p1_present byte 0xFFB800
+watch p2_present byte 0xFFB880
+
+# Set while the demo plays.
+watch demo byte 0xFFFF2A
+def p1_playing p1_present != 0 and demo == 0
+def p2_playing p2_present != 0 and demo == 0
+
+watch p1_health word 0xFFB832 signed
+watch p2_health word 0xFFB8B2 signed
+
+# 0x54 = hitting the ground, 0x56 and 0x58 = dying, 0x5A = hit,
+# 0x5C = knocked into the air. Attacks, jumps and grabs are below 0x50.
+watch p1_action byte 0xFFB830 mask 0xFE
+watch p2_action byte 0xFFB8B0 mask 0xFE
+
+# Lost a life.
+def p1_dead p1_health <= 0 and p1_action in (0x56, 0x58)
+def p2_dead p2_health <= 0 and p2_action in (0x56, 0x58)
+on p1_dead while p1_playing:
+    pattern (1.0 300ms, off 60ms, 0.8 400ms) priority 2
+on p2_dead while p2_playing:
+    pattern (1.0 300ms, off 60ms, 0.8 400ms) priority 2 player 2
+
+# Hit, stronger the more damage it does.
+on p1_health decreased while p1_playing:
+    pulse 1.0/0.85 180ms scale 2..20 -> 0.5..1.0 priority 1
+on p2_health decreased while p2_playing:
+    pulse 1.0/0.85 180ms scale 2..20 -> 0.5..1.0 priority 1 player 2
+
+# Knocked down, as the player hits the ground.
+on p1_action changed to 0x54 while p1_playing:
+    pulse 0.6/0.5 120ms
+on p2_action changed to 0x54 while p2_playing:
+    pulse 0.6/0.5 120ms player 2
+
+# A blow of the player's lands. The sound asked for on that frame is the
+# impact, 0xB2.
+watch sound byte 0xFFF00A
+def p1_attacking p1_action >= 0x0C and p1_action < 0x50
+def p2_attacking p2_action >= 0x0C and p2_action < 0x50
+on sound changed to 0xB2 while p1_playing and p1_attacking:
+    pulse 0.25/0.35 60ms priority -1
+on sound changed to 0xB2 while p2_playing and p2_attacking:
+    pulse 0.25/0.35 60ms priority -1 player 2
+
+# The blasts of the police special, 0x0D = shells and 0x0E = fire. They
+# start some seconds after the view has come back from the police car.
+watch blast byte 0xFFD300
+def blasting blast in (0x0D, 0x0E)
+on blasting while p1_playing: hold 0.7/0.6
+on blasting while p2_playing: hold 0.7/0.6 player 2

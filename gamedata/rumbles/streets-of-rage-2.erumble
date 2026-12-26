@@ -1,0 +1,65 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Streets of Rage 2
+system: mega drive
+---
+# Each player has a record, player 1's at 0xFFEF00 and player 2's at
+# 0xFFF000. In both, +0x00 is what the player is doing, +0x0E the pictures
+# used for it, +0x48 flags and +0x80 the health left out of 104. The lowest
+# bit of +0x0E is the way they face.
+
+# 0 = not in the game, 4 = hit, 6 and 0x0A = knocked down, 8 = getting up,
+# 0x24 = special move, 0x28 = special move forwards.
+watch p1_action word 0xFFEF00
+watch p2_action word 0xFFF000
+
+# The part of the game being run, 0x08 = the demo.
+watch mode byte 0xFFFC03
+def p1_playing p1_action != 0 and mode != 0x08
+def p2_playing p2_action != 0 and mode != 0x08
+
+watch p1_health word 0xFFEF80 signed
+watch p2_health word 0xFFF080 signed
+
+# Lost a life.
+def p1_dead p1_health <= 0 and p1_action in (6, 8, 0x0A)
+def p2_dead p2_health <= 0 and p2_action in (6, 8, 0x0A)
+on p1_dead while p1_playing:
+    pattern (1.0 300ms, off 60ms, 0.8 400ms) priority 2
+on p2_dead while p2_playing:
+    pattern (1.0 300ms, off 60ms, 0.8 400ms) priority 2 player 2
+
+# Special moves. They cost some health, which is taken as they end.
+def p1_special p1_action in (0x24, 0x28)
+def p2_special p2_action in (0x24, 0x28)
+event p1_after_1 p1_action changed from 0x24 for 100ms
+event p1_after_2 p1_action changed from 0x28 for 100ms
+event p2_after_1 p2_action changed from 0x24 for 100ms
+event p2_after_2 p2_action changed from 0x28 for 100ms
+def p1_paying p1_special or p1_after_1 or p1_after_2
+def p2_paying p2_special or p2_after_1 or p2_after_2
+on p1_special while p1_playing:
+    pulse 0.4/0.6 250ms
+on p2_special while p2_playing:
+    pulse 0.4/0.6 250ms player 2
+
+# Hit, stronger the more damage it does.
+on p1_health decreased while p1_playing and not p1_paying:
+    pulse 1.0/0.85 180ms scale 3..24 -> 0.5..1.0 priority 1
+on p2_health decreased while p2_playing and not p2_paying:
+    pulse 1.0/0.85 180ms scale 3..24 -> 0.5..1.0 priority 1 player 2
+
+# Knocked down, as the player hits the ground.
+watch p1_picture word 0xFFEF0E mask 0xFFFE
+watch p2_picture word 0xFFF00E mask 0xFFFE
+on p1_picture changed to 0x16 while p1_playing:
+    pulse 0.6/0.5 120ms
+on p2_picture changed to 0x16 while p2_playing:
+    pulse 0.6/0.5 120ms player 2
+
+# A blow of the player's lands.
+watch p1_landed byte 0xFFEF49 mask 0x02
+watch p2_landed byte 0xFFF049 mask 0x02
+on p1_landed changed to 0x02 while p1_playing:
+    pulse 0.25/0.35 60ms priority -1
+on p2_landed changed to 0x02 while p2_playing:
+    pulse 0.25/0.35 60ms priority -1 player 2
