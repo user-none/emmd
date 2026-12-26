@@ -1,0 +1,74 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Street Fighter II': Special Champion Edition
+system: mega drive
+---
+# Each fighter has a record, player 1's at 0xFF8000 and player 2's at
+# 0xFF8280. In both, +0x42 is the health left out of 176, +0x53 is set while
+# blocking, +0x60 the kind of the last hit, +0x65 the frames both fighters
+# stand still for as a hit lands, +0x71 is set while dizzy and +0x1D0 says
+# who controls it.
+
+# Nonzero while a person controls the fighter. It is zero for the computer,
+# so its fighters and the demos do not rumble.
+watch p1_human byte 0xFF81D0
+watch p2_human byte 0xFF8450
+
+# 2 = fighting, 4 = knocked out. It is zero while the record is cleared for
+# the next round, which clears the health too.
+watch p1_state byte 0xFF8002
+watch p2_state byte 0xFF8282
+def p1_playing p1_human != 0 and p1_state != 0
+def p2_playing p2_human != 0 and p2_state != 0
+
+# Drops by the damage as a hit lands. A knockout sets it to -1.
+watch p1_health word 0xFF8042 signed
+watch p2_health word 0xFF82C2 signed
+
+watch p1_guard byte 0xFF8053
+watch p2_guard byte 0xFF82D3
+watch p1_hit_stop byte 0xFF8065
+watch p2_hit_stop byte 0xFF82E5
+
+# 0x1A = electricity.
+watch p1_hit_kind byte 0xFF8060
+watch p2_hit_kind byte 0xFF82E0
+
+# Dizzy, with stars or birds overhead, until the fighter recovers.
+watch p1_dizzy byte 0xFF8071
+watch p2_dizzy byte 0xFF82F1
+on p1_dizzy != 0 while p1_playing: hold 0/0.25
+on p2_dizzy != 0 while p2_playing: hold 0/0.25 player 2
+
+# Knocked out.
+on p1_health changed to -1 while p1_playing:
+    pulse 1.0/0.9 450ms priority 2
+on p2_health changed to -1 while p2_playing:
+    pulse 1.0/0.9 450ms priority 2 player 2
+
+# Electrocuted, by Blanka for example.
+on p1_health decreased by at least 5 while p1_playing and p1_hit_kind == 0x1A:
+    pattern (1.0 60ms, 0.4 40ms, 1.0 60ms, 0.4 40ms, 1.0 60ms, 0.4 40ms, 1.0 60ms) priority 1
+on p2_health decreased by at least 5 while p2_playing and p2_hit_kind == 0x1A:
+    pattern (1.0 60ms, 0.4 40ms, 1.0 60ms, 0.4 40ms, 1.0 60ms, 0.4 40ms, 1.0 60ms) priority 1 player 2
+
+# Hit or thrown, stronger the more damage it does.
+on p1_health decreased by at least 16 while p1_playing:
+    pulse 1.0/0.85 200ms scale 6..40 -> 0.45..1.0
+on p2_health decreased by at least 16 while p2_playing:
+    pulse 1.0/0.85 200ms scale 6..40 -> 0.45..1.0 player 2
+
+# Lighter hit, or a squeeze of a hold.
+on p1_health decreased while p1_playing and p1_guard == 0:
+    pulse 1.0/0.85 130ms scale 6..40 -> 0.45..1.0 priority -1
+on p2_health decreased while p2_playing and p2_guard == 0:
+    pulse 1.0/0.85 130ms scale 6..40 -> 0.45..1.0 priority -1 player 2
+
+# Blocked hit. Only special moves do damage through a block.
+on p1_hit_stop increased while p1_playing and p1_guard != 0:
+    pulse 0.25/0.35 80ms priority -1
+on p2_hit_stop increased while p2_playing and p2_guard != 0:
+    pulse 0.25/0.35 80ms priority -1 player 2
+on p1_health decreased while p1_playing and p1_guard != 0:
+    pulse 0.3/0.4 100ms priority -1
+on p2_health decreased while p2_playing and p2_guard != 0:
+    pulse 0.3/0.4 100ms priority -1 player 2
