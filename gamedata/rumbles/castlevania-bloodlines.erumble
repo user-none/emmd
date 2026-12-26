@@ -1,0 +1,64 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Castlevania: Bloodlines
+system: mega drive
+---
+# The part of the game being run, 9 = a stage. The demo is 3. As a stage
+# begins the health left over from a demo is cleared.
+watch mode word 0xFF9002
+event entering mode changed for 500ms
+def playing mode == 9 and not entering
+
+# Health left out of 80. It drops by the damage as a hit lands, and to 0 at
+# once in a fall.
+watch health word 0xFF9C10
+
+# Lost a life.
+on health changed to 0 while playing:
+    pattern (1.0 300ms, off 60ms, 0.8 500ms) priority 3
+
+# Hit, stronger the more damage it does.
+on health decreased while playing:
+    pulse 1.0/0.85 200ms scale 4..20 -> 0.55..1.0 priority 2
+
+# The game's own screen shake, the pixels the view is moved by. It changes
+# sign every frame and dies down.
+watch shake word 0xFF9132 signed
+watch shake_side word 0xFF9134 signed
+event shaking shake changed for 100ms
+event swaying shake_side changed for 100ms
+def quaking shaking or swaying
+on quaking while playing: hold 0.45/0.4
+
+# The first of the ten segments of the enemy's health on the status bar,
+# 0x851A = full, 0x851B = half and 0x851C = empty. It is only empty once a
+# boss has no health left, or when there is no boss.
+watch enemy_bar word 0xFFFA28
+def fighting enemy_bar in (0x851A, 0x851B)
+
+# The orb a boss leaves behind once it is gone, object type 0x3D. The type
+# is at +0x16.
+watch object_type word 0xFFCB96 stride 0x80 count 58
+def orb_out object_type == 0x3D
+
+# 1 = a boss that ends the stage is dying, 2 = its orb is taken. It is also 1
+# while the player is dying.
+watch defeat word 0xFF9012
+
+# A smaller boss is beaten. The bigger ones start the pattern below as well,
+# which has the higher priority.
+on enemy_bar changed to 0x851C while playing and health != 0:
+    pattern (0.9 200ms, 0.45 120ms, 1.0 300ms)
+
+# The boss of a stage is beaten. Repeats until the orb appears, for 8 seconds
+# at most as some leave none.
+event beaten enemy_bar changed to 0x851C for 8000ms
+def boss_dying beaten and enemy_bar == 0x851C and defeat == 1 and health != 0 and not orb_out
+on boss_dying while playing:
+    pattern (1.0 140ms, 0.55 130ms, 0.85/0.7 130ms, 0.45/0.55 130ms,
+             0.95/0.8 140ms, 0.6 130ms, 0.75/0.65 130ms, 0.5 130ms) level clip priority 1
+
+# A hit on the boss. Every weapon that lands makes a spark, an object that
+# lasts 14 frames. Its animation at +0x30 is used by nothing else.
+watch spark long 0xFFCBB0 stride 0x80 count 58
+on spark == 0x002D0027 while playing and fighting:
+    pulse 0.5/0.55 100ms
