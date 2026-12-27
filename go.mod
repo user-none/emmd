@@ -5,7 +5,6 @@ go 1.26.0
 require (
 	github.com/ebitengine/oto/v3 v3.5.1
 	github.com/hajimehoshi/ebiten/v2 v2.10.7
-	github.com/user-none/eblitui-ios v0.6.1
 	github.com/user-none/eblitui/coreif v0.12.0
 	github.com/user-none/eblitui/desktop v0.10.0
 	github.com/user-none/eblitui/romloader v0.6.0

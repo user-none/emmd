@@ -21,7 +21,6 @@ ICON_PNG := packaging/icon-512.png
 ICON_ICNS := $(BUILD_DIR)/icon.icns
 ICON_GRID := $(BUILD_DIR)/icon_grid.png
 DESKTOP_FILE := packaging/emmd.desktop
-IOS_ICON := ios/Sources/Resources/Assets.xcassets/AppIcon.appiconset/icon.png
 
 # AppImage tooling. linuxdeploy and its appimage plugin must be on PATH.
 LINUXDEPLOY ?= linuxdeploy
@@ -126,12 +125,7 @@ macos: icons zips
 	@echo "Created $(APP_BUNDLE)"
 
 # Generate icons from the master image.
-icons: $(ICON_ICNS) $(IOS_ICON)
-
-# iOS icon: the 1024x1024 master converted to PNG.
-$(IOS_ICON): $(ICON_MASTER)
-	@echo "Generating iOS icon..."
-	@sips -s format png $(ICON_MASTER) --out $(IOS_ICON)
+icons: $(ICON_ICNS)
 
 # The master fills its canvas edge to edge. macOS lays app icons on a grid
 # whose artwork occupies the centered 824 x 824 of a 1024 canvas with

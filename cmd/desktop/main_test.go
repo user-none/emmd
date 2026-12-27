@@ -1,8 +1,6 @@
 // Copyright 2026 The emmd Authors
 // SPDX-License-Identifier: GPL-3.0-or-later
 
-//go:build !ios
-
 package main
 
 import (
