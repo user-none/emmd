@@ -1,0 +1,161 @@
+# SPDX-License-Identifier: CC-BY-SA-4.0
+game: Shinobi III: Return of the Ninja Master
+system: mega drive
+---
+# Set while a game is being played, not in the demo or the menus.
+watch in_game word 0xFF0028 mask 0x0020
+def playing in_game != 0
+
+# Health left out of 16. It drops by the damage as a hit lands, and to 0 at
+# once in a fall.
+watch health byte 0xFF37E9
+
+# The player's record is at 0xFF412E. +0x2C is what the player is doing and
+# +0x2E how long for, 0x20 a frame. 0x28 = struck, with or without damage.
+watch action word 0xFF415A
+watch action_time word 0xFF415C
+
+# Lost a life.
+on health changed to 0 while playing:
+    pattern (1.0 300ms, off 60ms, 0.8 500ms) priority 4
+
+# Hit, stronger the more damage it does. Most hits do 1.
+on health decreased while playing:
+    pulse 1.0/0.85 200ms scale 1..4 -> 0.78..1.0 priority 3
+
+# Struck without damage.
+on action changed to 0x28 while playing:
+    pulse 0.55/0.5 120ms priority 2
+
+# The lightning shield takes a hit. The word is the hits it has left.
+watch shield word 0xFF415E
+on shield decreased while playing and shield != 0:
+    pulse 0.4/0.5 100ms
+
+# Ninjutsu, 0x40 = lightning, 0x41 = fire dragons, 0x42 = higher jumps and
+# 0x43 = the player blows up. The time stands still while the dragons are out.
+def lightning action == 0x40 and action_time >= 0x0D00 and action_time < 0x1100
+def dragons action == 0x41 and action_time >= 0x0D20 and action_time <= 0x0D40
+def jumps action == 0x42 and action_time >= 0x0D00 and action_time < 0x0E80
+def blast action == 0x43 and action_time >= 0x1420 and action_time < 0x1C00
+on lightning while playing: hold 0.7/0.8
+on dragons while playing: hold 0.55/0.6
+on jumps while playing: hold 0.35/0.5
+on blast while playing: hold 1.0/0.9
+
+# The game asks for sound effects through a ring of 32 bytes at 0xFFFC00.
+# One a frame is taken out, and this is the place of the next one, so the
+# effect that just started is in the byte before it.
+watch fx_read byte 0xFF0077
+watch fx_00 byte 0xFFFC00
+watch fx_01 byte 0xFFFC01
+watch fx_02 byte 0xFFFC02
+watch fx_03 byte 0xFFFC03
+watch fx_04 byte 0xFFFC04
+watch fx_05 byte 0xFFFC05
+watch fx_06 byte 0xFFFC06
+watch fx_07 byte 0xFFFC07
+watch fx_08 byte 0xFFFC08
+watch fx_09 byte 0xFFFC09
+watch fx_10 byte 0xFFFC0A
+watch fx_11 byte 0xFFFC0B
+watch fx_12 byte 0xFFFC0C
+watch fx_13 byte 0xFFFC0D
+watch fx_14 byte 0xFFFC0E
+watch fx_15 byte 0xFFFC0F
+watch fx_16 byte 0xFFFC10
+watch fx_17 byte 0xFFFC11
+watch fx_18 byte 0xFFFC12
+watch fx_19 byte 0xFFFC13
+watch fx_20 byte 0xFFFC14
+watch fx_21 byte 0xFFFC15
+watch fx_22 byte 0xFFFC16
+watch fx_23 byte 0xFFFC17
+watch fx_24 byte 0xFFFC18
+watch fx_25 byte 0xFFFC19
+watch fx_26 byte 0xFFFC1A
+watch fx_27 byte 0xFFFC1B
+watch fx_28 byte 0xFFFC1C
+watch fx_29 byte 0xFFFC1D
+watch fx_30 byte 0xFFFC1E
+watch fx_31 byte 0xFFFC1F
+
+# 0xE9 = the sword hits, 0xEC = a kick hits. Thrown blades have their own
+# effect and are left out, as the player does not touch what they hit.
+def blow_lands
+    (fx_read == 1 and fx_00 in (0xE9, 0xEC)) or (fx_read == 2 and fx_01 in (0xE9, 0xEC)) or
+    (fx_read == 3 and fx_02 in (0xE9, 0xEC)) or (fx_read == 4 and fx_03 in (0xE9, 0xEC)) or
+    (fx_read == 5 and fx_04 in (0xE9, 0xEC)) or (fx_read == 6 and fx_05 in (0xE9, 0xEC)) or
+    (fx_read == 7 and fx_06 in (0xE9, 0xEC)) or (fx_read == 8 and fx_07 in (0xE9, 0xEC)) or
+    (fx_read == 9 and fx_08 in (0xE9, 0xEC)) or (fx_read == 10 and fx_09 in (0xE9, 0xEC)) or
+    (fx_read == 11 and fx_10 in (0xE9, 0xEC)) or (fx_read == 12 and fx_11 in (0xE9, 0xEC)) or
+    (fx_read == 13 and fx_12 in (0xE9, 0xEC)) or (fx_read == 14 and fx_13 in (0xE9, 0xEC)) or
+    (fx_read == 15 and fx_14 in (0xE9, 0xEC)) or (fx_read == 16 and fx_15 in (0xE9, 0xEC)) or
+    (fx_read == 17 and fx_16 in (0xE9, 0xEC)) or (fx_read == 18 and fx_17 in (0xE9, 0xEC)) or
+    (fx_read == 19 and fx_18 in (0xE9, 0xEC)) or (fx_read == 20 and fx_19 in (0xE9, 0xEC)) or
+    (fx_read == 21 and fx_20 in (0xE9, 0xEC)) or (fx_read == 22 and fx_21 in (0xE9, 0xEC)) or
+    (fx_read == 23 and fx_22 in (0xE9, 0xEC)) or (fx_read == 24 and fx_23 in (0xE9, 0xEC)) or
+    (fx_read == 25 and fx_24 in (0xE9, 0xEC)) or (fx_read == 26 and fx_25 in (0xE9, 0xEC)) or
+    (fx_read == 27 and fx_26 in (0xE9, 0xEC)) or (fx_read == 28 and fx_27 in (0xE9, 0xEC)) or
+    (fx_read == 29 and fx_28 in (0xE9, 0xEC)) or (fx_read == 30 and fx_29 in (0xE9, 0xEC)) or
+    (fx_read == 31 and fx_30 in (0xE9, 0xEC)) or (fx_read == 0 and fx_31 in (0xE9, 0xEC))
+
+# 0xE4 = a boss or a mid-boss dies.
+def boss_falls
+    (fx_read == 1 and fx_00 == 0xE4) or (fx_read == 2 and fx_01 == 0xE4) or
+    (fx_read == 3 and fx_02 == 0xE4) or (fx_read == 4 and fx_03 == 0xE4) or
+    (fx_read == 5 and fx_04 == 0xE4) or (fx_read == 6 and fx_05 == 0xE4) or
+    (fx_read == 7 and fx_06 == 0xE4) or (fx_read == 8 and fx_07 == 0xE4) or
+    (fx_read == 9 and fx_08 == 0xE4) or (fx_read == 10 and fx_09 == 0xE4) or
+    (fx_read == 11 and fx_10 == 0xE4) or (fx_read == 12 and fx_11 == 0xE4) or
+    (fx_read == 13 and fx_12 == 0xE4) or (fx_read == 14 and fx_13 == 0xE4) or
+    (fx_read == 15 and fx_14 == 0xE4) or (fx_read == 16 and fx_15 == 0xE4) or
+    (fx_read == 17 and fx_16 == 0xE4) or (fx_read == 18 and fx_17 == 0xE4) or
+    (fx_read == 19 and fx_18 == 0xE4) or (fx_read == 20 and fx_19 == 0xE4) or
+    (fx_read == 21 and fx_20 == 0xE4) or (fx_read == 22 and fx_21 == 0xE4) or
+    (fx_read == 23 and fx_22 == 0xE4) or (fx_read == 24 and fx_23 == 0xE4) or
+    (fx_read == 25 and fx_24 == 0xE4) or (fx_read == 26 and fx_25 == 0xE4) or
+    (fx_read == 27 and fx_26 == 0xE4) or (fx_read == 28 and fx_27 == 0xE4) or
+    (fx_read == 29 and fx_28 == 0xE4) or (fx_read == 30 and fx_29 == 0xE4) or
+    (fx_read == 31 and fx_30 == 0xE4) or (fx_read == 0 and fx_31 == 0xE4)
+
+# The round, 0 = the first, and the scene of it. Scene 2 is always the boss.
+watch round byte 0xFF37A6
+watch scene byte 0xFF37A8
+def at_boss scene == 2
+
+# A blow of the player's lands, harder on a boss. The effect is part of the
+# trigger, as the one before it often starts only a frame earlier.
+on fx_read changed and blow_lands while playing and at_boss:
+    pulse 0.5/0.55 100ms priority 1
+on fx_read changed and blow_lands while playing and not at_boss:
+    pulse 0.3/0.4 70ms
+
+# A mid-boss is beaten.
+on fx_read changed and boss_falls while playing and not at_boss:
+    pattern (0.9 200ms, 0.45 120ms, 1.0 300ms) priority 2
+
+# The boss is always the object at 0xFF4182, +0x02 is its kind, +0x04 what it
+# is doing and +0x30 a timer in round 3. Each has its own way to die. The
+# round is cleared once it is over.
+watch boss_flags word 0xFF4182
+watch boss_kind word 0xFF4184
+watch boss_action word 0xFF4186
+watch boss_timer word 0xFF41B2 signed
+watch cleared word 0xFF0028 mask 0x0002
+def boss_1_dying round == 0 and boss_action in (0x20, 0x24)
+def boss_2_dying round == 1 and boss_action == 2 and boss_flags == 0xA000
+def boss_3_dying round == 2 and boss_kind == 0x78 and boss_action == 0x1C and boss_timer < 0
+def boss_4_dying round == 3 and boss_action in (0x84, 0x88)
+def boss_5_dying round == 4 and boss_kind == 0x1800
+def boss_6_dying round == 5 and boss_action in (0x2C, 0x30)
+def boss_7_dying round == 6 and boss_action in (0x24, 0x2C)
+def boss_dying boss_1_dying or boss_2_dying or boss_3_dying or boss_4_dying or
+    boss_5_dying or boss_6_dying or boss_7_dying
+
+# The boss of a round is beaten. Repeats until the round is cleared. The last
+# one sets that from the start.
+def dying_on (boss_dying and cleared == 0) or boss_7_dying
+on dying_on while playing and at_boss:
+    pattern (1.0 140ms, 0.55 130ms, 0.85/0.7 130ms, 0.45/0.55 130ms,
+             0.95/0.8 140ms, 0.6 130ms, 0.75/0.65 130ms, 0.5 130ms) level clip priority 1
