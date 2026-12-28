@@ -1094,6 +1094,11 @@ Sonic The Hedgehog 3 cartridge, whose header, at $2001B0 in the combined
 address space, gives $200001-$2003FF. The game writes $01 to $A130F1, accesses
 the SRAM with MOVEP at odd addresses from $200011, and writes $00 afterwards.
 
+Some cartridges sold with SRAM also have an empty external memory entry, for
+example Starflight, PGA Tour Golf, FIFA Soccer 97, NHL 98 and Madden NFL 98.
+Other releases of the same game can declare it: the Super Hydlide header is empty
+in the Japan release and gives $200001-$203FFF in the USA and Europe releases.
+
 ### 8.3 Typical Access Pattern
 
 For a cartridge whose ROM and SRAM share addresses:

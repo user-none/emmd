@@ -250,7 +250,8 @@ on the motherboard:
 - **Players:** 2 controller ports with independent state
 - **SRAM:** Battery-backed save RAM parsed from ROM header ($1B0-$1BB), or
   from a table of ROM CRC-32s for games whose header does not declare it
-  (Sonic & Knuckles + Sonic The Hedgehog 3)
+  (for example Starflight, Madden NFL 98, and Sonic & Knuckles + Sonic The
+  Hedgehog 3)
 - **EEPROM:** Serial EEPROM saves for cartridges identified by ROM CRC-32
 
 ### Region Support

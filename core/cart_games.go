@@ -70,6 +70,40 @@ var cartGames = map[uint32]cartInfo{
 	0x0C06AA82: {sram: &sramRange{0x200001, 0x2003FF}}, // Sonic & Knuckles + Sonic The Hedgehog 3 (Japan) (En) (Lock-on Combination)
 	0x63522553: {sram: &sramRange{0x200001, 0x2003FF}}, // Sonic & Knuckles + Sonic The Hedgehog 3 (USA) (Lock-on Combination)
 
+	// Undeclared SRAM on games whose header has no external memory entry. The
+	// ranges are from the addresses the games use, or from the header of
+	// another release or game in the series that declares it. All are 8-bit
+	// SRAM at odd addresses.
+	0xA4F2F011: {sram: &sramRange{0x200001, 0x20FFFF}}, // Al Michaels Announces HardBall III (USA, Europe)
+	0x44E3BFFF: {sram: &sramRange{0x200001, 0x203FFF}}, // Buck Rogers - Countdown to Doomsday (USA, Europe)
+	0xB9075385: {sram: &sramRange{0x200001, 0x203FFF}}, // College Football USA 96 (USA)
+	0xE70BD01D: {sram: &sramRange{0x200001, 0x203FFF}}, // College Football USA 96 (USA) (Beta) (1995-06-21)
+	0x647DF504: {sram: &sramRange{0x200001, 0x203FFF}}, // FIFA Soccer 2000 (China) (En,Fr,De,Es,It,Sv) (Pirate)
+	0x012591F9: {sram: &sramRange{0x200001, 0x203FFF}}, // FIFA Soccer 95 (Korea) (En,Fr,De,Es)
+	0xA33D5803: {sram: &sramRange{0x200001, 0x203FFF}}, // FIFA Soccer 97 (USA, Europe) (En,Fr,De,Es,It,Sv)
+	0xE051EA62: {sram: &sramRange{0x200001, 0x20FFFF}}, // Madden NFL 98 (USA)
+	0xF509145F: {sram: &sramRange{0x200001, 0x203FFF}}, // Might and Magic - Gates to Another World (USA, Europe)
+	0x0D486ED5: {sram: &sramRange{0x200001, 0x203FFF}}, // NFL Football '94 Starring Joe Montana (USA)
+	0x0489FF8E: {sram: &sramRange{0x200001, 0x203FFF}}, // PGA Tour Golf (USA, Europe)
+	0xC1F0B4E1: {sram: &sramRange{0x200001, 0x203FFF}}, // PGA Tour Golf (USA, Europe) (Rev 1)
+	0xA948AB7E: {sram: &sramRange{0x200001, 0x203FFF}}, // Pro Yakyuu Super League '91 (Japan)
+	0xD550C928: {sram: &sramRange{0x200001, 0x203FFF}}, // Starflight (USA, Europe)
+	0x1217DBEA: {sram: &sramRange{0x200001, 0x203FFF}}, // Starflight (USA, Europe) (Rev A)
+	0xD7D53DC1: {sram: &sramRange{0x200001, 0x203FFF}}, // Summer Challenge (USA, Europe) (Unl)
+	0x599BE386: {sram: &sramRange{0x200001, 0x203FFF}}, // Super Hydlide (Japan)
+	0xF9BDF8C5: {sram: &sramRange{0x200001, 0x203FFF}}, // Test Drive II - The Duel (USA, Europe) (Unl)
+	0xDBC3ED1C: {sram: &sramRange{0x200001, 0x203FFF}}, // Winter Challenge (USA, Europe) (Unl)
+	0xF57C7068: {sram: &sramRange{0x200001, 0x203FFF}}, // Winter Challenge (USA, Europe) (Rev 1)
+	0x771ADAFE: {sram: &sramRange{0x200001, 0x203FFF}}, // Winter Challenge (World) (Evercade)
+	0x85189825: {sram: &sramRange{0x200001, 0x203FFF}}, // Winter Challenger (China) (En) (Pirate)
+
+	// As above, but these write words starting at $200000, so the range
+	// includes that even address.
+	0x23473A8A: {sram: &sramRange{0x200000, 0x203FFF}}, // NBA Live 98 (USA)
+	0x779C1244: {sram: &sramRange{0x200000, 0x203FFF}}, // NBA Live Nong-gu 95 (Korea)
+	0x8135702C: {sram: &sramRange{0x200000, 0x203FFF}}, // NHL 96 (USA, Europe)
+	0x7B64CD98: {sram: &sramRange{0x200000, 0x20FFFF}}, // NHL 98 (USA)
+
 	// Serial EEPROM, from docs/eeprom_reference.md section 6.3. The header
 	// cannot identify these, and the product number and header checksum repeat
 	// across games with different configurations.

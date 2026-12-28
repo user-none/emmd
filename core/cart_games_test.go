@@ -52,8 +52,8 @@ func TestCartGames_Entries(t *testing.T) {
 			regions++
 		}
 	}
-	if eeproms != 83 || srams != 3 || mappers != 6 || layouts != 3 || regions != 1 {
-		t.Errorf("%d EEPROM, %d SRAM, %d mapper, %d layout, %d region entries; want 83, 3, 6, 3, 1",
+	if eeproms != 83 || srams != 29 || mappers != 6 || layouts != 3 || regions != 1 {
+		t.Errorf("%d EEPROM, %d SRAM, %d mapper, %d layout, %d region entries; want 83, 29, 6, 3, 1",
 			eeproms, srams, mappers, layouts, regions)
 	}
 }
@@ -79,9 +79,40 @@ func TestCartGames_EEPROM(t *testing.T) {
 }
 
 func TestCartGames_SRAM(t *testing.T) {
-	for _, crc := range []uint32{0x92F0929E, 0x0C06AA82, 0x63522553} {
-		if r := cartGames[crc].sram; r == nil || *r != (sramRange{0x200001, 0x2003FF}) {
-			t.Errorf("CRC %08X: %+v, want $200001-$2003FF", crc, r)
+	for want, crcs := range map[sramRange][]uint32{
+		{0x200001, 0x2003FF}: {
+			0x92F0929E, // Sonic & Knuckles + Sonic The Hedgehog 3 (Europe)
+			0x0C06AA82, // Sonic & Knuckles + Sonic The Hedgehog 3 (Japan)
+			0x63522553, // Sonic & Knuckles + Sonic The Hedgehog 3 (USA)
+		},
+		{0x200001, 0x203FFF}: {
+			0x44E3BFFF, // Buck Rogers - Countdown to Doomsday
+			0xB9075385, // College Football USA 96
+			0x012591F9, // FIFA Soccer 95 (Korea)
+			0xA33D5803, // FIFA Soccer 97
+			0xF509145F, // Might and Magic - Gates to Another World
+			0x0D486ED5, // NFL Football '94 Starring Joe Montana
+			0x0489FF8E, // PGA Tour Golf
+			0xD550C928, // Starflight
+			0x599BE386, // Super Hydlide (Japan)
+		},
+		{0x200001, 0x20FFFF}: {
+			0xA4F2F011, // Al Michaels Announces HardBall III
+			0xE051EA62, // Madden NFL 98
+		},
+		{0x200000, 0x203FFF}: {
+			0x23473A8A, // NBA Live 98
+			0x779C1244, // NBA Live Nong-gu 95
+			0x8135702C, // NHL 96
+		},
+		{0x200000, 0x20FFFF}: {
+			0x7B64CD98, // NHL 98
+		},
+	} {
+		for _, crc := range crcs {
+			if r := cartGames[crc].sram; r == nil || *r != want {
+				t.Errorf("CRC %08X: %+v, want $%06X-$%06X", crc, r, want.start, want.end)
+			}
 		}
 	}
 }
