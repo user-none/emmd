@@ -1167,13 +1167,18 @@ func TestVDP_VIntAcknowledgeClearsRequestNotStatus(t *testing.T) {
 	}
 }
 
-func TestVDP_VIntStatusReadClearsRequest(t *testing.T) {
+func TestVDP_VIntStatusReadKeepsRequest(t *testing.T) {
 	vdp := makeTestVDP()
 	vdp.WriteControl(0, 0x8120)
 	enterVBlankVInt(vdp)
-	vdp.ReadControl(0)
-	if ipl := vdp.IPL(); ipl != 0 {
-		t.Errorf("IPL = %d after status read, want 0", ipl)
+	if status := vdp.ReadControl(0); status&(1<<7) == 0 {
+		t.Error("status bit 7 not set at the V-int")
+	}
+	if status := vdp.ReadControl(0); status&(1<<7) != 0 {
+		t.Error("status bit 7 still set after a status read")
+	}
+	if ipl := vdp.IPL(); ipl != 6 {
+		t.Errorf("IPL = %d after status read, want 6", ipl)
 	}
 }
 

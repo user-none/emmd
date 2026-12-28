@@ -438,7 +438,7 @@ func (v *VDP) WriteControl(cycle uint64, val uint16) {
 // ReadControl returns the VDP status register at time cycle, in system
 // cycles. The VDP does not drive bits 15-10: they are 0 here, and the bus
 // fills them in for the CPU that reads.
-// Reading the status register clears writePending and vIntPending.
+// Reading the status register clears writePending, VIP and the sprite flags.
 func (v *VDP) ReadControl(cycle uint64) uint16 {
 	if cycle >= v.scanlineStartCycle+displayEndSystemCycles {
 		v.startVBlank()
@@ -497,10 +497,9 @@ func (v *VDP) ReadControl(cycle uint64) uint16 {
 		status |= 1
 	}
 
-	// Reading status clears writePending, the V-int request, VIP and the
-	// sprite flags
+	// Reading status clears writePending, VIP and the sprite flags. The V-int
+	// request toward the 68K stays.
 	v.writePending = false
-	v.vIntPending = false
 	v.vipStatus = false
 	v.spriteOverflow = false
 	v.spriteCollision = false

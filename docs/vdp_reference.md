@@ -481,15 +481,20 @@ hardware rule that out:
   V-int handler pointer is set. If the request is still there the 68K jumps
   through a zero pointer. So a request not taken during its V-blank does not
   last into the next active display.
+- Populous (Japan, Europe) copies its World to Conquer screen with DMAs in a
+  loop, with the 68K masked during each one, and its DMA routine reads the
+  status register. The loop waits for a counter that the V-int handler
+  advances. If a status read clears the request nearly every V-int is lost and
+  the game stops there. So a status read clears VIP but not the request.
 
-Behavior that fits both:
+Behavior that fits all of them:
 
 | Event | V-int request |
 |-------|---------------|
 | V-int point on the VBlank line, IE0 = 1 | Set |
 | V-int point on the VBlank line, IE0 = 0 | Not set |
 | 68K interrupt acknowledge of level 6 | Cleared |
-| Status read | Cleared |
+| Status read | Unchanged |
 | Line 0 (end of VBlank) | Cleared |
 
 The 68K sees the request while IE0 = 1, so clearing and setting IE0 inside
