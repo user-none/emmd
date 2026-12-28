@@ -596,5 +596,28 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "6078b310",
+        "8280d1b3",
+        "de50ca8e"
+      ],
+      "lists": [
+        {
+          "name": "Championship Passwords",
+          "where": "Main menu, Resume Playoffs",
+          "effect": "Starts in the late playoff rounds as the first team named",
+          "rows": [
+            {"password": "tjF1L4", "effect": "Conference title: Washington vs. Atlanta"},
+            {"password": "tjF1M0", "effect": "World championship: Washington vs. New York"},
+            {"password": "xjP5Dm", "effect": "Conference title: Miami vs. Cleveland"},
+            {"password": "xjP5Ei", "effect": "World championship: Miami vs. San Francisco"},
+            {"password": "fyC42u", "effect": "World championship: Buffalo vs. Washington"}
+          ]
+        }
+      ]
+    }
   ]
 }

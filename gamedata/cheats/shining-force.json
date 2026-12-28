@@ -1879,5 +1879,84 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "b7278199",
+        "e82acdfc",
+        "4391175e",
+        "9378fbcd",
+        "45416aa9"
+      ],
+      "codes": [
+        {
+          "name": "Name All Characters",
+          "input": "Hold A+B+C+Start on controller 2, then C on controller 1",
+          "where": "Name entry screen of a new game, with End highlighted after naming the hero",
+          "effect": "Shows the next character for naming",
+          "note": "Repeat for every character"
+        },
+        {
+          "name": "Sound Test",
+          "input": "Hold Down+Start",
+          "where": "As the opening menu closes, after the game has been finished once on this cartridge",
+          "effect": "Opens a sound test with codes 1 to 108"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "b7278199",
+        "e82acdfc",
+        "4391175e"
+      ],
+      "codes": [
+        {
+          "name": "Battle Test",
+          "input": "Hold A+B+C+Start on controller 2 at power on. From the end of the title hold only Up on controller 2 until the opening menu appears. Finish the menu and hold A on controller 1",
+          "where": "Power on or reset, then the opening menu",
+          "effect": "Opens a menu that starts any of battles 1 to 30"
+        },
+        {
+          "name": "Chapter Test",
+          "input": "Hold A+B+C+Start on controller 2 at power on. From the end of the title hold only Up on controller 2 until the opening menu appears. Finish the menu and hold B on controller 1",
+          "where": "Power on or reset, then the opening menu",
+          "effect": "Opens a menu that starts any of chapters 1 to 8"
+        },
+        {
+          "name": "View Ending",
+          "input": "Hold A+B+C+Start on controller 2 at power on. From the end of the title hold only Up on controller 2 until the opening menu appears. Finish the menu and hold C on controller 1",
+          "where": "Power on or reset, then the opening menu",
+          "effect": "Shows the ending"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "9378fbcd",
+        "45416aa9"
+      ],
+      "codes": [
+        {
+          "name": "Battle Test",
+          "input": "Hold Up+Start on controller 2 at power on and release them at the Sega logo. Hold A+C on controller 2 until the opening menu appears. Finish the menu and hold A on controller 1",
+          "where": "Power on or reset, then the opening menu",
+          "effect": "Opens a menu that starts any of battles 1 to 30"
+        },
+        {
+          "name": "Chapter Test",
+          "input": "Hold Up+Start on controller 2 at power on and release them at the Sega logo. Hold A+C on controller 2 until the opening menu appears. Finish the menu and hold B on controller 1",
+          "where": "Power on or reset, then the opening menu",
+          "effect": "Opens a menu that starts any of chapters 1 to 8"
+        },
+        {
+          "name": "View Ending",
+          "input": "Hold Up+Start on controller 2 at power on and release them at the Sega logo. Hold A+C on controller 2 until the opening menu appears. Finish the menu and hold C on controller 1",
+          "where": "Power on or reset, then the opening menu",
+          "effect": "Shows the ending"
+        }
+      ]
+    }
   ]
 }

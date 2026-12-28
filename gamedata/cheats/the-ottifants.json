@@ -46,5 +46,26 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "41ac8003"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "note": "Start enters the password and returns to the menu; then start the game",
+          "rows": [
+            {"password": "JHRE", "effect": "Level 2"},
+            {"password": "HMXT", "effect": "Level 5"},
+            {"password": "GFDE", "effect": "Level 3"},
+            {"password": "ZYAP", "effect": "Level 4"},
+            {"password": "WTYU", "effect": "Level 6"}
+          ]
+        }
+      ]
+    }
   ]
 }

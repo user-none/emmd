@@ -230,5 +230,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "713d377b",
+        "7e729693"
+      ],
+      "codes": [
+        {
+          "name": "Debug Mode",
+          "input": "Hold A+C+Start",
+          "where": "During the first press of Reset after powering on",
+          "effect": "Energy refills when it runs out, special attacks are not used up, falls are not fatal, and position values are shown"
+        }
+      ]
+    }
   ]
 }

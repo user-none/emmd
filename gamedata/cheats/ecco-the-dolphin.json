@@ -100,5 +100,220 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "45547390"
+      ],
+      "codes": [
+        {
+          "name": "Invincibility",
+          "input": "Hold A+Start",
+          "where": "When the level name appears, held until the level begins",
+          "effect": "Ecco is invincible; the level begins paused",
+          "note": "Press Start to unpause. Works after a new game or a password"
+        },
+        {
+          "name": "Music Off",
+          "input": "A",
+          "where": "While paused",
+          "effect": "Turns off the background music and keeps the sound effects",
+          "note": "Press A again to turn the music back on"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "45547390",
+        "6520304d"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Menu",
+          "input": "Right, B, C, B, C, Down, C, Up",
+          "where": "While paused with Ecco facing the screen",
+          "effect": "Opens a menu with stage select, sound test, infinite life and other options"
+        },
+        {
+          "name": "Killer Sonar",
+          "input": "B, A",
+          "where": "During play",
+          "effect": "The sonar kills the enemies it touches",
+          "note": "Press A while the charge started by B is still running"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "45547390"
+      ],
+      "lists": [
+        {
+          "name": "Cheat Passwords",
+          "where": "Password screen, reached by swimming left after the title",
+          "rows": [
+            {"password": "LIFEFISH", "effect": "Unlimited air; swim right to New Game afterward"},
+            {"password": "ALNELSIN", "effect": "The Last Fight"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, reached by swimming left after the title",
+          "rows": [
+            {"password": "AAAAAAAA", "effect": "The Undercaves"},
+            {"password": "AANNAANN", "effect": "The Vents; Open Ocean in the Japanese version"},
+            {"password": "NDRBRIKR", "effect": "The Lagoon"},
+            {"password": "HYAUGFLV", "effect": "Ridge Water"},
+            {"password": "FNCQWBMT", "effect": "Open Ocean"},
+            {"password": "DWFFZBMV", "effect": "Ice Zone"},
+            {"password": "ANANANAN", "effect": "Hard Water"},
+            {"password": "MCLFRQLW", "effect": "Cold Water"},
+            {"password": "MDEBRCBO", "effect": "Jurassic Beach"},
+            {"password": "JNXFRCBS", "effect": "Pteranodon Pond"},
+            {"password": "AAAANNNN", "effect": "Origin Beach"},
+            {"password": "NNNNAAAA", "effect": "Island Zone"},
+            {"password": "EILQOQLC", "effect": "Deep Water"},
+            {"password": "XAKUQQLS", "effect": "The Marble Sea"},
+            {"password": "FDGXQQLC", "effect": "The Library"},
+            {"password": "AANNNNAA", "effect": "Deep City"},
+            {"password": "DETSWCIY", "effect": "City of Forever"},
+            {"password": "OBEMUNLX", "effect": "Trilobite Circle"},
+            {"password": "NNAANNAA", "effect": "Dark Water"},
+            {"password": "EQAAKNLC", "effect": "Deep Water 2"},
+            {"password": "ZBPIGPLD", "effect": "City of Forever 2"},
+            {"password": "KUVEKMLK", "effect": "The Tube"},
+            {"password": "NNNNNNNN", "effect": "The Machine"},
+            {"password": "KNLMLMLC", "effect": "The Last Fight"}
+          ]
+        },
+        {
+          "name": "Unlimited Air Level Passwords",
+          "where": "Password screen, reached by swimming left after the title",
+          "effect": "Starts at the given level with unlimited air",
+          "rows": [
+            {"password": "LEVELSCT", "effect": "The Undercaves"},
+            {"password": "SHARKFIN", "effect": "The Lagoon"},
+            {"password": "KHDBVRLS", "effect": "Open Ocean"},
+            {"password": "MAQLXRLM", "effect": "Hard Water"},
+            {"password": "LNXHXRLB", "effect": "Cold Water"},
+            {"password": "OEWSURLC", "effect": "Deep Water"},
+            {"password": "FIVEPODS", "effect": "The Tube"},
+            {"password": "ECCOFMLY", "effect": "The Machine"}
+          ]
+        },
+        {
+          "name": "Level Select Passwords",
+          "where": "Password screen, reached by swimming left after the title",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "PLEASEEE", "effect": "Ice Zone"},
+            {"password": "PLEASEFF", "effect": "Island Zone"},
+            {"password": "PLEASEGG", "effect": "Pteranodon Pond"},
+            {"password": "PLEASEHH", "effect": "City of Forever"},
+            {"password": "PLEASEII", "effect": "The Undercaves"},
+            {"password": "PLEASEKK", "effect": "Deep City"},
+            {"password": "PLEASEOO", "effect": "The Last Fight"},
+            {"password": "PLEASEQQ", "effect": "Origin Beach"},
+            {"password": "PLEASEUU", "effect": "The Marble Sea"},
+            {"password": "PLEASEWW", "effect": "Open Ocean"},
+            {"password": "PLEASEZZ", "effect": "Ridge Water"}
+          ]
+        },
+        {
+          "name": "Level Passwords, Second List",
+          "where": "Password screen, reached by swimming left after the title",
+          "note": "Other passwords for the same levels",
+          "rows": [
+            {"password": "FRNAINCG", "effect": "The Undercaves"},
+            {"password": "DCHEINCN", "effect": "The Vents"},
+            {"password": "BKUQBMJR", "effect": "The Lagoon"},
+            {"password": "COSPLYMS", "effect": "Ridge Water"},
+            {"password": "DVYAMYMS", "effect": "Open Ocean"},
+            {"password": "XMQIOYMF", "effect": "Cold Water"},
+            {"password": "ENMMJKMU", "effect": "Jurassic Beach"},
+            {"password": "UXFQJKMR", "effect": "Pteranodon Pond"},
+            {"password": "GHZTJKMK", "effect": "Origin Beach"},
+            {"password": "RECMLYME", "effect": "Island Zone"},
+            {"password": "LNOTLYMA", "effect": "Deep Water"},
+            {"password": "ATMXNYMZ", "effect": "The Marble Sea"},
+            {"password": "VDGBOYMD", "effect": "The Library"},
+            {"password": "TQAFOYMM", "effect": "City of Forever"},
+            {"password": "AABBRQLU", "effect": "City of Forever"},
+            {"password": "SFMBKKMQ", "effect": "Dark Water"},
+            {"password": "JNXPUNLA", "effect": "Dark Water"},
+            {"password": "LBBAKNLV", "effect": "Deep Water 2"},
+            {"password": "JSFTVLMR", "effect": "City of Forever 2"},
+            {"password": "QZETWQNL", "effect": "The Tube"},
+            {"password": "SDDBKMLG", "effect": "The Machine"},
+            {"password": "SCBXOFNY", "effect": "The Machine"},
+            {"password": "DKPWBAIH", "effect": "The Last Fight"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen, reached by swimming left after the title",
+          "rows": [
+            {"password": "XRGHXRIX", "effect": "Ice Zone, unlimited air"},
+            {"password": "XFGQXRLX", "effect": "Ice Zone, unlimited air"},
+            {"password": "XRGQXRLJ", "effect": "Ice Zone, unlimited air"},
+            {"password": "LRGQXRLX", "effect": "Ice Zone, unlimited air"},
+            {"password": "DVJCURIC", "effect": "Island Zone, unlimited air"},
+            {"password": "DVJLURLO", "effect": "Island Zone, unlimited air"},
+            {"password": "RLSXJKMW", "effect": "Trilobite Circle"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "6520304d"
+      ],
+      "lists": [
+        {
+          "name": "Cheat Passwords",
+          "where": "Password screen, reached by swimming left after the title",
+          "rows": [
+            {"password": "LIFEFISH", "effect": "Unlimited air; swim right to New Game afterward"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen, reached by swimming left after the title",
+          "rows": [
+            {"password": "IVJBONCQ", "effect": "The Undercaves"},
+            {"password": "YTCFONCB", "effect": "The Vents"},
+            {"password": "CYXTNNCS", "effect": "The Lagoon"},
+            {"password": "SWQXNNCD", "effect": "Island Zone"},
+            {"password": "UPHQONCJ", "effect": "Ridge Water"},
+            {"password": "KOAUONCV", "effect": "Deep Water"},
+            {"password": "EROMONCY", "effect": "Open Ocean"},
+            {"password": "UHVTMNCQ", "effect": "Open Ocean (second)"},
+            {"password": "UHJBSKCP", "effect": "Jurassic Beach"},
+            {"password": "KGCFSKCB", "effect": "Pteranodon Pond"},
+            {"password": "OKXTRKCR", "effect": "Origin Beach"},
+            {"password": "EJQXRKCD", "effect": "Trilobite Circle"},
+            {"password": "CGYXUKCJ", "effect": "Dark Water"},
+            {"password": "EVCJKJCF", "effect": "The Machine, unlimited air"},
+            {"password": "IZXXJJCV", "effect": "The Tube, unlimited air"},
+            {"password": "QTYXQNCJ", "effect": "The Stomach"},
+            {"password": "GSRBRNCW", "effect": "Deep City"},
+            {"password": "KWMQQNCN", "effect": "The Marble Sea"},
+            {"password": "AVFUQNCZ", "effect": "The Library"},
+            {"password": "GKFFPNCE", "effect": "City of Forever"},
+            {"password": "WIYIPNCO", "effect": "Cold Water"},
+            {"password": "ANTXONCG", "effect": "Hard Water"},
+            {"password": "QLMBPNCS", "effect": "Ice Zone"},
+            {"password": "CCMQJJCA", "effect": "The Last Fight, unlimited air"},
+            {"password": "IRJMXOCH", "effect": "Open Ocean (second), unlimited air"},
+            {"password": "EDNQBPCC", "effect": "The Stomach, unlimited air"},
+            {"password": "YFHEKKCK", "effect": "Deep Water (second visit)"},
+            {"password": "SARMEMCN", "effect": "City of Forever, unlimited air"}
+          ]
+        }
+      ]
+    }
   ]
 }

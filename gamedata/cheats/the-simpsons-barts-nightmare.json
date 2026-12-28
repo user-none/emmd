@@ -66,5 +66,20 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "24d7507c"
+      ],
+      "codes": [
+        {
+          "name": "Test Mode",
+          "input": "Hold Up+Right+A+C",
+          "where": "First screen after power on, as soon as it appears",
+          "effect": "In the room with the two doors, B and C change the game behind the first and the second door"
+        }
+      ]
+    }
   ]
 }

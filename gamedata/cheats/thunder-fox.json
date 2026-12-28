@@ -180,5 +180,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "5463f50f",
+        "eca6cffa"
+      ],
+      "codes": [
+        {
+          "name": "Level Select and More Continues",
+          "input": "On Music Select press A 13 times, on Sound Select press A 24 times, then on Exit press A, B, C",
+          "where": "Configuration mode, from the game select screen",
+          "effect": "Opens a second configuration screen with the starting stage and 0 to 9 credits"
+        }
+      ]
+    }
   ]
 }

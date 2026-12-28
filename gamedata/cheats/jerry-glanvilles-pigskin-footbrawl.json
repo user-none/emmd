@@ -16,5 +16,32 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "e7f48d30"
+      ],
+      "codes": [
+        {
+          "name": "Sound Test",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Options screen",
+          "effect": "Opens the sound test"
+        },
+        {
+          "name": "Short Match",
+          "input": "A, A, B, Up",
+          "where": "Options screen",
+          "effect": "A lead of 2 or 3 points ends the match, instead of 32 or 48"
+        },
+        {
+          "name": "Hide Pause Picture",
+          "input": "B, C, A, Down",
+          "where": "Options screen",
+          "effect": "Leaves out the picture shown while the game is paused"
+        }
+      ]
+    }
   ]
 }

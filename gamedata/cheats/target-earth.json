@@ -353,5 +353,51 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "01278f1c",
+        "1d822c3a",
+        "81a2c800",
+        "af5018f6",
+        "cddf62d3"
+      ],
+      "codes": [
+        {
+          "name": "Invincibility",
+          "input": "Press Start on controller 2",
+          "where": "During play",
+          "effect": "Energy drops but the player does not die",
+          "note": "Ends when a new game or a continue starts"
+        },
+        {
+          "name": "Nine Continues (After Level 1)",
+          "input": "Start",
+          "where": "Options screen, after dying on a level past level 1 with exactly two continues left",
+          "effect": "Sets the continues to nine"
+        },
+        {
+          "name": "Switch Firing Mode",
+          "input": "Hold A+B, then press C",
+          "where": "While paused, on the weapon screen opened with Start",
+          "effect": "Changes how the arm is aimed"
+        },
+        {
+          "name": "Two-Player Mode",
+          "input": "Press Start on controller 2",
+          "where": "During play",
+          "effect": "Player 2 controls the next enemy robot of certain types",
+          "note": "Each press gives one robot"
+        },
+        {
+          "name": "Rotate Logo",
+          "input": "Hold A+C+Up+Right on controller 2",
+          "where": "Company logo screen, as the logo appears",
+          "effect": "Controller 2 rotates and resizes the logo",
+          "note": "Left and Right rotate it, Up and Down change its height, A and B its width"
+        }
+      ]
+    }
   ]
 }

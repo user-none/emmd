@@ -128,5 +128,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "2737f92e",
+        "66a388c3"
+      ],
+      "codes": [
+        {
+          "name": "Level Skip",
+          "input": "Hold A, then press Up, Down, Left, Right",
+          "where": "While paused",
+          "effect": "Skips to the next level"
+        }
+      ]
+    }
   ]
 }

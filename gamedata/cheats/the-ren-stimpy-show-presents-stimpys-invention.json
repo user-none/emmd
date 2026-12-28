@@ -88,5 +88,38 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "1b475ed3",
+        "c276c220",
+        "d9503ba5"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Options screen, Password line",
+          "note": "Enter both groups of seven characters, then move to START at the bottom and press A. The Start button leaves without entering the password",
+          "rows": [
+            {"password": "8900003 L9NH2WZ", "effect": "Ren: City"},
+            {"password": "8710003 L9N22W6", "effect": "Ren: Pound"},
+            {"password": "8520007 RC452WZ", "effect": "Ren: Outdoors"},
+            {"password": "8700004 D2NG4WY", "effect": "Stimpy: City"},
+            {"password": "871000B 2LN24WZ", "effect": "Stimpy: Pound"},
+            {"password": "872000G F3444WN", "effect": "Stimpy: Outdoors"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Options screen, Password line",
+          "note": "Enter both groups of seven characters, then move to START at the bottom and press A. The Start button leaves without entering the password",
+          "rows": [
+            {"password": "88Z0003 L9NH2WX", "effect": "The Zoo, as Ren"},
+            {"password": "86Z0004 D2NG4WW", "effect": "The Zoo, as Stimpy"}
+          ]
+        }
+      ]
+    }
   ]
 }

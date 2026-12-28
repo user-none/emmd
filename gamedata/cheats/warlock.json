@@ -50,5 +50,42 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "0a46539b"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password in the options, opened with A at the title screen",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "SRVDR", "effect": "Level 1"},
+            {"password": "SNGDN", "effect": "Level 2"},
+            {"password": "BGSTR", "effect": "Level 3"},
+            {"password": "PLEUP", "effect": "Level 4"},
+            {"password": "PGBRL", "effect": "Level 5"},
+            {"password": "DINSJ", "effect": "Level 7"},
+            {"password": "NRVNA", "effect": "Level 8"},
+            {"password": "BTBYS", "effect": "Level 10"},
+            {"password": "SPKNS", "effect": "Level 11"},
+            {"password": "PRDIG", "effect": "Level 12"},
+            {"password": "SCFSH", "effect": "Level 13"},
+            {"password": "BLDVN", "effect": "Level 6"},
+            {"password": "NLYNG", "effect": "Level 9"}
+          ]
+        },
+        {
+          "name": "Hidden Ball Game",
+          "where": "Password in the options, opened with A at the title screen",
+          "effect": "Starts a hidden two player game",
+          "rows": [
+            {"password": "PINGP", "effect": "Two player ball game with two wizards"}
+          ]
+        }
+      ]
+    }
   ]
 }

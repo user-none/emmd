@@ -240,5 +240,40 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "cf690a75"
+      ],
+      "lists": [
+        {
+          "name": "Super Password",
+          "where": "Enter Password in the campaign menu, opened with A at the main menu",
+          "note": "Start returns to the main menu; hold Start a little longer there to play",
+          "rows": [
+            {"password": "YCZ9NHLGBT7", "effect": "Campaign 1, Hawaii, with 10 lives and all co-pilots"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Enter Password in the campaign menu, opened with A at the main menu",
+          "effect": "Starts at the given level",
+          "note": "Start returns to the main menu; hold Start a little longer there to play",
+          "rows": [
+            {"password": "CNHLGBR4NBF", "effect": "Baja Oil Rigs"},
+            {"password": "ZLGBWD3PFZD", "effect": "Inside Oil Rig"},
+            {"password": "9G6T9BR6S3V", "effect": "Mexico"},
+            {"password": "NDR63P7VZLT", "effect": "San Francisco"},
+            {"password": "H63PMJT4SYL", "effect": "Alcatraz"},
+            {"password": "LPVCNW6SHWB", "effect": "New York"},
+            {"password": "GJ7VT4FKYNM", "effect": "Las Vegas"},
+            {"password": "BVT4SXYCZLT", "effect": "Casino"},
+            {"password": "WR63PMT4SYL", "effect": "Under Las Vegas"},
+            {"password": "9NHLQBW6SYL", "effect": "Main Rig with 5 lives and 1,000,000 points"}
+          ]
+        }
+      ]
+    }
   ]
 }

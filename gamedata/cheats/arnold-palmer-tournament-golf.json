@@ -165,5 +165,62 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "35b995ef"
+      ],
+      "codes": [
+        {
+          "name": "Fantasy Zone Mini-Game",
+          "input": "Up, Up, Down, Down, A",
+          "where": "Game over screen, after taking 100 or more strokes on one hole",
+          "effect": "Plays a small version of Fantasy Zone that restarts until the console is reset"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "088ba825",
+        "35b995ef"
+      ],
+      "lists": [
+        {
+          "name": "Secret Tournament",
+          "where": "Password screen, from TOURNAMENT PASSWORD on the title screen",
+          "effect": "Starts a new tournament with an experienced caddy",
+          "note": "The letters are lower case; choose END to confirm",
+          "rows": [
+            {"password": "ffffffffffffffffff999999999999999999", "effect": "Secret tournament"}
+          ]
+        },
+        {
+          "name": "Tournament Passwords",
+          "where": "Password screen, from TOURNAMENT PASSWORD on the title screen",
+          "effect": "Starts from a saved tournament position",
+          "note": "Capital and small letters differ; choose END to confirm",
+          "rows": [
+            {"password": "F1nLvJoNaAFA+SqzQ3AoDG6Wi3wFIKENIG9+", "effect": "Final match of the GB Match-Play, vs. Scott, $424,000"},
+            {"password": "BsDVy0YvoKAkLKdeXXiIGOGz6QgYkg0A542e", "effect": "First place, last round, $310,000"},
+            {"password": "ElA+CpJ0KAFU7BEUVAqCRGSWpk4EgoL8LrHo", "effect": "Round 6 match play, $340,000, Power 7, Skill 7, Caddy Level 4"},
+            {"password": "B1J-Pyo3IIFAvUQ4aPCCRCaoSU8EgoUIa4TO", "effect": "Round 8, leader with $348,000, Power 7, Skill 7, Caddy Level 4"},
+            {"password": "BhMu+TI-qCBR+g0LKdIKSWK5W44AEIY7XxWa", "effect": "Round 9, $358,000, Power 7, Skill 8, Caddy Level 4"},
+            {"password": "F1fp5+D3CCEE-08DKXIgTC6eGJIQNJEQRFXC", "effect": "Round 10 match play, $372,000, Power 8, Skill 9, Caddy Level 4"}
+          ]
+        },
+        {
+          "name": "Match Play",
+          "where": "Password screen, from TOURNAMENT PASSWORD on the title screen",
+          "effect": "Starts a match play game",
+          "note": "Capital and small letters differ; choose END to confirm",
+          "rows": [
+            {"password": "QhVaTz0uioABBh96iVCoVSKmBGAcgIZl3xhQ", "effect": "Match play against Marin"}
+          ]
+        }
+      ]
+    }
   ]
 }

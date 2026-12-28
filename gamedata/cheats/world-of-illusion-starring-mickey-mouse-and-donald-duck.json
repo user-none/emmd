@@ -200,5 +200,53 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "121c6a49",
+        "277bdb4c",
+        "921ebd1c",
+        "cb9ee238"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, to the right on the card board after the first story page",
+          "effect": "Starts at the given level with the given characters",
+          "note": "C changes the card, Right moves to the next one and Start confirms all four",
+          "rows": [
+            {"password": "King of Clubs, Queen of Hearts, King of Hearts, King of Diamonds", "effect": "Mickey, Level 2"},
+            {"password": "King of Hearts, King of Spades, King of Diamonds, Queen of Spades", "effect": "Mickey, Level 3"},
+            {"password": "King of Spades, King of Diamonds, King of Clubs, Queen of Spades", "effect": "Donald, Level 2"},
+            {"password": "King of Clubs, King of Hearts, Queen of Hearts, King of Spades", "effect": "Donald, Level 3"},
+            {"password": "King of Spades, King of Hearts, Queen of Spades, King of Clubs", "effect": "Mickey and Donald, Level 2"},
+            {"password": "King of Diamonds, Queen of Spades, King of Hearts, Queen of Hearts", "effect": "Mickey and Donald, Level 3"},
+            {"password": "Queen of Hearts, King of Diamonds, King of Spades, King of Clubs", "effect": "Mickey, Level 4"},
+            {"password": "King of Diamonds, King of Clubs, King of Hearts, King of Spades", "effect": "Mickey, Level 5"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen, to the right on the card board after the first story page",
+          "effect": "Starts at the given level with the given characters",
+          "note": "C changes the card, Right moves to the next one and Start confirms all four",
+          "rows": [
+            {"password": "Queen of Spades, King of Hearts, Queen of Hearts, King of Spades", "effect": "Mickey, Level 1, forest"},
+            {"password": "King of Hearts, Queen of Spades, Queen of Hearts, King of Clubs", "effect": "Donald, Level 1, forest"},
+            {"password": "Queen of Hearts, King of Diamonds, King of Hearts, King of Spades", "effect": "Donald, Level 4, fish bowl in the library"},
+            {"password": "King of Spades, King of Hearts, King of Clubs, King of Diamonds", "effect": "Donald, Level 5, garden with card soldiers"},
+            {"password": "King of Hearts, King of Diamonds, King of Spades, King of Clubs", "effect": "Mickey and Donald, Level 1, forest"},
+            {"password": "Queen of Spades, Queen of Hearts, King of Clubs, King of Spades", "effect": "Mickey and Donald, Level 4, fish bowl in the library"},
+            {"password": "King of Clubs, King of Diamonds, King of Spades, King of Hearts", "effect": "Mickey and Donald, Level 5, garden with card soldiers"},
+            {"password": "King of Diamonds, King of Clubs, Queen of Spades, King of Hearts", "effect": "Donald and Mickey (Donald first), Level 1, forest"},
+            {"password": "Queen of Spades, King of Hearts, King of Spades, King of Diamonds", "effect": "Donald and Mickey (Donald first), Level 2, cliff in the clouds"},
+            {"password": "King of Spades, Queen of Hearts, Queen of Spades, King of Diamonds", "effect": "Donald and Mickey (Donald first), Level 3, under water"},
+            {"password": "King of Clubs, Queen of Spades, King of Diamonds, Queen of Hearts", "effect": "Donald and Mickey (Donald first), Level 4, fish bowl in the library"},
+            {"password": "King of Spades, King of Clubs, King of Diamonds, Queen of Hearts", "effect": "Donald and Mickey (Donald first), Level 5, garden with card soldiers"}
+          ]
+        }
+      ]
+    }
   ]
 }

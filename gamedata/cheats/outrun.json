@@ -205,5 +205,49 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "e6821fb1",
+        "ee7d9f4a",
+        "fdd9a8d2"
+      ],
+      "codes": [
+        {
+          "name": "Hyper Difficulty",
+          "input": "C, C, C, C, C, C, C, C, C, C, Start",
+          "where": "Title screen menu, after pressing Start once",
+          "effect": "Opens the options screen with an added Hyper difficulty level that has faster acceleration"
+        },
+        {
+          "name": "Hyper Options",
+          "input": "Start, A, A, A, A, A, A, A, A, A, A, A, B, B, B, C, C, C, C, C, C, C, C, Start",
+          "where": "Title screen",
+          "effect": "Opens the options screen as Hyper Options, with stage select and mode select",
+          "note": "Mode select values add together: 1 no collisions, 2 no timer, 4 show debug codes"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "e6821fb1",
+        "ee7d9f4a",
+        "fdd9a8d2"
+      ],
+      "lists": [
+        {
+          "name": "View Ending Sequence",
+          "where": "Best OutRunners name entry, after a race with a score among the best six",
+          "effect": "Plays an ending that shows job titles and staff names on billboards",
+          "note": "Finish the name with the end mark at the far right; the ending follows after about 75 seconds, or at once with Start",
+          "rows": [
+            {"password": "ENDING", "effect": "Ending sequence"}
+          ]
+        }
+      ]
+    }
   ]
 }

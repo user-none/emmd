@@ -160,5 +160,34 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "0e33fc75"
+      ],
+      "lists": [
+        {
+          "name": "Finals Passwords",
+          "where": "Password screen, from RESUME TOURNEY in the options with GAME TYPE set to TOURNAMENT",
+          "effect": "Starts in the finals with the given teams",
+          "rows": [
+            {"password": "JGQ CGK", "effect": "Finals as the Celtics"},
+            {"password": "CZ2 QKT", "effect": "Boston Celtics vs. San Antonio Spurs"},
+            {"password": "LLQ RJK", "effect": "Los Angeles Lakers vs. Chicago Bulls"},
+            {"password": "RP2 HJT", "effect": "Phoenix Suns vs. Boston Celtics"},
+            {"password": "TY6 HJK", "effect": "Portland Trail Blazers vs. Boston Celtics"},
+            {"password": "8W2 QJS", "effect": "San Antonio Spurs vs. Philadelphia 76ers"},
+            {"password": "H12 QJT", "effect": "Philadelphia 76ers vs. San Antonio Spurs"},
+            {"password": "6RQ QJJ", "effect": "Chicago Bulls vs. Portland Trail Blazers"},
+            {"password": "G72 Q0J", "effect": "Detroit Pistons vs. Los Angeles Lakers"},
+            {"password": "LGQ HJK", "effect": "Finals with a 3-0 series lead"},
+            {"password": "PJM RJT", "effect": "Chicago Bulls vs. Los Angeles Lakers"},
+            {"password": "H76 QJK", "effect": "Detroit Pistons vs. San Antonio Spurs"},
+            {"password": "6P2 GJS", "effect": "Phoenix Suns vs. Chicago Bulls"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -1513,5 +1513,26 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "2ee18bc3",
+        "389c2968",
+        "b23cd7aa",
+        "f0bfad42",
+        "fe236442",
+        "fe45f95d"
+      ],
+      "codes": [
+        {
+          "name": "Sound Test",
+          "input": "B",
+          "where": "Start, Continue and Erase menu",
+          "effect": "Opens a sound test with 48 entries",
+          "note": "The game must be completed once first; the menu needs a saved game"
+        }
+      ]
+    }
   ]
 }

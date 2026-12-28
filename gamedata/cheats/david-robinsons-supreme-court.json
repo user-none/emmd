@@ -24,5 +24,50 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "512b7599",
+        "56164b00"
+      ],
+      "codes": [
+        {
+          "name": "Shorter Quarters",
+          "input": "Hold A+B+C, then press Right",
+          "where": "Options menu, on the Minutes per Quarter line",
+          "effect": "Adds quarter lengths of 60, 40, 30 and 20 seconds",
+          "note": "Keep A+B+C held while changing the length"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "512b7599",
+        "56164b00"
+      ],
+      "lists": [
+        {
+          "name": "Tournament Passwords",
+          "where": "Options, with Game Select on Tournament and Tournament Stage on Use Password",
+          "rows": [
+            {"password": "IIDSREQUS", "effect": "Semifinal, Chicago at New York"},
+            {"password": "IIDSREQ3R", "effect": "Championship, New York against Detroit"},
+            {"password": "PQBCTUQVV", "effect": "Semifinal, New York at Chicago"}
+          ]
+        },
+        {
+          "name": "More Tournament Passwords",
+          "where": "Options, with Game Select on Tournament and Tournament Stage on Use Password",
+          "rows": [
+            {"password": "PQBCTUQUV", "effect": "Semifinal, Los Angeles at Chicago"},
+            {"password": "IIDSREQMR", "effect": "Tournament game before the semifinal, Detroit at New York"},
+            {"password": "IIDSREQER", "effect": "Earlier tournament game, Los Angeles at New York"}
+          ]
+        }
+      ]
+    }
   ]
 }

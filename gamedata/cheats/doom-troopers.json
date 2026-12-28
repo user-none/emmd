@@ -110,5 +110,44 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "11194414"
+      ],
+      "lists": [
+        {
+          "name": "Cheat Passwords",
+          "where": "Password line on the options screen",
+          "note": "Takes effect after the hero is chosen; only the last password entered counts",
+          "rows": [
+            {"password": "ARGONATH", "effect": "Level select, shown after the hero is chosen"},
+            {"password": "SOUTHPAW", "effect": "Invincibility"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password line on the options screen",
+          "note": "Takes effect after the hero is chosen; only the last password entered counts",
+          "rows": [
+            {"password": "CYBERTOX", "effect": "First Nero stage"},
+            {"password": "DOOMLORD", "effect": "First Pluto stage"}
+          ]
+        },
+        {
+          "name": "More Passwords",
+          "where": "Password line on the options screen",
+          "note": "Takes effect after the hero is chosen; only the last password entered counts",
+          "rows": [
+            {"password": "IMPERIAL", "effect": "First Mercury stage"},
+            {"password": "PURIFIER", "effect": "100 lives, shown as 9"},
+            {"password": "BERNHEIM", "effect": "50 continues"},
+            {"password": "MYSTICUS", "effect": "Hidden stage, a wooden tower at night"},
+            {"password": "HATAMOTO", "effect": "Picture of the solar system"}
+          ]
+        }
+      ]
+    }
   ]
 }

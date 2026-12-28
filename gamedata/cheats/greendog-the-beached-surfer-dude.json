@@ -142,5 +142,39 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "c4820a03"
+      ],
+      "codes": [
+        {
+          "name": "Three Frisbees",
+          "input": "C, A, B, A, Left, Left",
+          "where": "While paused",
+          "effect": "Gives three flying discs; a sound confirms it"
+        },
+        {
+          "name": "Slow Motion",
+          "input": "Down, A, C, Up, Left, Left",
+          "where": "While paused",
+          "effect": "Runs the game in slow motion; a sound confirms it",
+          "note": "The Slow Motion Off code turns it off"
+        },
+        {
+          "name": "Slow Motion Off",
+          "input": "Left, Right, Up, Down, A, C",
+          "where": "While paused, after the Slow Motion code",
+          "effect": "Returns to normal speed"
+        },
+        {
+          "name": "Quick Reset",
+          "input": "Hold A+C, then press Start",
+          "where": "Any time",
+          "effect": "Resets the game"
+        }
+      ]
+    }
   ]
 }

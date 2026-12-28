@@ -1,0 +1,18 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "e5c9cbb0",
+        "edc0fb28"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Options",
+          "input": "A",
+          "where": "Title screen",
+          "effect": "Opens the options screen"
+        }
+      ]
+    }
+  ]
+}

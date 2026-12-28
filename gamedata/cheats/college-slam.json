@@ -290,5 +290,81 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "96a42431"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Teams",
+          "input": "Up, Down, Left, Right, Up, Down, Left, Right",
+          "where": "Title screen",
+          "effect": "Unlocks hidden teams"
+        },
+        {
+          "name": "3 Point Shots",
+          "input": "C, C, C, A, A, A",
+          "where": "Tonight's Matchup screen",
+          "effect": "Improves three point shots"
+        },
+        {
+          "name": "Goaltending Allowed",
+          "input": "Down, Down, Down, Up, Up, Up",
+          "where": "Tonight's Matchup screen",
+          "effect": "Goaltending is not penalized"
+        },
+        {
+          "name": "Maximum Power",
+          "input": "A, Down, A, Right",
+          "where": "Tonight's Matchup screen",
+          "effect": "Gives the player maximum power"
+        },
+        {
+          "name": "Quick Hands",
+          "input": "Left, A, B, B, C",
+          "where": "Tonight's Matchup screen",
+          "effect": "Gives the player quick hands"
+        },
+        {
+          "name": "Always On Fire",
+          "input": "Left, Right, Left, Right, Up, Down, Down",
+          "where": "Tonight's Matchup screen",
+          "effect": "The player is permanently on fire"
+        },
+        {
+          "name": "Slam Dunks",
+          "input": "Down, Up, Down, Up, Down, Up",
+          "where": "Tonight's Matchup screen",
+          "effect": "Removes the distance and position limits for slam dunks"
+        },
+        {
+          "name": "Display Shot Percentage",
+          "input": "A, A, A, B, B, B",
+          "where": "Tonight's Matchup screen",
+          "effect": "Shows the chance of each shot"
+        },
+        {
+          "name": "Unlimited Turbo",
+          "input": "Down, A, Down, Down, C",
+          "where": "Tonight's Matchup screen",
+          "effect": "The turbo meter does not run down"
+        },
+        {
+          "name": "Better Shots",
+          "input": "Right, Up, Down, Down, C",
+          "where": "Tonight's Matchup screen",
+          "effect": "Shots are more likely to go in"
+        },
+        {
+          "name": "Whirlwind",
+          "input": "Up, Right, Down, Left, Up, Right, Down, Left",
+          "where": "Tonight's Matchup screen",
+          "effect": "Gives the player a whirlwind effect",
+          "note": "Enter it on the controller of the player it is for. Not available in tournament mode"
+        }
+      ]
+    }
   ]
 }

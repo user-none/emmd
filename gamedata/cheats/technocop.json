@@ -95,5 +95,20 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "7459ad06"
+      ],
+      "codes": [
+        {
+          "name": "Restore Life",
+          "input": "C, C, C, C, C, C, C, C, C, C, A, A, A, A, A, B, B, A, A, A, A, A, A, A, A, A, A",
+          "where": "While paused inside a building",
+          "effect": "Restores all health; the words Techno Cop are spoken"
+        }
+      ]
+    }
   ]
 }

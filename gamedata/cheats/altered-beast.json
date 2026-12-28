@@ -1,0 +1,54 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "154d59bb",
+        "1b7c96c0",
+        "4718272a",
+        "b2233e87",
+        "e0764016"
+      ],
+      "codes": [
+        {
+          "name": "Continue",
+          "input": "Hold A, then press Start",
+          "where": "Title screen, after a game over",
+          "effect": "Continues from the round where the last game ended"
+        },
+        {
+          "name": "Options Menu",
+          "input": "Hold B, then press Start",
+          "where": "Title screen",
+          "effect": "Opens a menu for difficulty, life meter, lives and starting round"
+        },
+        {
+          "name": "Level Select",
+          "input": "Hold A, then press Start",
+          "where": "Title screen, after setting a round with the Options Menu code",
+          "effect": "Starts at the chosen round"
+        },
+        {
+          "name": "Sound Test",
+          "input": "Hold A+C+Up+Right, then press Start",
+          "where": "Title screen",
+          "effect": "Opens the sound test"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "154d59bb",
+        "1b7c96c0",
+        "b2233e87"
+      ],
+      "codes": [
+        {
+          "name": "Beast Select",
+          "input": "Hold A+B+C+Down+Left, then press Start",
+          "where": "Title screen",
+          "effect": "Opens a menu to choose the beast for each round"
+        }
+      ]
+    }
+  ]
+}

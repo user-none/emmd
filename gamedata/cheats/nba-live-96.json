@@ -24,5 +24,165 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "49de0062"
+      ],
+      "lists": [
+        {
+          "name": "Development Team Players",
+          "where": "Create Player name entry, from Roster Setup after the draft",
+          "effect": "Fills in the created player with the data of the named player",
+          "note": "Enter the last name first, then the first name",
+          "rows": [
+            {"password": "Mike Kiernan", "effect": "Mike Kiernan"},
+            {"password": "Brian Krause", "effect": "Brian Krause"},
+            {"password": "Ken Thurston", "effect": "Ken Thurston"},
+            {"password": "Gary Shaw", "effect": "Gary Shaw"},
+            {"password": "Amory Wong", "effect": "Amory Wong"},
+            {"password": "Stanley Chow", "effect": "Stanley Chow"}
+          ]
+        },
+        {
+          "name": "Hall of Fame Players",
+          "where": "Create Player name entry, from Roster Setup after the draft",
+          "effect": "Loads the statistics of the named player",
+          "note": "Enter the last name first, then the first name",
+          "rows": [
+            {"password": "Julius Erving", "effect": "Julius Erving"},
+            {"password": "Rick Barry", "effect": "Rick Barry"},
+            {"password": "Jerry West", "effect": "Jerry West"},
+            {"password": "Pete Maravich", "effect": "Pete Maravich"},
+            {"password": "Elgin Baylor", "effect": "Elgin Baylor"},
+            {"password": "Walt Frazier", "effect": "Walt Frazier"},
+            {"password": "Bill Russell", "effect": "Bill Russell"},
+            {"password": "Bob Cousy", "effect": "Bob Cousy"},
+            {"password": "Calvin Murphy", "effect": "Calvin Murphy"},
+            {"password": "Wilt Chamberlain", "effect": "Wilt Chamberlain"},
+            {"password": "Dave Cowens", "effect": "Dave Cowens"},
+            {"password": "K.Abdul-Jabbar", "effect": "K.Abdul-Jabbar"},
+            {"password": "George Mikan", "effect": "George Mikan"},
+            {"password": "Elvin Hayes", "effect": "Elvin Hayes"},
+            {"password": "Nate Thurmond", "effect": "Nate Thurmond"},
+            {"password": "Bill Walton", "effect": "Bill Walton"},
+            {"password": "Oscar Robertson", "effect": "Oscar Robertson"},
+            {"password": "George Gervin", "effect": "George Gervin"},
+            {"password": "Nate Archibald", "effect": "Nate Archibald"},
+            {"password": "John Havlicek", "effect": "John Havlicek"},
+            {"password": "David Thompson", "effect": "David Thompson"}
+          ]
+        },
+        {
+          "name": "Great Players",
+          "where": "Create Player name entry, from Roster Setup after the draft",
+          "effect": "Loads the statistics of the named player",
+          "note": "Enter the last name first, then the first name",
+          "rows": [
+            {"password": "Larry Bird", "effect": "Larry Bird"},
+            {"password": "Kevin McHale", "effect": "Kevin McHale"},
+            {"password": "Michael Jordan", "effect": "Michael Jordan"},
+            {"password": "Magic Johnson", "effect": "Magic Johnson"},
+            {"password": "Isiah Thomas", "effect": "Isiah Thomas"},
+            {"password": "Charles Barkley", "effect": "Charles Barkley"},
+            {"password": "James Worthy", "effect": "James Worthy"},
+            {"password": "Bill Laimbeer", "effect": "Bill Laimbeer"}
+          ]
+        },
+        {
+          "name": "Rookie Players",
+          "where": "Create Player name entry, from Roster Setup after the draft",
+          "effect": "Loads the statistics of the named player",
+          "note": "Enter the last name first, then the first name",
+          "rows": [
+            {"password": "Jerry Stackhouse", "effect": "Jerry Stackhouse"},
+            {"password": "Greg Ostertag", "effect": "Greg Ostertag"},
+            {"password": "Cuonzo Martin", "effect": "Cuonzo Martin"},
+            {"password": "Antonio McDyess", "effect": "Antonio McDyess"},
+            {"password": "Lou Roe", "effect": "Lou Roe"},
+            {"password": "Chris Carr", "effect": "Chris Carr"},
+            {"password": "Kevin Garnett", "effect": "Kevin Garnett"},
+            {"password": "Dragan Tarlac", "effect": "Dragan Tarlac"},
+            {"password": "Don Reid", "effect": "Don Reid"},
+            {"password": "Cherokee Parks", "effect": "Cherokee Parks"},
+            {"password": "Terrence Rencher", "effect": "Terrence Rencher"},
+            {"password": "C.Williamson", "effect": "C.Williamson"},
+            {"password": "Joe Smith", "effect": "Joe Smith"},
+            {"password": "Junior Burrough", "effect": "Junior Burrough"},
+            {"password": "R.Childress", "effect": "R.Childress"},
+            {"password": "Rasheed Wallace", "effect": "Rasheed Wallace"},
+            {"password": "Andrew DeClercq", "effect": "Andrew DeClercq"},
+            {"password": "Corey Alexander", "effect": "Corey Alexander"},
+            {"password": "Bryant Reeves", "effect": "Bryant Reeves"},
+            {"password": "Jimmy King", "effect": "Jimmy King"},
+            {"password": "Dejan Bodiroga", "effect": "Dejan Bodiroga"},
+            {"password": "Damon Stoudamire", "effect": "Damon Stoudamire"},
+            {"password": "Lawrence Moten", "effect": "Lawrence Moten"},
+            {"password": "George Banks", "effect": "George Banks"},
+            {"password": "Shawn Respert", "effect": "Shawn Respert"},
+            {"password": "Frankie King", "effect": "Frankie King"},
+            {"password": "Tyus Edney", "effect": "Tyus Edney"},
+            {"password": "Ed O'Bannon", "effect": "Ed O'Bannon"},
+            {"password": "Rashard Griffith", "effect": "Rashard Griffith"},
+            {"password": "Mark Davis", "effect": "Mark Davis"},
+            {"password": "Kurt Thomas", "effect": "Kurt Thomas"},
+            {"password": "Donny Marshall", "effect": "Donny Marshall"},
+            {"password": "Jerome Allen", "effect": "Jerome Allen"},
+            {"password": "Gary Trent", "effect": "Gary Trent"},
+            {"password": "Dwayne Whitfield", "effect": "Dwayne Whitfield"},
+            {"password": "Martin Lewis", "effect": "Martin Lewis"},
+            {"password": "Eric Williams", "effect": "Eric Williams"},
+            {"password": "Erik Meek", "effect": "Erik Meek"},
+            {"password": "Fred Hoiberg", "effect": "Fred Hoiberg"},
+            {"password": "Brent Barry", "effect": "Brent Barry"},
+            {"password": "Donnie Boyce", "effect": "Donnie Boyce"},
+            {"password": "Constantin Popa", "effect": "Constantin Popa"},
+            {"password": "Alan Henderson", "effect": "Alan Henderson"},
+            {"password": "Eric Snow", "effect": "Eric Snow"},
+            {"password": "Bob Sura", "effect": "Bob Sura"},
+            {"password": "Anthony Pelle", "effect": "Anthony Pelle"},
+            {"password": "Jason Caffey", "effect": "Jason Caffey"},
+            {"password": "Theo Ratliff", "effect": "Theo Ratliff"},
+            {"password": "Troy Brown", "effect": "Troy Brown"},
+            {"password": "Michael Finley", "effect": "Michael Finley"},
+            {"password": "George Zidek", "effect": "George Zidek"},
+            {"password": "Loren Meyer", "effect": "Loren Meyer"},
+            {"password": "Sherell Ford", "effect": "Sherell Ford"},
+            {"password": "Travis Best", "effect": "Travis Best"},
+            {"password": "David Vaughn", "effect": "David Vaughn"},
+            {"password": "Mario Bennett", "effect": "Mario Bennett"}
+          ]
+        },
+        {
+          "name": "More Hidden Players",
+          "where": "Create Player name entry, from Roster Setup after the draft",
+          "effect": "Fills in the created player with the data of the named player",
+          "note": "Enter the last name first, then the first name",
+          "rows": [
+            {"password": "Ted Murray", "effect": "Point guard, number 40"},
+            {"password": "Sean Ramjagsingh", "effect": "Small forward, number 34"},
+            {"password": "Novell Thomas", "effect": "Point guard, number 4"},
+            {"password": "Al Johanson", "effect": "Point guard, number 14"},
+            {"password": "Adrian Crook", "effect": "Power forward, number 21"},
+            {"password": "Sab Reinarz", "effect": "Power forward, number 6"},
+            {"password": "Enzo Enzo", "effect": "Power forward, number 1"},
+            {"password": "Dj Traz", "effect": "Small forward, number 7"},
+            {"password": "The Ranata", "effect": "Center, number 3"},
+            {"password": "Lord Nelson", "effect": "Small forward, number 23"},
+            {"password": "Mike Smith", "effect": "Power forward, number 18"},
+            {"password": "Willard Mozell", "effect": "Point guard, number 23"},
+            {"password": "Tarrnie Williams", "effect": "Point guard, number 69"},
+            {"password": "Ivan Allan", "effect": "Shooting guard, number 4"},
+            {"password": "Dave Warfield", "effect": "Power forward, number 11"},
+            {"password": "Craig Welburn", "effect": "Point guard, number 13"},
+            {"password": "Z. Ilgauskas", "effect": "Center, number 52"},
+            {"password": "Michael McDonald", "effect": "Center, number 21"},
+            {"password": "Z'Ha'Dum Shadow", "effect": "Power forward, number 0, every attribute 99"},
+            {"password": "Mister Morden", "effect": "Center, number 1, every attribute 99"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -192,5 +192,74 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "25dfe62a",
+        "e8e29be2",
+        "f1e22f43"
+      ],
+      "codes": [
+        {
+          "name": "Infinite Continues",
+          "input": "B, B, B, C, A, A, A, B, B, C, C, C",
+          "where": "Title screen, before pressing Start",
+          "effect": "Gives unlimited continues; Free Play appears on the screen"
+        },
+        {
+          "name": "Level Select",
+          "input": "C, A, C, B, C, A, B, A, B, C, A, C",
+          "where": "Title screen, before pressing Start",
+          "effect": "Lets any zone be chosen; Zone Select appears on the screen"
+        },
+        {
+          "name": "Play Data Screen",
+          "input": "A, B, C, A, B, C, A, B, C, A, B, C",
+          "where": "Title screen, before pressing Start",
+          "effect": "Shows a play data screen when the game is started; Play Data appears on the screen"
+        },
+        {
+          "name": "Expert Mode",
+          "input": "C, C, C, C, C, C, C, C, C, C, C, C",
+          "where": "Title screen, before pressing Start",
+          "effect": "Makes the game harder; Special Mode appears on the screen"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "25dfe62a",
+        "e8e29be2"
+      ],
+      "codes": [
+        {
+          "name": "Invincibility",
+          "input": "A, B, A, C, B, C, C, B, C, A, B, A",
+          "where": "Title screen, before pressing Start",
+          "effect": "Player cannot be hit; No-Hit appears on the screen"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "25dfe62a",
+        "e8e29be2",
+        "f1e22f43"
+      ],
+      "lists": [
+        {
+          "name": "Sound Test",
+          "where": "High score name entry after a game over",
+          "effect": "Opens a sound test",
+          "note": "Needs a score that enters the table, at first 200,000 or more. Press Reset to leave the sound test",
+          "rows": [
+            {"password": "ZTT", "effect": "Sound test"}
+          ]
+        }
+      ]
+    }
   ]
 }

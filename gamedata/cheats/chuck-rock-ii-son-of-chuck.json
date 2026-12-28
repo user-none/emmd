@@ -188,5 +188,76 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1ade9488",
+        "408b1cdb",
+        "bfd24be8"
+      ],
+      "codes": [
+        {
+          "name": "Enable Level Skip",
+          "input": "B, A, Right, A, C, Up, Down, A",
+          "where": "While paused",
+          "effect": "Ends the pause and turns on the level and zone skip codes"
+        },
+        {
+          "name": "Next Level",
+          "input": "A+Right",
+          "where": "While paused, after the Enable Level Skip code",
+          "effect": "Skips to the first zone of the next level"
+        },
+        {
+          "name": "Previous Level",
+          "input": "A+Left",
+          "where": "While paused, after the Enable Level Skip code",
+          "effect": "Goes back to the first zone of the previous level"
+        },
+        {
+          "name": "Next Zone",
+          "input": "A+Up",
+          "where": "While paused, after the Enable Level Skip code",
+          "effect": "Skips to the next zone of the level"
+        },
+        {
+          "name": "Previous Zone",
+          "input": "A+Down",
+          "where": "While paused, after the Enable Level Skip code",
+          "effect": "Goes back one zone"
+        },
+        {
+          "name": "Color Cycle 2",
+          "input": "Down, Right, A, C, Up, Left, A",
+          "where": "While paused",
+          "effect": "Changes a color effect to its second set of colors and ends the pause"
+        },
+        {
+          "name": "Color Cycle 3",
+          "input": "C, Right, Up, Down",
+          "where": "While paused",
+          "effect": "Changes a color effect to its third set of colors and ends the pause"
+        },
+        {
+          "name": "Normal Color Cycle",
+          "input": "Down, Up, Left",
+          "where": "While paused",
+          "effect": "Changes the color effect back to normal and ends the pause"
+        },
+        {
+          "name": "Quit Game",
+          "input": "A+B+C",
+          "where": "While paused",
+          "effect": "Leaves the game and returns to the title"
+        },
+        {
+          "name": "Free Movement",
+          "input": "Hold A+B+C",
+          "where": "During play, after the Enable Level Skip code",
+          "effect": "The D-pad moves the player freely while the buttons are held"
+        }
+      ]
+    }
   ]
 }

@@ -62,5 +62,27 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "13e7b519"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Up, Right, A, B, A, Down, Left, A, Down, B, Up, B, B, A",
+          "where": "Second opening screen, before pressing Start",
+          "effect": "Allows starting at any level",
+          "note": "Press Start to begin"
+        },
+        {
+          "name": "Level Skip",
+          "input": "Hold A+B+C",
+          "where": "During play, after the Level Select code",
+          "effect": "Skips to the next level"
+        }
+      ]
+    }
   ]
 }

@@ -34,5 +34,20 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "befb6fae"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "B, Up, B, B, A, Up, Right, A, B, A, Down, Left, A, Down",
+          "where": "Second title screen",
+          "effect": "Opens a level select after the control setting screen"
+        }
+      ]
+    }
   ]
 }

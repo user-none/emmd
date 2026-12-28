@@ -85,5 +85,53 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "d51ee8c2"
+      ],
+      "codes": [
+        {
+          "name": "Sound Test",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Title screen",
+          "effect": "Opens the sound test"
+        },
+        {
+          "name": "View Credits",
+          "input": "Hold Start, then press B",
+          "where": "First menu of the screen opened by the Sound Test code",
+          "effect": "Shows the ending credits"
+        },
+        {
+          "name": "Hidden Settings Menus",
+          "input": "Hold Start+A+C+Down+Right, then press B",
+          "where": "First menu of the screen opened by the Sound Test code",
+          "effect": "Shows two menus of game settings, then starts a new game with them",
+          "note": "They can add maps to the map list, let Start step through the players during a map, and load another set of map graphics"
+        },
+        {
+          "name": "Overseas Version",
+          "input": "Hold A+B+C+Up+Left, then press Start",
+          "where": "Title screen",
+          "effect": "Plays with the text of the version sold outside Japan"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "91354820",
+        "d51ee8c2"
+      ],
+      "codes": [
+        {
+          "name": "Step Through Players",
+          "input": "Hold Left, then press Start",
+          "where": "Title screen",
+          "effect": "During a map, Start steps through the four players"
+        }
+      ]
+    }
   ]
 }

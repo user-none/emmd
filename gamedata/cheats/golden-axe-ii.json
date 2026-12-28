@@ -282,5 +282,28 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "725e0a18"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Hold A+B+C, then press Start, then hold only A+B and press Start",
+          "where": "Main menu with OPTIONS highlighted; the second Start leaves the options screen",
+          "effect": "Shows a stage number after the character select; A, B or C raises it and Start begins",
+          "note": "Keep all three buttons held until the options screen is shown"
+        },
+        {
+          "name": "8 Credits",
+          "input": "Hold A+B+C, then press Start, then hold only B+C and press Start",
+          "where": "Main menu with OPTIONS highlighted; the second Start leaves the options screen",
+          "effect": "Gives eight credits instead of three",
+          "note": "Keep all three buttons held until the options screen is shown"
+        }
+      ]
+    }
   ]
 }

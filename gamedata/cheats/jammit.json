@@ -126,5 +126,79 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "d91b52b8"
+      ],
+      "lists": [
+        {
+          "name": "Chill Level Passwords",
+          "where": "Password screen, in the options",
+          "effect": "Starts as Chill at the given level",
+          "note": "Then choose ONE PLAYER in the main menu",
+          "rows": [
+            {"password": "TZMYNYN", "effect": "Level 1"},
+            {"password": "THMSLNS", "effect": "Level 2"},
+            {"password": "DNWYGLL", "effect": "Level 3"},
+            {"password": "DLMRVNN", "effect": "Level 4"},
+            {"password": "MRNLYNG", "effect": "Level 5"},
+            {"password": "MKGLSCK", "effect": "Level 6"},
+            {"password": "THMSCSY", "effect": "Level 7"},
+            {"password": "JRBRGHT", "effect": "Level 8"}
+          ]
+        },
+        {
+          "name": "Roxy Level Passwords",
+          "where": "Password screen, in the options",
+          "effect": "Starts as Roxy at the given level",
+          "note": "Then choose ONE PLAYER in the main menu",
+          "rows": [
+            {"password": "DKRBNSN", "effect": "Level 1"},
+            {"password": "STPKRNR", "effect": "Level 2"},
+            {"password": "SSNHYDN", "effect": "Level 3"},
+            {"password": "JNFRBCN", "effect": "Level 4"},
+            {"password": "LRNCHLS", "effect": "Level 5"},
+            {"password": "PLWRHDS", "effect": "Level 6"},
+            {"password": "STWSPKN", "effect": "Level 7"},
+            {"password": "BBSKNNR", "effect": "Level 8"}
+          ]
+        },
+        {
+          "name": "Slade Level Passwords",
+          "where": "Password screen, in the options",
+          "effect": "Starts as Slade at the given level",
+          "note": "Then choose ONE PLAYER in the main menu",
+          "rows": [
+            {"password": "MRKYMCY", "effect": "Level 1"},
+            {"password": "HNSFJLD", "effect": "Level 2"},
+            {"password": "DWGTSTN", "effect": "Level 3"},
+            {"password": "DMDWYDZ", "effect": "Level 4"},
+            {"password": "TRYBRNM", "effect": "Level 5"},
+            {"password": "BRNMCMN", "effect": "Level 6"},
+            {"password": "JSPHKSC", "effect": "Level 7"},
+            {"password": "PHLSRGR", "effect": "Level 8"}
+          ]
+        },
+        {
+          "name": "Fourth Character Passwords",
+          "where": "Password screen, in the options",
+          "effect": "Starts as the player with the yellow shirt, who is otherwise the last opponent",
+          "note": "Then choose ONE PLAYER in the main menu",
+          "rows": [
+            {"password": "DNNSCBB", "effect": "Level 1"},
+            {"password": "DNSPRNB", "effect": "Level 2"},
+            {"password": "DNNYJLB", "effect": "Level 3"},
+            {"password": "TMYNBBB", "effect": "Level 4"},
+            {"password": "KRYJNSB", "effect": "Level 5"},
+            {"password": "MKLGRBR", "effect": "Level 6"},
+            {"password": "MCHLSMN", "effect": "Level 7"},
+            {"password": "RSSPTTR", "effect": "Level 8"},
+            {"password": "CTTHRTB", "effect": "Play Cutthroat only"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -89,5 +89,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "390918c6",
+        "5f553e29"
+      ],
+      "codes": [
+        {
+          "name": "Options Menu",
+          "input": "Hold A, then press Start",
+          "where": "Title screen or the intro before it",
+          "effect": "Opens the options screen with game level, music and sound effect tests",
+          "note": "B or C can be held instead of A"
+        }
+      ]
+    }
   ]
 }

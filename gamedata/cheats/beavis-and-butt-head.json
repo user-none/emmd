@@ -184,5 +184,48 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "c7b6435e",
+        "f5d7b948"
+      ],
+      "codes": [
+        {
+          "name": "Title Screen Animation (B Button)",
+          "input": "B",
+          "where": "Title screen, a few seconds after it appears",
+          "effect": "Plays a voice sample and an animation"
+        },
+        {
+          "name": "Title Screen Animation (C Button)",
+          "input": "C",
+          "where": "Title screen, a few seconds after it appears",
+          "effect": "Plays a different voice sample and animation than B"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "c7b6435e",
+        "f5d7b948"
+      ],
+      "lists": [
+        {
+          "name": "Item Passwords",
+          "where": "Password screen, from Password on the options screen",
+          "effect": "Starts with useful items",
+          "note": "Capital and small letters differ. Pause briefly before entering the same character again",
+          "rows": [
+            {"password": "aPjDY 5fF+D TkrEN", "effect": "Extra items in the bedroom, but very little health and no money"},
+            {"password": "CpB-b gvxhn jAc6Z", "effect": "Extra items in the bedroom, full health and $4.10"},
+            {"password": "AC-DC METAL LICA0", "effect": "Useful items for two players and $2.40"}
+          ]
+        }
+      ]
+    }
   ]
 }

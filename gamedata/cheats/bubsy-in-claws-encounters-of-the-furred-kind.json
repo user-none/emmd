@@ -122,5 +122,38 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "3e30d365"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Options menu (A at the title screen), ENTER PASSCODE, then Right",
+          "effect": "Starts at the given level",
+          "note": "C enters the passcode and the chapter number appears; press Start to begin there",
+          "rows": [
+            {"password": "JSSCTS", "effect": "Level 1"},
+            {"password": "CKBGMM", "effect": "Level 2"},
+            {"password": "SCTWMN", "effect": "Level 3"},
+            {"password": "MKBRLN", "effect": "Level 4"},
+            {"password": "LBLNRD", "effect": "Level 5"},
+            {"password": "JMDKRK", "effect": "Level 6"},
+            {"password": "STGRTN", "effect": "Level 7"},
+            {"password": "SBBSHC", "effect": "Level 8"},
+            {"password": "DBKRRB", "effect": "Level 9"},
+            {"password": "MSFCTS", "effect": "Level 10"},
+            {"password": "KMGRBS", "effect": "Level 11"},
+            {"password": "SLJMBG", "effect": "Level 12"},
+            {"password": "TGRTVN", "effect": "Level 13"},
+            {"password": "CCLDSL", "effect": "Level 14"},
+            {"password": "BTCLMB", "effect": "Level 15"},
+            {"password": "STCJDH", "effect": "Level 16"}
+          ]
+        }
+      ]
+    }
   ]
 }

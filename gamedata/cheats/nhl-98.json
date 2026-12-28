@@ -20,5 +20,47 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "7b64cd98"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Teams",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Game menu",
+          "effect": "Replaces the two All Stars teams with the EA Sports and Angry Legion teams",
+          "note": "Keep the buttons held until the team selection appears"
+        },
+        {
+          "name": "Quick Game",
+          "input": "Hold A+C, then press Start",
+          "where": "Game menu, when choosing a regular or season game, on controller 1",
+          "effect": "Makes periods last 30 seconds",
+          "note": "Keep A+C held through the team selection and while the game loads; release them to begin play"
+        },
+        {
+          "name": "Random Teams",
+          "input": "A, B, Right, A, C, A, Down, A, B, Right, A",
+          "where": "First screen after power on",
+          "effect": "Makes the team selection draw two random teams and show RANDOM TEAM SELECT until Start is pressed"
+        },
+        {
+          "name": "Save Memory Test",
+          "input": "Hold A+C+Start",
+          "where": "While powering on",
+          "effect": "Tests the save memory, shown as changing colors; the test does not end",
+          "warning": "Can erase all saved data"
+        },
+        {
+          "name": "Save Memory Check",
+          "input": "Hold B+C+Start",
+          "where": "While powering on, after the Save Memory Test code was used",
+          "effect": "Checks the result of the Save Memory Test and shows it as a color"
+        }
+      ]
+    }
   ]
 }

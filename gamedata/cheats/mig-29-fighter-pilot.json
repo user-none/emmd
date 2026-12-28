@@ -67,5 +67,25 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "3d239046",
+        "59ccabb2",
+        "70b0a5d7"
+      ],
+      "lists": [
+        {
+          "name": "Mission Select",
+          "where": "Bottom line of the mission select screen",
+          "effect": "Allows any mission to be selected",
+          "note": "Press A to edit the line and A again to enter it",
+          "rows": [
+            {"password": "WEXBJOISGIITES", "effect": "All missions"}
+          ]
+        }
+      ]
+    }
   ]
 }

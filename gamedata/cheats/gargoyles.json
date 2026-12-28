@@ -62,5 +62,74 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "2d965364"
+      ],
+      "codes": [
+        {
+          "name": "Level Skip",
+          "input": "A, B, Right, A, C, A, Down, A, B, Right, A",
+          "where": "While paused",
+          "effect": "Skips the current level"
+        },
+        {
+          "name": "Full Health",
+          "input": "A, Down, Down, A, Left, Left, B, A, Right",
+          "where": "While paused",
+          "effect": "Restores all health"
+        },
+        {
+          "name": "In-Game Reset",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Any time, paused or not",
+          "effect": "Resets the game"
+        },
+        {
+          "name": "Programmer Message 1",
+          "input": "C, A, Left, Left, B, A, Left, Left",
+          "where": "While paused",
+          "effect": "Shows the first programmer message screen"
+        },
+        {
+          "name": "Programmer Message 2",
+          "input": "B, A, Down, Left, Up, C",
+          "where": "While paused",
+          "effect": "Shows the second programmer message screen"
+        },
+        {
+          "name": "Programmer Message 3",
+          "input": "A, B, C, A, B, C, A, B, C",
+          "where": "While paused",
+          "effect": "Shows the third programmer message screen"
+        },
+        {
+          "name": "Fireballs",
+          "input": "Right, Up, B, A, Down, Up, B, Down, Up, B",
+          "where": "While paused",
+          "effect": "A throws fireballs after resuming"
+        },
+        {
+          "name": "Long Invincibility",
+          "input": "C, A, Left, Left, Up, Down, Left, Up, Down, Left, Left",
+          "where": "While paused",
+          "effect": "Makes the player invincible for far longer than the item does"
+        },
+        {
+          "name": "Debug Movement",
+          "input": "C, A, Left, Left, A, C, A, B",
+          "where": "While paused",
+          "effect": "Turns on a debug movement mode"
+        },
+        {
+          "name": "Play a Sound",
+          "input": "Down, Up, Left, Left, A, B, B, A, B, A, Left, Left, A, Down",
+          "where": "While paused",
+          "effect": "Plays a sound"
+        }
+      ]
+    }
   ]
 }

@@ -133,5 +133,43 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "af8f3371",
+        "f035c737"
+      ],
+      "codes": [
+        {
+          "name": "Turbo Mode",
+          "input": "Hold A, then press Start",
+          "where": "From power on until the first screen ends",
+          "effect": "Speeds up the game; different title screen colors confirm the code",
+          "note": "Keep A held until the first screen is gone. B or C works instead of Start"
+        },
+        {
+          "name": "Random Character",
+          "input": "X",
+          "where": "Character selection screen",
+          "effect": "Picks a random character",
+          "note": "Needs a six button controller"
+        },
+        {
+          "name": "In-Game Reset",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Any time after the first screen",
+          "effect": "Resets the game",
+          "note": "Controller 1 only"
+        },
+        {
+          "name": "Hidden Monkey",
+          "input": "Leave the match paused for five minutes at 60 Hz, or six minutes at 50 Hz",
+          "where": "CPU against CPU match, with both fighters on the ground and no split screen",
+          "effect": "A monkey walks across the screen and back",
+          "note": "Other matches work too when the pause menu is switched off in the options"
+        }
+      ]
+    }
   ]
 }

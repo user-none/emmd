@@ -111,5 +111,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "4291c8ab"
+      ],
+      "codes": [
+        {
+          "name": "Round Select",
+          "input": "Up+A+C+Start",
+          "where": "Screen with MAKE YOUR MOVE that follows the title screen",
+          "effect": "Opens a round select, up to round 36",
+          "note": "Release the buttons when the ROUND screen appears, then choose with Up and Down and press Start"
+        }
+      ]
+    }
   ]
 }

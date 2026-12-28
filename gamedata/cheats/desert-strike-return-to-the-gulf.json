@@ -326,5 +326,71 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1e740145",
+        "67a9860b"
+      ],
+      "codes": [
+        {
+          "name": "Skip to Introduction",
+          "input": "C",
+          "where": "Title screen",
+          "effect": "Skips to the introduction scenes that normally follow the title"
+        },
+        {
+          "name": "Title Screen Missile",
+          "input": "A",
+          "where": "Title screen, once the game name is complete",
+          "effect": "The helicopter fires a missile at the title"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "1e740145",
+        "67a9860b"
+      ],
+      "lists": [
+        {
+          "name": "Extra Lives Passwords",
+          "where": "Password screen",
+          "note": "A level password can be entered afterward",
+          "rows": [
+            {"password": "TQQQLOM", "effect": "Five lives"},
+            {"password": "BQQQAEZ", "effect": "Ten lives"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "note": "Hold Start a little longer to begin the campaign",
+          "rows": [
+            {"password": "LQAHQRL", "effect": "Campaign 2, Scud Buster, with 640,000 points"},
+            {"password": "TQOHLOX", "effect": "Campaign 2, Scud Buster, with 845,000 points"},
+            {"password": "ILLBWBY", "effect": "Campaign 3, Embassy City, with 1,179,000 points"},
+            {"password": "KLJHTOI", "effect": "Campaign 3, Embassy City, with 1,306,000 points"},
+            {"password": "BTOBKLW", "effect": "Campaign 4, Nuclear Storm, with 2,034,000 points"},
+            {"password": "BEFIKLN", "effect": "Campaign 4, Nuclear Storm, with 1,974,000 points"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given campaign with no points",
+          "note": "Hold Start a little longer to begin the campaign",
+          "rows": [
+            {"password": "LQQQQRM", "effect": "Campaign 2, Scud Buster"},
+            {"password": "AHHHHZZ", "effect": "Campaign 3, Embassy City"},
+            {"password": "JOOOOMB", "effect": "Campaign 4, Nuclear Storm"},
+            {"password": "OKKKKQI", "effect": "Win screen; Start then shows the ending"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -40,5 +40,32 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "1d8ee010"
+      ],
+      "lists": [
+        {
+          "name": "Hidden Mini-Game",
+          "where": "PLAYER 1 name on the menu after the title",
+          "effect": "Starts a hidden shooter titled POD",
+          "note": "The underscore stands for a space. Press A to edit the name and B to leave it, then choose START",
+          "rows": [
+            {"password": "POD_PLEASE", "effect": "Mini-game"}
+          ]
+        },
+        {
+          "name": "Credits and Clean Pause",
+          "where": "PLAYER 1 name on the menu after the title",
+          "note": "The underscore stands for a space. Press A to edit the name and B to leave it, then choose START",
+          "rows": [
+            {"password": "ROLL_CREDS", "effect": "Shows the credits before the game"},
+            {"password": "PHOTO_OP", "effect": "Pausing a race does not show PAUSED"}
+          ]
+        }
+      ]
+    }
   ]
 }

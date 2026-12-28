@@ -228,5 +228,70 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "c9198e19",
+        "f917e34f"
+      ],
+      "codes": [
+        {
+          "name": "Atari 2600 Version",
+          "input": "Down, A 26 times, Down",
+          "where": "Title screen",
+          "effect": "Plays the original Atari 2600 game"
+        },
+        {
+          "name": "All Weapons",
+          "input": "A, B, Up, C, A, C, A",
+          "where": "Title screen",
+          "effect": "Starts with 99 of each of the three weapons"
+        },
+        {
+          "name": "9 Lives",
+          "input": "Right, A, Down, B, Right, A, B, Up, Down",
+          "where": "Title screen",
+          "effect": "Starts with nine lives"
+        },
+        {
+          "name": "9 Continues",
+          "input": "C, C, C, C, Left, A, Down, Up, Down",
+          "where": "Title screen",
+          "effect": "Gives nine continues instead of two"
+        },
+        {
+          "name": "Level Select",
+          "input": "B, Right, A, Down, Right, Up, B, Left, A, Up, Right, A",
+          "where": "Title screen",
+          "effect": "Allows starting at any of eleven levels",
+          "note": "Then pick the level with Up and Down and press Start"
+        },
+        {
+          "name": "Speed Mode",
+          "input": "B, A, Right, C, Right, Up, Down",
+          "where": "Title screen",
+          "effect": "Raises the highest running speed"
+        },
+        {
+          "name": "Lever Sequence Practice",
+          "input": "B, A, Down, C, Right, A, B",
+          "where": "Title screen",
+          "effect": "Starts the lever sequence screen for practice"
+        },
+        {
+          "name": "View Credits",
+          "input": "C, Right, Down, C, Right, Down, C, Right, Down",
+          "where": "Title screen",
+          "effect": "Shows the credits, then returns to the title"
+        },
+        {
+          "name": "Start in Lakamul Rainforest",
+          "input": "Right, A, Down, C, Right, A, B, Left, A, Right, Down",
+          "where": "Title screen",
+          "effect": "Starts the game in Lakamul Rainforest"
+        }
+      ]
+    }
   ]
 }

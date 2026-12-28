@@ -144,5 +144,23 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "963f4969"
+      ],
+      "lists": [
+        {
+          "name": "Passwords",
+          "where": "Rune grid: during play press B for the action menu, move to R in the lower right and press C",
+          "note": "Enter the runes row by row, six in each row; A starts the game",
+          "rows": [
+            {"password": "7R2KVL 6RSZXS K6NHGS DCB720 663R12 H0785P", "effect": "Green path over a starry sky, with 179 gold and a full inventory"},
+            {"password": "BJ22JZ EHZXWR KXF8HE 896A77 T7FG43 J7KRE7", "effect": "Start at Tambry's Tavern with a sword and many items"}
+          ]
+        }
+      ]
+    }
   ]
 }

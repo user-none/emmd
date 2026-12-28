@@ -51,5 +51,83 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0ca5bb64",
+        "29d0d066",
+        "4646c694"
+      ],
+      "codes": [
+        {
+          "name": "Player 2 Controls the Opponent",
+          "input": "On controller 2, hold A+B+C as the title screen ends and release them, then press A, A, B, B, A, B, C",
+          "where": "Title screen",
+          "effect": "The opponent is controlled by controller 2 instead of the computer"
+        },
+        {
+          "name": "Second Sound Test",
+          "input": "Hold A+C, then press Start",
+          "where": "Title screen",
+          "effect": "Opens a second sound test with entries 1 to 28",
+          "note": "Up and Down change the entry, A plays it, B leaves"
+        },
+        {
+          "name": "Sound Test",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Title screen",
+          "effect": "Opens a sound test with 18 entries",
+          "note": "Up and Down change the entry, A plays it, B leaves"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "0ca5bb64",
+        "29d0d066",
+        "4646c694"
+      ],
+      "lists": [
+        {
+          "name": "Match Passwords (Act 1)",
+          "where": "Password screen, under Tournament",
+          "effect": "Starts at the given beginner rank match",
+          "note": "In the Japanese version, C changes the keyboard to Latin letters",
+          "rows": [
+            {"password": "MONSTERRQYQYQMQQQFAQQK", "effect": "Match 2, vs. Voulsine"},
+            {"password": "MONSTERRQYQYQMQQQVAQSA", "effect": "Match 3, vs. Airhohle"},
+            {"password": "MONSTERRAAQYQMWQIGAQCU", "effect": "Match 5, vs. Dycoon"},
+            {"password": "MONSTERRAAAWQMWQPBAQEF", "effect": "Match 6, vs. Driton"}
+          ]
+        },
+        {
+          "name": "Match Passwords (Act 2)",
+          "where": "Password screen, under Tournament",
+          "effect": "Starts at the given world rank match",
+          "rows": [
+            {"password": "MONSTERRAAAWQMWQPYAQKA", "effect": "Match 1, vs. Federico"},
+            {"password": "MONSTERRAAAWADRDIHZQEF", "effect": "Match 2, vs. Ulvolos"},
+            {"password": "MONSTERRAAAWADRDINZQTN", "effect": "Match 3, vs. Allowena"},
+            {"password": "MONSTERRZXAWADRDIUZQRM", "effect": "Match 4, vs. Octii"},
+            {"password": "MONSTERRZXAJADRDIJXQHI", "effect": "Match 5, vs. Ploguraz"},
+            {"password": "MONSTERRZXZXADRFDMXQBK", "effect": "Match 6, vs. HAX-004"},
+            {"password": "MONSTERRZXZXADRFDIXQKX", "effect": "Match 7, vs. Micaha"},
+            {"password": "MONSTERRZXZXAJRTWKXQVX", "effect": "Match 8, vs. Ominos"},
+            {"password": "MONSTERRZXZXAJRTWOXQIH", "effect": "Match 9, vs. Blenadan"},
+            {"password": "BONILLARWIWIWIFYNOXQCD", "effect": "Match 9, with PP, LP and SP at 990"}
+          ]
+        },
+        {
+          "name": "Ventor Password",
+          "where": "Password screen, under Tournament",
+          "rows": [
+            {"password": "MONSTERRAAQYQMWQITAQSG", "effect": "Act 1 match 4, vs. Ventor"}
+          ]
+        }
+      ]
+    }
   ]
 }

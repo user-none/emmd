@@ -144,5 +144,28 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "75a96d4e",
+        "79a180e2"
+      ],
+      "codes": [
+        {
+          "name": "Level Skip",
+          "input": "Left, Up, Left, Up, Start, B, Right, A",
+          "where": "Map screen or during a level",
+          "effect": "Enables skipping stages",
+          "note": "On the map, hold A to go to the next stage. In a level, hold A and press Start to leave it"
+        },
+        {
+          "name": "Previous Level",
+          "input": "C",
+          "where": "Map screen, after the Level Skip code",
+          "effect": "Goes to the previous stage"
+        }
+      ]
+    }
   ]
 }

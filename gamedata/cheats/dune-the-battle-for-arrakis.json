@@ -214,5 +214,76 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "39790728",
+        "4dea40ba",
+        "b58ae71d"
+      ],
+      "lists": [
+        {
+          "name": "Cheat Passwords",
+          "where": "Password screen in the options, opened with Start during a mission",
+          "note": "The error sound still plays when PLAYTESTER is entered",
+          "rows": [
+            {"password": "LOOKAROUND", "effect": "Shows all terrain; units still have to be found"},
+            {"password": "SPLURGEOLA", "effect": "25,000 credits; wins a mission with a credit quota at once"},
+            {"password": "PLAYTESTER", "effect": "Invincible units and buildings"}
+          ]
+        },
+        {
+          "name": "Mission Passwords (House Atreides)",
+          "where": "Password screen in the options",
+          "rows": [
+            {"password": "DIPLOMATIC", "effect": "Mission 2"},
+            {"password": "SPICEDANCE", "effect": "Mission 3"},
+            {"password": "ETERNALSUN", "effect": "Mission 4"},
+            {"password": "DEFTHUNTER", "effect": "Mission 5"},
+            {"password": "FAIRMENTAT", "effect": "Mission 6"},
+            {"password": "ASHLIKENNY", "effect": "Mission 7"},
+            {"password": "SONICBLAST", "effect": "Mission 8"},
+            {"password": "DUNERUNNER", "effect": "Mission 9 (last mission)"}
+          ]
+        },
+        {
+          "name": "Mission Passwords (House Harkonnen)",
+          "where": "Password screen in the options",
+          "rows": [
+            {"password": "DEMOLITION", "effect": "Mission 2"},
+            {"password": "SPICESATYR", "effect": "Mission 3"},
+            {"password": "BURNINGSUN", "effect": "Mission 4"},
+            {"password": "DARKHUNTER", "effect": "Mission 5"},
+            {"password": "EVILMENTAT", "effect": "Mission 6"},
+            {"password": "ITSJOEBWAN", "effect": "Mission 7"},
+            {"password": "DEVASTATOR", "effect": "Mission 8"},
+            {"password": "DEATHRULER", "effect": "Mission 9 (last mission)"}
+          ]
+        },
+        {
+          "name": "Mission Passwords (House Ordos)",
+          "where": "Password screen in the options",
+          "rows": [
+            {"password": "DOMINATION", "effect": "Mission 2"},
+            {"password": "SPICESABRE", "effect": "Mission 3"},
+            {"password": "ARRAKISSUN", "effect": "Mission 4"},
+            {"password": "COLDHUNTER", "effect": "Mission 5"},
+            {"password": "WILYMENTAT", "effect": "Mission 6"},
+            {"password": "SLYMELANIE", "effect": "Mission 7"},
+            {"password": "STEALTHWAR", "effect": "Mission 8"},
+            {"password": "POWERCRUSH", "effect": "Mission 9 (last mission)"}
+          ]
+        },
+        {
+          "name": "Ending and Version Passwords",
+          "where": "Password screen in the options",
+          "rows": [
+            {"password": "DUNEFINALE", "effect": "Shows the ending; enter it during a mission"},
+            {"password": "VERSIONNUM", "effect": "Shows the version number and date"}
+          ]
+        }
+      ]
+    }
   ]
 }

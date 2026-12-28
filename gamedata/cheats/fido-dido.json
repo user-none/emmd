@@ -62,5 +62,34 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "c6d4a240"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "ALLISFAIR", "effect": "Level 2"},
+            {"password": "SOFTWAREWOLF", "effect": "Level 3"},
+            {"password": "BONETOPICK", "effect": "Level 4"},
+            {"password": "FEAROFFLYING", "effect": "Level 5"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level or shows the ending",
+          "rows": [
+            {"password": "SINCORSWIM", "effect": "Level 6, the dream holiday"},
+            {"password": "YIPPEEAYEAY", "effect": "Ending"}
+          ]
+        }
+      ]
+    }
   ]
 }

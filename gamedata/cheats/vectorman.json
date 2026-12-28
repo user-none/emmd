@@ -317,5 +317,74 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "5c680397",
+        "b0f8c546",
+        "d38b3354"
+      ],
+      "codes": [
+        {
+          "name": "Debug Mode",
+          "input": "A, B, B, A, Down, A, B, B, A",
+          "where": "Options screen",
+          "effect": "Opens a debug menu that includes level select"
+        },
+        {
+          "name": "Full Health",
+          "input": "A, B, Right, A, C, A, Down, A, B, Right, A",
+          "where": "While paused",
+          "effect": "Restores all health"
+        },
+        {
+          "name": "Slow Motion",
+          "input": "Down, Right, A, C, Up, Left, A",
+          "where": "While paused",
+          "effect": "The game slows down when Vectorman is hit",
+          "note": "Enter it again to turn it off"
+        },
+        {
+          "name": "Free Movement",
+          "input": "C, A, Left, Left, A, C, A, B",
+          "where": "While paused",
+          "effect": "Vectorman becomes a cursor that moves anywhere and destroys all enemies except bosses",
+          "note": "Enter it again to turn it off. Entering it while Vectorman is a bomb leaves him invisible and invincible for the level"
+        },
+        {
+          "name": "View Map Coordinates (Code 1)",
+          "input": "B, A, Left, Left",
+          "where": "While paused",
+          "effect": "Shows map coordinates",
+          "note": "Enter it again to turn it off"
+        },
+        {
+          "name": "View Map Coordinates (Code 2)",
+          "input": "B, A, Left, Down",
+          "where": "While paused",
+          "effect": "Shows map coordinates in a second display mode",
+          "note": "Enter it again to turn it off"
+        },
+        {
+          "name": "Attach Object",
+          "input": "A, B, A, C, A, B",
+          "where": "While paused",
+          "effect": "Attaches another object to Vectorman, if one is present"
+        },
+        {
+          "name": "Level Warp",
+          "input": "Stand below the Sega logo and shoot it 24 times, then jump and hit it with Vectorman's head 12 times",
+          "where": "Sega logo screen",
+          "effect": "Starts a game of catching falling letters; 90 to 109 letters start the game at day 5, 110 or more at day 10"
+        },
+        {
+          "name": "Destroy the Sega Logo",
+          "input": "Stand just right of the Sega logo and shoot straight up to hit a hidden TV, jump from the logo to collect the Orb, then use the Orb",
+          "where": "Sega logo screen",
+          "effect": "Destroys the Sega logo"
+        }
+      ]
+    }
   ]
 }

@@ -53,5 +53,29 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "11ce1f9e",
+        "6a70791b"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Hold Up+Left+A on controller 2, then press Start on controller 2",
+          "where": "First logo screen after power on",
+          "effect": "Opens a round select when a one player game is started",
+          "note": "Left or Right changes the round and Start begins. Round 6 cannot be selected"
+        },
+        {
+          "name": "Level Select (Start on Both Controllers)",
+          "input": "Hold Up+Left+A+Start on controller 2, then press Start on controller 1",
+          "where": "Hold the buttons while turning the console on, then press Start on the first logo screen",
+          "effect": "Opens a round select when a one player game is started",
+          "note": "Left or Right changes the round and Start begins. Round 6 cannot be selected"
+        }
+      ]
+    }
   ]
 }

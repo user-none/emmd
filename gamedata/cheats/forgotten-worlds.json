@@ -165,5 +165,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "95513985",
+        "d0ee6434"
+      ],
+      "codes": [
+        {
+          "name": "Infinite Continues",
+          "input": "On controller 2: Start",
+          "where": "During play, while player 1 is active and player 2 is not",
+          "effect": "Player 2 joins without using a continue, so play can carry on without end",
+          "note": "Needs a second controller"
+        }
+      ]
+    }
   ]
 }

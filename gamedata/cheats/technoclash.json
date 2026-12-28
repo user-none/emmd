@@ -248,5 +248,41 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "4e65e483"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "PP503PAL", "effect": "Level 2"},
+            {"password": "TCTMTYP4", "effect": "Level 5"},
+            {"password": "5YMGMPC0", "effect": "Level 6"},
+            {"password": "HKMKTYZY", "effect": "Level 7"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "001TLAG2", "effect": "Level 2"},
+            {"password": "002TLAG2", "effect": "Level 3"},
+            {"password": "003TLAG2", "effect": "Level 4"},
+            {"password": "004TLAG2", "effect": "Level 5"},
+            {"password": "005TLAG2", "effect": "Level 6"},
+            {"password": "006TLAG2", "effect": "Level 7"},
+            {"password": "007TLAG2", "effect": "Ending"},
+            {"password": "E5GG4P2T", "effect": "Level 3"},
+            {"password": "B5GG4PZR", "effect": "Level 3"},
+            {"password": "35409YZ9", "effect": "Level 4"},
+            {"password": "R5GG4PZT", "effect": "Level 4"}
+          ]
+        }
+      ]
+    }
   ]
 }

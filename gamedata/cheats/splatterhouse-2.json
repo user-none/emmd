@@ -168,5 +168,49 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "2559e03c",
+        "2d1766e9",
+        "8188c7f4",
+        "9fb70301",
+        "ed64ce8c"
+      ],
+      "codes": [
+        {
+          "name": "In-Game Reset",
+          "input": "Hold A+B+C, then press Start",
+          "where": "At any time",
+          "effect": "Restarts the game"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "2559e03c",
+        "2d1766e9",
+        "8188c7f4",
+        "ed64ce8c"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "EDK-NAI-ZOL-LDL", "effect": "Level 2"},
+            {"password": "IDO-GEM-IAL-LDL", "effect": "Level 3"},
+            {"password": "ADE-XOE-ZOL-OME", "effect": "Level 4"},
+            {"password": "EFH-VEI-RAG-ORD", "effect": "Level 5"},
+            {"password": "ADE-NAI-WRA-LKA", "effect": "Level 6"},
+            {"password": "EFH-XOE-IAL-LDL", "effect": "Level 7"},
+            {"password": "EDK-VEI-IAL-LDL", "effect": "Level 8"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -184,5 +184,30 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "83e7b8ae",
+        "8641a2ab",
+        "aee20a64"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "A, C, B, C",
+          "where": "Options screen, with the level setting highlighted",
+          "effect": "Adds a ROUND option below the sound test that sets the starting round",
+          "note": "Must be the first buttons pressed there"
+        },
+        {
+          "name": "Hidden Screen",
+          "input": "Set the sound test to 23 and ROUND to 45, then press Start",
+          "where": "Options screen, after the Level Select code",
+          "effect": "Shows a hidden screen for a while when the options are left",
+          "note": "Works once after power on"
+        }
+      ]
+    }
   ]
 }

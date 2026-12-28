@@ -256,5 +256,44 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "2ab26380",
+        "76c211cb",
+        "f1f4b361"
+      ],
+      "codes": [
+        {
+          "name": "All Weapons",
+          "input": "Up, Up, Down, Down, A, Up, Up, Down, Down, B, Up, Up, Down, Down, C",
+          "where": "While paused",
+          "effect": "Gives every weapon to both players",
+          "note": "Japanese version only"
+        },
+        {
+          "name": "70 Lives",
+          "input": "On controller 2: C, B, A, Right, Left, C, B, A, Right, Left, C, B, A, Right, Left",
+          "where": "Title screen",
+          "effect": "Starts with 70 lives",
+          "note": "Japanese version only"
+        },
+        {
+          "name": "Level Select",
+          "input": "On controller 2: Left, Right, A, B, C, Left, Right, A, B, C, Left, Right, A, B, C",
+          "where": "Title screen",
+          "effect": "Opens a level select when the next game is started",
+          "note": "Up and Down pick a number and Start begins. Japanese version only"
+        },
+        {
+          "name": "Frame Advance",
+          "input": "On controller 2: Left, Right, Left, Right, A, B, C, B, A, Up, Down",
+          "where": "Title screen",
+          "effect": "While paused, each press of Up on controller 2 moves the game forward one frame",
+          "note": "Japanese version only"
+        }
+      ]
+    }
   ]
 }

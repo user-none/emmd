@@ -232,5 +232,35 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1a3eaf57",
+        "a3a7a8b5"
+      ],
+      "codes": [
+        {
+          "name": "More Cheat Menu Options",
+          "input": "Left, Right, A, B, C, Left, Right, Up, Down, Left, Right",
+          "where": "Menu opened by the Cheat Menu code",
+          "effect": "Adds life, star and collision settings to the menu, including infinite stars"
+        },
+        {
+          "name": "Cheat Menu",
+          "input": "C, A, Right, Left, C, A, Right, Left, then while paused Up, C, Down, B, Left, A, Right, B, then hold A+C",
+          "where": "First eight presses at the main menu, the rest while paused in a level",
+          "effect": "Opens a menu with a level select",
+          "note": "The More Cheat Menu Options code adds further settings"
+        },
+        {
+          "name": "Extra Attempt",
+          "input": "Up, Down, Left, Right, Up, Down, Left, Right",
+          "where": "Continue screen",
+          "effect": "Adds one more attempt, up to nine",
+          "note": "Works once"
+        }
+      ]
+    }
   ]
 }

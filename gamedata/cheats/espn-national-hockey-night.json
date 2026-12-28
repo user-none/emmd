@@ -1,0 +1,45 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "401dc618"
+      ],
+      "codes": [
+        {
+          "name": "Bonus Teams",
+          "input": "Left, Right, C, A, B, B",
+          "where": "Setup menu",
+          "effect": "Adds four selectable teams; a sound confirms the code",
+          "note": "Leave a short pause between presses"
+        },
+        {
+          "name": "Pong Mini-Game",
+          "input": "B, C, C, C, Up, Down",
+          "where": "Setup menu",
+          "effect": "Starts a two player Pong mini-game",
+          "note": "It begins when you leave the menu to start a match"
+        },
+        {
+          "name": "Super Pong Mini-Game",
+          "input": "A, C, B, Up, Right, Up",
+          "where": "Setup menu",
+          "effect": "Starts a Super Pong mini-game",
+          "note": "It begins when you leave the menu to start a match, and replaces the Pong Mini-Game when both codes are entered"
+        },
+        {
+          "name": "Brutal Menu Options",
+          "input": "C, Right, B, Right, C, Right",
+          "where": "Setup menu",
+          "effect": "Adds brutal options to the menu",
+          "note": "Enter it again to turn it off"
+        },
+        {
+          "name": "Reset",
+          "input": "Hold Start+A+B+C",
+          "where": "Any time",
+          "effect": "Restarts the game"
+        }
+      ]
+    }
+  ]
+}

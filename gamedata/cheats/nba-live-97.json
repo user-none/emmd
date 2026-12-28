@@ -24,5 +24,56 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "7024843a"
+      ],
+      "lists": [
+        {
+          "name": "Hidden Development Team Players",
+          "where": "Create Player name entry, from Roster Setup",
+          "effect": "Fills in the created player with the data of the named development team member",
+          "note": "Enter the last name first, then the first name",
+          "rows": [
+            {"password": "Amory Wong", "effect": "Amory Wong"},
+            {"password": "Renata Antonic", "effect": "Renata Antonic"},
+            {"password": "Dave Warfield", "effect": "Dave Warfield"},
+            {"password": "Daryl Anselmo", "effect": "Daryl Anselmo"},
+            {"password": "Sean O'brien", "effect": "Sean O'brien"},
+            {"password": "Stanley Chow", "effect": "Stanley Chow"},
+            {"password": "Ivan Allan", "effect": "Ivan Allan"}
+          ]
+        },
+        {
+          "name": "More Hidden Players",
+          "where": "Create Player name entry, from Roster Setup",
+          "effect": "Fills in the created player with the data of the named player",
+          "note": "Enter the last name first, then the first name",
+          "rows": [
+            {"password": "Ted Murray", "effect": "Hidden player with own ratings"},
+            {"password": "Steve Anderson", "effect": "Hidden player with own ratings"},
+            {"password": "Glenn Chin", "effect": "Hidden player with own ratings"},
+            {"password": "Ken Thurston", "effect": "Hidden player with own ratings"},
+            {"password": "Chris Capell", "effect": "Hidden player with own ratings"},
+            {"password": "Ed Hellesen", "effect": "Hidden player with own ratings"},
+            {"password": "Joe Guagenti", "effect": "Hidden player with own ratings"},
+            {"password": "Geoff Ball", "effect": "Hidden player with own ratings"},
+            {"password": "Mike Smith", "effect": "Hidden player with own ratings"},
+            {"password": "David Lee", "effect": "Hidden player with own ratings"},
+            {"password": "Lord Nelson", "effect": "Hidden player with own ratings"},
+            {"password": "Pat Quinn", "effect": "Hidden player with own ratings"},
+            {"password": "Lou Haehn", "effect": "Hidden player with own ratings"},
+            {"password": "Rod Reddekopp", "effect": "Hidden player with own ratings"},
+            {"password": "Dave Pasciuto", "effect": "Hidden player with own ratings"},
+            {"password": "Peter Dodson", "effect": "Hidden player with own ratings"},
+            {"password": "John Johnson", "effect": "Hidden player with own ratings"},
+            {"password": "Kurt Hsu", "effect": "Hidden player with own ratings"},
+            {"password": "Kirk Scott", "effect": "Hidden player with own ratings"}
+          ]
+        }
+      ]
+    }
   ]
 }

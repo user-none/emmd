@@ -90,5 +90,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "42bfb7eb"
+      ],
+      "codes": [
+        {
+          "name": "Erase Records",
+          "input": "Hold A+B+C+Start on controller 1 and A+B+C+Start on controller 2",
+          "where": "Main menu",
+          "effect": "Resets the saved records and names to the defaults",
+          "note": "Works once each time the menu is opened",
+          "warning": "Erases the saved records and names"
+        }
+      ]
+    }
   ]
 }

@@ -300,5 +300,23 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1bd9fef1",
+        "36459b59",
+        "45b3a34b",
+        "4b07a105"
+      ],
+      "codes": [
+        {
+          "name": "Skip to Bosses",
+          "input": "Set Sound Test to 18 and Sound Effects Test to 72, then exit and press Start",
+          "where": "Options screen",
+          "effect": "Starts at the first stage boss and skips the normal stages"
+        }
+      ]
+    }
   ]
 }

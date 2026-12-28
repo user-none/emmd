@@ -183,5 +183,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "d48a8b02"
+      ],
+      "codes": [
+        {
+          "name": "Mercy Mini-Game",
+          "input": "Press A+B on controller 1 and A+B on controller 2 at the same time",
+          "where": "Two players fighting each other, such as in practice mode, with both fighters close together, face to face and at the same height",
+          "effect": "The fighters lock hands; the first to lead by seven presses of A, B or C throws the other",
+          "note": "Needs two players. Practice mode is chosen from the options screen"
+        }
+      ]
+    }
   ]
 }

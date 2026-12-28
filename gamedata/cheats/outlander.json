@@ -94,5 +94,27 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "fe6f2350"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts on foot in the given town",
+          "note": "[Face] is the face symbol; . is shown as - on the game screen",
+          "rows": [
+            {"password": "FYBY10ZF0240Q0", "effect": "Level 1, Snake Creek"},
+            {"password": "89D020JCYY8CZ8", "effect": "Level 2, Fish Eye"},
+            {"password": ".P69H0SK7YCKCX", "effect": "Level 3, Denial"},
+            {"password": "TZZY215909YK80", "effect": "Level 4, Tortilla Flats"},
+            {"password": "SD7X128VZ[Face]KK.8", "effect": "Level 5, Hellburn"}
+          ]
+        }
+      ]
+    }
   ]
 }

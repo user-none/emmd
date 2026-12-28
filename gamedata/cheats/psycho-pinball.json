@@ -104,5 +104,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1ab8f1a1",
+        "32dd8351",
+        "8376d319"
+      ],
+      "codes": [
+        {
+          "name": "Bonus Ball",
+          "input": "Down, B, C, B, Right, Right",
+          "where": "While paused",
+          "effect": "Gives an extra ball; a sound confirms it"
+        }
+      ]
+    }
   ]
 }

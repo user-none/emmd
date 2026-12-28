@@ -21,5 +21,20 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1afcc1da"
+      ],
+      "codes": [
+        {
+          "name": "Expert Mode",
+          "input": "Hold A+B+C+Left, then press Start",
+          "where": "Title menu, with the one player game selected",
+          "effect": "Starts a one player game at a fixed high difficulty with different tile patterns"
+        }
+      ]
+    }
   ]
 }

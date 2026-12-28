@@ -262,5 +262,78 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "4d49a166",
+        "59a2a368",
+        "5fc96d96",
+        "8a60468e"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Hold A+B+C+Up, then press Start",
+          "where": "Title screen",
+          "effect": "Opens a map selection; Up and Down choose the starting level",
+          "note": "Keep all five buttons held until Select Map appears. Start begins at the chosen map"
+        },
+        {
+          "name": "View Intermissions and Ending",
+          "input": "Hold A+C+Up+Left, then press Start",
+          "where": "Title screen",
+          "effect": "Opens a menu to watch the cinema scenes and the ending",
+          "note": "A plays the chosen scene"
+        },
+        {
+          "name": "Narrow Interlaced Display",
+          "input": "Hold Up+A",
+          "where": "While paused",
+          "effect": "Changes to a lower width, interlaced picture, which stays after the pause"
+        },
+        {
+          "name": "Narrow Display",
+          "input": "Hold Up+C",
+          "where": "While paused",
+          "effect": "Changes to a lower width picture without interlace, which stays after the pause"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "4d49a166"
+      ],
+      "codes": [
+        {
+          "name": "Sound Test",
+          "input": "Hold B+Down+Right, then press Start",
+          "where": "Title screen",
+          "effect": "Opens a list of 24 sound effects",
+          "note": "Up and Down choose, A plays"
+        },
+        {
+          "name": "Extra Ending Text",
+          "input": "Hold A",
+          "where": "Closing text of the ending, as the fifth page disappears",
+          "effect": "Shows one more page of text"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "4d49a166",
+        "5fc96d96"
+      ],
+      "codes": [
+        {
+          "name": "Music Test",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Title screen",
+          "effect": "Opens a list of music tracks",
+          "note": "Up and Down choose, A plays"
+        }
+      ]
+    }
   ]
 }

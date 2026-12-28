@@ -29,5 +29,38 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "412c4d60",
+        "e98ee370"
+      ],
+      "codes": [
+        {
+          "name": "Re-Supply",
+          "input": "Up, Left, Down, Right, Up, Right, Down, Left, Up",
+          "where": "Credits screen, from See Credits in the options menu",
+          "effect": "Adds a Re-Supply item to the in-flight options menu that maxes out weapons, fuel and decoys; music confirms the code"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "412c4d60",
+        "e98ee370"
+      ],
+      "lists": [
+        {
+          "name": "Super Password",
+          "where": "Password screen",
+          "rows": [
+            {"password": "CBMLT0K2G8", "effect": "Starts as a brigadier general with three medals"}
+          ]
+        }
+      ]
+    }
   ]
 }

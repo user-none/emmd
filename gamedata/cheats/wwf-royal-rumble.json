@@ -202,5 +202,20 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "b69dc53e"
+      ],
+      "codes": [
+        {
+          "name": "Same Character Match",
+          "input": "Hold Start, then press B+Up",
+          "where": "Character selection screen, with a character highlighted",
+          "effect": "Chooses the wrestler and lets the other player choose the same one"
+        }
+      ]
+    }
   ]
 }

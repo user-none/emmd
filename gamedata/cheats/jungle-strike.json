@@ -846,5 +846,79 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "a5d29735",
+        "ba7a870b"
+      ],
+      "lists": [
+        {
+          "name": "Mission Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given mission",
+          "rows": [
+            {"password": "RL6YXVTLZYV", "effect": "Sub Attack"},
+            {"password": "9V6HK39W4HS", "effect": "Training Ground"},
+            {"password": "XT6DBRV76GG", "effect": "Night Strike"},
+            {"password": "VNH3TL6HDB6", "effect": "Puloso City"},
+            {"password": "WSDWSCFYVNV", "effect": "Snow Fortress"},
+            {"password": "THCFKV7NLML", "effect": "River Raid"},
+            {"password": "7GBTMJYK3XJ", "effect": "Mountains"},
+            {"password": "N4SC9WL4SPH", "effect": "Return Home"}
+          ]
+        },
+        {
+          "name": "Co-Pilot Select Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given mission with any co-pilot selectable",
+          "rows": [
+            {"password": "B46HKRWT7SW", "effect": "Washington D.C."},
+            {"password": "R46HKRWT7SW", "effect": "Sub Attack"},
+            {"password": "946HKRWT7SW", "effect": "Training Ground"},
+            {"password": "X6PBV4HPGFR", "effect": "Night Strike"},
+            {"password": "V46HKRWT7SW", "effect": "Puloso City"},
+            {"password": "W46HKRWT7SW", "effect": "Snow Fortress"},
+            {"password": "T6PBV4HPGFR", "effect": "River Raid"},
+            {"password": "746HKRWT7SW", "effect": "Mountains"},
+            {"password": "N46HKRWT7SW", "effect": "Return Home"},
+            {"password": "L46HKRWT7SW", "effect": "Winning screen"}
+          ]
+        },
+        {
+          "name": "Super Mission Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given mission with ten lives and every co-pilot rescued",
+          "rows": [
+            {"password": "RXVWT74S6KB", "effect": "Sub Attack"},
+            {"password": "9WT7NL6MHBV", "effect": "Training Ground"},
+            {"password": "X7NL4SHPG94", "effect": "Night Strike"},
+            {"password": "VL4S6MGCZVH", "effect": "Puloso City"},
+            {"password": "WS6MHPZJFTZ", "effect": "Snow Fortress"},
+            {"password": "TMHPGCFDYN3", "effect": "River Raid"},
+            {"password": "7PGCZJYK34X", "effect": "Mountains"},
+            {"password": "NCZJFD3BR67", "effect": "Return Home"}
+          ]
+        },
+        {
+          "name": "Mission Passwords with 24 Lives",
+          "where": "Password screen",
+          "effect": "Starts at the given mission with 24 lives",
+          "note": "No co-pilot is missing in action",
+          "rows": [
+            {"password": "BR9XVWT7NNG", "effect": "Campaign 1, Washington DC"},
+            {"password": "R9XVWT7NLLZ", "effect": "Campaign 2, Sub Attack"},
+            {"password": "9XVWT7NL44F", "effect": "Campaign 3, Training Ground"},
+            {"password": "XVWT7NL4SSK", "effect": "Campaign 4, Night Strike"},
+            {"password": "VWT7NL4S66B", "effect": "Campaign 5, Puloso City"},
+            {"password": "WT7NL4S6MM9", "effect": "Campaign 6, Snow Fortress"},
+            {"password": "T7NL4S6MHHW", "effect": "Campaign 7, River Raid"},
+            {"password": "7NL4S6MHPP7", "effect": "Campaign 8, Mountains"},
+            {"password": "NL4S6MHPGGL", "effect": "Campaign 9, Return Home"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -258,5 +258,53 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "4ca3a8fb",
+        "a26d3ae0",
+        "d10fba51"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "KBGD LDLL LLLD DDDD LLGD", "effect": "Plains 1"},
+            {"password": "PBKL LLLD DDGD DLLL DDVD", "effect": "Plains 2"},
+            {"password": "YRBD LDLL DLKL DLLL LLND", "effect": "Plains 3"},
+            {"password": "QYBG DLLL DDBL LDLD DDTG", "effect": "Plains 4 (Boss)"},
+            {"password": "TYBK LDDD DDBG LLDL LDTV", "effect": "Forest 5"},
+            {"password": "HBBB LDLD LDBK LLLL LLTN", "effect": "Forest 6"},
+            {"password": "JYBB PDLD LDBB LDDL LDDQ", "effect": "Forest 7"},
+            {"password": "YMBB MLLD DDBB PLLL DDMQ", "effect": "Forest 8"},
+            {"password": "HMBB TLLD LDBB MDLL DDPD", "effect": "Forest 9 (Boss)"},
+            {"password": "KBBB TGDL LLBB TDLD LDNG", "effect": "Cave/Desert 10"},
+            {"password": "MBBQ HYLL DDBQ HGDD DDDM", "effect": "Cave/Desert 11"},
+            {"password": "KHBW HXLD LDBW HYDD DDDP", "effect": "Cave/Desert 12"},
+            {"password": "BRBW HXGD LDBQ HXDD DDGN", "effect": "Cave/Desert 13 (Boss)"},
+            {"password": "BYBG LDDL LDBD DLDD LDTG", "effect": "Dizzy Devil"},
+            {"password": "GRBB TLLD LLBB MLLL DLPD", "effect": "C. Coyote"},
+            {"password": "XHBQ HZGL LDBQ HZDD LLGM", "effect": "Plucky Duck"},
+            {"password": "GJBQ HZZG LLBQ HZZL DDMR", "effect": "Toxic Revenger"},
+            {"password": "QJBW HZZB DLBW HZZK LLMG", "effect": "Pirate Ship"},
+            {"password": "KTBQ HZZQ WGBQ HZZQ QDVR", "effect": "Hamton"},
+            {"password": "PDBW HZZQ ZKBQ HZZW ZGJN", "effect": "End"}
+          ]
+        },
+        {
+          "name": "Map Passwords",
+          "where": "Password screen",
+          "effect": "Opens the map at the given place",
+          "note": "Walk back along the path and press Start to play any passed stage",
+          "rows": [
+            {"password": "MQBB TZZQ ZKBB TZZW ZGMZ", "effect": "Map at the last island"},
+            {"password": "BBBQ LLDL DLBB LDLL DLTM", "effect": "Map in the forest"},
+            {"password": "DBBB TYDD DLBB TGDD DLNM", "effect": "Map in the cave"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -321,5 +321,36 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "56976261",
+        "f764005e"
+      ],
+      "lists": [
+        {
+          "name": "Infinite Lives and Open Doors",
+          "where": "Password line on the title screen",
+          "effect": "Starts with unlimited lives and every door open",
+          "note": "Press Start on the title screen until HI KIDS appears",
+          "rows": [
+            {"password": "SMAILLIW", "effect": "Infinite lives, all doors open"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password line on the title screen",
+          "effect": "Starts at the given level",
+          "note": "Press Start on the title screen until HI KIDS appears",
+          "rows": [
+            {"password": "WHOAMAMA", "effect": "Level 2"},
+            {"password": "FLANDERS", "effect": "Level 3"},
+            {"password": "BROCKMAN", "effect": "Level 4"},
+            {"password": "SIDESHOW", "effect": "Level 5"}
+          ]
+        }
+      ]
+    }
   ]
 }

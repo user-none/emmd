@@ -254,5 +254,28 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "5f09fa41",
+        "e869efb1",
+        "f024c1a1"
+      ],
+      "codes": [
+        {
+          "name": "Debug Menu",
+          "input": "A, A, B, B, C, C, C, C, B, B, A, A, A, A, B, B, C, C",
+          "where": "Options screen",
+          "effect": "Opens a hidden debug menu"
+        },
+        {
+          "name": "Level Skip and Invincibility",
+          "input": "A, B, C, B, A, C, A, B, C, B, A, C",
+          "where": "While paused",
+          "effect": "Completes the current level; Spot is invincible from the next one"
+        }
+      ]
+    }
   ]
 }

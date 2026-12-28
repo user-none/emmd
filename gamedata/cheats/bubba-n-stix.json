@@ -98,5 +98,49 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "b467432e",
+        "d45cb46f"
+      ],
+      "codes": [
+        {
+          "name": "Hide Pause Display",
+          "input": "Hold Down+Left+A+B+C",
+          "where": "Main menu with Start, Password and Options",
+          "effect": "The pause text is not shown when the game is paused"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "b467432e",
+        "d45cb46f"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, from PASSWORD on the main menu",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "Z1Y?RQ7JJ?", "effect": "Level 2"},
+            {"password": "GFDR?483LN", "effect": "Level 3"},
+            {"password": "FC1GNNPDZL", "effect": "Level 4"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen, from PASSWORD on the main menu",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "P4GQ1KQX8Y", "effect": "Level 5, The Spaceport, with 1 life"}
+          ]
+        }
+      ]
+    }
   ]
 }

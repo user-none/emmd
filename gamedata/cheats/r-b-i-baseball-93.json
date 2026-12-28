@@ -46,5 +46,93 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "beafce84"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Credits",
+          "input": "A 129 times, B 129 times, C 129 times",
+          "where": "Options screen",
+          "effect": "Shows THE MAD CORNER WRITER CREDITS",
+          "note": "The presses can be in any order"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "beafce84"
+      ],
+      "lists": [
+        {
+          "name": "Team Select Against Tengen",
+          "where": "Password screen, from Password in the options",
+          "effect": "Plays as any 1992 team against the Tengen team",
+          "note": "Put a team code in the blank of the template",
+          "rows": [
+            {"password": "D_WWD2CHCCSY", "effect": "Password template"},
+            {"password": "A", "effect": "Team code: Los Angeles"},
+            {"password": "B", "effect": "Team code: Florida"},
+            {"password": "C", "effect": "Team code: Montreal"},
+            {"password": "D", "effect": "Team code: Baltimore"},
+            {"password": "E", "effect": "Team code: Colorado"},
+            {"password": "F", "effect": "Team code: Chicago (NL)"},
+            {"password": "G", "effect": "Team code: New York (AL)"},
+            {"password": "H", "effect": "Team code: Boston"},
+            {"password": "I", "effect": "Team code: Minnesota"},
+            {"password": "J", "effect": "Team code: Cincinnati"},
+            {"password": "K", "effect": "Team code: Chicago (AL)"},
+            {"password": "L", "effect": "Team code: 1992 American All-Stars, against Chicago instead of Tengen"},
+            {"password": "O", "effect": "Team code: Milwaukee"},
+            {"password": "P", "effect": "Team code: St. Louis"},
+            {"password": "Q", "effect": "Team code: San Diego"},
+            {"password": "R", "effect": "Team code: New York (NL)"},
+            {"password": "S", "effect": "Team code: Cleveland"},
+            {"password": "T", "effect": "Team code: Seattle"},
+            {"password": "U", "effect": "Team code: San Francisco"},
+            {"password": "W", "effect": "Team code: California"},
+            {"password": "X", "effect": "Team code: Texas"},
+            {"password": "Y", "effect": "Team code: Kansas City"},
+            {"password": "Z", "effect": "Team code: Oakland"},
+            {"password": "9", "effect": "Team code: Atlanta"},
+            {"password": "8", "effect": "Team code: Pittsburgh"},
+            {"password": "7", "effect": "Team code: Houston"},
+            {"password": "6", "effect": "Team code: Toronto"},
+            {"password": "4", "effect": "Team code: Detroit"},
+            {"password": "3", "effect": "Team code: Philadelphia"}
+          ]
+        },
+        {
+          "name": "1989 All-Star Team",
+          "where": "Password screen, from Password in the options",
+          "effect": "Plays as the 1989 American All-Stars against the Tengen team",
+          "rows": [
+            {"password": "DNFW9OKCKKJG", "effect": "1989 American All-Stars against Tengen"}
+          ]
+        },
+        {
+          "name": "More Hidden Passwords",
+          "where": "Password screen, from Password in the options",
+          "effect": "Opens hidden matchups, teams and tests",
+          "rows": [
+            {"password": "DMWWD2CHCCSY", "effect": "1992 National All-Stars against Baltimore"},
+            {"password": "DNWWD2CHCCSY", "effect": "Toronto of 1991 against Boston"},
+            {"password": "D2WWD2CHCCSY", "effect": "Minnesota of 1991 against Boston"},
+            {"password": "DMWDFZHEHHBT", "effect": "1992 National All-Stars against Tengen"},
+            {"password": "DLDW9OKCKKJG", "effect": "1992 American All-Stars against Baltimore"},
+            {"password": "MPAMJKGLWJDE", "effect": "Extra teams TE and DR, two players"},
+            {"password": "2XXQLL24MRRR", "effect": "Extra teams TE and DR, one player"},
+            {"password": "DREAMAAAAAON", "effect": "Extra teams TE and DR, computer plays"},
+            {"password": "MOBAAAAAAAAA", "effect": "Animation test"},
+            {"password": "THEBADCODEAA", "effect": "Shows an error screen and stops the game"}
+          ]
+        }
+      ]
+    }
   ]
 }

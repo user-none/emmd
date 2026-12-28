@@ -1,0 +1,20 @@
+{
+  "passwords": [
+    {
+      "crc32": [
+        "fb599b86"
+      ],
+      "lists": [
+        {
+          "name": "Select Any Territory",
+          "where": "Password screen, from Restore Conquest",
+          "effect": "Allows any territory on the map to be chosen",
+          "note": "After entering it, select Continue Conquest",
+          "rows": [
+            {"password": "2MNOA2WSD", "effect": "All territories selectable"}
+          ]
+        }
+      ]
+    }
+  ]
+}

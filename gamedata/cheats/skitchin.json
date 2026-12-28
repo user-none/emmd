@@ -88,5 +88,96 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "f785f9d7"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Mode",
+          "input": "B, A, Down, A, Start, Start",
+          "where": "Warning screen, soon after it appears",
+          "effect": "Makes the cheat passwords work; a shout confirms it"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "f785f9d7"
+      ],
+      "lists": [
+        {
+          "name": "Cheat Passwords",
+          "where": "Password screen",
+          "effect": "Gives money, equipment or a starting city",
+          "note": "Enter the Cheat Mode code first",
+          "rows": [
+            {"password": "THRASH", "effect": "Three best weapons"},
+            {"password": "ARMOR", "effect": "Grade 5 equipment"},
+            {"password": "CAPITAL", "effect": "Washington D.C. level"},
+            {"password": "LIBERTY", "effect": "New York level"},
+            {"password": "PIZZA", "effect": "Chicago level"},
+            {"password": "CARS", "effect": "Detroit level"},
+            {"password": "MONEY", "effect": "$2,000"},
+            {"password": "SPEED", "effect": "Three nitro bursts"}
+          ]
+        },
+        {
+          "name": "Super Password",
+          "where": "Password screen",
+          "effect": "Starts in Denver with money, weapons and full health",
+          "rows": [
+            {"password": "0YZ4 FO5Q PAYK", "effect": "Denver with $10,087, a chain, two electric rods and full health"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given city",
+          "rows": [
+            {"password": "CBSL GSLL RTHT", "effect": "Chicago"},
+            {"password": "FTKK FOGO GT0I", "effect": "Denver"},
+            {"password": "5MWZ E0TQ SIDN", "effect": "Detroit"},
+            {"password": "5VHT COY3 GT3I", "effect": "Los Angeles"},
+            {"password": "05AB OSFM SSZS", "effect": "Miami"},
+            {"password": "4TB4 MOYC 0DMZ", "effect": "New York"},
+            {"password": "VDRL HFXB YYRU", "effect": "San Diego"},
+            {"password": "SJ0E 1A54 SJJ0", "effect": "San Francisco"},
+            {"password": "NA3L PSFB ADF0", "effect": "Seattle"},
+            {"password": "TB3D XRNJ 0SND", "effect": "Toronto"},
+            {"password": "UAZK W0CH STVV", "effect": "Washington"}
+          ]
+        },
+        {
+          "name": "More Cheat Passwords",
+          "where": "Password screen",
+          "effect": "Gives a starting city, a different skater or equipment",
+          "note": "Enter the Cheat Mode code first",
+          "rows": [
+            {"password": "TOTEM", "effect": "Race in Vancouver"},
+            {"password": "BRONCOS", "effect": "Race in Denver"},
+            {"password": "BEACH", "effect": "Race in San Diego"},
+            {"password": "AIRPORT", "effect": "Race in Seattle"},
+            {"password": "HILLS", "effect": "Race in San Francisco"},
+            {"password": "STARS", "effect": "Race in Los Angeles"},
+            {"password": "JAYS", "effect": "Race in Toronto"},
+            {"password": "PALMS", "effect": "Race in Miami"},
+            {"password": "TROY", "effect": "Skater with a blue helmet"},
+            {"password": "BALD", "effect": "Skater with a bald head"},
+            {"password": "MOHAWK", "effect": "Skater with a mohawk"},
+            {"password": "TOQUE", "effect": "Skater with a knitted cap"},
+            {"password": "SALAD", "effect": "Skater with blue hair that sticks out"},
+            {"password": "CLOWN", "effect": "Skater with red hair at the sides of a bald head"},
+            {"password": "BOZO", "effect": "Skater with red hair at the sides of a bald head"},
+            {"password": "CHOICE", "effect": "In a race, hold Start and press Up to get a weapon in the selected box"},
+            {"password": "ULTIMATE", "effect": "$2,000, three weapons and grade 5 equipment"}
+          ]
+        }
+      ]
+    }
   ]
 }

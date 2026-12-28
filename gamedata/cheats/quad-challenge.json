@@ -107,5 +107,69 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "74736a80",
+        "8d46f0fa",
+        "a0837741"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords, Normal",
+          "where": "Password screen",
+          "effect": "Starts at the given heat on normal difficulty",
+          "rows": [
+            {"password": "9F2J", "effect": "Heat 5"},
+            {"password": "13RB", "effect": "Heat 6"},
+            {"password": "PNF5", "effect": "Heat 7"},
+            {"password": "CR11", "effect": "Heat 8"},
+            {"password": "5JE8", "effect": "Heat 9"},
+            {"password": "8SWG", "effect": "Heat 10"},
+            {"password": "HGLY", "effect": "Heat 11"},
+            {"password": "Q44E", "effect": "Heat 12"},
+            {"password": "WHCM", "effect": "Heat 13"},
+            {"password": "TVGZ", "effect": "Heat 14"},
+            {"password": "SNDN", "effect": "Heat 15"},
+            {"password": "B16A", "effect": "Heat 16"},
+            {"password": "M4SR", "effect": "Heat 3"},
+            {"password": "DTXG", "effect": "Heat 4"},
+            {"password": "EASY", "effect": "Heat 1"},
+            {"password": "EC6T", "effect": "Heat 2"}
+          ]
+        },
+        {
+          "name": "Level Passwords, Hard",
+          "where": "Password screen",
+          "effect": "Starts at the given heat on hard difficulty",
+          "rows": [
+            {"password": "LTR9", "effect": "Heat 2"},
+            {"password": "693F", "effect": "Heat 3"},
+            {"password": "VJSU", "effect": "Heat 4"},
+            {"password": "TENF", "effect": "Heat 5"},
+            {"password": "ERU7", "effect": "Heat 6"},
+            {"password": "DH2F", "effect": "Heat 7"},
+            {"password": "YZ25", "effect": "Heat 8"},
+            {"password": "AGT3", "effect": "Heat 9"},
+            {"password": "PB4V", "effect": "Heat 10"}
+          ]
+        },
+        {
+          "name": "More Level Passwords, Hard",
+          "where": "Password screen",
+          "effect": "Starts at the given heat on hard difficulty",
+          "rows": [
+            {"password": "HARD", "effect": "Heat 1"},
+            {"password": "NSEQ", "effect": "Heat 11"},
+            {"password": "7JBB", "effect": "Heat 12"},
+            {"password": "KX2D", "effect": "Heat 13"},
+            {"password": "JSBL", "effect": "Heat 14"},
+            {"password": "8ELC", "effect": "Heat 15"},
+            {"password": "MP6B", "effect": "Heat 16"}
+          ]
+        }
+      ]
+    }
   ]
 }

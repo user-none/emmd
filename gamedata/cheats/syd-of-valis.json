@@ -88,5 +88,34 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1aef72ea",
+        "37dc0108",
+        "6384a63c"
+      ],
+      "codes": [
+        {
+          "name": "Invincibility",
+          "input": "Up, Down, Left, Right, A, B, Up, Down",
+          "where": "Title screen",
+          "effect": "Energy refills when it reaches zero, and the costume colors change; a sound confirms the code"
+        },
+        {
+          "name": "Invincibility Off",
+          "input": "Hold C, then press Start",
+          "where": "During play, with the Invincibility code active",
+          "effect": "Turns the invincibility off again"
+        },
+        {
+          "name": "Pause Without Pause Screen",
+          "input": "Hold B, then press Start",
+          "where": "During play, with the Invincibility code active",
+          "effect": "Stops the game without the pause screen until Start is pressed again"
+        }
+      ]
+    }
   ]
 }

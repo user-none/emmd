@@ -434,5 +434,30 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "15785956"
+      ],
+      "lists": [
+        {
+          "name": "Super Passwords",
+          "where": "Password screen in the game options",
+          "effect": "Starts with a lot of money, all upgrades and a fast bike",
+          "rows": [
+            {"password": "r7ef tu0r", "effect": "$305,250, all upgrades, fast bike, level 5"},
+            {"password": "15s9 pu03", "effect": "$200,000, all upgrades, fast bike that the shop does not sell, level 1"}
+          ]
+        },
+        {
+          "name": "$200,000 with Two Tracks Finished",
+          "where": "Password screen in the game options",
+          "rows": [
+            {"password": "15S9 PUOR", "effect": "$200,000 and all upgrades, with two tracks of level 1 finished"}
+          ]
+        }
+      ]
+    }
   ]
 }

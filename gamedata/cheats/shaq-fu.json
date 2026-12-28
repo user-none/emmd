@@ -136,5 +136,46 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "499955f2"
+      ],
+      "codes": [
+        {
+          "name": "Enable Blood",
+          "input": "A, B, C, C, B, A",
+          "where": "Options screen",
+          "effect": "Turns on blood; the screen flashes",
+          "note": "Enter quickly"
+        },
+        {
+          "name": "Character Select",
+          "input": "Up, Down, B, Left, Right, B",
+          "where": "Options screen, with the music test set to the number of the wanted character",
+          "effect": "Story mode is played as the chosen character; the screen flashes",
+          "note": "Enter quickly. 1 Mephis, 2 Sett, 3 Nezu, 4 Kaori, 5 Beast, 6 Auroch, 7 Voodoo, 8 Colonel, 9 Diesel, 10 Leotsu, 11 Rajah, 12 Shaq. Shaq still appears in the scenes between fights"
+        },
+        {
+          "name": "Fight Beast in Story Mode",
+          "input": "Go to the hidden spot on the map and press Start or C",
+          "where": "Story mode map, first island",
+          "effect": "Starts a bonus fight with Beast, then returns to the map"
+        },
+        {
+          "name": "Bonus Stage",
+          "input": "Go to x 328 to 352, y 8 to 24 on the map and press Start or C",
+          "where": "Story mode map",
+          "effect": "Starts a bonus stage"
+        },
+        {
+          "name": "Bonus Fight with Sett",
+          "input": "Go to x 377 to 390, y 167 to 180 on the map and press Start or C",
+          "where": "Story mode map",
+          "effect": "Starts a bonus fight with Sett"
+        }
+      ]
+    }
   ]
 }

@@ -226,5 +226,45 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "70ab775f"
+      ],
+      "codes": [
+        {
+          "name": "Enable Cheat Mode",
+          "input": "Hold Start on controller 2, hold Up+B+C on controller 1, then press Right on controller 1",
+          "where": "Options screen, with Spider-Man next to the Level option",
+          "effect": "Turns on the pause cheats; three exclamation points appear by the difficulty setting",
+          "note": "Keep the other buttons held while pressing Right. Enter it again to turn the cheats off"
+        },
+        {
+          "name": "Restore Web",
+          "input": "A",
+          "where": "While paused, after the Enable Cheat Mode code",
+          "effect": "Refills the web fluid"
+        },
+        {
+          "name": "Full Health",
+          "input": "B",
+          "where": "While paused, after the Enable Cheat Mode code",
+          "effect": "Restores all health"
+        },
+        {
+          "name": "Temporary Invincibility",
+          "input": "C",
+          "where": "While paused, after the Enable Cheat Mode code",
+          "effect": "Makes Spider-Man invincible for about 5 seconds"
+        },
+        {
+          "name": "Jump to End of Level",
+          "input": "A+B+C",
+          "where": "While paused, after the Enable Cheat Mode code",
+          "effect": "Ends the level"
+        }
+      ]
+    }
   ]
 }

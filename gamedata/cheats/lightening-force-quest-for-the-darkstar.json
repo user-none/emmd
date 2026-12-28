@@ -299,5 +299,52 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "311d9d4a",
+        "8d606480",
+        "c8f8c0e0",
+        "ca90ff51",
+        "e7e3c05b"
+      ],
+      "codes": [
+        {
+          "name": "Configuration Screen",
+          "input": "Hold A, then press Start",
+          "where": "Opening sequence or title screen",
+          "effect": "Opens a hidden options screen with controls, ship stock, difficulty and sound test"
+        },
+        {
+          "name": "Weapon Editing",
+          "input": "Up, Right, A, Down, Right, A, C, Left, Up, B",
+          "where": "While paused",
+          "effect": "Turns on weapon editing for this pause",
+          "note": "Up adds every weapon, Right adds or removes the claw, C selects a weapon and Down removes it"
+        },
+        {
+          "name": "Control High Score Stars",
+          "input": "Use the D-pad",
+          "where": "High score name entry screen",
+          "effect": "Changes the speed and direction of the moving stars"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "c8f8c0e0",
+        "ca90ff51",
+        "e7e3c05b"
+      ],
+      "codes": [
+        {
+          "name": "99 Ships",
+          "input": "Set Ship Stock to 0",
+          "where": "Screen opened by the Configuration Screen code",
+          "effect": "Starts the game with 99 ships"
+        }
+      ]
+    }
   ]
 }

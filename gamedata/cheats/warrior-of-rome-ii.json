@@ -21,5 +21,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "4f327b3a",
+        "cd8c472a"
+      ],
+      "codes": [
+        {
+          "name": "Tug-of-War Mode",
+          "input": "Hold Start on controller 2, then press A on controller 1",
+          "where": "Game selection menu, with the pointer on Load Data at the right edge of the box",
+          "effect": "Opens a tug of war game",
+          "note": "Press Start on controller 1 to begin, then tap C on both controllers to pull"
+        }
+      ]
+    }
   ]
 }

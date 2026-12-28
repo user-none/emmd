@@ -83,5 +83,34 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "9438f5dd",
+        "7b344d0c"
+      ],
+      "codes": [
+        {
+          "name": "30 Second Periods",
+          "input": "Hold A+C+Start",
+          "where": "Game setup menu, held as the game starts",
+          "effect": "Periods last 30 seconds"
+        },
+        {
+          "name": "Save Memory Check",
+          "input": "Hold B+C+Start",
+          "where": "While powering on",
+          "effect": "Checks the result of the save memory test and shows a color"
+        },
+        {
+          "name": "Save Memory Test",
+          "input": "Hold A+C+Start",
+          "where": "While powering on",
+          "effect": "Tests the save memory",
+          "warning": "Erases all saved data"
+        }
+      ]
+    }
   ]
 }

@@ -286,5 +286,58 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "4c4caad8",
+        "58037bc6"
+      ],
+      "lists": [
+        {
+          "name": "Extra Balls Passwords",
+          "where": "Password screen",
+          "note": "The number of balls includes the one in play",
+          "rows": [
+            {"password": "DEVILCRASH", "effect": "8 balls and 390,000 points"},
+            {"password": "UFELFO78TL", "effect": "99 balls and 13,383,000 points"},
+            {"password": "TECHNOSOFT", "effect": "11 balls and 2,000,000 points"},
+            {"password": "98AM3G1EBF", "effect": "99 balls and 11,250,000 points"},
+            {"password": "98AM3G1EBF98AM3G1EBF", "effect": "99 balls and 11,250,000 points, two player game"}
+          ]
+        },
+        {
+          "name": "Final Level",
+          "where": "Password screen",
+          "rows": [
+            {"password": "6RENAXUEMW", "effect": "Final stage, once the first ball is launched and scores"}
+          ]
+        },
+        {
+          "name": "Change Music",
+          "where": "Password screen",
+          "effect": "Starts a normal game with the chosen background music",
+          "note": "The last character is a number from 0 to 4",
+          "rows": [
+            {"password": "OMAKEBGM0_", "effect": "Music select"}
+          ]
+        },
+        {
+          "name": "More Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "BGMOFFMODE", "effect": "No music"},
+            {"password": "TIMETRIAL0", "effect": "Time trial with 99 balls"},
+            {"password": "TIMETRIAL1", "effect": "Time trial with 99 balls and no music"},
+            {"password": "16BIT68000", "effect": "Score 68,000, ball count 16"},
+            {"password": "PLAZMALINE", "effect": "Score 1,000,000, ball count 3"},
+            {"password": "LUCKYLUCKY", "effect": "Score 77,700, ball count 7"},
+            {"password": "0000000000", "effect": "Score 0, ball count 0"},
+            {"password": "TF2HZTF3EM", "effect": "Score 464,900, ball count 10"},
+            {"password": "0956335555", "effect": "Score 555,500, ball count 33"}
+          ]
+        }
+      ]
+    }
   ]
 }

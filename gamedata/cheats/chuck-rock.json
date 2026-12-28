@@ -182,5 +182,45 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "7cd40bea",
+        "f8ac454a"
+      ],
+      "codes": [
+        {
+          "name": "Enable Level Skip",
+          "input": "A, B, Right, A, C, A, Down, A, B, Right, A",
+          "where": "Title screen",
+          "effect": "Turns on the level and stage skip codes during play"
+        },
+        {
+          "name": "Next Level",
+          "input": "Hold A, then press Up",
+          "where": "During play, after the Enable Level Skip code",
+          "effect": "Skips to the first stage of the next level"
+        },
+        {
+          "name": "Next Stage",
+          "input": "A+Right",
+          "where": "During play, after the Enable Level Skip code",
+          "effect": "Skips to the next stage of the level"
+        },
+        {
+          "name": "Previous Level",
+          "input": "A+Down",
+          "where": "During play, after the Enable Level Skip code",
+          "effect": "Goes back to the first stage of the previous level"
+        },
+        {
+          "name": "Previous Stage",
+          "input": "A+Left",
+          "where": "During play, after the Enable Level Skip code",
+          "effect": "Goes back one stage"
+        }
+      ]
+    }
   ]
 }

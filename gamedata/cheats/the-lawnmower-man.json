@@ -30,5 +30,40 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "a7cacd59"
+      ],
+      "codes": [
+        {
+          "name": "Enable Cheat Mode",
+          "input": "Up, Right, A, B, A, Down, Left, A, Down",
+          "where": "While paused in a platform level",
+          "effect": "Enables the Level Skip and Cheat Menu codes",
+          "note": "Resume the game afterwards"
+        },
+        {
+          "name": "Level Skip",
+          "input": "B",
+          "where": "While paused, after the Enable Cheat Mode code",
+          "effect": "Skips the level"
+        },
+        {
+          "name": "Cheat Menu",
+          "input": "C",
+          "where": "While paused, after the Enable Cheat Mode code",
+          "effect": "Leaves the level; meant to open a cheat menu"
+        },
+        {
+          "name": "End Level",
+          "input": "A+B+C",
+          "where": "While paused in a platform level",
+          "effect": "Ends the level; needs no other code",
+          "note": "Press the three buttons at the same moment"
+        }
+      ]
+    }
   ]
 }

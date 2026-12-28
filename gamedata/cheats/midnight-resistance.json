@@ -242,5 +242,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "187c6af6",
+        "7600e829",
+        "8f3f6e4d"
+      ],
+      "codes": [
+        {
+          "name": "Level Skip",
+          "input": "Hold C, then press Start; during the game, pause and press A",
+          "where": "Title screen with Start highlighted",
+          "effect": "Each press of A while paused skips to the next level; skipping the last level shows the high scores"
+        }
+      ]
+    }
   ]
 }

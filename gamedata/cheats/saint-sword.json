@@ -182,5 +182,65 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "3960a00f",
+        "44f66bff"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given stage",
+          "rows": [
+            {"password": "IQW1EL", "effect": "Stage 3-1"},
+            {"password": "I0FUSM", "effect": "Stage 3-1, Second Quest"},
+            {"password": "K2J0CK", "effect": "Stage 4-1, Second Quest"},
+            {"password": "KWWKQQ", "effect": "Stage 4-2"},
+            {"password": "O2VNW5", "effect": "Stage 4-2, Second Quest"},
+            {"password": "Q2XWG2", "effect": "Stage 5-1, Second Quest"},
+            {"password": "QW10C2", "effect": "Stage 5-2, Second Quest"},
+            {"password": "S2YY2Y", "effect": "Stage 6-1"},
+            {"password": "RWEFAQ", "effect": "Stage 6-1, Second Quest"},
+            {"password": "S0GZAL", "effect": "Stage 6-2"},
+            {"password": "VYWMU7", "effect": "Stage 6-2, Second Quest"},
+            {"password": "Y3XKWJ", "effect": "Stage 7-1, Second Quest"},
+            {"password": "XXKSIS", "effect": "Stage 7-2, Second Quest"},
+            {"password": "HTVO4Y", "effect": "Chapter 1, Stage 2"},
+            {"password": "I1WCUN", "effect": "Chapter 1, Stage 3"},
+            {"password": "J2J0CJ", "effect": "Chapter 1, Stage 4"},
+            {"password": "N4P2GZ", "effect": "Chapter 1, Stage 4-2"},
+            {"password": "M1MRAE", "effect": "Chapter 1, Stage 5"},
+            {"password": "R352GM", "effect": "Chapter 1, Stage 5-2"},
+            {"password": "R2L0CT", "effect": "Chapter 1, Stage 6"},
+            {"password": "TYL0CR", "effect": "Chapter 1, Stage 6-2"},
+            {"password": "X25DWI", "effect": "Chapter 1, Stage 7"},
+            {"password": "Z25ROQ", "effect": "Chapter 1, Stage 7-2"},
+            {"password": "EOFLST", "effect": "Chapter 2, Stage 1"},
+            {"password": "H2KK2R", "effect": "Chapter 2, Stage 2"},
+            {"password": "K4PVW5", "effect": "Chapter 2, Stage 3"},
+            {"password": "J02ZAY", "effect": "Chapter 2, Stage 4"},
+            {"password": "L1MZAL", "effect": "Chapter 2, Stage 4-2"},
+            {"password": "O2NQ06", "effect": "Chapter 2, Stage 5"},
+            {"password": "R24RMG", "effect": "Chapter 2, Stage 5-2"},
+            {"password": "U4P2G6", "effect": "Chapter 2, Stage 6"},
+            {"password": "W4P2G8", "effect": "Chapter 2, Stage 6-2"},
+            {"password": "Y35F4U", "effect": "Chapter 2, Stage 7"},
+            {"password": "X02CYH", "effect": "Chapter 2, Stage 7-2"}
+          ]
+        },
+        {
+          "name": "Stage and Boss Select",
+          "where": "Password screen",
+          "effect": "Opens a menu to choose a stage, a boss or an ending",
+          "rows": [
+            {"password": "680001", "effect": "Stage, boss and ending select; also changes what happens after a hit"},
+            {"password": "680002", "effect": "Stage, boss and ending select"}
+          ]
+        }
+      ]
+    }
   ]
 }

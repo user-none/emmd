@@ -340,5 +340,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1cfd0383",
+        "866ed9d0",
+        "b813cf0d"
+      ],
+      "codes": [
+        {
+          "name": "Rotate Title Logo",
+          "input": "Hold Down",
+          "where": "Title screen, while the logo turns",
+          "effect": "Turns the logo the other way as long as Down is held"
+        }
+      ]
+    }
   ]
 }

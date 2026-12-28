@@ -106,5 +106,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0c70b0ff",
+        "2e6eec7e",
+        "d02d3282"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "On controller 2: A, C, Down, Right, Up, B",
+          "where": "Title menu with the one and two player options",
+          "effect": "Opens a level select"
+        }
+      ]
+    }
   ]
 }

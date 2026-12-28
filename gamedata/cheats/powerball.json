@@ -73,5 +73,157 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "7adf232f"
+      ],
+      "codes": [
+        {
+          "name": "Four Hidden Teams",
+          "input": "B, B, C, B, B, C",
+          "where": "Team selection screen, on the controller that moves the cursor",
+          "effect": "Opens a third row with four more teams; a chime confirms it",
+          "note": "Then press Down to reach the third row"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "d563e07f"
+      ],
+      "codes": [
+        {
+          "name": "Four Hidden Teams",
+          "input": "Hold B+Down for about 1.5 seconds",
+          "where": "Team selection screen, with the cursor on the second row",
+          "effect": "Opens a third row with four more teams and moves the cursor to it"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "7adf232f",
+        "d563e07f"
+      ],
+      "lists": [
+        {
+          "name": "Sound Test",
+          "where": "League continue password screen, with China selected (Karate in Wrestleball)",
+          "effect": "Opens a sound and music test",
+          "note": "Press Start after entering it",
+          "rows": [
+            {"password": "KWGEN", "effect": "Sound test"}
+          ]
+        },
+        {
+          "name": "U.K. Pirates Passwords",
+          "where": "League continue password screen, with the U.K. Pirates selected",
+          "effect": "Continues a league as the U.K. Pirates at the given game",
+          "note": "In Wrestleball they continue a league as the USA Heavy Boxers, with other opponents",
+          "rows": [
+            {"password": "AALOI", "effect": "Second game, vs. Korea Warriors, 70 bonus points"},
+            {"password": "ONZAQ", "effect": "Third game, vs. Brazil Amazons, 100 bonus points"},
+            {"password": "UAKHM", "effect": "Fourth game, vs. Greece Spartans, 140 bonus points"},
+            {"password": "HMLUI", "effect": "Fifth game, vs. USSR Cossacks, 190 bonus points"}
+          ]
+        },
+        {
+          "name": "More League Passwords",
+          "where": "League continue password screen",
+          "effect": "Continues a league at the given match",
+          "note": "Select the first named team before entering it. Wrestleball uses other team names",
+          "rows": [
+            {"password": "MWAKI", "effect": "The real final game with 995 bonus points"},
+            {"password": "NMURA", "effect": "A picture titled WINDOW VISUALS. Only as the USSR (Wrestle in Wrestleball)"},
+            {"password": "SAITA", "effect": "A screen of moving patterns; Start resets the game. Only as Japan (Namco in Wrestleball)"},
+            {"password": "YIGAF", "effect": "Japan against Korea (Wrestleball: Namco against Judo)"},
+            {"password": "YNZAI", "effect": "Japan against Brazil (Wrestleball: Namco against Taekwon)"},
+            {"password": "YVOAU", "effect": "Japan against Greece (Wrestleball: Namco against Capoeira)"},
+            {"password": "YQSAN", "effect": "Japan against USSR (Wrestleball: Namco against Wrestle)"},
+            {"password": "YECAR", "effect": "Japan against USA (Wrestleball: Namco against Sambo)"},
+            {"password": "YMKAV", "effect": "Japan against UK (Wrestleball: Namco against Boxing)"},
+            {"password": "YIPAB", "effect": "Japan against China (Wrestleball: Namco against Karate)"},
+            {"password": "YNLAQ", "effect": "Japan against Mexico (Wrestleball: Namco against Kung Fu)"},
+            {"password": "YVWAA", "effect": "Japan against Germany (Wrestleball: Namco against Muay Thay)"},
+            {"password": "YQDAE", "effect": "Japan against Canada (Wrestleball: Namco against Sumo)"},
+            {"password": "YETAY", "effect": "Japan against France (Wrestleball: Namco against Martial Arts)"},
+            {"password": "YROBN", "effect": "Korea against Brazil (Wrestleball: Judo against Taekwon)"},
+            {"password": "OBSLR", "effect": "Korea against Greece (Wrestleball: Judo against Capoeira)"},
+            {"password": "YACBV", "effect": "Korea against USSR (Wrestleball: Judo against Wrestle)"},
+            {"password": "WYKEB", "effect": "Korea against USA (Wrestleball: Judo against Sambo)"},
+            {"password": "YFPBQ", "effect": "Korea against UK (Wrestleball: Judo against Boxing)"},
+            {"password": "BULYA", "effect": "Korea against China (Wrestleball: Judo against Karate)"},
+            {"password": "YRWBE", "effect": "Korea against Mexico (Wrestleball: Judo against Kung Fu)"},
+            {"password": "WBDEY", "effect": "Korea against Germany (Wrestleball: Judo against Muay Thay)"},
+            {"password": "YATBM", "effect": "Korea against Canada (Wrestleball: Judo against Sumo)"},
+            {"password": "HYHSF", "effect": "Korea against France (Wrestleball: Judo against Martial Arts)"},
+            {"password": "YNOCR", "effect": "Brazil against Korea (Wrestleball: Taekwon against Judo)"},
+            {"password": "SQCJB", "effect": "Brazil against Greece (Wrestleball: Taekwon against Capoeira)"},
+            {"password": "YEKCQ", "effect": "Brazil against USSR (Wrestleball: Taekwon against Wrestle)"},
+            {"password": "YMPCA", "effect": "Brazil against USA (Wrestleball: Taekwon against Sambo)"},
+            {"password": "EILXE", "effect": "Brazil against UK (Wrestleball: Taekwon against Boxing)"},
+            {"password": "ENWXY", "effect": "Brazil against China (Wrestleball: Taekwon against Karate)"},
+            {"password": "YVDCM", "effect": "Brazil against Mexico (Wrestleball: Taekwon against Kung Fu)"},
+            {"password": "YQTCF", "effect": "Brazil against Germany (Wrestleball: Taekwon against Muay Thay)"},
+            {"password": "LEHPI", "effect": "Brazil against Canada (Wrestleball: Taekwon against Sumo)"},
+            {"password": "LMGPU", "effect": "Brazil against France (Wrestleball: Taekwon against Martial Arts)"},
+            {"password": "ORSHB", "effect": "Greece against Korea (Wrestleball: Capoeira against Judo)"},
+            {"password": "SBCLQ", "effect": "Greece against Brazil (Wrestleball: Capoeira against Taekwon)"},
+            {"password": "YYPEE", "effect": "Greece against USSR (Wrestleball: Capoeira against Wrestle)"},
+            {"password": "BFLWY", "effect": "Greece against USA (Wrestleball: Capoeira against Sambo)"},
+            {"password": "EUWYM", "effect": "Greece against UK (Wrestleball: Capoeira against Boxing)"},
+            {"password": "BRDWF", "effect": "Greece against China (Wrestleball: Capoeira against Karate)"},
+            {"password": "YBTEI", "effect": "Greece against Mexico (Wrestleball: Capoeira against Kung Fu)"},
+            {"password": "HAHOU", "effect": "Greece against Germany (Wrestleball: Capoeira against Muay Thay)"},
+            {"password": "LYGSN", "effect": "Greece against Canada (Wrestleball: Capoeira against Sumo)"},
+            {"password": "HFZOR", "effect": "Greece against France (Wrestleball: Capoeira against Martial Arts)"},
+            {"password": "YVCFA", "effect": "USSR against Korea (Wrestleball: Wrestle against Judo)"},
+            {"password": "YQKFE", "effect": "USSR against Brazil (Wrestleball: Wrestle against Taekwon)"},
+            {"password": "YEPFY", "effect": "USSR against Greece (Wrestleball: Wrestle against Capoeira)"},
+            {"password": "LIWUF", "effect": "USSR against USA (Wrestleball: Wrestle against Sambo)"},
+            {"password": "LNDUI", "effect": "USSR against UK (Wrestleball: Wrestle against Boxing)"},
+            {"password": "LVTUU", "effect": "USSR against China (Wrestleball: Wrestle against Karate)"},
+            {"password": "EQHNN", "effect": "USSR against Mexico (Wrestleball: Wrestle against Kung Fu)"},
+            {"password": "EEGNR", "effect": "USSR against Germany (Wrestleball: Wrestle against Muay Thay)"},
+            {"password": "EMZNV", "effect": "USSR against Canada (Wrestleball: Wrestle against Sumo)"},
+            {"password": "EIONB", "effect": "USSR against France (Wrestleball: Wrestle against Martial Arts)"},
+            {"password": "WBKLY", "effect": "USA against Korea (Wrestleball: Sambo against Judo)"},
+            {"password": "YAPHM", "effect": "USA against Brazil (Wrestleball: Sambo against Taekwon)"},
+            {"password": "BYLSF", "effect": "USA against Greece (Wrestleball: Sambo against Capoeira)"},
+            {"password": "LFWWI", "effect": "USA against USSR (Wrestleball: Sambo against Wrestle)"},
+            {"password": "LRTWN", "effect": "USA against UK (Wrestleball: Sambo against Boxing)"},
+            {"password": "WBHLR", "effect": "USA against China (Wrestleball: Sambo against Karate)"},
+            {"password": "EAGOV", "effect": "USA against Mexico (Wrestleball: Sambo against Kung Fu)"},
+            {"password": "BYZSB", "effect": "USA against Germany (Wrestleball: Sambo against Muay Thay)"},
+            {"password": "EFOOQ", "effect": "USA against Canada (Wrestleball: Sambo against Sumo)"},
+            {"password": "HUSYA", "effect": "USA against France (Wrestleball: Sambo against Martial Arts)"},
+            {"password": "YQPJF", "effect": "UK against Korea (Wrestleball: Boxing against Judo)"},
+            {"password": "EELPI", "effect": "UK against Brazil (Wrestleball: Boxing against Taekwon)"},
+            {"password": "EMWPU", "effect": "UK against Greece (Wrestleball: Boxing against Capoeira)"},
+            {"password": "LIDXN", "effect": "UK against USSR (Wrestleball: Boxing against Wrestle)"},
+            {"password": "LNTXR", "effect": "UK against USA (Wrestleball: Boxing against Sambo)"},
+            {"password": "YQGJB", "effect": "UK against China (Wrestleball: Boxing against Karate)"},
+            {"password": "EEZPQ", "effect": "UK against Mexico (Wrestleball: Boxing against Kung Fu)"},
+            {"password": "EMOPA", "effect": "UK against Germany (Wrestleball: Boxing against Muay Thay)"},
+            {"password": "LISXE", "effect": "UK against Canada (Wrestleball: Boxing against Sumo)"},
+            {"password": "LNCXY", "effect": "UK against France (Wrestleball: Boxing against Martial Arts)"},
+            {"password": "BALOU", "effect": "China against Korea (Wrestleball: Karate against Judo)"},
+            {"password": "EYWSN", "effect": "China against Brazil (Wrestleball: Karate against Taekwon)"},
+            {"password": "BFDOR", "effect": "China against Greece (Wrestleball: Karate against Capoeira)"},
+            {"password": "LUTYV", "effect": "China against USSR (Wrestleball: Karate against Wrestle)"},
+            {"password": "WRHHB", "effect": "China against USA (Wrestleball: Karate against Sambo)"},
+            {"password": "YBGLQ", "effect": "China against UK (Wrestleball: Karate against Boxing)"},
+            {"password": "EYOSE", "effect": "China against Mexico (Wrestleball: Karate against Kung Fu)"},
+            {"password": "HFSWY", "effect": "China against Germany (Wrestleball: Karate against Muay Thay)"},
+            {"password": "LUCYM", "effect": "China against Canada (Wrestleball: Karate against Sumo)"},
+            {"password": "HRKWF", "effect": "China against France (Wrestleball: Karate against Martial Arts)"}
+          ]
+        }
+      ]
+    }
   ]
 }

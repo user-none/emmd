@@ -15,5 +15,28 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "841edbc0",
+        "d8d2efd7"
+      ],
+      "lists": [
+        {
+          "name": "Bonus Level Progress Passwords",
+          "where": "Password line in the options",
+          "effect": "Starts on the main table with bonus levels already complete",
+          "rows": [
+            {"password": "LSRCIE8", "effect": "1 of 6 bonus levels complete, 5 balls, 4,600,000 points"},
+            {"password": "CSABMJM", "effect": "2 of 6 bonus levels complete, 3 balls, 10,000,000 points"},
+            {"password": "DSI36KR", "effect": "3 of 6 bonus levels complete, 4 balls, 14,000,000 points"},
+            {"password": "ETTS8DL", "effect": "4 of 6 bonus levels complete, 9 balls, 18,000,000 points"},
+            {"password": "FT438XR", "effect": "5 of 6 bonus levels complete, 10 balls, 22,000,000 points"},
+            {"password": "HV5395S", "effect": "6 of 6 bonus levels complete, 14 balls, 30,000,000 points"}
+          ]
+        }
+      ]
+    }
   ]
 }

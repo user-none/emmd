@@ -255,5 +255,28 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0b78ca97",
+        "f71b21b4"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Hold Down+A+C, then also hold Start",
+          "where": "Hold the first buttons at power on, add Start at the Press Start screen and release at the difficulty screen",
+          "effect": "Adds panels that lead to each level to the Danger Room, to the right of the start",
+          "note": "Only controller 1 may be plugged in. Crouch at a panel and press C to use it"
+        },
+        {
+          "name": "Full Life",
+          "input": "Have the only controller in port 2 and press Start on it at the difficulty screen; during play press Start",
+          "where": "Difficulty screen after the Level Select code, then during play",
+          "effect": "Restores full life with each press of Start"
+        }
+      ]
+    }
   ]
 }

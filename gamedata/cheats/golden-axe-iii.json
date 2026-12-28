@@ -284,5 +284,34 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1d90dc83",
+        "c7862ea3"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "A, A, A, Start, C, C, C, C, C, C",
+          "where": "Character select screen, within about 1.5 seconds after choosing the character",
+          "effect": "Opens a stage select; Up and Down change the stage number and Start begins",
+          "note": "In a two player game player 2 must enter it. The good ending may not be reachable with this code"
+        },
+        {
+          "name": "License Text (Title Screen)",
+          "input": "Up, C, Up, C, Up, C, C, C, B, A, Left, Down",
+          "where": "Title screen, while PRESS START BUTTON blinks",
+          "effect": "Shows the text PRODUCED BY OR UNDER LICENSE FROM SEGA ENTERPRISES LTD."
+        },
+        {
+          "name": "License Text (Options Screen)",
+          "input": "Up, Down, Left, Right, Up, Down, Left, Right, Up, Down, Left, Right, Up, Down, Left, Right, Up, Down, Left, Right, A, B, C, A, B, C, A, B, C, A, B, C, A, B, C",
+          "where": "Options screen",
+          "effect": "Shows the text PRODUCED BY OR UNDER LICENSE FROM SEGA ENTERPRISES LTD."
+        }
+      ]
+    }
   ]
 }

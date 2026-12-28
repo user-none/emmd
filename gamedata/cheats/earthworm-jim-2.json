@@ -272,5 +272,230 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "af235fdf",
+        "d57f8ba7"
+      ],
+      "codes": [
+        {
+          "name": "Bright Pause Screen",
+          "input": "A, A, A, A, B, B, B, B",
+          "where": "While paused",
+          "effect": "Brightens the pause screen"
+        },
+        {
+          "name": "Configuration Menu",
+          "input": "A, C, C, A, B, A, B, Left",
+          "where": "While paused",
+          "effect": "Opens a configuration menu"
+        },
+        {
+          "name": "Debug Mode",
+          "input": "A, B, C, C, B, A, B, B",
+          "where": "While paused",
+          "effect": "Enables debug mode"
+        },
+        {
+          "name": "Extra Life",
+          "input": "A, B, C, C, C, A, A, B",
+          "where": "While paused",
+          "effect": "Adds a life",
+          "note": "Can be used any number of times"
+        },
+        {
+          "name": "One-Time Extra Life",
+          "input": "A, B, C, C, C, A, A, A",
+          "where": "While paused",
+          "effect": "Adds a life",
+          "note": "Works once"
+        },
+        {
+          "name": "Energy Refill",
+          "input": "A, B, C, A, B, C, A, A",
+          "where": "While paused",
+          "effect": "Refills energy",
+          "note": "Can be used any number of times"
+        },
+        {
+          "name": "One-Time Energy Refill",
+          "input": "A, B, C, A, B, C, A, B",
+          "where": "While paused",
+          "effect": "Refills energy",
+          "note": "Works once"
+        },
+        {
+          "name": "Ammo Refill",
+          "input": "C, B, B, A, C, B, A, A",
+          "where": "While paused",
+          "effect": "Refills ammo to 5000",
+          "note": "Can be used any number of times"
+        },
+        {
+          "name": "One-Time Ammo Refill",
+          "input": "C, B, B, A, C, B, B, A",
+          "where": "While paused",
+          "effect": "Refills ammo to 5000",
+          "note": "Works once"
+        },
+        {
+          "name": "Money Worm",
+          "input": "C, A, B, A, B, A, C, A",
+          "where": "While paused",
+          "effect": "Gives a money worm, up to nine",
+          "note": "Can be used any number of times"
+        },
+        {
+          "name": "Extra Continue",
+          "input": "A, A, C, C, B, A, Left, Right",
+          "where": "While paused",
+          "effect": "Adds a continue, up to five",
+          "note": "Can be used any number of times"
+        },
+        {
+          "name": "Invulnerability Toggle",
+          "input": "A, A, A, A, Left, Right, Right, Left",
+          "where": "While paused",
+          "effect": "Turns invulnerability on or off"
+        },
+        {
+          "name": "Warp to Peter Pan",
+          "input": "C, B, C, Left, Right, Left, A, B",
+          "where": "While paused",
+          "effect": "Jumps to Peter Pan"
+        },
+        {
+          "name": "Warp to Abduction",
+          "input": "Down, A, C, Left, Right, Down, A, C",
+          "where": "While paused",
+          "effect": "Jumps to Abduction"
+        },
+        {
+          "name": "Warp to Inflated Head",
+          "input": "B, B, C, A, B, C, Left, Right",
+          "where": "While paused",
+          "effect": "Jumps to Inflated Head"
+        },
+        {
+          "name": "Warp to Sally",
+          "input": "A, B, C, C, Up, C, Left, Right",
+          "where": "While paused",
+          "effect": "Jumps to Sally"
+        },
+        {
+          "name": "Warp to Soil",
+          "input": "A, A, C, C, B, B, A, A",
+          "where": "While paused",
+          "effect": "Jumps to Soil"
+        },
+        {
+          "name": "Warp to Meat",
+          "input": "C, C, Down, Down, A, Right, Right, Left",
+          "where": "While paused",
+          "effect": "Jumps to Meat"
+        },
+        {
+          "name": "Warp to Unzip",
+          "input": "C, A, C, A, B, A, A, Up",
+          "where": "While paused",
+          "effect": "Jumps to Unzip"
+        },
+        {
+          "name": "Plasma Gun",
+          "input": "C, C, C, C, A, A, A, B",
+          "where": "While paused",
+          "effect": "Gives the plasma gun"
+        },
+        {
+          "name": "3 Shot Gun",
+          "input": "C, C, C, C, A, A, A, C",
+          "where": "While paused",
+          "effect": "Gives the three shot gun"
+        },
+        {
+          "name": "Homing Gun",
+          "input": "C, C, C, C, A, A, B, A",
+          "where": "While paused",
+          "effect": "Gives the homing gun"
+        },
+        {
+          "name": "Bubble Gun",
+          "input": "C, C, C, C, A, A, B, B",
+          "where": "While paused",
+          "effect": "Gives the bubble gun"
+        },
+        {
+          "name": "Nuke Gun",
+          "input": "C, C, C, C, A, A, B, C",
+          "where": "While paused",
+          "effect": "Gives the nuke gun"
+        },
+        {
+          "name": "Teleport Mucus Bomb",
+          "input": "C, A, B, C, A, B, Up, Down",
+          "where": "While paused",
+          "effect": "Places a teleport mucus bomb at Jim's position"
+        },
+        {
+          "name": "Manta Shield",
+          "input": "Hold A+B+Up",
+          "where": "During play",
+          "effect": "Protects Jim for a few seconds",
+          "note": "Needs the default button layout. There is a short wait before it works again"
+        },
+        {
+          "name": "Map Mode",
+          "input": "A, C, C, B, A, A, B, Up",
+          "where": "While paused",
+          "effect": "The D-pad scrolls through the level and A resumes play at that point"
+        },
+        {
+          "name": "One-Time Money Worm",
+          "input": "C, A, C, A, C, A, C, A",
+          "where": "While paused",
+          "effect": "Gives a money worm, up to nine",
+          "note": "Works once"
+        },
+        {
+          "name": "Warp to Puppies One",
+          "input": "C, C, C, C, C, C, A, A",
+          "where": "While paused",
+          "effect": "Jumps to Puppies One"
+        },
+        {
+          "name": "Warp to Puppies Two",
+          "input": "Left, Right, B, C, C, Left, Right, A",
+          "where": "While paused",
+          "effect": "Jumps to Puppies Two"
+        },
+        {
+          "name": "Warp to Puppies Three",
+          "input": "Right, Right, A, B, C, Left, Right, A",
+          "where": "While paused",
+          "effect": "Jumps to Puppies Three"
+        },
+        {
+          "name": "Warp to ISO",
+          "input": "A, B, C, Right, Right, Right, Right, Right",
+          "where": "While paused",
+          "effect": "Jumps to ISO"
+        },
+        {
+          "name": "Warp to Run Jim Run",
+          "input": "B, B, C, Left, Left, Left, Left, Right",
+          "where": "While paused",
+          "effect": "Jumps to Run Jim Run"
+        },
+        {
+          "name": "One-Time Extra Continue",
+          "input": "A, A, C, C, B, A, Left, Left",
+          "where": "While paused",
+          "effect": "Adds a continue, up to five",
+          "note": "Works once"
+        }
+      ]
+    }
   ]
 }

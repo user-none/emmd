@@ -16,5 +16,57 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1227b2b2",
+        "2f9faa1d"
+      ],
+      "codes": [
+        {
+          "name": "Practice Mode",
+          "input": "Left",
+          "where": "Mode menu that opens after pressing Start at the title",
+          "effect": "Shows a second menu to practice the Obstacle Course, Bowling or Montana Hitting events",
+          "note": "Right also works; Left or Right again switches back"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "1227b2b2",
+        "2f9faa1d"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, under Story",
+          "note": "The password is a sequence of four characters",
+          "rows": [
+            {"password": "Plucky, Montana Max, Elmyra, Buster", "effect": "Level 2, Basketball"},
+            {"password": "Elmyra, Babs, Hampton, Plucky", "effect": "Level 3, Montana Hitting"},
+            {"password": "Babs, Buster, Montana Max, Elmyra", "effect": "Level 4, Soccer"},
+            {"password": "Buster, Hampton, Plucky, Montana Max", "effect": "Level 5, Basketball"},
+            {"password": "Elmyra, Plucky, Babs, Hampton", "effect": "Level 6, Obstacle Course"},
+            {"password": "Plucky, Elmyra, Hampton, Babs", "effect": "Level 7, Soccer"},
+            {"password": "Montana Max, Plucky, Elmyra, Buster", "effect": "Level 8, Bowling"},
+            {"password": "Hampton, Babs, Buster, Montana Max", "effect": "Level 9, Basketball"}
+          ]
+        },
+        {
+          "name": "More Passwords",
+          "where": "Password screen, under Story",
+          "note": "The password is a sequence of four characters",
+          "rows": [
+            {"password": "Buster, Buster, Buster, Buster", "effect": "First match"},
+            {"password": "Babs, Plucky, Buster, Hampton", "effect": "View the winning scene"},
+            {"password": "Montana Max, Montana Max, Elmyra, Elmyra", "effect": "View the credits"}
+          ]
+        }
+      ]
+    }
   ]
 }

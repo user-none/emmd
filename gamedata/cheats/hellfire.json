@@ -133,5 +133,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "184018f9",
+        "cf30acec",
+        "ff095325"
+      ],
+      "codes": [
+        {
+          "name": "Expert Mode",
+          "input": "Set difficulty to Hard and press nothing for about one minute",
+          "where": "Options screen",
+          "effect": "Changes the difficulty to YEA RIGHT and starts the game with 99 continues"
+        }
+      ]
+    }
   ]
 }

@@ -104,5 +104,33 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1a761e67",
+        "306861a2"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Menu",
+          "input": "Hold Up+Left+A+C while pressing Reset or powering on, release, then press B on the title screen",
+          "where": "While powering on or resetting, then the title screen",
+          "effect": "Opens a test screen with music, sound effects, game map, infinite lives and invincibility"
+        },
+        {
+          "name": "Level Skip",
+          "input": "A+C",
+          "where": "While paused, after holding Up+Left+A+C while powering on",
+          "effect": "Skips the level"
+        },
+        {
+          "name": "Restart",
+          "input": "A+B+C",
+          "where": "While paused, after holding Up+Left+A+C while powering on",
+          "effect": "Restarts the game when the buttons are released"
+        }
+      ]
+    }
   ]
 }

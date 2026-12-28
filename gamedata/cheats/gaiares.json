@@ -171,5 +171,68 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "2c612fbd",
+        "5d8bf68b",
+        "d5274dac"
+      ],
+      "codes": [
+        {
+          "name": "Invincibility",
+          "input": "Hold A+C, then press Left",
+          "where": "While paused",
+          "effect": "Turns invincibility on or off",
+          "note": "Must be repeated on each level"
+        },
+        {
+          "name": "Configuration Mode",
+          "input": "Hold A, then press Start",
+          "where": "Title screen",
+          "effect": "Opens the configuration screen with difficulty, music test, sound test and language"
+        },
+        {
+          "name": "Level Select",
+          "input": "Set B.G.M. to 18, then hold A on controller 2 and exit",
+          "where": "Configuration Mode screen",
+          "effect": "Opens a stage select when the game is started; also enables Weapon Select and Full Weapon Power",
+          "note": "Needs a second controller"
+        },
+        {
+          "name": "Weapon Select",
+          "input": "Hold Up, then press A",
+          "where": "While paused, after the Level Select code",
+          "effect": "Changes to the next weapon with each press of A"
+        },
+        {
+          "name": "Full Weapon Power",
+          "input": "Hold Up, then press C, C",
+          "where": "While paused, after the Level Select code",
+          "effect": "Raises the weapon power by one step with each press of C, up to full",
+          "note": "Pressing C at full power sets it back to the lowest step"
+        },
+        {
+          "name": "T-Braster Weapon",
+          "input": "Fire the TOZ 6 times without hitting an enemy, then capture an enemy",
+          "where": "During play",
+          "effect": "Gives the heat seeking T-Braster weapon"
+        },
+        {
+          "name": "Hidden Picture",
+          "input": "Set B.G.M. to 15, S.E. to 26 and the language to English, then hold Up and C on controller 2 and exit",
+          "where": "Configuration Mode screen",
+          "effect": "Shows a hidden picture until Start is pressed",
+          "note": "Needs a second controller"
+        },
+        {
+          "name": "A-Bullet Weapon",
+          "input": "Pause 8 times, then capture an enemy with the TOZ before any TOZ shot misses",
+          "where": "During play",
+          "effect": "Gives the A-Bullet weapon"
+        }
+      ]
+    }
   ]
 }

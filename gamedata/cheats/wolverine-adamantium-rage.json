@@ -174,5 +174,28 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "d2437bb7"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Enter Password in the options",
+          "effect": "Starts at the given level",
+          "note": "Enter each _ as a space, and set all unused places to a space",
+          "rows": [
+            {"password": "MARIKO", "effect": "Level 2"},
+            {"password": "MADRIPOOR", "effect": "Level 5"},
+            {"password": "SILVER_FOX", "effect": "Level 3"},
+            {"password": "DEPARTMENT_H", "effect": "Level 4"},
+            {"password": "ASANO", "effect": "Level 6"},
+            {"password": "THE_HUDSONS", "effect": "Level 7"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -736,5 +736,39 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "aa68a92e"
+      ],
+      "lists": [
+        {
+          "name": "View Ending",
+          "where": "Password screen, from Continue Game in Progress",
+          "effect": "Loads a game from which the ending can be reached at once",
+          "note": "After loading, fly to X 21, Y 38 on Continentia, land and choose Search the Area. B flies and lands, A opens the menu",
+          "rows": [
+            {"password": "YXZ-YZ-VZC JAH-DO-MBP YRO-PB-6HW 276-3W-PNT 3YW-X7-5QG VVR-TQ-PON DA9-64-8RC", "effect": "Game ready for the ending"}
+          ]
+        },
+        {
+          "name": "Huge Army",
+          "where": "Password screen, from Continue Game in Progress",
+          "effect": "Loads a game with a very large army and three enemies left to defeat",
+          "rows": [
+            {"password": "VRP-06-3TQ FT3-VE-M6N DG1-ZZ-7B1 MOE-8W-CQR WOA-BD-EHX DCE-FH-Y22 VW1-JL-MF6", "effect": "Huge army, three enemies left"}
+          ]
+        },
+        {
+          "name": "Huge Army, 5 Artifacts",
+          "where": "Password screen, from Continue Game in Progress",
+          "effect": "Loads the same game as Huge Army, with 5 artifacts instead of 7",
+          "rows": [
+            {"password": "VRP-06-8TQ FT3-VE-M6N DG1-ZZ-7BL MOE-8W-CQR WOA-BD-EHX DCE-FH-Y22 VW1-JL-MF6", "effect": "Huge army with 5 artifacts"}
+          ]
+        }
+      ]
+    }
   ]
 }

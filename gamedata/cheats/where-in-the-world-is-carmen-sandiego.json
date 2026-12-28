@@ -1,0 +1,50 @@
+{
+  "passwords": [
+    {
+      "crc32": [
+        "7d4450ad",
+        "eef372e8"
+      ],
+      "lists": [
+        {
+          "name": "Rank Passwords",
+          "where": "Security access code, when logging in with a name",
+          "effect": "Starts with the given rank and number of solved cases",
+          "note": "Capital and small letters must match",
+          "rows": [
+            {"password": "bbv", "effect": "Rookie, solved cases: 0"},
+            {"password": "dbt", "effect": "Sleuth, solved cases: 1"},
+            {"password": "fbs", "effect": "Sleuth, solved cases: 2"},
+            {"password": "gbr", "effect": "Sleuth, solved cases: 3"},
+            {"password": "kbB", "effect": "Sleuth, solved cases: 4"},
+            {"password": "mbz", "effect": "Private Eye, solved cases: 5"},
+            {"password": "nbx", "effect": "Private Eye, solved cases: 6"},
+            {"password": "pbw", "effect": "Private Eye, solved cases: 7"},
+            {"password": "rbg", "effect": "Private Eye, solved cases: 8"},
+            {"password": "sbf", "effect": "Private Eye, solved cases: 9"},
+            {"password": "tbd", "effect": "Private Eye, solved cases: 10"},
+            {"password": "vbb", "effect": "Private Eye, solved cases: 11"},
+            {"password": "wbp", "effect": "Investigator, solved cases: 12"},
+            {"password": "xbn", "effect": "Investigator, solved cases: 13"},
+            {"password": "zbm", "effect": "Investigator, solved cases: 14"},
+            {"password": "Bbk", "effect": "Investigator, solved cases: 15"},
+            {"password": "DbS", "effect": "Investigator, solved cases: 16"},
+            {"password": "FbR", "effect": "Investigator, solved cases: 17"},
+            {"password": "GbP", "effect": "Investigator, solved cases: 18"},
+            {"password": "HbN", "effect": "Investigator, solved cases: 19"},
+            {"password": "JbZ", "effect": "Ace Detective, solved cases: 20"},
+            {"password": "KbX", "effect": "Ace Detective, solved cases: 21"},
+            {"password": "LbW", "effect": "Ace Detective, solved cases: 22"},
+            {"password": "MbT", "effect": "Ace Detective, solved cases: 23"},
+            {"password": "NbH", "effect": "Ace Detective, solved cases: 24"},
+            {"password": "PbG", "effect": "Ace Detective, solved cases: 25"},
+            {"password": "RbF", "effect": "Ace Detective, solved cases: 26"},
+            {"password": "SbD", "effect": "Ace Detective, solved cases: 27"},
+            {"password": "TbM", "effect": "Ace Detective, solved cases: 28"},
+            {"password": "WbL", "effect": "Ace Detective, solved cases: 29"}
+          ]
+        }
+      ]
+    }
+  ]
+}

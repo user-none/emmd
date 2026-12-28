@@ -821,5 +821,89 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "24ab4c3a",
+        "582e0bf7",
+        "7b905383",
+        "92d8817d",
+        "f23ad4b3"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "In the sound test play 19, 65, 09, 17 with B or C",
+          "where": "Options screen",
+          "effect": "Unlocks the level select",
+          "note": "Then press Start to return to the title screen, choose a one player game, hold A and press Start"
+        },
+        {
+          "name": "Extra Continues",
+          "input": "In the sound test play 01, 01, 02, 04, then highlight Player Select and press Start",
+          "where": "Options screen, after the Level Select code",
+          "effect": "Gives 15 continues"
+        },
+        {
+          "name": "All Chaos Emeralds / Super Sonic",
+          "input": "In the sound test play 04, 01, 02, 06",
+          "where": "Level select screen, after the Level Select code",
+          "effect": "Gives all Chaos Emeralds; the emerald music confirms it",
+          "note": "Collect 50 rings and jump to turn into Super Sonic"
+        },
+        {
+          "name": "Debug Mode",
+          "input": "In the sound test play 01, 09, 09, 02, 01, 01, 02, 04, then select a level, hold A and press Start",
+          "where": "Level select screen, after the Level Select code",
+          "effect": "Turns on debug mode with coordinates and object count on screen; Sonic is invincible",
+          "note": "Keep A held until the level starts"
+        },
+        {
+          "name": "Debug Object Placement",
+          "input": "B",
+          "where": "During play, after the Debug Mode code",
+          "effect": "Turns Sonic into an object that can be placed in the level",
+          "note": "A changes the object, C places it, B returns to Sonic"
+        },
+        {
+          "name": "Slow Motion",
+          "input": "Hold B",
+          "where": "While paused, after the Level Select code",
+          "effect": "Runs the game slowly while held"
+        },
+        {
+          "name": "Restart",
+          "input": "A",
+          "where": "While paused, after the Level Select code",
+          "effect": "Returns to the title screen"
+        },
+        {
+          "name": "Frame Advance",
+          "input": "C",
+          "where": "While paused, after the Level Select code",
+          "effect": "Moves the game forward one frame"
+        },
+        {
+          "name": "Toggle Tails or Miles",
+          "input": "Up, Down, Down, Down, Up",
+          "where": "Title screen",
+          "effect": "Switches the name on the menus between Tails and Miles; a ring sound confirms it"
+        },
+        {
+          "name": "Super Sonic With Debug Mode",
+          "input": "In the sound test play 01, 09, 09, 02, 01, 01, 02, 04, then 03, 04, 01, 02, 06",
+          "where": "Level select screen, after the Level Select code",
+          "effect": "Turns on debug mode and gives all Chaos Emeralds",
+          "note": "Create 50 rings in debug mode and jump to turn into Super Sonic. To change back, make an item box, jump on it as Super Sonic, then get hit"
+        },
+        {
+          "name": "Night Mode",
+          "input": "Hold C, then press Start",
+          "where": "Level select screen, with a level highlighted, after the Debug Mode code",
+          "effect": "Plays the level with dark colors"
+        }
+      ]
+    }
   ]
 }

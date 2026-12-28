@@ -157,5 +157,44 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1318e923",
+        "17da0354",
+        "2bb02a7d",
+        "7a6027b8",
+        "e45a15f4"
+      ],
+      "codes": [
+        {
+          "name": "Invincibility",
+          "input": "Press C on sounds 3, 12, 17, 2, 2, 10, 2, 7, 7, 11",
+          "where": "Jukebox on the options screen",
+          "effect": "The player cannot be hurt; a voice confirms the code"
+        },
+        {
+          "name": "Level Select",
+          "input": "Press C on sounds 14, 15, 18, 5, 13, 1, 3, 18, 15, 6",
+          "where": "Jukebox on the options screen",
+          "effect": "Unlocks the level select; a voice confirms the code",
+          "note": "Then press C on sound 1 to 6 to pick the starting stage"
+        },
+        {
+          "name": "View Credits",
+          "input": "A+B+C",
+          "where": "Options screen",
+          "effect": "Shows the credits"
+        },
+        {
+          "name": "Sketch Fart",
+          "input": "Tap Down repeatedly",
+          "where": "During play, standing still",
+          "effect": "Sketch sometimes passes gas when crouching",
+          "note": "Do not hold Left or Right"
+        }
+      ]
+    }
   ]
 }

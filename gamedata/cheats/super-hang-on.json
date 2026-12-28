@@ -306,5 +306,53 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "3877d107",
+        "7e892199",
+        "cb2201a3"
+      ],
+      "codes": [
+        {
+          "name": "Secret Options",
+          "input": "Hold A, then press C, C",
+          "where": "Title screen",
+          "effect": "Opens a menu with difficulty, time, language and sound test",
+          "note": "The first C opens the mode menu; press the second one there. Start leaves the secret menu"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "3877d107",
+        "7e892199",
+        "cb2201a3"
+      ],
+      "lists": [
+        {
+          "name": "Passwords",
+          "where": "Password screen",
+          "note": "Choose Original mode after entering, unless the entry says Arcade mode",
+          "rows": [
+            {"password": "6FF3F546F35564 FFOSLPIMFJEDGH", "effect": "Original mode ending; choose Race to see it"},
+            {"password": "6FF3F546F35564 FFOSLPIMFJEDGH", "effect": "Fully upgraded bike in Arcade mode (select Arcade mode after entering)"},
+            {"password": "69F1A122F05101 DFJNCG9D6DJEHW", "effect": "Against Mia Ferraru, 5 wins, 1 loss, $34,400; Race moves on to Jose Alverez"},
+            {"password": "5723B345135242 BCKMCG9D7DDQNL", "effect": "Against Hans Braun, 5 wins, 0 losses, $135,300; Race moves on to Marie Lefoure"}
+          ]
+        },
+        {
+          "name": "Most Money",
+          "where": "Password screen",
+          "note": "Choose Original mode after entering",
+          "rows": [
+            {"password": "69F1A122F05101 DFOSLPIMFJGHLL", "effect": "Original mode with $9,999,999,900, 5 wins and 1 loss"}
+          ]
+        }
+      ]
+    }
   ]
 }

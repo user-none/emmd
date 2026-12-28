@@ -1,0 +1,50 @@
+{
+  "passwords": [
+    {
+      "crc32": [
+        "512ade32"
+      ],
+      "lists": [
+        {
+          "name": "Expert Mode",
+          "where": "Password screen",
+          "effect": "Starts at the first level with stronger enemies",
+          "note": "After the password, choose One Player Game and press Start",
+          "rows": [
+            {"password": "MRRYPN", "effect": "Expert mode"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "note": "After the password, choose One Player Game and press Start",
+          "rows": [
+            {"password": "DCCPMH", "effect": "Enter the Foundation"},
+            {"password": "MDRKJP", "effect": "Internal Life Foundation"},
+            {"password": "STSPPC", "effect": "Security Zone 2"},
+            {"password": "QPMJCV", "effect": "Carnage Resting Place"}
+          ]
+        },
+        {
+          "name": "Level Select",
+          "where": "Password screen",
+          "effect": "One Player Game opens a list of 18 levels",
+          "note": "The game cannot be finished normally with this on",
+          "rows": [
+            {"password": "SCBCRS", "effect": "Level select"}
+          ]
+        },
+        {
+          "name": "99 Lives",
+          "where": "Password screen",
+          "note": "After the password, choose One Player Game and press Start",
+          "rows": [
+            {"password": "BLCKYC", "effect": "Start with 99 lives"},
+            {"password": "GNMN79", "effect": "Start with 99 lives and the level select"}
+          ]
+        }
+      ]
+    }
+  ]
+}

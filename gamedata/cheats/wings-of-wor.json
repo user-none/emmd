@@ -103,5 +103,42 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "03405102",
+        "1b69241f",
+        "210a2fcd"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Hold A",
+          "where": "Options screen, with Control highlighted",
+          "effect": "Opens a screen to choose the starting stage, 1 to 5",
+          "note": "Hold for about ten seconds"
+        },
+        {
+          "name": "Infinite Credits",
+          "input": "Hold Left+A+C",
+          "where": "When Game Over appears, until the continue screen",
+          "effect": "Continues without using a credit"
+        },
+        {
+          "name": "Easy Difficulty",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Options screen, with Game Level highlighted",
+          "effect": "Sets the lowest difficulty"
+        },
+        {
+          "name": "View Ending",
+          "input": "Hold Left+C on controller 2",
+          "where": "Title screen menu",
+          "effect": "Starts the sequence shown after the last stage",
+          "note": "Hold for about 59 seconds, until just before the menu times out"
+        }
+      ]
+    }
   ]
 }

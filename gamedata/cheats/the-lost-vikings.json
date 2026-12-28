@@ -1,0 +1,68 @@
+{
+  "passwords": [
+    {
+      "crc32": [
+        "1f14efc6",
+        "63729b74",
+        "7ba49edb"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "note": "The game shows no level numbers; here the first level counts as 0",
+          "rows": [
+            {"password": "TLPT", "effect": "Level 2"},
+            {"password": "GRND", "effect": "Level 3"},
+            {"password": "TRSS", "effect": "Level 6"},
+            {"password": "CVRN", "effect": "Level 8"},
+            {"password": "BBLS", "effect": "Level 9"},
+            {"password": "TR33", "effect": "Level 10"},
+            {"password": "VLCN", "effect": "Level 11"},
+            {"password": "QCKS", "effect": "Level 12"},
+            {"password": "PHR0", "effect": "Level 13"},
+            {"password": "SPKS", "effect": "Level 15"},
+            {"password": "JMNN", "effect": "Level 16"},
+            {"password": "SNDS", "effect": "Level 17"},
+            {"password": "TMPL", "effect": "Level 18"},
+            {"password": "TTRS", "effect": "Level 19"},
+            {"password": "JLLY", "effect": "Level 20"},
+            {"password": "PLNG", "effect": "Level 21"},
+            {"password": "BTRY", "effect": "Level 22"},
+            {"password": "JNKR", "effect": "Level 23"},
+            {"password": "RVTS", "effect": "Level 24"},
+            {"password": "CBLT", "effect": "Level 25"},
+            {"password": "SMRT", "effect": "Level 27"},
+            {"password": "V8TR", "effect": "Level 28"},
+            {"password": "NFL8", "effect": "Level 29"},
+            {"password": "CMB0", "effect": "Level 31"},
+            {"password": "8BLL", "effect": "Level 32"},
+            {"password": "TRDR", "effect": "Level 33"},
+            {"password": "FNTM", "effect": "Level 34"},
+            {"password": "WRLR", "effect": "Level 35"},
+            {"password": "PDDY", "effect": "Level 36"},
+            {"password": "TRPD", "effect": "Level 37"},
+            {"password": "TFFF", "effect": "Level 38"},
+            {"password": "FRGT", "effect": "Level 39"},
+            {"password": "4RN4", "effect": "Level 40"},
+            {"password": "MSTR", "effect": "Level 41"},
+            {"password": "LLM0", "effect": "Level 4"},
+            {"password": "FL0T", "effect": "Level 5"},
+            {"password": "PRHS", "effect": "Level 7"},
+            {"password": "C1R0", "effect": "Level 14"},
+            {"password": "H0PP", "effect": "Level 26"},
+            {"password": "WKYY", "effect": "Level 30"}
+          ]
+        },
+        {
+          "name": "First Levels",
+          "where": "Password screen",
+          "rows": [
+            {"password": "STRT", "effect": "Level 0, the first level"},
+            {"password": "GR8T", "effect": "Level 1, the second level"}
+          ]
+        }
+      ]
+    }
+  ]
+}

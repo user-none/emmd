@@ -37,5 +37,27 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "5f872737",
+        "c2e05acb"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "HDZT", "effect": "Level 4"},
+            {"password": "WGBX", "effect": "Level 5"},
+            {"password": "RDFK", "effect": "Level 6"},
+            {"password": "BGWY", "effect": "Level 2"},
+            {"password": "PSKJ", "effect": "Level 3"}
+          ]
+        }
+      ]
+    }
   ]
 }

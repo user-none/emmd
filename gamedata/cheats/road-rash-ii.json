@@ -1094,5 +1094,185 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0876e992",
+        "6cfa9048",
+        "7b29c209",
+        "9a5723b6",
+        "c25abd9e"
+      ],
+      "codes": [
+        {
+          "name": "Super Bike",
+          "input": "Hold Up+A+C, then press Start",
+          "where": "Title screen",
+          "effect": "Starts with the Wild Thing 2000, a 200 mph bike with unlimited nitros that cannot spin or slide out",
+          "note": "Hold the buttons until Press Start appears. Works on either controller and gives the bike to both players"
+        },
+        {
+          "name": "Level Advance",
+          "input": "Raise the 5th character of the password by one to four and the 8th by the same amount; if the password is invalid, try other 8th characters",
+          "where": "Password screen, with a password from a game with no races qualified",
+          "effect": "Moves the password ahead one level for each step",
+          "note": "The 5th character is the level and cannot go above 5"
+        },
+        {
+          "name": "Extra Money",
+          "input": "Change the first four characters of the password to E430 and keep the rest",
+          "where": "Password screen, with the initial password 00D8 110N",
+          "effect": "Gives $292,000"
+        },
+        {
+          "name": "Raise Money by Editing the Password",
+          "input": "Raise the 1st character of the password in steps of two and lower the 2nd by the same amount",
+          "where": "Password screen, with a valid password",
+          "effect": "Adds $38,400 for each step",
+          "note": "Characters run from 0 to 9, then A to V. The 2nd character has to be 2 or more and the 1st must not go above F"
+        },
+        {
+          "name": "Change Bike by Editing the Password",
+          "input": "Raise the 6th character of the password in steps of two and lower the 4th by the same amount",
+          "where": "Password screen, with a valid password",
+          "effect": "Gives the next bike for each step and takes $10",
+          "note": "Characters run from 0 to 9, then A to V. The 4th character has to be 2 or more. For the Wild Thing 2000 start from the first bike, set the 6th character to V and raise the 4th by two"
+        },
+        {
+          "name": "Mark Tracks as Qualified by Editing the Password",
+          "input": "Set the 7th character of the password to the wanted track value (N is all but Arizona), then try 8th characters until the password is accepted",
+          "where": "Password screen, with a valid password",
+          "effect": "Marks the chosen tracks as already qualified",
+          "note": "Add up the tracks: Alaska 1, Hawaii 2, Tennessee 4, Arizona 8, Vermont 16. The characters 0 to 9 stand for 0 to 9, A to V for 10 to 31"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "0876e992",
+        "6cfa9048",
+        "7b29c209",
+        "9a5723b6",
+        "c25abd9e"
+      ],
+      "lists": [
+        {
+          "name": "Bonus Level",
+          "where": "Password screen in the game options",
+          "effect": "Starts at level 5 with only Arizona left to qualify",
+          "rows": [
+            {"password": "8PC8 5VNE", "effect": "Level 5 with all tracks but Arizona qualified"}
+          ]
+        },
+        {
+          "name": "Super Bike Passwords",
+          "where": "Password screen in the game options",
+          "effect": "Starts with the Wild Thing 2000",
+          "rows": [
+            {"password": "00DA 1V0N", "effect": "Wild Thing 2000 and $1,010, level 1"},
+            {"password": "025P 1V55", "effect": "Wild Thing 2000 and $3,000, level 1"},
+            {"password": "0743 2U1F", "effect": "Wild Thing 2000 and $8,010, level 2"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen in the game options",
+          "effect": "Starts at the given level and track",
+          "note": "The passwords use both the letter O and zero",
+          "rows": [
+            {"password": "00D8 110N", "effect": "Level 1, Alaska"},
+            {"password": "00OH 101B", "effect": "Level 1, Hawaii"},
+            {"password": "035P 1130", "effect": "Level 1, Tennessee"},
+            {"password": "02J0 117G", "effect": "Level 1, Arizona"},
+            {"password": "02U9 10F5", "effect": "Level 1, Vermont"},
+            {"password": "05BH Q10S", "effect": "Level 2, Alaska"},
+            {"password": "038B IM1V", "effect": "Level 2, Hawaii"},
+            {"password": "041Q AN33", "effect": "Level 2, Tennessee"},
+            {"password": "05RB 2N73", "effect": "Level 2, Arizona"},
+            {"password": "06IR QMFC", "effect": "Level 2, Vermont"},
+            {"password": "08DA 3N0P", "effect": "Level 3, Alaska"},
+            {"password": "0AUB 3M1D", "effect": "Level 3, Hawaii"},
+            {"password": "06A4 3C30", "effect": "Level 3, Tennessee"},
+            {"password": "08T4 RD7M", "effect": "Level 3, Arizona"},
+            {"password": "0DE5 RCF8", "effect": "Level 3, Vermont"},
+            {"password": "0G04 KC0K", "effect": "Level 4, Alaska"},
+            {"password": "09ET C918", "effect": "Level 4, Hawaii"},
+            {"password": "0DQD 49FE", "effect": "Level 4, Vermont, with the Banzai 7.11 and $17,500"},
+            {"password": "0J4T 4976", "effect": "Level 4, Arizona"},
+            {"password": "0NGD 49FE", "effect": "Level 4, Vermont"},
+            {"password": "EVVU 5UUJ", "effect": "Level 5, Alaska"},
+            {"password": "EVVU 5UTG", "effect": "Level 5, Hawaii"},
+            {"password": "EVVU 5URM", "effect": "Level 5, Tennessee"},
+            {"password": "EVVU 5UNQ", "effect": "Level 5, Arizona"},
+            {"password": "EVVU 5UF2", "effect": "Level 5, Vermont"}
+          ]
+        },
+        {
+          "name": "Bike Passwords",
+          "where": "Password screen in the game options",
+          "effect": "Starts with the given bike and $50,000",
+          "rows": [
+            {"password": "26GH 100A", "effect": "Shuriken 400"},
+            {"password": "27GH 120D", "effect": "Panda 500"},
+            {"password": "26HH 140F", "effect": "Shuriken TT 250"},
+            {"password": "27HH 160I", "effect": "Panda 900"},
+            {"password": "26GG P90A", "effect": "Banzai 7.11"},
+            {"password": "27GG PB0D", "effect": "Banzai 600N"},
+            {"password": "26HG 1D0N", "effect": "Banzai 750N"},
+            {"password": "27HG PF0I", "effect": "Shuriken 1000N"},
+            {"password": "26GH 1H0R", "effect": "Banzai 7.11N"},
+            {"password": "27GH PJ0M", "effect": "Diablo 1000N"},
+            {"password": "26HH PL0O", "effect": "Panda 600"},
+            {"password": "27HH 1N03", "effect": "Banzai 600"},
+            {"password": "26GG PO0P", "effect": "Banzai 750"},
+            {"password": "27GG 1Q04", "effect": "Shuriken 1000"},
+            {"password": "26HG 1S06", "effect": "Diablo 1000"},
+            {"password": "27HG 5UF2", "effect": "Wild Thing 2000"}
+          ]
+        },
+        {
+          "name": "Bike Passwords (Set 2)",
+          "where": "Password screen in the game options",
+          "effect": "Starts with the given bike",
+          "note": "The passwords use both the letter O and zero",
+          "rows": [
+            {"password": "0DJ6 12NU", "effect": "Panda 500"},
+            {"password": "04AC 16NM", "effect": "Panda 900"},
+            {"password": "039D 29UQ", "effect": "Banzai 7.11"},
+            {"password": "01D5 1FNK", "effect": "Shuriken 1000N"},
+            {"password": "0ARL 1KNO", "effect": "Panda 600"},
+            {"password": "08FO 1MNH", "effect": "Banzai 600"},
+            {"password": "0HCN 2OMO", "effect": "Banzai 750"},
+            {"password": "03V5 1RNK", "effect": "Shuriken 1000"},
+            {"password": "096H 2TM9", "effect": "Diablo 1000"}
+          ]
+        },
+        {
+          "name": "More Bike Passwords",
+          "where": "Password screen in the game options",
+          "effect": "Starts at the given level and track with the given money and bike",
+          "rows": [
+            {"password": "E66T 1I0A", "effect": "Level 1, Alaska, $295,020, Diablo 1000N"},
+            {"password": "E66T 2I0B", "effect": "Level 2, Alaska, $295,020, Diablo 1000N"},
+            {"password": "E66T 3I0C", "effect": "Level 3, Alaska, $295,020, Diablo 1000N"},
+            {"password": "E66T 4I0D", "effect": "Level 4, Alaska, $295,020, Diablo 1000N"},
+            {"password": "E66T 5I0E", "effect": "Level 5, Alaska, $295,020, Diablo 1000N"},
+            {"password": "0DQD 4932", "effect": "Level 4, Tennessee, $17,500, Banzai 7.11"},
+            {"password": "26HG 1DN0", "effect": "Level 1, Arizona, $50,000, Banzai 750N"},
+            {"password": "0KAU 24US", "effect": "Level 2, Alaska, $26,550, Shuriken TT 250"},
+            {"password": "0KAU 24MK", "effect": "Level 2, Alaska, $26,550, Shuriken TT 250"},
+            {"password": "0NRS 1BND", "effect": "Level 1, Arizona, $30,380, Banzai 600N"},
+            {"password": "08CC 2HUD", "effect": "Level 2, Alaska, $11,260, Banzai 7.11N"},
+            {"password": "08CC 2HM5", "effect": "Level 2, Alaska, $11,260, Banzai 7.11N"},
+            {"password": "01HT 1JNK", "effect": "Level 1, Arizona, $1,420, Diablo 1000N"},
+            {"password": "01D5 3FNI", "effect": "Level 3, Arizona, $980, Shuriken 1000N"},
+            {"password": "01D5 1FHI", "effect": "Level 1, Hawaii, $980, Shuriken 1000N"}
+          ]
+        }
+      ]
+    }
   ]
 }

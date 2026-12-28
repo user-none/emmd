@@ -510,5 +510,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "724d6965"
+      ],
+      "codes": [
+        {
+          "name": "Debug Mode and Extra Options",
+          "input": "Up, Up, Down, Down, A, B",
+          "where": "Player selection screen, as the first presses there",
+          "effect": "Opens extra options: play demo, debug on or off, and music mode",
+          "note": "With debug on, press A during play to split the screen and show the game code"
+        }
+      ]
+    }
   ]
 }

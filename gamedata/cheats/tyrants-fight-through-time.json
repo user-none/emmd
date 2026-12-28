@@ -20,5 +20,78 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "2148d56d",
+        "3b3231ed",
+        "a60d8619",
+        "a744921e",
+        "f90df2c2"
+      ],
+      "lists": [
+        {
+          "name": "Sinistar Mini-Game",
+          "where": "Password screen (Options, Load/Save)",
+          "note": "B shoots and C fires Sinibombs. In the Japanese version the menu item is Cont/Pass",
+          "rows": [
+            {"password": "JOOLS", "effect": "Play the arcade game Sinistar"}
+          ]
+        },
+        {
+          "name": "Level Passwords for Scarlet",
+          "where": "Password screen (Options, Load/Save)",
+          "effect": "Starts at the given epoch",
+          "note": "Play as Scarlet. In the Japanese version the menu item is Cont/Pass",
+          "rows": [
+            {"password": "NZUCWTIAEHV", "effect": "Epoch 2"},
+            {"password": "ARTCKXKNMND", "effect": "Epoch 3"},
+            {"password": "YLGBUMQZKNL", "effect": "Epoch 4"},
+            {"password": "IHUBUGQULTB", "effect": "Epoch 5"},
+            {"password": "COCAKLDWEBX", "effect": "Epoch 6"},
+            {"password": "EBWAOLJUHNJ", "effect": "Epoch 7"},
+            {"password": "QPIAXODAHHM", "effect": "Epoch 8"},
+            {"password": "ZBLDRNIHGTY", "effect": "Epoch 9"},
+            {"password": "CPFDVMRBYST", "effect": "Final battle"}
+          ]
+        },
+        {
+          "name": "Level Passwords for the Other Leaders",
+          "where": "Password screen (Options, Load/Save)",
+          "effect": "Starts at the given epoch with the given leader and number of men",
+          "note": "In the Japanese version the menu item is Cont/Pass",
+          "rows": [
+            {"password": "HYUCLVOAEHU", "effect": "Caesar, epoch 2, 148 men"},
+            {"password": "UPTCZYQNMNC", "effect": "Caesar, epoch 3, 184 men"},
+            {"password": "SKGBJOWZKNK", "effect": "Caesar, epoch 4, 176 men"},
+            {"password": "CGUBJIWULTA", "effect": "Caesar, epoch 5, 172 men"},
+            {"password": "WMCAZMJWEBW", "effect": "Caesar, epoch 6, 160 men"},
+            {"password": "YZVADNPUHNI", "effect": "Caesar, epoch 7, 159 men"},
+            {"password": "KOIAMTVAHHL", "effect": "Caesar, epoch 8, 163 men"},
+            {"password": "TALDCMCHGTX", "effect": "Caesar, epoch 9, 143 men"},
+            {"password": "WNFDGLLBYSW", "effect": "Caesar, final battle, 100 men"},
+            {"password": "ZBVCMVOAEHX", "effect": "Oberon, epoch 2, 148 men"},
+            {"password": "MTTCAZQNMNF", "effect": "Oberon, epoch 3, 184 men"},
+            {"password": "KOGBKOWZKNN", "effect": "Oberon, epoch 4, 176 men"},
+            {"password": "UJUBKIWULTD", "effect": "Oberon, epoch 5, 172 men"},
+            {"password": "OQCAANJWEBZ", "effect": "Oberon, epoch 6, 160 men"},
+            {"password": "QDWAENPUHNL", "effect": "Oberon, epoch 7, 159 men"},
+            {"password": "CSIALTVAHHO", "effect": "Oberon, epoch 8, 163 men"},
+            {"password": "LELDBMCHGTA", "effect": "Oberon, epoch 9, 143 men"},
+            {"password": "ORFDLOXBYSD", "effect": "Oberon, final battle, 100 men"},
+            {"password": "TAVCBXUAEHW", "effect": "Madcap, epoch 2, 148 men"},
+            {"password": "GSTCPAXNMNE", "effect": "Madcap, epoch 3, 184 men"},
+            {"password": "ENGBVJEZKNM", "effect": "Madcap, epoch 4, 176 men"},
+            {"password": "OIUBVDEULTC", "effect": "Madcap, epoch 5, 172 men"},
+            {"password": "IPCAPOPWEBY", "effect": "Madcap, epoch 6, 160 men"},
+            {"password": "KCWATOVUHNK", "effect": "Madcap, epoch 7, 159 men"},
+            {"password": "WQIAWRPAHHN", "effect": "Madcap, epoch 8, 163 men"},
+            {"password": "FDLDQQUHGTZ", "effect": "Madcap, epoch 9, 143 men"},
+            {"password": "IQFDWMRBYSY", "effect": "Madcap, final battle, 100 men"}
+          ]
+        }
+      ]
+    }
   ]
 }

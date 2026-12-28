@@ -531,5 +531,185 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "e9ffcb37"
+      ],
+      "codes": [
+        {
+          "name": "All-Star Team",
+          "input": "C, Up, Down, B, Left, A, Right, Down",
+          "where": "Main menu",
+          "effect": "Makes the All-Star team available without beating the 27 regular teams",
+          "note": "Then enter JAM as the initials"
+        },
+        {
+          "name": "Power-Up Goal Tending",
+          "input": "Right, Up, Down, Right, Down, Up",
+          "where": "Tonight's Match-up screen",
+          "effect": "Powers up goal tending"
+        },
+        {
+          "name": "Power-Up 3-Pointers",
+          "input": "Up, Down, Left, Right, Left, Down, Up",
+          "where": "Tonight's Match-up screen",
+          "effect": "Powers up three point shots"
+        },
+        {
+          "name": "Power-Up Push",
+          "input": "Down, Right, A, B, A, Right, Down",
+          "where": "Tonight's Match-up screen",
+          "effect": "Powers up pushing"
+        },
+        {
+          "name": "Maximum Power",
+          "input": "Right, Right, Left, Right, B, B, Right",
+          "where": "Tonight's Match-up screen",
+          "effect": "Gives maximum power"
+        },
+        {
+          "name": "Rainbow Arc Shots",
+          "input": "Up, Down, Up, Down, Right, Up, A, A, A, A, Down",
+          "where": "Tonight's Match-up screen",
+          "effect": "Makes shots travel in a high arc"
+        },
+        {
+          "name": "Display Shot Percentage",
+          "input": "Up, Up, Down, Down, B",
+          "where": "Tonight's Match-up screen",
+          "effect": "Shows the chance of each shot going in, for all players"
+        },
+        {
+          "name": "Power-Up Dunks",
+          "input": "Left, Right, A, B, B, A",
+          "where": "Tonight's Match-up screen",
+          "effect": "Powers up dunks"
+        },
+        {
+          "name": "Power-Up Turbo",
+          "input": "B, B, B, A, Down, Down, Up, Left",
+          "where": "Tonight's Match-up screen",
+          "effect": "Powers up turbo"
+        },
+        {
+          "name": "Power-Up on Fire",
+          "input": "Down, Right, Right, B, A, Left",
+          "where": "Tonight's Match-up screen",
+          "effect": "Puts the player on fire"
+        },
+        {
+          "name": "Power-Up Offense",
+          "input": "A, B, Up, A, B, Up, Down",
+          "where": "Tonight's Match-up screen",
+          "effect": "Powers up offense"
+        },
+        {
+          "name": "Quick Hands",
+          "input": "Left, Left, Left, Left, A, Right",
+          "where": "Tonight's Match-up screen",
+          "effect": "Gives the player quick hands"
+        },
+        {
+          "name": "Teleport Pass",
+          "input": "Up, Right, Right, Left, A, Down, Left, Left, Right, B",
+          "where": "Tonight's Match-up screen",
+          "effect": "Makes passes teleport to the receiver"
+        },
+        {
+          "name": "Super Speed",
+          "input": "Up, Up, Up, Up, Left, Left, Left, Left, B, A",
+          "where": "Tonight's Match-up screen",
+          "effect": "Makes players move much faster"
+        },
+        {
+          "name": "Slippery Court",
+          "input": "A, A, A, A, A, Right, Right, Right, Right, Right",
+          "where": "Tonight's Match-up screen",
+          "effect": "Makes the court slippery for all four players"
+        },
+        {
+          "name": "Push Opponent, Teammate Falls",
+          "input": "Up, Up, Up, Up, Left, Left, Left, Left, A, B",
+          "where": "Tonight's Match-up screen",
+          "effect": "Pushing an opponent knocks down their teammate"
+        },
+        {
+          "name": "Push One Opponent, Both Fall",
+          "input": "Up, Up, Up, Up, Left, Left, Left, Left, A, A",
+          "where": "Tonight's Match-up screen",
+          "effect": "Pushing one opponent knocks both down"
+        },
+        {
+          "name": "Switch Teams",
+          "input": "Hold Up+B",
+          "where": "Any substitution screen",
+          "effect": "Allows changing to another team",
+          "note": "Hold for about three seconds"
+        },
+        {
+          "name": "Unused Code",
+          "input": "Down, Up, Down, Up, Down, Up, Left, Left, B, B",
+          "where": "Tonight's Match-up screen",
+          "effect": "The game accepts it, but it changes nothing"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "e9ffcb37"
+      ],
+      "lists": [
+        {
+          "name": "Secret Players",
+          "where": "Initials entry screen",
+          "effect": "Adds the secret player to the roster of any chosen team",
+          "note": "Pick each initial by pressing the button in brackets together with Start; for Any, press A, B or C without Start. _ is the empty box after Z",
+          "rows": [
+            {"password": "AIR (C, Any, B)", "effect": "Air Dog"},
+            {"password": "KSK (Any, B, C)", "effect": "Kid Silk"},
+            {"password": "HTP (A, Any, C)", "effect": "Scooter Pie"},
+            {"password": "MPF (B, C, Any)", "effect": "Moosekat"},
+            {"password": "AMX (Any, A, C)", "effect": "Chow Chow"},
+            {"password": "RAY (B, A, Any)", "effect": "Weasel"},
+            {"password": "LGN (A, B, Any)", "effect": "Brutah"},
+            {"password": "DAN (Any, B, A)", "effect": "Kabuki"},
+            {"password": "XYZ (B, B, A)", "effect": "Facime"},
+            {"password": "NDH (A, B, A)", "effect": "Neil \"Ziggy\" Hill"},
+            {"password": "JAY (Any, A, B)", "effect": "Jay Moon"},
+            {"password": "CK_ (B, Any, C)", "effect": "Chris Kirby"},
+            {"password": "GOF (A, C, B)", "effect": "Steve Snake"},
+            {"password": "JF_ (A, Any, C)", "effect": "Jason Falcus"},
+            {"password": "MCM (B, B, C)", "effect": "\"Mad\" Mike Muskett"},
+            {"password": "MJT (A, Any, A)", "effect": "Mark Turmell"},
+            {"password": "RJR (Any, A, C)", "effect": "Jamie Rivitt"},
+            {"password": "SAL (A, C, Any)", "effect": "Sal Divita"},
+            {"password": "SL_ (Any, B, B)", "effect": "Shawn Liptak"},
+            {"password": "TWG (B, Any, A)", "effect": "Tony Goskie"},
+            {"password": "JMC (C, C, B)", "effect": "John Carlton"},
+            {"password": "BNY (B, Any, C)", "effect": "Benny, Chicago Bulls mascot"},
+            {"password": "HGO (Any, C, A)", "effect": "Hugo, Charlotte Hornets mascot"},
+            {"password": "GOR (Any, B, B)", "effect": "Gorilla, Phoenix Suns mascot"},
+            {"password": "CRN (A, B, Any)", "effect": "Crunch, Minnesota Timberwolves mascot"},
+            {"password": "MKD (C, Any, C)", "effect": "Mike D."},
+            {"password": "MCA (B, B, Any)", "effect": "MCA"},
+            {"password": "ADR (Any, C, B)", "effect": "Ad Rok"},
+            {"password": "BLZ (C, Any, C)", "effect": "Carol Blazekowski"},
+            {"password": "BRD (A, C, A)", "effect": "Larry Bird"},
+            {"password": "ROY (B, A, Any)", "effect": "Prince Charles"},
+            {"password": "CIC (A, Any, B)", "effect": "Bill Clinton"},
+            {"password": "HC_ (Any, B, Any)", "effect": "Hillary Clinton"},
+            {"password": "HVY (A, Any, B)", "effect": "Heavy D"},
+            {"password": "WIL (C, B, Any)", "effect": "Fresh Prince"},
+            {"password": "JAZ (C, A, A)", "effect": "Jazzy Jeff"},
+            {"password": "SOX (B, Any, A)", "effect": "Frank Thomas"},
+            {"password": "PHI (Any, A, C)", "effect": "Randall Cunningham"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -305,5 +305,71 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "4fb50304",
+        "55baec6e",
+        "aa3965db"
+      ],
+      "lists": [
+        {
+          "name": "Special Effects",
+          "where": "Password screen",
+          "rows": [
+            {"password": "RGhiopqmljhZZSUXVtEEAE", "effect": "World Series, Detroit against a team with a garbled name and an invisible pitcher and fielders"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "4fb50304"
+      ],
+      "lists": [
+        {
+          "name": "Invisible Team",
+          "where": "Password screen",
+          "rows": [
+            {"password": "Zb6jpqrnmGnYWQXaHuFFAB", "effect": "World Series, San Francisco against a computer team with an invisible pitcher and fielders"}
+          ]
+        },
+        {
+          "name": "World Series",
+          "where": "Password screen",
+          "effect": "Starts the World Series between two chosen teams",
+          "note": "The first blank is the letter of your team, the second blank is the letter after the opposing team's letter. D Detroit, E Toronto, F Milwaukee, G Yankees, H Boston, I Baltimore, J Cleveland, K Minnesota, L Kansas City, M Oakland, N Seattle, O White Sox, P California, Q Texas, R St. Louis, S New York Mets, T Montreal, U Philadelphia, V Pittsburgh, W Chicago Cubs, X San Francisco, Y Cincinnati, Z Houston, a Los Angeles, b Atlanta, c San Diego. Milwaukee, Minnesota, Philadelphia and Houston must play Milwaukee, Philadelphia, Baltimore, San Francisco, Kansas City, Los Angeles, White Sox or St. Louis",
+          "rows": [
+            {"password": "H__flmnjiaVXhLQZPqBCVA", "effect": "World Series between two chosen teams"}
+          ]
+        },
+        {
+          "name": "More Game Passwords",
+          "where": "Password screen",
+          "note": "In the World Series password the ? stand for the teams, with the team letters D Detroit to Z Houston, then a Los Angeles, b Atlanta, c San Diego, as in the World Series list. The first ? is R for own teams D to J, S for K to Q, T for R to W or U for X to c. The second is the letter three after the own team, the third the letter four after the opposing team. For some teams the password ends in kA instead of AE",
+          "rows": [
+            {"password": "???iopqmljhZZSUXVtEEAE", "effect": "World Series between two chosen teams; see the note"},
+            {"password": "VUQIrstpomXcZTiebrHWyW", "effect": "U.S. Play Off, Chicago against Cleveland"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "55baec6e",
+        "aa3965db"
+      ],
+      "lists": [
+        {
+          "name": "More Game Passwords",
+          "where": "Password screen",
+          "note": "In the World Series password the ? stand for the teams, with the team letters D Detroit to Z Houston, then a Los Angeles, b Atlanta, c San Diego, as in the World Series list. The first ? is R for own teams D to J, S for K to Q, T for R to W or U for X to c. The second is the letter three after the own team, the third the letter four after the opposing team. For some teams the password ends in kA instead of AE",
+          "rows": [
+            {"password": "???iopqmljhZZSUXVtEEAE", "effect": "World Series between two chosen teams; see the note"}
+          ]
+        }
+      ]
+    }
   ]
 }

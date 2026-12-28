@@ -1,0 +1,185 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "98fae0e1",
+        "9cf552c2",
+        "bd468c42",
+        "fb55c785"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Menu",
+          "input": "B+C",
+          "where": "In flight",
+          "effect": "Opens a menu with unlimited missiles, ammo, chaff and fuel, automatic targeting and invincibility",
+          "note": "A must not be held"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "98fae0e1",
+        "9cf552c2",
+        "bd468c42",
+        "fb55c785"
+      ],
+      "lists": [
+        {
+          "name": "Special Passwords",
+          "where": "Enter Password in the combat menu",
+          "rows": [
+            {"password": "GTGAUO", "effect": "Last landing of the Iraq campaign, with a surprise after it"},
+            {"password": "GPRJCM", "effect": "Last fight of the Iraq campaign, 3 lives, damaged plane, several enemy planes"},
+            {"password": "MGGIGB", "effect": "Last fight of the Aces' Challenge, all four aces at once, 1 life"}
+          ]
+        },
+        {
+          "name": "Mission Passwords (USA)",
+          "where": "Enter Password in the combat menu",
+          "rows": [
+            {"password": "11G0I2", "effect": "Mission 4"},
+            {"password": "1DG163", "effect": "Mission 7"},
+            {"password": "1LG1EQ", "effect": "Mission 8"},
+            {"password": "1PG1M6", "effect": "Mission 9"},
+            {"password": "1TG1UI", "effect": "Mission 10"},
+            {"password": "21G26I", "effect": "Mission 11"},
+            {"password": "31G3UJ", "effect": "Mission 13"},
+            {"password": "35G4A4", "effect": "Mission 14"},
+            {"password": "39G56U", "effect": "Mission 15"},
+            {"password": "41G62K", "effect": "Mission 17"},
+            {"password": "51G7QL", "effect": "Mission 20"},
+            {"password": "59G8EI", "effect": "Mission 21"},
+            {"password": "61Q9EM", "effect": "Mission 22"},
+            {"password": "65Q9Q6", "effect": "Mission 23"},
+            {"password": "0HG021", "effect": "Mission 1"},
+            {"password": "0PG06D", "effect": "Mission 2"},
+            {"password": "0TG0E0", "effect": "Mission 3"},
+            {"password": "15G0MA", "effect": "Mission 5"},
+            {"password": "19G0UM", "effect": "Mission 6"},
+            {"password": "2TG32I", "effect": "Mission 12"},
+            {"password": "3TG5IC", "effect": "Mission 16"},
+            {"password": "45G6MJ", "effect": "Mission 18"},
+            {"password": "4TG7A7", "effect": "Mission 19"},
+            {"password": "69Q9QA", "effect": "Mission 24"},
+            {"password": "6HG9UJ", "effect": "Mission 25"},
+            {"password": "6LGAIJ", "effect": "Mission 26"}
+          ]
+        },
+        {
+          "name": "Mission Passwords (Iraq)",
+          "where": "Enter Password in the combat menu",
+          "rows": [
+            {"password": "C6G022", "effect": "Mission 1"},
+            {"password": "CMG0EC", "effect": "Mission 4"},
+            {"password": "DAO1QM", "effect": "Mission 8"},
+            {"password": "DQG2EJ", "effect": "Mission 9"},
+            {"password": "E2G3AI", "effect": "Mission 10"},
+            {"password": "E6G428", "effect": "Mission 11"},
+            {"password": "EAG5E7", "effect": "Mission 12"},
+            {"password": "EIG6QS", "effect": "Mission 14"},
+            {"password": "EUG7M5", "effect": "Mission 15"},
+            {"password": "F2G7UB", "effect": "Mission 16"},
+            {"password": "F6G8AS", "effect": "Mission 17"},
+            {"password": "FAG8UR", "effect": "Mission 18"},
+            {"password": "FEGAIS", "effect": "Mission 19"},
+            {"password": "FIKB6I", "effect": "Mission 20"},
+            {"password": "FQGBUL", "effect": "Mission 21"},
+            {"password": "FUGCEA", "effect": "Mission 22"},
+            {"password": "G2GDQL", "effect": "Mission 23"},
+            {"password": "GMUHAI", "effect": "Mission 26"},
+            {"password": "CEG06L", "effect": "Mission 2"},
+            {"password": "CIG0A4", "effect": "Mission 3"},
+            {"password": "CUG0IO", "effect": "Mission 5"},
+            {"password": "D2G0U2", "effect": "Mission 6"},
+            {"password": "D6O1EV", "effect": "Mission 7"},
+            {"password": "EEG5UR", "effect": "Mission 13"},
+            {"password": "G6UF6E", "effect": "Mission 24"},
+            {"password": "GIUFU0", "effect": "Mission 25"}
+          ]
+        },
+        {
+          "name": "Mission Passwords (Korea)",
+          "where": "Enter Password in the combat menu",
+          "rows": [
+            {"password": "8M042R", "effect": "Mission 8"},
+            {"password": "A608E4", "effect": "Mission 15"},
+            {"password": "7E002E", "effect": "Mission 1"},
+            {"password": "7M006Q", "effect": "Mission 2"},
+            {"password": "7Q01AA", "effect": "Mission 3"},
+            {"password": "8201QS", "effect": "Mission 4"},
+            {"password": "8601U4", "effect": "Mission 5"},
+            {"password": "8A022D", "effect": "Mission 6"},
+            {"password": "8I02E8", "effect": "Mission 7"},
+            {"password": "8Q04MQ", "effect": "Mission 9"},
+            {"password": "8U05MV", "effect": "Mission 10"},
+            {"password": "9A05UK", "effect": "Mission 11"},
+            {"password": "9I06A9", "effect": "Mission 12"},
+            {"password": "9U06U9", "effect": "Mission 13"},
+            {"password": "A2072C", "effect": "Mission 14"},
+            {"password": "AA08IJ", "effect": "Mission 16"},
+            {"password": "AE08U3", "effect": "Mission 17"},
+            {"password": "AIF9UU", "effect": "Mission 18"},
+            {"password": "AMFB6C", "effect": "Mission 19"},
+            {"password": "B20BA7", "effect": "Mission 20"},
+            {"password": "B60BMN", "effect": "Mission 21"},
+            {"password": "BAFCIL", "effect": "Mission 22"}
+          ]
+        },
+        {
+          "name": "Mission Passwords (Russia)",
+          "where": "Enter Password in the combat menu",
+          "rows": [
+            {"password": "HJ0024", "effect": "Mission 1"},
+            {"password": "HR412H", "effect": "Mission 2"},
+            {"password": "I701QI", "effect": "Mission 3"},
+            {"password": "IB02EI", "effect": "Mission 4"},
+            {"password": "IF02U6", "effect": "Mission 5"},
+            {"password": "KB0CA1", "effect": "Mission 16"},
+            {"password": "KF0D2N", "effect": "Mission 17"},
+            {"password": "KJ0DUU", "effect": "Mission 18"},
+            {"password": "KN0EIN", "effect": "Mission 19"}
+          ]
+        },
+        {
+          "name": "Mission Passwords (Aces)",
+          "where": "Enter Password in the combat menu",
+          "rows": [
+            {"password": "LJG02V", "effect": "Mission 1"},
+            {"password": "LNG067", "effect": "Mission 2"},
+            {"password": "LRG0AM", "effect": "Mission 3"},
+            {"password": "LVG0EU", "effect": "Mission 4"},
+            {"password": "M3G0I0", "effect": "Mission 5"},
+            {"password": "M7G0UG", "effect": "Mission 6"},
+            {"password": "MBG16T", "effect": "Mission 7"},
+            {"password": "MFG1EG", "effect": "Mission 8"},
+            {"password": "MJG1MS", "effect": "Mission 9"}
+          ]
+        },
+        {
+          "name": "Stage Passwords",
+          "where": "Enter Password in the combat menu",
+          "rows": [
+            {"password": "IR05I9", "effect": "Russia, stage 150, 6 lives"},
+            {"password": "JV0BMV", "effect": "Russia, stage 159, 6 lives"},
+            {"password": "IJ03Q7", "effect": "Russia, stage 148, 6 lives"},
+            {"password": "IN04M8", "effect": "Russia, stage 149, 6 lives"},
+            {"password": "J306E8", "effect": "Russia, stage 152, 6 lives"},
+            {"password": "J707A9", "effect": "Russia, stage 153, 6 lives"},
+            {"password": "JF086E", "effect": "Russia, stage 155, 6 lives"},
+            {"password": "JJ092F", "effect": "Russia, stage 156, 6 lives"},
+            {"password": "JN09UM", "effect": "Russia, stage 157, 6 lives"},
+            {"password": "JR0AQU", "effect": "Russia, stage 158, 6 lives"},
+            {"password": "0LG025", "effect": "USA, stage 5, 3 lives"},
+            {"password": "1HG1AI", "effect": "USA, stage 12, 3 lives"},
+            {"password": "7I002I", "effect": "Korea, stage 60, 4 lives"},
+            {"password": "CAG02D", "effect": "Iraq, stage 98, 5 lives"},
+            {"password": "HN00IV", "effect": "Russia, stage 141, 6 lives"}
+          ]
+        }
+      ]
+    }
+  ]
+}

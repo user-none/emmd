@@ -20,5 +20,25 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "7f1dc0aa"
+      ],
+      "lists": [
+        {
+          "name": "Super Passwords",
+          "where": "Main menu, PLAY MODE set to RESUME CIRCUIT",
+          "effect": "Continues the given circuit in first place with a highly upgraded car",
+          "note": "Not accepted under RESUME CAREER",
+          "rows": [
+            {"password": "2VP8 ZLFE WKDN CSXH TDAB", "effect": "Indy circuit car"},
+            {"password": "EUJQ QFUW SDBY AMAF 3MAA", "effect": "Sprint circuit car"},
+            {"password": "KVUE WLD2 WQC6 BAVH TJAA", "effect": "Stock car"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -132,5 +132,28 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "9b1561b3",
+        "e75ec3e0"
+      ],
+      "codes": [
+        {
+          "name": "Options and Level Select",
+          "input": "Hold A, then press Start",
+          "where": "Title screen",
+          "effect": "Opens a menu for starting level, difficulty and other settings"
+        },
+        {
+          "name": "Side View Stages Only",
+          "input": "Hold Down+A+B+C+Start while powering on",
+          "where": "At power on",
+          "effect": "Leaves out the stages seen from above",
+          "note": "After stage 4 the game starts again at stage 1"
+        }
+      ]
+    }
   ]
 }

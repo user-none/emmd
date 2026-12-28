@@ -281,5 +281,35 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "7362c3f4",
+        "d09b1ef1"
+      ],
+      "codes": [
+        {
+          "name": "Invincibility",
+          "input": "Up, A, Right, B, Down, C, Left",
+          "where": "Title screen",
+          "effect": "Toki cannot be hurt; a sound confirms the code"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "7362c3f4"
+      ],
+      "codes": [
+        {
+          "name": "Jump to Level 8, Stage 3",
+          "input": "Leave the title screen alone until the eighth demonstration, on the dark level, freezes with PAUSE, then press Start",
+          "where": "Title screen, demonstrations",
+          "effect": "Starts in level 8, stage 3; one life is lost because the time is out, then the stage starts again",
+          "note": "Takes about 11 minutes; works only on a 60 Hz console"
+        }
+      ]
+    }
   ]
 }

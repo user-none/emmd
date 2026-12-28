@@ -450,5 +450,37 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0b6d3eb5",
+        "5381506f",
+        "5b412816",
+        "c0f1de3c"
+      ],
+      "codes": [
+        {
+          "name": "Invincibility",
+          "input": "On the MUSIC line use B to play HE RUNS, JAPONESQUE, SHINOBI WALK, SAKURA, GETUFU in this order",
+          "where": "Options screen",
+          "effect": "Player takes no damage; a sound confirms it",
+          "note": "These must be the first tunes played since the options screen was opened"
+        },
+        {
+          "name": "Infinite Shurikens",
+          "input": "Set S.E. to SHURIKIN, set SHURIKIN to 00, then leave the cursor on the SHURIKIN line and wait",
+          "where": "Options screen",
+          "effect": "Gives unlimited shurikens; the count changes to an infinity symbol"
+        },
+        {
+          "name": "Six Button Controls",
+          "input": "Hold Mode on controller 1 and Up+C on controller 2",
+          "where": "As the options screen opens",
+          "effect": "Uses a six button layout; the mark behind OPTION disappears",
+          "note": "Needs a six button controller in port 1"
+        }
+      ]
+    }
   ]
 }

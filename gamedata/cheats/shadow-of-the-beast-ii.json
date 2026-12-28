@@ -96,5 +96,27 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "2dede3db"
+      ],
+      "codes": [
+        {
+          "name": "View Credits",
+          "input": "Hold A+B+C, then press Start",
+          "where": "First logo screen after the Sega screen",
+          "effect": "Shows the credits",
+          "note": "Enter within about 5 seconds"
+        },
+        {
+          "name": "No Damage from Ordinary Hits",
+          "input": "Hold A+C+Up, then press Start; on the next screen hold B+Down, then press Start",
+          "where": "First logo screen, then the title picture that follows",
+          "effect": "Ordinary hits do not cost energy"
+        }
+      ]
+    }
   ]
 }

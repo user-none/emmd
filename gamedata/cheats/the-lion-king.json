@@ -325,5 +325,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "5696a5bc",
+        "5d4287e6"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Mode",
+          "input": "Right, A, A, B, Start",
+          "where": "Options screen",
+          "effect": "Opens a menu with level select and invincibility"
+        }
+      ]
+    }
   ]
 }

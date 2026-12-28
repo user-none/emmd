@@ -83,5 +83,79 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "140a284c"
+      ],
+      "lists": [
+        {
+          "name": "Civil War Mode",
+          "where": "Password screen",
+          "effect": "Two players can fight each other on one screen",
+          "rows": [
+            {"password": "CIVILWAR", "effect": "Civil war mode"}
+          ]
+        },
+        {
+          "name": "Alternate Hunter Uniform",
+          "where": "Password screen",
+          "effect": "Changes the hunter's uniform to red",
+          "rows": [
+            {"password": "REDHUNTR", "effect": "Red uniform"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "AMQ4VL2A", "effect": "Level 2"},
+            {"password": "4A4SOMCK", "effect": "Level 3"},
+            {"password": "CAKK4CQK", "effect": "Level 4"},
+            {"password": "A8MJ14KM", "effect": "Level 5"},
+            {"password": "9MO5RK58", "effect": "Level 6"},
+            {"password": "F0UDISCU", "effect": "Level 7"},
+            {"password": "NS22IAH2", "effect": "Level 8"},
+            {"password": "NKAQ26TA", "effect": "Level 9"},
+            {"password": "4OMIOBD6", "effect": "Level 10"},
+            {"password": "EM8P1558", "effect": "Level 11"},
+            {"password": "UEGH1PPG", "effect": "Level 12"},
+            {"password": "GGUSLMFE", "effect": "Level 13"},
+            {"password": "7Q42D9R4", "effect": "Level 14"},
+            {"password": "V4OLRCPO", "effect": "Level 15"},
+            {"password": "RA4T9FQK", "effect": "Level 16"},
+            {"password": "LKAQIE7A", "effect": "Level 17"}
+          ]
+        },
+        {
+          "name": "More Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "ARENACY", "effect": "A hunter fights dinosaurs in an arena. The last character can be any"},
+            {"password": "DAYTODIE", "effect": "Civil war mode"},
+            {"password": "ARSENALS", "effect": "Unlimited ammunition"},
+            {"password": "REVOEMAG", "effect": "Stage, mode and demo select"},
+            {"password": "NACYNACY", "effect": "Shows: ZX81 SPECTRUM C64 AMIGA"},
+            {"password": "MALAMUTE", "effect": "Shows: THANX 2 MY FAMILY"},
+            {"password": "GYOZIKE", "effect": "Shows: SZIA JUDIT! The last character can be any"},
+            {"password": "MARIANNA", "effect": "Shows: I WILL LOVE YOU FOREVER"},
+            {"password": "MACIMACI", "effect": "Shows a message in Hungarian"},
+            {"password": "EMOKE", "effect": "Shows a message in Hungarian. The last three characters can be any"},
+            {"password": "DAVIDHIL", "effect": "Shows: THE BEST QUAKE PLAYER"},
+            {"password": "JASONFRI", "effect": "Shows: DON'T WORRY, BE HAPPY!"},
+            {"password": "FRANKIE", "effect": "Shows: HELLO TO MY GOOD OLD FRIEND. The last character can be any"},
+            {"password": "BIGBADB1", "effect": "Mission Bike Race"},
+            {"password": "FOXBOSS1", "effect": "Mission Bike Race"},
+            {"password": "BIGBADB2", "effect": "Mission T-Rex Escape"},
+            {"password": "FOXBOSS2", "effect": "Mission T-Rex Escape"},
+            {"password": "BIGBADB3", "effect": "Mission River Raft"},
+            {"password": "FOXBOSS3", "effect": "Mission River Raft"},
+            {"password": "BIGBADB4", "effect": "Mission Pteranodon Attack"},
+            {"password": "FOXBOSS4", "effect": "Mission Pteranodon Attack"}
+          ]
+        }
+      ]
+    }
   ]
 }

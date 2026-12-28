@@ -96,5 +96,44 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "165e7987",
+        "6ddd1c6d"
+      ],
+      "lists": [
+        {
+          "name": "Friendly Guards",
+          "where": "Password screen, from Options",
+          "effect": "Guards aim but do not shoot",
+          "note": "The bear is the 2nd animal in row 2. The game says the password was wrong, but it works; enter it first, then a stage password",
+          "rows": [
+            {"password": "Bear (6th animal) + CH1PV", "effect": "Guards do not shoot"}
+          ]
+        },
+        {
+          "name": "View Ending Sequence",
+          "where": "Password screen, from Options",
+          "effect": "Plays the ending",
+          "note": "The wolf is the 4th animal in row 2",
+          "rows": [
+            {"password": "Wolf (8th animal) + GLRSN", "effect": "Ending"}
+          ]
+        },
+        {
+          "name": "More Stage Passwords",
+          "where": "Password screen, from Options",
+          "effect": "Starts at the given stage",
+          "note": "Animals are counted from the left, row 1 first; row 1 has 4 and row 2 has 5",
+          "rows": [
+            {"password": "7th animal (fish) + ZD6MQ", "effect": "First stage"},
+            {"password": "8th animal (wolf) + ZD6MQ", "effect": "Stage with the newcomers"},
+            {"password": "9th animal (eagle) + MMN7Q", "effect": "Last stage"}
+          ]
+        }
+      ]
+    }
   ]
 }

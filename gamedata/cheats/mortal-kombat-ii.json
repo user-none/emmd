@@ -475,5 +475,33 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "a9e013d8"
+      ],
+      "codes": [
+        {
+          "name": "Test Mode",
+          "input": "Left, Down, Left, Right, Down, Right, Left, Left, Right, Right",
+          "where": "Options menu with DONE selected",
+          "effect": "Adds a Test Modes option"
+        },
+        {
+          "name": "Fight Against Smoke",
+          "input": "Down+Start",
+          "where": "One player fight on the Red Portal stage, when Dan Forden appears after an uppercut",
+          "effect": "Starts a fight against Smoke",
+          "note": "Press it within about 1 second"
+        },
+        {
+          "name": "Fergality",
+          "input": "Set the background to 6 and turn on Ooh Nasty; win as Rayden, then press Away, Away, Away, Block",
+          "where": "Menu opened by the Test Mode code, then the end of a match as Rayden",
+          "effect": "Performs a hidden finishing move; the game shows FERGALITY!!"
+        }
+      ]
+    }
   ]
 }

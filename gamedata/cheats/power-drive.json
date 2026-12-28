@@ -54,5 +54,39 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "8c00ad61"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "DFCFZBDCVW3X2R4K", "effect": "Level 2"},
+            {"password": "484QNGRR0LN40627", "effect": "Level 3"},
+            {"password": "X2MRW48D64V7HX93", "effect": "Level 4"},
+            {"password": "9N4CNM37XK1CTB5X", "effect": "Level 5"},
+            {"password": "K1CN9R9FZKJVD2CF", "effect": "Level 6"},
+            {"password": "664DBJ70Z678BHPX", "effect": "Level 7"},
+            {"password": "NFWQGB5PV32D6ZH2", "effect": "Level 9"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given round",
+          "rows": [
+            {"password": "MRWKJGW0M0W8VFG0", "effect": "Round 8 Event 1, Great Britain, $28164"},
+            {"password": "9N4CNJ3YXK1CTB5X", "effect": "Round 5 Event 1, Arizona"},
+            {"password": "9N4CNM3YXS1CTB5X", "effect": "Round 5 Event 1, Arizona"},
+            {"password": "9N4CNM3YXK1CTB5P", "effect": "Round 5 Event 1, Arizona"}
+          ]
+        }
+      ]
+    }
   ]
 }

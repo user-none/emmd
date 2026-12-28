@@ -117,5 +117,50 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "12c68eee",
+        "58a7f7b4",
+        "8fde18ab",
+        "ee61baea"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Reset the console 10 times, then hold Down+Left and enter the options screen",
+          "where": "Sega logo, then title screen",
+          "effect": "Shows a ROUND setting (1 to 7) in place of SOUND on the options screen"
+        },
+        {
+          "name": "Full Firepower",
+          "input": "B, B, C, B, B, C, Up, Down, A",
+          "where": "While paused",
+          "effect": "Powers the ship's guns up to maximum",
+          "note": "Works once per game"
+        },
+        {
+          "name": "Five Extra Lives",
+          "input": "Right, Down, Right, Down, Left, Up, Left, Up, B, C, A",
+          "where": "While paused",
+          "effect": "Adds five lives",
+          "note": "Works once per game"
+        },
+        {
+          "name": "20 Options",
+          "input": "Up, Up, Up, Down, Down, Down, Left, Left, Left, Right, Right, Right, C, C, B, A",
+          "where": "While paused",
+          "effect": "Adds 20 options",
+          "note": "Works once per game"
+        },
+        {
+          "name": "Weapon Change with Controller 2",
+          "input": "Up, Down, Left, Right, B, B, C, Up, Down, Left, Right, C, C, B, A",
+          "where": "While paused, after pressing Reset exactly 100 times",
+          "effect": "On controller 2, B and C change the weapon and Up and Down change its level"
+        }
+      ]
+    }
   ]
 }

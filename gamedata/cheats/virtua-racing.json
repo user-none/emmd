@@ -124,5 +124,28 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "53a293b5",
+        "7e1a324a",
+        "9624d4ef"
+      ],
+      "codes": [
+        {
+          "name": "Mirror Image Course",
+          "input": "Hold Up+A+B, then press Start",
+          "where": "Title screen",
+          "effect": "Adds a mode with mirrored courses to the mode menu"
+        },
+        {
+          "name": "Leave Race",
+          "input": "Hold A+B+C",
+          "where": "While the race is paused",
+          "effect": "Leaves the race"
+        }
+      ]
+    }
   ]
 }

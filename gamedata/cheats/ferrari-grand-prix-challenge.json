@@ -11,5 +11,85 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "250111df",
+        "f73f6bec"
+      ],
+      "lists": [
+        {
+          "name": "Race Passwords",
+          "where": "Password screen, from Grand Prix and Continue, after entering any name",
+          "note": "Type the three lines one after the other",
+          "rows": [
+            {"password": "W4N6L:PHMX6 / 61KPR:HML2M / NXG32:1FDFN", "effect": "Belgian GP"},
+            {"password": "WSXWF:3FRDQ / ZBXLR:HML2M / NSSGB:2TCQJ", "effect": "Spanish GP"},
+            {"password": "QVVWD:HJZ2F / THPN6:WML2M / NDXH3:BNCFK", "effect": "Italian GP"},
+            {"password": "1WRRT:BMSRJ / JF3K4:NKMVX / KQCSS:VJDJH", "effect": "Japanese GP"},
+            {"password": "3WLN6:5FF6K / GVSMC:RG51T / K15DT:6QCSP", "effect": "Portuguese GP"},
+            {"password": "VGFCG:BNX6P / 1R6J4:LR4HR / MWCSK:VNBTC", "effect": "Australian GP"}
+          ]
+        },
+        {
+          "name": "More Race Passwords",
+          "where": "Password screen, from Grand Prix and Continue, after entering any name",
+          "note": "Type the three lines one after the other",
+          "rows": [
+            {"password": "W4N6L:PHWQ5 / QJDJR:HML2M / NXG32:1FDMN", "effect": "American GP"},
+            {"password": "W4N6L:PHCVD / DWHHR:HML2M / NXG32:1FDLN", "effect": "Brazilian GP"},
+            {"password": "W4N6L:PHPZJ / WCMGR:HML2M / NXG32:1FDPN", "effect": "San Marino GP"},
+            {"password": "W4N6L:PH23N / JQQFR:HML2M / NXG32:1FDNN", "effect": "Monaco GP"},
+            {"password": "W4N6L:PHHBT / 23TDR:HML2M / NXG32:1FDRN", "effect": "Canadian GP"},
+            {"password": "W4N6L:PHTFZ / NKZCR:HML2M / NXG32:1FDQN", "effect": "Mexican GP"},
+            {"password": "W4N6L:PH6J4 / 6W3BR:HML2M / NXG32:1FDTN", "effect": "French GP"},
+            {"password": "W4N6L:PHMNC / TDBBR:HML2M / NXG32:1FDSN", "effect": "British GP"},
+            {"password": "W4N6L:PHTPW / 26BRR:HML2M / NXG32:1FDCN", "effect": "German GP"},
+            {"password": "W4N6L:PH6S2 / NNGQR:HML2M / NXG32:1FDBN", "effect": "Hungarian GP"},
+            {"password": "W4N6L:PHZ2F / THPNR:HML2M / NXG32:1FDDN", "effect": "Italian GP"},
+            {"password": "W4N6L:PHF6K / GVSMR:HML2M / NXG32:1FDHN", "effect": "Portuguese GP"},
+            {"password": "W4N6L:PHRDQ / ZBXLR:HML2M / NXG32:1FDGN", "effect": "Spanish GP"},
+            {"password": "W4N6L:PH4HV / LP2KR:HML2M / NXG32:1FDKN", "effect": "Japanese GP"},
+            {"password": "W4N6L:PHKM1 / 425JR:HML2M / NXG32:1FDJN", "effect": "Australian GP"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "24f87987"
+      ],
+      "lists": [
+        {
+          "name": "More Race Passwords",
+          "where": "Password screen, from Grand Prix and Continue, after entering any name",
+          "note": "Type the three lines one after the other",
+          "rows": [
+            {"password": "RXKZI:LFJSZ / ZUHLN:FJIVJ / KSEWV:UDCDK", "effect": "Belgian GP"},
+            {"password": "ROSRD:WDNCM / TASIN:FJIVJ / KOOEA:VPBMG", "effect": "Spanish GP"},
+            {"password": "MQQRC:FGTVD / PFLKZ:RJIVJ / KCSFW:AKBDH", "effect": "Italian GP"},
+            {"password": "URNNP:AJONG / GDWHX:KHJQS / HMBOO:QGCGF", "effect": "Japanese GP"},
+            {"password": "WRIKZ:YDDZH / EQOJB:NEYUP / HUYCP:ZMBOL", "effect": "Portuguese GP"},
+            {"password": "QEDBE:AKSZL / UNZGX:INXFN / JRBOH:QKAPB", "effect": "Australian GP"},
+            {"password": "RXKZI:LFRMY / MGCGN:FJIVJ / KSEWV:UDCJK", "effect": "South African GP"},
+            {"password": "RXKZI:LFBQC / CRFFN:FJIVJ / KSEWV:UDCIK", "effect": "Brazilian GP"},
+            {"password": "RXKZI:LFLTG / RBJEN:FJIVJ / KSEWV:UDCLK", "effect": "San Marino GP"},
+            {"password": "RXKZI:LFVWK / GMMDN:FJIVJ / KSEWV:UDCKK", "effect": "Monaco GP"},
+            {"password": "RXKZI:LFFAP / VWPCN:FJIVJ / KSEWV:UDCNK", "effect": "Canadian GP"},
+            {"password": "RXKZI:LFPDT / KHTBN:FJIVJ / KSEWV:UDCMK", "effect": "Mexican GP"},
+            {"password": "RXKZI:LFZGX / ZRWAN:FJIVJ / KSEWV:UDCPK", "effect": "French GP"},
+            {"password": "RXKZI:LFJKB / PCAAN:FJIVJ / KSEWV:UDCOK", "effect": "British GP"},
+            {"password": "RXKZI:LFPLR / VZANN:FJIVJ / KSEWV:UDCBK", "effect": "German GP"},
+            {"password": "RXKZI:LFZOV / KKEMN:FJIVJ / KSEWV:UDCAK", "effect": "Hungarian GP"},
+            {"password": "RXKZI:LFTVD / PFLKN:FJIVJ / KSEWV:UDCCK", "effect": "Italian GP"},
+            {"password": "RXKZI:LFDZH / EQOJN:FJIVJ / KSEWV:UDCFK", "effect": "Portuguese GP"},
+            {"password": "RXKZI:LFNCM / TASIN:FJIVJ / KSEWV:UDCEK", "effect": "Spanish GP"},
+            {"password": "RXKZI:LFXFQ / ILVHN:FJIVJ / KSEWV:UDCHK", "effect": "Japanese GP"},
+            {"password": "RXKZI:LFHJU / XVYGN:FJIVJ / KSEWV:UDCGK", "effect": "Australian GP"}
+          ]
+        }
+      ]
+    }
   ]
 }

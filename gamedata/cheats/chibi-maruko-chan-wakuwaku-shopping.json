@@ -1,0 +1,18 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "91a144b8"
+      ],
+      "codes": [
+        {
+          "name": "Sound Test",
+          "input": "Up+A",
+          "where": "Title screen",
+          "effect": "Opens the sound test",
+          "note": "Up and Down change the number"
+        }
+      ]
+    }
+  ]
+}

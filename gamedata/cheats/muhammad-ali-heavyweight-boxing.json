@@ -1,0 +1,28 @@
+{
+  "passwords": [
+    {
+      "crc32": [
+        "a920c852",
+        "b638b6a3"
+      ],
+      "lists": [
+        {
+          "name": "Easy Title Fight",
+          "where": "OPTIONS, game mode TOURNAMENT with ENTER SAVED GAME set to YES",
+          "effect": "Fights for the title as Ali, ranked number 2 with a 40-0 record",
+          "rows": [
+            {"password": "H074W57Z", "effect": "Ali ranked number 2, 40-0"}
+          ]
+        },
+        {
+          "name": "Fight Ali Muhammad",
+          "where": "OPTIONS, game mode TOURNAMENT with ENTER SAVED GAME set to YES",
+          "effect": "Plays as Ali, ranked number 1 with a 0-0 record, against Ali Muhammad, a tougher elderly version of him",
+          "rows": [
+            {"password": "H070007Z", "effect": "Ali ranked number 1, 0-0, against Ali Muhammad"}
+          ]
+        }
+      ]
+    }
+  ]
+}

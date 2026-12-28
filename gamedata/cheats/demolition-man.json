@@ -154,5 +154,33 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "5ff71877"
+      ],
+      "codes": [
+        {
+          "name": "Level Skip",
+          "input": "Right, A, B, B",
+          "where": "While paused",
+          "effect": "Ends the current level as if it were finished",
+          "note": "Needs lives left"
+        },
+        {
+          "name": "Extra Life",
+          "input": "A, B, A, Left",
+          "where": "While paused",
+          "effect": "Adds one life"
+        },
+        {
+          "name": "Full Energy",
+          "input": "B, Left, Up, Down",
+          "where": "While paused",
+          "effect": "Refills the energy"
+        }
+      ]
+    }
   ]
 }

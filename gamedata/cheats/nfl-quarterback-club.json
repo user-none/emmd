@@ -1,0 +1,35 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "21979abb"
+      ],
+      "codes": [
+        {
+          "name": "Panthers and Jaguars",
+          "input": "A, B, C, C, B, A, A, C",
+          "where": "Main menu",
+          "effect": "Makes the Panthers and Jaguars available"
+        },
+        {
+          "name": "Iguana and Acclaim Teams",
+          "input": "B, C, A, C, A, B, C, C, A",
+          "where": "Main menu",
+          "effect": "Makes the Iguana and Acclaim teams available"
+        },
+        {
+          "name": "AFC and NFC Teams",
+          "input": "C, C, B, A, C, A, B, B, C",
+          "where": "Main menu",
+          "effect": "Makes the AFC and NFC teams available"
+        },
+        {
+          "name": "All Bonus Teams",
+          "input": "A, B, C, B, A, C, B, C, A",
+          "where": "Main menu",
+          "effect": "Makes every bonus team available"
+        }
+      ]
+    }
+  ]
+}

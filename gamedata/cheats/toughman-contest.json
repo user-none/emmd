@@ -68,5 +68,87 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "e19fbc93"
+      ],
+      "codes": [
+        {
+          "name": "Sound Test",
+          "input": "Hold A+B+C, then press Down",
+          "where": "Game Setup screen",
+          "effect": "Opens the sound test",
+          "note": "Left and Right step through the sounds"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "e19fbc93"
+      ],
+      "lists": [
+        {
+          "name": "Mode Passwords",
+          "where": "Game Setup, Restore From Password",
+          "effect": "Turns on the given mode for all fights",
+          "note": "Start confirms the password; B goes back to Game Setup",
+          "rows": [
+            {"password": "RUBE", "effect": "Director's Cut: headless opponent and maximum blood"},
+            {"password": "FQSTER", "effect": "Stealth Mode: all black opponents"},
+            {"password": "2LT", "effect": "To The Death Mode: no time limit, three knockdowns wins"},
+            {"password": "HYPER", "effect": "Caffeinated Mode: double game speed"},
+            {"password": "MAXX", "effect": "Iron Man: player one takes no damage"},
+            {"password": "MRBUCKEYE", "effect": "All The Moves: every power punch available"},
+            {"password": "WEASEL", "effect": "Little Napoleon: smaller opponent"},
+            {"password": "NUCLEAR", "effect": "Nuclear Waste Man: glowing neon opponent"},
+            {"password": "SUPERG", "effect": "Whoop Ass Mode: highest difficulty"},
+            {"password": "WUSSY", "effect": "World championship as Freddy Bravo, next fight against Diego Garcia"}
+          ]
+        },
+        {
+          "name": "Championship Passwords",
+          "where": "Game Setup, Restore From Password",
+          "effect": "Fight the named number one contender",
+          "rows": [
+            {"password": "EKC", "effect": "Coolio Loc, playing as Hans Fischer"},
+            {"password": "ESK", "effect": "Coolio Loc"},
+            {"password": "EPQ", "effect": "Biff Blublood"},
+            {"password": "EDY", "effect": "Freddy Bravo"},
+            {"password": "EFD", "effect": "Charlie Ponderosa"},
+            {"password": "EVG", "effect": "P.J. Rock"},
+            {"password": "EKF", "effect": "Muerte Martinez"},
+            {"password": "EST", "effect": "Havana Jones"},
+            {"password": "EFX", "effect": "Rigo Suave"},
+            {"password": "EGB", "effect": "Monsieur Victoire"},
+            {"password": "EBA", "effect": "Bruno Maserati"},
+            {"password": "ERS", "effect": "Nikolai Radinski, playing as Diego Garcia"},
+            {"password": "ECW", "effect": "Gavin Grayson"},
+            {"password": "ECN", "effect": "Jacob Jabowitz"},
+            {"password": "EFL", "effect": "Jabfar El Habib"},
+            {"password": "EDU", "effect": "Yang Ah Chi"},
+            {"password": "EBJ", "effect": "Hiro Sokitome"},
+            {"password": "EJZ", "effect": "Chang Fu"},
+            {"password": "EMR", "effect": "Nikolai Radinski"},
+            {"password": "EPV", "effect": "Sydney Dundee"}
+          ]
+        },
+        {
+          "name": "More Passwords",
+          "where": "Game Setup, Restore From Password",
+          "note": "In the fights, you play as the first boxer named",
+          "rows": [
+            {"password": "SALADBAR", "effect": "The whole game is shown in four shades of green"},
+            {"password": "EKP", "effect": "Joe Wildhawk against Coolio Loc"},
+            {"password": "EKH", "effect": "T.K. O'Reilly against Coolio Loc"},
+            {"password": "EKE", "effect": "Benny Booyah against Coolio Loc"},
+            {"password": "EKM", "effect": "Coco Valdez against Coolio Loc"}
+          ]
+        }
+      ]
+    }
   ]
 }

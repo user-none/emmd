@@ -244,5 +244,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "f509145f"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Character",
+          "input": "Hold A, then press C",
+          "where": "View Char option, at the View which? prompt",
+          "effect": "Shows a character that is not in the party, made up of unrelated game data",
+          "note": "Release both buttons together afterwards"
+        }
+      ]
+    }
   ]
 }

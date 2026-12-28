@@ -137,5 +137,47 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "937380f3",
+        "a95d0949"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Options",
+          "input": "Left 11 times",
+          "where": "Options screen, with Exit highlighted",
+          "effect": "Opens a second page with hidden options"
+        },
+        {
+          "name": "Fight as Dural",
+          "input": "Hold Left",
+          "where": "Character selection screen, until the countdown ends",
+          "effect": "Makes Dural selectable"
+        },
+        {
+          "name": "Extended Character Selection Time",
+          "input": "Down, Up, Right, then hold Left and press A",
+          "where": "Character selection screen",
+          "effect": "Sets the selection timer to 99"
+        },
+        {
+          "name": "Extra Pause Functions",
+          "input": "A on controller 1 and A on controller 2 together",
+          "where": "First logo screen after power on",
+          "effect": "Adds functions to the pause of a match, such as moving one frame with Mode",
+          "note": "Mode needs a six button controller"
+        },
+        {
+          "name": "Test Screen",
+          "input": "B on controller 1 and B on controller 2 together, then hold Start on controller 2",
+          "where": "First logo screen after power on",
+          "effect": "Opens a test screen with the characters instead of the title",
+          "note": "Keep Start held until the logo ends"
+        }
+      ]
+    }
   ]
 }

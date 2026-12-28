@@ -145,5 +145,35 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "3bf46dce",
+        "f9872055"
+      ],
+      "lists": [
+        {
+          "name": "Character Passwords",
+          "where": "Quest mode, Continue, then the password screen",
+          "effect": "Loads the named character with gold, health and items",
+          "note": "Enter the character's name first (THOR, QUESTOR or THYRA); the password only works with it. There is no letter O, only 0 (zero)",
+          "rows": [
+            {"password": "yl0g: j4e97 x-te8 68x0p w09+w 3+cx1", "effect": "Thor"},
+            {"password": "9fywr mp7:9 90ju- xp+5x +kdpk =-c3r", "effect": "Questor"},
+            {"password": ":ectm l-fu9 f9994 =135g -8+0t x4m:y", "effect": "Thyra"}
+          ]
+        },
+        {
+          "name": "Thor with Full Health",
+          "where": "Quest mode, Continue, then the password screen",
+          "effect": "Loads Thor with the highest possible health",
+          "note": "Enter the name THOR first; the password only works with it",
+          "rows": [
+            {"password": "4G0G: J4E97 X-TE8 68X0P W09+W 3+CMF", "effect": "Thor with 99900 health"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -146,5 +146,48 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "4eb4d5e4"
+      ],
+      "codes": [
+        {
+          "name": "Spitball",
+          "input": "Hold C, then press A",
+          "where": "While pitching, when starting the pitch",
+          "effect": "Throws a spitball",
+          "note": "Each side has a limited number, starting at 4. The umpire can give a warning and then an ejection"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "4eb4d5e4"
+      ],
+      "lists": [
+        {
+          "name": "Tengen and Dream Teams",
+          "where": "Password screen",
+          "effect": "Adds the Tengen team, made up of the development staff, and the Dream team to the team select",
+          "rows": [
+            {"password": "THECHALLENGE", "effect": "Extra teams Tengen (TE) and Dream (DR)"}
+          ]
+        },
+        {
+          "name": "More Hidden Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "DREAMONAGAIN", "effect": "Extra teams Tengen (TE) and Dream (DR)"},
+            {"password": "MAYDSCRLSALS", "effect": "Extra teams Tengen (TE) and Dream (DR), one player can pick both teams"},
+            {"password": "MOBAAAAAAAAA", "effect": "Animation test for a player figure"},
+            {"password": "STILLBADCODE", "effect": "Freezes the game on the password screen"}
+          ]
+        }
+      ]
+    }
   ]
 }

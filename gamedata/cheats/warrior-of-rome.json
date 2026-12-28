@@ -8,5 +8,32 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "5be10c6a",
+        "69796e93"
+      ],
+      "lists": [
+        {
+          "name": "View Ending",
+          "where": "Password screen",
+          "rows": [
+            {"password": "GREBDQ3QNE", "effect": "Plays the ending sequence"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given stage",
+          "rows": [
+            {"password": "L3FHPOZNGW", "effect": "Stage 2"},
+            {"password": "NXDS55JSWF", "effect": "Stage 3"},
+            {"password": "O5TCJZSP5B", "effect": "Stage 4"}
+          ]
+        }
+      ]
+    }
   ]
 }

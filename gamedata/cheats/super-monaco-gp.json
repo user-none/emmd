@@ -11,5 +11,25 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "725018ee",
+        "90f9bab3",
+        "b1823595",
+        "be91b28a"
+      ],
+      "lists": [
+        {
+          "name": "Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "0Q76 2ILM F200 0000 0010 H10F B324 5D76 CA89 EGC1 0000 0002 0000 0000 F200 2CAC", "effect": "Last race; the ending follows, whatever the place"},
+            {"password": "15G2 B3E4 DJ00 0000 000H 00J2 C4H7 658A B9DE FOH9 1000 0041 0000 0000 F200 71D7", "effect": "Last race"}
+          ]
+        }
+      ]
+    }
   ]
 }

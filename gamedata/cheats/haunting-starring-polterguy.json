@@ -48,5 +48,42 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "c9fc876d"
+      ],
+      "codes": [
+        {
+          "name": "Skip to Second House",
+          "input": "B, C, C, B",
+          "where": "Inside the grandfather clock in the dining room of the first house",
+          "effect": "Moves on to the second house",
+          "note": "Press A to enter the clock before the code and A to leave it afterwards"
+        },
+        {
+          "name": "Skip to Third House",
+          "input": "C, C, C, B",
+          "where": "Inside the toilet in the jacuzzi room of the second house",
+          "effect": "Moves on to the third house",
+          "note": "Press A to enter the toilet before the code"
+        },
+        {
+          "name": "Skip to Final House",
+          "input": "B, C, B, B",
+          "where": "Inside the garbage can in the garage of the third house",
+          "effect": "Moves on to the final house after leaving the garage",
+          "note": "Press A to enter the garbage can before the code"
+        },
+        {
+          "name": "Reset",
+          "input": "Hold A+B+C, then press Start",
+          "where": "While paused",
+          "effect": "Restarts the game",
+          "note": "Controller 1 only"
+        }
+      ]
+    }
   ]
 }

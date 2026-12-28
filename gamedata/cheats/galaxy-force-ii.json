@@ -37,5 +37,24 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "bc3646bb",
+        "cae883c5",
+        "d15f5c3c",
+        "e4d84e4a"
+      ],
+      "codes": [
+        {
+          "name": "View Ending",
+          "input": "Hold Start on controller 2, then press Start on controller 1",
+          "where": "Options screen, with EXIT highlighted",
+          "effect": "Shows the ending",
+          "note": "Needs a second controller. A, B or C on controller 1 also works"
+        }
+      ]
+    }
   ]
 }

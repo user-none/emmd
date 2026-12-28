@@ -120,5 +120,35 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "3529180f"
+      ],
+      "lists": [
+        {
+          "name": "Playoff Passwords",
+          "where": "Set-up screen, PLAY MODE set to CONTINUE PLAYOFFS",
+          "effect": "Plays as the Darkstar Dragons in the given playoff round",
+          "rows": [
+            {"password": "J6J2F99GP74KJ", "effect": "Playoff round 1"},
+            {"password": "87TVBNL4QZFQG", "effect": "Playoff round 2"}
+          ]
+        },
+        {
+          "name": "Monster Cup Passwords",
+          "where": "Set-up screen, PLAY MODE set to CONTINUE PLAYOFFS",
+          "effect": "Goes to the Monster Cup with the given matchup",
+          "rows": [
+            {"password": "3BFL2XLBKRRSL", "effect": "Lizard Kingz vs. Mutant Monsters"},
+            {"password": "PBXTTYPKSQP7B", "effect": "Liars vs. Slayers"},
+            {"password": "GVSLBN3J884XG", "effect": "Trolz vs. Bots"},
+            {"password": "BCV6CMW7DNX8F", "effect": "Things vs. Ooze, game 3 with the series tied 1-1"},
+            {"password": "JGHB26V2FLXWF", "effect": "Darkstar Dragons vs. Black Hearts"}
+          ]
+        }
+      ]
+    }
   ]
 }

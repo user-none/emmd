@@ -115,5 +115,33 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1b3f399a"
+      ],
+      "codes": [
+        {
+          "name": "Full Weapons",
+          "input": "Up, Up, Up, Up, Up, Up, Up, Up, Up, Up, B, Down, Down, B",
+          "where": "While paused",
+          "effect": "Lets you add every weapon",
+          "note": "Each further B adds the next weapon, five in total; C removes one and A gives the Claw. Can be repeated after losing a life"
+        },
+        {
+          "name": "Hidden Options",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Title screen",
+          "effect": "Opens a menu for ship speed, difficulty and more"
+        },
+        {
+          "name": "Ending Wave and Wink",
+          "input": "Hold C",
+          "where": "The two character screens of the ending",
+          "effect": "The characters wave and wink while C is held"
+        }
+      ]
+    }
   ]
 }

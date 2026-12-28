@@ -170,5 +170,26 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "db41f2d5"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Menu",
+          "input": "Left, Up, Left, Left, A, B",
+          "where": "Main menu",
+          "effect": "Opens a menu with level select, easy kills, all weapons and a pause cheat"
+        },
+        {
+          "name": "Leave Stage",
+          "input": "C",
+          "where": "While paused, with PAUSE CHEAT ON chosen in the Cheat Menu",
+          "effect": "Leaves the stage"
+        }
+      ]
+    }
   ]
 }

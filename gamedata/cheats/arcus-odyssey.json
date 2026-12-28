@@ -208,5 +208,111 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "127fbc14",
+        "41c5fb4f",
+        "bc4d9b20"
+      ],
+      "lists": [
+        {
+          "name": "Act 5 with Reverse Dolls",
+          "where": "Password screen, from PASSWORD on the title menu",
+          "effect": "Starts at act 5 with five Reverse Dolls",
+          "rows": [
+            {"password": "EEEEEEEEEE", "effect": "Act 5 with five Reverse Dolls"}
+          ]
+        },
+        {
+          "name": "Act Passwords",
+          "where": "Password screen, from PASSWORD on the title menu",
+          "effect": "Starts at the given act with the given character",
+          "rows": [
+            {"password": "FA2HAIADRR", "effect": "Bead Shia, Act 2"},
+            {"password": "FI4IAIAESB", "effect": "Bead Shia, Act 3"},
+            {"password": "HK3CDIILDO", "effect": "Bead Shia, Act 4"},
+            {"password": "HL0DAQIPMX", "effect": "Bead Shia, Act 5"},
+            {"password": "HN0DE5IQVR", "effect": "Bead Shia, Act 6"},
+            {"password": "KN0DE5IVWZ", "effect": "Bead Shia, Act 7"},
+            {"password": "KR0DE2IZX5", "effect": "Bead Shia, Act 8"},
+            {"password": "HJIAAIAABB", "effect": "Erin Gashuna, Act 2"},
+            {"password": "HIIYAIAGC3", "effect": "Erin Gashuna, Act 3"},
+            {"password": "HIIAQQIKDK", "effect": "Erin Gashuna, Act 4"},
+            {"password": "HIKAQYIOUZ", "effect": "Erin Gashuna, Act 5"},
+            {"password": "HIKEQYIRVC", "effect": "Erin Gashuna, Act 6"},
+            {"password": "HIKEQYIVOH", "effect": "Erin Gashuna, Act 7"},
+            {"password": "HJKBQYIZPK", "effect": "Erin Gashuna, Act 8"},
+            {"password": "GJXEAIACRT", "effect": "Diane Fireya, Act 2"},
+            {"password": "GJWZAIAEKM", "effect": "Diane Fireya, Act 3"},
+            {"password": "GIRCTQIJ1X", "effect": "Diane Fireya, Act 4"},
+            {"password": "IISDUXIPUI", "effect": "Diane Fireya, Act 5"},
+            {"password": "IIUHUZMRNZ", "effect": "Diane Fireya, Act 6"},
+            {"password": "IIXBUYIUGW", "effect": "Diane Fireya, Act 7"},
+            {"password": "IJXBU2J0HB", "effect": "Diane Fireya, Act 8"},
+            {"password": "GDHAAIAABZ", "effect": "Jedda Chef, Act 2"},
+            {"password": "GIEIAAAECA", "effect": "Jedda Chef, Act 3"},
+            {"password": "GJECAIIL1Q", "effect": "Jedda Chef, Act 4"},
+            {"password": "IJCECJIOU0", "effect": "Jedda Chef, Act 5"},
+            {"password": "KICBEPIQ3F", "effect": "Jedda Chef, Act 6"},
+            {"password": "KICBHIIVWG", "effect": "Jedda Chef, Act 7"},
+            {"password": "KJCBHNIYXR", "effect": "Jedda Chef, Act 8"}
+          ]
+        },
+        {
+          "name": "Act Passwords (Powered Up)",
+          "where": "Password screen, from PASSWORD on the title menu",
+          "effect": "Starts at the given act with a strengthened character",
+          "note": "In a two-player game both passwords must be for the same act; player 2 types the second line with controller 2",
+          "rows": [
+            {"password": "K4EEM4TZHM", "effect": "Jedda Chef, Act 8"},
+            {"password": "KOUEU4LZ5M", "effect": "Diane Fireya, Act 8"},
+            {"password": "KDEEEBHDZC", "effect": "Jedda Chef, Act 2"},
+            {"password": "KGEUEEGHS2", "effect": "Jedda Chef, Act 3"},
+            {"password": "K4EEMWTIDQ", "effect": "Jedda Chef, Act 4"},
+            {"password": "K4EEM4TPU3", "effect": "Jedda Chef, Act 5"},
+            {"password": "K4EEM4TTVC", "effect": "Jedda Chef, Act 6"},
+            {"password": "K4EEM4TXOH", "effect": "Jedda Chef, Act 7"},
+            {"password": "KDUEEBHDRS", "effect": "Diane Fireya, Act 2"},
+            {"password": "KGU2EEGHSU", "effect": "Diane Fireya, Act 3"},
+            {"password": "KOUEUWLI1Q", "effect": "Diane Fireya, Act 4"},
+            {"password": "KOUEU4LPM3", "effect": "Diane Fireya, Act 5"},
+            {"password": "KOUEU4LTNC", "effect": "Diane Fireya, Act 6"},
+            {"password": "KOUEU4LXWH", "effect": "Diane Fireya, Act 7"},
+            {"password": "KDMEEBHCZK", "effect": "Erin Gashuna, Act 2"},
+            {"password": "KGMEEEGGSU", "effect": "Erin Gashuna, Act 3"},
+            {"password": "K4MEEWLK1I", "effect": "Erin Gashuna, Act 4"},
+            {"password": "K4MEE4TOU3", "effect": "Erin Gashuna, Act 5"},
+            {"password": "K4MEE4TSVC", "effect": "Erin Gashuna, Act 6"},
+            {"password": "K4MEE4TWOH", "effect": "Erin Gashuna, Act 7"},
+            {"password": "K4MEE4TYHM", "effect": "Erin Gashuna, Act 8"},
+            {"password": "JD2EEBHABZ", "effect": "Bead Shia, Act 2"},
+            {"password": "JG2MEEGEKL", "effect": "Bead Shia, Act 3"},
+            {"password": "0G2EEOTI1Q", "effect": "Bead Shia, Act 4"},
+            {"password": "0G2EE4TP2F", "effect": "Bead Shia, Act 5"},
+            {"password": "0G2EE4LQFC", "effect": "Bead Shia, Act 6"},
+            {"password": "0G2EE4LU4H", "effect": "Bead Shia, Act 7"},
+            {"password": "0G2EE4L0XM", "effect": "Bead Shia, Act 8"}
+          ]
+        },
+        {
+          "name": "Character and Act Passwords",
+          "where": "Password screen, from PASSWORD on the title menu",
+          "effect": "Starts at the given act with the given character",
+          "note": "Where 1P and 2P are given, enter the 1P name on the first line and the 2P name on the second line with controller 2",
+          "rows": [
+            {"password": "1P MORIGUCHI, 2P HIROKO", "effect": "Act 1, one player, second character"},
+            {"password": "1P AYUKAWA, 2P MADOKA", "effect": "Act 1, one player, third character with full energy"},
+            {"password": "1P FUKAYA, 2P FUMI", "effect": "Act 1, one player, first character with full energy"},
+            {"password": "1P UNO, 2P empty", "effect": "Act 8, mage with full energy"},
+            {"password": "1P HIROKO, 2P OGASAWARA", "effect": "Act 1, two players with full energy"},
+            {"password": "1P MACKY, 2P empty", "effect": "Act 1, first character with full energy and one item"},
+            {"password": "KOUE24LINC", "effect": "Act 6, archer"},
+            {"password": "HN0GE5IVWZ", "effect": "Act 7, mage"}
+          ]
+        }
+      ]
+    }
   ]
 }

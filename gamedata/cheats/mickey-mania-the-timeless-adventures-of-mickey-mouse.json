@@ -412,5 +412,23 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "23180cf7",
+        "629e5963",
+        "cb5a8b85"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Set Music to Continue, FX to Appear and Speech to Think, then highlight Exit and hold Left for about 5 seconds",
+          "where": "Sound test menu",
+          "effect": "Opens a level select menu when the game is started",
+          "note": "A sound confirms the code"
+        }
+      ]
+    }
   ]
 }

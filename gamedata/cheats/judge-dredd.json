@@ -166,5 +166,48 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "ea342ed8"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Mode",
+          "input": "B, A, Down, Left, A, Down, A, B, C",
+          "where": "Picture screen of the title sequence, within about 6 seconds",
+          "effect": "Adds a level select after START GAME and a MUSIC / SFX entry in the options menu; a sound confirms it",
+          "note": "Release each button before the next. Enter it again to turn it off"
+        },
+        {
+          "name": "Leave Level",
+          "input": "Hold Start+A+B+C",
+          "where": "During play, after the Cheat Mode code",
+          "effect": "Returns to the start menu"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "ea342ed8"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "KZDVT", "effect": "Breakout in Aspen Penal Colony"},
+            {"password": "JRQWNO", "effect": "Shuttle Crash on Cursed Earth"},
+            {"password": "WDRCNPU", "effect": "Riots in Mega City One"},
+            {"password": "PSTRVJZ", "effect": "Halls of Justice, on the way to the Council Chamber"},
+            {"password": "HQWVLT", "effect": "Mission against the Gila Munja, after Rico is out of the way"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -283,5 +283,140 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "646ae909",
+        "ce0b1fe1"
+      ],
+      "lists": [
+        {
+          "name": "Team and Week Select",
+          "where": "Password screen, with Game Type set to League",
+          "effect": "Plays as any team in any week",
+          "note": "Put a team code in the first blank of the template and a week code in the second. The question marks are part of the password",
+          "rows": [
+            {"password": "_YP_???KDJ", "effect": "Password template"},
+            {"password": "B", "effect": "Team code: Falcons"},
+            {"password": "C", "effect": "Team code: Bills"},
+            {"password": "D", "effect": "Team code: Bears"},
+            {"password": "F", "effect": "Team code: Bengals"},
+            {"password": "G", "effect": "Team code: Browns"},
+            {"password": "H", "effect": "Team code: Cowboys"},
+            {"password": "J", "effect": "Team code: Broncos"},
+            {"password": "K", "effect": "Team code: Lions"},
+            {"password": "L", "effect": "Team code: Packers"},
+            {"password": "M", "effect": "Team code: Colts"},
+            {"password": "N", "effect": "Team code: Chiefs"},
+            {"password": "P", "effect": "Team code: Oilers"},
+            {"password": "Q", "effect": "Team code: Raiders"},
+            {"password": "R", "effect": "Team code: Rams"},
+            {"password": "S", "effect": "Team code: Dolphins"},
+            {"password": "T", "effect": "Team code: Vikings"},
+            {"password": "V", "effect": "Team code: Saints"},
+            {"password": "W", "effect": "Team code: Patriots"},
+            {"password": "X", "effect": "Team code: Giants"},
+            {"password": "Y", "effect": "Team code: Jets"},
+            {"password": "Z", "effect": "Team code: Eagles"},
+            {"password": "0", "effect": "Team code: Cardinals"},
+            {"password": "1", "effect": "Team code: Steelers"},
+            {"password": "2", "effect": "Team code: Chargers"},
+            {"password": "3", "effect": "Team code: Seahawks"},
+            {"password": "4", "effect": "Team code: 49ers"},
+            {"password": "5", "effect": "Team code: Buccaneers"},
+            {"password": "6", "effect": "Team code: Redskins"},
+            {"password": "D", "effect": "Week code: Week 2"},
+            {"password": "F", "effect": "Week code: Week 3"},
+            {"password": "G", "effect": "Week code: Week 4"},
+            {"password": "H", "effect": "Week code: Week 5"},
+            {"password": "J", "effect": "Week code: Week 6"},
+            {"password": "K", "effect": "Week code: Week 7"},
+            {"password": "L", "effect": "Week code: Week 8"},
+            {"password": "M", "effect": "Week code: Week 9"},
+            {"password": "N", "effect": "Week code: Week 10"},
+            {"password": "P", "effect": "Week code: Week 11"},
+            {"password": "Q", "effect": "Week code: Week 12"},
+            {"password": "R", "effect": "Week code: Week 13"},
+            {"password": "S", "effect": "Week code: Week 14"},
+            {"password": "T", "effect": "Week code: Week 15"},
+            {"password": "V", "effect": "Week code: Week 16"},
+            {"password": "W", "effect": "Week code: Playoff round 1"},
+            {"password": "X", "effect": "Week code: Playoff round 2"},
+            {"password": "Y", "effect": "Week code: Super Bowl"}
+          ]
+        },
+        {
+          "name": "49ers Season Passwords",
+          "where": "Password screen, with Game Type set to League",
+          "effect": "Plays as the 49ers from the given week",
+          "note": "The question marks are part of the passwords",
+          "rows": [
+            {"password": "4W1DCBBBDD", "effect": "Week 2"},
+            {"password": "4W1FFBBBDD", "effect": "Week 3"},
+            {"password": "4W1GKBBBDD", "effect": "Week 4"},
+            {"password": "4W1HTBBBDD", "effect": "Week 5"},
+            {"password": "4W1J?BBBDD", "effect": "Week 6"},
+            {"password": "4W1K?CBBDD", "effect": "Week 7"},
+            {"password": "4W1L?FBBDD", "effect": "Week 8"},
+            {"password": "4W1M?KBBDD", "effect": "Week 9"},
+            {"password": "4W1N?TBBDD", "effect": "Week 10"},
+            {"password": "4W1P??BBDD", "effect": "Week 11"},
+            {"password": "4W1Q??CBDD", "effect": "Week 12"},
+            {"password": "4W1R??FBDD", "effect": "Week 13"},
+            {"password": "4W1S??KBDD", "effect": "Week 14"},
+            {"password": "4W1T??TBDD", "effect": "Week 15"},
+            {"password": "4W1V???BDD", "effect": "Week 16"},
+            {"password": "4W1W???CDD", "effect": "Playoffs"},
+            {"password": "4W1X???FDD", "effect": "Championship"},
+            {"password": "4W1Y???KDD", "effect": "Super Bowl"}
+          ]
+        },
+        {
+          "name": "Oilers Season Passwords",
+          "where": "Password screen, with Game Type set to League",
+          "effect": "Plays as the Oilers from the given week",
+          "note": "The question marks are part of the passwords",
+          "rows": [
+            {"password": "PGJDCBBBDD", "effect": "Week 2"},
+            {"password": "PGJFFBBBDD", "effect": "Week 3"},
+            {"password": "PGJGKBBBDD", "effect": "Week 4"},
+            {"password": "PGJHTBBBDD", "effect": "Week 5"},
+            {"password": "PGJJ?BBBDD", "effect": "Week 6"},
+            {"password": "PGJK?CBBDD", "effect": "Week 7"},
+            {"password": "PGJL?FBBDD", "effect": "Week 8"},
+            {"password": "PGJM?KBBDD", "effect": "Week 9"},
+            {"password": "PGJN?TBBDD", "effect": "Week 10"}
+          ]
+        },
+        {
+          "name": "LA Raiders Season Passwords",
+          "where": "Password screen, with Game Type set to League",
+          "effect": "Plays as the LA Raiders from the given week",
+          "rows": [
+            {"password": "Q4HDCBBBBD", "effect": "Week 2"},
+            {"password": "Q4HFFBBBBD", "effect": "Week 3"},
+            {"password": "Q4HGKBBBDD", "effect": "Week 4"},
+            {"password": "Q4HHTBBBDD", "effect": "Week 5"},
+            {"password": "Q4HJ0TBBBN", "effect": "Week 6"},
+            {"password": "Q4HK0TBBDN", "effect": "Week 7"},
+            {"password": "Q4HL0TBBBN", "effect": "Week 8"},
+            {"password": "Q4HM0TBBBN", "effect": "Week 9"},
+            {"password": "Q4HN0TBBDD", "effect": "Week 10"},
+            {"password": "Q4HP0?BBDD", "effect": "Week 11"}
+          ]
+        },
+        {
+          "name": "More Season Passwords",
+          "where": "Password screen, with Game Type set to League",
+          "effect": "Plays as the given team from the given week",
+          "note": "? can be any character",
+          "rows": [
+            {"password": "Q4HQ??CBDD", "effect": "Raiders, week 12, record 11-0"},
+            {"password": "4YPC???KDJ", "effect": "49ers, week 1"}
+          ]
+        }
+      ]
+    }
   ]
 }

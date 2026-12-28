@@ -1481,5 +1481,65 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0288f3e1",
+        "4815e075",
+        "78d4640a",
+        "83cb46d1",
+        "d677edd1"
+      ],
+      "codes": [
+        {
+          "name": "Configuration Mode",
+          "input": "Up, Down, Up, Down, Left, Right, Left, Right, Up, Right, Down, Left, Up, B",
+          "where": "Sega logo",
+          "effect": "Unlocks a configuration menu with turbo speed, auto battle, enemy control and game completed settings; a sound confirms it",
+          "note": "Enter quickly. Then hold Start while choosing a new or saved game to open the menu"
+        },
+        {
+          "name": "Name All Characters",
+          "input": "Hold Start, then press A",
+          "where": "Name entry of the hero in a new game, with Exit highlighted",
+          "effect": "Shows the next character for naming",
+          "note": "Repeat for every character. The game must have been completed once"
+        },
+        {
+          "name": "Debug Mode",
+          "input": "Up, Up, Down, Up, B, C, Right, Left, Up, Up, Down, Up, B, C, Right, Left",
+          "where": "Sega logo",
+          "effect": "Turns on debug features on the title screen, in the field and in battle"
+        },
+        {
+          "name": "Final Boss Battle",
+          "input": "Complete the game, wait about 3 minutes at The End until the text appears, then press A, B or C",
+          "where": "The End screen",
+          "effect": "Starts an extra battle with all the bosses"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "0288f3e1",
+        "78d4640a"
+      ],
+      "codes": [
+        {
+          "name": "Sound Test",
+          "input": "Hold Up+Start, then press C",
+          "where": "Saved game selection, with a saved game highlighted",
+          "effect": "Opens the sound test",
+          "note": "Japanese version only. The game must have been completed once"
+        },
+        {
+          "name": "Expert Mode",
+          "input": "Complete the game, then start a new game",
+          "where": "New game",
+          "effect": "Shows the difficulty menu with all four levels"
+        }
+      ]
+    }
   ]
 }

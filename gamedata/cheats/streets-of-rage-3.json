@@ -945,5 +945,82 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "3b78135f",
+        "5d09236f",
+        "90ef991e",
+        "d5bb15d9"
+      ],
+      "codes": [
+        {
+          "name": "9 Lives",
+          "input": "Hold Up+A+B+C on controller 2, then press Right on controller 1",
+          "where": "Options screen, with the lives entry highlighted",
+          "effect": "Up to nine lives can be selected"
+        },
+        {
+          "name": "Two Players as Same Character",
+          "input": "Hold Down+C on controller 2",
+          "where": "Main menu, while selecting two player mode on controller 1",
+          "effect": "Both players can choose the same character"
+        },
+        {
+          "name": "Play as Roo",
+          "input": "Hold Up+B, then press Start",
+          "where": "Title screen",
+          "effect": "Adds Roo to the character selection screen",
+          "note": "Roo cannot use weapons"
+        },
+        {
+          "name": "Play as Shiva",
+          "input": "Hold B",
+          "where": "After defeating Shiva at the end of stage 1, until the next stage starts",
+          "effect": "Shiva can be selected at the next continue",
+          "note": "Shiva cannot use weapons"
+        },
+        {
+          "name": "Level Select",
+          "input": "Hold Up+B, then press Start",
+          "where": "Main menu, with Options highlighted",
+          "effect": "Adds a stage select entry to the options screen"
+        },
+        {
+          "name": "Play as Super Axel",
+          "input": "Press Up, Down, Left, Right",
+          "where": "Start of stage 1, while Axel walks in",
+          "effect": "Axel gets an extra attack with A"
+        },
+        {
+          "name": "Play as Super Skate",
+          "input": "Lose the first life in stage 1 with a score of zero",
+          "where": "First section of stage 1, playing as Skate",
+          "effect": "Skate comes back as Super Skate, with a faster and stronger combo"
+        },
+        {
+          "name": "Play as Super Zan",
+          "input": "Hold C on controller 1 and C on controller 2",
+          "where": "Character selection screen, while selecting Zan",
+          "effect": "Zan starts as Super Zan, with a faster and stronger combo",
+          "note": "Keep both held until Zan has walked in at the start of stage 1"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "5d09236f"
+      ],
+      "codes": [
+        {
+          "name": "Play as Ash",
+          "input": "Hold A",
+          "where": "After defeating Ash in stage 1, until the next stage starts",
+          "effect": "Ash can be selected at the next continue",
+          "note": "Japanese version only"
+        }
+      ]
+    }
   ]
 }

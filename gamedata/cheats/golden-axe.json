@@ -233,5 +233,29 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "31227079",
+        "665d7df9",
+        "e8182b90"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Hold Down+Left, then press B+Start",
+          "where": "Character select screen in Arcade mode",
+          "effect": "Shows a level number in the top left corner; Up and Down change it"
+        },
+        {
+          "name": "9 Continues",
+          "input": "Hold Down+Left, then press A+C",
+          "where": "Character select screen in Arcade mode",
+          "effect": "Gives nine continues instead of three",
+          "note": "Release all buttons before pressing Start"
+        }
+      ]
+    }
   ]
 }

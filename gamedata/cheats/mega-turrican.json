@@ -433,5 +433,43 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "11326504",
+        "b1d15d0f",
+        "cde15a2a",
+        "fe898cc9"
+      ],
+      "codes": [
+        {
+          "name": "Invincibility",
+          "input": "A, A, A, B, B, B, A, A, A, Start",
+          "where": "While paused",
+          "effect": "The player cannot be hurt",
+          "note": "Enter it again to turn it off"
+        },
+        {
+          "name": "Level Skip",
+          "input": "Right, Left, Down, Right, B, Start",
+          "where": "While paused",
+          "effect": "Skips to the next level"
+        },
+        {
+          "name": "Previous Level",
+          "input": "Right, Left, Down, Right, A, Start",
+          "where": "While paused",
+          "effect": "Returns to the previous level"
+        },
+        {
+          "name": "Swap Left and Right",
+          "input": "Up, Up, Down, Down, Left, Right, Left, Right, A, B, Start",
+          "where": "While paused",
+          "effect": "Swaps Left and Right on the D-pad; Up and Down are not changed",
+          "note": "Enter it again to turn it off"
+        }
+      ]
+    }
   ]
 }

@@ -19,5 +19,43 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "30cf37d0",
+        "8c2670de",
+        "ab2abc8e"
+      ],
+      "lists": [
+        {
+          "name": "New Player Lineup",
+          "where": "Password screen",
+          "effect": "Replaces the players on the player select screen",
+          "note": "Fill the remaining spaces with periods",
+          "rows": [
+            {"password": "GRAND.SLAM", "effect": "New lineup of 12 women and 12 men"}
+          ]
+        },
+        {
+          "name": "Hidden Menu",
+          "where": "Password screen",
+          "effect": "Opens a configuration menu with music, voice and sound tests and level settings",
+          "note": "Fill the remaining spaces with periods",
+          "rows": [
+            {"password": "CONFIG", "effect": "Opens a hidden menu"}
+          ]
+        },
+        {
+          "name": "More Hidden Passwords",
+          "where": "Password screen",
+          "note": "Fill the remaining spaces with periods",
+          "rows": [
+            {"password": "LEVEL.CHECK", "effect": "Adds 24 test players named by level numbers"},
+            {"password": "ENDING.CHECK", "effect": "View the ending; press C at the message for a wrong password"}
+          ]
+        }
+      ]
+    }
   ]
 }

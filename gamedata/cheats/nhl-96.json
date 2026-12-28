@@ -40,5 +40,33 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "8135702c"
+      ],
+      "codes": [
+        {
+          "name": "Quick Game",
+          "input": "Hold A+C, then press Start",
+          "where": "Selection screen, when starting a game",
+          "effect": "Makes periods last 30 seconds"
+        },
+        {
+          "name": "Save Memory Test",
+          "input": "Hold A+C+Start",
+          "where": "While powering on",
+          "effect": "Tests the save memory",
+          "warning": "Erases all saved data"
+        },
+        {
+          "name": "Save Memory Check",
+          "input": "Hold A+B+Start",
+          "where": "While powering on, after the Save Memory Test code was used",
+          "effect": "Checks that the save memory kept the data written by the Save Memory Test"
+        }
+      ]
+    }
   ]
 }

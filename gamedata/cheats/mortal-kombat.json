@@ -2039,5 +2039,35 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1aa3a207"
+      ],
+      "codes": [
+        {
+          "name": "Enable Blood",
+          "input": "A, B, A, C, A, B, B",
+          "where": "Code of Honor text screen",
+          "effect": "Turns on blood and the full arcade fatalities",
+          "note": "The text changes color and Scorpion speaks to confirm the code"
+        },
+        {
+          "name": "Cheat Menu",
+          "input": "Down, Up, Left, Left, A, Right, Down",
+          "where": "Start / Options screen",
+          "effect": "Adds a Cheat Enabled item that opens a menu with demo viewers, first background, opponent order, blood and flags",
+          "note": "Flag 0 weakens player 2, flag 1 weakens player 1, flag 2 always shows the moon shadows in the Pit, flag 3 changes the shadows, flag 4 shows Reptile's hints, flag 5 gives infinite continues, flag 6 makes the computer use fatalities, flag 7 locks the background to the Courtyard"
+        },
+        {
+          "name": "Fight Reptile",
+          "input": "Set 1ST MAP to THE PIT and FLAG2 on; win both rounds flawless on The Pit, do not block in the last round and perform the fatality",
+          "where": "Menu opened by the Cheat Menu code, then a one player game",
+          "effect": "The next fight is the hidden one against Reptile",
+          "note": "Sonya needs the Enable Blood code left off and her Kiss of Death fatality"
+        }
+      ]
+    }
   ]
 }

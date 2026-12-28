@@ -148,5 +148,42 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "3dfeeb77",
+        "d03cdb53"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "C, A, Left, Right, B, Start",
+          "where": "Title screen menu with Game Start highlighted",
+          "effect": "Opens a level select",
+          "note": "Release B before the menu has slid away. Left and Right then pick the level and Start begins"
+        },
+        {
+          "name": "View Head Animations",
+          "input": "C, A, Left, Right, B, Start",
+          "where": "Title screen menu with Options highlighted",
+          "effect": "Opens a viewer for Headdy's animations",
+          "note": "Left and Right step through the frames; hold A with them to change the animation set"
+        },
+        {
+          "name": "Invincibility",
+          "input": "C, A, Left, Right, hold B, then press Start",
+          "where": "Title screen menu with Game Start highlighted",
+          "effect": "Headdy takes no damage",
+          "note": "Keep B held until the game begins"
+        },
+        {
+          "name": "Scrolling Logo",
+          "input": "B, A, C, A, Down",
+          "where": "First logo after power on",
+          "effect": "Plays a sound and scrolls the logo up or down"
+        }
+      ]
+    }
   ]
 }

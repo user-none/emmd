@@ -172,5 +172,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "077084a6",
+        "9ba5a063"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Down, Right, A, C, Up, Left, A",
+          "where": "Opening scene, when the battlefield starts scrolling",
+          "effect": "Allows choosing a level while paused",
+          "note": "A laugh confirms the code. While paused, Up and Down change the level number shown in the score; Start goes there"
+        }
+      ]
+    }
   ]
 }

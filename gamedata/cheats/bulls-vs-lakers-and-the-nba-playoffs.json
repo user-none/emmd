@@ -202,5 +202,35 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "4416ce39",
+        "e56023a0"
+      ],
+      "lists": [
+        {
+          "name": "Final Game Passwords",
+          "where": "Game set-up screen, PASSWORD",
+          "effect": "Plays the championship as the Chicago Bulls",
+          "note": "Set GAME MODE to Tournament first. Start ends the entry, then press Start to go on",
+          "rows": [
+            {"password": "NX0BBBBL", "effect": "Bulls vs. Jazz"},
+            {"password": "CX0CGBB4", "effect": "Bulls vs. Trail Blazers"}
+          ]
+        },
+        {
+          "name": "View Ending Sequence",
+          "where": "Game set-up screen, PASSWORD",
+          "effect": "Shows the ending ceremonies",
+          "note": "Set GAME MODE to Tournament first. Start ends the entry, then press Start to go on",
+          "rows": [
+            {"password": "NXWBBBBD", "effect": "Ending ceremonies"},
+            {"password": "JXWP6BBQ", "effect": "Ending ceremonies (second password)"}
+          ]
+        }
+      ]
+    }
   ]
 }

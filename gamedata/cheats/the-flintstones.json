@@ -86,5 +86,29 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "21845d61",
+        "7c982c59",
+        "920a3031"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Hold Left, then press Start",
+          "where": "Title screen, while PRESS START is shown",
+          "effect": "Shows a stage number to choose the starting level",
+          "note": "Left and Right change the number; A, B, C or Start begins there"
+        },
+        {
+          "name": "Full Energy",
+          "input": "Hold Up, then press Start",
+          "where": "Title screen",
+          "effect": "Starts with the energy raised far above normal"
+        }
+      ]
+    }
   ]
 }

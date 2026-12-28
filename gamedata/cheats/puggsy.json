@@ -104,5 +104,51 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "5d5c9ade",
+        "70132168"
+      ],
+      "codes": [
+        {
+          "name": "Exit Level",
+          "input": "A+B+C",
+          "where": "While paused during a level",
+          "effect": "Leaves the current level"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "5d5c9ade",
+        "70132168"
+      ],
+      "lists": [
+        {
+          "name": "Progress Passwords",
+          "where": "Password screen, from Option on the title screen",
+          "effect": "Starts at The Beach with the given levels already complete",
+          "note": "Each password is three rows of three numbers. After entering it, return to the title and choose Start",
+          "rows": [
+            {"password": "040 277 404 304 304 567 073 717 514", "effect": "45 of 51 levels complete, including both Lighthouse levels"},
+            {"password": "340 652 100 204 317 563 261 217 114", "effect": "39 of 51 levels complete, without the Lighthouse levels"},
+            {"password": "600 276 007 314 325 663 037 356 576", "effect": "48 of 51 levels complete, all except Aztec Games, Pugsanoid and Raclantis Maze"}
+          ]
+        },
+        {
+          "name": "26 Levels Completed",
+          "where": "Password screen, from Option on the title screen",
+          "effect": "Starts at The Beach with 26 levels already complete",
+          "note": "Each password is three rows of three numbers. After entering it, return to the title and choose Start",
+          "rows": [
+            {"password": "123 765 044 173 064 533 405 237 734", "effect": "26 levels completed. The game then gives out no passwords"}
+          ]
+        }
+      ]
+    }
   ]
 }

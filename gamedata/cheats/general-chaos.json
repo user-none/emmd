@@ -74,5 +74,71 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "05cc7369",
+        "f1ecc4df"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Mode (Player 1)",
+          "input": "Hold A+B on controller 1, then press C on controller 2",
+          "where": "While paused",
+          "effect": "Makes the player 1 codes work until the pause ends; a sound confirms it",
+          "note": "Needs a second controller"
+        },
+        {
+          "name": "Maximum Medics (Player 1)",
+          "input": "Hold A+C on controller 1, then press B+Down on controller 2",
+          "where": "While paused, after the Cheat Mode (Player 1) code",
+          "effect": "Gives player 1 nine medics",
+          "note": "Needs a second controller"
+        },
+        {
+          "name": "Maximum Medics (Player 2)",
+          "input": "Hold A+C on controller 2, then press B+Down on controller 1",
+          "where": "While paused, after the Cheat Mode (Player 2) code",
+          "effect": "Gives player 2 nine medics",
+          "note": "Needs a second controller"
+        },
+        {
+          "name": "Battle Skip (Player 1)",
+          "input": "Hold A+C+Up on controller 1, then press B on controller 2",
+          "where": "While paused, after the Cheat Mode (Player 1) code",
+          "effect": "Ends the current battle with player 1 as the winner",
+          "note": "Needs a second controller"
+        },
+        {
+          "name": "Battle Skip (Player 2)",
+          "input": "Hold A+C+Up on controller 2, then press B on controller 1",
+          "where": "While paused, after the Cheat Mode (Player 2) code",
+          "effect": "Ends the current battle with player 2 as the winner",
+          "note": "Needs a second controller"
+        },
+        {
+          "name": "War Skip (Player 1)",
+          "input": "Hold A+C+Down on controller 1, then press B on controller 2",
+          "where": "While paused, after the Cheat Mode (Player 1) code",
+          "effect": "Skips the current war with player 1 as the winner",
+          "note": "Needs a second controller"
+        },
+        {
+          "name": "War Skip (Player 2)",
+          "input": "Hold A+C+Down on controller 2, then press B on controller 1",
+          "where": "While paused, after the Cheat Mode (Player 2) code",
+          "effect": "Skips the current war with player 2 as the winner",
+          "note": "Needs a second controller"
+        },
+        {
+          "name": "Cheat Mode (Player 2)",
+          "input": "Hold A+B on controller 2, then press C on controller 1",
+          "where": "While paused",
+          "effect": "Makes the player 2 codes work until the pause ends; a sound confirms it",
+          "note": "Needs a second controller"
+        }
+      ]
+    }
   ]
 }

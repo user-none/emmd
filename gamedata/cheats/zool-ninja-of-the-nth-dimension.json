@@ -115,5 +115,85 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0f34950e",
+        "1ee58b03",
+        "cb2939f1"
+      ],
+      "codes": [
+        {
+          "name": "Stage and Level Skip",
+          "input": "Hold Start, then press C, Right, A, B, B, A, Left, Left, A, Down",
+          "where": "During play; keep Start held after it pauses the game",
+          "effect": "Enables choosing the world and stage while paused",
+          "note": "Release Start; while paused, Up and Down change the world and Left and Right the stage. Start resumes with that choice"
+        },
+        {
+          "name": "Extra Life",
+          "input": "Hold Start, then press Down, Up, Left, Left, A, Right, Down",
+          "where": "During play; keep Start held after it pauses the game",
+          "effect": "Gives one life"
+        },
+        {
+          "name": "Full Time and Energy",
+          "input": "Hold Start, then press Right, A, Down, A, Right, B, Left, Up, Right",
+          "where": "During play; keep Start held after it pauses the game",
+          "effect": "Gives full time and energy whenever the game sets them up again",
+          "note": "Nothing changes at the moment the code is entered"
+        },
+        {
+          "name": "Extra Time and Energy",
+          "input": "Hold Start, then press B, A, Right, Right, A, C, Up, Down, A",
+          "where": "During play; keep Start held after it pauses the game",
+          "effect": "Adds 30 to the timer and sets the energy to 6"
+        },
+        {
+          "name": "Brighter Pause Screen",
+          "input": "Hold Start, then press Down, Up, Left, Left",
+          "where": "During play; keep Start held after it pauses the game",
+          "effect": "Shows the stage in its normal colors while paused"
+        },
+        {
+          "name": "Turn Cheats Off",
+          "input": "Hold Start, then press B, A, Down, Left, A, Down",
+          "where": "During play; keep Start held after it pauses the game",
+          "effect": "Turns off Stage and Level Skip and Full Time and Energy"
+        },
+        {
+          "name": "10 Lives",
+          "input": "Up+B, Down+B, Left+C, Right+C",
+          "where": "Options screen, opened with A",
+          "effect": "Starts with 10 lives instead of 5"
+        },
+        {
+          "name": "Full Time and Energy (Options Screen)",
+          "input": "Up+B, Down+B, Left+C, Right+C, Up+B, Right+C, Down+B, Left+C, Up+B, Right+C, Down+B, Left+C, Up+B",
+          "where": "Options screen, opened with A",
+          "effect": "Turns on Full Time and Energy"
+        },
+        {
+          "name": "Stage and Level Skip (Options Screen)",
+          "input": "Up+B, Down+B, Left+C, Right+C, Up+B, Right+C, Down+B, Left+C, Up+B, Right+C, Down+B, Left+C, Up+B, Up, Right, Up, Down, Up, Left, Down, Right, Left, Down, Up+B+C",
+          "where": "Options screen, opened with A",
+          "effect": "Turns on Stage and Level Skip",
+          "note": "While paused, Up and Down change the world and Left and Right the stage"
+        },
+        {
+          "name": "Hidden Picture",
+          "input": "Up+Left+B+C",
+          "where": "Options screen, opened with A",
+          "effect": "Leaves the options and shows a hidden picture"
+        },
+        {
+          "name": "Quit Game",
+          "input": "A+B+C",
+          "where": "While paused, with Start released",
+          "effect": "Returns to the title"
+        }
+      ]
+    }
   ]
 }

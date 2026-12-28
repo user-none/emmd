@@ -1,0 +1,24 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "25130077"
+      ],
+      "codes": [
+        {
+          "name": "Debug Mode",
+          "input": "Hold A+B+C+Start, release them, then press Start, Start",
+          "where": "As the opening logo starts to fade",
+          "effect": "Opens a controller test screen, then a debug screen with inning, scores and hit info",
+          "note": "Release the held buttons when The BS Zone screen appears"
+        },
+        {
+          "name": "Super Team",
+          "input": "Set the numbers from the top down to 3, 1, 3; hold A+B+C+Start to exit; press Start twice; set the Bluesky option to On; press Start",
+          "where": "Debug screen, after the Debug Mode code",
+          "effect": "Adds the development team, with the best stats in the game, to the team selection in exhibition mode"
+        }
+      ]
+    }
+  ]
+}

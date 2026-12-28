@@ -84,5 +84,37 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "b024882e",
+        "fb36e1f3"
+      ],
+      "lists": [
+        {
+          "name": "Chapter Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given chapter",
+          "note": "Each password is four lines of six characters; * and ? are real characters",
+          "rows": [
+            {"password": "****DT ****BT **YF** YGCTHD", "effect": "Chapter 2, Maximum Trouble"},
+            {"password": "***D?T BR19DD *WYL7* HTHTM8", "effect": "Chapter 4, Technowar"},
+            {"password": "**FD?5 S919JM X1YWF* T7JTYP", "effect": "Chapter 6, Tools of Destruction"}
+          ]
+        },
+        {
+          "name": "More Chapter Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given chapter",
+          "note": "Each password is four lines of six characters; * and ? are real characters",
+          "rows": [
+            {"password": "****DT ****BT **YF** YLCT*D", "effect": "Chapter 3, Eco System Overload"},
+            {"password": "***D?T BR19DD *WYL7* HYHTP8", "effect": "Chapter 5, Political Environment"},
+            {"password": "**FD?5 S919JM X1YWF* V*JT1Q", "effect": "Chapter 7, Maximum Overdrive"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -49,5 +49,50 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "2da36e01",
+        "e9742041"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "HTDC", "effect": "Level 2"},
+            {"password": "CLLD", "effect": "Level 3"},
+            {"password": "LBKG", "effect": "Level 4"},
+            {"password": "XDDJ", "effect": "Level 5"},
+            {"password": "FXLC", "effect": "Level 6"},
+            {"password": "KRFK", "effect": "Level 7"},
+            {"password": "KLFB", "effect": "Level 8"},
+            {"password": "TTCT", "effect": "Level 9"},
+            {"password": "HRTB", "effect": "Level 10"},
+            {"password": "BRTD", "effect": "Level 11"},
+            {"password": "TFBB", "effect": "Level 12"},
+            {"password": "TXHF", "effect": "Level 13"},
+            {"password": "CKJL", "effect": "Level 14"},
+            {"password": "LFCK", "effect": "Level 15"},
+            {"password": "LDKD", "effect": "Level 1"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts in the same place as the Level 9 and Level 10 passwords",
+          "rows": [
+            {"password": "DDRX", "effect": "Room with the water basin"},
+            {"password": "TBHK", "effect": "Room with the water basin"},
+            {"password": "BFLX", "effect": "Room with the water basin"},
+            {"password": "XJRT", "effect": "Room with the water basin"},
+            {"password": "HBHK", "effect": "Room with the water basin"},
+            {"password": "JCGB", "effect": "Room with the water basin"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "16ead64c",
+        "9c4dd057"
+      ],
+      "codes": [
+        {
+          "name": "Final Request",
+          "input": "B",
+          "where": "Guillotine screen after a two player game, before the winner drops the blade",
+          "effect": "Plays a sound",
+          "note": "Use the losing player's controller. C plays a different sound"
+        }
+      ]
+    }
+  ]
+}

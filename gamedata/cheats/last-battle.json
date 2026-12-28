@@ -525,5 +525,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1b6585e7",
+        "bbfaad77"
+      ],
+      "codes": [
+        {
+          "name": "Continue / Chapter Select",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Title screen, after a game has ended",
+          "effect": "Opens a chapter select with every chapter reached so far",
+          "note": "Up and Down choose a chapter and Start begins. Only works after the first chapter has been completed"
+        }
+      ]
+    }
   ]
 }

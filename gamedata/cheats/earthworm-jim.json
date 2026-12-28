@@ -446,5 +446,106 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1c07b337",
+        "6b50afe6",
+        "df3acf59"
+      ],
+      "codes": [
+        {
+          "name": "1000 Ammo",
+          "input": "A, B, B, B, C, A, C, C",
+          "where": "While paused",
+          "effect": "Sets the ammo to 1000"
+        },
+        {
+          "name": "Extra Continue",
+          "input": "A, Left+B, A, B, A, B, C, A",
+          "where": "While paused",
+          "effect": "Adds a continue, up to five",
+          "note": "Once per level"
+        },
+        {
+          "name": "Extra Life",
+          "input": "Up+B, B, A, C, A, A, A, A",
+          "where": "While paused",
+          "effect": "Adds a life"
+        },
+        {
+          "name": "Second Extra Life",
+          "input": "B, B, C, C, A, A, A, A",
+          "where": "While paused",
+          "effect": "Adds a life",
+          "note": "Once per level"
+        },
+        {
+          "name": "Cheat Menu",
+          "input": "Left+A, B, B, A, Right+A, B, B, A",
+          "where": "While paused",
+          "effect": "Opens the cheat menu; a picture of the development team confirms the code"
+        },
+        {
+          "name": "Nine Plasma Shots",
+          "input": "Down+C, A, B, C, A, B, A, C",
+          "where": "While paused",
+          "effect": "Gives nine plasma shots"
+        },
+        {
+          "name": "Full Health",
+          "input": "A, C, C, A, B, B, A, C",
+          "where": "While paused",
+          "effect": "Restores health to 100",
+          "note": "Once per level"
+        },
+        {
+          "name": "Warp to Last Level",
+          "input": "A+C, A+B, C, C, B, B, A, A",
+          "where": "While paused",
+          "effect": "Leaves the current level; meant to jump to the last one"
+        },
+        {
+          "name": "Level Skip",
+          "input": "A, B, B, A, A+C, B+C, B+C, A+C",
+          "where": "While paused",
+          "effect": "Skips the current level"
+        },
+        {
+          "name": "Warp to What the Heck",
+          "input": "Left, Right, A, B, C, Left, Right, A",
+          "where": "While paused",
+          "effect": "Jumps to the What the Heck level"
+        },
+        {
+          "name": "Full Health (Unlimited)",
+          "input": "A+C, B, C, A, B, C, A, B",
+          "where": "While paused",
+          "effect": "Restores health to 100",
+          "note": "Can be used any number of times"
+        },
+        {
+          "name": "1000 Ammo (Alternate)",
+          "input": "A+C, B, B, C, A+C, B, B, B",
+          "where": "While paused",
+          "effect": "Sets the ammo to 1000"
+        },
+        {
+          "name": "Nine Plasma Shots (Once)",
+          "input": "C, A, B, C, A, B, A, C",
+          "where": "While paused",
+          "effect": "Gives nine plasma shots",
+          "note": "Works once"
+        },
+        {
+          "name": "Invincibility",
+          "input": "A+B, A+B, C, A, Left, Right, Right, Left",
+          "where": "While paused",
+          "effect": "Jim loses no health",
+          "note": "Enter it again to turn it off"
+        }
+      ]
+    }
   ]
 }

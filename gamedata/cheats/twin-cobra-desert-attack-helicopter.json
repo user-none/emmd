@@ -280,5 +280,57 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "2c708248",
+        "61276d21"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Up, Down, Right, Left, Start",
+          "where": "Title screen, after the helicopter has landed",
+          "effect": "Opens a stage select for stages 1 to 10",
+          "note": "In one version, press Start at the title screen first and enter it on the credit screen"
+        },
+        {
+          "name": "View Ending",
+          "input": "Up, Down, Right, Left, A, B, C, Start",
+          "where": "Title screen, after the helicopter has landed",
+          "effect": "Plays the ending",
+          "note": "In one version, press Start at the title screen first and enter it on the credit screen"
+        },
+        {
+          "name": "Full Weapon Power",
+          "input": "Up, Down, Right, Left, A, Start",
+          "where": "While paused",
+          "effect": "Raises the current weapon to about full power",
+          "note": "Must be entered again after losing a life"
+        },
+        {
+          "name": "8 Bombs",
+          "input": "Up, Down, Right, Left, B, Start",
+          "where": "While paused",
+          "effect": "Sets the number of bombs to 8",
+          "note": "Can be repeated; must be entered again after losing a life"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "61276d21"
+      ],
+      "codes": [
+        {
+          "name": "14 Continues",
+          "input": "A",
+          "where": "Credit screen, after pressing Start at the title screen",
+          "effect": "Each press adds a continue, up to 14 on the default difficulty",
+          "note": "The limit depends on the difficulty setting"
+        }
+      ]
+    }
   ]
 }

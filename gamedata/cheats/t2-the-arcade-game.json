@@ -93,5 +93,28 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "5e6fe52c",
+        "a1264f17"
+      ],
+      "codes": [
+        {
+          "name": "Enable Level Skip",
+          "input": "Up, Down, Left, Right, Up, Down, Left, Right",
+          "where": "Title screen",
+          "effect": "Enables the Level Skip code; the word excellent is spoken"
+        },
+        {
+          "name": "Level Skip",
+          "input": "B+C",
+          "where": "While paused, after the Enable Level Skip code",
+          "effect": "Skips to the next level",
+          "note": "Use the controller that paused the game"
+        }
+      ]
+    }
   ]
 }

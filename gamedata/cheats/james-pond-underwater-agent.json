@@ -130,5 +130,27 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "d0e7b466"
+      ],
+      "codes": [
+        {
+          "name": "Open All Exits",
+          "input": "Hold Up+Left+C, then press Start",
+          "where": "Title screen",
+          "effect": "During play, holding A+B+C and adding Down and Right opens the exit of the level",
+          "note": "Do not hold A or B while entering the code. It also enables Full Energy"
+        },
+        {
+          "name": "Full Energy",
+          "input": "Hold A+B+C",
+          "where": "During play, after the Open All Exits code",
+          "effect": "Refills the energy and keeps the player from being hurt while held"
+        }
+      ]
+    }
   ]
 }

@@ -66,5 +66,47 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "b5804771"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Mode",
+          "input": "Hold A+C on controller 1 and B on controller 2",
+          "where": "Immediately after powering on",
+          "effect": "Turns on the other cheats; a crash sound after the TecMagic logo confirms it",
+          "note": "Needs a second controller. Keep the buttons held until the opening starts"
+        },
+        {
+          "name": "Level Select",
+          "input": "C",
+          "where": "While paused, after the Cheat Mode code",
+          "effect": "Shows the level number; Left and Right change it, and Start goes to that level"
+        },
+        {
+          "name": "Invincibility",
+          "input": "B",
+          "where": "While paused, after the Cheat Mode code",
+          "effect": "Makes the player invincible for about 8 minutes",
+          "note": "The Full Health code ends it"
+        },
+        {
+          "name": "Full Health",
+          "input": "A",
+          "where": "While paused, after the Cheat Mode code",
+          "effect": "Refills health",
+          "note": "Also ends the Invincibility code"
+        },
+        {
+          "name": "Finish Level",
+          "input": "A+B+C",
+          "where": "While paused, after the Cheat Mode code",
+          "effect": "Ends the level as completed"
+        }
+      ]
+    }
   ]
 }

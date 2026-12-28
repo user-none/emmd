@@ -193,5 +193,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "87b636a2",
+        "e72f8a36"
+      ],
+      "codes": [
+        {
+          "name": "Stage Select",
+          "input": "Hold Down+A+B+C",
+          "where": "Mission screen before a stage, after the ending has been seen since power on",
+          "effect": "Opens a stage select",
+          "note": "Left and Right pick one of eight stages and Start begins it"
+        }
+      ]
+    }
   ]
 }

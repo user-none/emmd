@@ -31,5 +31,47 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "82991b5f",
+        "84935bc3",
+        "a77e4e9f",
+        "a7994615"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Mode",
+          "input": "A, B, C, A, B, C, B, C, B, A, Start",
+          "where": "Title screen",
+          "effect": "Adds cheat settings to the configuration screen and allows the level skip"
+        },
+        {
+          "name": "Level Select",
+          "input": "Use the new START line to choose a stage from 1 to 7 with Left and Right, then exit and select Continue",
+          "where": "Configuration screen, after the Cheat Mode code",
+          "effect": "Starts at the chosen stage"
+        },
+        {
+          "name": "Level Skip",
+          "input": "A+B+C",
+          "where": "During play, after the Cheat Mode code",
+          "effect": "Skips to the next level"
+        },
+        {
+          "name": "99 Lives",
+          "input": "Highlight MODE, tap Right until MY99 appears, then exit",
+          "where": "Configuration screen, after the Cheat Mode code",
+          "effect": "Starts with 99 ships"
+        },
+        {
+          "name": "Invincibility",
+          "input": "Highlight MODE, hold A and tap Right until MUTEKI appears, then keep A held while going to EXIT and pressing Start",
+          "where": "Configuration screen, after the Cheat Mode code",
+          "effect": "Ship cannot be destroyed"
+        }
+      ]
+    }
   ]
 }

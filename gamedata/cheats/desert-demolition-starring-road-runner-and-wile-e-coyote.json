@@ -81,5 +81,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "c287343d"
+      ],
+      "codes": [
+        {
+          "name": "Developer Menu",
+          "input": "B, A, Right, B, A, Right, A",
+          "where": "Start screen",
+          "effect": "Opens a developer menu where any scene can be started",
+          "note": "Works on either controller"
+        }
+      ]
+    }
   ]
 }

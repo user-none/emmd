@@ -27,5 +27,53 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1a58d5fe"
+      ],
+      "codes": [
+        {
+          "name": "Bonus Track",
+          "input": "B, C, B, C",
+          "where": "Custom cup track selection screen",
+          "effect": "Adds a bonus track to the track list; a sound confirms the code"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "1a58d5fe"
+      ],
+      "lists": [
+        {
+          "name": "All Cups and Bonus Track",
+          "where": "Options screen, Cup Password line",
+          "effect": "Unlocks all cups and the bonus track",
+          "rows": [
+            {"password": "HJACUY", "effect": "Unlocks all cups and the bonus track"}
+          ]
+        },
+        {
+          "name": "Silver Cup and Gold Cup",
+          "where": "Options screen, Cup Password line",
+          "effect": "Unlocks the Silver Cup and the Gold Cup",
+          "rows": [
+            {"password": "BEFQMR", "effect": "Unlocks the Silver Cup and the Gold Cup"}
+          ]
+        },
+        {
+          "name": "Silver Cup",
+          "where": "Options screen, Cup Password line",
+          "effect": "Unlocks the Silver Cup",
+          "rows": [
+            {"password": "JXPSVW", "effect": "Unlocks the Silver Cup"}
+          ]
+        }
+      ]
+    }
   ]
 }

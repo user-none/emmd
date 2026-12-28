@@ -243,5 +243,25 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "11c79320",
+        "13abc2b2",
+        "14dc2668",
+        "94596174",
+        "ff0dcd3c"
+      ],
+      "codes": [
+        {
+          "name": "Nine Continues",
+          "input": "C, A, B, A, C, A, B, A",
+          "where": "Chapter 1 introduction screen",
+          "effect": "Raises the number of continues to nine; a sound confirms it",
+          "note": "Enter it quickly"
+        }
+      ]
+    }
   ]
 }

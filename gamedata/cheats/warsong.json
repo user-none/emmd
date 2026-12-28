@@ -81,5 +81,35 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "4b680285",
+        "b6ea5016"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Press A to reduce the map; move the cursor to the upper left corner, then one space right and one space down; hold B until a number appears",
+          "where": "During play, on the map",
+          "effect": "Shows a scenario number from 1 to 19; Up and Down change it and C starts that scenario",
+          "note": "B cancels. The scenario starts with the commanders held when the code was entered"
+        },
+        {
+          "name": "Sound Test",
+          "input": "Move the cursor to the upper left corner, then one space right and one space down; hold B until a number appears",
+          "where": "During play, on the normal size map",
+          "effect": "Shows a sound number; Up and Down change the sound"
+        },
+        {
+          "name": "All Items",
+          "input": "Hold Up+Left+A+B",
+          "where": "Preparation before a scenario, on the list of commanders with Garett highlighted",
+          "effect": "Makes every item except Warsong available and sets the money to zero",
+          "note": "Hold for about 10 seconds without pressing anything else"
+        }
+      ]
+    }
   ]
 }

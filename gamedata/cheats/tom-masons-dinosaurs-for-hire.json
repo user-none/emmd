@@ -82,5 +82,39 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "39351146"
+      ],
+      "codes": [
+        {
+          "name": "Long Invincibility",
+          "input": "C, A, Left, Right, A, B",
+          "where": "While paused",
+          "effect": "Makes both players invincible for a long time"
+        },
+        {
+          "name": "Full Health",
+          "input": "Down, B, Up, B, B, A",
+          "where": "While paused",
+          "effect": "Refills the health of both players"
+        },
+        {
+          "name": "Extra Life",
+          "input": "Right, A, Down, C, A, Right",
+          "where": "While paused",
+          "effect": "Gives each player one life, up to nine"
+        },
+        {
+          "name": "Level Select",
+          "input": "Down, B, A, C, Down, Right",
+          "where": "While paused",
+          "effect": "Ends the level and opens the Play Level menu",
+          "note": "Left and Right choose the level; A, B or C starts it"
+        }
+      ]
+    }
   ]
 }

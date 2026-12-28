@@ -74,5 +74,35 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "e5a24999"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, after choosing Easy in the options and the number of players",
+          "effect": "Starts at the given level",
+          "note": "Easy difficulty only. Each name is a face on the password screen",
+          "rows": [
+            {"password": "TumTum, Colt, Rocky, Mori", "effect": "Level 2"},
+            {"password": "Blonde, Crazy, Glasses, Mori", "effect": "Level 3"},
+            {"password": "Colt, Rocky, TumTum, Koga", "effect": "Level 4"},
+            {"password": "Koga, Mori, Colt, TumTum", "effect": "Level 5"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen, after choosing Easy in the options and the number of players",
+          "rows": [
+            {"password": "Colt, Colt, Colt, Colt", "effect": "First level"},
+            {"password": "Koga, Blonde, Crazy, Glasses", "effect": "House stage"},
+            {"password": "Mori, Blonde, Rocky, Koga", "effect": "Hall with paper screens"}
+          ]
+        }
+      ]
+    }
   ]
 }

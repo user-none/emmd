@@ -414,5 +414,156 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "4552a3de",
+        "4f2561d5",
+        "d31bd910"
+      ],
+      "codes": [
+        {
+          "name": "Invincibility",
+          "input": "A, A, A, A, Up, Down, Left, Right, Start, then hold B and press Start",
+          "where": "Title screen; the second Start is on the player select menu",
+          "effect": "Arthur cannot be hurt by most enemies; a chime confirms each part",
+          "note": "Falls and some grabs still kill. Does not work with a Japanese console setting"
+        },
+        {
+          "name": "Invincibility (Alternate)",
+          "input": "Up+A, Down+A, Left+A, Right+A, then hold B and press Start, then hold C and press Start",
+          "where": "Title screen; the second Start is on the player select menu",
+          "effect": "Arthur cannot be hurt by most enemies; a chime confirms it",
+          "note": "Falls and some grabs still kill. Does not work with a Japanese console setting"
+        },
+        {
+          "name": "Japanese Mode",
+          "input": "Set music to 26 and sound to 56, then hold Down+Left+A+B+C and press Start",
+          "where": "Options screen",
+          "effect": "Switches between the Japanese and the overseas version of the game",
+          "note": "Enter it again to switch back. The title screen codes change with it"
+        },
+        {
+          "name": "Level Select",
+          "input": "Up, Down, Left, Right",
+          "where": "Title screen",
+          "effect": "Enables the starting level codes; a sound confirms it",
+          "note": "Repeat until the sound plays. Does not work with a Japanese console setting"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "4552a3de",
+        "4f2561d5",
+        "5659f379",
+        "d31bd910"
+      ],
+      "codes": [
+        {
+          "name": "Slow Motion",
+          "input": "Hold B",
+          "where": "While paused, after the Invincibility, Invincibility (Alternate) or Pause Functions (Japanese) code",
+          "effect": "Runs the game in slow motion while B is held",
+          "note": "C moves one frame ahead and A turns invincibility on or off"
+        },
+        {
+          "name": "Start at The Execution Place",
+          "input": "Start, Start",
+          "where": "Title screen, after a Level Select code; the second Start is on the player select menu",
+          "effect": "Starts at level 1, first half",
+          "note": "Hold no other button at the second Start"
+        },
+        {
+          "name": "Start at The Floating Island",
+          "input": "Start, then hold A and press Start",
+          "where": "Title screen, after a Level Select code; the second Start is on the player select menu",
+          "effect": "Starts at level 1, second half"
+        },
+        {
+          "name": "Start at The Village of Decay",
+          "input": "Hold Up, then press Start; keep Up held and press Start again",
+          "where": "Title screen, after a Level Select code; the second Start is on the player select menu",
+          "effect": "Starts at level 2, first half"
+        },
+        {
+          "name": "Start at Baron Rankle's Tower",
+          "input": "Hold Down, then press Start; keep Down held and press Start again",
+          "where": "Title screen, after a Level Select code; the second Start is on the player select menu",
+          "effect": "Starts at level 3, first half"
+        },
+        {
+          "name": "Start at The Crystal Forest",
+          "input": "Start, then hold Left and press Start",
+          "where": "Title screen, after a Level Select code; the second Start is on the player select menu",
+          "effect": "Starts at level 4, first half"
+        },
+        {
+          "name": "Start at Beginning of Castle",
+          "input": "Start, then hold Right and press Start",
+          "where": "Title screen, after a Level Select code; the second Start is on the player select menu",
+          "effect": "Starts at level 5, first half"
+        },
+        {
+          "name": "Start at Town of Fire",
+          "input": "Hold Up+A, then press Start; keep Up+A held and press Start again",
+          "where": "Title screen, after a Level Select code; the second Start is on the player select menu",
+          "effect": "Starts at level 2, second half"
+        },
+        {
+          "name": "Start at Horrible Faced Mountain",
+          "input": "Hold Down+A, then press Start; keep Down+A held and press Start again",
+          "where": "Title screen, after a Level Select code; the second Start is on the player select menu",
+          "effect": "Starts at level 3, second half"
+        },
+        {
+          "name": "Start at The Ice Slopes",
+          "input": "Start, then hold Left+A and press Start",
+          "where": "Title screen, after a Level Select code; the second Start is on the player select menu",
+          "effect": "Starts at level 4, second half"
+        },
+        {
+          "name": "Start at Middle of Castle",
+          "input": "Start, then hold Right+A and press Start",
+          "where": "Title screen, after a Level Select code; the second Start is on the player select menu",
+          "effect": "Starts at level 5, second half"
+        },
+        {
+          "name": "Start at Loki",
+          "input": "Hold Down+Right, then press Start; keep Down+Right held and press Start again",
+          "where": "Title screen, after a Level Select code; the second Start is on the player select menu",
+          "effect": "Starts at the final boss"
+        },
+        {
+          "name": "Level Select (Japanese)",
+          "input": "Up, Up, Down, Down, Left, Right, Left, Right",
+          "where": "Title screen, after opening the options screen four times",
+          "effect": "Enables the starting level codes",
+          "note": "For a Japanese console or the Japanese version"
+        },
+        {
+          "name": "Invincibility (Japanese)",
+          "input": "A, A, A, A, Up, Up, Down, Down, Left, Right, Left, Right, Start, then hold B and press Start",
+          "where": "Title screen, after opening the options screen four times",
+          "effect": "Arthur cannot be hurt by most things",
+          "note": "For a Japanese console or the Japanese version. C can be held in place of B"
+        },
+        {
+          "name": "Pause Functions (Japanese)",
+          "input": "A, A, A, A, A, A, A, A, Up, Up, Down, Down, Left, Right, Left, Right",
+          "where": "Title screen, after opening the options screen four times",
+          "effect": "While paused, B gives slow motion, C moves one frame ahead and A turns invincibility on or off",
+          "note": "For a Japanese console or the Japanese version"
+        },
+        {
+          "name": "Debug Numbers (Japanese)",
+          "input": "A, A, A, A, A, A, A, A, A, A, A, A, Up, Up, Down, Down, Left, Right, Left, Right",
+          "where": "Title screen, after opening the options screen four times",
+          "effect": "Shows debug numbers during play",
+          "note": "For a Japanese console or the Japanese version"
+        }
+      ]
+    }
   ]
 }

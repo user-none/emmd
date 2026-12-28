@@ -1,0 +1,62 @@
+{
+  "passwords": [
+    {
+      "crc32": [
+        "5396796f"
+      ],
+      "lists": [
+        {
+          "name": "Secret Players",
+          "where": "Name entry for a new custom player",
+          "effect": "Creates the named player with their statistics",
+          "note": "General Manager, Custom Players, an empty line, then C on Name. Capital and small letters must match",
+          "rows": [
+            {"password": "Chris Taylor", "effect": "Chris Taylor"},
+            {"password": "Kevin Pickell", "effect": "Kevin Pickell"},
+            {"password": "Jan Tian", "effect": "Jan Tian"},
+            {"password": "Eric Pauker", "effect": "Eric Pauker"},
+            {"password": "David Hards", "effect": "David Hards"},
+            {"password": "Conan Reis", "effect": "Conan Reis"},
+            {"password": "Margaret Livesey", "effect": "Margaret Livesey"},
+            {"password": "Bruce McMillan", "effect": "Bruce McMillan"},
+            {"password": "Ken Lam", "effect": "Ken Lam"},
+            {"password": "Gary Lam", "effect": "Gary Lam"},
+            {"password": "Warren Wall", "effect": "Warren Wall"},
+            {"password": "Adrienne Travica", "effect": "Adrienne Travica"},
+            {"password": "Jay Weinland", "effect": "Jay Weinland"},
+            {"password": "David Adams", "effect": "David Adams"},
+            {"password": "Mike Sokyrka", "effect": "Mike Sokyrka"},
+            {"password": "David Lee", "effect": "David Lee"},
+            {"password": "Nolan Ryan", "effect": "Nolan Ryan"}
+          ]
+        },
+        {
+          "name": "More Hidden Players",
+          "where": "Name entry for a new custom player",
+          "effect": "Creates the named player with their statistics",
+          "note": "General Manager, Custom Players, an empty line, then C on Name. Capital and small letters must match",
+          "rows": [
+            {"password": "George Ashcroft", "effect": "1st Base, age 29"},
+            {"password": "George Samilski", "effect": "3rd Base, age 37"},
+            {"password": "Donna Wilson", "effect": "Shortstop, age 32"},
+            {"password": "Rick Smith", "effect": "Shortstop, age 33"},
+            {"password": "Chip Lange", "effect": "1st Base, age 29"},
+            {"password": "Erik Whiteford", "effect": "1st Base, age 32"},
+            {"password": "Paul Smith", "effect": "1st Base, age 29"},
+            {"password": "Scott Blackwood", "effect": "1st Base, age 29"},
+            {"password": "Ryan Wall", "effect": "Shortstop, age 33"},
+            {"password": "John King", "effect": "Shortstop, age 33"},
+            {"password": "Tom Lewis", "effect": "Centerfield, age 30"},
+            {"password": "William Johnson", "effect": "2nd Base, age 28"},
+            {"password": "Rickey Swift", "effect": "3rd Base, age 33"},
+            {"password": "Tim Sheffield", "effect": "Shortstop, age 28"},
+            {"password": "Martin Webster", "effect": "2nd Base, age 31"},
+            {"password": "Frank Gonzalez", "effect": "Centerfield, age 38"},
+            {"password": "Wade MacDonald", "effect": "Pitcher, age 28"},
+            {"password": "Patrick Brown", "effect": "Pitcher, age 32"}
+          ]
+        }
+      ]
+    }
+  ]
+}

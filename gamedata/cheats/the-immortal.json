@@ -76,5 +76,46 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "28a0611b",
+        "c99fad92",
+        "ef19494b",
+        "f653c508"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the level with suitable equipment",
+          "note": "To get there, hold Left for NO at \"New game?\" and press C. The game calls the password a certificate",
+          "rows": [
+            {"password": "cddff10006f70", "effect": "Level 2"},
+            {"password": "f47ef21000e10", "effect": "Level 3"},
+            {"password": "8fdfe31001eb0", "effect": "Level 4"},
+            {"password": "94bfb43000eb0", "effect": "Level 5"},
+            {"password": "563ff53010a41", "effect": "Level 6"},
+            {"password": "c250f63010ac1", "effect": "Level 7"},
+            {"password": "e011f730178c1", "effect": "Level 8"},
+            {"password": "e590d710178c1", "effect": "Level 8"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "note": "To get there, hold Left for NO at \"New game?\" and press C. The game calls the password a certificate",
+          "rows": [
+            {"password": "6e1ec21000e10", "effect": "Level 3"},
+            {"password": "465fa31001eb0", "effect": "Level 4"},
+            {"password": "d4bfd41000eb0", "effect": "Level 5"},
+            {"password": "b57f943000eb0", "effect": "Level 5"},
+            {"password": "c65ff53010b41", "effect": "Level 6"},
+            {"password": "bcfef51010a41", "effect": "Level 6"}
+          ]
+        }
+      ]
+    }
   ]
 }

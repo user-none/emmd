@@ -76,5 +76,29 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "4aba1d6a",
+        "95b0ea2b"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Hold C, then press Up, Up+Right, Right, Down+Right, Down, Down+Left, Left, Up+Left, Up",
+          "where": "Title sequence, holding C from the Sega logo",
+          "effect": "Opens a menu of eight stages when a game is started",
+          "note": "This is one full clockwise turn of the D-pad; a sound confirms the code"
+        },
+        {
+          "name": "Staff List",
+          "input": "Hold C, then press Down, Down+Right, Right, Up+Right, Up, Up+Left, Left, Down+Left, Down, Down+Left, Left, Up+Left, Up, Up+Right, Right, Down+Right, Down",
+          "where": "Title sequence, holding C from the Sega logo",
+          "effect": "Shows the staff list",
+          "note": "This is one full counterclockwise turn of the D-pad and one back; Start leaves the list"
+        }
+      ]
+    }
   ]
 }

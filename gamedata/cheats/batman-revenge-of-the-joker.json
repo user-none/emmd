@@ -426,5 +426,70 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "caa044a1"
+      ],
+      "lists": [
+        {
+          "name": "Enable Stage Passwords",
+          "where": "Password screen, from PASSCODE on the main menu",
+          "effect": "Makes the Stage Passwords usable",
+          "note": "A row of six small figures under the code confirms it",
+          "rows": [
+            {"password": "5257", "effect": "Enable stage passwords"}
+          ]
+        },
+        {
+          "name": "Stage Passwords",
+          "where": "Password screen, after the Enable Stage Passwords password",
+          "effect": "Starts at the given stage",
+          "rows": [
+            {"password": "1100", "effect": "Stage 1-1"},
+            {"password": "1200", "effect": "Stage 1-2"},
+            {"password": "1300", "effect": "Stage 1 Boss"},
+            {"password": "2100", "effect": "Stage 2-1"},
+            {"password": "2200", "effect": "Stage 2-2"},
+            {"password": "3100", "effect": "Stage 3-1"},
+            {"password": "3200", "effect": "Stage 3-2"},
+            {"password": "3300", "effect": "Stage 3 Boss"},
+            {"password": "4100", "effect": "Stage 4-1"},
+            {"password": "4200", "effect": "Stage 4-2"},
+            {"password": "4300", "effect": "Stage 4 Boss"},
+            {"password": "5100", "effect": "Stage 5-1"},
+            {"password": "5200", "effect": "Stage 5-2"},
+            {"password": "6100", "effect": "Stage 6-1"},
+            {"password": "6200", "effect": "Stage 6-2"},
+            {"password": "6300", "effect": "Stage 6 Boss"},
+            {"password": "7100", "effect": "Stage 7-1"},
+            {"password": "7200", "effect": "Final battle"}
+          ]
+        },
+        {
+          "name": "Direct Stage Passwords",
+          "where": "Password screen, from PASSCODE on the main menu",
+          "effect": "Starts at the given level",
+          "note": "These work without the Enable Stage Passwords password",
+          "rows": [
+            {"password": "6020", "effect": "Level 1-1"},
+            {"password": "7822", "effect": "Level 1-2"},
+            {"password": "8766", "effect": "Level 2-1"},
+            {"password": "8756", "effect": "Level 2-2"},
+            {"password": "6101", "effect": "Level 3-1"},
+            {"password": "1047", "effect": "Level 3-2"},
+            {"password": "1880", "effect": "Level 4-1"},
+            {"password": "5278", "effect": "Level 4-2"},
+            {"password": "1168", "effect": "Level 5-1"},
+            {"password": "7604", "effect": "Level 5-2"},
+            {"password": "0021", "effect": "Level 6-1"},
+            {"password": "7511", "effect": "Level 6-2"},
+            {"password": "1004", "effect": "Level 7-1"},
+            {"password": "1408", "effect": "Enables the stage passwords; ERROR! is shown"}
+          ]
+        }
+      ]
+    }
   ]
 }

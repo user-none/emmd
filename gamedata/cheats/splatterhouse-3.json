@@ -198,5 +198,99 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "00f05d07",
+        "42b8b1c2"
+      ],
+      "codes": [
+        {
+          "name": "Bonus Level",
+          "input": "Finish the first level with 3:00 or more left on the timer",
+          "where": "First level boss room",
+          "effect": "Opens an extra level with two extra lives; the game then goes on with level 2"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "00f05d07",
+        "31b83d22",
+        "42b8b1c2"
+      ],
+      "codes": [
+        {
+          "name": "In-Game Reset",
+          "input": "Hold A+B+C+Start",
+          "where": "At any time",
+          "effect": "Restarts the game"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "00f05d07",
+        "31b83d22",
+        "42b8b1c2"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "REISOR", "effect": "Level 2"},
+            {"password": "TEKROH", "effect": "Level 4"},
+            {"password": "PHENIX", "effect": "Level 6"},
+            {"password": "GOFMTS", "effect": "Stage X, The Strange Zone"},
+            {"password": "ETLBUD", "effect": "Level 3"},
+            {"password": "RUATNC", "effect": "Level 5"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "OWDRAT", "effect": "Stage 2"},
+            {"password": "NAIGEP", "effect": "Stage 3"},
+            {"password": "ATAERG", "effect": "Stage 3"},
+            {"password": "NAMEPA", "effect": "Stage 3"},
+            {"password": "DABHSN", "effect": "Stage 4"},
+            {"password": "AKSILB", "effect": "Stage 4"},
+            {"password": "TABRAE", "effect": "Stage 4"},
+            {"password": "NOILCK", "effect": "Stage 5"},
+            {"password": "TSAEBD", "effect": "Stage 5"},
+            {"password": "RAOBVW", "effect": "Stage 5"},
+            {"password": "REYALS", "effect": "Stage 5"},
+            {"password": "AIKITI", "effect": "Stage 5"},
+            {"password": "HTRACM", "effect": "Stage 5"},
+            {"password": "ELPOEB", "effect": "Stage 5"},
+            {"password": "DEPITN", "effect": "Stage 6"},
+            {"password": "URUURU", "effect": "Stage 6"},
+            {"password": "OKOMOB", "effect": "Stage 6"},
+            {"password": "LILITH", "effect": "Stage 6"},
+            {"password": "TETUYA", "effect": "Stage 6"},
+            {"password": "IRTACK", "effect": "Stage 6"},
+            {"password": "VELGAE", "effect": "Stage 6"},
+            {"password": "NILVED", "effect": "Stage X, The Strange Zone"},
+            {"password": "ETIRPS", "effect": "Stage X, The Strange Zone"},
+            {"password": "REYALF", "effect": "Stage X, The Strange Zone"},
+            {"password": "HCTERG", "effect": "Stage X, The Strange Zone"},
+            {"password": "SERAGA", "effect": "Stage X, The Strange Zone"},
+            {"password": "LEZAJM", "effect": "Stage X, The Strange Zone"},
+            {"password": "TARESA", "effect": "Stage X, The Strange Zone"},
+            {"password": "SECOLQ", "effect": "Stage X, The Strange Zone"},
+            {"password": "SORABV", "effect": "Stage X, The Strange Zone"},
+            {"password": "SARDNA", "effect": "Stage X, The Strange Zone"},
+            {"password": "ROGIBA", "effect": "Stage X, The Strange Zone"},
+            {"password": "XASABR", "effect": "Stage X, The Strange Zone"},
+            {"password": "HARUON", "effect": "Stage X, The Strange Zone"}
+          ]
+        }
+      ]
+    }
   ]
 }

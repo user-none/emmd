@@ -97,5 +97,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0ff33054",
+        "ac30c297"
+      ],
+      "codes": [
+        {
+          "name": "99 Continues",
+          "input": "Set the sound test to 0E, move to the last line (EXIT) and press A, B or C",
+          "where": "Options screen",
+          "effect": "Starts the next game with 99 continues"
+        }
+      ]
+    }
   ]
 }

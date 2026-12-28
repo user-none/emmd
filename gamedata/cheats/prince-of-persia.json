@@ -86,5 +86,64 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "13c181a4"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "QYZUSR", "effect": "Level 2"},
+            {"password": "QYZHRM", "effect": "Level 3"},
+            {"password": "QYZUPH", "effect": "Level 4"},
+            {"password": "QYZHOC", "effect": "Level 5"},
+            {"password": "QYZUMX", "effect": "Level 6"},
+            {"password": "QYZHLS", "effect": "Level 7"},
+            {"password": "QYZUJN", "effect": "Level 8"},
+            {"password": "QYZHII", "effect": "Level 9"},
+            {"password": "QYZUGD", "effect": "Level 10"},
+            {"password": "XOPCHS", "effect": "Level 11"},
+            {"password": "EUUTAA", "effect": "Level 12"},
+            {"password": "QYZHCO", "effect": "Level 13"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "61de6fe0"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords with 60 Minutes",
+          "where": "Password screen",
+          "effect": "Starts at the given level with 60 minutes left",
+          "rows": [
+            {"password": "QYZHUW", "effect": "Level 1, 60 minutes left and 3 health"},
+            {"password": "QYZIEW", "effect": "Level 2, 60 minutes left and 3 health"},
+            {"password": "QYZJOV", "effect": "Level 3, 60 minutes left and 3 health"},
+            {"password": "QYZKYU", "effect": "Level 4, 60 minutes left and 3 health"},
+            {"password": "QYZLIU", "effect": "Level 5, 60 minutes left and 3 health"},
+            {"password": "QYZMST", "effect": "Level 6, 60 minutes left and 3 health"},
+            {"password": "QYZNCT", "effect": "Level 7, 60 minutes left and 3 health"},
+            {"password": "QYZOMS", "effect": "Level 8, 60 minutes left and 3 health"},
+            {"password": "QYZPWR", "effect": "Level 9, 60 minutes left and 3 health"},
+            {"password": "QYZQGR", "effect": "Level 10, 60 minutes left and 3 health"},
+            {"password": "QYZRQQ", "effect": "Level 11, 60 minutes left and 3 health"},
+            {"password": "QYZSAQ", "effect": "Level 12, 60 minutes left and 3 health"},
+            {"password": "QYZTKP", "effect": "Level 13, 60 minutes left and 3 health"},
+            {"password": "QYZUUO", "effect": "Level 14, 60 minutes left and 3 health"},
+            {"password": "QYZVEO", "effect": "Level 15, 60 minutes left and 3 health"},
+            {"password": "QYZWON", "effect": "Level 16, 60 minutes left and 3 health"},
+            {"password": "QYZXYM", "effect": "Level 17, 60 minutes left and 3 health"}
+          ]
+        }
+      ]
+    }
   ]
 }

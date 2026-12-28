@@ -115,5 +115,27 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "a0caf97e",
+        "e2e21b72"
+      ],
+      "lists": [
+        {
+          "name": "Passwords",
+          "where": "Password screen",
+          "note": "Set Restore Tournament to Yes on the option screen and press Start to open the password screen",
+          "rows": [
+            {"password": "#XT7RB6", "effect": "Final game against the Netherlands"},
+            {"password": "#WT7RDC", "effect": "Closing ceremonies, with Angola and the Netherlands on the podium"},
+            {"password": "FNT7RBQ", "effect": "Final game against Lithuania"},
+            {"password": "FMT7RCO", "effect": "Closing ceremonies, with Lithuania and Croatia on the podium"},
+            {"password": "V#T6RBK", "effect": "Closing ceremonies, with France and Italy on the podium"}
+          ]
+        }
+      ]
+    }
   ]
 }

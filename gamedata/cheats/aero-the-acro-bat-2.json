@@ -144,5 +144,28 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "39eb74eb",
+        "a451f9a1"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "In the sound test play 8, 4, 19, 71, then start the game, pause and hold Down+A+C",
+          "where": "Sound test on the options screen, then while paused",
+          "effect": "Opens the level select screen",
+          "note": "The options screen fades out and in when the sounds are accepted"
+        },
+        {
+          "name": "Energy and Lives Options",
+          "input": "Left, Right, A, B, C, Up, Down, Up",
+          "where": "Level select screen, after the Level Select code",
+          "effect": "Adds two switches to the level select screen: ENERGY ON/OFF and LIVES ON/OFF"
+        }
+      ]
+    }
   ]
 }

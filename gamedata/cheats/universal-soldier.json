@@ -66,5 +66,63 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "352ebd49"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "note": "Press Start once and wait a second to confirm",
+          "rows": [
+            {"password": "CHSGM", "effect": "Level 1-2"},
+            {"password": "MKSNS", "effect": "Level 1-3"},
+            {"password": "SGGBY", "effect": "Level 2-1"},
+            {"password": "JLGPH", "effect": "Level 2-2"},
+            {"password": "JDRSD", "effect": "Level 2-3"},
+            {"password": "PKSND", "effect": "Level 3-1"},
+            {"password": "CWBPM", "effect": "Level 3-2"},
+            {"password": "SFTNP", "effect": "Level 3-3"},
+            {"password": "CMVDG", "effect": "Level 4-1"},
+            {"password": "BYTCM", "effect": "Level 4-2"}
+          ]
+        },
+        {
+          "name": "Invincibility",
+          "where": "Password screen",
+          "effect": "The energy never runs out; the screen turns green to confirm",
+          "note": "Press Start once and wait a second to confirm. Press Start twice quickly to go back to the menu; the cheat stays on",
+          "rows": [
+            {"password": "PWRZS", "effect": "Invincibility"}
+          ]
+        },
+        {
+          "name": "Reveal Hidden Items",
+          "where": "Password screen",
+          "effect": "Shows hidden items; the screen turns gray to confirm",
+          "note": "Press Start once and wait a second to confirm. Press Start twice quickly to go back to the menu; the cheat stays on",
+          "rows": [
+            {"password": "SHBXZ", "effect": "Hidden items are shown"}
+          ]
+        },
+        {
+          "name": "Cheat Passwords",
+          "where": "Password screen",
+          "effect": "Turns on the given cheat; the screen changes color to confirm",
+          "note": "Press Start once and wait a second to confirm. More can be entered after it. Press Start twice quickly to go back to the menu; the cheats stay on",
+          "rows": [
+            {"password": "CDMNK", "effect": "Unlimited use of the C button weapon"},
+            {"password": "NFTMZ", "effect": "No time limit"},
+            {"password": "LVSFN", "effect": "99 more lives when the last life is lost"},
+            {"password": "STRFT", "effect": "Unlimited use of the A+C attack that destroys everything on the screen"},
+            {"password": "CNTZS", "effect": "Unlimited continues"}
+          ]
+        }
+      ]
+    }
   ]
 }

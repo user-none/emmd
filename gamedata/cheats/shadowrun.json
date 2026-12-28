@@ -270,5 +270,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "d32199f7",
+        "fbb92909"
+      ],
+      "codes": [
+        {
+          "name": "Debug Menu",
+          "input": "A, B, B, A, C, A, B, Start",
+          "where": "Title screen",
+          "effect": "Adds a hidden menu with money, spells, a full cyberdeck, system select, healing, karma, contacts and fast walking",
+          "note": "Press no other buttons before Start. Then start or load a game, open the Pocket Secretary and select the blank line below Save/Load"
+        }
+      ]
+    }
   ]
 }

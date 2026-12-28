@@ -76,5 +76,22 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "95bbf87b"
+      ],
+      "lists": [
+        {
+          "name": "Cheat Mode",
+          "where": "Password screen",
+          "effect": "Starts with a fully equipped team and 100,000,000 in funds; any mission can be selected",
+          "rows": [
+            {"password": "HACKER5QVAD", "effect": "Full equipment and mission select"}
+          ]
+        }
+      ]
+    }
   ]
 }

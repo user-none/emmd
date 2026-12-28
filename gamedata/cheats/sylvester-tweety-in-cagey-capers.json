@@ -15,5 +15,147 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "89fc54ce"
+      ],
+      "codes": [
+        {
+          "name": "Full Health",
+          "input": "A, A, A, B, B, A, B, C",
+          "where": "While paused",
+          "effect": "Refills Sylvester's health",
+          "note": "The first press can be any button"
+        },
+        {
+          "name": "Invincibility",
+          "input": "B, B, Up, A, Left, Right, Down, Right, B, B, C",
+          "where": "While paused",
+          "effect": "Makes Sylvester invincible for about 15 seconds",
+          "note": "The first press can be any button"
+        },
+        {
+          "name": "Extra Continue",
+          "input": "Right, Left, A, A, B, Up, C, A, B, B, C",
+          "where": "While paused",
+          "effect": "Adds one continue",
+          "note": "The first press can be any button"
+        },
+        {
+          "name": "Skip to Level 4",
+          "input": "C, C, B, C, A, B, C, A, B, C, Down",
+          "where": "While paused on level 3",
+          "effect": "Goes to level 4 when the game is resumed with Start",
+          "note": "The first press can be any button"
+        },
+        {
+          "name": "Skip to Level 5 (From Any Level)",
+          "input": "A, A, A, B, B, B, A",
+          "where": "While paused on any level",
+          "effect": "Goes to level 5 when the game is resumed with Start, and sets the difficulty to 99 percent",
+          "note": "The first press can be any button"
+        },
+        {
+          "name": "Turn Back Game Clock",
+          "input": "Up, A, B, C, C, A, Up, C, C, C, Up",
+          "where": "While paused",
+          "effect": "Takes about one minute off the clock, or sets it to zero if less has passed",
+          "note": "The first press can be any button"
+        },
+        {
+          "name": "10,000 More Points",
+          "input": "C, C, C, C, B, C, A, A, C, B, A",
+          "where": "While paused",
+          "effect": "Adds 10,000 points",
+          "note": "The first press can be any button"
+        },
+        {
+          "name": "View Credits",
+          "input": "Down, Right, A, B, B, B, C, C, B, A, A",
+          "where": "While paused",
+          "effect": "Ends the level and shows the credits when the game is resumed with Start",
+          "note": "The first press can be any button"
+        },
+        {
+          "name": "Extra Life",
+          "input": "A, Right, Down, A, B, B, C, C, A, C, Left",
+          "where": "While paused",
+          "effect": "Adds one life",
+          "note": "The first press can be any button except Start"
+        },
+        {
+          "name": "Raise Difficulty",
+          "input": "A, A, Left, Up, Left, Down, C, A, B, Right, A",
+          "where": "While paused",
+          "effect": "Raises the difficulty by 10 percent",
+          "note": "The first press can be any button except Start"
+        },
+        {
+          "name": "Lower Difficulty",
+          "input": "A, B, Left, B, Up, Down, Right, C, B, A, C",
+          "where": "While paused",
+          "effect": "Lowers the difficulty by 10 percent",
+          "note": "The first press can be any button except Start"
+        },
+        {
+          "name": "Free Movement",
+          "input": "A, Up, C, C, Down, Right, C, A, C, Left, Right",
+          "where": "While paused",
+          "effect": "The D-pad moves the player freely in every direction",
+          "note": "The first press can be any button except Start"
+        },
+        {
+          "name": "Skip Level 1",
+          "input": "A, B, B, C, B, B, A, A, Left, Right, Up",
+          "where": "While paused on level 1",
+          "effect": "Ends the level when the game is resumed",
+          "note": "The first press can be any button except Start"
+        },
+        {
+          "name": "Skip Level 2",
+          "input": "A, Left, A, C, C, C, Down, Up, Left, B, B",
+          "where": "While paused on level 2",
+          "effect": "Ends the level when the game is resumed",
+          "note": "The first press can be any button except Start"
+        },
+        {
+          "name": "Skip Level 4",
+          "input": "A, C, Down, Up, Up, B, C, C, C, A, A",
+          "where": "While paused on level 4",
+          "effect": "Ends the level when the game is resumed",
+          "note": "The first press can be any button except Start"
+        },
+        {
+          "name": "Skip Level 5, First Part",
+          "input": "A, Up, B, C, A, A, B, B, Right, B, Right",
+          "where": "While paused in the first part of level 5",
+          "effect": "Ends that part when the game is resumed",
+          "note": "The first press can be any button except Start"
+        },
+        {
+          "name": "Skip Level 5, Second Part",
+          "input": "A, A, A, C, B, A, C, Left, Up, Up, Up",
+          "where": "While paused in the second part of level 5",
+          "effect": "Ends that part when the game is resumed",
+          "note": "The first press can be any button except Start"
+        },
+        {
+          "name": "Skip Level 6",
+          "input": "A, Down, Right, A, B, B, Down, B, Up, C, B",
+          "where": "While paused on level 6",
+          "effect": "Ends the level when the game is resumed and shows the end of the game",
+          "note": "The first press can be any button except Start"
+        },
+        {
+          "name": "Skip Any Level",
+          "input": "A, Left, Down, Up, Left, Left, Up, Right, Right, Left, A",
+          "where": "While paused on any level",
+          "effect": "Ends the level when the game is resumed",
+          "note": "The first press can be any button except Start"
+        }
+      ]
+    }
   ]
 }

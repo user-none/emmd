@@ -236,5 +236,93 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1a7a2bec",
+        "dbc4340c"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Up, Down, Left, Right, C, B, A",
+          "where": "Title screen",
+          "effect": "Opens a level select",
+          "note": "Up and Down change the level, Start goes there"
+        },
+        {
+          "name": "Free Movement",
+          "input": "A+B+C on controller 2",
+          "where": "During play",
+          "effect": "The controller 1 D-pad moves Boogerman freely in four directions",
+          "note": "Enter it again to return to normal play"
+        },
+        {
+          "name": "Bonus Credit Sequence",
+          "input": "Hold Start on controller 2",
+          "where": "After flushing the Booger Meister, when Boogerman picks up the rod",
+          "effect": "Shows an extra credits sequence"
+        },
+        {
+          "name": "Sound Test",
+          "input": "Up, Down, Left, Right, Down, Down, B",
+          "where": "Title screen",
+          "effect": "Opens a sound test",
+          "note": "Up and Down change the number, B plays it"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "1a7a2bec",
+        "dbc4340c"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen: at the title press Right to the PASS toilet, then Down",
+          "effect": "Starts at the given level",
+          "note": "Up and Down change the picture, Left and Right move, Start enters. From Boogerman, Up gives: Abdominal Sewer Man (large, white), Scab Creature (small, red), Fart Ghost (gray), Miner Goblin, Pus Creature (pink), an unused snail creature, Troll (orange), Ogre (yellow), Nose Goblin",
+          "rows": [
+            {"password": "Scab Creature, Abdominal Sewer Man, Pus Creature, Miner Goblin", "effect": "Flatulent Swamps"},
+            {"password": "Fart Ghost, Nose Goblin, Fart Ghost, Pus Creature", "effect": "Hickboy"},
+            {"password": "Pus Creature, Scab Creature, Fart Ghost, Boogerman", "effect": "The Pits"},
+            {"password": "Troll, Miner Goblin, Nose Goblin, Fart Ghost", "effect": "Revolta"},
+            {"password": "Scab Creature, Fart Ghost, Abdominal Sewer Man, Boogerman", "effect": "Boogerville"},
+            {"password": "Boogerman, Pus Creature, Miner Goblin, Scab Creature", "effect": "Flyboy"},
+            {"password": "Nose Goblin, Scab Creature, Fart Ghost, Troll", "effect": "Mucous Mountains"},
+            {"password": "Nose Goblin, Pus Creature, Ogre, Scab Creature", "effect": "Nasal Caverns"},
+            {"password": "Fart Ghost, Scab Creature, Troll, Miner Goblin", "effect": "Deodor Ant"},
+            {"password": "Pus Creature, Boogerman, Fart Ghost, Pus Creature", "effect": "Pus Palace"},
+            {"password": "Pus Creature, Abdominal Sewer Man, Boogerman, Miner Goblin", "effect": "Booger Meister"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen: at the title press Right to the PASS toilet, then Down",
+          "effect": "Starts at the given level",
+          "note": "Up and Down change the picture, Left and Right move, Start enters. From Boogerman, Up gives: Abdominal Sewer Man (large, white), Scab Creature (small, red), Fart Ghost (gray), Miner Goblin, Pus Creature (pink), an unused snail creature, Troll (orange), Ogre (yellow), Nose Goblin",
+          "rows": [
+            {"password": "Ogre, Nose Goblin, Miner Goblin, Boogerman", "effect": "The Pits, Level 2"},
+            {"password": "Boogerman, Nose Goblin, Scab Creature, Pus Creature", "effect": "The Pits, Level 3"},
+            {"password": "Abdominal Sewer Man, Boogerman, Nose Goblin, Scab Creature", "effect": "The Pits, Level 4"},
+            {"password": "Abdominal Sewer Man, Pus Creature, Miner Goblin, Scab Creature", "effect": "Flatulent Swamps, Level 2"},
+            {"password": "Nose Goblin, Boogerman, Nose Goblin, Pus Creature", "effect": "Flatulent Swamps, Level 3"},
+            {"password": "Fart Ghost, Scab Creature, Pus Creature, Abdominal Sewer Man", "effect": "Flatulent Swamps, Level 4"},
+            {"password": "Troll, Ogre, Abdominal Sewer Man, Scab Creature", "effect": "Boogerville, Level 2"},
+            {"password": "Ogre, Miner Goblin, Boogerman, Nose Goblin", "effect": "Boogerville, Level 3"},
+            {"password": "Abdominal Sewer Man, Boogerman, Scab Creature, Pus Creature", "effect": "Boogerville, Level 4"},
+            {"password": "Nose Goblin, Scab Creature, Troll, Miner Goblin", "effect": "Mucous Mountains, Level 2"},
+            {"password": "Scab Creature, Boogerman, Nose Goblin, Ogre", "effect": "Nasal Caverns, Level 2"},
+            {"password": "Boogerman, Miner Goblin, Troll, Scab Creature", "effect": "Pus Palace, Level 2"},
+            {"password": "Scab Creature, Ogre, Pus Creature, Troll", "effect": "Pus Palace, Level 3"},
+            {"password": "Miner Goblin, Boogerman, Ogre, Pus Creature", "effect": "Pus Palace, Level 4"}
+          ]
+        }
+      ]
+    }
   ]
 }

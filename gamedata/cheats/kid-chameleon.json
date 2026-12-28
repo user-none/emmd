@@ -655,5 +655,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "50217c80",
+        "ce36e6cc"
+      ],
+      "codes": [
+        {
+          "name": "Warp to Final Boss",
+          "input": "Hold B, then press Down+Right",
+          "where": "Blue Lake Woods 2, on the last prize block at the end of the level, without touching the flag",
+          "effect": "Warps to Plethora, the final boss stage",
+          "note": "Crawl until one exact position is reached. B is Jump in the default controls"
+        }
+      ]
+    }
   ]
 }

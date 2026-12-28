@@ -290,5 +290,20 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "634d67a6"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Menu",
+          "input": "Hold Down, then press A, B, B, A, B, A, A, B, A, A, B, A, A",
+          "where": "Options screen, with Exit highlighted",
+          "effect": "Opens a menu with infinite lives, continues, weapons, level select and more"
+        }
+      ]
+    }
   ]
 }

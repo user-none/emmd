@@ -261,5 +261,61 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "85a93f8d",
+        "bbad77a4",
+        "d444e1f0"
+      ],
+      "codes": [
+        {
+          "name": "Turbo Mode",
+          "input": "A, B, C, C, B, A, C, B, A, C, B, A, A, A, C, A, C, B, C, A, C, A, C, A, B, C, B",
+          "where": "While paused",
+          "effect": "RoboCop moves faster and jumps higher; a sound confirms it",
+          "note": "Enter it again to turn it off"
+        },
+        {
+          "name": "Extra Lives",
+          "input": "C, C, A, A, B, B, C, C, A, A, B, B",
+          "where": "While paused",
+          "effect": "Gives 54 lives and goes to a secret level with a message from the developers"
+        },
+        {
+          "name": "All Weapons",
+          "input": "B, A, C, C, C, A, B, B, A, C, C, C, A, B",
+          "where": "While paused",
+          "effect": "Lets any weapon be chosen; a machine gun sound confirms it",
+          "note": "After resuming, hold Down+A+B+C to scroll through the weapon icons and release to select one"
+        },
+        {
+          "name": "Real Version",
+          "input": "C, B, A, B, B, A, B, B, C, B, B, C, C, B, B, C, B, C, A, C, C, A, A, A, B, B, B, A, C, A",
+          "where": "While paused",
+          "effect": "Turns on skeletons, female killers and a different game over screen; a sound confirms it"
+        },
+        {
+          "name": "Move Through Floors",
+          "input": "A, B, C, C, C, B, A",
+          "where": "While paused",
+          "effect": "Lets RoboCop drop to the level below; a sound confirms it",
+          "note": "After resuming, hold Down and press C to drop"
+        },
+        {
+          "name": "End Pause",
+          "input": "A, B, C, B, B, A, A, A, A, C, A, A, A, C, C, C, A, C, B, A",
+          "where": "While paused",
+          "effect": "Ends the pause"
+        },
+        {
+          "name": "Hidden Menu",
+          "input": "A, B, A, C, A, B, C, B, C, A, C, B, A, C, A, B, A, C",
+          "where": "While paused",
+          "effect": "Leaves the game and opens a hidden menu"
+        }
+      ]
+    }
   ]
 }

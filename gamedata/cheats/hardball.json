@@ -108,5 +108,65 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "bd1b9a04"
+      ],
+      "lists": [
+        {
+          "name": "World Series Passwords",
+          "where": "Password screen",
+          "effect": "Starts in the World Series, ahead three games to none unless noted",
+          "note": "Upper and lower case matter",
+          "rows": [
+            {"password": "iAAEIGbe", "effect": "Boston vs. Texas"},
+            {"password": "kcB3GIDi", "effect": "California vs. Baltimore"},
+            {"password": "2cA2cADi", "effect": "Chicago (AL) vs. Chicago (NL)"},
+            {"password": "2AAGGAbf", "effect": "Chicago (NL) vs. Chicago (AL)"},
+            {"password": "dcA2FHD8", "effect": "Cincinnati vs. New York (AL)"},
+            {"password": "KcD0acDk", "effect": "Cleveland vs. Houston"},
+            {"password": "acA7HJD2", "effect": "Detroit vs. Milwaukee"},
+            {"password": "ccA7EGD6", "effect": "Houston vs. Boston"},
+            {"password": "0cA7IKDa", "effect": "Kansas City vs. Cleveland"},
+            {"password": "1cB5IKDa", "effect": "Minnesota vs. Cleveland"},
+            {"password": "gAAEGEbk", "effect": "Montreal vs. San Diego"},
+            {"password": "FAIeBHbf", "effect": "New York (AL) vs. New York (NL)"},
+            {"password": "hAAEHFbh", "effect": "New York (NL) vs. Atlanta"},
+            {"password": "jcA2FHD2", "effect": "Oakland vs. New York (AL)"},
+            {"password": "eAAEECb5", "effect": "Philadelphia vs. Los Angeles"},
+            {"password": "fAAEFDb2", "effect": "Pittsburgh vs. San Francisco"},
+            {"password": "dAAEDBb8", "effect": "St. Louis vs. Cincinnati"},
+            {"password": "gcA7HKDg", "effect": "San Diego vs. Cleveland"},
+            {"password": "fcA7EGD3", "effect": "San Francisco vs. Boston"},
+            {"password": "3cC6JbDE", "effect": "Seattle vs. Toronto"},
+            {"password": "eAAjFbbA", "effect": "Toronto vs. Los Angeles"},
+            {"password": "AEECBGcC", "effect": "Boston vs. Chicago (NL), ahead three games to one"},
+            {"password": "2c36AhbI", "effect": "Chicago (AL) vs. Atlanta, tied at three games each"},
+            {"password": "fcIBGiBA", "effect": "San Francisco vs. Texas"},
+            {"password": "icB6JaDb", "effect": "Texas vs. Detroit"}
+          ]
+        },
+        {
+          "name": "More World Series Passwords",
+          "where": "Password screen",
+          "effect": "Starts in the World Series with the given number of wins",
+          "note": "Upper and lower case matter",
+          "rows": [
+            {"password": "IcA0FeD8", "effect": "Baltimore 3, Los Angeles 0"},
+            {"password": "JcAkFeD8", "effect": "Milwaukee 3, Los Angeles 0"},
+            {"password": "bcAhFeD8", "effect": "Toronto 3, Los Angeles 0"},
+            {"password": "hcAkFGD8", "effect": "Atlanta 3, Boston 0"},
+            {"password": "ecA2FGD8", "effect": "Los Angeles 3, Boston 0"},
+            {"password": "icAaFeD8", "effect": "Texas 3, Los Angeles 0"},
+            {"password": "GcAHFAD8", "effect": "Boston 3, Chicago (NL) 0"},
+            {"password": "BcA8FdD8", "effect": "St. Louis 3, Cincinnati 0"},
+            {"password": "KcA0FcD8", "effect": "Cleveland 3, Houston 0"},
+            {"password": "2cADFhD8", "effect": "Chicago (AL) 3, Atlanta 0"}
+          ]
+        }
+      ]
+    }
   ]
 }

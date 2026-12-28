@@ -1,0 +1,24 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "8c5c93b8"
+      ],
+      "codes": [
+        {
+          "name": "Disable Timer",
+          "input": "Press B on controller 2",
+          "where": "During play",
+          "effect": "Stops the timer",
+          "note": "Press it again to start the timer again"
+        },
+        {
+          "name": "Point to the Target",
+          "input": "Hold A on controller 2",
+          "where": "During play",
+          "effect": "Moves the view toward the thing being searched for while A is held"
+        }
+      ]
+    }
+  ]
+}

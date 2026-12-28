@@ -168,5 +168,28 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "4735fee6",
+        "7f112cd8"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Options screen, PASSWORD",
+          "effect": "Starts at the given level",
+          "note": "Press A to edit and A again to finish, then choose EXIT and start the game",
+          "rows": [
+            {"password": "INSULA", "effect": "Level 2"},
+            {"password": "CONDOR", "effect": "Level 3"},
+            {"password": "VIENNA", "effect": "Level 4"},
+            {"password": "AVALON", "effect": "Level 5"},
+            {"password": "DULCIS", "effect": "Level 6"}
+          ]
+        }
+      ]
+    }
   ]
 }

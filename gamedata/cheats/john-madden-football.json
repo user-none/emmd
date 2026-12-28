@@ -294,5 +294,71 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "90fb8818",
+        "e361db13"
+      ],
+      "codes": [
+        {
+          "name": "Extra Playoff Schedules",
+          "input": "Up",
+          "where": "Setup screen in Playoff mode, with NEW shown at the password position",
+          "effect": "Picks one of 32 playoff schedules at random with each press and shows its match-ups",
+          "note": "Then press Down to a team name and use Left and Right to pick the team"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "90fb8818",
+        "e361db13"
+      ],
+      "lists": [
+        {
+          "name": "Super Bowl Passwords",
+          "where": "Setup screen in Playoff mode; press Right at NEW to enter the number",
+          "effect": "Starts the playoff game between the two teams",
+          "note": "For the earlier round games, choose the game on the team line with Right",
+          "rows": [
+            {"password": "5002300", "effect": "Atlanta vs. Chicago (earlier round)"},
+            {"password": "6504500", "effect": "Los Angeles vs. Chicago (earlier round)"},
+            {"password": "0600100", "effect": "New England vs. Buffalo (earlier round)"},
+            {"password": "0700100", "effect": "New York vs. Washington (earlier round)"},
+            {"password": "7777777", "effect": "Atlanta vs. Miami"},
+            {"password": "4770000", "effect": "Atlanta vs. Pittsburgh"},
+            {"password": "0415000", "effect": "Chicago vs. Denver"},
+            {"password": "0613000", "effect": "Chicago vs. New England"},
+            {"password": "3777777", "effect": "Chicago vs. Pittsburgh"},
+            {"password": "6777777", "effect": "Los Angeles vs. Cincinnati"},
+            {"password": "7450000", "effect": "Los Angeles vs. Denver"},
+            {"password": "7654321", "effect": "Los Angeles vs. Houston"},
+            {"password": "2452300", "effect": "Los Angeles vs. Kansas City"},
+            {"password": "0473176", "effect": "Los Angeles vs. Miami"},
+            {"password": "2777777", "effect": "Los Angeles vs. Pittsburgh"},
+            {"password": "0535000", "effect": "Minnesota vs. Buffalo"},
+            {"password": "3456712", "effect": "Minnesota vs. Denver"},
+            {"password": "4452300", "effect": "New York vs. Houston"},
+            {"password": "5777777", "effect": "New York vs. New England"},
+            {"password": "5555500", "effect": "Philadelphia vs. Cincinnati"},
+            {"password": "1777777", "effect": "Philadelphia vs. Houston"},
+            {"password": "7676767", "effect": "Philadelphia vs. Miami"},
+            {"password": "6712345", "effect": "Philadelphia vs. New England"},
+            {"password": "0515000", "effect": "San Francisco vs. Buffalo"},
+            {"password": "0751000", "effect": "San Francisco vs. Denver"},
+            {"password": "6770000", "effect": "San Francisco vs. Houston"},
+            {"password": "7651567", "effect": "San Francisco vs. Miami"},
+            {"password": "1717171", "effect": "San Francisco vs. New England"},
+            {"password": "5671234", "effect": "San Francisco vs. Pittsburgh"},
+            {"password": "5450000", "effect": "Washington vs. Buffalo"},
+            {"password": "4777777", "effect": "Washington vs. Kansas City"}
+          ]
+        }
+      ]
+    }
   ]
 }

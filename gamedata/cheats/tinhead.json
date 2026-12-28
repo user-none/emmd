@@ -19,5 +19,57 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "83a9ae45",
+        "ada75f2f",
+        "d6724b84"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "LAMBDA", "effect": "Level 1-2"},
+            {"password": "SARTRE", "effect": "Level 1-3"},
+            {"password": "QUANTA", "effect": "Level 2-1"},
+            {"password": "MESONS", "effect": "Level 2-2"},
+            {"password": "TENSOR", "effect": "Level 2-3"},
+            {"password": "LEPTON", "effect": "Level 3-1"},
+            {"password": "GORGON", "effect": "Level 3-2"},
+            {"password": "BOSONS", "effect": "Level 3-3"},
+            {"password": "BARYON", "effect": "Level 4-1"},
+            {"password": "GIBSON", "effect": "Level 4-2"},
+            {"password": "NEUMAN", "effect": "Level 4-3"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "note": "These set the difficulty to Practice",
+          "rows": [
+            {"password": "PSYCHE", "effect": "World One, Crystal World, Sector Two"},
+            {"password": "QUARKS", "effect": "World One, Crystal World, Sector Three"},
+            {"password": "PHOTON", "effect": "World Two, Space Port, Sector One"},
+            {"password": "SATURN", "effect": "World Two, Space Port, Sector Two"},
+            {"password": "VECTOR", "effect": "World Two, Space Port, Sector Three"},
+            {"password": "COSMOS", "effect": "World Three, Star Hulk, Sector One"},
+            {"password": "GLUONS", "effect": "World Three, Star Hulk, Sector Two"},
+            {"password": "PARITY", "effect": "World Three, Star Hulk, Sector Three"},
+            {"password": "ESCHER", "effect": "World Four, Aztec Planet, Sector One"},
+            {"password": "NEWTON", "effect": "World Four, Aztec Planet, Sector Two"},
+            {"password": "PASCAL", "effect": "World Four, Aztec Planet, Sector Three"},
+            {"password": "MASCIS", "effect": "World 1 boss, Crystal World"},
+            {"password": "ALBINI", "effect": "World 2 boss, Space Port"},
+            {"password": "MARLEY", "effect": "World 3 boss, Star Hulk"},
+            {"password": "BALROG", "effect": "World 4 boss, Aztec Planet"},
+            {"password": "CAMELS", "effect": "The last number of the status line starts at 5 instead of 1 and does not drop after hits"},
+            {"password": "FLIMBO", "effect": "99 lives that do not run out"}
+          ]
+        }
+      ]
+    }
   ]
 }

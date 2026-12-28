@@ -126,5 +126,40 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0b440fed",
+        "39ab50a5"
+      ],
+      "codes": [
+        {
+          "name": "Five Extra Lives",
+          "input": "A, A, A, A, C, C, B, B, B, C, A",
+          "where": "While paused",
+          "effect": "Adds five lives",
+          "note": "Can be repeated"
+        },
+        {
+          "name": "Extra Time",
+          "input": "B, A, A, A, C, Up, Up, Up, A, A, A",
+          "where": "While paused",
+          "effect": "Resets the timer to its maximum"
+        },
+        {
+          "name": "Level Skip",
+          "input": "C, B, B, B, A, A, A, A, C, C, A, A, A, A",
+          "where": "While paused",
+          "effect": "Skips to the next level"
+        },
+        {
+          "name": "Hidden Picture",
+          "input": "Up, B, B, B, B, Down, Down, Down, Up, Up, A, A, A, B, B",
+          "where": "While paused",
+          "effect": "Leaves the game and shows a full screen picture until a button is pressed"
+        }
+      ]
+    }
   ]
 }

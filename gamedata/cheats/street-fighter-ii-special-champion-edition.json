@@ -1648,5 +1648,75 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "12caa444",
+        "13fe08a1",
+        "2e487ee3",
+        "56d41136",
+        "95a351f5",
+        "a81527b7",
+        "ed3f3e20"
+      ],
+      "codes": [
+        {
+          "name": "Special Attacks Only",
+          "input": "Down, Z, Up, X, A, Y, B, C",
+          "where": "Capcom logo",
+          "effect": "Disables normal punches and kicks; a sound confirms the code",
+          "note": "Needs a six button controller"
+        },
+        {
+          "name": "Fight as Same Character",
+          "input": "On controller 2: Down, Z, Up, X, A, Y, B, C",
+          "where": "Battle mode screen with the Match Play or Elimination choice",
+          "effect": "Both players can pick the same character; a sound confirms the code",
+          "note": "Needs a six button controller"
+        },
+        {
+          "name": "Turbo Champion Mode",
+          "input": "Down, Z, Up, X, A, Y, B, C",
+          "where": "Introduction, as the buildings behind the logo begin to fade",
+          "effect": "Allows up to five stars of speed in Champion mode; a sound confirms the code",
+          "note": "Needs a six button controller"
+        },
+        {
+          "name": "Special Attacks Only (Three Button)",
+          "input": "Down, C, Up, A, A, B, B, C",
+          "where": "Capcom logo",
+          "effect": "Disables normal punches and kicks; a sound confirms the code",
+          "note": "For a three button controller"
+        },
+        {
+          "name": "Controller Configuration",
+          "input": "Hold Start",
+          "where": "After character selection",
+          "effect": "Opens the controller configuration screen"
+        },
+        {
+          "name": "Alternate Costumes",
+          "input": "Start",
+          "where": "Character selection screen, to choose a fighter",
+          "effect": "Picks the fighter in the alternate costume",
+          "note": "Any attack button picks the normal costume"
+        },
+        {
+          "name": "Fight as Same Character (Three Button)",
+          "input": "On controller 2: Down, C, Up, A, A, B, B, C",
+          "where": "Battle mode screen with the Match Play or Elimination choice",
+          "effect": "Both players can pick the same character",
+          "note": "For a three button controller in port 2"
+        },
+        {
+          "name": "Turbo Champion Mode (Three Button)",
+          "input": "Down, C, Up, A, A, B, B, C",
+          "where": "Introduction, as the buildings behind the logo scroll",
+          "effect": "Allows up to five stars of speed in Champion mode",
+          "note": "For a three button controller"
+        }
+      ]
+    }
   ]
 }

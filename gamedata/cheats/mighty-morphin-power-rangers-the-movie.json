@@ -197,5 +197,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "254a4972",
+        "aa941cbc"
+      ],
+      "codes": [
+        {
+          "name": "Zone Select",
+          "input": "Set the three sound lines to C1, 82 and E8, then press B on the line that shows 82",
+          "where": "Options menu",
+          "effect": "Opens a zone select",
+          "note": "Left and Right choose the zone, A, B or C starts there and Start goes back"
+        }
+      ]
+    }
   ]
 }

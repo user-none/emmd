@@ -68,5 +68,50 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "c4b4e112"
+      ],
+      "codes": [
+        {
+          "name": "Sound Test",
+          "input": "C, A, C, A, B",
+          "where": "Title screen",
+          "effect": "Opens the sound test"
+        },
+        {
+          "name": "Skip Logos",
+          "input": "C, then hold Left and press C, C, then press Left again",
+          "where": "First logo screen or title screen",
+          "effect": "Skips the logo and title screens"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "c4b4e112"
+      ],
+      "lists": [
+        {
+          "name": "Player Name Codes",
+          "where": "Front Office, Sign-up, as the name of a new player",
+          "effect": "Unlocks teams and settings when the new player is saved",
+          "note": "The underscore stands for a space. Spend all the points in any way and save the player; the code works as long as the player is saved. Unlocked teams appear when a new game is started",
+          "rows": [
+            {"password": "DISCO", "effect": "All '70s Team"},
+            {"password": "ITSINDGAME", "effect": "EA Sports Team"},
+            {"password": "BOOM", "effect": "All Time All-Madden Team"},
+            {"password": "OVERPAID", "effect": "No salary cap"},
+            {"password": "HAPPY_DAYS", "effect": "All '50s and '60s Team"},
+            {"password": "NEW_WAVE", "effect": "All '80s Team"},
+            {"password": "TOMMY_MC", "effect": "2 minute or 30 second quarters"}
+          ]
+        }
+      ]
+    }
   ]
 }

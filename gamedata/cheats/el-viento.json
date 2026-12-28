@@ -217,5 +217,44 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "070a1ceb",
+        "41f0daa6",
+        "6091c36e",
+        "c1c7b2ac"
+      ],
+      "codes": [
+        {
+          "name": "Slow Motion",
+          "input": "Up, Left, Right, Down, A",
+          "where": "While paused",
+          "effect": "Runs the game in slow motion",
+          "note": "Press Start to turn it off"
+        },
+        {
+          "name": "Level Skip",
+          "input": "Up, Left, Right, Down, B",
+          "where": "While paused",
+          "effect": "Skips the current level"
+        },
+        {
+          "name": "All Magic Powers",
+          "input": "Up, Left, Right, Down, C",
+          "where": "While paused",
+          "effect": "Adds one magic power each time, up to five",
+          "note": "The game resumes after each code; pause again to repeat it"
+        },
+        {
+          "name": "Color Test",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Wolf Team logo",
+          "effect": "Shows a color bar test pattern",
+          "note": "The game stays on this screen; reset the console to leave it"
+        }
+      ]
+    }
   ]
 }

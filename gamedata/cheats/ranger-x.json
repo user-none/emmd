@@ -279,5 +279,30 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "349bb68d",
+        "55915915",
+        "b8c04804"
+      ],
+      "codes": [
+        {
+          "name": "Level Skip",
+          "input": "Up, Down, Up, Down, Up, Down, C, B, A, Right, Left, B",
+          "where": "While paused",
+          "effect": "Skips to the next level",
+          "note": "Enter all but the last press within about 4 seconds, or 1.5 seconds in the Japanese version; the music then resumes. Can be repeated"
+        },
+        {
+          "name": "Slow Motion",
+          "input": "Up, Down, Up, Down, Up, Down, C, B, A, Right, Left, A",
+          "where": "While paused",
+          "effect": "Runs the game in slow motion until Start is pressed",
+          "note": "Enter all but the last press within about 4 seconds, or 1.5 seconds in the Japanese version"
+        }
+      ]
+    }
   ]
 }

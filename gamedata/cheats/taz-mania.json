@@ -275,5 +275,46 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0e901f45"
+      ],
+      "codes": [
+        {
+          "name": "Enable Cheat Mode",
+          "input": "Hold A+B+C+Start on controller 1 and A+B+C+Start on controller 2",
+          "where": "Title screen",
+          "effect": "Enables the pause codes; a chime confirms it",
+          "note": "All buttons must be down at the moment Start ends the title screen"
+        },
+        {
+          "name": "Invincibility",
+          "input": "B",
+          "where": "While paused, after the Enable Cheat Mode code",
+          "effect": "Makes Taz invincible for about eight minutes"
+        },
+        {
+          "name": "Full Health / Invincibility Off",
+          "input": "A",
+          "where": "While paused, after the Enable Cheat Mode code",
+          "effect": "Restores full health and turns invincibility off"
+        },
+        {
+          "name": "Level Select",
+          "input": "C",
+          "where": "While paused, after the Enable Cheat Mode code",
+          "effect": "Shows the level number, which can be changed",
+          "note": "Left and Right change it, Start goes to the level"
+        },
+        {
+          "name": "Level Skip",
+          "input": "A+B+C",
+          "where": "While paused, after the Enable Cheat Mode code",
+          "effect": "Skips to the next level"
+        }
+      ]
+    }
   ]
 }

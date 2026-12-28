@@ -21,5 +21,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "975693ce",
+        "d3f300ac"
+      ],
+      "codes": [
+        {
+          "name": "99 Balls",
+          "input": "Press Start, hold A+C+Left, then press Start",
+          "where": "Title screen",
+          "effect": "Starts with 99 balls",
+          "note": "The first Start opens the player selection. Use controller 1"
+        }
+      ]
+    }
   ]
 }

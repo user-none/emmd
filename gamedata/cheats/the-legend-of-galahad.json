@@ -16,5 +16,47 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "679557bc"
+      ],
+      "codes": [
+        {
+          "name": "Level Skip",
+          "input": "A+Start",
+          "where": "During play, with LTUS entered as the start world on the options screen",
+          "effect": "Skips to the next level"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "679557bc"
+      ],
+      "lists": [
+        {
+          "name": "Infinite Lives and Level Skip",
+          "where": "Options screen, Start World line",
+          "effect": "Lives never drop, and the Level Skip code works",
+          "note": "B begins and ends the entry",
+          "rows": [
+            {"password": "LTUS", "effect": "Enable infinite lives and level skip"}
+          ]
+        },
+        {
+          "name": "World Passwords",
+          "where": "Options screen, Start World line",
+          "note": "B begins and ends the entry",
+          "rows": [
+            {"password": "ZXSP", "effect": "World 2"},
+            {"password": "LVFT", "effect": "World 3"}
+          ]
+        }
+      ]
+    }
   ]
 }

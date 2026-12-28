@@ -272,5 +272,110 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "7290770d",
+        "ecfb5cb4"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Menus (Code 1)",
+          "input": "B, A, Down, Left, A, Down, C, Right, Up, Down",
+          "where": "Start/options screen",
+          "effect": "Adds the cheats, secrets and killer codes menus"
+        },
+        {
+          "name": "Hidden Menus (Code 2)",
+          "input": "A, C, Up, B, Up, B, A, Down",
+          "where": "Start/options screen",
+          "effect": "Adds the cheats, secrets and killer codes menus"
+        },
+        {
+          "name": "Hidden Menus (Code 3)",
+          "input": "C, Right, A, Left, A, Up, C, Right, A, Left, A, Up",
+          "where": "Start/options screen",
+          "effect": "Adds the cheats, secrets and killer codes menus"
+        },
+        {
+          "name": "Fight as Human Smoke",
+          "input": "Hold X+Y+Z+B",
+          "where": "After selecting robotic Smoke, until the round is announced",
+          "effect": "Smoke changes to the human version",
+          "note": "Needs a six button controller"
+        },
+        {
+          "name": "8 Lives in Galaxian Mini-Game",
+          "input": "Hold Z",
+          "where": "When starting the Galaxian mini-game from the Killer Codes menu, until the game starts",
+          "effect": "Starts the mini-game with 8 lives instead of 3",
+          "note": "Needs a six button controller and one of the Hidden Menus codes"
+        },
+        {
+          "name": "Hidden Menus (Code 4)",
+          "input": "A, Down, A, Left, A, Right, C, Up, Left",
+          "where": "Start/options screen, after a wrong press in one of the other three Hidden Menus codes",
+          "effect": "Adds the cheats, secrets and killer codes menus"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "7290770d",
+        "ecfb5cb4"
+      ],
+      "lists": [
+        {
+          "name": "Kombat Kodes",
+          "where": "Vs. screen of a two player match",
+          "note": "A, B and C on controller 1 set the first three symbols, on controller 2 the last three. Each digit is the number of presses: 0 Dragon, 1 MK Logo, 2 Yin-Yang, 3 Three, 4 Question Mark, 5 Lightning Bolt, 6 Goro, 7 Raiden, 8 Shao Kahn, 9 Skull",
+          "rows": [
+            {"password": "205-205", "effect": "Winner fights Smoke"},
+            {"password": "033-564", "effect": "Winner fights Shao Kahn"},
+            {"password": "123-926", "effect": "Shows the no knowledge without power message"},
+            {"password": "091-293", "effect": "Sweeping disabled"},
+            {"password": "987-123", "effect": "No power bars"},
+            {"password": "985-125", "effect": "Psycho Kombat"},
+            {"password": "033-000", "effect": "Player 1 half energy"},
+            {"password": "000-033", "effect": "Player 2 half energy"},
+            {"password": "707-000", "effect": "Player 1 quarter energy"},
+            {"password": "000-707", "effect": "Player 2 quarter energy"},
+            {"password": "955-955", "effect": "Extended fatality time"},
+            {"password": "044-440", "effect": "No power, one hit kills"},
+            {"password": "100-100", "effect": "Throwing disabled"},
+            {"password": "010-010", "effect": "Shows the throwing encouraged message"},
+            {"password": "020-020", "effect": "Blocking disabled"},
+            {"password": "969-141", "effect": "Winner fights Motaro"},
+            {"password": "444-444", "effect": "Randper Kombat"},
+            {"password": "303-606", "effect": "Pong mini-game"},
+            {"password": "282-282", "effect": "Shows the No Fear message"},
+            {"password": "999-995", "effect": "In-close combos disabled"},
+            {"password": "688-422", "effect": "Dark fighting"},
+            {"password": "642-468", "effect": "Play hidden game"},
+            {"password": "466-466", "effect": "Unlimited running"}
+          ]
+        },
+        {
+          "name": "More Kombat Kodes",
+          "where": "Vs. screen of a two player match",
+          "note": "A, B and C on controller 1 set the first three symbols, on controller 2 the last three. Each digit is the number of presses",
+          "rows": [
+            {"password": "688-688", "effect": "Shows the fast uppercut recovery message"},
+            {"password": "494-494", "effect": "No Patience: the timer runs much faster"},
+            {"password": "011-971", "effect": "Shows the healing message"},
+            {"password": "550-550", "effect": "Shows: SEE THE MORTAL KOMBAT LIVE ACTION TOUR"},
+            {"password": "004-400", "effect": "Shows: WATCHA GUN DO ? - E.B."},
+            {"password": "448-844", "effect": "Shows: DONT JUMP AT ME - MXV"},
+            {"password": "082-771", "effect": "Shows: NO CHEESE"},
+            {"password": "911-911", "effect": "Shows: NO ABUSE"},
+            {"password": "122-221", "effect": "Shows: SKUNKY !! - E.F."},
+            {"password": "122-333", "effect": "Shows the cast of characters with the names of the actors"}
+          ]
+        }
+      ]
+    }
   ]
 }

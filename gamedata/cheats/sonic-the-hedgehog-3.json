@@ -702,5 +702,86 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "6a632503",
+        "9bc192ce",
+        "ebc0af69",
+        "f4951d1f"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Up, Up, Down, Down, Up, Up, Up, Up",
+          "where": "After the Sega logo fades and before the screen flashes white",
+          "effect": "Adds a Sound Test option to the title menu that opens the level select; a chime confirms it",
+          "note": "Enter quickly"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "6a632503",
+        "9bc192ce",
+        "ebc0af69",
+        "f4951d1f",
+        "fc0429dd"
+      ],
+      "codes": [
+        {
+          "name": "Restart",
+          "input": "A",
+          "where": "While paused, after the Level Select code",
+          "effect": "Returns to the level select"
+        },
+        {
+          "name": "Slow Motion",
+          "input": "Hold B",
+          "where": "While paused, after the Level Select code",
+          "effect": "Runs the game slowly while held"
+        },
+        {
+          "name": "Frame Advance",
+          "input": "C",
+          "where": "While paused, after the Level Select code",
+          "effect": "Moves the game forward one frame"
+        },
+        {
+          "name": "Night Game",
+          "input": "Hold C, then press Start",
+          "where": "Level select screen, with a level highlighted",
+          "effect": "Plays the level with dark colors",
+          "note": "Keep C held until the level starts"
+        },
+        {
+          "name": "All Chaos Emeralds",
+          "input": "In the sound test play 02, 04, 05, 06 with C",
+          "where": "Level select screen",
+          "effect": "Gives all seven Chaos Emeralds; a sound confirms it"
+        },
+        {
+          "name": "Debug Mode (Sound Test)",
+          "input": "In the sound test play 01, 03, 05, 07 with C",
+          "where": "Level select screen",
+          "effect": "Turns on debug mode, which is already on when the level select opens"
+        },
+        {
+          "name": "Debug Mode",
+          "input": "Hold A, then press Start",
+          "where": "Level select screen, with a level highlighted",
+          "effect": "Starts the level in debug mode, where B switches to placing objects",
+          "note": "Keep A held until the level starts"
+        },
+        {
+          "name": "Choose Special Stage",
+          "input": "Hold A, then press Start",
+          "where": "Level select screen, with a special stage highlighted",
+          "effect": "Starts the special stage chosen by the sound test number",
+          "note": "Keep A held until the stage starts"
+        }
+      ]
+    }
   ]
 }

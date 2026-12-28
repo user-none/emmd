@@ -86,5 +86,34 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "bef9a4f4"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Mode",
+          "input": "Hold Down, then press Start; keep Start held and press Right, Right, Right, Left, Left, Left, Right, Right, Left, Left, Right, Left",
+          "where": "During play",
+          "effect": "Gives 50 keys, every scroll and spell, and 50 of each spell ingredient, and adds an entry to the pause menu",
+          "note": "Down may be released once the pause menu is open"
+        },
+        {
+          "name": "Open Every Place",
+          "input": "Hold A+B+C",
+          "where": "As the world map appears, after the Cheat Mode code",
+          "effect": "Opens every place on the map"
+        },
+        {
+          "name": "Change Counter Display",
+          "input": "Up",
+          "where": "During play, standing and looking up, after the Cheat Mode code",
+          "effect": "Switches the on-screen counter to another value",
+          "note": "Press Up again to switch back"
+        }
+      ]
+    }
   ]
 }

@@ -111,5 +111,117 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "70680706",
+        "c7ca517f",
+        "e32f0b1c"
+      ],
+      "codes": [
+        {
+          "name": "Jumping Title Beans",
+          "input": "Press A, B, C or the D-pad on either controller",
+          "where": "Title screen, once the eight beans are shown",
+          "effect": "Makes one of the beans jump",
+          "note": "Each button belongs to a different bean"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "70680706",
+        "c7ca517f",
+        "e32f0b1c"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords (Easy)",
+          "where": "Password screen, from Continue in Scenario Mode",
+          "note": "Has Bean is the flame shaped one",
+          "rows": [
+            {"password": "Yellow, Has Bean, Blue, Blue", "effect": "Stage 13 (final stage)"}
+          ]
+        },
+        {
+          "name": "Level Passwords (Normal)",
+          "where": "Password screen, from Continue in Scenario Mode",
+          "note": "Has Bean is the flame shaped one",
+          "rows": [
+            {"password": "Has Bean, Clear Bean, Yellow, Yellow", "effect": "Stage 2"},
+            {"password": "Blue, Clear Bean, Red, Yellow", "effect": "Stage 3"},
+            {"password": "Yellow, Blue, Clear Bean, Purple", "effect": "Stage 4"},
+            {"password": "Has Bean, Green, Blue, Yellow", "effect": "Stage 5"},
+            {"password": "Green, Purple, Purple, Yellow", "effect": "Stage 6"},
+            {"password": "Purple, Blue, Green, Has Bean", "effect": "Stage 7"},
+            {"password": "Green, Has Bean, Clear Bean, Yellow", "effect": "Stage 8"},
+            {"password": "Blue, Purple, Has Bean, Has Bean", "effect": "Stage 9"},
+            {"password": "Has Bean, Red, Yellow, Clear Bean", "effect": "Stage 10"},
+            {"password": "Clear Bean, Red, Red, Blue", "effect": "Stage 11"},
+            {"password": "Green, Green, Clear Bean, Yellow", "effect": "Stage 12"},
+            {"password": "Purple, Yellow, Has Bean, Clear Bean", "effect": "Stage 13 (final stage)"}
+          ]
+        },
+        {
+          "name": "Level Passwords (Hard)",
+          "where": "Password screen, from Continue in Scenario Mode",
+          "note": "Has Bean is the flame shaped one",
+          "rows": [
+            {"password": "Green, Clear Bean, Yellow, Yellow", "effect": "Stage 2"},
+            {"password": "Yellow, Clear Bean, Purple, Clear Bean", "effect": "Stage 3"},
+            {"password": "Blue, Green, Clear Bean, Blue", "effect": "Stage 4"},
+            {"password": "Red, Purple, Green, Green", "effect": "Stage 5"},
+            {"password": "Yellow, Yellow, Clear Bean, Green", "effect": "Stage 6"},
+            {"password": "Purple, Clear Bean, Blue, Blue", "effect": "Stage 7"},
+            {"password": "Clear Bean, Yellow, Has Bean, Yellow", "effect": "Stage 8"},
+            {"password": "Purple, Blue, Blue, Green", "effect": "Stage 9"},
+            {"password": "Clear Bean, Green, Red, Yellow", "effect": "Stage 10"},
+            {"password": "Blue, Yellow, Yellow, Has Bean", "effect": "Stage 11"},
+            {"password": "Green, Clear Bean, Clear Bean, Blue", "effect": "Stage 12"},
+            {"password": "Has Bean, Clear Bean, Purple, Has Bean", "effect": "Stage 13 (final stage)"}
+          ]
+        },
+        {
+          "name": "Level Passwords (Hardest)",
+          "where": "Password screen, from Continue in Scenario Mode",
+          "note": "Has Bean is the flame shaped one",
+          "rows": [
+            {"password": "Blue, Blue, Green, Yellow", "effect": "Stage 2"},
+            {"password": "Green, Yellow, Green, Clear Bean", "effect": "Stage 3"},
+            {"password": "Purple, Purple, Red, Has Bean", "effect": "Stage 4"},
+            {"password": "Green, Red, Purple, Blue", "effect": "Stage 5"},
+            {"password": "Blue, Purple, Green, Has Bean", "effect": "Stage 7"},
+            {"password": "Clear Bean, Purple, Has Bean, Yellow", "effect": "Stage 8"},
+            {"password": "Purple, Green, Has Bean, Clear Bean", "effect": "Stage 9"},
+            {"password": "Green, Blue, Yellow, Has Bean", "effect": "Stage 10"},
+            {"password": "Green, Purple, Has Bean, Red", "effect": "Stage 11"},
+            {"password": "Red, Green, Has Bean, Blue", "effect": "Stage 12"},
+            {"password": "Red, Red, Clear Bean, Yellow", "effect": "Stage 13 (final stage)"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen, from Continue in Scenario Mode",
+          "note": "Has Bean is the flame shaped one",
+          "rows": [
+            {"password": "Red, Red, Red, Has Bean", "effect": "Stage 2, Easy"},
+            {"password": "Clear Bean, Purple, Clear Bean, Green", "effect": "Stage 3, Easy"},
+            {"password": "Red, Clear Bean, Has Bean, Yellow", "effect": "Stage 4, Easy"},
+            {"password": "Clear Bean, Blue, Blue, Purple", "effect": "Stage 5, Easy"},
+            {"password": "Clear Bean, Red, Clear Bean, Purple", "effect": "Stage 6, Easy"},
+            {"password": "Purple, Yellow, Red, Blue", "effect": "Stage 7, Easy"},
+            {"password": "Yellow, Green, Purple, Has Bean", "effect": "Stage 8, Easy"},
+            {"password": "Yellow, Purple, Has Bean, Blue", "effect": "Stage 9, Easy"},
+            {"password": "Red, Yellow, Clear Bean, Has Bean", "effect": "Stage 10, Easy"},
+            {"password": "Green, Purple, Blue, Clear Bean", "effect": "Stage 11, Easy"},
+            {"password": "Red, Has Bean, Has Bean, Yellow", "effect": "Stage 12, Easy"},
+            {"password": "Purple, Clear Bean, Green, Yellow", "effect": "Stage 6, Hardest"}
+          ]
+        }
+      ]
+    }
   ]
 }

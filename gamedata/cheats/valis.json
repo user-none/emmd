@@ -152,5 +152,30 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "13bc5b72",
+        "24431625",
+        "f4169404",
+        "fc962cfc"
+      ],
+      "codes": [
+        {
+          "name": "Music Test",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Title screen",
+          "effect": "Opens a music selection screen",
+          "note": "Any button changes the tune"
+        },
+        {
+          "name": "Full Life",
+          "input": "Hold A+B+Right on controller 2",
+          "where": "While paused",
+          "effect": "Restores life to the amount the game starts with"
+        }
+      ]
+    }
   ]
 }

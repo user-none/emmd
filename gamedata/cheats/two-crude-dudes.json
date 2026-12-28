@@ -671,5 +671,23 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "58cc023c",
+        "721b5744",
+        "affb4b00",
+        "b6d90a10"
+      ],
+      "codes": [
+        {
+          "name": "Stage Skip",
+          "input": "Set Rank to Hard, Continue to 3, Music to 10 and S.E. to 13, then press Start; during a stage press Start to pause, then A",
+          "where": "Options screen, then while paused in any stage",
+          "effect": "Ends the stage as cleared"
+        }
+      ]
+    }
   ]
 }

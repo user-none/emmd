@@ -108,5 +108,112 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "d5a37cab"
+      ],
+      "codes": [
+        {
+          "name": "Easy Fumbles",
+          "input": "C, A, B, C, A, B",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Makes fumbles happen more easily",
+          "note": "All simulations must be won first; enter it quickly"
+        },
+        {
+          "name": "Speed Burst",
+          "input": "B, A, C, C, A, Start",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Turns on speed bursts",
+          "note": "All simulations must be won first; enter it quickly"
+        },
+        {
+          "name": "Blackout Mode",
+          "input": "Start, A, Down, Start, A, Down",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Turns on blackout mode",
+          "note": "All simulations must be won first; enter it quickly"
+        },
+        {
+          "name": "Grenade Mode",
+          "input": "Down, Down, Start, Down, Down, Start",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Turns on grenade mode",
+          "note": "All simulations must be won first; enter it quickly"
+        },
+        {
+          "name": "Crazy Ball Mode",
+          "input": "Down, Start, C, A, B, Down",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Turns on eleven of the special modes at once, all except No Fumbles and Rookie Team",
+          "note": "All simulations must be won first; enter it quickly"
+        },
+        {
+          "name": "Stealth Mode",
+          "input": "Start, Start, B, Start, Start, B",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Turns on stealth mode",
+          "note": "All simulations must be won first; enter it quickly"
+        },
+        {
+          "name": "Power Team",
+          "input": "B, A, Down, A, Start, Start",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Turns on the power team",
+          "note": "All simulations must be won first; enter it quickly"
+        },
+        {
+          "name": "NFC/AFC Mode",
+          "input": "A, B, A, B, A, B",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Turns on the NFC and AFC teams",
+          "note": "All simulations must be won first; enter it quickly"
+        },
+        {
+          "name": "No Fumbles",
+          "input": "B, A, B, A, B, A",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Fumbles never happen",
+          "note": "All simulations must be won first; enter it quickly"
+        },
+        {
+          "name": "No Play End",
+          "input": "B, A, Start, Start, Start, Start",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Plays do not end",
+          "note": "All simulations must be won first; enter it quickly"
+        },
+        {
+          "name": "Up and Over Dives",
+          "input": "C, A, Start, Start, A, B",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Turns on up and over dives",
+          "note": "All simulations must be won first; enter it quickly"
+        },
+        {
+          "name": "Rookie Team",
+          "input": "Start, A, Down, A, Start, Start",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Turns on the rookie team",
+          "note": "All simulations must be won first; enter it quickly"
+        },
+        {
+          "name": "Slippery Field",
+          "input": "A, A, A, A, A, A",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Makes the field slippery",
+          "note": "All simulations must be won first; enter it quickly"
+        },
+        {
+          "name": "Iguana/Acclaim Teams",
+          "input": "Down, A, Down, Down, A, Down",
+          "where": "After the Sega screen, before the Acclaim screen",
+          "effect": "Turns on the Iguana and Acclaim teams",
+          "note": "All simulations must be won first; enter it quickly"
+        }
+      ]
+    }
   ]
 }

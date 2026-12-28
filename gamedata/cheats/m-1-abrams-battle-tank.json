@@ -250,5 +250,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1e2f74cf"
+      ],
+      "codes": [
+        {
+          "name": "Invincibility",
+          "input": "B, B, C, B, C, C, C, B, C, B, B, C",
+          "where": "Demonstration, while it shows TO PLAY PRESS START",
+          "effect": "The tank cannot be destroyed and has unlimited rounds; CHEAT MODE ACTIVE confirms it",
+          "note": "Fuel is still used. Enter it again to turn it off"
+        }
+      ]
+    }
   ]
 }

@@ -198,5 +198,51 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "71f58614"
+      ],
+      "codes": [
+        {
+          "name": "Extra Lives Room",
+          "input": "Walk to the left edge of the screen instead of using either door",
+          "where": "Continue/Quit screen after a game over",
+          "effect": "Enters a secret room with four extra lives"
+        },
+        {
+          "name": "First Room Password",
+          "input": "Enter the password JM###",
+          "where": "Password screen",
+          "effect": "Starts at the first room with five hearts"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "71f58614"
+      ],
+      "lists": [
+        {
+          "name": "Hall of Stairs",
+          "where": "Password screen",
+          "rows": [
+            {"password": "11111", "effect": "Hall of Stairs with 2 hearts and 5 lives"}
+          ]
+        },
+        {
+          "name": "More Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "2211B", "effect": "Hall of Stairs with 5 hearts and 5 lives, all saved progress set"},
+            {"password": "JM###", "effect": "Hall of Stairs with 5 hearts and 5 lives"},
+            {"password": "#Z7D?", "effect": "View the ending"}
+          ]
+        }
+      ]
+    }
   ]
 }

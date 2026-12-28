@@ -912,5 +912,32 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0bdccc83",
+        "165defbf",
+        "682c192f",
+        "bfde41c8",
+        "d8eeb2bd",
+        "ea6e8afc"
+      ],
+      "codes": [
+        {
+          "name": "Same Character Select",
+          "input": "On controller 2: A, B, A, B, A, B, B, A",
+          "where": "Battle mode screen",
+          "effect": "Both players can pick the same character"
+        },
+        {
+          "name": "Alternate Costume Color",
+          "input": "Hold C",
+          "where": "Character selection screen, to pick a character",
+          "effect": "Changes the costume color",
+          "note": "Keep C held for a little over a second"
+        }
+      ]
+    }
   ]
 }

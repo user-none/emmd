@@ -1,0 +1,24 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "8fa0b6e6"
+      ],
+      "codes": [
+        {
+          "name": "Secret Level",
+          "input": "A+B",
+          "where": "First level playable as Venom, on the ground at the ATM, facing right",
+          "effect": "Warps to a hidden room, then returns to the level"
+        },
+        {
+          "name": "Skip Fighting Scenes",
+          "input": "C 30 times",
+          "where": "Comic book scene with Carnage and the captured Venom",
+          "effect": "Skips the fights between the comic scenes",
+          "note": "Make all the presses during one scene"
+        }
+      ]
+    }
+  ]
+}

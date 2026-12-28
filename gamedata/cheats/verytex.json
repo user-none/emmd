@@ -42,5 +42,28 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "bafc375f"
+      ],
+      "codes": [
+        {
+          "name": "Extra Lives",
+          "input": "A+B+C+Start, then hold Down and press Start",
+          "where": "During play",
+          "effect": "Gives one life each time the pause ends with Down held",
+          "note": "The first press pauses the game; release Start first, then A, B and C. For more lives, keep Down held and pause and resume again"
+        },
+        {
+          "name": "Extra Shields",
+          "input": "A+B+C+Start, then hold Right and press Start",
+          "where": "During play",
+          "effect": "Turns on the shield, or strengthens it, each time the pause ends with Right held",
+          "note": "The first press pauses the game; release Start first, then A, B and C. For more shields, keep Right held and pause and resume again"
+        }
+      ]
+    }
   ]
 }

@@ -156,5 +156,82 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "176b0338",
+        "edb4d4aa"
+      ],
+      "codes": [
+        {
+          "name": "Barracuda Court",
+          "input": "B, A, Right, Right, A, C, Up, Down, A",
+          "where": "Tonight's Matchup screen or options screen",
+          "effect": "Plays on the Barracuda court"
+        },
+        {
+          "name": "Outdoor Court",
+          "input": "Hold Left, then press B, B",
+          "where": "Tonight's Matchup screen",
+          "effect": "Plays on the outdoor court"
+        },
+        {
+          "name": "ABA Ball",
+          "input": "Hold Right, then press A, B, C",
+          "where": "Tonight's Matchup screen",
+          "effect": "Uses the ABA ball"
+        },
+        {
+          "name": "No Tag Arrow",
+          "input": "Left, Left, C, A",
+          "where": "Tonight's Matchup screen",
+          "effect": "Removes the tag arrow of the player who enters it"
+        },
+        {
+          "name": "No Drift",
+          "input": "Down, Down, B, A",
+          "where": "Tonight's Matchup screen",
+          "effect": "Turns drift off for the player who enters it"
+        },
+        {
+          "name": "No CPU Assistance",
+          "input": "Hold Right, then press C, C",
+          "where": "Tonight's Matchup screen",
+          "effect": "Turns computer assistance off"
+        },
+        {
+          "name": "Computer Takes Over",
+          "input": "B, A, C, C, Up, Start",
+          "where": "While paused in a game",
+          "effect": "The player who enters it is no longer controlled by a person"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "176b0338",
+        "edb4d4aa"
+      ],
+      "lists": [
+        {
+          "name": "Numeric Codes",
+          "where": "Tonight's Matchup screen, before it fades",
+          "effect": "Turns on the given game modifier",
+          "note": "A raises the first digit, B the second and C the third",
+          "rows": [
+            {"password": "552", "effect": "Hyper speed"},
+            {"password": "461", "effect": "Unlimited turbo"},
+            {"password": "127", "effect": "Fast pass"},
+            {"password": "802", "effect": "Maximum power"},
+            {"password": "937", "effect": "No goal tending"},
+            {"password": "111", "effect": "Tournament mode"},
+            {"password": "390", "effect": "No pushing"}
+          ]
+        }
+      ]
+    }
   ]
 }

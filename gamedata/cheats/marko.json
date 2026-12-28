@@ -56,5 +56,45 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "2307b905",
+        "2b8c8cce"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Options screen, ENTER PASSWORD",
+          "effect": "Starts at the given level",
+          "note": "Fill the rest of the eight places with spaces; one Down from A is a space",
+          "rows": [
+            {"password": "HAUNTING", "effect": "Level 2"},
+            {"password": "BSTOKE", "effect": "Level 3"},
+            {"password": "GUNGETNK", "effect": "Level 4"},
+            {"password": "ECTOPLSM", "effect": "Level 5"},
+            {"password": "JAWS", "effect": "Level 6"},
+            {"password": "GARAGE", "effect": "Level 7"},
+            {"password": "TRAFFIC", "effect": "Level 8"},
+            {"password": "KRUSTY", "effect": "Level 10"},
+            {"password": "BARREL", "effect": "Level 11"},
+            {"password": "CRABTREE", "effect": "Level 12"},
+            {"password": "ELF", "effect": "Level 9"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Options screen, ENTER PASSWORD",
+          "note": "Fill the rest of the eight places with spaces; one Down from A is a space, two Down is 0",
+          "rows": [
+            {"password": "PUTNEY", "effect": "Level 1, Suburbia"},
+            {"password": "WINDUP", "effect": "Level 13, The Toyfactory"},
+            {"password": "C4679Y", "effect": "Night scene with a tower"},
+            {"password": "EASY", "effect": "Marko's Backyard, a practice stage"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -73,5 +73,35 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0eac7440",
+        "5cb3536a",
+        "e32e17e2"
+      ],
+      "codes": [
+        {
+          "name": "Music Select",
+          "input": "Hold C, then press Start",
+          "where": "Course selection screen before a race",
+          "effect": "Opens a music select screen before the race starts",
+          "note": "Keep C held until the screen has faded"
+        },
+        {
+          "name": "Extra Options",
+          "input": "Up, Up, A, B, B, C, C, C, C, C, C, C, Start",
+          "where": "Title menu, starting on its first line and ending with Options highlighted",
+          "effect": "Opens the options menu with three more lines: Stage, Mode and Control"
+        },
+        {
+          "name": "Remove Extra Options",
+          "input": "Up, Up, C, Start",
+          "where": "Title menu, starting on its first line",
+          "effect": "Removes the three lines added by the Extra Options code"
+        }
+      ]
+    }
   ]
 }

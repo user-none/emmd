@@ -24,5 +24,40 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "66018abc",
+        "779c1244"
+      ],
+      "codes": [
+        {
+          "name": "View Shot Percentage",
+          "input": "Hold A, then press Start",
+          "where": "During play while holding the ball",
+          "effect": "Stops the clock and all other players; every shot then shows its chance of going in",
+          "note": "Enter it again to turn it off"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "66018abc"
+      ],
+      "lists": [
+        {
+          "name": "Golf Mini-Game",
+          "where": "Player name entry, from the player setup screen of exhibition mode: press Up to Start New, then Start",
+          "effect": "Starts a golf mini-game right after the name is entered",
+          "note": "C types a capital letter. In the golf game hold A to swing; Start leaves it",
+          "rows": [
+            {"password": "REFLOG", "effect": "Golf mini-game"}
+          ]
+        }
+      ]
+    }
   ]
 }

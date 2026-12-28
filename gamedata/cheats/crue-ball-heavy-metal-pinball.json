@@ -36,5 +36,45 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "4b195fc0"
+      ],
+      "codes": [
+        {
+          "name": "Enable Cheat Mode",
+          "input": "A, C, A, B",
+          "where": "Music demo with Twisted Flipper, the sixth selection, chosen",
+          "effect": "Enables the level change, sound test and end game codes in the next game"
+        },
+        {
+          "name": "Raise Starting Level",
+          "input": "Hold Up, then press B",
+          "where": "Before launching the ball, after the Enable Cheat Mode code",
+          "effect": "Each press raises the volume level, which is the level number"
+        },
+        {
+          "name": "Lower Starting Level",
+          "input": "Hold Down, then press B",
+          "where": "Before launching the ball, after the Enable Cheat Mode code",
+          "effect": "Each press lowers the volume level, which is the level number"
+        },
+        {
+          "name": "Sound Test",
+          "input": "Hold C, then press A",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Opens the sound effect test",
+          "note": "Directions change the number, A plays it and B returns to the game"
+        },
+        {
+          "name": "End Game",
+          "input": "Hold A+B, then press C",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Ends the game and restarts from the beginning"
+        }
+      ]
+    }
   ]
 }

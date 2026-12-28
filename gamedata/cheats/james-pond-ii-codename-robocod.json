@@ -139,5 +139,67 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "98794702",
+        "f4abedba"
+      ],
+      "codes": [
+        {
+          "name": "Full Power",
+          "input": "Collect in order: Penguin, Oil can, Wine glass, Earth, Racket",
+          "where": "During play",
+          "effect": "Refills the power meter",
+          "note": "The first letters spell POWER"
+        },
+        {
+          "name": "Invincibility",
+          "input": "Collect in order: Cake, Hammer, Earth, Apple, Tap",
+          "where": "During play; at the start of the game, on the roof before the first door",
+          "effect": "Makes the player invincible for about nine minutes, opens doors and enables the codes for the pause screen",
+          "note": "The first letters spell CHEAT"
+        },
+        {
+          "name": "Infinite Lives",
+          "input": "Collect in order: Lips, Ice cream, Violin, Earth, Snowman",
+          "where": "During play, on the Sports level",
+          "effect": "Lives do not run out",
+          "note": "The first letters spell LIVES"
+        },
+        {
+          "name": "Hidden Menu",
+          "input": "Hold A+C+Down+Left, then press Start",
+          "where": "Title screen",
+          "effect": "Opens a menu with level select, sound test and controller setup"
+        },
+        {
+          "name": "Level Skip",
+          "input": "A, A, A, A",
+          "where": "While paused, after the Invincibility code",
+          "effect": "Moves the player to the exit",
+          "note": "Can leave the player stuck so that a reset is needed"
+        },
+        {
+          "name": "Stronger Jump",
+          "input": "Left, Right, A, B",
+          "where": "While paused, after the Invincibility code",
+          "effect": "Gives the item for a stronger repeated jump"
+        },
+        {
+          "name": "Short Invincibility",
+          "input": "Up, Down, A, B",
+          "where": "While paused, after the Invincibility code",
+          "effect": "Gives the invincibility item, which lasts about half a minute"
+        },
+        {
+          "name": "Score Shows Level Number",
+          "input": "B, A, B, A",
+          "where": "While paused, after the Invincibility code",
+          "effect": "Replaces the score with the level number"
+        }
+      ]
+    }
   ]
 }

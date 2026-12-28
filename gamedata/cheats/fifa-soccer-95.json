@@ -23,5 +23,85 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "012591f9",
+        "b389d036"
+      ],
+      "codes": [
+        {
+          "name": "Super Defense",
+          "input": "B, B, B, B, B, C, B",
+          "where": "Options screen",
+          "effect": "Makes the defense stronger",
+          "note": "Then press A at the control screen to turn the cheat on"
+        },
+        {
+          "name": "Dream Team",
+          "input": "A, A, B, B, C, C, A, A",
+          "where": "Options screen",
+          "effect": "Gives a dream team",
+          "note": "Then press A at the control screen to turn the cheat on"
+        },
+        {
+          "name": "Crazy Ball",
+          "input": "C, A, B, C, C, B, A, C",
+          "where": "Options screen",
+          "effect": "Makes the ball move erratically",
+          "note": "Then press A at the control screen to turn the cheat on"
+        },
+        {
+          "name": "Shootout",
+          "input": "A, B, A, C, A, B",
+          "where": "Options screen",
+          "effect": "Enables the shootout cheat",
+          "note": "Then press A at the control screen to turn the cheat on"
+        },
+        {
+          "name": "Super Power",
+          "input": "B, A, B, B, B, B, B, B, B, B",
+          "where": "Options screen",
+          "effect": "Enables the Super Power cheat",
+          "note": "Then press A at the control screen to turn the cheat on"
+        },
+        {
+          "name": "Super Offense",
+          "input": "A, A, A, A, A, B, C",
+          "where": "Options screen",
+          "effect": "Makes the offense stronger",
+          "note": "Then press A at the control screen to turn the cheat on"
+        },
+        {
+          "name": "Super Goalie",
+          "input": "A, A, A, A, A, B, B, B, B, B",
+          "where": "Options screen",
+          "effect": "Makes the goalkeeper stronger",
+          "note": "Then press A at the control screen to turn the cheat on"
+        },
+        {
+          "name": "Curve Ball",
+          "input": "B, A, C, B, C, C",
+          "where": "Options screen",
+          "effect": "Makes shots curve",
+          "note": "Then press A at the control screen to turn the cheat on"
+        },
+        {
+          "name": "Stupid Team",
+          "input": "A, B, C, A, B, C",
+          "where": "Options screen",
+          "effect": "Makes a team play badly",
+          "note": "Then press A at the control screen to turn the cheat on"
+        },
+        {
+          "name": "Invisible Walls",
+          "input": "C, C, C, B, A, A, A, B",
+          "where": "Options screen",
+          "effect": "Puts invisible walls around the field",
+          "note": "Then press A at the control screen to turn the cheat on"
+        }
+      ]
+    }
   ]
 }

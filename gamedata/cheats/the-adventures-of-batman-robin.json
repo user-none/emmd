@@ -267,5 +267,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0caaa4ac",
+        "355e8c39"
+      ],
+      "codes": [
+        {
+          "name": "Level Skip",
+          "input": "B, A, Down, B, A, Down, Left, Up, C",
+          "where": "While paused",
+          "effect": "Skips the level",
+          "note": "Use the controller that paused the game"
+        }
+      ]
+    }
   ]
 }

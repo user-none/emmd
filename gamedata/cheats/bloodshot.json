@@ -71,5 +71,206 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "f9f2bceb"
+      ],
+      "codes": [
+        {
+          "name": "Level Skip",
+          "input": "Up, A, Up, A, A, Down",
+          "where": "While paused",
+          "effect": "Skips to the next level"
+        },
+        {
+          "name": "Red Key (Europe, Japan)",
+          "input": "Up, A, B, C, Down, Down",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Gives the red key"
+        },
+        {
+          "name": "Extra Life (Europe, Japan)",
+          "input": "Left, Right, A, A, Left, Right",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Adds one life, up to four"
+        },
+        {
+          "name": "Full Energy (Europe, Japan)",
+          "input": "C, C, B, A, Down, Down",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Refills the energy"
+        },
+        {
+          "name": "Full Ammunition (Europe, Japan)",
+          "input": "B, A, B, Right, Right, Left",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Refills the ammunition of every weapon held"
+        },
+        {
+          "name": "Yellow Key (Europe, Japan)",
+          "input": "Down, C, B, A, Down, Down",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Gives the yellow key"
+        },
+        {
+          "name": "Weapon 1 (Europe, Japan)",
+          "input": "Right, Right, C, Right, A, B",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Gives weapon 1"
+        },
+        {
+          "name": "Weapon 2 (Europe, Japan)",
+          "input": "A, C, Left, Right, Left, Right",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Gives weapon 2"
+        },
+        {
+          "name": "Weapon 3 (Europe, Japan)",
+          "input": "Left, Up, Left, Right, B, C",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Gives weapon 3"
+        },
+        {
+          "name": "Weapon 4 (Europe, Japan)",
+          "input": "C, Down, C, Right, C, C",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Gives weapon 4"
+        },
+        {
+          "name": "Weapon 5 (Europe, Japan)",
+          "input": "A, B, A, Left, A, Right",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Gives weapon 5"
+        },
+        {
+          "name": "Weapon 6 (Europe, Japan)",
+          "input": "Down, Down, Down, Up, B, C",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Gives weapon 6"
+        },
+        {
+          "name": "Weapon 7 (Europe, Japan)",
+          "input": "Down, Up, Up, Right, B, C",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Gives weapon 7"
+        },
+        {
+          "name": "Weapon 8 (Europe, Japan)",
+          "input": "C, Up, B, Up, A, A",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Gives weapon 8"
+        },
+        {
+          "name": "Weapon 9 (Europe, Japan)",
+          "input": "Right, Left, Right, C, A, A",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Gives weapon 9"
+        },
+        {
+          "name": "Weapon 10 (Europe, Japan)",
+          "input": "A, C, Down, A, C, A",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Gives weapon 10"
+        },
+        {
+          "name": "Enable Continues (Europe, Japan)",
+          "input": "A, C, A, A, C, A",
+          "where": "While paused, on a European or Japanese console",
+          "effect": "Shows the continue screen after the last life"
+        },
+        {
+          "name": "Extra Life (USA)",
+          "input": "Left, Left, A, B, Left, Right",
+          "where": "While paused, on a USA console",
+          "effect": "Adds one life, up to four"
+        },
+        {
+          "name": "Full Energy (USA)",
+          "input": "B, C, B, B, Down, Up",
+          "where": "While paused, on a USA console",
+          "effect": "Refills the energy"
+        },
+        {
+          "name": "Full Ammunition (USA)",
+          "input": "B, A, B, Left, Right, Left",
+          "where": "While paused, on a USA console",
+          "effect": "Refills the ammunition of every weapon held"
+        },
+        {
+          "name": "Red Key (USA)",
+          "input": "Up, A, A, C, Down, Down",
+          "where": "While paused, on a USA console",
+          "effect": "Gives the red key"
+        },
+        {
+          "name": "Yellow Key (USA)",
+          "input": "Down, C, B, A, A, Down",
+          "where": "While paused, on a USA console",
+          "effect": "Gives the yellow key"
+        },
+        {
+          "name": "Weapon 1 (USA)",
+          "input": "Right, Right, C, C, A, B",
+          "where": "While paused, on a USA console",
+          "effect": "Gives weapon 1"
+        },
+        {
+          "name": "Weapon 2 (USA)",
+          "input": "A, A, Left, Left, Left, Right",
+          "where": "While paused, on a USA console",
+          "effect": "Gives weapon 2"
+        },
+        {
+          "name": "Weapon 3 (USA)",
+          "input": "Left, Up, Left, B, B, C",
+          "where": "While paused, on a USA console",
+          "effect": "Gives weapon 3"
+        },
+        {
+          "name": "Weapon 4 (USA)",
+          "input": "C, Down, C, Left, Left, C",
+          "where": "While paused, on a USA console",
+          "effect": "Gives weapon 4"
+        },
+        {
+          "name": "Weapon 5 (USA)",
+          "input": "A, B, B, Left, B, Right",
+          "where": "While paused, on a USA console",
+          "effect": "Gives weapon 5"
+        },
+        {
+          "name": "Weapon 6 (USA)",
+          "input": "Down, Down, Up, Up, B, C",
+          "where": "While paused, on a USA console",
+          "effect": "Gives weapon 6"
+        },
+        {
+          "name": "Weapon 7 (USA)",
+          "input": "Down, Up, Down, Right, B, C",
+          "where": "While paused, on a USA console",
+          "effect": "Gives weapon 7"
+        },
+        {
+          "name": "Weapon 8 (USA)",
+          "input": "C, Up, B, Up, B, A",
+          "where": "While paused, on a USA console",
+          "effect": "Gives weapon 8"
+        },
+        {
+          "name": "Weapon 9 (USA)",
+          "input": "Right, Left, Left, C, A, A",
+          "where": "While paused, on a USA console",
+          "effect": "Gives weapon 9"
+        },
+        {
+          "name": "Weapon 10 (USA)",
+          "input": "A, A, Down, A, C, A",
+          "where": "While paused, on a USA console",
+          "effect": "Gives weapon 10"
+        }
+      ]
+    }
   ]
 }

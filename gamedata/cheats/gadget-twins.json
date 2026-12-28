@@ -66,5 +66,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "7ae5e248"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "C, A, Right, Left, C, A, Right, Left",
+          "where": "Title screen menu, before pressing Start",
+          "effect": "Lets you choose the starting level; the menu changes color to confirm it",
+          "note": "Then press Start. Enter the code again to turn it off"
+        }
+      ]
+    }
   ]
 }

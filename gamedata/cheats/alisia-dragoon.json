@@ -135,5 +135,131 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "28165bd1",
+        "3a6bf605",
+        "4bfdfe9c",
+        "4d476722",
+        "d28d5c40"
+      ],
+      "codes": [
+        {
+          "name": "Enable Cheat Mode",
+          "input": "Hold A, then hold B, then hold C, then press Start",
+          "where": "Opening credits",
+          "effect": "Turns on the controller 2 codes during play",
+          "note": "Hold only A while PRODUCED BY is fully shown, only B during ASSOCIATED WITH and only C during MUSIC COMPOSED BY, then press Start. A musical sound confirms the code"
+        },
+        {
+          "name": "Pause and Frame Advance",
+          "input": "On controller 2: A",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Freezes the game; each further press advances it by one frame",
+          "note": "B on controller 2 returns to normal speed"
+        },
+        {
+          "name": "Full Hit Points",
+          "input": "A on controller 2, then hold Up on controller 1 and press B on controller 2",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Refills Alisia's life"
+        },
+        {
+          "name": "Increase Thunder Magic",
+          "input": "A on controller 2, then hold Left on controller 1 and press B on controller 2",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Raises Alisia's thunder magic by one level"
+        },
+        {
+          "name": "Increase Companion's Abilities",
+          "input": "A on controller 2, then hold Right on controller 1 and press B on controller 2",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Raises the current companion's magic level and hit points"
+        },
+        {
+          "name": "Super Thunder Magic",
+          "input": "A on controller 2, then hold B on controller 1 and press B on controller 2",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Thunder magic kills most enemies in one hit"
+        },
+        {
+          "name": "Level Skip",
+          "input": "On controller 2: C",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Goes to the next stage",
+          "note": "Hold no button on controller 2 while the next stage loads"
+        },
+        {
+          "name": "Warp to Stage 1",
+          "input": "On controller 2: C, then hold C",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Goes to stage 1",
+          "note": "Keep holding until the stage loads"
+        },
+        {
+          "name": "Warp to Stage 2",
+          "input": "On controller 2: C, then hold B",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Goes to stage 2",
+          "note": "Keep holding until the stage loads"
+        },
+        {
+          "name": "Warp to Stage 3",
+          "input": "On controller 2: C, then hold B+C",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Goes to stage 3",
+          "note": "Keep holding until the stage loads"
+        },
+        {
+          "name": "Warp to Stage 4",
+          "input": "On controller 2: C, then hold A",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Goes to stage 4",
+          "note": "Keep holding until the stage loads"
+        },
+        {
+          "name": "Warp to Stage 5",
+          "input": "On controller 2: C, then hold A+C",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Goes to stage 5",
+          "note": "Keep holding until the stage loads"
+        },
+        {
+          "name": "Warp to Stage 6",
+          "input": "On controller 2: C, then hold A+B",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Goes to stage 6",
+          "note": "Keep holding until the stage loads"
+        },
+        {
+          "name": "Warp to Stage 7",
+          "input": "On controller 2: C, then hold A+B+C",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Goes to stage 7",
+          "note": "Keep holding until the stage loads"
+        },
+        {
+          "name": "Warp to Stage 8",
+          "input": "On controller 2: C, then hold Start",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Goes to stage 8",
+          "note": "Keep holding until the stage loads"
+        },
+        {
+          "name": "Enable Cheat Mode (Alternate)",
+          "input": "Start",
+          "where": "Opening credits, while the first credit (PRODUCED BY) is still fading in",
+          "effect": "Turns on the controller 2 codes during play"
+        },
+        {
+          "name": "Invincibility",
+          "input": "A on controller 2, then hold C on controller 1 and press B on controller 2",
+          "where": "During play, after the Enable Cheat Mode code",
+          "effect": "Alisia does not die when her life runs out"
+        }
+      ]
+    }
   ]
 }

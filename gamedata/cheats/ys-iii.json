@@ -390,5 +390,29 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "52da4e76",
+        "ea27976e"
+      ],
+      "codes": [
+        {
+          "name": "Restore Health",
+          "input": "On controller 2: hold Up, later hold C and press Up, Down",
+          "where": "Hold Up until the Sega logo ends; enter the rest on the status screen during play",
+          "effect": "Each press of Up or Down restores all health",
+          "note": "Up also raises the level by one and Down lowers it by one"
+        },
+        {
+          "name": "Adjust Power Level",
+          "input": "On controller 2: hold Up, later hold C and press Up",
+          "where": "Hold Up until the Sega logo ends; enter the rest on the status screen during play",
+          "effect": "Raises the experience level by one, from 12 back to 1",
+          "note": "Press Down instead of the last Up to lower the level"
+        }
+      ]
+    }
   ]
 }

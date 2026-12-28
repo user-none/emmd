@@ -1,0 +1,54 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "83d56f64",
+        "97c26818"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Scroll with Up past Z or with Down below A to reach the digits, enter the battle number (1 to 494), then press Start",
+          "where": "New game password prompt",
+          "effect": "Starts the battle with that number"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "83d56f64",
+        "97c26818"
+      ],
+      "lists": [
+        {
+          "name": "World Passwords",
+          "where": "New game password prompt",
+          "effect": "Starts at the given world",
+          "rows": [
+            {"password": "CALEOLD", "effect": "World 100"},
+            {"password": "EOAMPMET", "effect": "World 200"},
+            {"password": "BILQAZOUT", "effect": "World 300"},
+            {"password": "BADMEILL", "effect": "World 400"},
+            {"password": "WEAVUSPERT", "effect": "World 494 (last world)"}
+          ]
+        },
+        {
+          "name": "Battle Numbers",
+          "where": "New game password prompt",
+          "effect": "Starts the battle with that number",
+          "note": "Any number from 1 to 494 can be entered",
+          "rows": [
+            {"password": "99", "effect": "Battle 99"},
+            {"password": "100", "effect": "Battle 100"},
+            {"password": "200", "effect": "Battle 200"},
+            {"password": "300", "effect": "Battle 300"},
+            {"password": "400", "effect": "Battle 400"},
+            {"password": "494", "effect": "Battle 494"}
+          ]
+        }
+      ]
+    }
+  ]
+}

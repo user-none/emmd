@@ -1,0 +1,21 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "05f27994",
+        "4d35ebe4",
+        "5c7e5ea6",
+        "5ca24f66",
+        "fe91ab7e"
+      ],
+      "codes": [
+        {
+          "name": "Infinite Shurikens",
+          "input": "Set Shurikens to 00, leave the cursor on that line and wait about 10 seconds",
+          "where": "Options screen",
+          "effect": "The shuriken count turns into an infinity symbol and shurikens never run out"
+        }
+      ]
+    }
+  ]
+}

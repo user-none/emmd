@@ -1454,5 +1454,161 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "2ac1e7c6"
+      ],
+      "codes": [
+        {
+          "name": "Level Select (Sonic 2 Locked On)",
+          "input": "Up, Up, Up, Down, Down, Down, Left, Right, Left, Right",
+          "where": "Title screen",
+          "effect": "Unlocks the level select; a sound confirms it",
+          "note": "Needs Sonic The Hedgehog 2 locked on. Then hold A and press Start to open the level select"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "0658f691",
+        "0c06aa82",
+        "198de33e",
+        "63522553",
+        "87f40b6a",
+        "92f0929e",
+        "c7249cdf"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Left, Left, Left, Right, Right, Right, Up, Up, Up",
+          "where": "During play, while hanging from a vine",
+          "effect": "Unlocks the level select",
+          "note": "Then return to the title screen, hold A and press Start. With Sonic The Hedgehog 3 locked on, choose the new third line of the title menu instead"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "b6c67eac",
+        "e01f6ed5"
+      ],
+      "codes": [
+        {
+          "name": "Bonus Rounds",
+          "input": "Hold A+B+C, then press Start",
+          "where": "No Way screen",
+          "effect": "Starts the bonus rounds",
+          "note": "Needs a cartridge other than Sonic The Hedgehog 2 or 3 locked on"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "0c06aa82",
+        "198de33e",
+        "2ac1e7c6",
+        "63522553",
+        "92f0929e"
+      ],
+      "codes": [
+        {
+          "name": "Debug Object Placement",
+          "input": "B",
+          "where": "During play in debug mode",
+          "effect": "Turns Sonic into an object that can be placed in the level",
+          "note": "A changes the object, C places it, B returns to Sonic"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "0658f691",
+        "0c06aa82",
+        "198de33e",
+        "2ac1e7c6",
+        "63522553",
+        "87f40b6a",
+        "92f0929e",
+        "c7249cdf"
+      ],
+      "codes": [
+        {
+          "name": "Slow Motion",
+          "input": "Hold B",
+          "where": "While paused, after the Level Select code",
+          "effect": "Runs the game slowly while held"
+        },
+        {
+          "name": "Restart",
+          "input": "A",
+          "where": "While paused, after the Level Select code",
+          "effect": "Returns to the title screen"
+        },
+        {
+          "name": "Frame Advance",
+          "input": "C",
+          "where": "While paused, after the Level Select code",
+          "effect": "Moves the game forward one frame"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "198de33e",
+        "2ac1e7c6"
+      ],
+      "codes": [
+        {
+          "name": "Debug Mode (Sonic 2 Locked On)",
+          "input": "In the sound test play 1, 9, 9, 4, 1, 0, 1, 8, then select a level, hold A and press Start",
+          "where": "Level select screen, after the Level Select (Sonic 2 Locked On) code",
+          "effect": "Turns on debug mode with coordinates and object count on screen; Sonic is invincible",
+          "note": "Needs Sonic The Hedgehog 2 locked on"
+        },
+        {
+          "name": "All Chaos Emeralds",
+          "input": "In the sound test play 1, 6, 7, 7, 7, 2, 1, 6",
+          "where": "Level select screen, after the Level Select (Sonic 2 Locked On) code",
+          "effect": "Gives all seven Chaos Emeralds",
+          "note": "Needs Sonic The Hedgehog 2 locked on"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "0c06aa82",
+        "198de33e",
+        "63522553",
+        "92f0929e"
+      ],
+      "codes": [
+        {
+          "name": "Debug Mode",
+          "input": "On a vine press Left, Left, Left, Right, Right, Right, Up, Up, Up, then Start, then A. Open Sound Test and go to Mushroom Hill. On a pulley press Left, Left, Left, Right, Right, Right, Up, Up, Up, then Start, then A and keep A held. Select a zone while holding A until the zone name disappears",
+          "where": "On a vine in Angel Island Zone, then on a pulley in Mushroom Hill Zone",
+          "effect": "Turns on debug mode; B switches it on and off",
+          "note": "Needs Sonic The Hedgehog 3 locked on. In debug mode A changes and C adds sprites; in normal mode A reverses gravity"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "0658f691",
+        "87f40b6a",
+        "c7249cdf"
+      ],
+      "codes": [
+        {
+          "name": "Level Select (Pulley)",
+          "input": "On a pulley press Left, Left, Left, Right, Right, Right, Up, Up, Up, then Start, then A. On the title screen hold A and press Start",
+          "where": "On a pulley in Mushroom Hill Zone",
+          "effect": "Opens the level select",
+          "note": "Works only without another cartridge locked on"
+        }
+      ]
+    }
   ]
 }

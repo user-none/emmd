@@ -131,5 +131,33 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "44a2ca44"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "B, A, Right, A, C, Up, Down, A",
+          "where": "Press Start screen",
+          "effect": "Leaves the screen and opens a level select"
+        },
+        {
+          "name": "Level Skip",
+          "input": "A",
+          "where": "While paused, after the Level Select code",
+          "effect": "Skips to the next level"
+        },
+        {
+          "name": "Fast Emeralds",
+          "input": "A",
+          "where": "While paused in a special stage, after the Level Select code",
+          "effect": "Gives the stage's emerald",
+          "note": "To reach a special stage, collect 50 rings and visit Tails or Knuckles"
+        }
+      ]
+    }
   ]
 }

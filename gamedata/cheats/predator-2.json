@@ -58,5 +58,34 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "bdba113e"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "KILLERS", "effect": "Level 2"},
+            {"password": "CAMOUFLAGE", "effect": "Level 3"},
+            {"password": "LOS ANGELES", "effect": "Level 4"},
+            {"password": "SUBTERROR", "effect": "Level 5"},
+            {"password": "TOTAL BODY", "effect": "Level 6"}
+          ]
+        },
+        {
+          "name": "Final Level",
+          "where": "Password screen",
+          "effect": "Starts at the last level",
+          "rows": [
+            {"password": "TRAUMA", "effect": "Level 7, The Alien Ship"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -895,5 +895,29 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "42e3efdc",
+        "c48b3698",
+        "e01fa526"
+      ],
+      "codes": [
+        {
+          "name": "Two Players as Same Character",
+          "input": "Hold Right+B on controller 1 and Left+A on controller 2, then press C on controller 2",
+          "where": "Title screen",
+          "effect": "Both players can choose the same character in two player mode"
+        },
+        {
+          "name": "Cheat Options",
+          "input": "Hold A+B on controller 2, then press Start on controller 1",
+          "where": "Main menu, with Options highlighted",
+          "effect": "Adds level select, the Very Easy and Mania difficulties and up to nine lives to the options",
+          "note": "Keep A+B held until the options appear"
+        }
+      ]
+    }
   ]
 }

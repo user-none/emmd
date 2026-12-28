@@ -424,5 +424,39 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "5af97a22",
+        "e400dfc3",
+        "ea1bc9ab",
+        "f38c50bf"
+      ],
+      "codes": [
+        {
+          "name": "Sound and Color Test",
+          "input": "Press A+B+C+Start on controller 2",
+          "where": "At any time",
+          "effect": "Opens a menu with INPUT TEST, SOUND TEST, C.R.T. TEST and EXIT",
+          "note": "All four buttons have to be down together with nothing else pressed"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "5af97a22",
+        "e400dfc3"
+      ],
+      "codes": [
+        {
+          "name": "Maximum Statistics and All Items",
+          "input": "Enter the hiragana ma, to, voiced mark, ka (madoka) as the name, then hold Up on controller 2 as the prologue starts",
+          "where": "Name entry",
+          "effect": "Starts with maximum statistics, 999,999 money and all items",
+          "note": "Hold Up+C on controller 2 instead to mark the story events as done as well"
+        }
+      ]
+    }
   ]
 }

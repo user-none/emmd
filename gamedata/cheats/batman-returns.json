@@ -466,5 +466,20 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "4a3225c0"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "On controller 2: Right, Left, Down, Up, A, B, B, A, then on controller 1: Down, then hold Right and press Start",
+          "where": "Title menu with the start and options entries",
+          "effect": "Opens a list of starting levels instead of the options screen"
+        }
+      ]
+    }
   ]
 }

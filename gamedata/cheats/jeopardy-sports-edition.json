@@ -12,5 +12,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "13f924d2"
+      ],
+      "codes": [
+        {
+          "name": "Block Other Answers",
+          "input": "A+B+C",
+          "where": "After a wrong answer by the player on controller 1",
+          "effect": "Nobody else can ring in while the buttons are held",
+          "note": "Keep held while others may ring in. Any one of the three buttons is enough"
+        }
+      ]
+    }
   ]
 }

@@ -254,5 +254,83 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "64fb13aa"
+      ],
+      "lists": [
+        {
+          "name": "Play as Ellen",
+          "where": "Password screen",
+          "effect": "Makes Ellen the player character",
+          "note": "Opens the configuration screen; press Start twice to leave it, then start the game",
+          "rows": [
+            {"password": "GREED", "effect": "Play as Ellen"}
+          ]
+        },
+        {
+          "name": "Expert Mode",
+          "where": "Password screen",
+          "effect": "Sets the mission to hard and starts with fewer lives",
+          "note": "Opens the configuration screen; press Start twice to leave it, then start the game",
+          "rows": [
+            {"password": "RISKY", "effect": "Expert mode"}
+          ]
+        },
+        {
+          "name": "5 Lives",
+          "where": "Password screen",
+          "effect": "Starts with five lives",
+          "note": "Opens the configuration screen; press Start twice to leave it, then start the game",
+          "rows": [
+            {"password": "ANNOY", "effect": "5 lives"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "SSEPP", "effect": "Factory"},
+            {"password": "APEOO", "effect": "Highway"},
+            {"password": "FXEOA", "effect": "Las Vegas Night"},
+            {"password": "AIKEJ", "effect": "Dread's Building"},
+            {"password": "SLUEJ", "effect": "Pacific Ocean"},
+            {"password": "KISZO", "effect": "Easter Island"},
+            {"password": "LOSZU", "effect": "Underground Base"},
+            {"password": "BZSJZ", "effect": "Hijack"},
+            {"password": "HJSAJ", "effect": "Dread's Castle"}
+          ]
+        },
+        {
+          "name": "More Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "REIGN", "effect": "Round select on the title menu; Right changes the round"},
+            {"password": "CRASH", "effect": "Start with 999 bullets"},
+            {"password": "PAUSE", "effect": "Start no longer pauses the game"},
+            {"password": "CKEOX", "effect": "Round 2, The Factory, hard mission"},
+            {"password": "CPEOZ", "effect": "Round 3, Highway, hard mission"},
+            {"password": "CHEOK", "effect": "Round 4, Las Vegas Night, hard mission"},
+            {"password": "CIKEC", "effect": "Round 5, Dread's Building, hard mission"},
+            {"password": "CAKJZ", "effect": "Round 6, The Pacific Ocean, hard mission"},
+            {"password": "CCKJK", "effect": "Round 7, Easter Island, hard mission"},
+            {"password": "EUKJL", "effect": "Round 8, Underground Base, hard mission"},
+            {"password": "EZSJO", "effect": "Round 9, Hijack, hard mission"},
+            {"password": "ELSJP", "effect": "Round 10, Castle of Dread, hard mission"},
+            {"password": "AOEOO", "effect": "Round 3, Highway, normal mission"},
+            {"password": "AFEOU", "effect": "Round 4, Las Vegas Night, normal mission"},
+            {"password": "AIEOS", "effect": "Round 5, Dread's Building, normal mission"},
+            {"password": "AAEOZ", "effect": "Round 6, The Pacific Ocean, normal mission"},
+            {"password": "ACEOX", "effect": "Round 7, Easter Island, normal mission"},
+            {"password": "BSEOB", "effect": "Round 8, Underground Base, normal mission"},
+            {"password": "BXEOA", "effect": "Round 9, Hijack, normal mission"},
+            {"password": "BKEOE", "effect": "Round 10, Castle of Dread, normal mission"}
+          ]
+        }
+      ]
+    }
   ]
 }

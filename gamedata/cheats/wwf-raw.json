@@ -58,5 +58,118 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "fbb1e120"
+      ],
+      "codes": [
+        {
+          "name": "Two Punch Knockdown",
+          "input": "Hold Start, then press Up, Up, Up, Up, Up",
+          "where": "First screen after power on",
+          "effect": "Opponents go down after two punches; a crash sound and a red flash confirm it",
+          "note": "Enter it within about 3 seconds"
+        },
+        {
+          "name": "Second Wrestler Assistance",
+          "input": "On controller 2: A+B+C",
+          "where": "During a one-on-one match against the computer in one fall, brawl or tournament mode",
+          "effect": "Another wrestler comes in to help the opponent"
+        },
+        {
+          "name": "Control Partner",
+          "input": "A+B+C",
+          "where": "During a one player tag team, bedlam or survivor series match",
+          "effect": "Gives control of the partner"
+        },
+        {
+          "name": "Edit Bret Hart",
+          "input": "Down+Left+Start",
+          "where": "Wrestler selection screen, with the statistics shown",
+          "effect": "Opens the attribute editor for Bret Hart"
+        },
+        {
+          "name": "Edit Yokozuna",
+          "input": "Up+A+C",
+          "where": "Wrestler selection screen, with the statistics shown",
+          "effect": "Opens the attribute editor for Yokozuna"
+        },
+        {
+          "name": "Edit Luna Vachon",
+          "input": "Up+Right+C",
+          "where": "Wrestler selection screen, with the statistics shown",
+          "effect": "Opens the attribute editor for Luna Vachon"
+        },
+        {
+          "name": "Edit The Undertaker",
+          "input": "Right+Start+A",
+          "where": "Wrestler selection screen, with the statistics shown",
+          "effect": "Opens the attribute editor for The Undertaker"
+        },
+        {
+          "name": "Edit Razor Ramon",
+          "input": "Left+A+C",
+          "where": "Wrestler selection screen, with the statistics shown",
+          "effect": "Opens the attribute editor for Razor Ramon"
+        },
+        {
+          "name": "Edit Lex Luger",
+          "input": "Down+Right+Start",
+          "where": "Wrestler selection screen, with the statistics shown",
+          "effect": "Opens the attribute editor for Lex Luger"
+        },
+        {
+          "name": "Edit Doink",
+          "input": "Left+Start+A+C",
+          "where": "Wrestler selection screen, with the statistics shown",
+          "effect": "Opens the attribute editor for Doink"
+        },
+        {
+          "name": "Edit Shawn Michaels",
+          "input": "Down+Left+A+C",
+          "where": "Wrestler selection screen, with the statistics shown",
+          "effect": "Opens the attribute editor for Shawn Michaels"
+        },
+        {
+          "name": "Edit Diesel",
+          "input": "Down+Start+A+C",
+          "where": "Wrestler selection screen, with the statistics shown",
+          "effect": "Opens the attribute editor for Diesel"
+        },
+        {
+          "name": "Full Attributes",
+          "input": "Hold Start",
+          "where": "Attribute editor, opened with one of the Edit codes",
+          "effect": "Allows all attributes to be set to 10; a sound confirms it",
+          "note": "Hold for about 2 seconds"
+        },
+        {
+          "name": "Edit Bam Bam Bigelow",
+          "input": "Start+A+C",
+          "where": "Wrestler selection screen, with the statistics shown",
+          "effect": "Opens the attribute editor for Bam Bam Bigelow"
+        },
+        {
+          "name": "Edit 1-2-3 Kid",
+          "input": "Up+Left+C+Start",
+          "where": "Wrestler selection screen, with the statistics shown",
+          "effect": "Opens the attribute editor for 1-2-3 Kid"
+        },
+        {
+          "name": "Edit Owen Hart",
+          "input": "Up+Start+A+C",
+          "where": "Wrestler selection screen, with the statistics shown",
+          "effect": "Opens the attribute editor for Owen Hart"
+        },
+        {
+          "name": "End Match",
+          "input": "A+B+C",
+          "where": "While paused, on the controller that paused",
+          "effect": "Ends the match"
+        }
+      ]
+    }
   ]
 }

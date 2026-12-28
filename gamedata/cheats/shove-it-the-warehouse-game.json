@@ -60,5 +60,84 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "40f4aacc"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, under CONTINUE in the title menu",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "MARINA!!", "effect": "Level 2"},
+            {"password": "MALIBU", "effect": "Level 3"},
+            {"password": "SANPEDRO", "effect": "Level 4"},
+            {"password": "VENTURA?", "effect": "Level 5"},
+            {"password": "SANDIEGO", "effect": "Level 6"},
+            {"password": "PASADENA", "effect": "Level 7"},
+            {"password": "!BEVERLY", "effect": "Level 8"},
+            {"password": "MELROSE!", "effect": "Level 9"},
+            {"password": "RODEO!?!", "effect": "Level 10"},
+            {"password": "WESTWOOD", "effect": "Level 11"},
+            {"password": "WILSHIRE", "effect": "Level 12"},
+            {"password": "VENICE??", "effect": "Level 13"},
+            {"password": "FIGUEROA", "effect": "Level 14"},
+            {"password": "SUNSET", "effect": "Level 15"},
+            {"password": "ORANGE", "effect": "Level 16"},
+            {"password": "HARBOR", "effect": "Level 17"},
+            {"password": "CENTRAL", "effect": "Level 18"},
+            {"password": "WESTERN!", "effect": "Level 19"},
+            {"password": "?VALLEY?", "effect": "Level 20"},
+            {"password": "GLENDALE", "effect": "Level 21"},
+            {"password": "FOOTHILL", "effect": "Level 22"},
+            {"password": "VANNUYS!", "effect": "Level 23"},
+            {"password": "CRENSHAW", "effect": "Level 24"},
+            {"password": "IMPERIAL", "effect": "Level 25"},
+            {"password": "!AYASAM!", "effect": "Stage select: A next stage, C previous stage, Start plays it"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "c51f40cb"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, under CONTINUE in the title menu",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "MARINA!!", "effect": "Level 2"},
+            {"password": "MALIBU", "effect": "Level 3"},
+            {"password": "SANPEDRO", "effect": "Level 4"},
+            {"password": "VENTURA?", "effect": "Level 5"},
+            {"password": "SANDIEGO", "effect": "Level 6"},
+            {"password": "PASADENA", "effect": "Level 7"},
+            {"password": "!BEVERLY", "effect": "Level 8"},
+            {"password": "MELROSE!", "effect": "Level 9"},
+            {"password": "RODEO!?!", "effect": "Level 10"},
+            {"password": "WESTWOOD", "effect": "Level 11"},
+            {"password": "WILSHIRE", "effect": "Level 12"},
+            {"password": "VENICE??", "effect": "Level 13"},
+            {"password": "FIGUEROA", "effect": "Level 14"},
+            {"password": "SUNSET", "effect": "Level 15"},
+            {"password": "ORANGE", "effect": "Level 16"},
+            {"password": "!AYASAM!", "effect": "Stage select: A next stage, C previous stage, Start plays it"}
+          ]
+        },
+        {
+          "name": "View Ending",
+          "where": "Password screen, under CONTINUE in the title menu",
+          "effect": "Shows the ending",
+          "rows": [
+            {"password": "?OWARI?", "effect": "Ending"}
+          ]
+        }
+      ]
+    }
   ]
 }

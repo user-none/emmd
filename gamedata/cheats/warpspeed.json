@@ -22,5 +22,40 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "143697ed"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Resume Campaign in the main menu",
+          "effect": "Resumes the given campaign with a Stalker class fighter",
+          "rows": [
+            {"password": "QCNH34BG3", "effect": "Campaign IV, Armada"},
+            {"password": "4WH0V9LW4", "effect": "Campaign III, Space Rifts"},
+            {"password": "4Y?WB64BN", "effect": "Campaign I, First Strike"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Resume Campaign in the main menu",
+          "effect": "Resumes the given campaign with a Stalker class fighter and full weapons",
+          "rows": [
+            {"password": "BF?WB64B9", "effect": "Campaign I, Mosquitos"},
+            {"password": "BY?WB64BD", "effect": "Campaign I, Blackout"},
+            {"password": "CF?WB64BJ", "effect": "Campaign I, Lone Wolves"},
+            {"password": "CY?WB64BN", "effect": "Campaign I, First Strike"},
+            {"password": "BF?WL64BD", "effect": "Campaign II, Counter Strike"},
+            {"password": "GF?WL64BD", "effect": "Campaign II, Battle Ground"},
+            {"password": "BF?WV64BJ", "effect": "Campaign III, Cosmic Storm"},
+            {"password": "VF?WV64BJ", "effect": "Campaign III, Space Rifts"},
+            {"password": "BF?W364BN", "effect": "Campaign IV, Armada"}
+          ]
+        }
+      ]
+    }
   ]
 }

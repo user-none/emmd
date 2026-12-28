@@ -130,5 +130,83 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "2641653f"
+      ],
+      "lists": [
+        {
+          "name": "1991 Playoffs",
+          "where": "Password screen, from Continue Playoffs in Game Set-Up",
+          "effect": "Starts the first round of the 1991 playoffs as the Chicago Blackhawks",
+          "rows": [
+            {"password": "BBBBBBBBBBBBBBBB", "effect": "Chicago Blackhawks, 1991 playoffs"}
+          ]
+        },
+        {
+          "name": "Stanley Cup Final Passwords",
+          "where": "Password screen, from Continue Playoffs in Game Set-Up",
+          "effect": "Goes to the final round with the given matchup in a one player game",
+          "rows": [
+            {"password": "H5MNCCBX4L4H73Z7", "effect": "Boston Bruins vs. Vancouver Canucks"},
+            {"password": "G757ZSVP2WF8VW02", "effect": "Los Angeles Kings vs. Buffalo Sabres"},
+            {"password": "GBVD2YRDJ1PGXCGZ", "effect": "Boston Bruins vs. Calgary Flames"},
+            {"password": "B7M6RKZFGW26RYDY", "effect": "Buffalo Sabres vs. Detroit Red Wings"},
+            {"password": "BN6YXDK951C0YVX8", "effect": "Buffalo Sabres vs. Los Angeles Kings"},
+            {"password": "HL5S042YKCV0PFVH", "effect": "Calgary Flames vs. Pittsburgh Penguins"},
+            {"password": "H5L19CYS9FPZPT22", "effect": "Calgary Flames vs. New York Rangers"},
+            {"password": "HZ2NY6ZWD25X7CPY", "effect": "Chicago Blackhawks vs. Pittsburgh Penguins"},
+            {"password": "FFB1LC1K10YVW0V2", "effect": "Detroit Red Wings vs. Montreal Canadiens"},
+            {"password": "B13XFTJ77WJBKRX9", "effect": "Detroit Red Wings vs. New York Rangers"},
+            {"password": "D2FV7SNMPJJRX35K", "effect": "Edmonton Oilers vs. Pittsburgh Penguins"},
+            {"password": "FZV795XCZ344SNSM", "effect": "Hartford Whalers vs. Calgary Flames"},
+            {"password": "BWP0GT1P98NYVXHR", "effect": "Hartford Whalers vs. Detroit Red Wings"},
+            {"password": "HL43CZJNMRXN9Y8D", "effect": "Los Angeles Kings vs. Boston Bruins"},
+            {"password": "HZ2B48N9HY55MK8W", "effect": "Minnesota North Stars vs. Pittsburgh Penguins"},
+            {"password": "HL61CRJ3NX49PT3K", "effect": "Montreal Canadiens vs. Calgary Flames"},
+            {"password": "G2SR64PVLTS2NPZR", "effect": "Montreal Canadiens vs. Los Angeles Kings"},
+            {"password": "CLNCPPYH63GZVH07", "effect": "New Jersey Devils vs. Chicago Blackhawks"},
+            {"password": "CZMW98Y9CW3L29N8", "effect": "New York Islanders vs. Los Angeles Kings"},
+            {"password": "G79HYM85VTNCKCSW", "effect": "New York Rangers vs. Los Angeles Kings"},
+            {"password": "B17F5MF0ZG238V8F", "effect": "New York Rangers vs. unknown opponent"},
+            {"password": "HTPTRGHGWB79VHZP", "effect": "Philadelphia Flyers vs. unknown opponent (1)"},
+            {"password": "B7P5P9Z91DVMK3VN", "effect": "Philadelphia Flyers vs. unknown opponent (2)"},
+            {"password": "BN7Y34ZSP46D1T4R", "effect": "Pittsburgh Penguins vs. unknown opponent"},
+            {"password": "FLWTN36GNHNT4SZN", "effect": "Unknown matchup"},
+            {"password": "B1261BH09HHGMZF3", "effect": "Toronto Maple Leafs vs. Boston Bruins"},
+            {"password": "DHYLKFDGB0B402SP", "effect": "Toronto Maple Leafs vs. unknown opponent"},
+            {"password": "B14HVDC47BGV4D26", "effect": "Vancouver Canucks vs. Hartford Whalers"},
+            {"password": "B14J9L0YLTCP9LDS", "effect": "Vancouver Canucks vs. Washington Capitals"},
+            {"password": "BHTGY63FNZJF8WBP", "effect": "Washington Capitals vs. Detroit Red Wings"},
+            {"password": "HFNB55PZ9WLTMZSN", "effect": "Winnipeg Jets vs. unknown opponent (1)"},
+            {"password": "CLKT82F6BXBLZLLX", "effect": "Winnipeg Jets vs. unknown opponent (2)"}
+          ]
+        },
+        {
+          "name": "Best of Seven Final, Two Teammates",
+          "where": "Password screen, from Continue Playoffs in Game Set-Up",
+          "effect": "Goes to a best of seven final with a 3-0 lead and two players on the same team",
+          "rows": [
+            {"password": "D444M8HZV86KZZMT", "effect": "Kings vs. Bruins"},
+            {"password": "BLDWLRNF1XCV0PYH", "effect": "North Stars vs. Bruins"},
+            {"password": "G5GG16PHX7CFNBLW", "effect": "Canucks vs. Penguins"}
+          ]
+        },
+        {
+          "name": "Best of Seven Final, One Player",
+          "where": "Password screen, from Continue Playoffs in Game Set-Up",
+          "effect": "Goes to a best of seven final with a 3-0 lead in a one player game",
+          "rows": [
+            {"password": "H2V6F3Y5Z4ZVHW98", "effect": "Kings vs. Penguins"},
+            {"password": "BLHP7M21P76Y29JT", "effect": "Penguins vs. Blues"},
+            {"password": "BZDL33G58PG9PTTB", "effect": "Flames vs. Bruins"},
+            {"password": "BZD8RK355WFWHH8C", "effect": "Bruins vs. Flames"},
+            {"password": "C2BFCWH4SZYC9LD9", "effect": "Canadiens vs. Blues"}
+          ]
+        }
+      ]
+    }
   ]
 }

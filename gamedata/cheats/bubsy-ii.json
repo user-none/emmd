@@ -74,5 +74,62 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "f8beff56"
+      ],
+      "codes": [
+        {
+          "name": "Invincibility",
+          "input": "C, A, B, C, Up, Down",
+          "where": "Title screen, before pressing Start",
+          "effect": "Bubsy cannot be hurt"
+        },
+        {
+          "name": "Fifty Lives",
+          "input": "B, Up, B, B, A",
+          "where": "Title screen, before pressing Start",
+          "effect": "Starts with 50 lives"
+        },
+        {
+          "name": "Super Jumps",
+          "input": "B, A, B, C",
+          "where": "Title screen, before pressing Start",
+          "effect": "Bubsy jumps higher"
+        },
+        {
+          "name": "99 Portable Holes",
+          "input": "Right, Up, B, B",
+          "where": "Title screen, before pressing Start",
+          "effect": "Starts with 99 portable holes"
+        },
+        {
+          "name": "99 Nerf Shots",
+          "input": "B, A, Left, Left",
+          "where": "Title screen, before pressing Start",
+          "effect": "Starts with 99 Nerf shots"
+        },
+        {
+          "name": "99 Diving Suits",
+          "input": "B, Left, Up, B",
+          "where": "Title screen, before pressing Start",
+          "effect": "Starts with 99 diving suits"
+        },
+        {
+          "name": "99 Smart Bombs",
+          "input": "C, C, C, Up, Down, C",
+          "where": "Title screen, before pressing Start",
+          "effect": "Starts with 99 smart bombs"
+        },
+        {
+          "name": "All Levels Complete",
+          "input": "Up, A, A, A, Down",
+          "where": "Title screen, before pressing Start",
+          "effect": "Marks every level as completed"
+        }
+      ]
+    }
   ]
 }

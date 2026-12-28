@@ -131,5 +131,36 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "5fe351b8",
+        "6e5aee10",
+        "81f939de"
+      ],
+      "codes": [
+        {
+          "name": "Color Test",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Wolfteam logo, the second logo after power on, once it has stopped moving",
+          "effect": "Shows a screen with color bars"
+        },
+        {
+          "name": "Table Skip",
+          "input": "Down, Up, Down, Down, Down, Down",
+          "where": "Right after pausing, before any other press",
+          "effect": "Pressing A during play then moves to the next of the three tables",
+          "note": "Press Start to resume after the code"
+        },
+        {
+          "name": "Change Shape",
+          "input": "Up, Down, Up, Up, Up, Up",
+          "where": "Right after pausing, before any other press",
+          "effect": "Pressing B during play then switches between ball and dinosaur, with no time limit as the dinosaur",
+          "note": "Press Start to resume after the code"
+        }
+      ]
+    }
   ]
 }

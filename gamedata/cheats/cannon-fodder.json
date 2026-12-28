@@ -85,5 +85,94 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "39191ba3",
+        "3f440d3f"
+      ],
+      "lists": [
+        {
+          "name": "Mission Passwords (NTSC)",
+          "where": "Password screen, from LOAD on the hill screen",
+          "effect": "Starts at the given mission",
+          "note": "For the NTSC version",
+          "rows": [
+            {"password": "PXJND", "effect": "Mission 1"},
+            {"password": "UZHNC", "effect": "Mission 2"},
+            {"password": "JHHJI", "effect": "Mission 3"},
+            {"password": "OFLJA", "effect": "Mission 4"},
+            {"password": "DNKFG", "effect": "Mission 5"},
+            {"password": "EZMBE", "effect": "Mission 6"},
+            {"password": "JBLBD", "effect": "Mission 7"},
+            {"password": "OBSRH", "effect": "Mission 8"},
+            {"password": "TTEFD", "effect": "Mission 9"},
+            {"password": "UTEFD", "effect": "Mission 10"},
+            {"password": "FRLYA", "effect": "Mission 11"},
+            {"password": "EOBJF", "effect": "Mission 12"},
+            {"password": "RYJBE", "effect": "Mission 13"},
+            {"password": "GMEGF", "effect": "Mission 14"},
+            {"password": "FFQRI", "effect": "Mission 15"},
+            {"password": "ICXPA", "effect": "Mission 16"},
+            {"password": "PXJVI", "effect": "Mission 17"},
+            {"password": "IRORH", "effect": "Mission 18"},
+            {"password": "TEOUA", "effect": "Mission 19"},
+            {"password": "CLBGE", "effect": "Mission 20"},
+            {"password": "JMNQG", "effect": "Mission 21"},
+            {"password": "OOLQF", "effect": "Mission 22"},
+            {"password": "NPXFC", "effect": "Mission 23"}
+          ]
+        },
+        {
+          "name": "Mission Passwords (PAL)",
+          "where": "Password screen, from LOAD on the hill screen",
+          "effect": "Starts at the given mission",
+          "note": "For the PAL version",
+          "rows": [
+            {"password": "YJKCF", "effect": "Mission 10"},
+            {"password": "LWHFG", "effect": "Mission 11"},
+            {"password": "IGMBF", "effect": "Mission 12"},
+            {"password": "FAGGG", "effect": "Mission 13"},
+            {"password": "SYNXC", "effect": "Mission 14"},
+            {"password": "TIDGF", "effect": "Mission 15"},
+            {"password": "UYNXC", "effect": "Mission 16"},
+            {"password": "ZOJBE", "effect": "Mission 17"},
+            {"password": "MHWJF", "effect": "Mission 18"},
+            {"password": "NXGBD", "effect": "Mission 19"},
+            {"password": "AEJVI", "effect": "Mission 20"},
+            {"password": "PXGBD", "effect": "Mission 21"},
+            {"password": "GWZED", "effect": "Mission 22"},
+            {"password": "HGPNF", "effect": "Mission 23"}
+          ]
+        },
+        {
+          "name": "Mission Passwords with Most Recruits",
+          "where": "Password screen, from LOAD on the hill screen",
+          "effect": "Starts at the given mission with the most recruits possible",
+          "rows": [
+            {"password": "MGFJH", "effect": "Allows winning any phase: press A twice quickly on the white icon at the bottom left of the side bar. INVALID CODE is shown, but it works"},
+            {"password": "IPIFF", "effect": "Mission 6"},
+            {"password": "NBWNG", "effect": "Mission 7"},
+            {"password": "CFBKF", "effect": "Mission 8"},
+            {"password": "HXJBC", "effect": "Mission 9"},
+            {"password": "MZHBB", "effect": "Mission 10"},
+            {"password": "BNCGC", "effect": "Mission 11"},
+            {"password": "QUBCI", "effect": "Mission 12"},
+            {"password": "LRYFA", "effect": "Mission 13"},
+            {"password": "AJNKI", "effect": "Mission 14"},
+            {"password": "PCDYE", "effect": "Mission 15"},
+            {"password": "UOQGG", "effect": "Mission 16"},
+            {"password": "ZGZXC", "effect": "Mission 17"},
+            {"password": "OKEUB", "effect": "Mission 18"},
+            {"password": "TMCUA", "effect": "Mission 19"},
+            {"password": "IERYI", "effect": "Mission 20"},
+            {"password": "DBOCB", "effect": "Mission 21"},
+            {"password": "CUJDJ", "effect": "Mission 22"},
+            {"password": "HWHDI", "effect": "Mission 23"}
+          ]
+        }
+      ]
+    }
   ]
 }

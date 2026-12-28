@@ -279,5 +279,58 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "710bc628"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Mode",
+          "input": "Left+C, Up, Up, Left, Down, Down, Right, C",
+          "where": "While paused",
+          "effect": "Enables the Level Skip and Previous Level codes; a laser sound confirms it",
+          "note": "Resume play before entering another code"
+        },
+        {
+          "name": "Level Skip",
+          "input": "Right+C",
+          "where": "While paused, after the Cheat Mode code",
+          "effect": "Skips to the next level"
+        },
+        {
+          "name": "Previous Level",
+          "input": "Left+C",
+          "where": "While paused, after the Cheat Mode code",
+          "effect": "Goes back one level"
+        },
+        {
+          "name": "99 Lives",
+          "input": "Down+C, Up, Left, Up, Right, Right, C",
+          "where": "While paused",
+          "effect": "Gives both players 99 lives"
+        },
+        {
+          "name": "Invincibility",
+          "input": "Up+B, Up, Right, Down, Up, Right, Down, Down, Up, B",
+          "where": "While paused",
+          "effect": "Enables invincibility, turned on with Up+B in a pause; a crash sound confirms the code",
+          "note": "Resume, pause again and press Up+B to turn it on. It wears off and can be turned on again"
+        },
+        {
+          "name": "Full Energy",
+          "input": "Up+C, Down, Right, Left, Down, Right, Left, C",
+          "where": "While paused",
+          "effect": "Enables Up+C in a pause, which fills the energy of the players"
+        },
+        {
+          "name": "Area Skip",
+          "input": "Left+B, Down, Left, Up, Up, Right, Right, B",
+          "where": "While paused",
+          "effect": "Enables Right+B and Left+B in a pause, which go to the next or the previous of six fixed places"
+        }
+      ]
+    }
   ]
 }

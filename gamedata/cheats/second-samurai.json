@@ -73,5 +73,50 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "12d646b8",
+        "78e92143"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "note": "The title screen returns; choose 1 SAMURAI and start the game",
+          "rows": [
+            {"password": "1FC1GFBN", "effect": "Level 2"},
+            {"password": "BSI2VSDQ", "effect": "Level 3"},
+            {"password": "2SETGKNO", "effect": "Level 4"},
+            {"password": "ESEMGIBO", "effect": "Level 5"},
+            {"password": "DLMACA1F", "effect": "Level 6"},
+            {"password": "TVJW2ZSE", "effect": "Level 9 (1)"},
+            {"password": "GFD1GFBN", "effect": "Level 9 (2)"},
+            {"password": "6LSWDRTJ", "effect": "Level 10"},
+            {"password": "OOK5VVYQ", "effect": "Level 11"},
+            {"password": "P25KOVWD", "effect": "Level 13 (1)"},
+            {"password": "X1CRTJKO", "effect": "Level 13 (2)"},
+            {"password": "N16W35T4", "effect": "Level 14"},
+            {"password": "LMNPJJ4V", "effect": "Level 15"},
+            {"password": "MA4DNMIC", "effect": "Level 16"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "note": "The title screen returns; choose 1 SAMURAI and start the game",
+          "rows": [
+            {"password": "FAD1GFBN", "effect": "Level 7, forest"},
+            {"password": "CA31GFBN", "effect": "Level 8, forest waterfall"},
+            {"password": "HLD1GFBN", "effect": "Level 12, above a city"},
+            {"password": "3F31GFBN", "effect": "Level 17, throne room, the last level"},
+            {"password": "MGA1GFBN", "effect": "Unused level, bridge in a garden"}
+          ]
+        }
+      ]
+    }
   ]
 }

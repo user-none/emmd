@@ -548,5 +548,64 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "dea53d19"
+      ],
+      "lists": [
+        {
+          "name": "Super Password",
+          "where": "Password screen",
+          "effect": "Starts at level 3 with the Banzai 750 and over $7,000,000",
+          "rows": [
+            {"password": "34441 01MS0 NV8UC 3QJ8R", "effect": "Level 3 with the Banzai 750 and $7,836,060"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level with the Diablo 1000 and over $60,000",
+          "note": "The passwords use both the letter O and zero",
+          "rows": [
+            {"password": "00000 07DJ1 12G9A 1786E", "effect": "Level 1"},
+            {"password": "00000 07O71 13IJJ 2N7SR", "effect": "Level 2"},
+            {"password": "00000 07QF0 03JS3 37GL5", "effect": "Level 3"},
+            {"password": "00000 083O0 12N1K 473FC", "effect": "Level 4"},
+            {"password": "00000 083S1 12K38 5782A", "effect": "Level 5"}
+          ]
+        },
+        {
+          "name": "Bike Passwords",
+          "where": "Password screen",
+          "effect": "Starts with the given bike at the given level",
+          "note": "The passwords use both the letter O and zero",
+          "rows": [
+            {"password": "10000 02FM0 101B1 177E9", "effect": "Diablo 1000, level 1"},
+            {"password": "11145 02T91 110TN 2F9MV", "effect": "Diablo 1000, level 2"},
+            {"password": "31007 031S1 00115 37176", "effect": "Diablo 1000, level 3"},
+            {"password": "00000 03231 0100J 479KT", "effect": "Diablo 1000, level 4"},
+            {"password": "31007 02TO1 007B4 30OME", "effect": "Shuriken 400, level 3"},
+            {"password": "10101 02DV1 01GS7 11FKR", "effect": "Panda 600, level 1 (1)"},
+            {"password": "11342 00980 101C1 11HFU", "effect": "Panda 600, level 1 (2)"},
+            {"password": "11312 00BJ0 100LM 11UCI", "effect": "Panda 600, level 1 (3)"},
+            {"password": "31007 02TO0 007TH 31NL2", "effect": "Panda 600, level 3"},
+            {"password": "10000 00NE1 011D9 126OU", "effect": "Banzai 750, level 1"},
+            {"password": "31007 02TO1 009FT 32OLD", "effect": "Banzai 750, level 3"},
+            {"password": "10000 00PP1 0109M 13J0J", "effect": "Kamikaze 750, level 1"},
+            {"password": "31007 02TO0 10BLL 33NM1", "effect": "Kamikaze 750, level 3"},
+            {"password": "10000 01A61 010N9 14I1J", "effect": "Shuriken 1000, level 1"},
+            {"password": "31007 02TO1 11CE5 34O1P", "effect": "Shuriken 1000, level 3"},
+            {"password": "10000 01ES0 110G4 15BMT", "effect": "Ferruci 850, level 1"},
+            {"password": "32673 01R01 011DO 35T7Q", "effect": "Ferruci 850, level 3 (1)"},
+            {"password": "31007 031S1 00824 351EF", "effect": "Ferruci 850, level 3 (2)"},
+            {"password": "10000 026A0 1132H 16IOA", "effect": "Panda 750, level 1"},
+            {"password": "32674 02EA1 100ET 36RCN", "effect": "Panda 750, level 3 (1)"},
+            {"password": "31007 031S0 002ET 360DD", "effect": "Panda 750, level 3 (2)"}
+          ]
+        }
+      ]
+    }
   ]
 }

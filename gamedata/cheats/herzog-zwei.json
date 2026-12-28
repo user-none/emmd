@@ -301,5 +301,124 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "4cf676b3",
+        "a605b65b"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, from CONT on the configuration screen",
+          "effect": "Goes on at the given battle with the earlier battles already won",
+          "rows": [
+            {"password": "GOGHCACACNI", "effect": "Abgrund, Type B"},
+            {"password": "FLHGGFGJEME", "effect": "Abgrund, Type C"},
+            {"password": "CBGJGACAGNP", "effect": "Abgrund, Type D"},
+            {"password": "EGEAEPCBIND", "effect": "Vulkan, Type A"},
+            {"password": "GAGJGAGPKMF", "effect": "Vulkan, Type B"},
+            {"password": "HAGCGKHEMMJ", "effect": "Vulkan, Type C"},
+            {"password": "GHGCHKGOOLH", "effect": "Vulkan, Type D"},
+            {"password": "ELGGHBHJAMM", "effect": "Loch, Type A"},
+            {"password": "GIGECDCDCNL", "effect": "Loch, Type B"},
+            {"password": "FNHAGGGKEMG", "effect": "Loch, Type C"},
+            {"password": "CHGPGGCDGMK", "effect": "Loch, Type D"},
+            {"password": "EAEGEJCHIND", "effect": "Strand, Type A"},
+            {"password": "GMGPGGGJKLD", "effect": "Strand, Type B"},
+            {"password": "HMGOGMHCMLB", "effect": "Strand, Type C"},
+            {"password": "JLJOIGNAOKL", "effect": "Waldung, Type D"},
+            {"password": "JLJOIGBAOLH", "effect": "Oase, Type D"}
+          ]
+        },
+        {
+          "name": "Win Count Passwords",
+          "where": "Password screen, from CONT on the configuration screen",
+          "effect": "Starts with the given number of battles won",
+          "rows": [
+            {"password": "GGGKHAGOKLO", "effect": "5 wins"},
+            {"password": "BPHOHACAGML", "effect": "11 wins"},
+            {"password": "NPLOFOCAGKP", "effect": "19 wins"},
+            {"password": "IMLPFEGEMLC", "effect": "22 wins"},
+            {"password": "JAJJBPDNCMC", "effect": "25 wins"},
+            {"password": "LILOPBDPIKJ", "effect": "28 wins"},
+            {"password": "JLJOMGJAOKL", "effect": "31 wins"}
+          ]
+        },
+        {
+          "name": "Final Level Passwords",
+          "where": "Password screen, from CONT on the configuration screen",
+          "effect": "Starts with 31 battles won and only the given one left",
+          "rows": [
+            {"password": "JLJOIGLAOKN", "effect": "Final battle, Eisfrei, Type D"},
+            {"password": "LHJKINAFAMA", "effect": "Final battle, Oase, Type D"}
+          ]
+        },
+        {
+          "name": "Final Battle for the Blue Army",
+          "where": "Password screen, from CONT on the configuration screen",
+          "effect": "Starts on the blue side (player 2) with 31 battles won",
+          "note": "The last battle still has to be won",
+          "rows": [
+            {"password": "IEJOJEIKNLA", "effect": "Final battle, Strand, Type A, Blue side (player 2)"}
+          ]
+        },
+        {
+          "name": "More Battle Passwords",
+          "where": "Password screen, from CONT on the configuration screen",
+          "effect": "Goes on at the given battle and side",
+          "rows": [
+            {"password": "GLGOHGGIOLB", "effect": "Strand D, Red side (player 1)"},
+            {"password": "EHGKHNHFAME", "effect": "Stadt A, Red side (player 1)"},
+            {"password": "HAGICPCPCMG", "effect": "Stadt B, Red side (player 1)"},
+            {"password": "EFGIGKGGEMI", "effect": "Stadt C, Red side (player 1)"},
+            {"password": "DPHHHOCPGLD", "effect": "Stadt D, Red side (player 1)"},
+            {"password": "FIFOFBDPILP", "effect": "Eisfrei A, Red side (player 1)"},
+            {"password": "FMHHHOHBKLJ", "effect": "Eisfrei B, Red side (player 1)"},
+            {"password": "EMFOHEGKMLF", "effect": "Eisfrei C, Red side (player 1)"},
+            {"password": "FLFOEGHAOLN", "effect": "Eisfrei D, Red side (player 1)"},
+            {"password": "HHFKENEFAMI", "effect": "Waldung A, Red side (player 1)"},
+            {"password": "BAFIBPBPCMP", "effect": "Waldung B, Red side (player 1)"},
+            {"password": "CFAIFKFGENC", "effect": "Waldung C, Red side (player 1)"},
+            {"password": "FPBHBOBPGLO", "effect": "Waldung D, Red side (player 1)"},
+            {"password": "DIDODBFPIMD", "effect": "Oase A, Red side (player 1)"},
+            {"password": "JMBHBOBBKMH", "effect": "Oase B, Red side (player 1)"},
+            {"password": "IMJOBEAKMLJ", "effect": "Oase C, Red side (player 1)"},
+            {"password": "GOGHCACADNH", "effect": "Abgrund B, Blue side (player 2)"},
+            {"password": "FLHGGFGJFMD", "effect": "Abgrund C, Blue side (player 2)"},
+            {"password": "CBGJGACAHNO", "effect": "Abgrund D, Blue side (player 2)"},
+            {"password": "EGEAEPCBJNC", "effect": "Vulkan A, Blue side (player 2)"},
+            {"password": "GAGJGAGPLME", "effect": "Vulkan B, Blue side (player 2)"},
+            {"password": "HAGCGKHENMI", "effect": "Vulkan C, Blue side (player 2)"},
+            {"password": "GHGCHKGOPLG", "effect": "Vulkan D, Blue side (player 2)"},
+            {"password": "ELGGHBHJBML", "effect": "Loch A, Blue side (player 2)"},
+            {"password": "GIGECDCDDNK", "effect": "Loch B, Blue side (player 2)"},
+            {"password": "FNHAGGGKFMF", "effect": "Loch C, Blue side (player 2)"},
+            {"password": "CHGPGGCDHMJ", "effect": "Loch D, Blue side (player 2)"},
+            {"password": "EAEGEJCHJNC", "effect": "Strand A, Blue side (player 2)"},
+            {"password": "GMGPGGGJLLC", "effect": "Strand B, Blue side (player 2)"},
+            {"password": "HMGOGMHCNLA", "effect": "Strand C, Blue side (player 2)"},
+            {"password": "GLGOHGGIPLA", "effect": "Strand D, Blue side (player 2)"},
+            {"password": "EHGKHNHFBMD", "effect": "Stadt A, Blue side (player 2)"},
+            {"password": "HAGICPCPDMF", "effect": "Stadt B, Blue side (player 2)"},
+            {"password": "EFGIGKGGFMH", "effect": "Stadt C, Blue side (player 2)"},
+            {"password": "DPHHHOCPHLC", "effect": "Stadt D, Blue side (player 2)"},
+            {"password": "FIFOFBDPJLO", "effect": "Eisfrei A, Blue side (player 2)"},
+            {"password": "FMHHHOHBLLI", "effect": "Eisfrei B, Blue side (player 2)"},
+            {"password": "EMFOHEGKNLE", "effect": "Eisfrei C, Blue side (player 2)"},
+            {"password": "FLFOEGHAPLM", "effect": "Eisfrei D, Blue side (player 2)"},
+            {"password": "HHFKENEFBMH", "effect": "Waldung A, Blue side (player 2)"},
+            {"password": "BAFIBPBPDMO", "effect": "Waldung B, Blue side (player 2)"},
+            {"password": "CFAIFKFGFNB", "effect": "Waldung C, Blue side (player 2)"},
+            {"password": "FPBHBOBPHLN", "effect": "Waldung D, Blue side (player 2)"},
+            {"password": "DIDODBFPJMC", "effect": "Oase A, Blue side (player 2)"},
+            {"password": "JMBHBOBBLMG", "effect": "Oase B, Blue side (player 2)"},
+            {"password": "IMJOBEAKNLI", "effect": "Oase C, Blue side (player 2)"},
+            {"password": "JLJOIGBAPLG", "effect": "Oase D, Blue side (player 2)"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,26 @@
+{
+  "passwords": [
+    {
+      "crc32": [
+        "85102799",
+        "f706de79"
+      ],
+      "lists": [
+        {
+          "name": "Championship Match",
+          "where": "Password screen, under World League, Continue",
+          "effect": "Goes to the championship match against Russia",
+          "rows": [
+            {"password": "HLXLA", "effect": "China"},
+            {"password": "RLVLK", "effect": "Japan"},
+            {"password": "RMXRU", "effect": "Italy"},
+            {"password": "RUFOR", "effect": "France"},
+            {"password": "RSAAV", "effect": "Holland"},
+            {"password": "RQVA2", "effect": "Brazil"},
+            {"password": "RP.VE", "effect": "Russia"}
+          ]
+        }
+      ]
+    }
+  ]
+}

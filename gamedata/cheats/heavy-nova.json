@@ -94,5 +94,20 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "f6b6a9d8"
+      ],
+      "codes": [
+        {
+          "name": "View Ending",
+          "input": "Set rank to ULTIMATE, stage to 2 RD 5 BOSS and music to 15, then hold A+B+C and press Start",
+          "where": "Configuration screen",
+          "effect": "Shows the ending, then restarts the game"
+        }
+      ]
+    }
   ]
 }

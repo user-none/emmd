@@ -316,5 +316,80 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "2a97e6af",
+        "dce29c9d"
+      ],
+      "codes": [
+        {
+          "name": "Referee Attack",
+          "input": "A, C, C",
+          "where": "On offense, before the snap",
+          "effect": "The team attacks the referee",
+          "note": "Can only be done once"
+        },
+        {
+          "name": "Cheerleader Attack",
+          "input": "C",
+          "where": "During the halftime show",
+          "effect": "Each press throws an exploding football at the target",
+          "note": "Move the target with the D-pad first. Hitting all 14 performers shows New Band Tryouts Monday"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "2a97e6af",
+        "dce29c9d"
+      ],
+      "lists": [
+        {
+          "name": "Mutant Bowl Passwords",
+          "where": "Setup screen, GAME MODE set to CONTINUE PLAYOFFS",
+          "effect": "Goes straight to the Mutant Bowl as the given team",
+          "rows": [
+            {"password": "FMK3XYSL1Q", "effect": "Darkstar Dragons"},
+            {"password": "1CK111111H", "effect": "Deathskin Razors"},
+            {"password": "2CK111111D", "effect": "Icebay Bashers"},
+            {"password": "HGK111111J", "effect": "Killer Konvicts"},
+            {"password": "3CK111111F", "effect": "Midway Monsters"},
+            {"password": "JHK111111G", "effect": "Misfit Demons"},
+            {"password": "GMK111111D", "effect": "Psycho Slashers"},
+            {"password": "5CK111111M", "effect": "Rad Rockers"},
+            {"password": "BCK111111J", "effect": "Road Warriors"},
+            {"password": "KLK111111L", "effect": "Screaming Evils"},
+            {"password": "CBK111111J", "effect": "Sixty Whiners"},
+            {"password": "LJK111111M", "effect": "Slaycity Slayers"},
+            {"password": "MLK111111J", "effect": "Terminator Trolz"},
+            {"password": "NMK111111Q", "effect": "Turbo Techies"},
+            {"password": "4CK111111L", "effect": "Vile Vulgars"},
+            {"password": "DCK1111112", "effect": "War Slammers"}
+          ]
+        },
+        {
+          "name": "Playoff Passwords",
+          "where": "Setup screen, GAME MODE set to CONTINUE PLAYOFFS",
+          "effect": "Plays as the Darkstar Dragons in the given playoff game",
+          "rows": [
+            {"password": "H1B11111J1", "effect": "Division playoffs"},
+            {"password": "H1G1111111", "effect": "League playoffs"}
+          ]
+        },
+        {
+          "name": "More Playoff Passwords",
+          "where": "Setup screen, GAME MODE set to CONTINUE PLAYOFFS",
+          "effect": "Starts at the given playoff game",
+          "rows": [
+            {"password": "BDK1111113", "effect": "Mutant Bowl, Road Warriors against Killer Konvicts"},
+            {"password": "H1B111111J", "effect": "Divisional Playoffs Round 2, Darkstar Dragons against Slaycity Slayers"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -150,5 +150,54 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "77772691"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "ININJA", "effect": "Level 2"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "note": "Other passwords for the same levels",
+          "rows": [
+            {"password": "MUDPIE", "effect": "Level 3"},
+            {"password": "HTFOOT", "effect": "Level 4"},
+            {"password": "ZEFROG", "effect": "Level 5"},
+            {"password": "ARRGGH", "effect": "Level 6"},
+            {"password": "DKMPOZ", "effect": "Level 7"},
+            {"password": "NOCHNC", "effect": "Level 8"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "fa5a79f7"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "ININJA", "effect": "Level 2"},
+            {"password": "ILVMUD", "effect": "Level 3"},
+            {"password": "ITSHOT", "effect": "Level 4"},
+            {"password": "GETHIM", "effect": "Level 5"},
+            {"password": "YOHOHO", "effect": "Level 6"},
+            {"password": "UNDEAD", "effect": "Level 7"},
+            {"password": "GDLUCK", "effect": "Level 8"}
+          ]
+        }
+      ]
+    }
   ]
 }

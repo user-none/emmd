@@ -21,5 +21,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "7e9a8d32",
+        "98d502cd"
+      ],
+      "codes": [
+        {
+          "name": "Play as Dali Llama",
+          "input": "C, A, B, A, Left, A",
+          "where": "Title screen, before pressing Start",
+          "effect": "Makes Dali Llama selectable",
+          "note": "A sound confirms the code"
+        }
+      ]
+    }
   ]
 }

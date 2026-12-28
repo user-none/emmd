@@ -183,5 +183,28 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "829fe313",
+        "8e89a9f3"
+      ],
+      "codes": [
+        {
+          "name": "Level Skip",
+          "input": "A, B, Right, A, C, A, Down, A, B, Right, A",
+          "where": "Opening screen, when Press Start appears",
+          "effect": "Enables skipping to the next level; a laugh confirms it",
+          "note": "Enter it quickly. During play, press Start to pause and then A to skip a level"
+        },
+        {
+          "name": "Invincibility",
+          "input": "Put all the toys away, collect seven stars, jump into the toy box and hold Down for about seven seconds",
+          "where": "Stage 2, Red Alert",
+          "effect": "Fills up the energy; hits take no energy and no lives are lost"
+        }
+      ]
+    }
   ]
 }

@@ -39,5 +39,40 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "a771e1a4",
+        "d4b122f9"
+      ],
+      "lists": [
+        {
+          "name": "Cheat Mode",
+          "where": "Password screen",
+          "effect": "Adds stage and level selection to the options screen",
+          "rows": [
+            {"password": "DAVIDL", "effect": "Cheat mode"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given place",
+          "rows": [
+            {"password": "NUHNEJ", "effect": "Dark metal room with a door"},
+            {"password": "YUQJOQ", "effect": "On the station, after \"Welcome home, Major\""},
+            {"password": "YUQDIS", "effect": "Cave with a locked door that needs an access card"},
+            {"password": "NUHMEY", "effect": "Cave, after \"Sisko to Dax. Energize!\""},
+            {"password": "CHIRGH", "effect": "Green door that is sealed"},
+            {"password": "DUJQEL", "effect": "On the station, after something was left on the runabout"},
+            {"password": "QAWHAQ", "effect": "On the station, at red alert"},
+            {"password": "LINDAB", "effect": "Control room, beaming through the shields"},
+            {"password": "REJHOM", "effect": "Control room, after \"Good work, gentlemen!\""},
+            {"password": "DUJJON", "effect": "Room of the station with a figure at a counter"}
+          ]
+        }
+      ]
+    }
   ]
 }

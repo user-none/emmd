@@ -89,5 +89,33 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "16113a72"
+      ],
+      "codes": [
+        {
+          "name": "Expert Mode",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Mode menu with ORIGINAL MODE selected",
+          "effect": "Enemies are faster and smarter"
+        },
+        {
+          "name": "Invincibility and No Time Limit",
+          "input": "Hold A, then press Start",
+          "where": "Mode menu, when confirming the game mode",
+          "effect": "The player cannot be hit and the countdown stops"
+        },
+        {
+          "name": "Extra Mode Menu Screens",
+          "input": "Hold A+B+C+Down+Left on controller 2",
+          "where": "First logo screen",
+          "effect": "The mode menu continues to other screens",
+          "note": "Keep the buttons held until the logo screen ends"
+        }
+      ]
+    }
   ]
 }

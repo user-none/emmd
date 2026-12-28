@@ -1,0 +1,59 @@
+{
+  "passwords": [
+    {
+      "crc32": [
+        "9ef5bbd1",
+        "aa8b19bc"
+      ],
+      "lists": [
+        {
+          "name": "Hidden Tours",
+          "where": "World Tour password screen",
+          "effect": "Adds the Crazy and Huge Tour lines to the title menu",
+          "rows": [
+            {"password": "ZEPPELIN", "effect": "Crazy and Huge tours"}
+          ]
+        },
+        {
+          "name": "Match Against Pete Sampras",
+          "where": "World Tour password screen",
+          "effect": "Plays a match against Pete Sampras, in round 18 of the World Tour",
+          "rows": [
+            {"password": "PLAYPETE", "effect": "Play Pete Sampras"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "aa8b19bc"
+      ],
+      "lists": [
+        {
+          "name": "World Tour Passwords",
+          "where": "World Tour password screen",
+          "effect": "Starts at the given round",
+          "rows": [
+            {"password": "START", "effect": "Round 1, Stuttgart"},
+            {"password": "CAR", "effect": "Round 2, Tokyo"},
+            {"password": "VEGAN", "effect": "Round 3, Washington"},
+            {"password": "STAR", "effect": "Round 4, Dusseldorf"},
+            {"password": "LCD", "effect": "Round 5, Paris"},
+            {"password": "WALL", "effect": "Round 6, Montreal"},
+            {"password": "SINKORSWIM", "effect": "Round 7, Barcelona"},
+            {"password": "SHELF", "effect": "Round 8, San Francisco"},
+            {"password": "WINDOW", "effect": "Round 9, Bombay"},
+            {"password": "POOL", "effect": "Round 10, London"},
+            {"password": "LUCKY", "effect": "Round 11, Zuerich"},
+            {"password": "HOUSE", "effect": "Round 12, Memphis"},
+            {"password": "CUE", "effect": "Round 13, Milano"},
+            {"password": "DURHAM", "effect": "Round 14, Barcelona"},
+            {"password": "JUMPING", "effect": "Round 15, Hamburg"},
+            {"password": "HAPPY", "effect": "Round 16, New York"},
+            {"password": "MEGA", "effect": "Round 17, Berlin"}
+          ]
+        }
+      ]
+    }
+  ]
+}

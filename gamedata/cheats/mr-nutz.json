@@ -70,5 +70,34 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "0786ea0b"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Title menu, PASSWORD",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "MAGICS", "effect": "Adventure Park"},
+            {"password": "GOLDEN", "effect": "Living Room"},
+            {"password": "WINDOW", "effect": "Volcano Underpass"},
+            {"password": "PIZZAS", "effect": "Ice Scream"},
+            {"password": "CASPER", "effect": "Mean Streets"}
+          ]
+        },
+        {
+          "name": "View Ending",
+          "where": "Title menu, PASSWORD",
+          "effect": "Shows the ending",
+          "rows": [
+            {"password": "VITAMI", "effect": "View the ending"}
+          ]
+        }
+      ]
+    }
   ]
 }

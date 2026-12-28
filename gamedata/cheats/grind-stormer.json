@@ -94,5 +94,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "7e6bef15",
+        "ad9d0ec0"
+      ],
+      "codes": [
+        {
+          "name": "Infinite Continues",
+          "input": "Hold A+B+C, then press Start 100 times",
+          "where": "Any time after power on, for example on the options screen",
+          "effect": "Allows CREDIT LIMIT on the options screen to be set to FREE PLAY",
+          "note": "Keep A+B+C held the whole time. Then lower CREDIT LIMIT below 1"
+        }
+      ]
+    }
   ]
 }

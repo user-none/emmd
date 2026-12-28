@@ -31,5 +31,36 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "a76c4a29",
+        "becfc39b"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Right+C+Start on controller 2",
+          "where": "Title screen",
+          "effect": "Shows SELECT STAGE and a stage number, starting with stage 2",
+          "note": "Press all three buttons at exactly the same time. Repeat to go to the next stage, then press Start on controller 1 to begin"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "a76c4a29"
+      ],
+      "codes": [
+        {
+          "name": "Extra Title Picture",
+          "input": "Hold Start on controller 2",
+          "where": "Title sequence, until it times out with no button pressed on controller 1",
+          "effect": "Shows an extra picture for a while",
+          "note": "Japanese version only"
+        }
+      ]
+    }
   ]
 }

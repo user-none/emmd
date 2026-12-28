@@ -196,5 +196,64 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1b1754cb",
+        "2af4427f"
+      ],
+      "codes": [
+        {
+          "name": "Alternate Costume Colors",
+          "input": "Down, Down+Left, Left, Down+Left, Right+Y",
+          "where": "Takara logo",
+          "effect": "Unlocks a color choice at character selection and adds an item to the options; a sound confirms the code",
+          "note": "At character selection hold Start and press B, then keep B held and press a direction to change colors. Use controller 1; on a three button controller press A instead of Y"
+        },
+        {
+          "name": "Infinite Continues",
+          "input": "Hold Up, then press A+B+C",
+          "where": "Continue screen, during the countdown",
+          "effect": "Adds one credit, up to nine",
+          "note": "Works whenever fewer than nine credits remain"
+        },
+        {
+          "name": "Debug Numbers and Special Move",
+          "input": "On controller 2: Right, Left, Down+Left, Down, Down+Right, Right, Left+C",
+          "where": "Takara logo, with Mode held on both controllers",
+          "effect": "Shows two numbers for each fighter during a fight and unlocks an extra part of a special move; a sound confirms the code",
+          "note": "Needs two six button controllers"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "1b1754cb"
+      ],
+      "codes": [
+        {
+          "name": "Fight as Bosses",
+          "input": "Hold Start, then press Down",
+          "where": "One player game, character selection, with the cursor on the second row",
+          "effect": "Opens a third row with Billy, Axel, Blood and Wolfgang Krauser",
+          "note": "Press Right to move from Billy to the others"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "2af4427f"
+      ],
+      "codes": [
+        {
+          "name": "Extra Characters",
+          "input": "Right, Down+Right, Down, Down+Left+B",
+          "where": "Takara logo",
+          "effect": "Unlocks a third row at character selection; a sound confirms the code",
+          "note": "In a one player game hold Start and press Down to reach the third row. On controller 2 the directions of the code are mirrored"
+        }
+      ]
+    }
   ]
 }

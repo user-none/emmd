@@ -121,5 +121,67 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "02fb0747",
+        "9fefb1ab",
+        "ede60e88"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords (Easy)",
+          "where": "Password screen",
+          "effect": "Starts at the given level on easy difficulty",
+          "rows": [
+            {"password": "PIXEL", "effect": "Level 1"},
+            {"password": "BETSY", "effect": "Level 2"},
+            {"password": "PANCHO", "effect": "Level 3"},
+            {"password": "STUDIO", "effect": "Level 4"},
+            {"password": "TOHO", "effect": "Level 5"},
+            {"password": "AKANE", "effect": "Level 6"},
+            {"password": "INCBIN", "effect": "Level 7"}
+          ]
+        },
+        {
+          "name": "Level Passwords (Normal)",
+          "where": "Password screen",
+          "effect": "Starts at the given level on normal difficulty",
+          "rows": [
+            {"password": "FALCON", "effect": "Level 1"},
+            {"password": "DATA", "effect": "Level 2"},
+            {"password": "MILORD", "effect": "Level 3"},
+            {"password": "QUICKY", "effect": "Level 4"},
+            {"password": "BIJOU", "effect": "Level 5"},
+            {"password": "BUBBLE", "effect": "Level 6"},
+            {"password": "CLIP", "effect": "Level 7"}
+          ]
+        },
+        {
+          "name": "Level Passwords (Expert)",
+          "where": "Password screen",
+          "effect": "Starts at the given level on expert difficulty",
+          "rows": [
+            {"password": "CLIO", "effect": "Level 1"},
+            {"password": "ACRTC", "effect": "Level 2"},
+            {"password": "BLOB", "effect": "Level 3"},
+            {"password": "STUN", "effect": "Level 4"},
+            {"password": "MIMOLO", "effect": "Level 5"},
+            {"password": "HECTOR", "effect": "Level 6"},
+            {"password": "KALIMA", "effect": "Level 7"}
+          ]
+        },
+        {
+          "name": "View Ending",
+          "where": "Password screen",
+          "effect": "Shows the ending",
+          "note": "Same password for every difficulty",
+          "rows": [
+            {"password": "CYGNUS", "effect": "Ending"}
+          ]
+        }
+      ]
+    }
   ]
 }

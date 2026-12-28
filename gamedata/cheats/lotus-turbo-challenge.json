@@ -28,5 +28,52 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "a3cf6e9c"
+      ],
+      "lists": [
+        {
+          "name": "Super Car",
+          "where": "PASSWORD on the set-up screen",
+          "effect": "Gives a faster car that can pass 170 mph",
+          "rows": [
+            {"password": "SLUGPACE", "effect": "Faster car"}
+          ]
+        },
+        {
+          "name": "Automatic Qualification",
+          "where": "PASSWORD on the set-up screen",
+          "effect": "Always qualifies for the next race, whatever the result",
+          "rows": [
+            {"password": "MANSELL", "effect": "Always qualify"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "PASSWORD on the set-up screen",
+          "effect": "Starts at the given track",
+          "rows": [
+            {"password": "SLEEPERS", "effect": "Track 2"},
+            {"password": "HERBERT", "effect": "Track 3"},
+            {"password": "BUSINESS", "effect": "Track 4"},
+            {"password": "APPLEPIE", "effect": "Track 5"},
+            {"password": "STANDISH", "effect": "Track 6"},
+            {"password": "MALLOW", "effect": "Track 7"},
+            {"password": "TEA CUP", "effect": "Track 8"}
+          ]
+        },
+        {
+          "name": "No Time Limit",
+          "where": "PASSWORD on the set-up screen",
+          "effect": "Races never end by time",
+          "rows": [
+            {"password": "LAZY ATE", "effect": "The clock does not run"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -46,5 +46,22 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "4fef37c8"
+      ],
+      "lists": [
+        {
+          "name": "Super Boxer",
+          "where": "Name entry for a new boxer in career mode",
+          "note": "Enter it as the boxer's name; the right arrow gives the space",
+          "rows": [
+            {"password": "THE BEAST", "effect": "Green boxer with maximum attributes"}
+          ]
+        }
+      ]
+    }
   ]
 }

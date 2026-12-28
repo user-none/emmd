@@ -72,5 +72,43 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "6c415016",
+        "e4f50206",
+        "fd234ccd"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level with 80,000 money, after a visit to the shop",
+          "rows": [
+            {"password": "NASHWAN", "effect": "Level 2"},
+            {"password": "COYOTE", "effect": "Level 3"},
+            {"password": "FOXX", "effect": "Level 4"}
+          ]
+        },
+        {
+          "name": "Cheat Mode",
+          "where": "Password screen",
+          "effect": "Keeps the energy full",
+          "note": "The menu shows CHEAT MODE ON",
+          "rows": [
+            {"password": "MESIENTOTANFELIZ", "effect": "Enables cheat mode"}
+          ]
+        },
+        {
+          "name": "First Level Password",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "DREAMINTOACTION", "effect": "Level 1"}
+          ]
+        }
+      ]
+    }
   ]
 }

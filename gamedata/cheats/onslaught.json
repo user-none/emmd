@@ -30,5 +30,23 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "9f19d6df"
+      ],
+      "lists": [
+        {
+          "name": "Extra Territories",
+          "where": "Password screen",
+          "effect": "Starts with many of the map's territories already conquered",
+          "note": "After it is accepted, press Start and choose Begin Game",
+          "rows": [
+            {"password": "0000 0000 00", "effect": "74 territories owned"}
+          ]
+        }
+      ]
+    }
   ]
 }

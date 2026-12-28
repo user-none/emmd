@@ -197,5 +197,23 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "04ef4899",
+        "6ab6a8da",
+        "febcfd06"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Left, Right, A, B, C, Start",
+          "where": "Title menu with the first entry selected",
+          "effect": "Opens a level select screen",
+          "note": "A sound confirms the code before Start is pressed"
+        }
+      ]
+    }
   ]
 }

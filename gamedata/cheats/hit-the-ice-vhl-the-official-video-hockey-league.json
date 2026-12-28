@@ -22,5 +22,98 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "85b23606"
+      ],
+      "lists": [
+        {
+          "name": "Opponent Passwords",
+          "where": "Password screen, in League Play",
+          "effect": "Plays as the Sky Blues against the named team",
+          "note": "The passwords also set the options, with a shorter game time than the default",
+          "rows": [
+            {"password": "1QQ3", "effect": "Blues"},
+            {"password": "2A13", "effect": "Pinks"},
+            {"password": "2R93", "effect": "Yellows"},
+            {"password": "3AH3", "effect": "Purples"},
+            {"password": "3RQ3", "effect": "Greens"},
+            {"password": "4B13", "effect": "Grays (last opponent)"}
+          ]
+        },
+        {
+          "name": "Team Passwords",
+          "where": "Password screen, in League Play",
+          "effect": "Plays as the first team against the second",
+          "rows": [
+            {"password": "1WRS", "effect": "Reds against Blues"},
+            {"password": "2G2S", "effect": "Reds against Pinks"},
+            {"password": "2XAS", "effect": "Reds against Yellows"},
+            {"password": "3GIS", "effect": "Reds against Purples"},
+            {"password": "3XRS", "effect": "Reds against Greens"},
+            {"password": "4D2S", "effect": "Reds against Grays"},
+            {"password": "4UAS", "effect": "Reds against Sky Blues"},
+            {"password": "1FAJ", "effect": "Blues against Reds"},
+            {"password": "2FRJ", "effect": "Blues against Pinks"},
+            {"password": "2X2J", "effect": "Blues against Yellows"},
+            {"password": "3GAJ", "effect": "Blues against Purples"},
+            {"password": "3XIJ", "effect": "Blues against Greens"},
+            {"password": "4GRJ", "effect": "Blues against Grays"},
+            {"password": "4U2J", "effect": "Blues against Sky Blues"},
+            {"password": "1F2B", "effect": "Pinks against Reds"},
+            {"password": "1WAB", "effect": "Pinks against Blues"},
+            {"password": "2WRB", "effect": "Pinks against Yellows"},
+            {"password": "3G2B", "effect": "Pinks against Purples"},
+            {"password": "3XAB", "effect": "Pinks against Greens"},
+            {"password": "4GIB", "effect": "Pinks against Grays"},
+            {"password": "4XRB", "effect": "Pinks against Sky Blues"},
+            {"password": "1ER3", "effect": "Yellows against Reds"},
+            {"password": "1W23", "effect": "Yellows against Blues"},
+            {"password": "2FA3", "effect": "Yellows against Pinks"},
+            {"password": "3FR3", "effect": "Yellows against Purples"},
+            {"password": "3X23", "effect": "Yellows against Greens"},
+            {"password": "4GA3", "effect": "Yellows against Grays"},
+            {"password": "4XI3", "effect": "Yellows against Sky Blues"},
+            {"password": "1EHS", "effect": "Purples against Reds"},
+            {"password": "1VQS", "effect": "Purples against Blues"},
+            {"password": "2F1S", "effect": "Purples against Pinks"},
+            {"password": "2W9S", "effect": "Purples against Yellows"},
+            {"password": "3WQS", "effect": "Purples against Greens"},
+            {"password": "4G1S", "effect": "Purples against Grays"},
+            {"password": "4X9S", "effect": "Purples against Sky Blues"},
+            {"password": "1E9J", "effect": "Greens against Reds"},
+            {"password": "1VHJ", "effect": "Greens against Blues"},
+            {"password": "2EQJ", "effect": "Greens against Pinks"},
+            {"password": "2W1J", "effect": "Greens against Yellows"},
+            {"password": "3F9J", "effect": "Greens against Purples"},
+            {"password": "4FQJ", "effect": "Greens against Grays"},
+            {"password": "4X1J", "effect": "Greens against Sky Blues"},
+            {"password": "1E1B", "effect": "Grays against Reds"},
+            {"password": "1V9B", "effect": "Grays against Blues"},
+            {"password": "2EHB", "effect": "Grays against Pinks"},
+            {"password": "2VQB", "effect": "Grays against Yellows"},
+            {"password": "3F1B", "effect": "Grays against Purples"},
+            {"password": "3W9B", "effect": "Grays against Greens"},
+            {"password": "4WQB", "effect": "Grays against Sky Blues"},
+            {"password": "1DQ3", "effect": "Sky Blues against Reds"},
+            {"password": "1V13", "effect": "Sky Blues against Blues"},
+            {"password": "2E93", "effect": "Sky Blues against Pinks"},
+            {"password": "2VH3", "effect": "Sky Blues against Yellows"},
+            {"password": "3EQ3", "effect": "Sky Blues against Purples"},
+            {"password": "3W13", "effect": "Sky Blues against Greens"},
+            {"password": "4F93", "effect": "Sky Blues against Grays"},
+            {"password": "H6H3", "effect": "Sky Blues against Reds, second league"},
+            {"password": "HMQ3", "effect": "Sky Blues against Blues, second league"},
+            {"password": "I713", "effect": "Sky Blues against Pinks, second league"},
+            {"password": "IN93", "effect": "Sky Blues against Yellows, second league"},
+            {"password": "J7H3", "effect": "Sky Blues against Purples, second league"},
+            {"password": "JNQ3", "effect": "Sky Blues against Greens, second league"},
+            {"password": "K813", "effect": "Sky Blues against Grays, second league"}
+          ]
+        }
+      ]
+    }
   ]
 }

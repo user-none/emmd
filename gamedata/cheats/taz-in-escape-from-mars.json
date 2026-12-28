@@ -138,5 +138,27 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "62009f8c",
+        "62100099"
+      ],
+      "codes": [
+        {
+          "name": "Enable Cheat Mode",
+          "input": "Hold A+B on controller 1 and B+C on controller 2",
+          "where": "Sega logo",
+          "effect": "Enables the Cheat Menu code; a bark confirms it"
+        },
+        {
+          "name": "Cheat Menu",
+          "input": "A",
+          "where": "While paused, after the Enable Cheat Mode code",
+          "effect": "Opens a menu with RESTORE HITPOINTS, LEVEL SELECT and XY MODE"
+        }
+      ]
+    }
   ]
 }

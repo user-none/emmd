@@ -46,5 +46,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "32827eed",
+        "5bd0882d",
+        "a6b7de3c"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Pictures",
+          "input": "Hold A+B+C, release A, release B, press A, release C, press B, release A, press C, press A, release B, release A, press B, release C, press A, release B",
+          "where": "Difficulty screen, before doing anything else there",
+          "effect": "Shows five pictures one after the other, then returns to the demo"
+        }
+      ]
+    }
   ]
 }

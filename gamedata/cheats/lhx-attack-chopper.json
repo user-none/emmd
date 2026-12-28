@@ -93,5 +93,202 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "224ff103"
+      ],
+      "lists": [
+        {
+          "name": "Mission Passwords (Easy)",
+          "where": "Password line of the enlistment form, after entering a name",
+          "effect": "Starts at the given mission on easy difficulty",
+          "note": "In the Japanese version Central Europe is North Korea and Vietnam is Southeast Asia",
+          "rows": [
+            {"password": "CQAAAFA", "effect": "Libya: Majestic Twelve"},
+            {"password": "CQAAIEA", "effect": "Libya: Anterior Nova"},
+            {"password": "CQAAQHA", "effect": "Libya: Reindeer Flotilla"},
+            {"password": "CQAAYGA", "effect": "Libya: Phoenix"},
+            {"password": "CQAAAVC", "effect": "Libya: Rainbow Veil"},
+            {"password": "CQAAIUC", "effect": "Libya: Chess"},
+            {"password": "CQAAQXC", "effect": "Libya: Lobster Quadrille"},
+            {"password": "CQAAYWC", "effect": "Libya: Hen House"},
+            {"password": "CQAABFE", "effect": "Libya: Desert Two"},
+            {"password": "CQAAJEE", "effect": "Libya: Flaming Arrow"},
+            {"password": "CQIERDG", "effect": "Libya: Plain Aria"},
+            {"password": "CSIEQ6E", "effect": "Central Europe: Chess"},
+            {"password": "CSIEY4E", "effect": "Central Europe: Arc Lite"},
+            {"password": "CSIEBJC", "effect": "Central Europe: Anterior Nova"},
+            {"password": "CSIEJIC", "effect": "Central Europe: Reindeer Flotilla"},
+            {"password": "CSIERLC", "effect": "Central Europe: Hop Toad"},
+            {"password": "CSIEZKC", "effect": "Central Europe: Olympic Torch"},
+            {"password": "CSIEBZA", "effect": "Central Europe: Lobster Quadrille"},
+            {"password": "CSIEJYA", "effect": "Central Europe: Grand Theft Hokum"},
+            {"password": "CSIER6A", "effect": "Central Europe: Flaming Arrow"},
+            {"password": "CQIEZCG", "effect": "Vietnam: Lobster Quadrille"},
+            {"password": "CQIEBRE", "effect": "Vietnam: Reindeer Flotilla"},
+            {"password": "CQIEJQE", "effect": "Vietnam: Flaming Arrow"},
+            {"password": "CQIERTE", "effect": "Vietnam: Hen House"},
+            {"password": "CSIEZSA", "effect": "Vietnam: Lava Lamp"},
+            {"password": "CSIEAJG", "effect": "Vietnam: Anterior Nova"},
+            {"password": "CSIEIIG", "effect": "Vietnam: Gemini"},
+            {"password": "CSIEQLG", "effect": "Vietnam: Chess"},
+            {"password": "CSIEAZE", "effect": "Vietnam: Freedom Train"}
+          ]
+        },
+        {
+          "name": "Mission Passwords (Hard)",
+          "where": "Password line of the enlistment form, after entering a name",
+          "effect": "Starts at the given mission on hard difficulty",
+          "note": "Flaming Arrow in Central Europe is in More Mission Passwords. In the Japanese version Central Europe is North Korea and Vietnam is Southeast Asia",
+          "rows": [
+            {"password": "DQAAAHA", "effect": "Libya: Majestic Twelve"},
+            {"password": "DQAAIGA", "effect": "Libya: Anterior Nova"},
+            {"password": "DQAEQFC", "effect": "Libya: Reindeer Flotilla"},
+            {"password": "DQAEYEC", "effect": "Libya: Phoenix"},
+            {"password": "DQAEAXA", "effect": "Libya: Rainbow Veil"},
+            {"password": "DQAEIWA", "effect": "Libya: Chess"},
+            {"password": "DQAEQVA", "effect": "Libya: Lobster Quadrille"},
+            {"password": "DQAEYUA", "effect": "Libya: Hen House"},
+            {"password": "DQAEBHG", "effect": "Libya: Desert Two"},
+            {"password": "DQAEJGG", "effect": "Libya: Flaming Arrow"},
+            {"password": "DSIERBC", "effect": "Libya: Plain Aria"},
+            {"password": "DQYEQZA", "effect": "Central Europe: Chess"},
+            {"password": "DQYEYYA", "effect": "Central Europe: Arc Lite"},
+            {"password": "DQYEBLG", "effect": "Central Europe: Anterior Nova"},
+            {"password": "DQYEJKG", "effect": "Central Europe: Reindeer Flotilla"},
+            {"password": "DQYERJG", "effect": "Central Europe: Hop Toad"},
+            {"password": "DQYEZIG", "effect": "Central Europe: Olympic Torch"},
+            {"password": "DQYEB6E", "effect": "Central Europe: Lobster Quadrille"},
+            {"password": "DQYEJ4E", "effect": "Central Europe: Grand Theft Hokum"},
+            {"password": "DSIEZAC", "effect": "Vietnam: Lobster Quadrille"},
+            {"password": "DSIEBTA", "effect": "Vietnam: Reindeer Flotilla"},
+            {"password": "DSIEJSA", "effect": "Vietnam: Flaming Arrow"},
+            {"password": "DSIERRA", "effect": "Vietnam: Hen House"},
+            {"password": "DSIEZQA", "effect": "Vietnam: Lava Lamp"},
+            {"password": "DSIEALG", "effect": "Vietnam: Anterior Nova"},
+            {"password": "DSIEIKG", "effect": "Vietnam: Gemini"},
+            {"password": "DSIEQJG", "effect": "Vietnam: Chess"},
+            {"password": "DSIEA6E", "effect": "Vietnam: Freedom Train"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "70c3428d"
+      ],
+      "lists": [
+        {
+          "name": "Mission Passwords (Easy)",
+          "where": "Password line of the enlistment form, after entering a name",
+          "effect": "Starts at the given mission on easy difficulty",
+          "note": "In the Japanese version Central Europe is North Korea and Vietnam is Southeast Asia",
+          "rows": [
+            {"password": "CQAAAFA", "effect": "Libya: Majestic Twelve"},
+            {"password": "CQAAIEA", "effect": "Libya: Anterior Nova"},
+            {"password": "CQAAQHA", "effect": "Libya: Reindeer Flotilla"},
+            {"password": "CQAAYGA", "effect": "Libya: Phoenix"},
+            {"password": "CQAAAVC", "effect": "Libya: Rainbow Veil"},
+            {"password": "CQAAIUC", "effect": "Libya: Chess"},
+            {"password": "CQAAQXC", "effect": "Libya: Lobster Quadrille"},
+            {"password": "CQAAYWC", "effect": "Libya: Hen House"},
+            {"password": "CQAABFE", "effect": "Libya: Desert Two"},
+            {"password": "CQAAJEE", "effect": "Libya: Flaming Arrow"},
+            {"password": "CQIERDG", "effect": "Libya: Plain Aria"},
+            {"password": "CSIEIYE", "effect": "Central Europe: Domino Mirror"},
+            {"password": "CSIEQ6E", "effect": "Central Europe: Chess"},
+            {"password": "CSIEY4E", "effect": "Central Europe: Arc Lite"},
+            {"password": "CSIEBJC", "effect": "Central Europe: Anterior Nova"},
+            {"password": "CSIEJIC", "effect": "Central Europe: Reindeer Flotilla"},
+            {"password": "CSIERLC", "effect": "Central Europe: Hop Toad"},
+            {"password": "CSIEZKC", "effect": "Central Europe: Olympic Torch"},
+            {"password": "CSIEBZA", "effect": "Central Europe: Lobster Quadrille"},
+            {"password": "CSIEJYA", "effect": "Central Europe: Grand Theft Hokum"},
+            {"password": "CSIER6A", "effect": "Central Europe: Flaming Arrow"},
+            {"password": "CQIEZCG", "effect": "Vietnam: Lobster Quadrille"},
+            {"password": "CQIEBRE", "effect": "Vietnam: Reindeer Flotilla"},
+            {"password": "CQIEJQE", "effect": "Vietnam: Flaming Arrow"},
+            {"password": "CQIERTE", "effect": "Vietnam: Hen House"},
+            {"password": "CSIEZSA", "effect": "Vietnam: Lava Lamp"},
+            {"password": "CSIEAJG", "effect": "Vietnam: Anterior Nova"},
+            {"password": "CSIEIIG", "effect": "Vietnam: Gemini"},
+            {"password": "CSIEQLG", "effect": "Vietnam: Chess"},
+            {"password": "CSIEYKG", "effect": "Vietnam: Binary Rainstorm"},
+            {"password": "CSIEAZE", "effect": "Vietnam: Freedom Train"}
+          ]
+        },
+        {
+          "name": "Mission Passwords (Hard)",
+          "where": "Password line of the enlistment form, after entering a name",
+          "effect": "Starts at the given mission on hard difficulty",
+          "note": "Flaming Arrow in Central Europe is in More Mission Passwords. In the Japanese version Central Europe is North Korea and Vietnam is Southeast Asia",
+          "rows": [
+            {"password": "DQAAAHA", "effect": "Libya: Majestic Twelve"},
+            {"password": "DQAAIGA", "effect": "Libya: Anterior Nova"},
+            {"password": "DQAEQFC", "effect": "Libya: Reindeer Flotilla"},
+            {"password": "DQAEYEC", "effect": "Libya: Phoenix"},
+            {"password": "DQAEAXA", "effect": "Libya: Rainbow Veil"},
+            {"password": "DQAEIWA", "effect": "Libya: Chess"},
+            {"password": "DQAEQVA", "effect": "Libya: Lobster Quadrille"},
+            {"password": "DQAEYUA", "effect": "Libya: Hen House"},
+            {"password": "DQAEBHG", "effect": "Libya: Desert Two"},
+            {"password": "DQAEJGG", "effect": "Libya: Flaming Arrow"},
+            {"password": "DSIERBC", "effect": "Libya: Plain Aria"},
+            {"password": "DSIEI4E", "effect": "Central Europe: Domino Mirror"},
+            {"password": "DQYEQZA", "effect": "Central Europe: Chess"},
+            {"password": "DQYEYYA", "effect": "Central Europe: Arc Lite"},
+            {"password": "DQYEBLG", "effect": "Central Europe: Anterior Nova"},
+            {"password": "DQYEJKG", "effect": "Central Europe: Reindeer Flotilla"},
+            {"password": "DQYERJG", "effect": "Central Europe: Hop Toad"},
+            {"password": "DQYEZIG", "effect": "Central Europe: Olympic Torch"},
+            {"password": "DQYEB6E", "effect": "Central Europe: Lobster Quadrille"},
+            {"password": "DQYEJ4E", "effect": "Central Europe: Grand Theft Hokum"},
+            {"password": "DSIEZAC", "effect": "Vietnam: Lobster Quadrille"},
+            {"password": "DSIEBTA", "effect": "Vietnam: Reindeer Flotilla"},
+            {"password": "DSIEJSA", "effect": "Vietnam: Flaming Arrow"},
+            {"password": "DSIERRA", "effect": "Vietnam: Hen House"},
+            {"password": "DSIEZQA", "effect": "Vietnam: Lava Lamp"},
+            {"password": "DSIEALG", "effect": "Vietnam: Anterior Nova"},
+            {"password": "DSIEIKG", "effect": "Vietnam: Gemini"},
+            {"password": "DSIEQJG", "effect": "Vietnam: Chess"},
+            {"password": "DSIEYIG", "effect": "Vietnam: Binary Rainstorm"},
+            {"password": "DSIEA6E", "effect": "Vietnam: Freedom Train"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "224ff103",
+        "70c3428d"
+      ],
+      "lists": [
+        {
+          "name": "Infinite Ammo",
+          "where": "Password line of the enlistment form, after entering a name",
+          "effect": "Starts the Rainbow Veil mission in Libya with unlimited gun ammunition and Sidewinders",
+          "rows": [
+            {"password": "CALVARY", "effect": "Rainbow Veil with infinite ammo"}
+          ]
+        },
+        {
+          "name": "More Mission Passwords",
+          "where": "Password line of the enlistment form, after entering a name",
+          "effect": "Starts at the given mission and difficulty",
+          "rows": [
+            {"password": "DQYERZE", "effect": "Hard, Flaming Arrow, Central Europe (North Korea in the Japanese version)"},
+            {"password": "CSIEZ4A", "effect": "Easy, Free Flight, Libya"},
+            {"password": "CSIEEBG", "effect": "Easy, Free Flight, Vietnam (Southeast Asia in the Japanese version)"},
+            {"password": "CSIEMAG", "effect": "Easy, Free Flight, Central Europe (North Korea in the Japanese version)"},
+            {"password": "DQYEZYE", "effect": "Hard, Free Flight, Libya"},
+            {"password": "DQYEEDC", "effect": "Hard, Free Flight, Vietnam (Southeast Asia in the Japanese version)"},
+            {"password": "DQYEMCC", "effect": "Hard, Free Flight, Central Europe (North Korea in the Japanese version)"},
+            {"password": "CQAAABQ", "effect": "Easy, Majestic Twelve, Libya, with unlimited gun ammunition and Sidewinders"}
+          ]
+        }
+      ]
+    }
   ]
 }

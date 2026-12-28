@@ -147,5 +147,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "ab0d1269"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Options",
+          "input": "C, B, B, C, C, A, C, B",
+          "where": "While paused",
+          "effect": "Opens a hidden options menu",
+          "note": "Enter it within 5 seconds of pausing, on the controller that paused"
+        }
+      ]
+    }
   ]
 }

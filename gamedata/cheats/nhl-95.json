@@ -32,5 +32,40 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "e8ee917e"
+      ],
+      "codes": [
+        {
+          "name": "30 Second Periods",
+          "input": "Hold A+C, then press Start",
+          "where": "Controller selection, the last screen before the game",
+          "effect": "Makes periods last 30 seconds",
+          "note": "Keep the buttons held until the screen changes"
+        },
+        {
+          "name": "Erase Player Records",
+          "input": "Hold A+C",
+          "where": "Player Records screen, first page",
+          "effect": "Clears the stored player records",
+          "warning": "Erases the saved player records"
+        },
+        {
+          "name": "Memory Test",
+          "input": "Hold A+C+Start",
+          "where": "While powering on",
+          "effect": "Runs a memory test and shows the result"
+        },
+        {
+          "name": "Save Memory Check",
+          "input": "Hold B+C+Start",
+          "where": "While powering on",
+          "effect": "Checks the save memory and shows the result"
+        }
+      ]
+    }
   ]
 }

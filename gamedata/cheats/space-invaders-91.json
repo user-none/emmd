@@ -280,5 +280,29 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "22adbd66",
+        "bb83b528"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Hold A+C, then press Start; release all buttons, then press B, A, C",
+          "where": "Title screen, then the short pause before the first level",
+          "effect": "Opens a level select",
+          "note": "Press B, A, C quickly. Up and Down change the stage, Start begins"
+        },
+        {
+          "name": "Sound Test",
+          "input": "Hold A+B, then press Start, Right, Right, Down",
+          "where": "Title screen",
+          "effect": "Opens a sound test",
+          "note": "Up and Down change the number, Start plays it"
+        }
+      ]
+    }
   ]
 }

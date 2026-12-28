@@ -160,5 +160,23 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "62b2fd97",
+        "859173f2",
+        "f38c0ed3"
+      ],
+      "codes": [
+        {
+          "name": "More Continues",
+          "input": "A, C, B, C, A",
+          "where": "Intro screen, after choosing start on the title menu",
+          "effect": "Allows three continues",
+          "note": "Without the code the Japanese version has no continues"
+        }
+      ]
+    }
   ]
 }

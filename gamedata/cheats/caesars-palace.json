@@ -26,5 +26,26 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "8fdaa9bb"
+      ],
+      "lists": [
+        {
+          "name": "Money Passwords",
+          "where": "Cash machine keyboard: Start at the title, then A until it appears",
+          "effect": "Starts with a large amount of money",
+          "note": "B or C presses a key; OK in the last row confirms",
+          "rows": [
+            {"password": "9TZR8NDCFZGH55CG", "effect": "$1.5 million, as Warren"},
+            {"password": "9DP6BXG4CZ5G55CG", "effect": "$4.2 million, as Jordan"},
+            {"password": "9CN6BXHZG3C8-YCG", "effect": "$8 million"},
+            {"password": "93X6BXH7Y55G4HON", "effect": "$9 million"}
+          ]
+        }
+      ]
+    }
   ]
 }

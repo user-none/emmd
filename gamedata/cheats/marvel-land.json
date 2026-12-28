@@ -350,5 +350,206 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "05dc3ffc",
+        "cd7eeeb7"
+      ],
+      "lists": [
+        {
+          "name": "Normal Round Select",
+          "where": "Main menu, ROUND SELECT",
+          "effect": "Opens a round select with rounds 1-1 to 4-6",
+          "note": "LEVEL on the OPTION screen must be NORMAL",
+          "rows": [
+            {"password": "ARDE", "effect": "Round select"}
+          ]
+        },
+        {
+          "name": "Game Master Round Select",
+          "where": "Main menu, ROUND SELECT",
+          "effect": "Opens a round select with rounds 1-1 to 4-6 on the hard difficulty",
+          "note": "Set LEVEL to GAME MASTER on the OPTION screen first",
+          "rows": [
+            {"password": "KARDE", "effect": "Round select, Game Master"}
+          ]
+        },
+        {
+          "name": "Round Passwords",
+          "where": "Main menu, ROUND SELECT",
+          "effect": "Starts at the given round",
+          "note": "Each LEVEL setting on the OPTION screen has its own passwords",
+          "rows": [
+            {"password": "XIGN", "effect": "Round 1-2"},
+            {"password": "NSOG", "effect": "Round 1-3"},
+            {"password": "QOCT", "effect": "Round 1-4"},
+            {"password": "USOG", "effect": "Round 1-5"},
+            {"password": "XULW", "effect": "Round 1-6"},
+            {"password": "WIXT", "effect": "Round 1-7"},
+            {"password": "PAYX", "effect": "Round 2-1"},
+            {"password": "ZISY", "effect": "Round 2-2"},
+            {"password": "AUXY", "effect": "Round 2-3"},
+            {"password": "XTLG", "effect": "Round 2-4"},
+            {"password": "ALWN", "effect": "Round 2-5"},
+            {"password": "AOWM", "effect": "Round 3-1"},
+            {"password": "ZTXO", "effect": "Round 2-6"},
+            {"password": "ZWMO", "effect": "Round 2-7"}
+          ]
+        },
+        {
+          "name": "More Round Passwords",
+          "where": "Main menu, ROUND SELECT",
+          "effect": "Every round up to the one given can be chosen",
+          "note": "LEVEL on the OPTION screen must match the difficulty given",
+          "rows": [
+            {"password": "WHIT", "effect": "Up to round 1-1, Normal"},
+            {"password": "GVKJ", "effect": "Up to round 3-2, Normal"},
+            {"password": "RBJW", "effect": "Up to round 3-3, Normal"},
+            {"password": "XYNK", "effect": "Up to round 3-4, Normal"},
+            {"password": "BTIS", "effect": "Up to round 3-5, Normal"},
+            {"password": "STER", "effect": "Up to round 3-6, Normal"},
+            {"password": "HCHI", "effect": "Up to round 3-7, Normal"},
+            {"password": "SMOK", "effect": "Up to round 4-1, Normal"},
+            {"password": "RUAO", "effect": "Up to round 4-2, Normal"},
+            {"password": "QRUP", "effect": "Up to round 4-3, Normal"},
+            {"password": "AUNT", "effect": "Up to round 4-4, Normal"},
+            {"password": "WTTH", "effect": "Up to round 4-5, Normal"},
+            {"password": "WHKIT", "effect": "Up to round 1-1, Game Master"},
+            {"password": "KXIGN", "effect": "Up to round 1-2, Game Master"},
+            {"password": "NSKOG", "effect": "Up to round 1-3, Game Master"},
+            {"password": "QKOCT", "effect": "Up to round 1-4, Game Master"},
+            {"password": "KUSOG", "effect": "Up to round 1-5, Game Master"},
+            {"password": "XULKW", "effect": "Up to round 1-6, Game Master"},
+            {"password": "WKIXT", "effect": "Up to round 1-7, Game Master"},
+            {"password": "PAKYX", "effect": "Up to round 2-1, Game Master"},
+            {"password": "KZISY", "effect": "Up to round 2-2, Game Master"},
+            {"password": "AKUXY", "effect": "Up to round 2-3, Game Master"},
+            {"password": "XTLKG", "effect": "Up to round 2-4, Game Master"},
+            {"password": "KALWN", "effect": "Up to round 2-5, Game Master"},
+            {"password": "ZTXOK", "effect": "Up to round 2-6, Game Master"},
+            {"password": "ZWMKO", "effect": "Up to round 2-7, Game Master"},
+            {"password": "AKOWM", "effect": "Up to round 3-1, Game Master"},
+            {"password": "GKVJK", "effect": "Up to round 3-2, Game Master"},
+            {"password": "RBJKW", "effect": "Up to round 3-3, Game Master"},
+            {"password": "XYKNK", "effect": "Up to round 3-4, Game Master"},
+            {"password": "BTKIS", "effect": "Up to round 3-5, Game Master"},
+            {"password": "KSTER", "effect": "Up to round 3-6, Game Master"},
+            {"password": "HCKHI", "effect": "Up to round 3-7, Game Master"},
+            {"password": "SMOKK", "effect": "Up to round 4-1, Game Master"},
+            {"password": "RUKAO", "effect": "Up to round 4-2, Game Master"},
+            {"password": "QRUPK", "effect": "Up to round 4-3, Game Master"},
+            {"password": "KAUNT", "effect": "Up to round 4-4, Game Master"},
+            {"password": "WTKTH", "effect": "Up to round 4-5, Game Master"},
+            {"password": "PACMAN", "effect": "Up to round 1-1, Digest"},
+            {"password": "MARVEL", "effect": "Up to round 1-3, Digest"},
+            {"password": "DRAGON", "effect": "Up to round 1-4, Digest"},
+            {"password": "WAGAN", "effect": "Up to round 1-7, Digest"},
+            {"password": "PHELIOS", "effect": "Up to round 2-1, Digest"},
+            {"password": "MOMO", "effect": "Up to round 2-5, Digest"},
+            {"password": "BERABO", "effect": "Up to round 2-6, Digest"},
+            {"password": "TAROSUKE", "effect": "Up to round 3-2, Digest"},
+            {"password": "MICHELLE", "effect": "World 4 Area 6 with 19 lives, Digest"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "05dc3ffc",
+        "5d162d21",
+        "cd7eeeb7"
+      ],
+      "lists": [
+        {
+          "name": "Digest Round Select",
+          "where": "Main menu, ROUND SELECT",
+          "effect": "Opens a round select with the rounds of the digest mode",
+          "note": "Does not turn the mode on; set LEVEL to DIGEST on the OPTION screen first",
+          "rows": [
+            {"password": "GIL AND KI", "effect": "Round select, Digest"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "5d162d21"
+      ],
+      "lists": [
+        {
+          "name": "More Round Passwords",
+          "where": "Main menu, ROUND SELECT",
+          "effect": "Every round up to the one given can be chosen",
+          "note": "LEVEL on the OPTION screen must match the difficulty given",
+          "rows": [
+            {"password": "PACMAN", "effect": "Up to round 1-1, Digest"},
+            {"password": "MARVEL", "effect": "Up to round 1-3, Digest"},
+            {"password": "DRAGON", "effect": "Up to round 1-4, Digest"},
+            {"password": "WAGAN", "effect": "Up to round 1-7, Digest"},
+            {"password": "PHELIOS", "effect": "Up to round 2-1, Digest"},
+            {"password": "MOMO", "effect": "Up to round 2-5, Digest"},
+            {"password": "BERABO", "effect": "Up to round 2-6, Digest"},
+            {"password": "TAROSUKE", "effect": "Up to round 3-2, Digest"},
+            {"password": "PACO", "effect": "Up to round 1-1, Normal"},
+            {"password": "LUXCIE", "effect": "Up to round 1-2, Normal"},
+            {"password": "MOLE", "effect": "Up to round 1-3, Normal"},
+            {"password": "COASTER", "effect": "Up to round 1-4, Normal"},
+            {"password": "CAPTAIN", "effect": "Up to round 1-5, Normal"},
+            {"password": "CONDOR", "effect": "Up to round 1-6, Normal"},
+            {"password": "FLORRIE", "effect": "Up to round 1-7, Normal"},
+            {"password": "DENCHAN", "effect": "Up to round 2-1, Normal"},
+            {"password": "TEPPOU UO", "effect": "Up to round 2-2, Normal"},
+            {"password": "YARI MOGLE", "effect": "Up to round 2-3, Normal"},
+            {"password": "JET MOGLE", "effect": "Up to round 2-4, Normal"},
+            {"password": "SAMEZAME", "effect": "Up to round 2-5, Normal"},
+            {"password": "DEMONANGLE", "effect": "Up to round 2-6, Normal"},
+            {"password": "SYLPHIE", "effect": "Up to round 2-7, Normal"},
+            {"password": "BAKUDAN", "effect": "Up to round 3-1, Normal"},
+            {"password": "BEROCANDY", "effect": "Up to round 3-2, Normal"},
+            {"password": "BARBARA", "effect": "Up to round 3-3, Normal"},
+            {"password": "O GUCCI", "effect": "Up to round 3-4, Normal"},
+            {"password": "TOTEMMOGLE", "effect": "Up to round 3-5, Normal"},
+            {"password": "A LA MODE", "effect": "Up to round 3-6, Normal"},
+            {"password": "SWEETIE", "effect": "Up to round 3-7, Normal"},
+            {"password": "CHULIP", "effect": "Up to round 4-1, Normal"},
+            {"password": "ICEMAN", "effect": "Up to round 4-2, Normal"},
+            {"password": "PENGINSAN", "effect": "Up to round 4-3, Normal"},
+            {"password": "MEDUSAHEAD", "effect": "Up to round 4-4, Normal"},
+            {"password": "CHAMELEON", "effect": "Up to round 4-5, Normal"},
+            {"password": "TRIDENT", "effect": "Up to round 4-6, Normal"},
+            {"password": "VALKYRIE", "effect": "Up to round 4-7, Normal"},
+            {"password": "PHACO", "effect": "Up to round 1-1, Hard"},
+            {"password": "LUXCHIE", "effect": "Up to round 1-2, Hard"},
+            {"password": "MHOLE", "effect": "Up to round 1-3, Hard"},
+            {"password": "COASTHER", "effect": "Up to round 1-4, Hard"},
+            {"password": "CHAPTAIN", "effect": "Up to round 1-5, Hard"},
+            {"password": "CHONDOR", "effect": "Up to round 1-6, Hard"},
+            {"password": "FLORHRIE", "effect": "Up to round 1-7, Hard"},
+            {"password": "DHENCHAN", "effect": "Up to round 2-1, Hard"},
+            {"password": "TEPPOU UHO", "effect": "Up to round 2-2, Hard"},
+            {"password": "HYARIMOGLE", "effect": "Up to round 2-3, Hard"},
+            {"password": "JET MHOGLE", "effect": "Up to round 2-4, Hard"},
+            {"password": "SAMHEZAME", "effect": "Up to round 2-5, Hard"},
+            {"password": "HEMONANGLE", "effect": "Up to round 2-6, Hard"},
+            {"password": "SYLPHIHE", "effect": "Up to round 2-7, Hard"},
+            {"password": "BAKUDHAN", "effect": "Up to round 3-1, Hard"},
+            {"password": "BEROCHANDY", "effect": "Up to round 3-2, Hard"},
+            {"password": "BHARBARA", "effect": "Up to round 3-3, Hard"},
+            {"password": "HO GUCCI", "effect": "Up to round 3-4, Hard"},
+            {"password": "TOTHEMOGLE", "effect": "Up to round 3-5, Hard"},
+            {"password": "HA LA MODE", "effect": "Up to round 3-6, Hard"},
+            {"password": "SWEETIHE", "effect": "Up to round 3-7, Hard"},
+            {"password": "CHULIPH", "effect": "Up to round 4-1, Hard"},
+            {"password": "HICEMAN", "effect": "Up to round 4-2, Hard"},
+            {"password": "PHENGINSAN", "effect": "Up to round 4-3, Hard"},
+            {"password": "HEDUSAHEAD", "effect": "Up to round 4-4, Hard"},
+            {"password": "CHAMELEHON", "effect": "Up to round 4-5, Hard"},
+            {"password": "THRIDENT", "effect": "Up to round 4-6, Hard"}
+          ]
+        }
+      ]
+    }
   ]
 }

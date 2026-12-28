@@ -195,5 +195,42 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "2c828e46",
+        "677206cb",
+        "82c55a36",
+        "acd08ce8",
+        "aea0786d"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "A, Down, B, Down, C, Down, A, B, Up, A, C, Up, B, C, Up",
+          "where": "Options screen",
+          "effect": "Makes the start at level codes work; a sound confirms it"
+        },
+        {
+          "name": "Start at Level 2 (Lava Powerhouse)",
+          "input": "Hold A, then press Start",
+          "where": "When starting the game, after the Level Select code",
+          "effect": "Starts at Lava Powerhouse"
+        },
+        {
+          "name": "Start at Level 3 (The Machine)",
+          "input": "Hold B, then press Start",
+          "where": "When starting the game, after the Level Select code",
+          "effect": "Starts at The Machine"
+        },
+        {
+          "name": "Start at Level 4 (Showdown)",
+          "input": "Hold C, then press Start",
+          "where": "When starting the game, after the Level Select code",
+          "effect": "Starts at Showdown"
+        }
+      ]
+    }
   ]
 }

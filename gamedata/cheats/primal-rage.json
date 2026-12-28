@@ -137,5 +137,27 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "2884c6d1"
+      ],
+      "codes": [
+        {
+          "name": "Extra Options",
+          "input": "Left, Up, Right, Right, Up, Left, Right, Right, Left, Left, Up",
+          "where": "Main menu, with the first item selected",
+          "effect": "Opens an Extra Options menu with bowling mode, no timer and other settings"
+        },
+        {
+          "name": "Fergus Mode",
+          "input": "Turn on the Okay Right? setting, then start a new game as Diablo",
+          "where": "Extra Options menu, opened with the Extra Options code",
+          "effect": "Fergus replaces the humans during matches, one at a time",
+          "note": "Does not work in every game mode"
+        }
+      ]
+    }
   ]
 }

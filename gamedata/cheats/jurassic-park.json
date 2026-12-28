@@ -502,5 +502,173 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "448341f6",
+        "64b8beb5",
+        "7b31deef",
+        "b44968e7",
+        "ec8e5783"
+      ],
+      "codes": [
+        {
+          "name": "Level and Sound Menu",
+          "input": "Hold A+C on controller 1, then press Start on controller 2",
+          "where": "Options menu",
+          "effect": "Unlocks a screen with LEVEL, PLAYER CONTROLS and SOUND; a sound confirms it",
+          "note": "Then open and leave the third line of the options menu to show it. Needs a second controller"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "448341f6",
+        "64b8beb5",
+        "7b31deef",
+        "b44968e7",
+        "ec8e5783"
+      ],
+      "lists": [
+        {
+          "name": "Cheat Mode",
+          "where": "Password screen",
+          "effect": "Turns on controller 2 cheats: the D-pad moves the character freely through walls, B refills life and all ammunition, holding A slows the game",
+          "note": "Needs a second controller. A and B apply to the default controls. SECOND CONTROLLER ENABLED confirms the password; enter it again to turn the cheats off",
+          "rows": [
+            {"password": "NYUKNYUK", "effect": "Enable controller 2 cheats"}
+          ]
+        },
+        {
+          "name": "View Credits",
+          "where": "Password screen",
+          "effect": "Shows the staff credits",
+          "rows": [
+            {"password": "FREIHEIT", "effect": "Staff credits"}
+          ]
+        },
+        {
+          "name": "Dr. Grant Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts as Dr. Grant at the given level and difficulty",
+          "rows": [
+            {"password": "0HHNSIDK", "effect": "Level 1, Easy"},
+            {"password": "0RJTRMA6", "effect": "Level 1, Normal"},
+            {"password": "08BI9UR7", "effect": "Level 1, Hard"},
+            {"password": "2BINHKE9", "effect": "Level 2, Normal"},
+            {"password": "277166RO", "effect": "Level 2, Hard"},
+            {"password": "2QMH7DB2", "effect": "Level 2, Hard"},
+            {"password": "4LBVGIIN", "effect": "Level 3, Normal"},
+            {"password": "4BFP64V0", "effect": "Level 3, Hard"},
+            {"password": "4SNP67FC", "effect": "Level 3, Hard"},
+            {"password": "66RHEH2P", "effect": "Level 4, Normal"},
+            {"password": "64DHCDEF", "effect": "Level 4, Normal"},
+            {"password": "6QLNTNRR", "effect": "Level 4, Hard"},
+            {"password": "8KN0SHUU", "effect": "Level 5, Normal"},
+            {"password": "85BGLNTH", "effect": "Level 5, Easy"},
+            {"password": "8DCIDDR8", "effect": "Level 5, Hard"},
+            {"password": "A717MUP6", "effect": "Level 6, Easy"},
+            {"password": "AH745EJC", "effect": "Level 6, Hard"},
+            {"password": "A6C8EDJI", "effect": "Level 6, Hard"},
+            {"password": "CPLPHMMG", "effect": "Level 7, Normal"},
+            {"password": "C7UBL67U", "effect": "Level 7, Hard"},
+            {"password": "C7DH56B7", "effect": "Level 7, Hard"}
+          ]
+        },
+        {
+          "name": "Raptor Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts as the Raptor at the given level and difficulty",
+          "note": "Numbered like the Grant levels; the Raptor has no level 3 or 6",
+          "rows": [
+            {"password": "G21G0014", "effect": "Level 1, Easy"},
+            {"password": "G21G0025", "effect": "Level 1, Normal"},
+            {"password": "G21G0036", "effect": "Level 1, Hard"},
+            {"password": "I21G0016", "effect": "Level 2, Easy"},
+            {"password": "I21G0027", "effect": "Level 2, Normal"},
+            {"password": "I21G0038", "effect": "Level 2, Hard"},
+            {"password": "K21G0018", "effect": "Level 4, Easy"},
+            {"password": "K21G0029", "effect": "Level 4, Normal"},
+            {"password": "K21G003A", "effect": "Level 4, Hard"},
+            {"password": "M21G001A", "effect": "Level 5, Easy"},
+            {"password": "M21G002B", "effect": "Level 5, Normal"},
+            {"password": "M21G003C", "effect": "Level 5, Hard"},
+            {"password": "O21G001C", "effect": "Level 7, Easy"},
+            {"password": "O21G002D", "effect": "Level 7, Normal"},
+            {"password": "O21G003E", "effect": "Level 7, Hard"}
+          ]
+        },
+        {
+          "name": "Master Password",
+          "where": "Password screen",
+          "effect": "Starts at the chosen level as Dr. Grant or the Raptor on Normal difficulty",
+          "note": "First blank: G for Grant or R for the Raptor. Second blank for Grant: 1 to 6 for levels 2 to 7, 7 for the ending. For the Raptor: 1 to 4 for levels 2, 4, 5 and 7, 5 for the ending",
+          "rows": [
+            {"password": "JP_0_ARK", "effect": "Chosen character and level"}
+          ]
+        },
+        {
+          "name": "No Weapons Passwords",
+          "where": "Password screen",
+          "effect": "Starts as Dr. Grant with no weapons at the given level and difficulty",
+          "rows": [
+            {"password": "00000011", "effect": "Level 1, Easy"},
+            {"password": "00000022", "effect": "Level 1, Normal"},
+            {"password": "00000033", "effect": "Level 1, Hard"},
+            {"password": "20000013", "effect": "Level 2, Easy"},
+            {"password": "20000024", "effect": "Level 2, Normal"},
+            {"password": "20000035", "effect": "Level 2, Hard"},
+            {"password": "40000015", "effect": "Level 3, Easy"},
+            {"password": "40000026", "effect": "Level 3, Normal"},
+            {"password": "40000037", "effect": "Level 3, Hard"},
+            {"password": "60000017", "effect": "Level 4, Easy"},
+            {"password": "60000028", "effect": "Level 4, Normal"},
+            {"password": "60000039", "effect": "Level 4, Hard"},
+            {"password": "80000019", "effect": "Level 5, Easy"},
+            {"password": "8000002A", "effect": "Level 5, Normal"},
+            {"password": "8000003B", "effect": "Level 5, Hard"},
+            {"password": "A000001B", "effect": "Level 6, Easy"},
+            {"password": "A000002C", "effect": "Level 6, Normal"},
+            {"password": "A000003D", "effect": "Level 6, Hard"},
+            {"password": "C000001D", "effect": "Level 7, Easy"},
+            {"password": "C000002E", "effect": "Level 7, Normal"},
+            {"password": "C000003F", "effect": "Level 7, Hard"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts with the given character, level and difficulty, or shows the ending or credits",
+          "rows": [
+            {"password": "BLUESKY1", "effect": "View the credits"},
+            {"password": "JPG01ARK", "effect": "Dr. Grant, Level 2 (power station), Normal, 25 of each weapon"},
+            {"password": "JPG02ARK", "effect": "Dr. Grant, Level 3 (river with the boat), Normal, 25 of each weapon"},
+            {"password": "JPG03ARK", "effect": "Dr. Grant, Level 4 (pump tunnels), Normal, 25 of each weapon"},
+            {"password": "JPG04ARK", "effect": "Dr. Grant, Level 5 (canyon), Normal, 25 of each weapon"},
+            {"password": "JPG05ARK", "effect": "Dr. Grant, Level 6 (volcano), Normal, 25 of each weapon"},
+            {"password": "JPG06ARK", "effect": "Dr. Grant, Level 7 (visitor center), Normal, 25 of each weapon"},
+            {"password": "JPG07ARK", "effect": "Ending for Dr. Grant"},
+            {"password": "JPR01ARK", "effect": "Raptor, Level 2 (power station), Normal"},
+            {"password": "JPR02ARK", "effect": "Raptor, Level 4 (pump tunnels), Normal"},
+            {"password": "JPR03ARK", "effect": "Raptor, Level 5 (canyon), Normal"},
+            {"password": "JPR04ARK", "effect": "Raptor, Level 7 (visitor center), Normal"},
+            {"password": "JPR05ARK", "effect": "Ending for the Raptor"},
+            {"password": "2BINHKD8", "effect": "Dr. Grant, Level 2, Easy"},
+            {"password": "277166QN", "effect": "Dr. Grant, Level 2, Normal"},
+            {"password": "4LBVGIHM", "effect": "Dr. Grant, Level 3, Easy"},
+            {"password": "4BFP64UV", "effect": "Dr. Grant, Level 3, Normal"},
+            {"password": "66RHEH1O", "effect": "Dr. Grant, Level 4, Easy"},
+            {"password": "8KN0SHTT", "effect": "Dr. Grant, Level 5, Easy"},
+            {"password": "85BGLNUI", "effect": "Dr. Grant, Level 5, Normal"},
+            {"password": "AH745EIB", "effect": "Dr. Grant, Level 6, Normal"},
+            {"password": "CPLPHMLF", "effect": "Dr. Grant, Level 7, Easy"},
+            {"password": "C7UBL66T", "effect": "Dr. Grant, Level 7, Normal"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -1,0 +1,17 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "97add5bd"
+      ],
+      "codes": [
+        {
+          "name": "Exit Match",
+          "input": "A+B+C",
+          "where": "During a match",
+          "effect": "Leaves the match, which counts as a loss"
+        }
+      ]
+    }
+  ]
+}

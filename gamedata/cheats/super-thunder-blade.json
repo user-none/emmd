@@ -1,0 +1,36 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "8bd77836",
+        "b13087ee"
+      ],
+      "codes": [
+        {
+          "name": "Start at Level 2",
+          "input": "A, Up, Down, Left, Right, Right, Left, Down, Up, Start",
+          "where": "Title screen",
+          "effect": "The CONTINUE item in the menu starts at level 2"
+        },
+        {
+          "name": "Start at Level 3",
+          "input": "A, A, Up, Down, Left, Right, Right, Left, Down, Up, Start",
+          "where": "Title screen",
+          "effect": "The CONTINUE item in the menu starts at level 3"
+        },
+        {
+          "name": "Start at Level 4",
+          "input": "A, A, A, Up, Down, Left, Right, Right, Left, Down, Up, Start",
+          "where": "Title screen",
+          "effect": "The CONTINUE item in the menu starts at level 4"
+        },
+        {
+          "name": "Extra Lives",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Main menu, with Options highlighted, after one of the Start at Level codes",
+          "effect": "Gives extra lives; a panda face appears by the player count"
+        }
+      ]
+    }
+  ]
+}

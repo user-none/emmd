@@ -26,5 +26,33 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "59abe7f9",
+        "d8298eb9"
+      ],
+      "lists": [
+        {
+          "name": "Invincibility",
+          "where": "High score name entry, after a game",
+          "effect": "The ship is never lost",
+          "note": "The two names must stand in the top two rows of the table, the first one on top. Then press Reset, wait for the title and start a new game",
+          "rows": [
+            {"password": "ARM, OUR", "effect": "Invincibility"}
+          ]
+        },
+        {
+          "name": "Unlimited Lives",
+          "where": "High score name entry, after a game",
+          "effect": "The game goes on however often the ship is lost",
+          "note": "The two names must stand in the top two rows of the table, the first one on top. Then press Reset, wait for the title and start a new game",
+          "rows": [
+            {"password": "OLD, AGE", "effect": "Unlimited lives"}
+          ]
+        }
+      ]
+    }
   ]
 }

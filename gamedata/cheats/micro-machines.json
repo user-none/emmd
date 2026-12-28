@@ -1,0 +1,81 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "50081a0b",
+        "54e4cff1",
+        "7ffbd1ad",
+        "82fe2d3f",
+        "e5cf560d"
+      ],
+      "codes": [
+        {
+          "name": "Fast Car",
+          "input": "Up, Down, A, B, Left, Right, C, Start",
+          "where": "During a race, paused or not",
+          "effect": "Makes the player's car half again as fast"
+        },
+        {
+          "name": "Expert Mode",
+          "input": "Left, Right, Left, Right, Up, Down, Start, Down",
+          "where": "During a race, paused or not",
+          "effect": "Raises the difficulty"
+        },
+        {
+          "name": "Super Expert Mode",
+          "input": "Left, Down, Up, Down, Right, Down, A, Down",
+          "where": "During a race, paused or not",
+          "effect": "Raises the difficulty further than Expert Mode"
+        },
+        {
+          "name": "Increased Traction",
+          "input": "A, Up, B, Down, C, Left, Start, Right",
+          "where": "During a race, paused or not",
+          "effect": "Doubles the grip of the player's car"
+        },
+        {
+          "name": "Infinite Lives",
+          "input": "B, Down, C, Down, Up, Down, Left, Down",
+          "where": "During a race, paused or not",
+          "effect": "Lives never run out"
+        },
+        {
+          "name": "Bad Collisions",
+          "input": "C, Up, Left, Right, A, B, A, C",
+          "where": "During a race, paused or not",
+          "effect": "Collisions hit harder"
+        },
+        {
+          "name": "No Collisions",
+          "input": "Up, Left, Right, Down, C, A, B, Start",
+          "where": "While paused",
+          "effect": "Cars pass through each other"
+        },
+        {
+          "name": "Slow Opponents",
+          "input": "C, A, B, Start, Right, Up, Left, Down",
+          "where": "While paused",
+          "effect": "Halves the speed of the other cars"
+        },
+        {
+          "name": "Slippery Opponents",
+          "input": "Down, Right, Up, Left, Start, C, A, B",
+          "where": "While paused",
+          "effect": "Halves the grip of the other cars"
+        },
+        {
+          "name": "Stop Opponents",
+          "input": "Start, A, B, C, Start, Up, Left, Right",
+          "where": "While paused",
+          "effect": "Stops all other cars"
+        },
+        {
+          "name": "Easy Mode",
+          "input": "Start, Up, Right, Left, Start, Up, Right, Left",
+          "where": "While paused",
+          "effect": "Lowers the difficulty"
+        }
+      ]
+    }
+  ]
+}

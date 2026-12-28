@@ -403,5 +403,27 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0d07d0ef",
+        "67db982a",
+        "75af3d59",
+        "904fa047",
+        "b94cf31b",
+        "bec8eb5a",
+        "e6688b66",
+        "f85cc51f"
+      ],
+      "codes": [
+        {
+          "name": "Slow Motion",
+          "input": "Start, then hold B",
+          "where": "On the map and in other scenes that can be paused",
+          "effect": "Runs the game in slow motion while B is held"
+        }
+      ]
+    }
   ]
 }

@@ -38,5 +38,42 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "a2990031"
+      ],
+      "codes": [
+        {
+          "name": "99 Credits",
+          "input": "Left, Left, Left, Up, Down, Right, Left, Right",
+          "where": "Opening scene after pressing Start on the title menu, before the first stage",
+          "effect": "Gives 99 credits; a tone confirms the code",
+          "note": "The scene lasts about 9 seconds and is not shown on the lowest difficulty"
+        },
+        {
+          "name": "Expert Mode",
+          "input": "Up, Down, Left, Left, Right, Right, Up, Down",
+          "where": "Attract mode, during the demonstration play",
+          "effect": "Raises the difficulty with faster enemies; a tone confirms the code",
+          "note": "Opening the options menu turns it off"
+        },
+        {
+          "name": "Weapon Power Up",
+          "input": "A, B, A, Down",
+          "where": "While paused",
+          "effect": "Raises the weapon power one step, up to three",
+          "note": "Each further press of Down adds another step"
+        },
+        {
+          "name": "Speed Up",
+          "input": "C, B, C, Up",
+          "where": "While paused",
+          "effect": "Raises the ship's speed one step, up to six",
+          "note": "Each further press of Up adds another step"
+        }
+      ]
+    }
   ]
 }

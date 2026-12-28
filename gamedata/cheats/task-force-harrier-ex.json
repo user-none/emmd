@@ -161,5 +161,34 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "c8bb0257",
+        "e9a54eed"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Options",
+          "input": "Up, Down, Left, Right, A, B, A, C, B",
+          "where": "Title screen",
+          "effect": "Adds Muteki (invincibility) and Window (screen size) to the configuration screen, and enables the Level Skip and Slow Motion codes"
+        },
+        {
+          "name": "Level Skip",
+          "input": "A",
+          "where": "While paused, after the Cheat Options code",
+          "effect": "Skips to the next level"
+        },
+        {
+          "name": "Slow Motion",
+          "input": "B",
+          "where": "While paused, after the Cheat Options code",
+          "effect": "Moves the game on by one step and pauses again",
+          "note": "Tap B rapidly for slow motion"
+        }
+      ]
+    }
   ]
 }

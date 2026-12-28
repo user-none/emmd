@@ -49,5 +49,50 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "10ec03f3",
+        "b599b9f9"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Arcade password screen",
+          "note": "Start types a letter and A deletes; then choose Exit and Start Game",
+          "rows": [
+            {"password": "KETNAMLG", "effect": "Level 1"},
+            {"password": "RROMBEUU", "effect": "Level 2"},
+            {"password": "ITMALGNL", "effect": "Level 3"},
+            {"password": "SVLROAKA", "effect": "Level 4"},
+            {"password": "ZIUJKCHT", "effect": "Level 5"},
+            {"password": "TZKAISAO", "effect": "Level 6"},
+            {"password": "AEEBIAJL", "effect": "Level 7"},
+            {"password": "TSAOTTCY", "effect": "Level 8"},
+            {"password": "IALKTAIA", "effect": "Level 9"},
+            {"password": "SZAINBHN", "effect": "Level 10"},
+            {"password": "ZADMIAOM", "effect": "Level 11"},
+            {"password": "TGAINRKI", "effect": "Level 12"},
+            {"password": "AYRNCDIN", "effect": "Level 13"},
+            {"password": "AEOILNNV", "effect": "Level 16"},
+            {"password": "YUYUSIHD", "effect": "Level 18"},
+            {"password": "ATTSVNAN", "effect": "Level 19"},
+            {"password": "MAOTAANY", "effect": "Level 20"},
+            {"password": "REVOEMAG", "effect": "The game plays itself from the start to the ending"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Arcade password screen",
+          "note": "Start types a letter and A deletes; then choose Exit and Start Game",
+          "rows": [
+            {"password": "GATTSVTT", "effect": "Level 14"},
+            {"password": "YBFCEAUA", "effect": "Level 15"},
+            {"password": "GMLCAMOA", "effect": "Level 17"}
+          ]
+        }
+      ]
+    }
   ]
 }

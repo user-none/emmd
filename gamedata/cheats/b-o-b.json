@@ -67,5 +67,107 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "e9310d3b",
+        "eaa2acb7"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Mode",
+          "input": "On controller 2: B",
+          "where": "First intro screen after power on, when 'Foley High Tech Systems' appears, before pressing Start",
+          "effect": "Every level starts with weapons filled to 99 and remotes to 9; also turns on the Level Number Passwords",
+          "note": "Press it within about 4 seconds; a chime confirms the code"
+        },
+        {
+          "name": "Password Bonus Items",
+          "input": "Enter any level password with its second digit changed to 9",
+          "where": "Password screen",
+          "effect": "Starts that level with 25 more for each weapon, one more of each remote and another bonus"
+        },
+        {
+          "name": "Level Number Passwords",
+          "input": "Enter a password from 123401 to 123450; the last two digits are the level",
+          "where": "Password screen, after the Cheat Mode code",
+          "effect": "Starts at the level given by the last two digits"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "e9310d3b",
+        "eaa2acb7"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, from CONTINUE on the title menu",
+          "effect": "Starts at the given level",
+          "note": "Press Start again on the NEXT PASSWORD screen",
+          "rows": [
+            {"password": "171058", "effect": "Goth 2"},
+            {"password": "950745", "effect": "Goth 3"},
+            {"password": "472149", "effect": "Goth 4"},
+            {"password": "672451", "effect": "Anciena 1"},
+            {"password": "272578", "effect": "Anciena 2"},
+            {"password": "652074", "effect": "Anciena 3"},
+            {"password": "265648", "effect": "Anciena 4"},
+            {"password": "462893", "effect": "Anciena 5"},
+            {"password": "583172", "effect": "Anciena 6"},
+            {"password": "743690", "effect": "Ultraworld 1"},
+            {"password": "103928", "effect": "Ultraworld 2"},
+            {"password": "144895", "effect": "Ultraworld 3"},
+            {"password": "775092", "effect": "Ultraworld 4"},
+            {"password": "481376", "effect": "Ultraworld 5"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen, from CONTINUE on the title menu",
+          "effect": "Starts at the given part of a level",
+          "note": "Press Start again on the NEXT PASSWORD screen",
+          "rows": [
+            {"password": "530237", "effect": "Goth 1, part 2"},
+            {"password": "960379", "effect": "Goth 1, part 3"},
+            {"password": "670512", "effect": "Goth 2, part 2"},
+            {"password": "862341", "effect": "Goth 2, part 3"},
+            {"password": "110674", "effect": "Goth 3, part 2"},
+            {"password": "901588", "effect": "Goth 3, part 3"},
+            {"password": "072251", "effect": "Goth 4, part 2"},
+            {"password": "711984", "effect": "Goth 4, part 3"},
+            {"password": "361497", "effect": "Goth 4, part 4"},
+            {"password": "361687", "effect": "Anciena 1, part 2"},
+            {"password": "570836", "effect": "Anciena 1, part 3"},
+            {"password": "481773", "effect": "Anciena 2, part 2"},
+            {"password": "605237", "effect": "Anciena 2, part 3"},
+            {"password": "633059", "effect": "Anciena 3, part 2"},
+            {"password": "683349", "effect": "Anciena 3, part 3"},
+            {"password": "302653", "effect": "Anciena 4, part 2"},
+            {"password": "370439", "effect": "Anciena 4, part 3"},
+            {"password": "382975", "effect": "Anciena 5, part 2"},
+            {"password": "103495", "effect": "Anciena 5, part 3"},
+            {"password": "752790", "effect": "Anciena 6, part 2"},
+            {"password": "574132", "effect": "Anciena 6, part 3"},
+            {"password": "614906", "effect": "Ultraworld 1, part 2"},
+            {"password": "863769", "effect": "Ultraworld 1, part 3"},
+            {"password": "574471", "effect": "Ultraworld 2, part 2"},
+            {"password": "605463", "effect": "Ultraworld 2, part 3"},
+            {"password": "704526", "effect": "Ultraworld 3, part 2"},
+            {"password": "713852", "effect": "Ultraworld 3, part 3"},
+            {"password": "905781", "effect": "Ultraworld 4, part 2"},
+            {"password": "575381", "effect": "Ultraworld 4, part 3"},
+            {"password": "635184", "effect": "Ultraworld 5, part 2"},
+            {"password": "401139", "effect": "Ultraworld 5, part 3"},
+            {"password": "845527", "effect": "Ultraworld 5, part 4"},
+            {"password": "000000", "effect": "First level"}
+          ]
+        }
+      ]
+    }
   ]
 }

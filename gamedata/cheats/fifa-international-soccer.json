@@ -52,5 +52,28 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "bddbb763"
+      ],
+      "lists": [
+        {
+          "name": "EA All Stars Team",
+          "where": "Password screen, with Play Mode set to Restore in Game Setup",
+          "effect": "Plays as the EA All Stars team with the given record",
+          "note": "The asterisk at the end of the last password is part of it",
+          "rows": [
+            {"password": "CGKXWB4Y", "effect": "Record 1-0"},
+            {"password": "CGKXWH6Q", "effect": "Record 2-0"},
+            {"password": "CYDCWRPWQ", "effect": "Record 3-0"},
+            {"password": "CYDCWZ60W", "effect": "Record 4-0"},
+            {"password": "CYDCW361BQ", "effect": "Record 5-0"},
+            {"password": "J+RCW5H1G*", "effect": "Record 6-0"}
+          ]
+        }
+      ]
+    }
   ]
 }

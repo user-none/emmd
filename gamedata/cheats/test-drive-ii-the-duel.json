@@ -12,5 +12,20 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "f9bdf8c5"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Options",
+          "input": "A+B+C",
+          "where": "While driving",
+          "effect": "Stops the drive and opens a menu with sound and music settings, quit and resume driving"
+        }
+      ]
+    }
   ]
 }

@@ -389,5 +389,107 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "f9394e97",
+        "afe05eee",
+        "27e22795",
+        "6382b2c5"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Up, Down, Left, Right",
+          "where": "Title screen",
+          "effect": "Unlocks the level select; a chime confirms it",
+          "note": "Then hold A and press Start to open the level select"
+        },
+        {
+          "name": "Level Select (A Held)",
+          "input": "Hold A, then Up, Down, Left, Right, Start",
+          "where": "Title screen",
+          "effect": "Opens the level select; a chime confirms it",
+          "note": "Keep A held for the whole sequence"
+        },
+        {
+          "name": "Debug Mode",
+          "input": "Up, C, Down, C, Left, C, Right, C",
+          "where": "Title screen",
+          "effect": "Turns on debug mode with coordinates and an object count on screen, and the pause functions",
+          "note": "Then hold A and press Start, keeping A held until play begins"
+        },
+        {
+          "name": "Debug Mode (Alternate)",
+          "input": "C, C, C, C, Up, Down, Left, Right",
+          "where": "Title screen",
+          "effect": "Same as Debug Mode; a chime confirms it",
+          "note": "Then hold A and press Start, keeping A held until play begins"
+        },
+        {
+          "name": "Debug Mode: Place Objects",
+          "input": "B",
+          "where": "During play in debug mode",
+          "effect": "Turns Sonic into an object that can be placed in the level",
+          "note": "A changes the object, C places it, B returns to Sonic"
+        },
+        {
+          "name": "Pause: Slow Motion",
+          "input": "Hold B",
+          "where": "While paused, after the Debug Mode code",
+          "effect": "Runs the game slowly while B is held"
+        },
+        {
+          "name": "Pause: Frame Advance",
+          "input": "C",
+          "where": "While paused, after the Debug Mode code",
+          "effect": "Moves the game forward one frame"
+        },
+        {
+          "name": "Pause: Restart",
+          "input": "A",
+          "where": "While paused, after the Debug Mode code",
+          "effect": "Returns to the title screen"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "f9394e97"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Credits (Japanese Console)",
+          "input": "C, C, C, C, C, C, Up, Down, Left, Right",
+          "where": "Title screen on a Japanese console",
+          "effect": "Unlocks a hidden text and sounds 9E and 9F of the sound test",
+          "note": "Hold A+B+C+Down as the credits start to show the hidden text"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "afe05eee",
+        "27e22795",
+        "6382b2c5"
+      ],
+      "codes": [
+        {
+          "name": "Level Select (Japanese Console)",
+          "input": "Up, Down, Down, Down, Left, Right",
+          "where": "Title screen on a Japanese console",
+          "effect": "Unlocks the level select",
+          "note": "Then hold A and press Start to open the level select"
+        },
+        {
+          "name": "Hidden Credits (Japanese Console)",
+          "input": "C, C, C, C, C, C, Up, Down, Down, Down, Left, Right",
+          "where": "Title screen on a Japanese console",
+          "effect": "Unlocks a hidden text and sounds 9E and 9F of the sound test",
+          "note": "Hold A+B+C+Down as the credits start to show the hidden text"
+        }
+      ]
+    }
   ]
 }

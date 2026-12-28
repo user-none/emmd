@@ -215,5 +215,40 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "4ff37e66",
+        "ccafe00e"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Title screen with the START and OPTION entries",
+          "effect": "Opens a stage select from 1 to 20",
+          "note": "Left and Right change the stage, Start begins"
+        },
+        {
+          "name": "Extra Missiles (Stages 3, 13, 16)",
+          "input": "Hold Left, then press B",
+          "where": "Refueling scene at the end of stage 3, 13 or 16, before RELOAD WEAPONS appears",
+          "effect": "The reload gives 100 missiles instead of 50"
+        },
+        {
+          "name": "Extra Missiles (Stages 5, 11, 21)",
+          "input": "Hold Right, then press B",
+          "where": "Refueling scene at the end of stage 5, 11 or 21, before RELOAD WEAPONS appears",
+          "effect": "The reload gives 100 missiles instead of 50"
+        },
+        {
+          "name": "Extra Missiles (Stages 9, 19)",
+          "input": "B",
+          "where": "Refueling scene at the end of stage 9 or 19, before RELOAD WEAPONS appears",
+          "effect": "The reload gives 100 missiles instead of 50"
+        }
+      ]
+    }
   ]
 }

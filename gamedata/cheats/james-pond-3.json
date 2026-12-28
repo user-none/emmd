@@ -120,5 +120,46 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "26f64b2a"
+      ],
+      "lists": [
+        {
+          "name": "Cheat Passwords",
+          "where": "Password screen",
+          "note": "Passwords are picture symbols; C changes the color. Then choose the door in the bottom row and START in the menu. All but the Red Skull one also let you use the second character, a frog, from the start",
+          "rows": [
+            {"password": "Red Cheese, Yellow Mouse, Green Cat, Blue Dog, Red Fish", "effect": "Invincibility"},
+            {"password": "Red Cheese, Yellow Mouse, Green Cat, Blue Dog, Red Book", "effect": "Whole map unlocked"},
+            {"password": "Red Cheese, Yellow Mouse, Green Cat, Blue Dog, Red Teacup", "effect": "All cheese mines and Stiltanium machines destroyed"},
+            {"password": "Red Cheese, Yellow Mouse, Green Cat, Blue Dog, Red Star", "effect": "Start with five units of energy"},
+            {"password": "Red Cheese, Yellow Mouse, Green Cat, Blue Dog, Red Skull", "effect": "Start with one unit of energy and one life"},
+            {"password": "Red Cheese, Yellow Mouse, Green Cat, Blue Dog, Red Dog", "effect": "Always have the X-ray specs"},
+            {"password": "Red Cheese, Yellow Mouse, Green Cat, Blue Dog, Red Cupcake", "effect": "Always start with cupcakes for the fruit gun"}
+          ]
+        },
+        {
+          "name": "Super Password",
+          "where": "Password screen",
+          "note": "The password is picture symbols; C changes the color",
+          "rows": [
+            {"password": "Blue Fish, Green Wrench, Yellow Cat, Green Car, Yellow Cat, Yellow Cup, Yellow Cat, Green Car, Yellow Cat, Green Car, Yellow Lion, Green Diamond, Blue Diamond, Yellow Hammer, Blue Cheese, Green Arrow", "effect": "Map at Gouda Gully with 9 lives"}
+          ]
+        },
+        {
+          "name": "More Cheat Passwords",
+          "where": "Password screen",
+          "note": "Passwords are picture symbols; C changes the color. Then choose the door in the bottom row and START in the menu",
+          "rows": [
+            {"password": "Red Cheese, Yellow Mouse, Green Cat, Blue Dog", "effect": "The second character, a frog, can be used from the start"},
+            {"password": "Red Cheese, Yellow Mouse, Green Cat, Blue Dog, Red Heart", "effect": "Start with 9 lives"},
+            {"password": "Green Frog, Green Frog, Green Frog, Green Frog", "effect": "Play as the frog"}
+          ]
+        }
+      ]
+    }
   ]
 }

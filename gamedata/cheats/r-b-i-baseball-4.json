@@ -23,5 +23,60 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "fecf9b94"
+      ],
+      "lists": [
+        {
+          "name": "Secret Message",
+          "where": "Password screen, with Continue set to Yes in the options",
+          "effect": "Shows a Bible verse and a new password",
+          "note": "The X in the new password stands for a digit: 2, 3, 4, 6 or 7",
+          "rows": [
+            {"password": "RBIBASEBALL4", "effect": "Secret message"}
+          ]
+        },
+        {
+          "name": "More Hidden Passwords",
+          "where": "Password screen, with Continue set to Yes in the options",
+          "effect": "Opens hidden messages, teams and tests",
+          "rows": [
+            {"password": "BIBLE2AAAAAA", "effect": "Shows: Love the Lord your God with all your heart and with all your soul and with all your mind and with all your strength."},
+            {"password": "BIBLE3AAAAAA", "effect": "Shows: Love your neighbor as yourself."},
+            {"password": "BIBLE4AAAAAA", "effect": "Shows: Love never fails."},
+            {"password": "BIBLE6AAAAAA", "effect": "Shows: Jesus answered, \"I am the way and the truth and the life. No one comes to the Father except through me.\""},
+            {"password": "BIBLE7AAAAAA", "effect": "Shows: Grace and peace to you."},
+            {"password": "TENGENTEAMP2", "effect": "Extra teams TE and DR, two players"},
+            {"password": "TENGENTEAMPL", "effect": "Extra teams TE and DR, one player"},
+            {"password": "TENGENTEAMPO", "effect": "Extra teams TE and DR, one player (alternate)"},
+            {"password": "DUMBNORERROR", "effect": "Two player team selection without the extra teams"},
+            {"password": "MOBAAAAAAAAA", "effect": "Sprite test"},
+            {"password": "THEBADCODEAA", "effect": "Shows an error screen and stops the game"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "8f4e1005"
+      ],
+      "lists": [
+        {
+          "name": "More Hidden Passwords",
+          "where": "Password screen, with Continue set to Yes in the options",
+          "effect": "Opens hidden messages, teams and tests",
+          "rows": [
+            {"password": "TENGENTEAMP2", "effect": "Extra teams TE and DR, two players"},
+            {"password": "TENGENTEAMPL", "effect": "Extra teams TE and DR, one player"},
+            {"password": "TENGENTEAMPO", "effect": "Extra teams TE and DR, one player (alternate)"},
+            {"password": "DUMBNORERROR", "effect": "Two player team selection without the extra teams"},
+            {"password": "THEBADCODEAA", "effect": "Shows an error screen and stops the game"}
+          ]
+        }
+      ]
+    }
   ]
 }

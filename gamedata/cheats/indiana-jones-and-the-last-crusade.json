@@ -122,5 +122,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "3599a3fd",
+        "eb8f4374"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "A, B, C, B, C, A, C, A",
+          "where": "Logo and credit screens before the title, any after the first one",
+          "effect": "Opens a screen to choose level 1 to 5 and a starting point",
+          "note": "Left and Right change the level, Down leads to the starting point and Start leaves the screen"
+        }
+      ]
+    }
   ]
 }

@@ -32,5 +32,33 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "289da2c5"
+      ],
+      "lists": [
+        {
+          "name": "Cheat Mode",
+          "where": "Name and password entry",
+          "note": "Enter ZARKON as the name first",
+          "rows": [
+            {"password": "8AAACAA9999", "effect": "Start with maximum money and every ride, building and attraction available"}
+          ]
+        },
+        {
+          "name": "Money Names",
+          "where": "Name entry, when setting up a new theme park",
+          "effect": "Changes the starting money",
+          "note": "Enter these as the name, not as a password",
+          "rows": [
+            {"password": "ZARKON", "effect": "Start with 10,000,000 instead of 200,000"},
+            {"password": "LOSER", "effect": "Start with only 5,000 instead of 200,000"},
+            {"password": "KHADIBAKH", "effect": "Start with 10,000,000 instead of 200,000"}
+          ]
+        }
+      ]
+    }
   ]
 }

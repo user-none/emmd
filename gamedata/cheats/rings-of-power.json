@@ -116,5 +116,20 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "41fcc497"
+      ],
+      "codes": [
+        {
+          "name": "Alternate Logo",
+          "input": "Hold A+B+C+Down+Right+Start on controller 2",
+          "where": "While powering on",
+          "effect": "Shows a different logo"
+        }
+      ]
+    }
   ]
 }

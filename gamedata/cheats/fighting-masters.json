@@ -35,5 +35,41 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "39be80ec",
+        "5f51983b"
+      ],
+      "codes": [
+        {
+          "name": "Same Fighter Match",
+          "input": "Down+B",
+          "where": "Two player character select, with player 1 on the wanted fighter",
+          "effect": "Lets player 2 pick the same fighter as player 1",
+          "note": "Press both at exactly the same moment"
+        },
+        {
+          "name": "Sound Test",
+          "input": "Hold A+B on controller 2, then press Start on controller 1",
+          "where": "When starting a game from the title menu",
+          "effect": "Opens a test menu; its last entry plays music and sounds",
+          "note": "Keep the buttons held until the screen has faded. Needs a second controller"
+        },
+        {
+          "name": "Change Demo Fighter",
+          "input": "Hold Left+A+B",
+          "where": "Title screen, until a demonstration fight starts",
+          "effect": "Replaces the first fighter of the demonstration with another one"
+        },
+        {
+          "name": "Longer Demonstration",
+          "input": "Hold Right+A+C",
+          "where": "Title screen, until a demonstration fight starts",
+          "effect": "Makes the demonstration run much longer"
+        }
+      ]
+    }
   ]
 }

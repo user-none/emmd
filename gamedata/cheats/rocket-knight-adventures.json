@@ -252,5 +252,23 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "8eedfd51",
+        "a6efec47",
+        "d1c8c1c5"
+      ],
+      "codes": [
+        {
+          "name": "Record a Demo",
+          "input": "Up, Up, Up, Up, Up, Up, Up, Down, Left, Left, Left, Right",
+          "where": "While paused, at the point where recording should start",
+          "effect": "Records play as a demo that runs after a reset",
+          "note": "Wait for the Pause text to reverse. Press Reset to watch the demo"
+        }
+      ]
+    }
   ]
 }

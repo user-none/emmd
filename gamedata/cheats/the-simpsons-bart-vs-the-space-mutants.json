@@ -241,5 +241,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "c8620574",
+        "db70e8ca"
+      ],
+      "codes": [
+        {
+          "name": "Infinite Lives and Level Items",
+          "input": "B, A, C, Down, Up, Right",
+          "where": "Title screen, before pressing Start",
+          "effect": "Lives are not lost, and two extra items go to the next and the previous level"
+        }
+      ]
+    }
   ]
 }

@@ -158,5 +158,81 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "6511aa61",
+        "ce464f0e"
+      ],
+      "lists": [
+        {
+          "name": "Level Select",
+          "where": "Password screen in the options",
+          "effect": "Turns on the round select",
+          "note": "Then return to the title screen and choose GAME START",
+          "rows": [
+            {"password": "ILOVEU", "effect": "Level select"}
+          ]
+        },
+        {
+          "name": "Time Attack Mode",
+          "where": "Password screen in the options",
+          "effect": "Turns on time attack mode",
+          "note": "Then return to the title screen and choose GAME START",
+          "rows": [
+            {"password": "DOFEEL", "effect": "Time attack"}
+          ]
+        },
+        {
+          "name": "Boss Mode",
+          "where": "Password screen in the options",
+          "effect": "Turns on boss rush mode",
+          "note": "Then return to the title screen and choose GAME START",
+          "rows": [
+            {"password": "MUSEUM", "effect": "Boss rush mode"}
+          ]
+        },
+        {
+          "name": "Copyright Message",
+          "where": "Password screen in the options",
+          "effect": "Shows a copyright message",
+          "rows": [
+            {"password": "AGES", "effect": "Copyright message"}
+          ]
+        },
+        {
+          "name": "Disable All Codes",
+          "where": "Password screen in the options",
+          "effect": "Turns every code off",
+          "rows": [
+            {"password": "XXXXXX", "effect": "All codes off"}
+          ]
+        },
+        {
+          "name": "Expert Mode",
+          "where": "Password screen in the options",
+          "effect": "Sets the difficulty to Super; starts with one star of energy and no spare lives",
+          "rows": [
+            {"password": "SUPER", "effect": "Expert mode"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "ce464f0e"
+      ],
+      "lists": [
+        {
+          "name": "Villain Scene",
+          "where": "Password screen in the options",
+          "effect": "Shows a scene with the villain above a planet",
+          "rows": [
+            {"password": "VALDI", "effect": "Villain scene"}
+          ]
+        }
+      ]
+    }
   ]
 }

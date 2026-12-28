@@ -491,5 +491,45 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "a45da893",
+        "f2363a4a"
+      ],
+      "lists": [
+        {
+          "name": "Championship and Sega Bowl Passwords",
+          "where": "Password screen, with League as the game type",
+          "effect": "Starts with the given team in the given game",
+          "rows": [
+            {"password": "UX3T555HIA", "effect": "Philadelphia, Sega Bowl"},
+            {"password": "120T555HIA", "effect": "Washington, Sega Bowl"},
+            {"password": "ZABS555DII", "effect": "San Francisco, championship"},
+            {"password": "ZABT555HII", "effect": "San Francisco, Sega Bowl"},
+            {"password": "MABS555DIA", "effect": "Los Angeles (AM), championship"},
+            {"password": "MABT555HIA", "effect": "Los Angeles (AM), Sega Bowl"},
+            {"password": "UX3S555DIA", "effect": "Philadelphia, championship"},
+            {"password": "NAAS555DKA", "effect": "Los Angeles (NA), championship"},
+            {"password": "NAAT555HKA", "effect": "Los Angeles (NA), Sega Bowl"},
+            {"password": "HPOS555DIE", "effect": "Detroit, championship"},
+            {"password": "HP0T555HIE", "effect": "Detroit, Sega Bowl"},
+            {"password": "120S555DIA", "effect": "Washington, championship"}
+          ]
+        },
+        {
+          "name": "Password Creation",
+          "where": "Password screen, with League as the game type",
+          "effect": "Moves the team of a password to the given playoff round",
+          "note": "Not complete passwords: put the code between the first three and last two characters of any password the game has given",
+          "rows": [
+            {"password": "R555B", "effect": "First round"},
+            {"password": "S555D", "effect": "League championship"},
+            {"password": "T555H", "effect": "Sega Bowl"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -79,5 +79,32 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "24f1a3bb",
+        "55f13a00"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "DBBLGLLFCD", "effect": "Inca"},
+            {"password": "DBCLFGBDF2", "effect": "Water"},
+            {"password": "DBDKKJJLKR", "effect": "Jungle"},
+            {"password": "DBFGCDMBTG", "effect": "Volcano"}
+          ]
+        },
+        {
+          "name": "Final Confrontation",
+          "where": "Password screen",
+          "rows": [
+            {"password": "THSKCF", "effect": "Final confrontation with the Skullmaster"}
+          ]
+        }
+      ]
+    }
   ]
 }

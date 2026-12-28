@@ -137,5 +137,39 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "3044460c",
+        "f800c814"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Options",
+          "input": "C",
+          "where": "Title screen",
+          "effect": "Opens a menu with difficulty, music and other settings"
+        },
+        {
+          "name": "No Time Limit",
+          "input": "Up, Left, Down, A, B, Right, Left, Down, A",
+          "where": "Title screen",
+          "effect": "Stops the level timer"
+        },
+        {
+          "name": "Invincibility",
+          "input": "Up, Up, Left, Right, Right, Down, B, B, A",
+          "where": "Title screen",
+          "effect": "The player loses no energy"
+        },
+        {
+          "name": "Hidden Selection Screen",
+          "input": "Up, Down, Left, Right, A, A, B, Down, Up, Start",
+          "where": "Title screen",
+          "effect": "Opens a hidden selection screen instead of the game"
+        }
+      ]
+    }
   ]
 }

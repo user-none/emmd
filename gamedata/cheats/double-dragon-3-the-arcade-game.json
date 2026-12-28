@@ -118,5 +118,42 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "b36ab75c"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Options",
+          "input": "A+B+C",
+          "where": "Title screen with the scrolling background",
+          "effect": "Opens a hidden options menu with Coins, Sound Test, Start Men and Music",
+          "note": "Works on either controller"
+        },
+        {
+          "name": "Start with Weapon 1",
+          "input": "A, Up, B, Left, C, Left",
+          "where": "Title screen",
+          "effect": "The first character starts with weapon 1; a sound confirms the code",
+          "note": "Works on either controller. Release each button before the next"
+        },
+        {
+          "name": "Start with Weapon 2",
+          "input": "B, Down, C, Right, A, B",
+          "where": "Title screen",
+          "effect": "The first character starts with weapon 2; a sound confirms the code",
+          "note": "Works on either controller. Release each button before the next"
+        },
+        {
+          "name": "Four Extra Fighters",
+          "input": "A, Down, A, Up, Right, A",
+          "where": "Title screen",
+          "effect": "Both players start with four extra fighters; a sound confirms the code",
+          "note": "Works on either controller. Release each button before the next"
+        }
+      ]
+    }
   ]
 }

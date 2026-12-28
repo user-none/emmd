@@ -1,0 +1,74 @@
+{
+  "passwords": [
+    {
+      "crc32": [
+        "23f603f5",
+        "6fb49ff8",
+        "852dd0b5",
+        "de1f0797"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password in the options",
+          "effect": "Starts at the given level",
+          "note": "Done ends the entry; then choose Exit and Start",
+          "rows": [
+            {"password": "LFr8vtKug", "effect": "Docking Bay 2"},
+            {"password": "DDq8*tLng", "effect": "Bridge 1"},
+            {"password": "HFr8*tLng", "effect": "Engineering 1"},
+            {"password": "HHoduvNng", "effect": "Engineering 2"},
+            {"password": "?rvd-vPn4", "effect": "Engineering 3"},
+            {"password": "bDq*-vOvT", "effect": "Engineering 4"},
+            {"password": "V86*CrP!2", "effect": "Greenhouse 1"},
+            {"password": "GLq*-vPv2", "effect": "Greenhouse 2"},
+            {"password": "?r)*u*rrk", "effect": "Greenhouse 3"},
+            {"password": "DDq8vNLng", "effect": "Bridge 1"},
+            {"password": "TPu8uvLgk", "effect": "Bridge 2"},
+            {"password": "PFr*-vKqx", "effect": "Reactor 1"},
+            {"password": "HDq*-vKqx", "effect": "Reactor 2"},
+            {"password": "NUq8uPKgR", "effect": "High Rise Rooftop"},
+            {"password": "Rzr5uPxvM", "effect": "High Rise Floor 164"},
+            {"password": "aHqXuvDmE", "effect": "High Rise Floor 163"},
+            {"password": "OvK7C8?vk", "effect": "High Rise Floor 162"},
+            {"password": "GLo7CrHv!", "effect": "High Rise Floor 161"},
+            {"password": "?rpQsrHv7", "effect": "High Rise Floor 160"},
+            {"password": "TLFX/oxkQ", "effect": "High Rise Floor 159"},
+            {"password": "E*hUt)Bk7", "effect": "High Rise Floor 158"},
+            {"password": "cLtXtox!7", "effect": "High Rise Floor 157"},
+            {"password": "Tr)5--Dr!", "effect": "High Rise Floor 156"},
+            {"password": "?Pr5--Dr!", "effect": "High Rise Floor 155"},
+            {"password": "GrozCoHpj", "effect": "High Rise Floor 154"},
+            {"password": "GLpUsoHhj", "effect": "High Rise Floor 153"},
+            {"password": "?ro5--?FQ", "effect": "High Rise Floor 152"},
+            {"password": "TLFXCoxo7", "effect": "High Rise Floor 151"},
+            {"password": "MLFXtxBh/", "effect": "Sub-Basement 1"},
+            {"password": "Tr)*4-?n!", "effect": "Sub-Basement 2"},
+            {"password": "TLp*7o?tk", "effect": "Sub-Basement 3"},
+            {"password": "crod!o?sE", "effect": "Sub-Basement 4"},
+            {"password": "cLJ*4-?vj", "effect": "Sub-Basement 5"},
+            {"password": "Dnpdmu)vS", "effect": "Sub-Basement 6"},
+            {"password": "KLLbm-NmQ", "effect": "Sub-Basement 7"},
+            {"password": "Orrf!oN!7", "effect": "Sub-Basement 8"},
+            {"password": "WLRd2a)kQ", "effect": "Sub-Basement 9"},
+            {"password": "x8b*2APo!", "effect": "Sub-Basement 10"},
+            {"password": "KLa*w6Oip", "effect": "Sub-Basement 11"},
+            {"password": "Gn9by6Npt", "effect": "Sub-Basement 12"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password in the options",
+          "effect": "Starts at the given level",
+          "note": "Done ends the entry; then choose Exit and Start",
+          "rows": [
+            {"password": "Highrise!", "effect": "High Rise Rooftop with 99 of every weapon"},
+            {"password": "Basement!", "effect": "Sub-Basement 1 with 99 of every weapon"},
+            {"password": "Boxing!!!", "effect": "High Rise Floor 150, a boxing ring, without weapons"},
+            {"password": "g8b*2APo!", "effect": "Sub-Basement 10 with one team member dead"}
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -107,5 +107,62 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "6bdb14ed",
+        "914ec662",
+        "d63e9f2d"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "note": "Left and Right choose the symbol, A changes its color, B places it, C goes back",
+          "rows": [
+            {"password": "Red + Sparkster, Green + Rocket Pack, Blue + Sparkster, Red + Gems, Red + Sparkster, Red + Sparkster, Blue + Sparkster, Green + Sword", "effect": "Level 1"},
+            {"password": "Green + Sparkster, Green + Rocket Pack, Yellow + Sparkster, Red + Gems, Red + Sparkster, Green + Sparkster, Blue + Sparkster, Yellow + Sword", "effect": "Level 2"},
+            {"password": "Yellow + Sparkster, Green + Rocket Pack, Yellow + Sparkster, Red + Gems, Red + Sparkster, Green + Sparkster, Red + Rocket Pack, Yellow + Sword", "effect": "Level 3"},
+            {"password": "Blue + Sparkster, Green + Rocket Pack, Green + Sparkster, Red + Gems, Red + Sparkster, Green + Gems, Green + Rocket Pack, Yellow + Rocket Pack", "effect": "Level 4"},
+            {"password": "Red + Rocket Pack, Green + Rocket Pack, Red + Sparkster, Red + Gems, Red + Sparkster, Green + Gems, Green + Rocket Pack, Yellow + Rocket Pack", "effect": "Level 5"},
+            {"password": "Green + Rocket Pack, Green + Rocket Pack, Red + Sparkster, Red + Gems, Yellow + Rocket Pack, Green + Gems, Red + Sword, Yellow + Rocket Pack", "effect": "Level 6, the last level"}
+          ]
+        },
+        {
+          "name": "Level Passwords by Difficulty",
+          "where": "Password screen",
+          "effect": "Starts at the given level and difficulty",
+          "note": "Left and Right choose the symbol, A changes its color, B places it, C goes back",
+          "rows": [
+            {"password": "Red + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Red + Gems, Blue + Rocket Pack, Blue + Sword, Red + Sword, Red + Sword", "effect": "Stage 1, Easy"},
+            {"password": "Green + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Red + Gems, Blue + Rocket Pack, Blue + Sword, Green + Sword, Red + Sword", "effect": "Stage 2, Easy"},
+            {"password": "Yellow + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Red + Gems, Blue + Rocket Pack, Blue + Sword, Yellow + Sword, Red + Sword", "effect": "Stage 3, Easy"},
+            {"password": "Blue + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Red + Gems, Blue + Rocket Pack, Blue + Sword, Blue + Sword, Red + Sword", "effect": "Stage 4, Easy"},
+            {"password": "Red + Rocket Pack, Green + Rocket Pack, Red + Rocket Pack, Red + Gems, Blue + Rocket Pack, Blue + Sword, Red + Sparkster, Red + Sword", "effect": "Stage 5, Easy"},
+            {"password": "Green + Rocket Pack, Green + Rocket Pack, Red + Rocket Pack, Red + Gems, Blue + Rocket Pack, Blue + Sword, Green + Sparkster, Red + Sword", "effect": "Stage 6, Easy"},
+            {"password": "Red + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Green + Gems, Blue + Rocket Pack, Blue + Sword, Red + Sword, Green + Sword", "effect": "Stage 1, Normal"},
+            {"password": "Green + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Green + Gems, Blue + Rocket Pack, Blue + Sword, Green + Sword, Green + Sword", "effect": "Stage 2, Normal"},
+            {"password": "Yellow + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Green + Gems, Blue + Rocket Pack, Blue + Sword, Yellow + Sword, Green + Sword", "effect": "Stage 3, Normal"},
+            {"password": "Blue + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Green + Gems, Blue + Rocket Pack, Blue + Sword, Blue + Sword, Green + Sword", "effect": "Stage 4, Normal"},
+            {"password": "Red + Rocket Pack, Green + Rocket Pack, Red + Rocket Pack, Green + Gems, Blue + Rocket Pack, Blue + Sword, Red + Sparkster, Green + Sword", "effect": "Stage 5, Normal"},
+            {"password": "Green + Rocket Pack, Green + Rocket Pack, Red + Rocket Pack, Green + Gems, Blue + Rocket Pack, Blue + Sword, Green + Sparkster, Green + Sword", "effect": "Stage 6, Normal"},
+            {"password": "Red + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Yellow + Gems, Blue + Rocket Pack, Blue + Sword, Red + Sword, Yellow + Sword", "effect": "Stage 1, Hard"},
+            {"password": "Green + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Yellow + Gems, Blue + Rocket Pack, Blue + Sword, Green + Sword, Yellow + Sword", "effect": "Stage 2, Hard"},
+            {"password": "Yellow + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Yellow + Gems, Blue + Rocket Pack, Blue + Sword, Yellow + Sword, Yellow + Sword", "effect": "Stage 3, Hard"},
+            {"password": "Blue + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Yellow + Gems, Blue + Rocket Pack, Blue + Sword, Blue + Sword, Yellow + Sword", "effect": "Stage 4, Hard"},
+            {"password": "Red + Rocket Pack, Green + Rocket Pack, Red + Rocket Pack, Yellow + Gems, Blue + Rocket Pack, Blue + Sword, Red + Sparkster, Yellow + Sword", "effect": "Stage 5, Hard"},
+            {"password": "Green + Rocket Pack, Green + Rocket Pack, Red + Rocket Pack, Yellow + Gems, Blue + Rocket Pack, Blue + Sword, Green + Sparkster, Yellow + Sword", "effect": "Stage 6, Hard"},
+            {"password": "Red + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Blue + Gems, Blue + Rocket Pack, Blue + Sword, Red + Sword, Blue + Sword", "effect": "Stage 1, Very Hard"},
+            {"password": "Green + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Blue + Gems, Blue + Rocket Pack, Blue + Sword, Green + Sword, Blue + Sword", "effect": "Stage 2, Very Hard"},
+            {"password": "Yellow + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Blue + Gems, Blue + Rocket Pack, Blue + Sword, Yellow + Sword, Blue + Sword", "effect": "Stage 3, Very Hard"},
+            {"password": "Blue + Sparkster, Green + Rocket Pack, Red + Rocket Pack, Blue + Gems, Blue + Rocket Pack, Blue + Sword, Blue + Sword, Blue + Sword", "effect": "Stage 4, Very Hard"},
+            {"password": "Red + Rocket Pack, Green + Rocket Pack, Red + Rocket Pack, Blue + Gems, Blue + Rocket Pack, Blue + Sword, Red + Sparkster, Blue + Sword", "effect": "Stage 5, Very Hard"},
+            {"password": "Green + Rocket Pack, Green + Rocket Pack, Red + Rocket Pack, Blue + Gems, Blue + Rocket Pack, Blue + Sword, Green + Sparkster, Blue + Sword", "effect": "Stage 6, Very Hard"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -8,5 +8,20 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "b870c2f7"
+      ],
+      "codes": [
+        {
+          "name": "Extra Time Out",
+          "input": "A",
+          "where": "While paused, by a player of the team that paused",
+          "effect": "Takes a time out, even after all three are used"
+        }
+      ]
+    }
   ]
 }

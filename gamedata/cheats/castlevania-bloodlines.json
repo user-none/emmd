@@ -840,5 +840,92 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "238a9b8f",
+        "2e8597f2",
+        "4dd4e4a5",
+        "6a5e58cd",
+        "91b57d2b",
+        "db03961b",
+        "e949fbe5",
+        "fb1ea6df"
+      ],
+      "codes": [
+        {
+          "name": "Expert Difficulty",
+          "input": "Up, Up, Down, Down, Left, Right, Left, Right, B, A",
+          "where": "Title screen",
+          "effect": "Adds an expert difficulty to the options menu",
+          "note": "A sound confirms the code"
+        },
+        {
+          "name": "Original Music",
+          "input": "Set BGM to 05 and SE to 073, then press Start",
+          "where": "Options menu",
+          "effect": "Original Castlevania music plays when the main weapon reaches its highest level, until you are hit"
+        },
+        {
+          "name": "Nine Lives",
+          "input": "Enter the Original Music code, then the Expert Difficulty code, then choose 9 at the lives setting of the options menu",
+          "where": "Options menu, then title screen, then options menu",
+          "effect": "Adds a nine lives setting to the options menu",
+          "note": "A sound confirms the code"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "238a9b8f",
+        "91b57d2b",
+        "db03961b"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, from PASSWORD on the title menu",
+          "effect": "Starts at the given level as Eric on easy",
+          "note": "4x4 grid, rows separated by /. E = Eagle, A = Axe, B = Magical ball, - = empty. C changes the item, A places it, B clears it",
+          "rows": [
+            {"password": "- A B A / B - - - / - A E A / - - - A", "effect": "Level 2"},
+            {"password": "B - E - / - E - B / - E B E / B A - A", "effect": "Level 3"},
+            {"password": "- E B B / B - - - / - - E A / - - E A", "effect": "Level 4"},
+            {"password": "- E A - / E - - - / B B E A / - - A -", "effect": "Level 5"},
+            {"password": "- A - E / B - - E / - B E B / E - B A", "effect": "Level 6"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "238a9b8f",
+        "2e8597f2",
+        "4dd4e4a5",
+        "6a5e58cd",
+        "91b57d2b",
+        "db03961b",
+        "e949fbe5",
+        "fb1ea6df"
+      ],
+      "lists": [
+        {
+          "name": "More Level Passwords for Eric",
+          "where": "Password screen, from PASSWORD on the title menu",
+          "effect": "Starts at the given stage as Eric on easy",
+          "note": "4x4 grid, rows separated by /. E = Eagle, A = Axe, B = Magical ball, - = empty. C changes the item, A places it, B clears it. The Japanese version uses normal difficulty",
+          "rows": [
+            {"password": "- A E - / B - - A / E A E A / - - - A", "effect": "Stage 2, Atlantis Shrine, Greece"},
+            {"password": "B - A A / - E E E / E E B E / B A - A", "effect": "Stage 3, The Leaning Tower of Pisa, Italy"},
+            {"password": "- E E E / B - - A / E - E A / - - E A", "effect": "Stage 4, The Munitions Factory, Germany"},
+            {"password": "- E B A / E - - A / - B E A / - - A -", "effect": "Stage 5, Versailles Palace, France"},
+            {"password": "- A E B / B - - B / E B E B / E - B A", "effect": "Stage 6, The Castle Proserpina, England (final stage)"}
+          ]
+        }
+      ]
+    }
   ]
 }

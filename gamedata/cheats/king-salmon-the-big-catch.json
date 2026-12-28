@@ -12,5 +12,38 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "2cfc9f61",
+        "f516e7d9"
+      ],
+      "lists": [
+        {
+          "name": "World Record Catch",
+          "where": "Password screen, after Continue Play and entering a name",
+          "effect": "Starts at The World Record Challenge with the given record to beat",
+          "rows": [
+            {"password": "VDLDNJKCKN", "effect": "Record of 112 pounds"},
+            {"password": "NKJWMPXPLJ", "effect": "Record of 128 pounds"}
+          ]
+        },
+        {
+          "name": "Attempt Passwords",
+          "where": "Password screen, after Continue Play and entering a name",
+          "effect": "Starts at the given attempt",
+          "rows": [
+            {"password": "CNNKBBBQFQ", "effect": "Attempt 40, River Kenai"},
+            {"password": "GJJQWCQWLJ", "effect": "Attempt 47, River Kenai"},
+            {"password": "LYSJBWHFQV", "effect": "Attempt 57, Derby Salmon"},
+            {"password": "NJHFVXRSLY", "effect": "Attempt 61, Derby Salmon"},
+            {"password": "YNZQLXMXXS", "effect": "Attempt 67, Derby Salmon"},
+            {"password": "ZHGVWRQDXN", "effect": "Attempt 73, Derby Salmon"},
+            {"password": "RTWJZCCFHF", "effect": "Attempt 79, World Record"}
+          ]
+        }
+      ]
+    }
   ]
 }

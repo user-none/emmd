@@ -50,5 +50,27 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "35cbd237",
+        "b41b77cf"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, after choosing 1 Player",
+          "rows": [
+            {"password": "V3A 5FTQ NHG", "effect": "Level 3"},
+            {"password": "V3A MFDK 01A", "effect": "Level 4"},
+            {"password": "HBV MFD3 25H", "effect": "Level 5"},
+            {"password": "IY5 MFD4 O46", "effect": "Level 6"},
+            {"password": "EVV ZFDG QM6", "effect": "Level 7"},
+            {"password": "EYV G9DG 2Q7", "effect": "Final level"}
+          ]
+        }
+      ]
+    }
   ]
 }

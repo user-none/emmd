@@ -102,5 +102,35 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "e439b101"
+      ],
+      "codes": [
+        {
+          "name": "All Tracks",
+          "input": "Hold A+B+C, then press Start",
+          "where": "Options menu with RETURN TO MAIN MENU highlighted",
+          "effect": "Makes every track available in any mode",
+          "note": "CHEAT IS ACTIVATED! appears. Left and Right then change the level on the screen before a race"
+        },
+        {
+          "name": "Next Level",
+          "input": "Right",
+          "where": "Screen before the race that names the level, in 2 PLAYER HEAD TO HEAD mode",
+          "effect": "Changes to the next level",
+          "note": "Works in every mode after the All Tracks code"
+        },
+        {
+          "name": "Previous Level",
+          "input": "Left",
+          "where": "Screen before the race that names the level, in 2 PLAYER HEAD TO HEAD mode",
+          "effect": "Changes to the previous level",
+          "note": "Works in every mode after the All Tracks code"
+        }
+      ]
+    }
   ]
 }

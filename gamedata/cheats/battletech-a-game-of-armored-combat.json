@@ -138,5 +138,42 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "409e5d14"
+      ],
+      "lists": [
+        {
+          "name": "Infinite Ammo",
+          "where": "Password screen, from PASSWORD on the options menu",
+          "effect": "Ammunition never runs out",
+          "rows": [
+            {"password": "BRN521", "effect": "Infinite ammo"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, from PASSWORD on the options menu",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "STJNNN", "effect": "Level 2"},
+            {"password": "GRBCHV", "effect": "Level 3"},
+            {"password": "BBYLND", "effect": "Level 4"},
+            {"password": "BMBRMN", "effect": "Level 5"}
+          ]
+        },
+        {
+          "name": "First Mission and Ending",
+          "where": "Password screen, from PASSWORD on the options menu",
+          "effect": "Starts the first mission or shows the ending",
+          "rows": [
+            {"password": "BLLTCH", "effect": "First mission"},
+            {"password": "MCHLCS", "effect": "View the ending and credits"}
+          ]
+        }
+      ]
+    }
   ]
 }

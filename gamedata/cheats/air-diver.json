@@ -45,5 +45,71 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "2041885e",
+        "9e2d5b91"
+      ],
+      "codes": [
+        {
+          "name": "Enable Cheat Mode",
+          "input": "Hold Start, then press A, B, C, B, A, A, B, C, B, A, B",
+          "where": "Mission select map, pointer on a spot that is not a mission area",
+          "effect": "Turns on the invincibility and boss select codes",
+          "note": "Release each button before pressing the next, with Start still held; release Start at the end. A sound confirms the code"
+        },
+        {
+          "name": "Invincibility",
+          "input": "Hold Start",
+          "where": "Mission select map, over a mission area, after the Enable Cheat Mode code",
+          "effect": "The plane cannot be destroyed",
+          "note": "Keep holding until the zoom onto the mission area is over"
+        },
+        {
+          "name": "Fight the Fighter Ace",
+          "input": "Hold A",
+          "where": "Mission select map, over a mission area, after the Enable Cheat Mode code",
+          "effect": "Goes straight to the Fighter Ace of the area",
+          "note": "Keep holding until the zoom onto the mission area is over"
+        },
+        {
+          "name": "Fight the Super Carrier",
+          "input": "Hold B",
+          "where": "Mission select map, over a mission area, after the Enable Cheat Mode code",
+          "effect": "Goes straight to the Super Carrier of the area",
+          "note": "Keep holding until the zoom onto the mission area is over"
+        },
+        {
+          "name": "Fight the Last Fighter",
+          "input": "Hold C",
+          "where": "Mission select map, over a mission area, after the Enable Cheat Mode code",
+          "effect": "Starts the last mission, whatever area was chosen",
+          "note": "Keep holding until the zoom onto the mission area is over"
+        },
+        {
+          "name": "Fight the Fighter Ace While Invincible",
+          "input": "Hold Start+A",
+          "where": "Mission select map, over a mission area, after the Enable Cheat Mode code",
+          "effect": "Goes straight to the Fighter Ace of the area with invincibility on",
+          "note": "Keep holding until the zoom onto the mission area is over"
+        },
+        {
+          "name": "Fight the Super Carrier While Invincible",
+          "input": "Hold Start+B",
+          "where": "Mission select map, over a mission area, after the Enable Cheat Mode code",
+          "effect": "Goes straight to the Super Carrier of the area with invincibility on",
+          "note": "Keep holding until the zoom onto the mission area is over"
+        },
+        {
+          "name": "Fight the Last Fighter While Invincible",
+          "input": "Hold Start+C",
+          "where": "Mission select map, over a mission area, after the Enable Cheat Mode code",
+          "effect": "Starts the last mission with invincibility on, whatever area was chosen",
+          "note": "Keep holding until the zoom onto the mission area is over"
+        }
+      ]
+    }
   ]
 }

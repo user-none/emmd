@@ -449,5 +449,31 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "c4616dcb",
+        "d1845e8f",
+        "dd66b3fa",
+        "e4a7aa54",
+        "ed427ea9",
+        "fb5aacf0"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Menu",
+          "input": "A, C, A, C, A, C, A, C, B, B, B, B",
+          "where": "Options screen",
+          "effect": "Opens a menu with the options Map, Cheat Mode, Start on Level and Freezeability"
+        },
+        {
+          "name": "Level Skip",
+          "input": "A, B, B, A, A, B, B, A",
+          "where": "While paused",
+          "effect": "Skips to the next level"
+        }
+      ]
+    }
   ]
 }

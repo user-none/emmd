@@ -85,5 +85,31 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "21283b14",
+        "a7c83919"
+      ],
+      "lists": [
+        {
+          "name": "Head Start Passwords",
+          "where": "Password screen: choose YES at RESTORE SAVED GAME",
+          "effect": "Starts with a large empire already under control",
+          "note": "The spaces are only for reading",
+          "rows": [
+            {"password": "BN4Q AUIV W6IQ ZCA5 555S 73IJ", "effect": "Control many countries and one fleet"},
+            {"password": "TAGY V6P5 QAAA AH3K VKVA MIES", "effect": "11 consular legions and 35,000 talents"},
+            {"password": "QDUA YQ25 5555 55NK VKXW IPJI", "effect": "Own the whole world"},
+            {"password": "GS4A LK1I RA6Q JESV L55U CXGA", "effect": "Six cavalry, 8 provinces, rank General"},
+            {"password": "INJQ P717 TEPQ JGSV K15W JXXB", "effect": "One consular and seven cavalry, 11 provinces, rank Consul"},
+            {"password": "QBRA TLUZ XAPT ZHVK VLVB TN7A", "effect": "Ten consular, 14 provinces, rank ProConsul"},
+            {"password": "QL7A SY55 XP5W ZHNK VKVB PAYG", "effect": "Eleven consular, all but 8 provinces, rank ProConsul"},
+            {"password": "MN6A QJBC 5P55 5PNK VKXS SV61", "effect": "Twelve consular, everything except Parthia and Scythia"}
+          ]
+        }
+      ]
+    }
   ]
 }

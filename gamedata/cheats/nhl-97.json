@@ -20,5 +20,28 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "f067c103"
+      ],
+      "codes": [
+        {
+          "name": "Quick Game",
+          "input": "Hold A+C+Start",
+          "where": "Team selection screen, on controller 1, when leaving the setup for the game",
+          "effect": "Makes periods last 30 seconds",
+          "note": "Hold no other button, and keep these held until the face-off"
+        },
+        {
+          "name": "Opposing Team Roster Select",
+          "input": "Use controller 2 to choose Change Goalie or Edit Lines with C, then select the other team's players",
+          "where": "Menu before the face-off",
+          "effect": "Changes the other team's players; Change Goalie also offers no goalie",
+          "note": "Needs a second controller that is not assigned to the first team"
+        }
+      ]
+    }
   ]
 }

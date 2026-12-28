@@ -35,5 +35,109 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "56512ee5"
+      ],
+      "lists": [
+        {
+          "name": "Asteroids Mini-Game",
+          "where": "Password screen",
+          "effect": "Starts an Asteroids style mini-game",
+          "rows": [
+            {"password": "ABCACACBCAC", "effect": "Asteroids mini-game"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "ACCCBCABBAB", "effect": "Level 1"},
+            {"password": "ABACBCBCABA", "effect": "Level 2"},
+            {"password": "ACCCBCABBCA", "effect": "Level 3"},
+            {"password": "ABACBCBCACC", "effect": "Level 4"},
+            {"password": "BAAABBBCCBB", "effect": "Level 5"},
+            {"password": "ABBABCAABCA", "effect": "Level 6"},
+            {"password": "BAAABBCAAAA", "effect": "Level 7"},
+            {"password": "ABBABCAACAC", "effect": "Level 8"}
+          ]
+        },
+        {
+          "name": "Level Passwords with Invincibility",
+          "where": "Password screen",
+          "effect": "Starts at the given level with invincibility",
+          "rows": [
+            {"password": "BAABAACBCBA", "effect": "Level 1"},
+            {"password": "ABBBABACBBC", "effect": "Level 2"},
+            {"password": "BAABAACBCAA", "effect": "Level 3"},
+            {"password": "ABBBABACBAC", "effect": "Level 4"},
+            {"password": "BAACAABAACA", "effect": "Level 5"},
+            {"password": "ABBCAACACCC", "effect": "Level 6"},
+            {"password": "BAACAABAABA", "effect": "Level 7"},
+            {"password": "ABBCAACACBC", "effect": "Level 8"}
+          ]
+        },
+        {
+          "name": "Mission Passwords with Crew Members Lost",
+          "where": "Password screen",
+          "effect": "Starts at the given mission without the given crew members",
+          "note": "The crew member numbers only tell the passwords apart; the game does not number its crew",
+          "rows": [
+            {"password": "AAABCCCBBBC", "effect": "Screen of moving red waves that the D-pad changes"},
+            {"password": "ACBBCBCCCCB", "effect": "Mission 1, crew members 1 and 2 lost"},
+            {"password": "AACBCCBACAA", "effect": "Mission 2, crew members 1 and 2 lost"},
+            {"password": "ACBBCCAAABA", "effect": "Mission 3, crew members 1 and 2 lost"},
+            {"password": "AACBCCBACBC", "effect": "Mission 4, crew members 1 and 2 lost"},
+            {"password": "ACBCCBBBBAB", "effect": "Mission 5, crew members 1 and 2 lost"},
+            {"password": "AACCCBCCABA", "effect": "Mission 6, crew members 1 and 2 lost"},
+            {"password": "ACBCCBBBBCA", "effect": "Mission 7, crew members 1 and 2 lost"},
+            {"password": "AACCCBCCACC", "effect": "Mission 8, crew members 1 and 2 lost"},
+            {"password": "ACABBBBBACB", "effect": "Mission 1, crew members 2 and 3 lost"},
+            {"password": "AABBBBCCAAA", "effect": "Mission 2, crew members 2 and 3 lost"},
+            {"password": "ACABBBBBBBA", "effect": "Mission 3, crew members 2 and 3 lost"},
+            {"password": "AABBBBCCABC", "effect": "Mission 4, crew members 2 and 3 lost"},
+            {"password": "ACACBACBBBC", "effect": "Mission 5, crew members 2 and 3 lost"},
+            {"password": "AABCBBACACB", "effect": "Mission 6, crew members 2 and 3 lost"},
+            {"password": "ACACBACBCAB", "effect": "Mission 7, crew members 2 and 3 lost"},
+            {"password": "AABCBBACBBA", "effect": "Mission 8, crew members 2 and 3 lost"},
+            {"password": "ACCCBBCAABB", "effect": "Mission 1, crew member 2 lost"},
+            {"password": "ABACBCAACCA", "effect": "Mission 2, crew member 2 lost"},
+            {"password": "ACCCBBCABAA", "effect": "Mission 3, crew member 2 lost"},
+            {"password": "ABACBCABAAC", "effect": "Mission 4, crew member 2 lost"},
+            {"password": "BAAABBAABAC", "effect": "Mission 5, crew member 2 lost"},
+            {"password": "ABBABBBBABB", "effect": "Mission 6, crew member 2 lost"},
+            {"password": "BAAABBAABCB", "effect": "Mission 7, crew member 2 lost"},
+            {"password": "ABBABBBBBAA", "effect": "Mission 8, crew member 2 lost"},
+            {"password": "ABCACAACBBB", "effect": "Mission 1, crew members 1 and 3 lost"},
+            {"password": "AAAACACAACA", "effect": "Mission 2, crew members 1 and 3 lost"},
+            {"password": "ABCACAACCAA", "effect": "Mission 3, crew members 1 and 3 lost"},
+            {"password": "AAAACACABAC", "effect": "Mission 4, crew members 1 and 3 lost"},
+            {"password": "ABCBBCBCCAC", "effect": "Mission 5, crew members 1 and 3 lost"},
+            {"password": "AAABCAAABBB", "effect": "Mission 6, crew members 1 and 3 lost"},
+            {"password": "ABCBBCBCCCB", "effect": "Mission 7, crew members 1 and 3 lost"},
+            {"password": "AAABCAAACAA", "effect": "Mission 8, crew members 1 and 3 lost"},
+            {"password": "ACBBCABBBAB", "effect": "Mission 1, crew member 1 lost"},
+            {"password": "AACBCACCABA", "effect": "Mission 2, crew member 1 lost"},
+            {"password": "ACBBCABBBCA", "effect": "Mission 3, crew member 1 lost"},
+            {"password": "AACBCACCACC", "effect": "Mission 4, crew member 1 lost"},
+            {"password": "ACBCBCCBBCC", "effect": "Mission 5, crew member 1 lost"},
+            {"password": "AACCCAACBAB", "effect": "Mission 6, crew member 1 lost"},
+            {"password": "ACBCBCCBCBB", "effect": "Mission 7, crew member 1 lost"},
+            {"password": "AACCCAACBCA", "effect": "Mission 8, crew member 1 lost"},
+            {"password": "ACABBBCCBBB", "effect": "Mission 1, crew member 3 lost"},
+            {"password": "AABBBCBAACA", "effect": "Mission 2, crew member 3 lost"},
+            {"password": "ACABBBCCCAA", "effect": "Mission 3, crew member 3 lost"},
+            {"password": "AABBBCBABAC", "effect": "Mission 4, crew member 3 lost"},
+            {"password": "ACACBBBACCB", "effect": "Mission 5, crew member 3 lost"},
+            {"password": "AABCBBCBCAA", "effect": "Mission 6, crew member 3 lost"},
+            {"password": "ACACBBBBABA", "effect": "Mission 7, crew member 3 lost"},
+            {"password": "AABCBBCBCBC", "effect": "Mission 8, crew member 3 lost"}
+          ]
+        }
+      ]
+    }
   ]
 }

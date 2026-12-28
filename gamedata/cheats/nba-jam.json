@@ -369,5 +369,100 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "10fa248f",
+        "a6c6305a",
+        "eb8360e6"
+      ],
+      "codes": [
+        {
+          "name": "All Power-Ups",
+          "input": "Enter the initials S with C+Start, N with B, K with C+Start",
+          "where": "Initials entry screen",
+          "effect": "Turns on every power-up for that player and the shot percentage display"
+        },
+        {
+          "name": "Power-Up Defense",
+          "input": "A, A, A, A, then hold A",
+          "where": "Tonight's Matchup screen",
+          "effect": "Powers up defense; goaltending is not called on the player",
+          "note": "Keep the last press held until the tip off"
+        },
+        {
+          "name": "Power-Up Dunks",
+          "input": "Rotate the D-pad in a full circle while pressing B 13 times",
+          "where": "Tonight's Matchup screen",
+          "effect": "Powers up dunks"
+        },
+        {
+          "name": "Power-Up Fire",
+          "input": "A, A, A, A, A, A, A, then hold B+C+Up",
+          "where": "Tonight's Matchup screen",
+          "effect": "The player starts on fire: better shots, turbo is not used up and goaltending is not called",
+          "note": "Keep the last buttons held until the tip off"
+        },
+        {
+          "name": "Power-Up Interceptions",
+          "input": "Rotate the D-pad clockwise in a full circle while pressing A 15 times, holding the last press until the tip off",
+          "where": "Tonight's Matchup screen",
+          "effect": "Powers up interceptions"
+        },
+        {
+          "name": "Power-Up Turbo",
+          "input": "A 13 times, then hold A+B+C",
+          "where": "Tonight's Matchup screen",
+          "effect": "Powers up turbo",
+          "note": "Keep the last buttons held until the tip off"
+        },
+        {
+          "name": "Display Shot Percentage",
+          "input": "A, then hold A+B+Down",
+          "where": "Tonight's Matchup screen",
+          "effect": "Shows the chance of each shot going in",
+          "note": "Keep the last buttons held until the tip off"
+        },
+        {
+          "name": "Juice Mode",
+          "input": "A 13 times, then hold B+C",
+          "where": "Tonight's Matchup screen",
+          "effect": "The whole game runs faster",
+          "note": "Keep the last buttons held until the tip off"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "10fa248f",
+        "a6c6305a",
+        "eb8360e6"
+      ],
+      "lists": [
+        {
+          "name": "Hidden Players",
+          "where": "Initials entry screen",
+          "effect": "The hidden player can be picked on any team",
+          "note": "Enter the first two initials with A. With the third highlighted, hold Start and press the button given in brackets. The underscore stands for the empty box after Z",
+          "rows": [
+            {"password": "AIR (Start+A)", "effect": "Air Dog"},
+            {"password": "NET (Start+B)", "effect": "Al Gore"},
+            {"password": "ARK (Start+A)", "effect": "Bill Clinton"},
+            {"password": "CAR (Start+C)", "effect": "Chow-Chow"},
+            {"password": "SAL (Start+C)", "effect": "Sal DiVita"},
+            {"password": "RJR (Start+B)", "effect": "Jamie Rivett"},
+            {"password": "QB_ (Start+A)", "effect": "Kabuki"},
+            {"password": "MJT (Start+A)", "effect": "Mark Turmell"},
+            {"password": "DIS (Start+C)", "effect": "P-Funk"},
+            {"password": "ROD (Start+B)", "effect": "Scruff"},
+            {"password": "UW_ (Start+A)", "effect": "Warren Moon"},
+            {"password": "SAX (Start+C)", "effect": "Weasel"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -249,5 +249,28 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "246f0bda",
+        "39d01c8c"
+      ],
+      "codes": [
+        {
+          "name": "Super Options",
+          "input": "C, C, C, C, C, C, C, C, C, C, Start",
+          "where": "Title screen with Start and Options shown",
+          "effect": "Opens an extended options menu with stage select, lives and continues"
+        },
+        {
+          "name": "Invincibility and Hidden Name",
+          "input": "C, C, C, C, C, C, C, C, C, C, C, C, C, C, C, B, Start",
+          "where": "Title screen with Start and Options shown, after switching on and pressing Reset eight times",
+          "effect": "Opens the extended options; after leaving them the player loses no energy or lives, and the high score table shows a hidden name",
+          "note": "Needs a Japanese console"
+        }
+      ]
+    }
   ]
 }

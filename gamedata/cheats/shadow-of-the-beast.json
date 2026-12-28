@@ -57,5 +57,24 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "0cd09d31",
+        "bd385c27"
+      ],
+      "lists": [
+        {
+          "name": "Infinite Lives",
+          "where": "High score initials entry after losing all energy",
+          "effect": "The game goes on with full energy when the energy runs out",
+          "note": "Score some points first. After entering the initials, hold A+B+C and press Start to leave the title screen; in the Japanese version then choose START in the menu",
+          "rows": [
+            {"password": "ZQX", "effect": "Infinite lives"}
+          ]
+        }
+      ]
+    }
   ]
 }

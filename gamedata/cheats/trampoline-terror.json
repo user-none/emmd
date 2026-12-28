@@ -231,5 +231,27 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "aabb349f"
+      ],
+      "codes": [
+        {
+          "name": "Level Select and 99 Continues",
+          "input": "Hold A+B+C+Up, then press Start",
+          "where": "Title screen, with Start highlighted",
+          "effect": "Opens a menu to choose the starting stage and 1 to 99 continues"
+        },
+        {
+          "name": "Graphics Test",
+          "input": "Hold A+C+Down, then press Start",
+          "where": "Title screen, when Start and Options are shown",
+          "effect": "Opens a test screen that shows graphics",
+          "note": "B changes the bank, C the color and A the round; Start leaves the screen"
+        }
+      ]
+    }
   ]
 }

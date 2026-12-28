@@ -1,0 +1,300 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "7867da3a",
+        "aab2c6c4"
+      ],
+      "codes": [
+        {
+          "name": "Play as Bonapart",
+          "input": "A, Up, C",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Bonapart against Rex"
+        },
+        {
+          "name": "Play as Edwina",
+          "input": "Left, B+C, C",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Edwina against Rex"
+        },
+        {
+          "name": "Play as Robochic",
+          "input": "Right, Up, Down",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Robochic against Rex"
+        },
+        {
+          "name": "Play as Stump",
+          "input": "A+C, Right, C",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Stump against Rex"
+        },
+        {
+          "name": "Play as Ramses",
+          "input": "Right, Left, A",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Ramses against Rex"
+        },
+        {
+          "name": "Play as Webra",
+          "input": "A+C, Up, Right",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Webra against Rex"
+        },
+        {
+          "name": "Play as Guano",
+          "input": "Up, Right, A+B",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Guano against Rex"
+        },
+        {
+          "name": "Play as M.C.Fire",
+          "input": "Down, C, Right",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as M.C.Fire against Rex"
+        },
+        {
+          "name": "Play as Skinny",
+          "input": "Right, Down, Right",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Skinny against Rex"
+        },
+        {
+          "name": "Play as Sheba",
+          "input": "B+C, B, B",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Sheba against Rex"
+        },
+        {
+          "name": "Play as Braniac",
+          "input": "Right, Right, C",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Braniac against Rex"
+        },
+        {
+          "name": "Play as Buff",
+          "input": "Left, C, B",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Buff against Rex"
+        },
+        {
+          "name": "Play as El Toro",
+          "input": "B+C, A, Up",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as El Toro against Rex"
+        },
+        {
+          "name": "Play as Spidra",
+          "input": "A, Down, B",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Spidra against Rex"
+        },
+        {
+          "name": "Play as Weezil",
+          "input": "Down, Right, Up",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Weezil against Rex"
+        },
+        {
+          "name": "Play as Mondu",
+          "input": "A+B, Down, Left",
+          "where": "Title or player selection screen, before pressing Start",
+          "effect": "Play as Mondu against Rex"
+        },
+        {
+          "name": "Play as Bonapart (Alternate)",
+          "input": "A, Up, B+C, A",
+          "where": "Title screen",
+          "effect": "Play as Bonapart"
+        },
+        {
+          "name": "Play as Edwina (Alternate)",
+          "input": "Left, A, Up, A+C",
+          "where": "Title screen",
+          "effect": "Play as Edwina"
+        },
+        {
+          "name": "Play as Robochic (Alternate)",
+          "input": "Right, Down, A+B, A+C",
+          "where": "Title screen",
+          "effect": "Play as Robochic"
+        },
+        {
+          "name": "Play as Stump (Alternate)",
+          "input": "A+C, Left, A, Right",
+          "where": "Title screen",
+          "effect": "Play as Stump"
+        },
+        {
+          "name": "Play as Ramses (Alternate)",
+          "input": "Right, Up, Left, B+C",
+          "where": "Title screen",
+          "effect": "Play as Ramses"
+        },
+        {
+          "name": "Play as Webra (Alternate)",
+          "input": "A+C, Up, A+B, Left",
+          "where": "Title screen",
+          "effect": "Play as Webra"
+        },
+        {
+          "name": "Play as Guano (Alternate)",
+          "input": "Up, Left, Right, A+B",
+          "where": "Title screen",
+          "effect": "Play as Guano"
+        },
+        {
+          "name": "Play as M.C.Fire (Alternate)",
+          "input": "Down, B+C, Down, Down, Right",
+          "where": "Title screen",
+          "effect": "Play as M.C.Fire"
+        },
+        {
+          "name": "Play as Skinny (Alternate)",
+          "input": "Right, A, Left, C, Down",
+          "where": "Title screen",
+          "effect": "Play as Skinny"
+        },
+        {
+          "name": "Play as Sheba (Alternate)",
+          "input": "B+C, B, C, Up, A",
+          "where": "Title screen",
+          "effect": "Play as Sheba"
+        },
+        {
+          "name": "Play as Braniac (Alternate)",
+          "input": "Right, Up, Right, Up, C",
+          "where": "Title screen",
+          "effect": "Play as Braniac"
+        },
+        {
+          "name": "Play as Buff (Alternate)",
+          "input": "Left, Down, Right, Up, A+B",
+          "where": "Title screen",
+          "effect": "Play as Buff"
+        },
+        {
+          "name": "Play as El Toro (Alternate)",
+          "input": "B+C, Left, A, Right, A",
+          "where": "Title screen",
+          "effect": "Play as El Toro"
+        },
+        {
+          "name": "Play as Spidra (Alternate)",
+          "input": "A, Up, A+C, A+B, Left",
+          "where": "Title screen",
+          "effect": "Play as Spidra"
+        },
+        {
+          "name": "Play as Weezil (Alternate)",
+          "input": "Down, B+C, Up, Down, Down",
+          "where": "Title screen",
+          "effect": "Play as Weezil"
+        },
+        {
+          "name": "Play as Mondu (Alternate)",
+          "input": "A+B, A+C, Up, Down, A+C",
+          "where": "Title screen",
+          "effect": "Play as Mondu"
+        },
+        {
+          "name": "Play as Bonapart (Two Players)",
+          "input": "A, A, A",
+          "where": "Title screen",
+          "effect": "Play as Bonapart in a two player game"
+        },
+        {
+          "name": "Play as Skinny (Two Players)",
+          "input": "A, B, A",
+          "where": "Title screen",
+          "effect": "Play as Skinny in a two player game"
+        },
+        {
+          "name": "Play as M.C.Fire (Two Players)",
+          "input": "A, C, A",
+          "where": "Title screen",
+          "effect": "Play as M.C.Fire in a two player game"
+        },
+        {
+          "name": "Play as Edwina (Two Players)",
+          "input": "B, A, B",
+          "where": "Title screen",
+          "effect": "Play as Edwina in a two player game"
+        },
+        {
+          "name": "Play as Sheba (Two Players)",
+          "input": "B, B, B",
+          "where": "Title screen",
+          "effect": "Play as Sheba in a two player game"
+        },
+        {
+          "name": "Play as Mondu (Two Players)",
+          "input": "B, C, B",
+          "where": "Title screen",
+          "effect": "Play as Mondu in a two player game"
+        },
+        {
+          "name": "Play as Robochic (Two Players)",
+          "input": "C, A, C",
+          "where": "Title screen",
+          "effect": "Play as Robochic in a two player game"
+        },
+        {
+          "name": "Play as Braniac (Two Players)",
+          "input": "C, B, C",
+          "where": "Title screen",
+          "effect": "Play as Braniac in a two player game"
+        },
+        {
+          "name": "Play as Stump (Two Players)",
+          "input": "Up, A, Up",
+          "where": "Title screen",
+          "effect": "Play as Stump in a two player game"
+        },
+        {
+          "name": "Play as Buff (Two Players)",
+          "input": "Up, B, Up",
+          "where": "Title screen",
+          "effect": "Play as Buff in a two player game"
+        },
+        {
+          "name": "Play as Ramses (Two Players)",
+          "input": "Right, A, Right",
+          "where": "Title screen",
+          "effect": "Play as Ramses in a two player game"
+        },
+        {
+          "name": "Play as El Toro (Two Players)",
+          "input": "Right, B, Right",
+          "where": "Title screen",
+          "effect": "Play as El Toro in a two player game"
+        },
+        {
+          "name": "Play as Webra (Two Players)",
+          "input": "Down, A, Down",
+          "where": "Title screen",
+          "effect": "Play as Webra in a two player game"
+        },
+        {
+          "name": "Play as Spidra (Two Players)",
+          "input": "Down, B, Down",
+          "where": "Title screen",
+          "effect": "Play as Spidra in a two player game"
+        },
+        {
+          "name": "Play as Guano (Two Players)",
+          "input": "Left, A, Left",
+          "where": "Title screen",
+          "effect": "Play as Guano in a two player game"
+        },
+        {
+          "name": "Play as Weezil (Two Players)",
+          "input": "Left, B, Left",
+          "where": "Title screen",
+          "effect": "Play as Weezil in a two player game"
+        }
+      ]
+    }
+  ]
+}

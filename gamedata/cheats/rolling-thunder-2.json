@@ -563,5 +563,45 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "3ace429b",
+        "965b2628",
+        "c440f292"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level and difficulty",
+          "note": "The game adds the words A and THE itself; choose only the other words",
+          "rows": [
+            {"password": "A MAGICAL THUNDER LEARNED THE SECRET", "effect": "Normal, Level 2"},
+            {"password": "A NATURAL FIGHTER CREATED THE GENIUS", "effect": "Normal, Level 3"},
+            {"password": "A ROLLING NUCLEUS SMASHED THE NEURON", "effect": "Normal, Level 4"},
+            {"password": "A CURIOUS PROGRAM PUNCHED THE POWDER", "effect": "Normal, Level 5"},
+            {"password": "A LOGICAL LEOPARD BLASTED THE SECRET", "effect": "Normal, Level 6"},
+            {"password": "A ROLLING PROGRAM SMASHED THE GENIUS", "effect": "Hard, Level 1"},
+            {"password": "A CURIOUS RAINBOW LEARNED THE FUTURE", "effect": "Hard, Level 2"},
+            {"password": "A PRIVATE LEOPARD PUNCHED THE NEURON", "effect": "Hard, Level 4"},
+            {"password": "A SLENDER FIGHTER ELECTED THE GENIUS", "effect": "Hard, Level 5"},
+            {"password": "A DIGITAL RAINBOW MUFFLED THE SECRET", "effect": "Hard, Level 6"},
+            {"password": "A PRIVATE ISOTOPE DESIRED THE TARGET", "effect": "Normal, Level 7"},
+            {"password": "A NATURAL RAINBOW ELECTED THE FUTURE", "effect": "Normal, Level 8"},
+            {"password": "A MAGICAL MACHINE MUFFLED THE KILLER", "effect": "Normal, Level 9"},
+            {"password": "A DIGITAL NUCLEUS PUNCHED THE DEVICE", "effect": "Normal, Level 10"},
+            {"password": "A PRIVATE THUNDER CREATED THE POWDER", "effect": "Normal, Level 11"},
+            {"password": "A MAGICAL ISOTOPE BLASTED THE DEVICE", "effect": "Hard, Level 3"},
+            {"password": "A LOGICAL THUNDER SMASHED THE POWDER", "effect": "Hard, Level 7"},
+            {"password": "A ROLLING MACHINE DESIRED THE FUTURE", "effect": "Hard, Level 8"},
+            {"password": "A SLENDER NUCLEUS BLASTED THE TARGET", "effect": "Hard, Level 9"},
+            {"password": "A CURIOUS ISOTOPE CREATED THE KILLER", "effect": "Hard, Level 10"},
+            {"password": "A NATURAL PROGRAM DESIRED THE NEURON", "effect": "Hard, Level 11"}
+          ]
+        }
+      ]
+    }
   ]
 }

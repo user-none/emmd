@@ -293,5 +293,30 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "71aa889e",
+        "7c594e1a",
+        "98d49170"
+      ],
+      "codes": [
+        {
+          "name": "Unlimited Continues",
+          "input": "Hold Up+A+B, then press C",
+          "where": "Continue screen, during the countdown",
+          "effect": "Adds one credit each time, up to nine",
+          "note": "Keep Up held and repeat A+B+C for more credits"
+        },
+        {
+          "name": "Never Ending Fight",
+          "input": "Highlight Point, set it to 1, hold B and press Left to set the value to 0, for both players",
+          "where": "Options screen, Control menu",
+          "effect": "Two player versus battles never end; counters show the rounds won",
+          "note": "Reset the console to stop"
+        }
+      ]
+    }
   ]
 }

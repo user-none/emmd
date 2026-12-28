@@ -36,5 +36,53 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "a5d023f9"
+      ],
+      "codes": [
+        {
+          "name": "Random Character",
+          "input": "Up+Start",
+          "where": "Character selection screen, player 1 on Doink or player 2 on Razor Ramon",
+          "effect": "Picks a random character"
+        },
+        {
+          "name": "Infinite Combos",
+          "input": "B, A, Down, B, Up, Left, Left",
+          "where": "While paused, on the controller that paused",
+          "effect": "Both sides can perform unlimited combos; a voice confirms it"
+        },
+        {
+          "name": "Invincibility",
+          "input": "Down, Up, Left, Left, Left, Up, A, Up",
+          "where": "While paused",
+          "effect": "Wrestlers controlled by a player take no damage",
+          "note": "Enter it again to turn it off"
+        },
+        {
+          "name": "No Time Limit",
+          "input": "Left, A, Up, Down, B, A, Up, Down",
+          "where": "While paused",
+          "effect": "Stops the match clock",
+          "note": "Enter it again to turn it off"
+        },
+        {
+          "name": "Strong Attacks",
+          "input": "Down, Up, A, Left, C, Left, Up, B",
+          "where": "While paused",
+          "effect": "Wrestlers controlled by the computer take eight times the damage"
+        },
+        {
+          "name": "Double Speed",
+          "input": "Right, A, Down, B, Left, Up, Right",
+          "where": "While paused",
+          "effect": "Doubles walking and running speed",
+          "note": "Enter it again to turn it off"
+        }
+      ]
+    }
   ]
 }

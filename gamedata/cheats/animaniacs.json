@@ -127,5 +127,79 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "86224d86",
+        "92b6f255"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, from PASSWORD on the title menu",
+          "effect": "Starts with the given scenes completed",
+          "note": "3x3 grid, rows separated by /. D = Dot, W = Wakko, Y = Yakko, - = empty. B and C change the picture, A places it, Start enters the password",
+          "rows": [
+            {"password": "Y W - / - - - / D - -", "effect": "Scene 1 completed (Easy)"},
+            {"password": "D D D / - - - / Y W -", "effect": "Scene 1 completed (Normal)"},
+            {"password": "- - - / Y - - / Y - -", "effect": "Scenes 1, 4 completed (Normal)"},
+            {"password": "W Y - / Y - - / - Y -", "effect": "Scenes 1, 2, 3, 4 completed (Normal)"},
+            {"password": "W W D / Y - - / - W -", "effect": "Scenes 1, 2, 4 completed (Hard)"},
+            {"password": "- - Y / - - - / Y - -", "effect": "Start at the last scene"},
+            {"password": "D Y D / - - - / D Y -", "effect": "No scenes completed (Normal)"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen, from PASSWORD on the title menu",
+          "effect": "Starts with the given scenes completed",
+          "note": "3x3 grid, rows separated by /. D = Dot, W = Wakko, Y = Yakko, - = empty. B and C change the picture, A places it, Start enters the password. Scenes can be done in any order",
+          "rows": [
+            {"password": "Y - - / - - - / Y - -", "effect": "No scene done, Easy"},
+            {"password": "W - - / - - - / W - -", "effect": "Scene 4 done, Easy"},
+            {"password": "D - - / - - - / D - -", "effect": "Scene 3 done, Easy"},
+            {"password": "- Y - / - - - / Y - -", "effect": "Scenes 3, 4 done, Easy"},
+            {"password": "Y Y - / - - - / W - -", "effect": "Scene 2 done, Easy"},
+            {"password": "W Y - / - - - / D - -", "effect": "Scenes 2, 4 done, Easy"},
+            {"password": "D Y - / - - - / - Y -", "effect": "Scenes 2, 3 done, Easy"},
+            {"password": "- W - / - - - / W - -", "effect": "Scenes 2, 3, 4 done, Easy"},
+            {"password": "W W - / - - - / - Y -", "effect": "Scenes 1, 4 done, Easy"},
+            {"password": "D W - / - - - / Y Y -", "effect": "Scenes 1, 3 done, Easy"},
+            {"password": "- D - / - - - / D - -", "effect": "Scenes 1, 3, 4 done, Easy"},
+            {"password": "Y D - / - - - / - Y -", "effect": "Scenes 1, 2 done, Easy"},
+            {"password": "W D - / - - - / Y Y -", "effect": "Scenes 1, 2, 4 done, Easy"},
+            {"password": "D D - / - - - / W Y -", "effect": "Scenes 1, 2, 3 done, Easy"},
+            {"password": "- W D / - - - / Y Y -", "effect": "Scene 4 done, Normal"},
+            {"password": "Y W D / - - - / W Y -", "effect": "Scene 3 done, Normal"},
+            {"password": "W W D / - - - / D Y -", "effect": "Scenes 3, 4 done, Normal"},
+            {"password": "D W D / - - - / - W -", "effect": "Scene 2 done, Normal"},
+            {"password": "- D D / - - - / W Y -", "effect": "Scenes 2, 4 done, Normal"},
+            {"password": "Y D D / - - - / D Y -", "effect": "Scenes 2, 3 done, Normal"},
+            {"password": "W D D / - - - / - W -", "effect": "Scenes 2, 3, 4 done, Normal"},
+            {"password": "Y - - / Y - - / W - -", "effect": "Scenes 1, 3 done, Normal"},
+            {"password": "W - - / Y - - / D - -", "effect": "Scenes 1, 3, 4 done, Normal"},
+            {"password": "D - - / Y - - / - Y -", "effect": "Scenes 1, 2 done, Normal"},
+            {"password": "- Y - / Y - - / W - -", "effect": "Scenes 1, 2, 4 done, Normal"},
+            {"password": "Y Y - / Y - - / D - -", "effect": "Scenes 1, 2, 3 done, Normal"},
+            {"password": "Y D W / Y - - / D Y -", "effect": "No scene done, Hard"},
+            {"password": "W D W / Y - - / - W -", "effect": "Scene 4 done, Hard"},
+            {"password": "D D W / Y - - / Y W -", "effect": "Scene 3 done, Hard"},
+            {"password": "- - D / Y - - / - Y -", "effect": "Scenes 3, 4 done, Hard"},
+            {"password": "Y - D / Y - - / Y Y -", "effect": "Scene 2 done, Hard"},
+            {"password": "W - D / Y - - / W Y -", "effect": "Scenes 2, 4 done, Hard"},
+            {"password": "D - D / Y - - / D Y -", "effect": "Scenes 2, 3 done, Hard"},
+            {"password": "- Y D / Y - - / Y Y -", "effect": "Scenes 2, 3, 4 done, Hard"},
+            {"password": "Y Y D / Y - - / W Y -", "effect": "Scene 1 done, Hard"},
+            {"password": "W Y D / Y - - / D Y -", "effect": "Scenes 1, 4 done, Hard"},
+            {"password": "D Y D / Y - - / - W -", "effect": "Scenes 1, 3 done, Hard"},
+            {"password": "- W D / Y - - / W Y -", "effect": "Scenes 1, 3, 4 done, Hard"},
+            {"password": "Y W D / Y - - / D Y -", "effect": "Scenes 1, 2 done, Hard"},
+            {"password": "D W D / Y - - / Y W -", "effect": "Scenes 1, 2, 3 done, Hard"},
+            {"password": "- D D / Y - - / D Y -", "effect": "Last scene, Hard"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -52,5 +52,80 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "df036b62",
+        "f09353b4"
+      ],
+      "codes": [
+        {
+          "name": "Expert Mode",
+          "input": "Hold A+B+C",
+          "where": "First logo screen after power on, until it ends",
+          "effect": "Adds the Super Wizard level to the options; a voice says Yeah to confirm"
+        },
+        {
+          "name": "Open Shop and Get 100 Stars",
+          "input": "Hold Start, then press C",
+          "where": "Password screen, on the last letter of any valid level password",
+          "effect": "Opens the shop with 100 stars",
+          "note": "Keep the buttons held until the game starts"
+        },
+        {
+          "name": "Shop Discount",
+          "input": "Hold Start, then press C",
+          "where": "Shop, with Buy highlighted",
+          "effect": "Halves the prices",
+          "note": "Keep the buttons held until the screen changes"
+        },
+        {
+          "name": "Release the Time Ball",
+          "input": "Hold Up, then press A",
+          "where": "During play",
+          "effect": "Makes the time ball come out early",
+          "note": "Works once per stage"
+        },
+        {
+          "name": "Bonus Round Advance",
+          "input": "Hold A+C, then press Start",
+          "where": "After the first bonus round, when Push Start Button is shown",
+          "effect": "Lights all bonus letters so the next bonus round plays when the level ends",
+          "note": "Only on levels with more than one bonus round"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "df036b62",
+        "f09353b4"
+      ],
+      "lists": [
+        {
+          "name": "Cheat Passwords",
+          "where": "Password screen in the options",
+          "rows": [
+            {"password": "TCDT GBBS", "effect": "Face any boss"},
+            {"password": "LSBQ KGKH", "effect": "Sorcerer level 6"},
+            {"password": "MGTP GLLS", "effect": "Last stage of the final level"},
+            {"password": "MRCF RSCD", "effect": "All gems, 500 stars and random doors opened"},
+            {"password": "CBSK LGQD", "effect": "Unlock hint W"},
+            {"password": "BBBB BBBB", "effect": "Unlock hint X"},
+            {"password": "TTTT TTTT", "effect": "Unlock hint Y"},
+            {"password": "MQHS PKDN", "effect": "Unlock hint V"}
+          ]
+        },
+        {
+          "name": "More Passwords",
+          "where": "Password screen in the options",
+          "rows": [
+            {"password": "CDTG THFS", "effect": "250 stars at level 1, with the shop and the exit open"}
+          ]
+        }
+      ]
+    }
   ]
 }

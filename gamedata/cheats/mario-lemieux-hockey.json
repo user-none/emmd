@@ -114,5 +114,55 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "f664eb6c"
+      ],
+      "lists": [
+        {
+          "name": "Edit Team Skills",
+          "where": "Password screen",
+          "effect": "Allows team skills to be changed on the Today's Matchup screen",
+          "note": "The game says BAD PASSWORD, but it works. Select Cancel, press Start and begin an exhibition or tournament game. Up or Down picks a skill, A lowers it and B raises it",
+          "rows": [
+            {"password": "ABRA CADA BRA2", "effect": "Skill editing"}
+          ]
+        },
+        {
+          "name": "Black Ice",
+          "where": "Password screen",
+          "effect": "The game is played on a dark surface",
+          "note": "The game says BAD PASSWORD, but it works. Select Cancel, press Start and begin a game",
+          "rows": [
+            {"password": "CEME NTBL ADES", "effect": "Black ice"}
+          ]
+        },
+        {
+          "name": "Finals Passwords",
+          "where": "Password screen",
+          "effect": "Starts in the late rounds of the tournament",
+          "rows": [
+            {"password": "E7BE MBD2 EJFC", "effect": "Championship game"},
+            {"password": "M3KJ WPUA FCB9", "effect": "Finals: Los Angeles vs. New York"},
+            {"password": "A3TE EBCA ANSE", "effect": "Finals: Los Angeles vs. Montreal"},
+            {"password": "E2TE PMC2 2J3A", "effect": "Finals: Pittsburgh vs. Detroit"},
+            {"password": "ENVA 7BC2 SN2A", "effect": "Semi finals: Pittsburgh vs. Montreal"},
+            {"password": "QP3N TFG3 CLC3", "effect": "Semi finals: New York vs. Boston"},
+            {"password": "Q75N VFG3 CLD3", "effect": "Finals: New York vs. Los Angeles"}
+          ]
+        },
+        {
+          "name": "More Finals and Skill Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "XXXX XXXX XXXX", "effect": "Allows team skills to be changed, as with Edit Team Skills; BAD PASSWORD is shown, but it works"},
+            {"password": "Y3QJ V7A7 4U3M", "effect": "Final, Calgary against Pittsburgh"},
+            {"password": "Y2QJ VXA3 4U3M", "effect": "Final, Los Angeles against Pittsburgh"}
+          ]
+        }
+      ]
+    }
   ]
 }

@@ -45,5 +45,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1f07577f",
+        "8c64445e"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Menu",
+          "input": "C, B, C, Left+B, Left+C",
+          "where": "Start screen after the title song, before Start or A is pressed",
+          "effect": "Adds three entries to the menu opened with A",
+          "note": "A sound confirms the code; then press A to open the menu"
+        }
+      ]
+    }
   ]
 }

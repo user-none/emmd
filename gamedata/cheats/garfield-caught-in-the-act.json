@@ -110,5 +110,37 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "f0ff078e"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, in the options",
+          "effect": "Starts at the given level",
+          "note": "Passwords are picture symbols. The game counts the first level as level 0",
+          "rows": [
+            {"password": "Teacher, Garfield, Odie", "effect": "Level 1, the pirate ship"},
+            {"password": "John, Pooky, Arlene", "effect": "Level 3, the prehistoric beach"},
+            {"password": "Teacher, Pooky, Garfield", "effect": "Level 5, the black and white city street"},
+            {"password": "Odie, Odie, Arlene", "effect": "Level 6, the pyramid tunnels"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen, in the options",
+          "effect": "Starts at the given level",
+          "note": "Passwords are picture symbols. The game counts the first level as level 0",
+          "rows": [
+            {"password": "Chicken, Pooky, Teacher", "effect": "Level 0, the graveyard"},
+            {"password": "Pooky, John, Chicken", "effect": "Level 2, the pirate jungle"},
+            {"password": "Odie, Arlene, John", "effect": "Level 4, the prehistoric cliffs"}
+          ]
+        }
+      ]
+    }
   ]
 }

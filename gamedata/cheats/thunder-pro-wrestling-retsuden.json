@@ -1,0 +1,23 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "24408c73"
+      ],
+      "codes": [
+        {
+          "name": "Extra Continues",
+          "input": "Hold Up, then press C",
+          "where": "Game over screen, in the first mode of the main menu",
+          "effect": "Gives three more continues"
+        },
+        {
+          "name": "Hidden Editor",
+          "input": "Hold A+B+Down on controller 1 and Down on controller 2, then press C on controller 2",
+          "where": "Options screen, on its last line",
+          "effect": "Opens a hidden editor with 28 lines of 12 values each"
+        }
+      ]
+    }
+  ]
+}

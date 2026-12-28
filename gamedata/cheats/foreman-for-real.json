@@ -74,5 +74,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "ba6eaeca"
+      ],
+      "codes": [
+        {
+          "name": "Super Punch",
+          "input": "Down, then hold Down and press C",
+          "where": "During a match",
+          "effect": "Throws a super punch",
+          "note": "For the boxer on the left; the boxer on the right uses A in place of C"
+        }
+      ]
+    }
   ]
 }

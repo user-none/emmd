@@ -259,5 +259,29 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0c1deb47",
+        "0c8581f7",
+        "776ff6ff",
+        "bdc8f02c"
+      ],
+      "codes": [
+        {
+          "name": "Ten Lives",
+          "input": "B, A, B, A, A, C, A, A, Start",
+          "where": "Title menu with the start and option entries, with start selected",
+          "effect": "Starts with ten lives, also for each continue"
+        },
+        {
+          "name": "Area Select",
+          "input": "Hold A+C+Left, then press Start",
+          "where": "Title menu with start selected, after four demos have run",
+          "effect": "Opens a menu to choose the starting area"
+        }
+      ]
+    }
   ]
 }

@@ -102,5 +102,67 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "c1a24088"
+      ],
+      "codes": [
+        {
+          "name": "Change Form",
+          "input": "C, A, Left, Left, Down, A, Down",
+          "where": "While paused",
+          "effect": "Changes Vectorman to the next of ten forms, first the Fireant, then the Shield Bug",
+          "note": "Keep pressing the final Down until the orb weapon sound stops, then press Start. The Shield Bug is invincible in bonus rounds"
+        },
+        {
+          "name": "Extra Life",
+          "input": "Right, Up, B, A, Down, Up, B, Down, Up, B",
+          "where": "While paused",
+          "effect": "Gives one life, up to 99"
+        },
+        {
+          "name": "Level Select",
+          "input": "Up, Right, A, B, A, Down, Left, A, Down",
+          "where": "While paused",
+          "effect": "Ends the level and opens the level select"
+        },
+        {
+          "name": "Display Map Coordinates (Code 1)",
+          "input": "B, A, Left, Left",
+          "where": "While paused",
+          "effect": "Shows map coordinates",
+          "note": "Enter it again to turn it off"
+        },
+        {
+          "name": "Display Map Coordinates (Code 2)",
+          "input": "B, A, Left, Down",
+          "where": "While paused",
+          "effect": "Shows map coordinates in a second display mode",
+          "note": "Enter it again to turn it off"
+        },
+        {
+          "name": "Display Map Coordinates (Code 3)",
+          "input": "Left, Up, A, Up",
+          "where": "While paused",
+          "effect": "Shows map coordinates in a third display mode",
+          "note": "Enter it again to turn it off"
+        },
+        {
+          "name": "Full Health",
+          "input": "B, A, B, A, Left, Up",
+          "where": "While paused",
+          "effect": "Restores all health"
+        },
+        {
+          "name": "Free Movement",
+          "input": "Up, Left, A, Z, Y, B, Up, Mode",
+          "where": "While paused",
+          "effect": "Vectorman can be moved anywhere",
+          "note": "Needs a six button controller"
+        }
+      ]
+    }
   ]
 }

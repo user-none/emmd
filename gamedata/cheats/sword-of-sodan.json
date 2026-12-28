@@ -48,5 +48,34 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "58edb3f3",
+        "712a5fa0",
+        "9cb8468f"
+      ],
+      "lists": [
+        {
+          "name": "Level Skip",
+          "where": "High score name entry, after reaching the top score",
+          "effect": "Start on controller 2 skips to the next level in levels 1 and 2",
+          "note": "The top score needs more than 500 points. Start a new game after entering the name",
+          "rows": [
+            {"password": "HINANP:)", "effect": "Enable level skip"}
+          ]
+        },
+        {
+          "name": "Level Select",
+          "where": "High score name entry, after reaching the top score",
+          "effect": "Starts at the chosen level at once",
+          "note": "The top score needs more than 500 points. In the Hall of Fame, hold on controller 2: Up for level 2, Up+A+B for 3, Up+A for 4, Up+B+C for 5, Up+C for 6 or Up+B for 7",
+          "rows": [
+            {"password": "  MLESNA", "effect": "Level select; enter two spaces before the name"}
+          ]
+        }
+      ]
+    }
   ]
 }

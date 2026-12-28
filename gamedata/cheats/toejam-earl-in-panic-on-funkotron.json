@@ -271,5 +271,60 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "4081b9f2",
+        "47b0a871",
+        "aa021bdd",
+        "d9dfbb5c",
+        "e1b36850"
+      ],
+      "lists": [
+        {
+          "name": "View Credits",
+          "where": "Password screen",
+          "rows": [
+            {"password": "T0EJAM", "effect": "Shows the credits"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "RWJ21EW1R80X", "effect": "Level 3"},
+            {"password": "VJW6EK21-J07", "effect": "Level 5"},
+            {"password": "MW0WEE6JRVF7", "effect": "Level 7"},
+            {"password": "VDJF7M2DYT6L", "effect": "Level 9"},
+            {"password": "VYJF73TH1PQQ", "effect": "Level 11"},
+            {"password": "DKYQHX4!EV!7", "effect": "Level 13"},
+            {"password": "F!!NEHNW0Q73", "effect": "Level 15"}
+          ]
+        },
+        {
+          "name": "More Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "V0JYPVW4W11-", "effect": "Level 3, Lower Funkytown"},
+            {"password": "VD08ZZH5CET6", "effect": "Level 5, El Choice-O Grande"},
+            {"password": "P0W8113DFK3F", "effect": "Level 7, Slammin' Slopes"},
+            {"password": "RAFQY!F098CQ", "effect": "Level 9, Pesky Place"},
+            {"password": "HWJQ8R4CY826", "effect": "Level 11, Mount Funkerhorn"},
+            {"password": "AHWTYCT!0K33", "effect": "Level 13, The Funkotronian Moon"},
+            {"password": "A!!LY!TXDHLW", "effect": "Level 15, The Bottomless Pit"},
+            {"password": "EARL", "effect": "View the credits"},
+            {"password": "TJ", "effect": "View the credits"},
+            {"password": "MAND1", "effect": "Shows: Hi Mishi and Inigo"},
+            {"password": "RENEE", "effect": "Shows: Judith is aesthetically pleasing"},
+            {"password": "JANDA", "effect": "Shows: Hi Jamie and Anna"},
+            {"password": "DAVE", "effect": "Shows: Wha'sup David"},
+            {"password": "5EAN", "effect": "Shows: Wha'sup Sean"},
+            {"password": "DAN1EL", "effect": "Shows: Wha'sup Daniel"},
+            {"password": "5ANDA", "effect": "Shows: Hi Alison and Scott"}
+          ]
+        }
+      ]
+    }
   ]
 }

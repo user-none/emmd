@@ -33,5 +33,43 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "cbbf4262",
+        "efa0d2cb",
+        "f361d0bf"
+      ],
+      "codes": [
+        {
+          "name": "Edit Opposing Team",
+          "input": "Use controller 2 to choose Edit Lines or Change Goalie in the Start Game menu",
+          "where": "Menu before the face-off, in a one player game as the home team",
+          "effect": "Changes the lines or the goalie of the visiting team",
+          "note": "Needs a second controller"
+        },
+        {
+          "name": "Quick Game",
+          "input": "Hold A+C, then press Start",
+          "where": "Team preview screen after the options, on controller 1",
+          "effect": "Makes periods last 30 seconds",
+          "note": "Keep all three buttons held until the next screen"
+        },
+        {
+          "name": "Save Memory Test",
+          "input": "Hold A+C+Start",
+          "where": "While powering on, on controller 1",
+          "effect": "Clears the save memory and stops on a colored screen that shows the result",
+          "warning": "Erases all saved data"
+        },
+        {
+          "name": "Save Memory Check",
+          "input": "Hold B+C+Start",
+          "where": "While powering on, on controller 1",
+          "effect": "Checks the save memory without clearing it and stops on a colored screen that shows the result"
+        }
+      ]
+    }
   ]
 }

@@ -152,5 +152,36 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "48ad505d",
+        "87bbcf2a"
+      ],
+      "codes": [
+        {
+          "name": "Sound Test",
+          "input": "On controller 2: Start",
+          "where": "Game select screen, before choosing one or two players",
+          "effect": "Opens the sound test",
+          "note": "Needs a second controller"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "48ad505d"
+      ],
+      "codes": [
+        {
+          "name": "Forced Rematch",
+          "input": "Hold Up, then press Start",
+          "where": "Game over screen after losing a one player fight, within about two seconds",
+          "effect": "Starts the fight against the same boxer again",
+          "note": "Works once per opponent"
+        }
+      ]
+    }
   ]
 }

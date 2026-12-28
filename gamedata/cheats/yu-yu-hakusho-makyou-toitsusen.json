@@ -94,5 +94,21 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "71ceac6f",
+        "fe3fb8ee"
+      ],
+      "codes": [
+        {
+          "name": "In-Game Reset",
+          "input": "Hold A+B+C, then press Start",
+          "where": "At any time, on any controller",
+          "effect": "Resets the game"
+        }
+      ]
+    }
   ]
 }

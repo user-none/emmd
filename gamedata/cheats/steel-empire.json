@@ -101,5 +101,56 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "097f6440",
+        "755d0b8a",
+        "d0e7a0b6",
+        "e5517b77"
+      ],
+      "codes": [
+        {
+          "name": "99 Bombs",
+          "input": "On controller 2: C, A, C, A, Start, B",
+          "where": "Ship selection screen",
+          "effect": "Starts with 99 bombs; a chime confirms the code"
+        },
+        {
+          "name": "Start at Level 2",
+          "input": "Hold B, then press Start",
+          "where": "Title screen",
+          "effect": "Begins the game at level 2",
+          "note": "Keep B held until the game starts"
+        },
+        {
+          "name": "Round Select (Alternate)",
+          "input": "In the sound test, play the entries with the values 1, 1, 9, 2",
+          "where": "Configuration screen, sound test",
+          "effect": "Adds a ROUND line to the screen"
+        },
+        {
+          "name": "Level Select",
+          "input": "In the sound test, play 1, 1, 9, 2 with A or B",
+          "where": "Options screen, sound test",
+          "effect": "Adds a ROUND line to the options, where the starting round can be chosen"
+        },
+        {
+          "name": "99 Ships",
+          "input": "Set difficulty to Hard, ships to 2 and continues to 1, then play sound 65 with A or B and start the game",
+          "where": "Options screen",
+          "effect": "Starts with 99 ships",
+          "note": "Play the sound after the other lines are set"
+        },
+        {
+          "name": "Level 20 Firepower",
+          "input": "Set difficulty to Hard, ships to 3 and continues to 2, then play sound 77 with A or B. During play, hold B on controller 2",
+          "where": "Options screen, then during play",
+          "effect": "Raises the weapon level while B is held, up to level 20",
+          "note": "Play the sound after the other lines are set"
+        }
+      ]
+    }
   ]
 }

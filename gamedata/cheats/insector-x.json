@@ -165,5 +165,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "70626304",
+        "9625c434"
+      ],
+      "codes": [
+        {
+          "name": "Extra Continues",
+          "input": "Hold Up, then press C 20 times",
+          "where": "Continue screen, during the countdown",
+          "effect": "Adds one continue for every 20 presses of C, up to eight",
+          "note": "Can be repeated whenever continues run low"
+        }
+      ]
+    }
   ]
 }

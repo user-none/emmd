@@ -1,0 +1,111 @@
+{
+  "passwords": [
+    {
+      "crc32": [
+        "9e5be31b"
+      ],
+      "lists": [
+        {
+          "name": "Hidden Development Team Players",
+          "where": "Name entry for a new custom player",
+          "effect": "Creates the named development team player",
+          "note": "Game Setup, General Manager, Custom Players, then C on an empty slot and C on Name. Capital and small letters must match",
+          "rows": [
+            {"password": "Chris Taylor", "effect": "Chris Taylor"},
+            {"password": "Kevin Pickell", "effect": "Kevin Pickell"},
+            {"password": "Jan Tian", "effect": "Jan Tian"},
+            {"password": "Eric Pauker", "effect": "Eric Pauker"},
+            {"password": "David Hards", "effect": "David Hards"},
+            {"password": "Conan Reis", "effect": "Conan Reis"},
+            {"password": "George Ashcroft", "effect": "George Ashcroft"},
+            {"password": "Margaret Livesey", "effect": "Margaret Livesey"},
+            {"password": "George Samilski", "effect": "George Samilski"},
+            {"password": "David Adams", "effect": "David Adams"},
+            {"password": "Bruce McMillan", "effect": "Bruce McMillan"},
+            {"password": "Ken Lam", "effect": "Ken Lam"},
+            {"password": "Warren Wall", "effect": "Warren Wall"},
+            {"password": "Adrienne Travica", "effect": "Adrienne Travica"},
+            {"password": "Rick Smith", "effect": "Rick Smith"},
+            {"password": "Gary Lam", "effect": "Gary Lam"},
+            {"password": "Scott Blackwood", "effect": "Scott Blackwood"},
+            {"password": "Mike Sokyrka", "effect": "Mike Sokyrka"},
+            {"password": "Chip Lange", "effect": "Chip Lange"},
+            {"password": "David Lee", "effect": "David Lee"},
+            {"password": "Erik Whiteford", "effect": "Erik Whiteford"}
+          ]
+        },
+        {
+          "name": "Hidden Classic Players",
+          "where": "Name entry for a new custom player",
+          "effect": "Creates the named classic player",
+          "note": "Game Setup, General Manager, Custom Players, then C on an empty slot and C on Name. Capital and small letters must match",
+          "rows": [
+            {"password": "Ty Cobb", "effect": "Ty Cobb"},
+            {"password": "Babe Ruth", "effect": "Babe Ruth"},
+            {"password": "Willie Mays", "effect": "Willie Mays"},
+            {"password": "Hank Aaron", "effect": "Hank Aaron"},
+            {"password": "Cool Papa Bell", "effect": "Cool Papa Bell"},
+            {"password": "Roberto Clemente", "effect": "Roberto Clemente"},
+            {"password": "Jackie Robinson", "effect": "Jackie Robinson"},
+            {"password": "Rogers Hornsby", "effect": "Rogers Hornsby"},
+            {"password": "Pee Wee Reese", "effect": "Pee Wee Reese"},
+            {"password": "Mickey Mantle", "effect": "Mickey Mantle"},
+            {"password": "Stan Musial", "effect": "Stan Musial"},
+            {"password": "Ted Williams", "effect": "Ted Williams"},
+            {"password": "Lou Gehrig", "effect": "Lou Gehrig"},
+            {"password": "Yogi Berra", "effect": "Yogi Berra"},
+            {"password": "Nolan Ryan", "effect": "Nolan Ryan"},
+            {"password": "Dizzy Dean", "effect": "Dizzy Dean"},
+            {"password": "Warren Spahn", "effect": "Warren Spahn"},
+            {"password": "Bob Gibson", "effect": "Bob Gibson"},
+            {"password": "Satchel Paige", "effect": "Satchel Paige"},
+            {"password": "Sandy Koufax", "effect": "Sandy Koufax"},
+            {"password": "Steve Carlton", "effect": "Steve Carlton"},
+            {"password": "Carl Yastrzemski", "effect": "Carl Yastrzemski"},
+            {"password": "Frank Robinson", "effect": "Frank Robinson"},
+            {"password": "Reggie Jackson", "effect": "Reggie Jackson"},
+            {"password": "Joe DiMaggio", "effect": "Joe DiMaggio"},
+            {"password": "Cy Young", "effect": "Cy Young"},
+            {"password": "Tom Seaver", "effect": "Tom Seaver"},
+            {"password": "Josh Gibson", "effect": "Josh Gibson"},
+            {"password": "Nap Lajoie", "effect": "Nap Lajoie"},
+            {"password": "Catfish Hunter", "effect": "Catfish Hunter"},
+            {"password": "Jimmie Foxx", "effect": "Jimmie Foxx"},
+            {"password": "Walter Johnson", "effect": "Walter Johnson"}
+          ]
+        },
+        {
+          "name": "More Hidden Players",
+          "where": "Name entry for a new custom player",
+          "effect": "Creates the named player",
+          "note": "Game Setup, General Manager, Custom Players, then C on an empty slot and C on Name. Capital and small letters must match",
+          "rows": [
+            {"password": "Honus Wagner", "effect": "Hidden veteran with high ratings"},
+            {"password": "Willie Keeler", "effect": "Hidden veteran with high ratings"},
+            {"password": "Goose Goslin", "effect": "Hidden veteran with high ratings"},
+            {"password": "Travis Jackson", "effect": "Hidden veteran with high ratings"},
+            {"password": "Judy Johnson", "effect": "Hidden veteran with high ratings"},
+            {"password": "Jimmy Collins", "effect": "Hidden veteran with high ratings"},
+            {"password": "Paul Waner", "effect": "Hidden veteran with high ratings"},
+            {"password": "Oscar Charleston", "effect": "Hidden veteran with high ratings"},
+            {"password": "Edd Roush", "effect": "Hidden veteran with high ratings"},
+            {"password": "Dazzy Vance", "effect": "Hidden veteran with high ratings"},
+            {"password": "Pete Alexander", "effect": "Hidden veteran with high ratings"},
+            {"password": "Kid Nichols", "effect": "Hidden veteran with high ratings"},
+            {"password": "Fergie Jenkins", "effect": "Hidden veteran with high ratings"},
+            {"password": "Whitey Ford", "effect": "Hidden veteran with high ratings"},
+            {"password": "Mordecai Brown", "effect": "Hidden veteran with high ratings"},
+            {"password": "Chief Bender", "effect": "Hidden veteran with high ratings"},
+            {"password": "Martin Dihigo", "effect": "Hidden veteran with high ratings"},
+            {"password": "Phil Nickro", "effect": "Hidden veteran with high ratings; the name is spelled Nickro"},
+            {"password": "Donna Wilson", "effect": "Hidden veteran with high ratings"},
+            {"password": "Paul Smith", "effect": "Hidden veteran with high ratings"},
+            {"password": "Ryan Wall", "effect": "Hidden veteran with high ratings"},
+            {"password": "Linda Taylor", "effect": "Hidden veteran with high ratings"},
+            {"password": "Valerie Tian", "effect": "Hidden veteran with high ratings"}
+          ]
+        }
+      ]
+    }
+  ]
+}

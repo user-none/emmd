@@ -146,5 +146,32 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "8239dd17"
+      ],
+      "codes": [
+        {
+          "name": "Ten Lives and Level Select",
+          "input": "Down, Up, Up, Down, C, A, B",
+          "where": "Character selection screen",
+          "effect": "Gives ten lives and opens a level select after choosing a character"
+        },
+        {
+          "name": "Five Lives",
+          "input": "Hold Up+A+B, then press Start",
+          "where": "Character selection screen",
+          "effect": "Starts with five lives instead of three"
+        },
+        {
+          "name": "Five Lives and Level Select",
+          "input": "B, A, Down, C, A, Down",
+          "where": "Character selection screen",
+          "effect": "Gives five lives and opens a level select after choosing a character"
+        }
+      ]
+    }
   ]
 }

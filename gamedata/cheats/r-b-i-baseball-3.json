@@ -126,5 +126,58 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "4840348c"
+      ],
+      "codes": [
+        {
+          "name": "Sound Test",
+          "input": "A, A",
+          "where": "Options screen, with Continue highlighted",
+          "effect": "Opens the sound test",
+          "note": "A plays a sound, B stops it and Start exits"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "4840348c"
+      ],
+      "lists": [
+        {
+          "name": "Tengen Team Passwords",
+          "where": "Password screen, from Continue in the options",
+          "effect": "Sets up a game with the very strong Tengen team",
+          "rows": [
+            {"password": "RJ2Q37G2WP", "effect": "Tengen team vs. Toronto"},
+            {"password": "GFUQ37G2WA", "effect": "Tengen team vs. Boston"}
+          ]
+        },
+        {
+          "name": "More Hidden Passwords",
+          "where": "Password screen, from Continue in the options",
+          "effect": "Opens hidden teams, tests and messages",
+          "rows": [
+            {"password": "AAAAAAAAAA", "effect": "Sound test"},
+            {"password": "GENDOESTP2", "effect": "Tengen teams, two players"},
+            {"password": "GENDOESTP1", "effect": "Tengen teams, one player"},
+            {"password": "GENDOESTPO", "effect": "Tengen teams, computer plays. The last character is the letter O"},
+            {"password": "HELLOMOMMY", "effect": "Sprite viewer"},
+            {"password": "DONQUIXOTE", "effect": "Shows: Ita erat quando hic adventi"},
+            {"password": "PHOENIXAAA", "effect": "Shows: Look ma. theres an airplane in the sky."},
+            {"password": "IAMAWALRUS", "effect": "Shows: Koo - Koob - A - Choo no you,re not!!"},
+            {"password": "MSFLETCHER", "effect": "Shows: HELP!! I have fallen and I cant get up."},
+            {"password": "GKGKGKGKGK", "effect": "Shows: Gerald Robert Klug"},
+            {"password": "PAULSHAWAA", "effect": "Shows: POW!! RIGHT IN THE PUSSSSSS"},
+            {"password": "BADCODEAAA", "effect": "Shows an error and restarts the game"}
+          ]
+        }
+      ]
+    }
   ]
 }

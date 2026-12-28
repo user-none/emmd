@@ -134,5 +134,60 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "046a48de",
+        "77b7e85f"
+      ],
+      "codes": [
+        {
+          "name": "God Powers",
+          "input": "Hold C on controller 1 and hold C on controller 2",
+          "where": "Immediately after power on",
+          "effect": "Turns on the other codes; a sound confirms it",
+          "note": "Needs two controllers. Do not press A or B"
+        },
+        {
+          "name": "All Weapons",
+          "input": "On controller 2: Up, Down, Left, Right",
+          "where": "Alchemy screen (Start during play), after the God Powers code",
+          "effect": "Each direction switches one of the four weapons on or off"
+        },
+        {
+          "name": "All Potions",
+          "input": "On controller 2: Start, A, B, C",
+          "where": "Alchemy screen (Start during play), after the God Powers code",
+          "effect": "Each button adds one potion of its kind, up to four",
+          "note": "A further press goes back to none"
+        },
+        {
+          "name": "Level Select",
+          "input": "B",
+          "where": "Alchemy screen (Start during play), after the God Powers code",
+          "effect": "Shows a level select at the lower left",
+          "note": "Each further B picks the next level, Start warps there"
+        },
+        {
+          "name": "Level Skip",
+          "input": "A+B+C",
+          "where": "Alchemy screen (Start during play), after the God Powers code",
+          "effect": "Skips the current level"
+        },
+        {
+          "name": "Full Health",
+          "input": "A",
+          "where": "Alchemy screen (Start during play), after the God Powers code",
+          "effect": "Restores health to its starting value"
+        },
+        {
+          "name": "More Time",
+          "input": "C",
+          "where": "Alchemy screen (Start during play), after the God Powers code",
+          "effect": "Raises the timer to 7000; it normally starts at 600"
+        }
+      ]
+    }
   ]
 }

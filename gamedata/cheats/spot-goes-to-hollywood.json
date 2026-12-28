@@ -90,5 +90,73 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "bdad1cbc",
+        "fbe254ea"
+      ],
+      "codes": [
+        {
+          "name": "99 Lives",
+          "input": "A, Down, B, A, Down, C, Right, A, B",
+          "where": "While paused",
+          "effect": "Sets lives to 99 and resumes the game",
+          "note": "Can corrupt the display, which then needs a reset"
+        },
+        {
+          "name": "Hidden Picture",
+          "input": "B, B, A, C, Left, Up, B",
+          "where": "While paused",
+          "effect": "Leaves the game and shows a full screen picture",
+          "note": "Turning the D-pad clockwise with A+B+C held can also enter it"
+        },
+        {
+          "name": "Progress Screen",
+          "input": "A, Right, Down, B, Left, Up, B, B, A",
+          "where": "While paused, with the password PROGRESS entered",
+          "effect": "Opens a hidden screen"
+        },
+        {
+          "name": "Password Messages",
+          "input": "Up, B, B, A, B, A, Left, Left",
+          "where": "While paused, with the password CHASDAVE, WORMBALL, TRUELOVE, HANDYBAG or LOVELIFE entered",
+          "effect": "Shows a message that belongs to the password"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "bdad1cbc",
+        "fbe254ea"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "JNGFTKWS", "effect": "Underwater World, with Ship Deck and Ship Hold done"},
+            {"password": "LBPGVDRO", "effect": "Spooky Cellar, with The Haunted House done"},
+            {"password": "HY7QUUB7", "effect": "Under Temple, with The Temple done"},
+            {"password": "YDGKVMUC", "effect": "Post Nuclear, Space Battle or Virtual World, with The Space Station done"},
+            {"password": "J6NVLDHY", "effect": "Complex"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "JRET4IFT", "effect": "Haunted House"},
+            {"password": "JRET6IFU", "effect": "Temple"},
+            {"password": "JRET8IFV", "effect": "Post Nuclear"},
+            {"password": "JREUPIF6", "effect": "Complex"},
+            {"password": "J8NVLDHY", "effect": "Complex"}
+          ]
+        }
+      ]
+    }
   ]
 }

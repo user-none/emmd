@@ -241,5 +241,22 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "a3b00d6e",
+        "b327fd1b"
+      ],
+      "codes": [
+        {
+          "name": "Level Skip",
+          "input": "On controller 2: C, Up, Right, Down, Left, A, Right, Down, then on controller 1 while paused: C, A, B",
+          "where": "Options screen for the controller 2 presses, then while paused",
+          "effect": "Goes to the next level when the pause ends",
+          "note": "A sound confirms the first part; press Start to end the pause"
+        }
+      ]
+    }
   ]
 }

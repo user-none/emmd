@@ -319,5 +319,41 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "40f17bb3",
+        "5c218c6a"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Menu",
+          "input": "C, B, A, Start, C, B, A, Start, C, B, A, Start, C, B, A, Start",
+          "where": "First logo screen after power on, once the logo has faded in",
+          "effect": "Opens a menu with infinite lives (A), start level (B) and photograph freeze (C)",
+          "note": "The text HI DAVID ACCESS GRANTED confirms the code"
+        },
+        {
+          "name": "Level Skip",
+          "input": "B, C, B, A, B, B, C, B, A, B",
+          "where": "While paused",
+          "effect": "Skips the current level"
+        },
+        {
+          "name": "Extra Life",
+          "input": "A, A, A, B, B, B, C, C, C, C, B, A",
+          "where": "While paused",
+          "effect": "Adds one life, up to 9",
+          "note": "The spoken word cheater confirms the code"
+        },
+        {
+          "name": "Infinite Lives",
+          "input": "A, B, C, B, A, C, A, B, C, B, A, C, Start",
+          "where": "Copyright screen (1992 VIRGIN GAMES, INC.)",
+          "effect": "Lives do not run out; the text CHEAT MODE ACTIVATED GRIN confirms it"
+        }
+      ]
+    }
   ]
 }

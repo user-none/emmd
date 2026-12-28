@@ -1,0 +1,23 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "f7775a09"
+      ],
+      "codes": [
+        {
+          "name": "Hidden Team: Team Radical",
+          "input": "Hold A+B+C, then press Left",
+          "where": "Main menu, home team row on Anaheim, with Exhibition Game chosen",
+          "effect": "Selects the hidden Team Radical as the home team"
+        },
+        {
+          "name": "Hidden Team: Trash Pigs",
+          "input": "Hold A+B+C, then press Left, Right",
+          "where": "Main menu, home team row on Anaheim, with Exhibition Game chosen",
+          "effect": "Selects the hidden Trash Pigs as the home team"
+        }
+      ]
+    }
+  ]
+}

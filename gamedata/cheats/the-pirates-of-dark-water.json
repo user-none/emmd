@@ -217,5 +217,50 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "0c45b9f7",
+        "1bdc1a5e"
+      ],
+      "lists": [
+        {
+          "name": "Full Sword Power",
+          "where": "Password screen",
+          "effect": "Starts at Pandawa Jungle, the first level, with full sword power",
+          "rows": [
+            {"password": "DSILLER", "effect": "Full sword power"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "IITBDIA", "effect": "The Port of Pandawa"},
+            {"password": "NCOOKIE", "effect": "Citadel to Port"},
+            {"password": "RITAZIM", "effect": "The Citadel"},
+            {"password": "JESSICA", "effect": "Bobo Mountain"},
+            {"password": "ALEXISK", "effect": "Port to Mountains"},
+            {"password": "SCOOBYD", "effect": "Janda Town"},
+            {"password": "STOYODA", "effect": "Sunken Bridge and Andorus"},
+            {"password": "TADSHIM", "effect": "Bridge to Andorus"},
+            {"password": "ALARTUS", "effect": "The Maelstrom"},
+            {"password": "DARRINS", "effect": "Bridge to Maelstrom"},
+            {"password": "MALCOLM", "effect": "Maelstrom to Caverns"},
+            {"password": "RADARAL", "effect": "Dark Dweller's Lair"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "rows": [
+            {"password": "TGIFSTJ", "effect": "Pandawa Jungle, the first level"},
+            {"password": "ZEROTKS", "effect": "After Andorus; next is The Sunken Bridge"},
+            {"password": "SNIBBOR", "effect": "After The Sunken Bridge; next is Andorus"}
+          ]
+        }
+      ]
+    }
   ]
 }

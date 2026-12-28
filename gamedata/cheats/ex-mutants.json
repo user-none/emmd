@@ -109,5 +109,27 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "33b1979f"
+      ],
+      "codes": [
+        {
+          "name": "Cheat Menu",
+          "input": "Set Music to 05 and Sound FX to 21, highlight Exit, hold A+B+C and press Start",
+          "where": "Options screen",
+          "effect": "Opens a cheat menu with level select, maximum lives, full energy and unlimited weapons; a voice confirms the code",
+          "note": "Only one option can be chosen because the game starts right after"
+        },
+        {
+          "name": "Skip Story Text",
+          "input": "Set Music to 0C and Sound FX to 63, highlight Exit, hold A+B+C and press Start",
+          "where": "Options screen",
+          "effect": "Jumps to the screen that follows the long story text"
+        }
+      ]
+    }
   ]
 }

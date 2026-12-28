@@ -142,5 +142,26 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "e164a09f"
+      ],
+      "codes": [
+        {
+          "name": "Extra Music Choice",
+          "input": "Left, Right, Left, Right, B, C, A",
+          "where": "Title screen, on controller 1",
+          "effect": "Adds a ninth music choice in the Japanese version; in the others it only plays a sound"
+        },
+        {
+          "name": "All Opponents Beaten",
+          "input": "Up, Down, Up, Down, B, C, A",
+          "where": "Selection screen of the other game mode",
+          "effect": "Marks every opponent as beaten in the Japanese version; in the others it only plays a sound"
+        }
+      ]
+    }
   ]
 }

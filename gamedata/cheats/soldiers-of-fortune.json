@@ -104,5 +104,40 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "a6e1d401",
+        "a84d28a1"
+      ],
+      "lists": [
+        {
+          "name": "World Passwords",
+          "where": "Password screen, with one player and CPU selected",
+          "effect": "Starts at the given world with the given characters",
+          "rows": [
+            {"password": "M8HT3WJ8KQ44", "effect": "Brug and CPU Thug, World 2"},
+            {"password": "8HBBTX2MCHTJ", "effect": "Brug and CPU Thug, World 3"},
+            {"password": "RCT7C4MYR854", "effect": "Brug and CPU Thug, World 4"},
+            {"password": "LQ1LX2#81Q59", "effect": "Navvie and CPU Scientist, World 2"},
+            {"password": "C48YLCVLM0GM", "effect": "Navvie and CPU Scientist, World 3"},
+            {"password": "CRR56F82GN5K", "effect": "Navvie and CPU Scientist, World 4"},
+            {"password": "ZBVBHSQPT73Q", "effect": "Mercenary and CPU Navvie, World 2"},
+            {"password": "GQZHHMW1#70H", "effect": "Mercenary and CPU Navvie, World 3"},
+            {"password": "40R52P7FZP1C", "effect": "Mercenary and CPU Navvie, World 4"},
+            {"password": "Q3BK7PYNS794", "effect": "Gentleman and CPU Navvie, World 2"},
+            {"password": "LV6W7QK0NYB5", "effect": "Gentleman and CPU Navvie, World 3"},
+            {"password": "RW#75#FJ40TH", "effect": "Gentleman and CPU Navvie, World 4"},
+            {"password": "ZB2S4HKXWBFG", "effect": "Thug and CPU Navvie, World 2"},
+            {"password": "7GJGJK#PBBDH", "effect": "Thug and CPU Navvie, World 3"},
+            {"password": "4H76263NP0R4", "effect": "Thug and CPU Navvie, World 4"},
+            {"password": "7LJLHPHMWBN1", "effect": "Scientist and CPU Navvie, World 2"},
+            {"password": "3B5YXP5D#8H9", "effect": "Scientist and CPU Navvie, World 3"},
+            {"password": "H485R9CQT93B", "effect": "Scientist and CPU Navvie, World 4"}
+          ]
+        }
+      ]
+    }
   ]
 }

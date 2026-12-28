@@ -138,5 +138,38 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "27e59e35"
+      ],
+      "codes": [
+        {
+          "name": "Boss Mode",
+          "input": "C, Right, A, B, A, B, B, Left",
+          "where": "Main menu",
+          "effect": "Unlocks the two boss fighters; a laugh confirms the code"
+        },
+        {
+          "name": "Extra Reserve Points",
+          "input": "Up, C, B, A, Down, A, B, C, Left, C, B, A, Right, A, B, C",
+          "where": "Main menu",
+          "effect": "Gives extra reserve points"
+        },
+        {
+          "name": "More Extra Reserve Points",
+          "input": "Down, Right, A, C, Up, Left, A",
+          "where": "Main menu",
+          "effect": "Gives more reserve points than the Extra Reserve Points code"
+        },
+        {
+          "name": "Most Extra Reserve Points",
+          "input": "Right, A, Down, A, C, A, Left, B, Up, Down",
+          "where": "Main menu",
+          "effect": "Gives the largest number of extra reserve points"
+        }
+      ]
+    }
   ]
 }

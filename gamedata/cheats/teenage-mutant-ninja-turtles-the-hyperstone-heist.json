@@ -483,5 +483,40 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "0f347015",
+        "1b003498",
+        "679c41de",
+        "87da801a",
+        "966d5286"
+      ],
+      "codes": [
+        {
+          "name": "Level Select",
+          "input": "A, B, B, C, C, C, B, A",
+          "where": "Title screen",
+          "effect": "A level select screen appears after starting the game",
+          "note": "Left and Right choose the starting point, Start continues"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "1b003498",
+        "87da801a",
+        "966d5286"
+      ],
+      "codes": [
+        {
+          "name": "Friendly Fire",
+          "input": "C, B, B, A, A, A, B, C",
+          "where": "Konami logo",
+          "effect": "The two players can hit each other"
+        }
+      ]
+    }
   ]
 }

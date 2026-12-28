@@ -190,5 +190,20 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "11b5b590"
+      ],
+      "codes": [
+        {
+          "name": "Test Menu",
+          "input": "Hold A+Down+Left, then press Left, A, Right, Down, A, Start, Start",
+          "where": "While powering on",
+          "effect": "Opens a test menu"
+        }
+      ]
+    }
   ]
 }

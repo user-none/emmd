@@ -163,5 +163,126 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "76120e96"
+      ],
+      "lists": [
+        {
+          "name": "Chicago Killers Ending",
+          "where": "Password screen",
+          "rows": [
+            {"password": "CGBB B8FB BB2V", "effect": "Chicago Killers ending sequence"}
+          ]
+        },
+        {
+          "name": "Cyberbowl Team Select",
+          "where": "Password screen",
+          "effect": "Plays the championship game as the first team",
+          "note": "There is no zero, only the letter O",
+          "rows": [
+            {"password": "P5BB B5PS IHEX", "effect": "Minnesota against Washington"},
+            {"password": "T5BB B5PS IH6X", "effect": "Atlanta against Boston"},
+            {"password": "55BB B5PS IHDX", "effect": "Boston against Washington"},
+            {"password": "C5BB B5PS IHPX", "effect": "Chicago against Boston"},
+            {"password": "75BB B5PS IHUX", "effect": "Cleveland against Boston"},
+            {"password": "L5BB B5PS IH4X", "effect": "Dallas against Boston"},
+            {"password": "85BB B5PS IHGX", "effect": "Denver against Boston"},
+            {"password": "H5BB B5PS IH7X", "effect": "Detroit against Washington"},
+            {"password": "K5BB B5PS IH3X", "effect": "Indianapolis against Boston"},
+            {"password": "S5BB B5PS IH8X", "effect": "Las Vegas against Atlanta"},
+            {"password": "65BB B5PS IHAX", "effect": "Los Angeles against Washington"},
+            {"password": "M5BB B5PS IHJX", "effect": "Miami against Boston"},
+            {"password": "N5BB B5PS IHRX", "effect": "New England against Washington"},
+            {"password": "A5BB B5PS IH9X", "effect": "New Orleans against Washington"},
+            {"password": "G5BB B5PS IHSX", "effect": "Philadelphia against Washington"},
+            {"password": "95BB B5PS IHNX", "effect": "Phoenix against Washington"},
+            {"password": "E5BB B5PS IH5X", "effect": "Pittsburgh against Washington"},
+            {"password": "D5BB B5PS IHFX", "effect": "San Diego against Boston"},
+            {"password": "U5BB B5PS IHHX", "effect": "San Francisco against Boston"},
+            {"password": "R5BB B5PS IHTX", "effect": "Tampa Bay against Boston"},
+            {"password": "F5BB B5PS IHCX", "effect": "Washington against Boston"},
+            {"password": "J5BB B5PS IB6X", "effect": "Buffalo against Tampa Bay"},
+            {"password": "45BB B5PS IBAX", "effect": "Houston against Las Vegas"},
+            {"password": "35BB B5PS IBYX", "effect": "St. Louis against Tampa Bay"},
+            {"password": "25BB B5PS IBVI", "effect": "Cincinnati against Tampa Bay"},
+            {"password": "O5BB B5PS IBBI", "effect": "New York against Las Vegas"},
+            {"password": "Z5BB B5PS IBXI", "effect": "Portland against Las Vegas"},
+            {"password": "Y5BB B5PS IBII", "effect": "Seattle against Tampa Bay"}
+          ]
+        },
+        {
+          "name": "Matchup Passwords",
+          "where": "Password screen",
+          "effect": "Continues at the championship game with the given teams and funds",
+          "rows": [
+            {"password": "65BB B8NB BFGV", "effect": "Los Angeles Assassins against Tampa Bay Razors, $147,000"},
+            {"password": "C5BB BMIV BH5X", "effect": "Chicago Killers against Boston Riots, $233,000"}
+          ]
+        },
+        {
+          "name": "Undefeated Dallas Destroyers",
+          "where": "Password screen",
+          "effect": "Continues an undefeated season as Dallas",
+          "note": "There is no zero, only the letter O",
+          "rows": [
+            {"password": "LBBB B7CB BDVV", "effect": "1 win"},
+            {"password": "LVBB BB9B BDXV", "effect": "2 wins"},
+            {"password": "LXBB B7LB BD3B", "effect": "3 wins"},
+            {"password": "LIBB B8FB BDTV", "effect": "4 wins"},
+            {"password": "LLBB B7DB BDNB", "effect": "5 wins"},
+            {"password": "LKBB BBBV BDCV", "effect": "6 wins"},
+            {"password": "LMBB BLCV BD2V", "effect": "7 wins"},
+            {"password": "LOBB BLPB BDHV", "effect": "8 wins"},
+            {"password": "LFBB BLHB BD8B", "effect": "9 wins"},
+            {"password": "LCBB BFOV BDKX", "effect": "10 wins"},
+            {"password": "L7BB BXGB BDRV", "effect": "11 wins"},
+            {"password": "L4BB BF2B BDAV", "effect": "12 wins"},
+            {"password": "LRBB BFVV BDTV", "effect": "13 wins"},
+            {"password": "LTBB BFCX BD2V", "effect": "14 wins"},
+            {"password": "L8BB BFJI BDMX", "effect": "15 wins"},
+            {"password": "LZBB BR2S IDKI", "effect": "16 wins"},
+            {"password": "LUBB BRHV BDZV", "effect": "Playoff one"},
+            {"password": "L5BB BXUV BD2V", "effect": "Playoff two"}
+          ]
+        },
+        {
+          "name": "Endings for Other Teams",
+          "where": "Password screen",
+          "note": "There is no zero, only the letter O",
+          "rows": [
+            {"password": "LGBB B8FB BBCV", "effect": "Ending for Dallas"},
+            {"password": "KGBB B8FB BBPV", "effect": "Ending for Indianapolis"},
+            {"password": "MGBB B8FB BBUV", "effect": "Ending for Miami"},
+            {"password": "OGBB B8FB BBVX", "effect": "Ending for New York"},
+            {"password": "FGBB B8FB BBOV", "effect": "Ending for Washington"},
+            {"password": "7GBB B8FB BBZV", "effect": "Ending for Cleveland"},
+            {"password": "4GBB B8FB BBYV", "effect": "Ending for Houston"},
+            {"password": "RGBB B8FB BB4V", "effect": "Ending for Tampa Bay"},
+            {"password": "TGBB B8FB BB3V", "effect": "Ending for Atlanta"},
+            {"password": "8GBB B8FB BBJV", "effect": "Ending for Denver"},
+            {"password": "ZGBB B8FB BBIX", "effect": "Ending for Portland"},
+            {"password": "DGBB B8FB BBMV", "effect": "Ending for San Diego"},
+            {"password": "UGBB B8FB BB9V", "effect": "Ending for San Francisco"},
+            {"password": "5GBB B8FB BB8V", "effect": "Ending for Boston"},
+            {"password": "JGBB B8FB BBAV", "effect": "Ending for Buffalo"},
+            {"password": "NGBB B8FB BB7V", "effect": "Ending for New England"},
+            {"password": "GGBB B8FB BBEV", "effect": "Ending for Philadelphia"},
+            {"password": "9GBB B8FB BB5V", "effect": "Ending for Phoenix"},
+            {"password": "2GBB B8FB BBXX", "effect": "Ending for Cincinnati"},
+            {"password": "HGBB B8FB BBFV", "effect": "Ending for Detroit"},
+            {"password": "PGBB B8FB BBHV", "effect": "Ending for Minnesota"},
+            {"password": "EGBB B8FB BBDV", "effect": "Ending for Pittsburgh"},
+            {"password": "3GBB B8FB BBBX", "effect": "Ending for St. Louis"},
+            {"password": "SGBB B8FB BBRV", "effect": "Ending for Las Vegas"},
+            {"password": "6GBB B8FB BBSV", "effect": "Ending for Los Angeles"},
+            {"password": "AGBB B8FB BBNV", "effect": "Ending for New Orleans"},
+            {"password": "YGBB B8FB BBLX", "effect": "Ending for Seattle"}
+          ]
+        }
+      ]
+    }
   ]
 }

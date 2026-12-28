@@ -440,5 +440,95 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1110b0db",
+        "244d768b",
+        "4631f941",
+        "4f39783c",
+        "8cd9053f",
+        "a9359029",
+        "b97cca1c",
+        "c4728225",
+        "dbf84ca5",
+        "ee1603c5",
+        "fa20d011"
+      ],
+      "codes": [
+        {
+          "name": "View Scores",
+          "input": "Hold B, then press Start",
+          "where": "Title screen",
+          "effect": "Shows the five best players with time, rank, kills and jewels"
+        },
+        {
+          "name": "Erase Best Players",
+          "input": "Hold A+B+Up+Left, then press Start",
+          "where": "Title screen",
+          "effect": "Erases the list of the five best players and shows it",
+          "warning": "Erases the saved best players list"
+        },
+        {
+          "name": "Full Inventory and Debug Mode",
+          "input": "Hold Start+A+Up+Right+Y",
+          "where": "While starting a new game in an empty save slot",
+          "effect": "Starts a new game with a filled inventory and debug mode on",
+          "note": "Needs a six button controller. Keep the buttons held until the screen changes"
+        },
+        {
+          "name": "Debug Mode",
+          "input": "Hold Start+A+Down+Right+Z",
+          "where": "While starting a new game in an empty save slot",
+          "effect": "Starts a normal new game with debug mode on",
+          "note": "Needs a six button controller. Keep the buttons held until the screen changes"
+        },
+        {
+          "name": "Reset",
+          "input": "Hold Start+A+C, then press Y",
+          "where": "At any time",
+          "effect": "Resets the game",
+          "note": "Needs a six button controller"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "1110b0db",
+        "244d768b",
+        "4631f941",
+        "8cd9053f",
+        "a9359029",
+        "b97cca1c",
+        "c4728225",
+        "dbf84ca5",
+        "fa20d011"
+      ],
+      "codes": [
+        {
+          "name": "Sound Test",
+          "input": "Hold Start+B",
+          "where": "While starting a new game in an empty save slot",
+          "effect": "Opens a sound test with music, sound effects and voices",
+          "note": "Keep both buttons held until the screen changes"
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "4f39783c",
+        "ee1603c5"
+      ],
+      "codes": [
+        {
+          "name": "Sound Test (Alternate)",
+          "input": "Hold A+C",
+          "where": "While starting a new game in an empty save slot",
+          "effect": "Opens the sound test",
+          "note": "Keep both buttons held until the screen changes"
+        }
+      ]
+    }
   ]
 }

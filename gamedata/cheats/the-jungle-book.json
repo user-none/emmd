@@ -181,5 +181,107 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "3fb6d92e",
+        "b9709a99",
+        "f48eb5da"
+      ],
+      "codes": [
+        {
+          "name": "Debug Mode",
+          "input": "B, A, Down, C, Right, A, B, Left, A, Right, Down, B, A, Left, Left, C, Up, Right, Left",
+          "where": "While paused in level 1, after jumping off the ledge into the briar patch and before Mowgli dies",
+          "effect": "Starts the debug mode"
+        },
+        {
+          "name": "Full Recharge",
+          "input": "Up, Up, Down, Down, Left, Right, Left, Right, B, A",
+          "where": "While paused",
+          "effect": "Refills health, weapons and timer and resumes the game"
+        },
+        {
+          "name": "Alternate Screen Color",
+          "input": "A, B, B, A, C, A, B, B",
+          "where": "While paused",
+          "effect": "Changes the screen colors",
+          "note": "Repeat for the next set of colors"
+        },
+        {
+          "name": "Upside-Down Mode",
+          "input": "Left, A, Right, Down, B, A, Left, Left, C, Right, Up, Down",
+          "where": "While paused",
+          "effect": "Leaves the current level; meant to turn the game upside down"
+        },
+        {
+          "name": "10 Seconds Remaining",
+          "input": "A, B, B, A, A, B, B, A",
+          "where": "While paused",
+          "effect": "Sets the timer to ten seconds and resumes the game"
+        },
+        {
+          "name": "Warp to Baloo",
+          "input": "B, A, Left, Up, Up",
+          "where": "While paused",
+          "effect": "Goes to the Baloo level"
+        },
+        {
+          "name": "Warp to Kaa",
+          "input": "C, A, A, B, C, A, A",
+          "where": "While paused",
+          "effect": "Goes to the Kaa level"
+        },
+        {
+          "name": "Warp to King Louie",
+          "input": "Left, Up, A, Left, Up, A",
+          "where": "While paused",
+          "effect": "Goes to the King Louie level"
+        },
+        {
+          "name": "Warp to Witch Doctor Monkeys",
+          "input": "Right, A, Down, B, A, Down",
+          "where": "While paused",
+          "effect": "Goes to the witch doctor monkeys level"
+        },
+        {
+          "name": "Warp to Shere Khan",
+          "input": "A, C, A, C, A, C, A, C, B, B, B, B",
+          "where": "While paused",
+          "effect": "Goes to the Shere Khan level"
+        },
+        {
+          "name": "View Ending",
+          "input": "B, A, Down, C, A, Right, Left, A, Right, Down",
+          "where": "While paused",
+          "effect": "Leaves the level; meant to go to the end of the game"
+        },
+        {
+          "name": "Level Skip",
+          "input": "B, A, A, B, B, A, A, B, A, B, B, A, A, B, B, A",
+          "where": "While paused",
+          "effect": "Skips to the next level"
+        },
+        {
+          "name": "Hidden Screen 1",
+          "input": "B, A, Down, Left, A, Down, B, Up, Left, Left, C, Right, A, B",
+          "where": "While paused",
+          "effect": "Shows a hidden screen until a button is pressed"
+        },
+        {
+          "name": "Hidden Screen 2",
+          "input": "Right, Up, B, A, B, A, Left, Left",
+          "where": "While paused",
+          "effect": "Shows a hidden screen until a button is pressed"
+        },
+        {
+          "name": "Hidden Screen 3",
+          "input": "Right, A, Down, C, Right, A, B, Right, A, Down, A, Right, Left, A, B",
+          "where": "While paused",
+          "effect": "Shows a hidden screen until a button is pressed"
+        }
+      ]
+    }
   ]
 }

@@ -266,5 +266,28 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "db0be0c2"
+      ],
+      "codes": [
+        {
+          "name": "Expansion Teams",
+          "input": "B, A, C, A, C",
+          "where": "Game setup menu",
+          "effect": "Adds the Carolina Panthers and Jacksonville Jaguars to the team selection",
+          "note": "A spoken word confirms the code"
+        },
+        {
+          "name": "Quick Coin Toss",
+          "input": "A, C, C, B, B",
+          "where": "Game setup menu",
+          "effect": "Shortens the coin toss and adds a 1 minute game length",
+          "note": "The word Boom confirms the code"
+        }
+      ]
+    }
   ]
 }

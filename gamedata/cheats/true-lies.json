@@ -86,5 +86,67 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "18c09468"
+      ],
+      "lists": [
+        {
+          "name": "Cheat Passwords",
+          "where": "Password screen",
+          "note": "Authorized confirms the password; Start then goes back to the title. Several can be combined, also with a level password",
+          "rows": [
+            {"password": "MNCHT", "effect": "Level select, opened by New Game"},
+            {"password": "BGGRLY", "effect": "Infinite energy"},
+            {"password": "BGLVS", "effect": "Infinite lives"},
+            {"password": "BGWPNS", "effect": "All weapons with full ammo"},
+            {"password": "PSYCH", "effect": "No warnings for shooting civilians"}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given level",
+          "rows": [
+            {"password": "QMMKNMD", "effect": "Supermarket"},
+            {"password": "JWLNDBN", "effect": "China"},
+            {"password": "FNYHHLX", "effect": "Park"},
+            {"password": "HYGLWYL", "effect": "Factory"},
+            {"password": "DBZJJMY", "effect": "Subway"},
+            {"password": "JHFHXKD", "effect": "Plane"},
+            {"password": "KZDKFCK", "effect": "Docks"},
+            {"password": "JFFFZHB", "effect": "Big House"}
+          ]
+        },
+        {
+          "name": "More Passwords",
+          "where": "Password screen",
+          "effect": "The level passwords start with 9 lives",
+          "rows": [
+            {"password": "NHZYFCJ", "effect": "Ski"},
+            {"password": "MGBKBJK", "effect": "Mall 1"},
+            {"password": "LKCLCKL", "effect": "Mall 2"},
+            {"password": "KJDMJGM", "effect": "Park"},
+            {"password": "JGVNKHN", "effect": "Subway 1"},
+            {"password": "HFWFGHV", "effect": "Subway 2"},
+            {"password": "GJXGHJW", "effect": "Docks 1"},
+            {"password": "FHYHNFX", "effect": "Docks 2"},
+            {"password": "DLQJPGY", "effect": "China 1"},
+            {"password": "CKRGLMZ", "effect": "China 2"},
+            {"password": "BNSHMNB", "effect": "China 3"},
+            {"password": "NMTJSKC", "effect": "Refinery 1"},
+            {"password": "MWLKTLD", "effect": "Refinery 2"},
+            {"password": "LVMBQXL", "effect": "Harrier"},
+            {"password": "KYNCRYM", "effect": "Office 1"},
+            {"password": "JXPDLVN", "effect": "Office 2"},
+            {"password": "HBGFMWP", "effect": "Office 3"},
+            {"password": "CRDTS", "effect": "View the credits"},
+            {"password": "SHTGN", "effect": "Start with the shotgun and 99 shots"}
+          ]
+        }
+      ]
+    }
   ]
 }

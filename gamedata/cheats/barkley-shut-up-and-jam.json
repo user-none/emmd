@@ -216,5 +216,28 @@
         }
       ]
     }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "63fbf497",
+        "df72bd79"
+      ],
+      "lists": [
+        {
+          "name": "Level Passwords",
+          "where": "Password screen, from LOAD GAME on the main menu",
+          "effect": "Starts at the given level of the tournament",
+          "rows": [
+            {"password": "3MJK 1VZ3", "effect": "Level 2"},
+            {"password": "3MGH 2VVW", "effect": "Level 3"},
+            {"password": "3MQR 2X9M", "effect": "Level 4"},
+            {"password": "3MNP 21?N", "effect": "Level 5"},
+            {"password": "3MST ?161", "effect": "Level 6"},
+            {"password": "3MBC ?208", "effect": "Level 7"}
+          ]
+        }
+      ]
+    }
   ]
 }

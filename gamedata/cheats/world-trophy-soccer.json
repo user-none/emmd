@@ -1,0 +1,65 @@
+{
+  "passwords": [
+    {
+      "crc32": [
+        "6121e009",
+        "6e3edc7c"
+      ],
+      "lists": [
+        {
+          "name": "Final Match",
+          "where": "Enter Password in the Tournament menu",
+          "note": "In European Club Soccer the menu item is Simulation",
+          "rows": [
+            {"password": "BSRUAATIHC", "effect": "Final, Brazil against France (European Club Soccer: Bayern Munich against APOEL)"},
+            {"password": "A63UAA61AA", "effect": "Final, Canada against France (European Club Soccer: Liverpool against Leipzig)"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "6a5cf104"
+      ],
+      "lists": [
+        {
+          "name": "Final Match",
+          "where": "Enter Password in the Tournament menu",
+          "note": "In European Club Soccer the menu item is Simulation",
+          "rows": [
+            {"password": "A63UAA61AA", "effect": "Final, Canada against France (European Club Soccer: Liverpool against Leipzig)"}
+          ]
+        }
+      ]
+    },
+    {
+      "crc32": [
+        "6121e009",
+        "6a5cf104",
+        "6e3edc7c"
+      ],
+      "lists": [
+        {
+          "name": "Super Kicks",
+          "where": "Enter Password in the Tournament menu",
+          "effect": "Kicks send the ball much farther",
+          "note": "The game restarts; the effect is on in matches after that. In European Club Soccer the menu item is Simulation",
+          "rows": [
+            {"password": "THREE___SHREDDEDWHEAT", "effect": "Super kicks"}
+          ]
+        },
+        {
+          "name": "More Passwords",
+          "where": "Enter Password in the Tournament menu",
+          "note": "In European Club Soccer the menu item is Simulation",
+          "rows": [
+            {"password": "67ESAATECE", "effect": "Quarter Finals First Leg, Brazil against Austria (European Club Soccer: APOEL against Hamarkameratene)"},
+            {"password": "TFETAATGGG", "effect": "Semi Finals First Leg, Brazil against Spain (European Club Soccer: APOEL against Club Bruges)"},
+            {"password": "WJEUAATIHC", "effect": "Final, Brazil against Germany (European Club Soccer: Liverpool against APOEL)"},
+            {"password": "CREDITS", "effect": "View the credits"}
+          ]
+        }
+      ]
+    }
+  ]
+}

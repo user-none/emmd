@@ -222,5 +222,290 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "af6de3e8",
+        "dd638af6"
+      ],
+      "codes": [
+        {
+          "name": "Cheats Menu",
+          "input": "A, C, Up, B, Up, B, A, Down",
+          "where": "Main menu",
+          "effect": "Adds a Cheats menu with continues, sound test and biographies"
+        },
+        {
+          "name": "Play as Smoke",
+          "input": "A, B, B, A, Down, A, B, B, A, Down, Up, Up",
+          "where": "Mortal Kombat 3 logo, after the bell rings",
+          "effect": "Makes Smoke playable"
+        },
+        {
+          "name": "Secrets Menu",
+          "input": "B, A, Down, Left, A, Down, C, Right, Up, Down",
+          "where": "Main menu",
+          "effect": "Adds a Secrets menu with timer, ending and starting level settings"
+        },
+        {
+          "name": "Killer Codes Menu",
+          "input": "C, Right, A, Left, A, Up, C, Right, A, Left, A, Up",
+          "where": "Main menu",
+          "effect": "Adds a Killer Codes menu with quick finishing moves, playing as Smoke or the bosses, and a Galaxian mini-game"
+        },
+        {
+          "name": "Endurance Mode",
+          "input": "Hold A+C, then press Start",
+          "where": "Main menu with START GAME selected",
+          "effect": "Starts a mode where each side picks a line of fighters",
+          "note": "Press Start, then Left and Right choose a fighter for each box and B picks a random one. Hold Up and press Start for all random fighters"
+        },
+        {
+          "name": "Fight Against Smoke",
+          "input": "On controller 1: A, A, C, C, C, C, C; on controller 2: A, A, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "The winner of the first round fights Smoke"
+        },
+        {
+          "name": "Throwing Disabled",
+          "input": "On controller 1: A; on controller 2: A",
+          "where": "Versus screen of a two player match",
+          "effect": "Throws are turned off"
+        },
+        {
+          "name": "Blocking Disabled",
+          "input": "On controller 1: B, B; on controller 2: B, B",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows BLOCKING DISABLED"
+        },
+        {
+          "name": "Player 1 Half Power",
+          "input": "On controller 1: B, B, B, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Player 1 starts with half power"
+        },
+        {
+          "name": "Player 2 Half Power",
+          "input": "On controller 2: B, B, B, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Player 2 starts with half power"
+        },
+        {
+          "name": "Dark Kombat",
+          "input": "On controller 1: A, A, A, A, A, A, B, B, B, B, B, B, B, B, C, C, C, C, C, C, C, C; on controller 2: A, A, A, A, B, B, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Starts Dark Kombat"
+        },
+        {
+          "name": "Randper Kombat",
+          "input": "On controller 1: A, A, A, A, B, B, B, B, B, B; on controller 2: A, A, A, A, B, B, B, B, B, B",
+          "where": "Versus screen of a two player match",
+          "effect": "Starts Randper Kombat"
+        },
+        {
+          "name": "Message: Hold Flippers",
+          "input": "On controller 1: A, A, A, A, A, A, A, A, A, B, B, B, B, B, B, B, B, C, C, C, C, C, C, C; on controller 2: A, A, A, A, A, A, B, B, B, B, B, B, C, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows HOLD FLIPPERS DURING CASINO RUN"
+        },
+        {
+          "name": "Player 1 Quarter Power",
+          "input": "On controller 1: A, A, A, A, A, A, A, C, C, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Player 1 starts with a quarter of the power"
+        },
+        {
+          "name": "Player 2 Quarter Power",
+          "input": "On controller 2: A, A, A, A, A, A, A, C, C, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Player 2 starts with a quarter of the power"
+        },
+        {
+          "name": "Galaga Style Mini-Game",
+          "input": "On controller 1: A, A, A, A, A, A, B, B, B, B, C, C; on controller 2: A, A, A, A, B, B, B, B, B, B, C, C, C, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows YOU ARE ENTERING THE LAND OF RELLIM and starts a Galaga style mini-game"
+        },
+        {
+          "name": "Fight Against Motaro",
+          "input": "On controller 1: A, A, A, A, A, A, A, A, A, B, B, B, B, B, B, C, C, C, C, C, C, C, C, C; on controller 2: A, B, B, B, B, C",
+          "where": "Versus screen of a two player match",
+          "effect": "The winner of the first round fights Motaro"
+        },
+        {
+          "name": "Fight Against Shao Kahn",
+          "input": "On controller 1: B, B, B, C, C, C; on controller 2: A, A, A, A, A, B, B, B, B, B, B, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "The winner of the first round fights Shao Kahn"
+        },
+        {
+          "name": "Fight Against Noob Saibot",
+          "input": "On controller 1: A, A, A, A, A, A, A, B, B, B, B, B, B, C, C, C, C, C, C, C, C, C; on controller 2: A, A, A, B, B, B, B, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "The winner of the first round fights Noob Saibot"
+        },
+        {
+          "name": "Message: No Fear",
+          "input": "On controller 1: A, A, B, B, B, B, B, B, B, B, C, C; on controller 2: A, A, B, B, B, B, B, B, B, B, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows NO FEAR - EB BUTTON, SKYDIVE, MAX COUNTDOWN"
+        },
+        {
+          "name": "No Power Bars",
+          "input": "On controller 1: A, A, A, A, A, A, A, A, A, B, B, B, B, B, B, B, B, C, C, C, C, C, C, C; on controller 2: A, B, B, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "The power bars are hidden"
+        },
+        {
+          "name": "Fast Uppercut Recovery",
+          "input": "On controller 1: A, A, A, A, A, A, B, B, B, B, B, B, B, B, C, C, C, C, C, C, C, C; on controller 2: A, A, A, A, A, A, B, B, B, B, B, B, B, B, C, C, C, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows FAST UPPERCUT RECOVERY ENABLED"
+        },
+        {
+          "name": "Unlimited Run",
+          "input": "On controller 1: A, A, A, A, B, B, B, B, B, B, C, C, C, C, C, C; on controller 2: A, A, A, A, B, B, B, B, B, B, C, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "The run meter does not run out"
+        },
+        {
+          "name": "Psycho Kombat",
+          "input": "On controller 1: A, A, A, A, A, A, A, A, A, B, B, B, B, B, B, B, B, C, C, C, C, C; on controller 2: A, B, B, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Starts Psycho Kombat"
+        },
+        {
+          "name": "Message: Knowledge",
+          "input": "On controller 1: A, B, B, C, C, C; on controller 2: A, A, A, A, A, A, A, A, A, B, B, C, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows THERE IS NO KNOWLEDGE THAT IS NOT POWER"
+        },
+        {
+          "name": "Paddle and Ball Mini-Game",
+          "input": "On controller 1: A, A, A, C, C, C; on controller 2: A, A, A, A, A, A, C, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows PREVIEW NEXT GENERATION FIGHTING GAME and starts a paddle and ball game titled MK4"
+        },
+        {
+          "name": "No Patience",
+          "input": "On controller 1: A, A, A, A, B, B, B, B, B, B, B, B, B, C, C, C, C; on controller 2: A, A, A, A, B, B, B, B, B, B, B, B, B, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "The clock runs much faster"
+        },
+        {
+          "name": "Healing",
+          "input": "On controller 1: B, C; on controller 2: A, A, A, A, A, A, A, A, A, B, B, B, B, B, B, B, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows HEALING"
+        },
+        {
+          "name": "Bad Luck With TNT",
+          "input": "On controller 1: A, A, A, A, A, A, A, A, A, B, B, C, C, C, C, C, C, C, C, C; on controller 2: A, A, A, A, A, A, B, B, B, B, C, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "One player, chosen at random, starts with about half energy"
+        },
+        {
+          "name": "Message: Score to Settle",
+          "input": "On controller 1: C, C, C, C, C, C; on controller 2: B, B, B, B",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows ENDURANCE MODE, SCORE TO SETTLE"
+        },
+        {
+          "name": "Timer Disabled",
+          "input": "On controller 1: A, A, A, A, A, A, B, B, B, B, B, B, C, C, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "The round timer is turned off",
+          "note": "The symbols of player 2 do not matter"
+        },
+        {
+          "name": "Sweeping Disabled",
+          "input": "On controller 1: B, B, B, B, B, B, B, B, B, C; on controller 2: A, A, B, B, B, B, B, B, B, B, B, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows SWEEPING DISABLED"
+        },
+        {
+          "name": "Extended Fatality Time",
+          "input": "On controller 1: A, A, A, A, A, A, A, A, A, B, B, B, B, B, C, C, C, C, C; on controller 2: A, A, A, A, A, A, A, A, A, B, B, B, B, B, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows EXTENDED FATALITY TIME"
+        },
+        {
+          "name": "Combos Disabled",
+          "input": "On controller 1: A, A, A, A, A, A, A, A, A, B, B, B, B, B, B, B, B, B, C, C, C, C, C, C, C, C, C; on controller 2: A, A, A, A, A, A, A, A, A, B, B, B, B, B, B, B, B, B, C, C, C, C, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows COMBOS DISABLED"
+        },
+        {
+          "name": "Message: No Cheese",
+          "input": "On controller 1: B, B, B, B, B, B, B, B, C, C; on controller 2: A, A, A, A, A, A, A, B, B, B, B, B, B, B, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows NO CHEESE"
+        },
+        {
+          "name": "Message: No Abuse",
+          "input": "On controller 1: A, A, A, A, A, A, A, A, A, B, C; on controller 2: A, A, A, A, A, A, A, A, A, B, C",
+          "where": "Versus screen of a two player match",
+          "effect": "Shows NO ABUSE"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "af6de3e8",
+        "dd638af6"
+      ],
+      "lists": [
+        {
+          "name": "Kombat Kodes",
+          "where": "Versus screen of a two player match, before it fades",
+          "effect": "Changes the rules of the match or shows hidden content",
+          "note": "Player 1 sets the first three symbols and player 2 the last three with A, B and C, one button per symbol. Presses per symbol: D Dragon 0, M MK Logo 1, Y Yin-Yang 2, 3 Three 3, ? Question Mark 4, L Lightning 5, G Goro 6, R Raiden 7, K Shao Kahn 8, S Skull 9",
+          "rows": [
+            {"password": "SKR-MY3", "effect": "Hidden energy bars"},
+            {"password": "G?Y-?GK", "effect": "Play Galaga style mini-game"},
+            {"password": "D33-LG?", "effect": "Winner fights Shao Kahn"},
+            {"password": "YDL-YDL", "effect": "Winner fights Smoke"},
+            {"password": "RGS-3?Y", "effect": "Winner fights Noob Saibot"},
+            {"password": "SGS-M?M", "effect": "Winner fights Motaro"},
+            {"password": "DYD-DYD", "effect": "Shows BLOCKING DISABLED"},
+            {"password": "MDD-MDD", "effect": "No throwing"},
+            {"password": "DSM-YS3", "effect": "Shows SWEEPING DISABLED"},
+            {"password": "?GG-?GG", "effect": "Unlimited running"},
+            {"password": "SLL-SLL", "effect": "Shows EXTENDED FATALITY TIME"},
+            {"password": "GKK-?YY", "effect": "Dark Kombat"},
+            {"password": "RDR-DDD", "effect": "Player 1 at 1/4 energy"},
+            {"password": "DDD-RDR", "effect": "Player 2 at 1/4 energy"},
+            {"password": "D33-DDD", "effect": "Player 1 at 1/2 energy"},
+            {"password": "DDD-D33", "effect": "Player 2 at 1/2 energy"},
+            {"password": "YKY-YKY", "effect": "No Fear message"},
+            {"password": "GKK-GKK", "effect": "Shows FAST UPPERCUT RECOVERY ENABLED"},
+            {"password": "?GD-?GD", "effect": "Both fighters keep changing into other ones"},
+            {"password": "SKR-GGG", "effect": "Flippers message"},
+            {"password": "MY3-SYG", "effect": "Knowledge and power message"},
+            {"password": "SKL-MYL", "effect": "Psycho Kombat: dark, random, no blocks, recovery"}
+          ]
+        },
+        {
+          "name": "More Kombat Kodes",
+          "where": "Versus screen of a two player match, before it fades",
+          "effect": "Changes the rules of the match or shows hidden content",
+          "note": "Entered in the same way as the Kombat Kodes",
+          "rows": [
+            {"password": "3D3-GDG", "effect": "A paddle and ball game titled MK4"},
+            {"password": "?S?-?S?", "effect": "No Patience: the clock runs much faster"},
+            {"password": "DMM-SRM", "effect": "Shows HEALING"},
+            {"password": "SYS-G?G", "effect": "Bad Luck With TNT: one player, chosen at random, starts with about half energy"},
+            {"password": "DDG-D?D", "effect": "Shows ENDURANCE MODE, SCORE TO SETTLE"},
+            {"password": "GGR-DDD", "effect": "Timer disabled. The last three symbols can be any"},
+            {"password": "SSS-SSL", "effect": "Shows COMBOS DISABLED"},
+            {"password": "DKY-RRM", "effect": "Shows NO CHEESE"},
+            {"password": "SMM-SMM", "effect": "Shows NO ABUSE"}
+          ]
+        }
+      ]
+    }
   ]
 }

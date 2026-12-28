@@ -15,5 +15,76 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "321bb6bd",
+        "c2dbf2ae"
+      ],
+      "codes": [
+        {
+          "name": "All Players Are Barkley",
+          "input": "B, B, B",
+          "where": "Paused in exhibition mode with Quit highlighted",
+          "effect": "All four players on both teams become Sir Charles",
+          "note": "Takes effect when the pause ends; the Evercade version uses Joe Hoops instead"
+        },
+        {
+          "name": "Play Against Same Team",
+          "input": "C, C, C",
+          "where": "Paused in exhibition mode with Quit highlighted",
+          "effect": "The other team gets the same two players as the team that paused"
+        },
+        {
+          "name": "Play as Blade",
+          "input": "A, A, A",
+          "where": "Paused in exhibition mode with Quit highlighted",
+          "effect": "The player who paused becomes Blade"
+        },
+        {
+          "name": "Play as Dolemite",
+          "input": "A, A, A, A",
+          "where": "Paused in exhibition mode with Quit highlighted",
+          "effect": "The player who paused becomes Dolemite"
+        },
+        {
+          "name": "Play as Hamma",
+          "input": "A, A, A, A, A",
+          "where": "Paused in exhibition mode with Quit highlighted",
+          "effect": "The player who paused becomes Hamma"
+        },
+        {
+          "name": "Play as Jim.Pak",
+          "input": "A, A, A, A, A, A",
+          "where": "Paused in exhibition mode with Quit highlighted",
+          "effect": "The player who paused becomes Jim.Pak"
+        },
+        {
+          "name": "Play as Pauly",
+          "input": "A, A, A, A, A, A, A",
+          "where": "Paused in exhibition mode with Quit highlighted",
+          "effect": "The player who paused becomes Pauly"
+        },
+        {
+          "name": "Play as Shuga",
+          "input": "A, A, A, A, A, A, A, A",
+          "where": "Paused in exhibition mode with Quit highlighted",
+          "effect": "The player who paused becomes Shuga"
+        },
+        {
+          "name": "Play as Spider",
+          "input": "A, A, A, A, A, A, A, A, A",
+          "where": "Paused in exhibition mode with Quit highlighted",
+          "effect": "The player who paused becomes Spider"
+        },
+        {
+          "name": "Play as Bongo",
+          "input": "A, A, A, A, A, A, A, A, A, A",
+          "where": "Paused in exhibition mode with Quit highlighted",
+          "effect": "The player who paused becomes Bongo"
+        }
+      ]
+    }
   ]
 }

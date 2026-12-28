@@ -62,5 +62,182 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "fe7a7ed1"
+      ],
+      "codes": [
+        {
+          "name": "View Completion Percentage",
+          "input": "Hold A+C",
+          "where": "Item description screen, opened with Start during play",
+          "effect": "Shows how much of the game is complete, in percent, while the buttons are held"
+        }
+      ]
+    }
+  ],
+  "passwords": [
+    {
+      "crc32": [
+        "fe7a7ed1"
+      ],
+      "lists": [
+        {
+          "name": "Pac-Man Mini-Game",
+          "where": "Password screen",
+          "effect": "Plays the original Pac-Man",
+          "rows": [
+            {"password": "PCMN0RG", "effect": "Play Pac-Man"}
+          ]
+        },
+        {
+          "name": "Pac-Jr. Mini-Game",
+          "where": "Password screen",
+          "effect": "Plays Pac-Jr.",
+          "rows": [
+            {"password": "PCJRDPW", "effect": "Play Pac-Jr."}
+          ]
+        },
+        {
+          "name": "Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given place",
+          "note": "[Pac-Man icon] is the Pac-Man symbol on the last row of the letters",
+          "rows": [
+            {"password": "18NSZXP", "effect": "Sewer"},
+            {"password": "J85S1VP", "effect": "Secret Plant"},
+            {"password": "HRM91XR", "effect": "Biochemical Lab"},
+            {"password": "J0M9ZVP", "effect": "Locked Door"},
+            {"password": "98NSGD6", "effect": "Department Store"},
+            {"password": "9M57ZDP", "effect": "End of Mine / Arrival Point"},
+            {"password": "9437ZBM", "effect": "End of Mine, part 2 / Construct Area"},
+            {"password": "5RKPZBK", "effect": "Stock Farm, in front of the station building"},
+            {"password": "Q4NV43[Pac-Man icon]", "effect": "Locked Door, Pac-Man puts the cards in the door"},
+            {"password": "HR4S1XR", "effect": "Warehouse"},
+            {"password": "HHMR1VR", "effect": "Industrial Area"}
+          ]
+        },
+        {
+          "name": "Sound Test",
+          "where": "Password screen",
+          "effect": "Opens a sound test",
+          "note": "[Pac-Man icon] is the Pac-Man symbol on the last row of the letters",
+          "rows": [
+            {"password": "S0[Pac-Man icon]NDTP", "effect": "Sound test"}
+          ]
+        },
+        {
+          "name": "Pattern Test",
+          "where": "Password screen",
+          "effect": "Opens a pattern test",
+          "note": "[Pac-Man icon] is the Pac-Man symbol on the last row of the letters",
+          "rows": [
+            {"password": "P[Pac-Man icon]TT[Pac-Man icon]RN", "effect": "Pattern test"}
+          ]
+        },
+        {
+          "name": "Time Trial Mode",
+          "where": "Password screen",
+          "effect": "Opens the time trial stage select, with two Mine Cart and two Hang Glider stages",
+          "note": "[Pac-Man icon] is the Pac-Man symbol on the last row of the letters",
+          "rows": [
+            {"password": "TR[Pac-Man icon][Pac-Man icon]LMP", "effect": "Time trial"}
+          ]
+        },
+        {
+          "name": "More Level Passwords",
+          "where": "Password screen",
+          "effect": "Starts at the given place",
+          "rows": [
+            {"password": "HHFR1VR", "effect": "Industrial Area"},
+            {"password": "HRNSFBR", "effect": "Pac-Man's House"},
+            {"password": "HR4RJBR", "effect": "Pac-Man's Room"},
+            {"password": "0R5RJDR", "effect": "Pac-Man's Room, family scene"},
+            {"password": "H85RJDR", "effect": "Pac-Man's House"},
+            {"password": "184SJBP", "effect": "Pac-Man's House"},
+            {"password": "HRM8JBR", "effect": "Village Way"},
+            {"password": "0RN8JDR", "effect": "Village Way"},
+            {"password": "H8N8JDR", "effect": "Village Way"},
+            {"password": "18M9JBP", "effect": "Old Arcade"},
+            {"password": "HR58GDR", "effect": "Park"},
+            {"password": "1R49GBP", "effect": "Park"},
+            {"password": "J849GBP", "effect": "Old Arcade"},
+            {"password": "1859GDP", "effect": "Old Arcade"},
+            {"password": "HRMR1BR", "effect": "Old Arcade"},
+            {"password": "0RNR1DR", "effect": "Stock Farm"},
+            {"password": "H8NR1DR", "effect": "Stock Farm"},
+            {"password": "18MS1BP", "effect": "Stock Farm"},
+            {"password": "HR5RZDR", "effect": "Ropeway Station"},
+            {"password": "1R4SZBP", "effect": "Ropeway Station"},
+            {"password": "J84SZBP", "effect": "Ropeway Station"},
+            {"password": "185SZDP", "effect": "Ropeway Station"},
+            {"password": "HRN8ZDR", "effect": "Ropeway Station"},
+            {"password": "1RM9ZBP", "effect": "Forest"},
+            {"password": "J8M9ZBP", "effect": "Forest"},
+            {"password": "18N9ZDP", "effect": "Entrance of Cave"},
+            {"password": "HR491DR", "effect": "Entrance of Cave"},
+            {"password": "1R591BP", "effect": "Arrival Point"},
+            {"password": "J8591BP", "effect": "Arrival Point"},
+            {"password": "18480CQ", "effect": "Construct Area"},
+            {"password": "HRMRJVR", "effect": "Construct Area"},
+            {"password": "0RNRJXR", "effect": "Cliff"},
+            {"password": "H8NRJXR", "effect": "Cliff"},
+            {"password": "18MSJVP", "effect": "Hillock"},
+            {"password": "HR5RGXR", "effect": "Hillock"},
+            {"password": "1R4SGVP", "effect": "Top of the MTN."},
+            {"password": "J84SGVP", "effect": "Station St."},
+            {"password": "185SGXP", "effect": "Station St."},
+            {"password": "HRN8GXR", "effect": "Station St."},
+            {"password": "1RM9GVP", "effect": "Station St."},
+            {"password": "J8M9GVP", "effect": "Fountain Way"},
+            {"password": "18N9GXP", "effect": "Fountain Way"},
+            {"password": "HR49JXR", "effect": "Fountain Way"},
+            {"password": "1R59JVP", "effect": "Main St."},
+            {"password": "J859JVP", "effect": "Main St."},
+            {"password": "1848HWQ", "effect": "Industrial Area"},
+            {"password": "HRNRZXR", "effect": "Industrial Area"},
+            {"password": "1RMSZVP", "effect": "Industrial Area"},
+            {"password": "J8MSZVP", "effect": "Industrial Area"},
+            {"password": "1R5S1VP", "effect": "Warehouse"},
+            {"password": "184R0WQ", "effect": "Secret Plant"},
+            {"password": "1RN91VP", "effect": "Biochemical Lab"},
+            {"password": "J8N91VP", "effect": "Locked Door"},
+            {"password": "18M80WQ", "effect": "Pulley Area"},
+            {"password": "JR59ZVP", "effect": "Rooftop"},
+            {"password": "1R48YWQ", "effect": "Rooftop"},
+            {"password": "J848YWQ", "effect": "Under Building"},
+            {"password": "HRMRJB8", "effect": "Lucy's Room"},
+            {"password": "0RNRJD8", "effect": "Old Game Center"},
+            {"password": "H8NRJD8", "effect": "Game Center"},
+            {"password": "18MSJB6", "effect": "Department Store"},
+            {"password": "HR5RGD8", "effect": "Locked Door"},
+            {"password": "1R4SGB6", "effect": "Old Game Center"},
+            {"password": "J84SGB6", "effect": "Game Center"},
+            {"password": "185SGD6", "effect": "Game Center"},
+            {"password": "HRN8GD8", "effect": "Game Center"},
+            {"password": "1RM9GB6", "effect": "Top of the MTN."},
+            {"password": "J8M9GB6", "effect": "Sewer"},
+            {"password": "18N9GD6", "effect": "Secret Path"},
+            {"password": "HR49JD8", "effect": "Secret Path"},
+            {"password": "1R59JB6", "effect": "Secret Underpass"},
+            {"password": "J859JB6", "effect": "Pac-Man's House"},
+            {"password": "1848HC7", "effect": "Pac-Man's House"},
+            {"password": "HRNRZD8", "effect": "Entrance of Cave"},
+            {"password": "1RMSZB6", "effect": "Sewer"},
+            {"password": "J8MSZB6", "effect": "Warehouse"},
+            {"password": "18NSZD6", "effect": "Cliff"},
+            {"password": "HR4S1D8", "effect": "Ropeway Station"},
+            {"password": "1R5S1B6", "effect": "Secret Path"},
+            {"password": "J85S1B6", "effect": "Top of the MTN."},
+            {"password": "HRM91D8", "effect": "Ropeway Station"},
+            {"password": "1RN91B6", "effect": "Secret Runway"},
+            {"password": "J8N91B6", "effect": "Secret Runway"},
+            {"password": "18M80C7", "effect": "Park"}
+          ]
+        }
+      ]
+    }
   ]
 }

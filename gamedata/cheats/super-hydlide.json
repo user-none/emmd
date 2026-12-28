@@ -53,5 +53,30 @@
         }
       ]
     }
+  ],
+  "buttons": [
+    {
+      "crc32": [
+        "1335ddaa",
+        "1fe2d90b",
+        "599be386"
+      ],
+      "codes": [
+        {
+          "name": "Free Experience",
+          "input": "Use a coin, then search the ground",
+          "where": "Bottom of the lake, just left of the bridge at the City of the Forest",
+          "effect": "Gives 30 experience points each time",
+          "note": "Can be repeated; the coin is not used up"
+        },
+        {
+          "name": "Sound Test",
+          "input": "Enter the upper left building",
+          "where": "Deserted village, reached by the cave five screens left of the City of the Forest",
+          "effect": "Opens a music test with 15 pieces",
+          "note": "Only from hour 5 to 19. B leaves, any other button plays the next piece"
+        }
+      ]
+    }
   ]
 }

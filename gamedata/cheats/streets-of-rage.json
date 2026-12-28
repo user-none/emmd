@@ -1,0 +1,19 @@
+{
+  "buttons": [
+    {
+      "crc32": [
+        "4052e845",
+        "bff227c6"
+      ],
+      "codes": [
+        {
+          "name": "Level and Lives Select",
+          "input": "Hold Right+A+B+C on controller 2, then press Start on controller 1",
+          "where": "Main menu, with Options highlighted",
+          "effect": "Adds level and lives selection to the options screen",
+          "note": "Keep the buttons on controller 2 held until the options screen appears"
+        }
+      ]
+    }
+  ]
+}
