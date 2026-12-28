@@ -152,7 +152,12 @@ func (v *VDP) hScrollValues(line int) (hScrollA, hScrollB int) {
 	switch mode {
 	case 0x00: // Full screen scroll
 		offset = 0
-	case 0x01, 0x02: // Per-cell (every 8 lines)
+	case 0x01:
+		// Prohibited by Sega.
+		// The first 8 entries repeat every 8 lines;
+		// inferred from games (vdp_reference.md register $0B).
+		offset = uint16(line&7) * 4
+	case 0x02: // Per-cell (every 8 lines)
 		offset = uint16(line&^7) * 4
 	case 0x03: // Per-line
 		offset = uint16(line) * 4

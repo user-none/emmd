@@ -600,16 +600,34 @@ which agrees with the English values.
 |-----|------|----------|
 | 3 | IE2 | External interrupt enable (Level 2) |
 | 2 | VSCR | V-scroll mode: 0 = full screen, 1 = per 2-cell column |
-| 1:0 | HSCR | H-scroll mode (see below) |
+| 1 | HSCR | H-scroll mode, high bit (see below) |
+| 0 | LSCR | H-scroll mode, low bit (see below) |
 
 **Horizontal scroll modes:**
 
-| HSCR | Mode |
-|------|------|
+| HSCR, LSCR | Mode |
+|------------|------|
 | 00 | Full screen |
-| 01 | Invalid (behaves as per-cell on some hardware) |
+| 01 | Prohibited (first 8 table entries repeated, inferred, see below) |
 | 10 | Per-cell (every 8 lines) |
 | 11 | Per-line |
+
+**Mode 01 (not confirmed on hardware):** Sega's manuals list this setting as
+prohibited and do not say what it does. Retail games use it, and their code points
+to the first 8 entries of the H-scroll table being used for every group of 8 lines:
+
+- Populous (Europe) sets mode 01 for its Electronic Arts intro and writes 8 table
+  entries per frame. Populous (Japan) has the same routine with mode 11 and writes
+  224 entries with the same values. With the 8 entries repeated both versions show
+  the same intro. Read as per-cell, only the first 8 lines have an entry that the
+  game writes and the logo is cut off. Budokan (Europe) and the unlicensed USA
+  release of Zany Golf have the same intro with mode 01.
+- Gynoug and Wings of Wor transfer 8 table entries when they set mode 01, and 1
+  entry when they go back to mode 00. This is from their code only.
+
+A reading that fits all four modes is that HSCR passes line bits 7:3 to the table
+address and LSCR passes line bits 2:0. This is an inference. A hardware test is
+needed to confirm it.
 
 ### Register $0C - Mode Set 4
 
@@ -811,6 +829,7 @@ Word 1: Plane B horizontal scroll value (signed 10-bit)
 | Mode | Offset |
 |------|--------|
 | Full screen (00) | Always 0 |
+| Prohibited (01) | `(line & 7) * 4` (inferred, see register $0B) |
 | Per-cell (10) | `(line & ~7) * 4` |
 | Per-line (11) | `line * 4` |
 

@@ -212,6 +212,39 @@ func TestVDP_HScrollValues_PerLine(t *testing.T) {
 	}
 }
 
+// Mode 01 repeats the first 8 table entries every 8 lines, and mode 10 uses
+// the entry of the first line of each 8 (vdp_reference.md register $0B).
+func TestVDP_HScrollValues_LineBits(t *testing.T) {
+	vdp := makeTestVDP()
+	vdp.regs[13] = 0x01 // hscroll table at 0x0400
+
+	// The entry of each line holds the line for Plane A, line + 256 for Plane B
+	for line := 0; line < 240; line++ {
+		addr := 0x0400 + line*4
+		vdp.vram[addr+1] = uint8(line)
+		vdp.vram[addr+2] = 0x01
+		vdp.vram[addr+3] = uint8(line)
+	}
+
+	for _, tc := range []struct {
+		mode uint8
+		mask int
+	}{
+		{0x01, 0x07},
+		{0x02, 0xF8},
+	} {
+		vdp.regs[11] = tc.mode
+		for line := 0; line < 240; line++ {
+			want := line & tc.mask
+			hA, hB := vdp.hScrollValues(line)
+			if hA != want || hB != want+256 {
+				t.Errorf("mode %d line %d: got (%d,%d), want (%d,%d)",
+					tc.mode, line, hA, hB, want, want+256)
+			}
+		}
+	}
+}
+
 func TestVDP_HScrollValues_10BitSignExtension(t *testing.T) {
 	vdp := makeTestVDP()
 	vdp.regs[11] = 0x00 // full screen scroll
