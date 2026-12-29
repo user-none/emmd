@@ -1086,6 +1086,11 @@ defined by the start and end addresses in the ROM header ($1B4-$1BB).
 Most games with battery-backed SRAM use odd-byte addressing in the range
 $200001-$20FFFF (32 KB effective, appearing at odd addresses only).
 
+SRAM that starts at $200001 is also reached by a word access at $200000, since the
+68K addresses a word and the SRAM takes its low byte. NBA Live 95 writes its save
+data this way and reads it back with word reads, of which it uses only the low
+byte. What the high byte reads as is unknown.
+
 The SRAM and the logic that answers $A130F1 are on the cartridge; the console
 does not read the header. A header can therefore leave out SRAM the cartridge
 has. With Sonic & Knuckles locked on to Sonic The Hedgehog 3, the header at $1B0

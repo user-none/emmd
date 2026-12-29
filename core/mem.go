@@ -213,13 +213,31 @@ func (b *GenesisBus) parseSRAMHeader() {
 	b.initSRAM(start, end)
 }
 
+// sramHasByte reports whether the SRAM has the byte at addr.
+func (b *GenesisBus) sramHasByte(addr uint32) bool {
+	return b.sram != nil && addr >= b.sramStart && addr <= b.sramEnd
+}
+
+// sramHasWord reports whether the SRAM has a byte of the word at addr, which
+// is even. SRAM that starts on an odd address has only the low byte of its
+// first word.
+func (b *GenesisBus) sramHasWord(addr uint32) bool {
+	return b.sram != nil && addr >= b.sramStart&^1 && addr <= b.sramEnd
+}
+
 // sramReadByte returns the SRAM byte value, or 0 if out of range.
 func (b *GenesisBus) sramReadByte(addr uint32) byte {
-	offset := addr - b.sramStart
-	if offset < uint32(len(b.sram)) {
-		return b.sram[offset]
+	if !b.sramHasByte(addr) {
+		return 0
 	}
-	return 0
+	return b.sram[addr-b.sramStart]
+}
+
+// sramWriteByte stores a SRAM byte. An address out of range is ignored.
+func (b *GenesisBus) sramWriteByte(addr uint32, val byte) {
+	if b.sramHasByte(addr) {
+		b.sram[addr-b.sramStart] = val
+	}
 }
 
 // Read8 implements m68k.Bus.
@@ -232,7 +250,7 @@ func (b *GenesisBus) Read8(addr uint32) uint8 {
 				return v
 			}
 		}
-		if b.sramEnabled && b.sram != nil && addr >= b.sramStart && addr <= b.sramEnd {
+		if b.sramEnabled && b.sramHasByte(addr) {
 			return b.sramReadByte(addr)
 		}
 		return b.readROM8(addr)
@@ -296,7 +314,7 @@ func (b *GenesisBus) Read16(addr uint32) uint16 {
 		if b.eeprom != nil && b.eeprom.claims(addr, 2) {
 			return uint16(b.Read8(addr))<<8 | uint16(b.Read8(addr+1))
 		}
-		if b.sramEnabled && b.sram != nil && addr >= b.sramStart && addr <= b.sramEnd {
+		if b.sramEnabled && b.sramHasWord(addr) {
 			return uint16(b.sramReadByte(addr))<<8 | uint16(b.sramReadByte(addr+1))
 		}
 		return b.readROM16(addr)
@@ -346,9 +364,8 @@ func (b *GenesisBus) Read32(addr uint32) uint32 {
 		if b.eeprom != nil && b.eeprom.claims(addr, 4) {
 			return uint32(b.Read16(addr))<<16 | uint32(b.Read16(addr+2))
 		}
-		if b.sramEnabled && b.sram != nil && addr >= b.sramStart && addr <= b.sramEnd {
-			return uint32(b.sramReadByte(addr))<<24 | uint32(b.sramReadByte(addr+1))<<16 |
-				uint32(b.sramReadByte(addr+2))<<8 | uint32(b.sramReadByte(addr+3))
+		if b.sramEnabled && b.sram != nil {
+			return uint32(b.Read16(addr))<<16 | uint32(b.Read16(addr+2))
 		}
 		return b.readROM32(addr)
 	case addr >= 0xA00000 && addr <= 0xA0FFFF:
@@ -415,11 +432,8 @@ func (b *GenesisBus) write8(addr uint32, val uint8) {
 		if b.eeprom != nil && b.eeprom.writeLanes(addr, uint32(val), 1) {
 			return
 		}
-		if b.sramWritable && b.sram != nil && addr >= b.sramStart && addr <= b.sramEnd {
-			offset := addr - b.sramStart
-			if offset < uint32(len(b.sram)) {
-				b.sram[offset] = val
-			}
+		if b.sramWritable {
+			b.sramWriteByte(addr, val)
 		}
 	case addr >= 0xA00000 && addr <= 0xA0FFFF:
 		b.writeZ808(addr, val)
@@ -462,15 +476,9 @@ func (b *GenesisBus) Write16(addr uint32, val uint16) {
 		if b.eeprom != nil && b.eeprom.writeLanes(addr, uint32(val), 2) {
 			return
 		}
-		if b.sramWritable && b.sram != nil && addr >= b.sramStart && addr <= b.sramEnd {
-			offset := addr - b.sramStart
-			sramLen := uint32(len(b.sram))
-			if offset < sramLen {
-				b.sram[offset] = byte(val >> 8)
-			}
-			if offset+1 < sramLen {
-				b.sram[offset+1] = byte(val)
-			}
+		if b.sramWritable && b.sramHasWord(addr) {
+			b.sramWriteByte(addr, byte(val>>8))
+			b.sramWriteByte(addr+1, byte(val))
 		}
 	case addr >= 0xA00000 && addr <= 0xA0FFFF:
 		b.writeZ8016(addr, val)
@@ -511,15 +519,8 @@ func (b *GenesisBus) Write32(addr uint32, val uint32) {
 		if b.eeprom != nil && b.eeprom.writeLanes(addr, val, 4) {
 			return
 		}
-		if b.sramWritable && b.sram != nil && addr >= b.sramStart && addr <= b.sramEnd {
-			offset := addr - b.sramStart
-			sramLen := uint32(len(b.sram))
-			for i := uint32(0); i < 4; i++ {
-				if offset+i < sramLen {
-					b.sram[offset+i] = byte(val >> (24 - i*8))
-				}
-			}
-		}
+		b.Write16(addr, uint16(val>>16))
+		b.Write16(addr+2, uint16(val))
 	case addr >= 0xA00000 && addr <= 0xA0FFFF:
 		b.writeZ8032(addr, val)
 	case addr >= 0xA10000 && addr <= 0xA1001F:

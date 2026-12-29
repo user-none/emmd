@@ -553,6 +553,95 @@ func TestGenesisBus_SRAMWordReadWrite(t *testing.T) {
 	}
 }
 
+// makeTestBusWithOddSRAM returns a bus with SRAM at $200001-$203FFF and a ROM
+// of romSize bytes whose words hold the low 16 bits of their number + $1000.
+func makeTestBusWithOddSRAM(romSize int) *GenesisBus {
+	rom := make([]byte, romSize)
+	for i := 0; i < romSize; i += 2 {
+		binary.BigEndian.PutUint16(rom[i:], uint16(i/2+0x1000))
+	}
+	copy(rom[0x1B0:], "RA\xF8\x20")
+	binary.BigEndian.PutUint32(rom[0x1B4:], 0x200001)
+	binary.BigEndian.PutUint32(rom[0x1B8:], 0x203FFF)
+	return newBusFromROM(rom)
+}
+
+// TestGenesisBus_SRAMEdges checks word and long word accesses at the edges of
+// SRAM that starts on an odd address: the bytes in the range reach the SRAM
+// and the others do not (genesis_system_reference.md 8.2).
+func TestGenesisBus_SRAMEdges(t *testing.T) {
+	for _, c := range []struct {
+		name string
+		addr uint32
+		long bool
+		val  uint32
+		sram map[int]byte // SRAM offsets changed by the write
+		read uint32
+	}{
+		{"word before the range", 0x1FFFFE, false, 0xA1A2, nil, 0x0FFF},
+		{"word on the start", 0x200000, false, 0xA1A2, map[int]byte{0: 0xA2}, 0x00A2},
+		{"word after the start", 0x200002, false, 0xA1A2, map[int]byte{1: 0xA1, 2: 0xA2}, 0xA1A2},
+		{"word on the end", 0x203FFE, false, 0xA1A2, map[int]byte{0x3FFD: 0xA1, 0x3FFE: 0xA2}, 0xA1A2},
+		{"word after the range", 0x204000, false, 0xA1A2, nil, 0x0000},
+		{"long before the range", 0x1FFFFC, true, 0xA1A2A3A4, nil, 0x0FFE0FFF},
+		{"long across the start", 0x1FFFFE, true, 0xA1A2A3A4, map[int]byte{0: 0xA4}, 0x0FFF00A4},
+		{"long on the start", 0x200000, true, 0xA1A2A3A4, map[int]byte{0: 0xA2, 1: 0xA3, 2: 0xA4}, 0x00A2A3A4},
+		{"long across the end", 0x203FFE, true, 0xA1A2A3A4, map[int]byte{0x3FFD: 0xA1, 0x3FFE: 0xA2}, 0xA1A20000},
+		{"long after the range", 0x204000, true, 0xA1A2A3A4, nil, 0x00000000},
+	} {
+		t.Run(c.name, func(t *testing.T) {
+			bus := makeTestBusWithOddSRAM(0x200000)
+			var read uint32
+			if c.long {
+				bus.Write32(c.addr, c.val)
+				read = bus.Read32(c.addr)
+			} else {
+				bus.Write16(c.addr, uint16(c.val))
+				read = uint32(bus.Read16(c.addr))
+			}
+			if read != c.read {
+				t.Errorf("read 0x%08X, want 0x%08X", read, c.read)
+			}
+			for i, got := range bus.GetSRAM() {
+				if want := c.sram[i]; got != want {
+					t.Errorf("SRAM offset 0x%X: got 0x%02X, want 0x%02X", i, got, want)
+				}
+			}
+		})
+	}
+}
+
+// TestGenesisBus_SRAMEdgeControl checks that word and long word accesses on
+// the odd start of SRAM that overlaps the ROM follow $A130F1.
+func TestGenesisBus_SRAMEdgeControl(t *testing.T) {
+	bus := makeTestBusWithOddSRAM(largeSRAMROMSize)
+	romWord, romLong := bus.readROM16(0x200000), bus.readROM32(0x200000)
+	write := func() {
+		bus.Write16(0x200000, 0xB1B2)
+		bus.Write32(0x200000, 0xB1B2B3B4)
+	}
+
+	write()
+	if got := bus.Read16(0x200000); got != romWord {
+		t.Errorf("unmapped word read 0x%04X, want ROM 0x%04X", got, romWord)
+	}
+	if got := bus.Read32(0x200000); got != romLong {
+		t.Errorf("unmapped long read 0x%08X, want ROM 0x%08X", got, romLong)
+	}
+
+	bus.Write8(0xA130F1, 0x03)
+	write()
+	if got := bus.Read32(0x200000); got != 0 {
+		t.Errorf("write while unmapped or protected reached SRAM: 0x%08X", got)
+	}
+
+	bus.Write8(0xA130F1, 0x01)
+	write()
+	if got := bus.Read32(0x200000); got != 0x00B2B3B4 {
+		t.Errorf("mapped long read 0x%08X, want 0x00B2B3B4", got)
+	}
+}
+
 func TestGenesisBus_SRAMPreservedOnReset(t *testing.T) {
 	bus := makeTestBusWithSRAM()
 	bus.Write8(0x200000, 0x55)
