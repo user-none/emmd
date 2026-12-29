@@ -95,6 +95,9 @@ func TestCreateEmulatorInterfaces(t *testing.T) {
 	if _, ok := emu.(coreif.GameROM); !ok {
 		t.Error("emulator does not implement coreif.GameROM")
 	}
+	if _, ok := emu.(coreif.Resetter); !ok {
+		t.Error("emulator does not implement coreif.Resetter")
+	}
 }
 
 func TestCartridgeInfo(t *testing.T) {
