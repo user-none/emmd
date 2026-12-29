@@ -130,7 +130,7 @@ can be set globally or per game.
 | Key        | Action                                                 |
 |------------|--------------------------------------------------------|
 | Escape     | Open / close the pause menu (also Select on a gamepad) |
-| Tab        | Toggle the achievement overlay                         |
+| Tab        | Open / close the achievements in the pause menu        |
 | ~          | Performance metrics overlay                            |
 | R (hold)   | Rewind while held                                      |
 | F1         | Save state to the current slot                         |
