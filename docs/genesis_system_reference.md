@@ -1246,14 +1246,35 @@ regions are specified.
 2. 68000 reads initial PC from ROM $004-$007
 3. Execution begins at the initial PC address
 
-The reset button resets the CPU but not the VDP (Technical Bulletin #12). A DMA
-in progress continues after reset, and VDP accesses made while it runs have no
-effect, so software checks the DMA busy flag in the VDP status register before
-accessing the VDP after reset. A reset between the CPU setting the DMA parameters
-and the DMA starting also causes trouble (Complement page 18, Corrections). The
-chart there marks the time from the end of the register $17 write until /BG falls,
-during the write of the second command word. VDP registers are 0 at power-on
-(Addendum #4).
+The console has separate power-on and reset button lines (Maintenance Manual,
+schematics of the VA4 board, which has the same 315-5364 bus arbiter as VA3):
+
+| Line | Driven by | Goes to |
+|------|-----------|---------|
+| /SRES | Power-on circuit | Bus arbiter, I/O chip, VDP |
+| /WRES | Reset button | Bus arbiter |
+| /VRES | Bus arbiter | 68000 /RESET, cartridge connector |
+| /ZRES | Bus arbiter | Z80 /RESET, YM2612 /IC |
+
+The reset button therefore resets the 68000 and the cartridge's registers
+(sections 2.2 and 8.1). It does not reset the I/O chip or the VDP with its PSG,
+and work RAM, Z80 RAM and video memory keep their contents. Whether the button
+also makes the bus arbiter assert /ZRES and change the Z80 bus request is not
+documented and needs hardware validation.
+
+Software uses this to tell a reset from power-on. Sega's initialization code
+reads the control registers at $A10008 and $A1000C and skips its setup, which
+includes clearing work RAM, when they are not 0. X-Men (USA, Europe) needs the
+reset button to be finished: it writes "WBUT" to $FF0800, asks the player to
+reset, and continues from there when it finds the value at boot.
+
+The VDP is not reset (Technical Bulletin #12). A DMA in progress continues after
+reset, and VDP accesses made while it runs have no effect, so software checks the
+DMA busy flag in the VDP status register before accessing the VDP after reset. A
+reset between the CPU setting the DMA parameters and the DMA starting also causes
+trouble (Complement page 18, Corrections). The chart there marks the time from the
+end of the register $17 write until /BG falls, during the write of the second
+command word. VDP registers are 0 at power-on (Addendum #4).
 
 ### 11.2 Typical Software Initialization
 
@@ -1364,6 +1385,8 @@ to Model 2 with FC1004.
 - Genesis Technical Bulletins (Sega), `manuals/` - pad read timing and
   frequency, peripheral ID, region code, bank-switching and SRAM register,
   reset behavior
+- Mega Drive Maintenance Manual PAL-G (Sega, 1992) - board schematics, reset
+  lines
 - Mega Drive Software Development Manual and its Complement (Sega, 1991, in
   Japanese), English translations in `manuals/` - memory maps, I/O registers, Z80
   control, cartridge header, pad timing; the Complement also has the sound manual

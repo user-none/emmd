@@ -612,6 +612,15 @@ func (b *GenesisBus) openBus() uint16 {
 // contents, so nothing changes here.
 func (b *GenesisBus) Reset() {}
 
+// resetCartridge puts the registers on the cartridge in their reset state:
+// ROM shown in the whole cartridge area, areas 0-7 showing banks 0-7
+// (genesis_system_reference.md sections 2.2 and 8.1). The save memory is
+// not changed.
+func (b *GenesisBus) resetCartridge() {
+	b.setSRAMControl(0)
+	b.initMapper(b.hasMapper)
+}
+
 // sramControl returns the SRAM control register ($A130F1) value as last
 // written.
 func (b *GenesisBus) sramControl() uint8 {

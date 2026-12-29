@@ -491,6 +491,22 @@ func (e *Emulator) Start() {
 	}
 }
 
+// Reset presses the console's reset button. It is called between frames,
+// after Start. The 68000 and the cartridge are reset; the VDP with the PSG
+// and the I/O chip are not, and all memory keeps its contents
+// (genesis_system_reference.md section 11.1). Games tell a reset from
+// power-on by the I/O registers and by what they left in work RAM.
+//
+// Simplification: what the button does to the Z80 side is not documented.
+// It is put in its power-on state: the Z80 and the YM2612 held in reset.
+func (e *Emulator) Reset() {
+	e.setZ80Run(false)
+	e.setBusRequest(false)
+	e.z80Mem.bankRegister = 0
+	e.bus.resetCartridge()
+	e.m68k.Reset()
+}
+
 // SetOption applies a core option change identified by key.
 func (e *Emulator) SetOption(key string, value string) {
 	switch key {
