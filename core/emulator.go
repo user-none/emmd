@@ -499,12 +499,16 @@ func (e *Emulator) Start() {
 //
 // Simplification: what the button does to the Z80 side is not documented.
 // It is put in its power-on state: the Z80 and the YM2612 held in reset.
-func (e *Emulator) Reset() {
+//
+// It reports whether the console accepted the press. Software cannot
+// disable the button on this console, so it is always true.
+func (e *Emulator) Reset() bool {
 	e.setZ80Run(false)
 	e.setBusRequest(false)
 	e.z80Mem.bankRegister = 0
 	e.bus.resetCartridge()
 	e.m68k.Reset()
+	return true
 }
 
 // SetOption applies a core option change identified by key.
