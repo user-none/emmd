@@ -647,12 +647,6 @@
           "where": "Any substitution screen",
           "effect": "Allows changing to another team",
           "note": "Hold for about three seconds"
-        },
-        {
-          "name": "Unused Code",
-          "input": "Down, Up, Down, Up, Down, Up, Left, Left, B, B",
-          "where": "Tonight's Match-up screen",
-          "effect": "The game accepts it, but it changes nothing"
         }
       ]
     }

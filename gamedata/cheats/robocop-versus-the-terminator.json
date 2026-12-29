@@ -304,12 +304,6 @@
           "note": "After resuming, hold Down and press C to drop"
         },
         {
-          "name": "End Pause",
-          "input": "A, B, C, B, B, A, A, A, A, C, A, A, A, C, C, C, A, C, B, A",
-          "where": "While paused",
-          "effect": "Ends the pause"
-        },
-        {
           "name": "Hidden Menu",
           "input": "A, B, A, C, A, B, C, B, C, A, C, B, A, C, A, B, A, C",
           "where": "While paused",

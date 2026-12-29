@@ -30,18 +30,6 @@
           "input": "A, Up, Down, Left, B, Right, C, Right, Up",
           "where": "Title screen",
           "effect": "Starts at the last of the four starting positions"
-        },
-        {
-          "name": "Sound Only 1",
-          "input": "Right, A, Down, Right, A, Down, Right, A, Down",
-          "where": "Title screen",
-          "effect": "Plays the confirmation sound; no other known effect"
-        },
-        {
-          "name": "Sound Only 2",
-          "input": "C, B, A, Up, Down, Left, C, B, A",
-          "where": "Title screen",
-          "effect": "Plays the confirmation sound; no other known effect"
         }
       ]
     }
