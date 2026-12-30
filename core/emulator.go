@@ -148,9 +148,6 @@ func (e *Emulator) SetRom(rom []byte) {
 	e.romModified = false
 }
 
-// SetDisc is a no-op; the Mega Drive is cartridge-based.
-func (e *Emulator) SetDisc(disc coreif.DiscReader) {}
-
 // RunFrame executes one frame of emulation. The frame is walked a
 // scanline at a time; each line is cut into slices of at most
 // sliceSystemCycles, ending early at the line's timing events. In every

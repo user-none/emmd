@@ -64,7 +64,7 @@ func (f *Factory) SystemInfo() coreif.SystemInfo {
 }
 
 // CreateEmulator creates a new emulator instance. Cartridge content is
-// provided afterwards via Emulator.SetRom.
+// provided afterwards via CartridgeSlot.SetRom.
 func (f *Factory) CreateEmulator() coreif.Emulator {
 	e := core.NewEmulator()
 	return &e
